@@ -84,6 +84,8 @@ class Doc:
     metadata: dict = field(default_factory=dict)
     loc_unit: str = "line"
     nocite_all: bool = False
+    source: str = ""           # tex source with \input expanded and comments removed
+    missing_inputs: list[str] = field(default_factory=list)          # tex \input not found
 
 
 @dataclass
@@ -264,24 +266,40 @@ def _tex_arg(src: str, cmd: str) -> tuple[str, int] | None:
     return src[m.end(): i - 1], src[: m.start()].count("\n") + 1
 
 
-def _expand_inputs(path: Path, depth: int = 0) -> str:
+def _expand_inputs(path: Path, missing: list[str], root: Path | None = None, depth: int = 0) -> str:
+    r"""Inline \input/\include files as LaTeX would compile them.
+
+    Relative names resolve against the main file's directory (``root``), as LaTeX does,
+    then against the including file's. Commented-out commands stay as comments. Names that
+    cannot be read are collected in ``missing`` so the report says they were not checked.
+    """
     text = path.read_text(encoding="utf-8", errors="replace")
+    root = root or path.parent
     if depth > 4:
         return text
 
     def sub(m: re.Match) -> str:
+        line_start = m.string.rfind("\n", 0, m.start()) + 1
+        if re.search(r"(?<!\\)%", m.string[line_start: m.start()]):
+            return m.group(0)
         name = m.group(1).strip()
-        cand = (path.parent / name)
-        if cand.suffix != ".tex":
-            cand = cand.with_suffix(".tex") if not cand.exists() else cand
-        return _expand_inputs(cand, depth + 1) if cand.exists() else m.group(0)
+        if "#" in name:  # a macro parameter, not a file name
+            return m.group(0)
+        names = [name] if name.endswith(".tex") else [name + ".tex", name]
+        for base in (root, path.parent):
+            for n in names:
+                if (base / n).is_file():
+                    return _expand_inputs(base / n, missing, root, depth + 1)
+        missing.append(name)
+        return m.group(0)
 
     return re.sub(r"\\(?:input|include)\{([^}]+)\}", sub, text)
 
 
 def load_tex(path: Path, bib: Path | None) -> Doc:
-    raw = _expand_inputs(path)
-    doc = Doc(path=path, fmt="tex")
+    missing: list[str] = []
+    raw = _expand_inputs(path, missing)
+    doc = Doc(path=path, fmt="tex", missing_inputs=missing)
     # comments: keep them for the leftover scan, drop them from the text
     src_lines = []
     for i, line in enumerate(raw.splitlines(), 1):
@@ -292,6 +310,7 @@ def load_tex(path: Path, bib: Path | None) -> Doc:
             line = line[: m.start()]
         src_lines.append(line)
     src = "\n".join(src_lines)
+    doc.source = src
     doc.tracked = len(re.findall(r"\\DIF(?:add|del)(?:begin|end)?\b", src))
     t = _tex_arg(src, "title")
     doc.title = _tex_plain(t[0]) if t else ""
@@ -1010,6 +1029,9 @@ class Checker:
         self.stars()
         self.venue_reminders()
         self.unimplemented()
+        if self.doc.missing_inputs:
+            names = ", ".join(dict.fromkeys(self.doc.missing_inputs))
+            self.not_checked.append(f"content of \\input/\\include files not found: {names}")
 
     # Rules preflight tests. Anything else with a value is either a portal reminder or is
     # listed as not checked — a rule in the block must never pass silently.
@@ -1073,7 +1095,7 @@ class Checker:
             return
         self.checked.append("no significance asterisks")
         if self.doc.fmt in {"md", "tex", "txt"}:
-            raw = (_expand_inputs(self.doc.path) if self.doc.fmt == "tex"
+            raw = (self.doc.source if self.doc.fmt == "tex"
                    else self.doc.path.read_text(encoding="utf-8", errors="replace")).replace("\\*", "*")
             rows = [(i, l) for i, l in enumerate(raw.splitlines(), 1)
                     if l.lstrip().startswith("|") or "&" in l or self.doc.fmt == "txt"]
@@ -1292,7 +1314,7 @@ class Checker:
         ack_text = next((ln for ln in self.doc.lines if ln.kind != "front" and re.search(
             r"\bwe (?:thank|are grateful|gratefully acknowledge)|\bgrateful to\b|\bthanks? (?:are due )?to\b.*\bfor\b|"
             r"\b(?:grant|award)\s+(?:no\.?|number|#)\s*[A-Z0-9-]{3,}|国家自然科学基金|感谢", ln.text, re.I)), None)
-        thanks = self.doc.fmt == "tex" and re.search(r"\\thanks\{", self.doc.path.read_text(encoding="utf-8", errors="replace"))
+        thanks = self.doc.fmt == "tex" and re.search(r"\\thanks\{", self.doc.source)
         hit = ack_head or ack_text
         if hit or thanks:
             where = self.loc(hit.no) if hit else "\\thanks{}"
@@ -1495,7 +1517,7 @@ class Checker:
                              self.loc(t["line"]))
                 if t["kind"] == "table":
                     self._se_note(t["text"], self.loc(t["line"]), t["label"] or "table")
-            src = doc.path.read_text(encoding="utf-8", errors="replace")
+            src = doc.source
             # \setcounter{table}{0} restarts numbering for an appendix series (A1, A2, …) —
             # standard practice. Only a manual offset breaks consecutive numbering.
             for m in re.finditer(r"\\(?:addtocounter\{(table|figure)\}\{[^}]*\}|setcounter\{(table|figure)\}\{\s*[1-9][^}]*\})", src):
@@ -1740,7 +1762,7 @@ class Checker:
                 self.add("LEFTOVER-MARKER", "FAIL", f"Placeholder left in the text: '…{ln.text[max(0, m.start() - 30): m.end() + 30]}…'",
                          self.loc(ln.no))
         if self.doc.fmt == "tex":
-            src = self.doc.path.read_text(encoding="utf-8", errors="replace")
+            src = self.doc.source
             for m in re.finditer(r"\\todo(?:\[[^\]]*\])?\{", src):
                 self.add("LEFTOVER-MARKER", "FAIL", "\\todo{} command left in the source.", self.loc(src[: m.start()].count("\n") + 1))
             stmt = [(c, ln) for c, ln in self.doc.comments if re.search(
@@ -1905,7 +1927,7 @@ def main(argv: list[str] | None = None) -> int:
                   "(see --list-venues)", file=sys.stderr)
     try:
         doc = load(path, Path(args.bib) if args.bib else None)
-    except (zipfile.BadZipFile, ET.ParseError) as exc:
+    except (zipfile.BadZipFile, ET.ParseError, KeyError, OSError) as exc:
         print(f"preflight: could not read {path}: {exc}", file=sys.stderr)
         return 2
     ck = Checker(doc, (entry or {}).get("rules", {}), args.venue or "", args.blind, args.online)

@@ -89,6 +89,12 @@ seeded-defect benchmark and publishes the misses.
 
 ### Fixed
 
+- **preflight on multi-file LaTeX** (found in pre-merge review): commented-out
+  `\input` lines are no longer expanded; nested paths resolve from the main file's
+  directory; the `\thanks`, `\todo` and counter-override checks read included files;
+  files that cannot be found are listed as not checked. A directory named by `\input`,
+  or a `.docx` with no document part, now exits 2 instead of crashing.
+
 - **Installed packs had dead links.** `claude plugin install` copies only the plugin
   directory, so every skill link into `shared-resources/` was dead for installed users
   (489 links to the execution manual alone). This was confirmed with a clean install in

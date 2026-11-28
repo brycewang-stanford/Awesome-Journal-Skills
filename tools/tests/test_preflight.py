@@ -21,7 +21,7 @@ import shutil
 import tempfile
 import unittest
 import zipfile
-from contextlib import redirect_stdout
+from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 
 from . import context  # noqa: F401  (import for the sys.path side effect)
@@ -368,6 +368,70 @@ Shift is common \citep{koh2021}. We gain 3.4 points (Table~\ref{tab:main}); see 
         ck = run(p, {})
         msgs = [f.message for f in ck.findings if f.check == "REF-MISSING"]
         self.assertTrue(any("Rajan" in m for m in msgs), msgs)
+
+
+class TestTexInputs(unittest.TestCase):
+    """Multi-file LaTeX: what gets expanded must be what LaTeX would compile."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def write(self, name: str, text: str) -> Path:
+        p = self.tmp / name
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(text, encoding="utf-8")
+        return p
+
+    def main_tex(self, body: str) -> Path:
+        return self.write("main.tex", "\\documentclass{article}\n\\begin{document}\n%s\n\\end{document}\n" % body)
+
+    def test_commented_out_input_is_not_expanded(self):
+        self.write("old.tex", "first line\nTODO from a disabled draft\n")
+        p = self.main_tex("Text. % \\input{old}\n%\\include{old}")
+        self.assertNotIn("LEFTOVER-MARKER", checks(run(p, {}), severities=("FAIL", "FLAG", "INFO")))
+
+    def test_escaped_percent_does_not_disable_input(self):
+        self.write("body.tex", "TODO in a live file\n")
+        p = self.main_tex("Up 5\\% overall. \\input{body}")
+        self.assertIn("LEFTOVER-MARKER", checks(run(p, {})))
+
+    def test_nested_input_resolves_from_the_main_directory(self):
+        self.write("sections/a.tex", "\\input{sections/b}\n")
+        self.write("sections/b.tex", "TODO deep in the paper\n")
+        self.assertIn("LEFTOVER-MARKER", checks(run(self.main_tex("\\input{sections/a}"), {})))
+
+    def test_dotted_file_name(self):
+        self.write("results.v2.tex", "TODO\n")
+        self.assertIn("LEFTOVER-MARKER", checks(run(self.main_tex("\\input{results.v2}"), {})))
+
+    def test_source_checks_see_included_files(self):
+        self.write("front.tex", "\\title{T\\thanks{We thank a colleague.}}\n\\todo{finish}\n")
+        got = checks(run(self.main_tex("\\input{front}"), {}, blind=True))
+        self.assertIn("ANON-ACK", got)
+        self.assertIn("LEFTOVER-MARKER", got)
+
+    def test_commented_out_source_commands_are_ignored(self):
+        p = self.main_tex("Text.\n% \\todo{old}\n% \\thanks{old}")
+        got = checks(run(p, {}, blind=True))
+        self.assertNotIn("ANON-ACK", got)
+        self.assertNotIn("LEFTOVER-MARKER", got)
+
+    def test_missing_input_is_reported_as_not_checked(self):
+        (self.tmp / "figs").mkdir()  # a directory is not an input file, and must not crash
+        ck = run(self.main_tex("\\input{figs}\n\\input{gone}"), {})
+        note = " ".join(ck.not_checked)
+        self.assertIn("figs", note)
+        self.assertIn("gone", note)
+
+    def test_unreadable_word_file_exits_2(self):
+        p = self.tmp / "nodoc.docx"
+        with zipfile.ZipFile(p, "w") as z:
+            z.writestr("x.txt", "not a Word file")
+        with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+            self.assertEqual(preflight.main([str(p)]), 2)
 
 
 class TestVenueResolution(unittest.TestCase):
