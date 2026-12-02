@@ -2232,7 +2232,7 @@ GitHub Actions 会运行同一套硬门槛检查。它会检查 canonical skill 
 | 层次 | 依托 | 角色 |
 |------|------|------|
 | 🏛️ **学术血统** | **Stanford REAP** | 本仓库单刊识别标准与编委规范背后的实证经济学方法论与应用因果推断传统 |
-| 🔧 **工程交付** | **[CoPaper.AI](https://copaper.ai)** | 将这些单刊 Skills 串成端到端、可直接投稿的论文流水线的实证研究 AI 助手 |
+| 🔧 **工程交付** | **[CoPaper.AI](https://copaper.ai)** | 将这些单刊 Skills 串成端到端论文工作流的实证研究 AI 助手，稿件由作者审阅定稿 |
 | ⚙️ **开源引擎** | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** | 驱动 CoPaper.AI 的因果推断引擎（900+ 函数，MIT 许可，JOSS 在投） |
 
 > 💡 **想开箱即用？** 跳过自行组装 —— 试试 [**→ copaper.ai**](https://copaper.ai)，让斯坦福方法论团队为你跑通端到端的实证流水线。

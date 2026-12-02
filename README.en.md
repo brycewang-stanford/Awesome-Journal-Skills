@@ -2232,7 +2232,7 @@ This index is curated and maintained by the team behind **[CoPaper.AI](https://c
 | Layer | Anchor | Role |
 |-------|--------|------|
 | 🏛️ **Academic lineage** | **Stanford REAP** | The empirical-economics methodology and applied causal-inference tradition behind the venue-specific identification and editorial standards encoded here |
-| 🔧 **Engineering delivery** | **[CoPaper.AI](https://copaper.ai)** | Empirical-research AI assistant that turns these journal-specific Skills into an end-to-end, submission-ready manuscript pipeline |
+| 🔧 **Engineering delivery** | **[CoPaper.AI](https://copaper.ai)** | Empirical-research AI assistant that chains these journal-specific Skills into an end-to-end manuscript workflow, with the author reviewing and finalizing the paper |
 | ⚙️ **Open-source engine** | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** | The causal-inference engine (900+ functions, MIT-licensed, JOSS in submission) powering CoPaper.AI |
 
 > 💡 **Want it out of the box?** Skip the assembly — try [**→ copaper.ai**](https://copaper.ai) and let the Stanford methodology team run the empirical pipeline end-to-end for you.
