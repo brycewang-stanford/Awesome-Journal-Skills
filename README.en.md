@@ -1,7 +1,7 @@
 # Awesome Journal Skills (AJS)
 
 <p align="center">
-  <img src="assets/banner-en.png" alt="Awesome Journal Skills (AJS): 4166 agent skills, 300 packs, and 744 journal and conference venues" width="100%">
+  <img src="assets/banner-en.png" alt="Awesome Journal Skills (AJS): 4202 agent skills, 303 packs, and 747 journal and conference venues" width="100%">
 </p>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -92,7 +92,7 @@ Click any discipline name to jump to its explanation. Representative subfields a
     <a href="#-the-skill-packs">📚 The Skill Packs</a> ·
     <a href="#-how-to-use">⚡ How to Use</a> ·
     <a href="showcase/README.md">🧪 Executed Empirical Showcase</a> ·
-    <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue Index (744 venues, machine-readable)</a> ·
+    <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue Index (747 venues, machine-readable)</a> ·
     <a href="#-roadmap">🗺 Roadmap</a> ·
     <a href="README.md">🌐 简体中文</a>
   </sub>
@@ -379,7 +379,7 @@ Use qje-workflow to assess how far my draft is from QJE's bar and what to do nex
 Use rt-journal-match: here is my abstract — which venues should I target, in what order?
 ```
 
-It profiles the paper, shortlists from an index of **744 venues** into reach / match / safe, and pre-writes the resubmission ladder.
+It profiles the paper, shortlists from an index of **747 venues** into reach / match / safe, and pre-writes the resubmission ladder.
 
 The shortlisting step is not an instruction to squint at a TSV — it is **a command you can run yourself**:
 
@@ -392,7 +392,7 @@ The evaluation scores that same code path. On a 1,738-paper gold set split into 
 
 Once there is a ladder, `rt-ladder-ev` prices it: "top journal first, then descend" versus "start one rung down" becomes a difference in expected months and in the probability of ever placing. The **sequence** is what costs a year, not any single venue.
 
-> **Looking for one specific journal?** [**CATALOG.md**](CATALOG.md) lists all 744 venues by discipline with the plugin name to install for each ([`catalog.json`](catalog.json) for tooling).
+> **Looking for one specific journal?** [**CATALOG.md**](CATALOG.md) lists all 747 venues by discipline with the plugin name to install for each ([`catalog.json`](catalog.json) for tooling).
 
 ### 🧭 Contents
 
@@ -419,7 +419,7 @@ Once there is a ladder, `rt-ladder-ev` prices it: "top journal first, then desce
 | <a id="discipline-agri-env-earth"></a>🌱 **Agriculture, environment & earth science** | agricultural systems · crops · environmental science · climate · conservation · earth systems | Field Crops Research · Agricultural Systems · ES&T · Global Environmental Change · Conservation Biology · Global Change Biology | depth packs + agriculture/environment breadth bundle |
 | <a id="discipline-sport-science"></a>🏅 **Sport science** | training · physical education · kinesiology · sport social science | 体育科学 · Journal of Beijing Sport University · Journal of Shanghai University of Sport | Chinese sport-science breadth bundle |
 
-<sub><b>300 packs / 4166 skills</b> total. A "depth pack" = one venue, end-to-end (~12 skills); a "breadth bundle" = one lightweight "venue-fit + house-style" skill per venue plus a router.</sub>
+<sub><b>303 packs / 4202 skills</b> total. A "depth pack" = one venue, end-to-end (~12 skills); a "breadth bundle" = one lightweight "venue-fit + house-style" skill per venue plus a router.</sub>
 
 ---
 
@@ -674,6 +674,9 @@ Depth packs for the CCF-recommended **Chinese-language journals** (distinct from
 | Cover | Journal | Pack | Field | Skills |
 |:----:|------|------|------|-------:|
 | — | **《系统工程学报》** Journal of Systems Engineering | [Journal-of-Systems-Engineering-Skills/](Journal-of-Systems-Engineering-Skills/) | Systems engineering | 12 |
+| — | **《计量经济学报》** China Journal of Econometrics | [China-Journal-of-Econometrics-Skills/](China-Journal-of-Econometrics-Skills/) | Econometrics | 12 |
+| — | **《统计研究》** Statistical Research | [Statistical-Research-Skills/](Statistical-Research-Skills/) | Statistics | 12 |
+| — | **《情报学报》** Journal of the China Society for Scientific and Technical Information | [Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills/](Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills/) | Information science | 12 |
 
 ### Social science · Chinese top journals — depth packs
 
@@ -1363,7 +1366,7 @@ This bundle is the natural-science sibling of the English social-science breadth
 | **Econ Paper Review Skill** | [econ-paper-review-skill](https://github.com/hanlulong/econ-paper-review-skill) | AI referee report for economics papers: verified comments + revision plan (Claude Code / Codex) | upstream |
 | **Econ Slides Skill** | [econ-slides-skill](https://github.com/hanlulong/econ-slides-skill) | Paper → Beamer talk + timed speaker script (Claude Code / Codex) | upstream |
 
-<sub><b>Count methodology.</b> The homepage <b>4166</b> = every in-repository <code>SKILL.md</code>, spread across <b>300 packs</b>. All nine breadth bundles and the standalone depth packs are counted, so venues covered both ways (as a breadth profile and a depth pack) are counted in both forms. Reconciliation (three parts): <b>3487</b> (290 in-repo depth packs, single venue end-to-end, ~12 skills each) + <b>668</b> (9 breadth bundles: CN social science 103 + EN social science 101 + EN natural science 155 + engineering technology 41 + agriculture environment 31 + clinical medicine 31 + English humanities 37 + Chinese sport science 13 + CS conferences 156) + <b>11</b> (1 cross-journal toolkit, Research-Toolkit-Skills) = <b>4166</b>. AER and Nature-family third-party packs are listed as external links, not vendored, so they are no longer included in this repository's <code>SKILL.md</code> count. The figure is enforced in CI by <code>python3 tools/audit_repo.py</code>; the README and the actual file count are not allowed to drift.</sub>
+<sub><b>Count methodology.</b> The homepage <b>4202</b> = every in-repository <code>SKILL.md</code>, spread across <b>303 packs</b>. All nine breadth bundles and the standalone depth packs are counted, so venues covered both ways (as a breadth profile and a depth pack) are counted in both forms. Reconciliation (three parts): <b>3523</b> (293 in-repo depth packs, single venue end-to-end, ~12 skills each) + <b>668</b> (9 breadth bundles: CN social science 103 + EN social science 101 + EN natural science 155 + engineering technology 41 + agriculture environment 31 + clinical medicine 31 + English humanities 37 + Chinese sport science 13 + CS conferences 156) + <b>11</b> (1 cross-journal toolkit, Research-Toolkit-Skills) = <b>4202</b>. AER and Nature-family third-party packs are listed as external links, not vendored, so they are no longer included in this repository's <code>SKILL.md</code> count. The figure is enforced in CI by <code>python3 tools/audit_repo.py</code>; the README and the actual file count are not allowed to drift.</sub>
 
 ---
 
@@ -1687,7 +1690,7 @@ use next for my manuscript targeted at <journal>.
 
 ## 🗺 Roadmap
 
-**Status:** the nine breadth bundles are fully shipped (including the AI-first CS conference bundle, the engineering-technology bundle, the agriculture-environment bundle, the clinical-medicine bundle, the English-humanities bundle, and the Chinese sport-science bundle); depth packs now extend beyond business & economics into **humanities & broader social science** (51 flagship venues across sociology, anthropology, law, geography, political science, psychology, demography, communication, history, art, philosophy, literature, religion) and **environment / ecology / agriculture** (6 venues), the remaining flagship marketing & accounting venues (JIM · JPP&M · AOS), and a further batch of discipline flagships — natural science (Advanced Materials · Nature Geoscience · Molecular Cell · Earth and Planetary Science Letters), linguistics (Language), and Chinese key journals (Finance & Trade Economics · Chinese Journal of Management Science · Journal of Systems Engineering), with the geography review journal Progress in Human Geography rebuilt to the standard depth-pack spec, for a repo-wide total of **300 packs / 4166 skills**. The Roadmap now tracks the next tier of expansion.
+**Status:** the nine breadth bundles are fully shipped (including the AI-first CS conference bundle, the engineering-technology bundle, the agriculture-environment bundle, the clinical-medicine bundle, the English-humanities bundle, and the Chinese sport-science bundle); depth packs now extend beyond business & economics into **humanities & broader social science** (51 flagship venues across sociology, anthropology, law, geography, political science, psychology, demography, communication, history, art, philosophy, literature, religion) and **environment / ecology / agriculture** (6 venues), the remaining flagship marketing & accounting venues (JIM · JPP&M · AOS), and a further batch of discipline flagships — natural science (Advanced Materials · Nature Geoscience · Molecular Cell · Earth and Planetary Science Letters), linguistics (Language), and Chinese key journals (Finance & Trade Economics · Chinese Journal of Management Science · Journal of Systems Engineering), with the geography review journal Progress in Human Geography rebuilt to the standard depth-pack spec, for a repo-wide total of **303 packs / 4202 skills**. The Roadmap now tracks the next tier of expansion.
 
 ### ✅ Shipped
 

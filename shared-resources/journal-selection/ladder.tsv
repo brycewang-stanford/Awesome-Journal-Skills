@@ -273,6 +273,8 @@ chi	acm-conference-on-intelligent-user-interfaces	ACM Conference on Intelligent 
 china-economic-quarterly	journal-of-economic-literature	Journal of Economic Literature	24	yes	depth	field	international
 china-economic-studies	economic-problems	经济问题	9	yes	breadth	field	china
 china-industrial-economics	journal-of-economic-literature	Journal of Economic Literature	3	yes	depth	field	international
+china-journal-of-econometrics	journal-of-econometrics	Journal of Econometrics	16	yes	depth	field	international
+china-journal-of-econometrics	economic-problems	经济问题	2	no	breadth	field	china
 china-public-administration-review	management-review	管理评论	10	no	breadth	field	china
 china-public-administration-review	public-administration-review	Public Administration Review	2	yes	depth	field	international
 china-rural-economy	rural-economy	农村经济	68	yes	breadth	field	china

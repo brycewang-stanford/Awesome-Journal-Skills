@@ -21,10 +21,10 @@ ROOT = Path(__file__).resolve().parents[1]
 # additions. When you intentionally add/remove packs, update these three values
 # (and the README badges) in the same commit. Run `python3 tools/audit_repo.py
 # --counts` to print the live numbers to copy in.
-EXPECTED_SKILL_COUNT = 4166
-EXPECTED_PACK_COUNT = 300
+EXPECTED_SKILL_COUNT = 4202
+EXPECTED_PACK_COUNT = 303
 EXPECTED_ROOT_JOURNAL_ENTRIES = 201
-EXPECTED_VENUE_COUNT = 744
+EXPECTED_VENUE_COUNT = 747
 # Executed evidence cases under showcase/: five real MCP empirical runs plus, since
 # 2026-11-23, the pre-submission benchmark and a real-preprint pipeline run. Each is
 # committed documentation of something that was actually run; removing one silently
@@ -43,6 +43,9 @@ IMPORTED_ROOTS = {
 
 README_FILES = [ROOT / "README.md", ROOT / "README.en.md"]
 CHINESE_DEPTH_PACKS_REQUIRING_SOURCE_MAPS = {
+    "China-Journal-of-Econometrics-Skills",
+    "Statistical-Research-Skills",
+    "Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills",
     "Accounting-Research-Skills",
     "China-Economic-Quarterly-Skills",
     "China-Industrial-Economics-Skills",

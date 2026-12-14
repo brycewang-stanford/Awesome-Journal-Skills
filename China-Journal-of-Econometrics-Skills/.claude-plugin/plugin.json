@@ -1,0 +1,22 @@
+{
+  "name": "cjoe-skills",
+  "description": "Author self-checks for 《计量经济学报》 (China Journal of Econometrics): theory and simulation, identification and forecast timing, review comparability, author–year references, and AIGC disclosure.",
+  "version": "1.2.0",
+  "author": {
+    "name": "Wilson Sun",
+    "url": "https://github.com/wilsonsun02"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+  "repository": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+  "keywords": [
+    "china-journal-of-econometrics",
+    "cjoe",
+    "jiliang-jingjixuebao",
+    "econometrics",
+    "chinese-journal",
+    "simulation",
+    "identification",
+    "forecasting"
+  ]
+}

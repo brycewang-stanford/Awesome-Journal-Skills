@@ -2437,6 +2437,49 @@
    "venue": "中国工业经济 (China Industrial Economics)",
    "verified": "2026-11-23"
   },
+  "China-Journal-of-Econometrics-Skills": {
+   "aliases": [
+    "计量经济学报 (China Journal of Econometrics)",
+    "China-Journal-of-Econometrics-Skills",
+    "cjoe-skills",
+    "china-journal-of-econometrics",
+    "China Journal of Econometrics"
+   ],
+   "rules": {
+    "conditional_statements": {
+     "note": "For supported research, include project name and number in an opening footnote.",
+     "source": "https://cjoe.cjoe.ac.cn/CN/column/column113.shtml",
+     "value": [
+      "funding"
+     ]
+    },
+    "keywords_required": {
+     "source": "https://cjoe.cjoe.ac.cn/CN/column/column113.shtml",
+     "value": true
+    },
+    "llm_policy": {
+     "source": "https://cjoe.cjoe.ac.cn/CN/column/item361.shtml",
+     "value": "Written account of AI use at submission (purpose, tool, version, time and relevant screenshots). Non-core assistance only; no AI drafting, core results or public-platform uploads of submission/review content."
+    },
+    "reference_style": {
+     "source": "https://cjoe.cjoe.ac.cn/CN/column/column113.shtml",
+     "value": "GB/T 7714-2015, author–year in text, alphabetical list; every entry must be cited."
+    },
+    "required_statements": {
+     "source": "https://cjoe.cjoe.ac.cn/CN/column/column113.shtml",
+     "value": [
+      "keywords"
+     ]
+    },
+    "review_mode": {
+     "note": "External review does not establish the anonymity model.",
+     "value": null
+    }
+   },
+   "source_map": "China-Journal-of-Econometrics-Skills/resources/official-source-map.md",
+   "venue": "计量经济学报 (China Journal of Econometrics)",
+   "verified": "2026-12-14"
+  },
   "CoRL-Skills": {
    "aliases": [
     "CoRL 2026",
@@ -7630,6 +7673,52 @@
    "venue": "Journal of the Association for Information Systems",
    "verified": "2026-11-24"
   },
+  "Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills": {
+   "aliases": [
+    "情报学报 (Journal of the China Society for Scientific and Technical Information)",
+    "Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills",
+    "jcssti-skills",
+    "journal-of-the-china-society-for-scientific-and-technical-information",
+    "Journal of the China Society for Scientific and Technical Information"
+   ],
+   "rules": {
+    "apc": {
+     "source": "https://qbxb.istic.ac.cn/Journalx_qbxb/basicinfo/viewHtmlFile.action?id=8",
+     "value": "Page charges apply to published articles. Amount not stated in the instructions."
+    },
+    "conditional_statements": {
+     "note": "If funded, give the fund name and project number.",
+     "source": "https://qbxb.istic.ac.cn/Journalx_qbxb/basicinfo/viewHtmlFile.action?id=8",
+     "value": [
+      "funding"
+     ]
+    },
+    "keywords_required": {
+     "note": "Chinese and English keyword slots in the required template. A single detected line does not verify both languages.",
+     "source": "https://qbxb.istic.ac.cn/fileup/ITEM/lwmb.doc",
+     "value": true
+    },
+    "portal": {
+     "source": "https://qbxb.istic.ac.cn/Journalx_qbxb/authorLogOn.action",
+     "value": "JournalX author center (https://qbxb.istic.ac.cn/Journalx_qbxb/authorLogOn.action)"
+    },
+    "reference_style": {
+     "source": "https://qbxb.istic.ac.cn/Journalx_qbxb/basicinfo/viewHtmlFile.action?id=8",
+     "value": "GB/T 7714-2015; no footnote or endnote bibliography. Manual numbering is recommended."
+    },
+    "supplement_policy": {
+     "source": "https://qbxb.istic.ac.cn/Journalx_qbxb/basicinfo/viewHtmlFile.action?id=8",
+     "value": "For figures, attach a compressed archive of editable originals; check resolution and typography separately."
+    },
+    "template": {
+     "source": "https://qbxb.istic.ac.cn/Journalx_qbxb/basicinfo/viewHtmlFile.action?id=23",
+     "value": "Use the journal's 论文模板, linked from the author center as lwmb.doc."
+    }
+   },
+   "source_map": "Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills/resources/official-source-map.md",
+   "venue": "情报学报 (Journal of the China Society for Scientific and Technical Information)",
+   "verified": "2026-12-14"
+  },
   "Journal-of-the-European-Economic-Association-Skills": {
    "aliases": [
     "Journal of the European Economic Association",
@@ -11094,6 +11183,85 @@
    "source_map": "Sociological-Studies-Skills/resources/official-source-map.md",
    "venue": "社会学研究 (Sociological Studies)",
    "verified": "2026-11-24"
+  },
+  "Statistical-Research-Skills": {
+   "aliases": [
+    "统计研究 (Statistical Research)",
+    "Statistical-Research-Skills",
+    "statistical-research-skills",
+    "statistical-research",
+    "Statistical Research"
+   ],
+   "rules": {
+    "abstract_chars_max": {
+     "note": "Chinese abstract: 300–500 字 is guidance. Check the lower bound and translation manually.",
+     "soft": true,
+     "source": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/news/TJYJ_0a96be87-490b-49ff-90aa-bee7b5d1b2cc",
+     "value": 500
+    },
+    "data_code_policy": {
+     "note": "See the separate editorial announcement and the actual notice for stage-specific requirements.",
+     "source": "https://publishmedia.cbpt.cnki.net/portal/minio/webs/tjyj/media/web/2025/09/17/《统计研究》关于论文数据及程序代码规范要求.docx",
+     "value": "For covered submissions from 2025-10-01 check attachments at submission as well as the ten-day proposed-acceptance response."
+    },
+    "keywords_max": {
+     "note": "Check each language separately.",
+     "source": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/news/TJYJ_0a96be87-490b-49ff-90aa-bee7b5d1b2cc",
+     "value": 5
+    },
+    "keywords_min": {
+     "note": "Check each language separately.",
+     "source": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/news/TJYJ_0a96be87-490b-49ff-90aa-bee7b5d1b2cc",
+     "value": 3
+    },
+    "keywords_required": {
+     "source": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/news/TJYJ_0a96be87-490b-49ff-90aa-bee7b5d1b2cc",
+     "value": true
+    },
+    "llm_policy": {
+     "source": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/news/cf73b1e71b6643f77cf70a52fbe02488",
+     "value": "Disclose assistance in the portal. No AI-generated core research content or external referee opinions."
+    },
+    "main_text_chars_max": {
+     "note": "Body only here. The layout file also caps the entire article at 18000 字; check both manually.",
+     "source": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/news/TJYJ_0a96be87-490b-49ff-90aa-bee7b5d1b2cc",
+     "value": 18000
+    },
+    "portal": {
+     "note": "Online submissions only; use 作者投稿查稿.",
+     "source": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/news/TJYJ_0a96be87-490b-49ff-90aa-bee7b5d1b2cc",
+     "value": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/index"
+    },
+    "reference_style": {
+     "source": "https://publishmedia.cbpt.cnki.net/portal/minio/webs/tjyj/media/web/2024/04/18/《统计研究》基本版式（2022）.docx",
+     "value": "Author–year in text; Chinese before English in the numbered list."
+    },
+    "references_max": {
+     "note": "Layout section 5; author–year in text, ordered list at end.",
+     "source": "https://publishmedia.cbpt.cnki.net/portal/minio/webs/tjyj/media/web/2024/04/18/《统计研究》基本版式（2022）.docx",
+     "value": 30
+    },
+    "required_statements": {
+     "source": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/news/TJYJ_0a96be87-490b-49ff-90aa-bee7b5d1b2cc",
+     "value": [
+      "keywords"
+     ]
+    },
+    "review_mode": {
+     "source": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/news/TJYJ_db922688-adf9-430b-94cd-def1f4845b4d",
+     "value": "double-blind"
+    },
+    "separate_upload_statements": {
+     "note": "Submission system field; do not invent a declaration or add an identifying note to the anonymous file.",
+     "source": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/news/cf73b1e71b6643f77cf70a52fbe02488",
+     "value": [
+      "ai_use_disclosure"
+     ]
+    }
+   },
+   "source_map": "Statistical-Research-Skills/resources/official-source-map.md",
+   "venue": "统计研究 (Statistical Research)",
+   "verified": "2026-12-14"
   },
   "Strategic-Management-Journal-Skills": {
    "aliases": [

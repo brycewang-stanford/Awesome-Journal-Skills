@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cjoe-skills",
+  "version": "1.2.0",
+  "description": "Author self-checks for 《计量经济学报》 (China Journal of Econometrics): theory and simulation, identification and forecast timing, review comparability, author–year references, and AIGC disclosure.",
+  "owner": {
+    "name": "Wilson Sun",
+    "url": "https://github.com/wilsonsun02"
+  },
+  "metadata": {
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "cjoe-skills",
+      "description": "Author self-checks for 《计量经济学报》 (China Journal of Econometrics): theory and simulation, identification and forecast timing, review comparability, author–year references, and AIGC disclosure.",
+      "version": "1.2.0",
+      "author": {
+        "name": "Wilson Sun",
+        "url": "https://github.com/wilsonsun02"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+      "repository": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+      "keywords": [
+        "china-journal-of-econometrics",
+        "cjoe",
+        "jiliang-jingjixuebao",
+        "econometrics",
+        "chinese-journal",
+        "simulation",
+        "identification",
+        "forecasting"
+      ],
+      "source": "./",
+      "category": "academic",
+      "skills": [
+        "./skills/cjoe-workflow",
+        "./skills/cjoe-fit-positioning",
+        "./skills/cjoe-theory-audit",
+        "./skills/cjoe-simulation-audit",
+        "./skills/cjoe-identification",
+        "./skills/cjoe-forecast-validation",
+        "./skills/cjoe-review-synthesis",
+        "./skills/cjoe-data-provenance",
+        "./skills/cjoe-references",
+        "./skills/cjoe-ai-disclosure",
+        "./skills/cjoe-submission",
+        "./skills/cjoe-revision"
+      ]
+    }
+  ]
+}

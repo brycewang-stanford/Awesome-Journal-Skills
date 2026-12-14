@@ -1,0 +1,35 @@
+{
+  "k": 2,
+  "queries": [
+    {
+      "query_id": "q1",
+      "baseline": [
+        "a",
+        "b"
+      ],
+      "candidate": [
+        "b",
+        "c"
+      ],
+      "qrels": {
+        "a": 0,
+        "b": 1
+      }
+    },
+    {
+      "query_id": "q2",
+      "baseline": [
+        "d",
+        "e"
+      ],
+      "candidate": [
+        "d",
+        "f"
+      ],
+      "qrels": {
+        "e": 1,
+        "f": 0
+      }
+    }
+  ]
+}
