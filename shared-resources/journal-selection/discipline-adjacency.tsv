@@ -6,7 +6,8 @@ cs-ai	cs-ai (conference)	159	74.0
 cs-ai (CN journal)	cs-ai (conference)	5	50.0
 cs-ai (conference)	cs-ai	51	9.5
 cs-ai (conference)	communication	29	5.4
-econometrics/methods	economics	8	44.4
+econometrics/methods	economics	8	40.0
+econometrics/methods	social-science	3	15.0
 economics	social-science	11	21.2
 economics	econometrics/methods	6	11.5
 economics/agricultural	social-science	4	57.1

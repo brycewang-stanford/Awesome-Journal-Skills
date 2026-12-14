@@ -5,8 +5,8 @@
 A cross-journal capability: given a paper (or just an abstract + a few facts), produce a
 **ranked shortlist of target venues** with a reach / match / safe split and a
 **resubmission ladder** for if the first target rejects. It spans the whole repository —
-all **744 venues** are in [`venue-index.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/venue-index.tsv), whether they have their
-own depth pack (290) or are profiled inside a discipline breadth bundle (454).
+all **747 venues** are in [`venue-index.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/venue-index.tsv), whether they have their
+own depth pack (293) or are profiled inside a discipline breadth bundle (454).
 
 > **What this is and is not.** This file is the *matching methodology* + a stable venue
 > index. It does **not** restate volatile facts (APC/fees, acceptance/desk-reject rates,
@@ -233,8 +233,8 @@ not a measurement. See [`rt-ladder-ev`](https://github.com/brycewang-stanford/Aw
 ---
 *Runs on: [`tools/match_venues.py`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/tools/match_venues.py) (step 2) and
 [`tools/ladder_ev.py`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/tools/ladder_ev.py) (step 6).
-Stable index: [`venue-index.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/venue-index.tsv) (744 venues) and
-[`ladder.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/ladder.tsv) (1,516 adjacency edges) — both generated from the repository;
+Stable index: [`venue-index.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/venue-index.tsv) (747 venues) and
+[`ladder.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/ladder.tsv) (1,518 adjacency edges) — both generated from the repository;
 regenerate when packs are added. Retrieval quality is measured in
 [`eval/`](eval/README.md). Volatile facts: each pack's `resources/official-source-map.md`.
 Part of the cross-journal capability layer — the loop is **pick** (this file) → **execute**

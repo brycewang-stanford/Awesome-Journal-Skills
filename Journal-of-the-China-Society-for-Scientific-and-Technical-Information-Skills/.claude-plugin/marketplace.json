@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "jcssti-skills",
+  "version": "1.2.0",
+  "description": "Twelve skills for 《情报学报》 (JCSSTI): information needs, Chinese source coverage, retrieval, knowledge organization, bibliometrics, user studies, reviews, information services, editable figures, submission and revision.",
+  "owner": {
+    "name": "Wilson Sun",
+    "url": "https://github.com/wilsonsun02"
+  },
+  "metadata": {
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "jcssti-skills",
+      "description": "Twelve skills for 《情报学报》 (JCSSTI): information needs, Chinese source coverage, retrieval, knowledge organization, bibliometrics, user studies, reviews, information services, editable figures, submission and revision.",
+      "version": "1.2.0",
+      "author": {
+        "name": "Wilson Sun",
+        "url": "https://github.com/wilsonsun02"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+      "repository": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+      "keywords": [
+        "jcssti",
+        "qingbao-xuebao",
+        "information-science",
+        "information-retrieval",
+        "knowledge-organization",
+        "bibliometrics",
+        "chinese-journal"
+      ],
+      "source": "./",
+      "category": "academic",
+      "skills": [
+        "./skills/jcssti-workflow",
+        "./skills/jcssti-fit",
+        "./skills/jcssti-corpus",
+        "./skills/jcssti-retrieval",
+        "./skills/jcssti-knowledge-organization",
+        "./skills/jcssti-bibliometrics",
+        "./skills/jcssti-user-studies",
+        "./skills/jcssti-intelligence-service",
+        "./skills/jcssti-review-synthesis",
+        "./skills/jcssti-figures",
+        "./skills/jcssti-submission",
+        "./skills/jcssti-revision"
+      ]
+    }
+  ]
+}
