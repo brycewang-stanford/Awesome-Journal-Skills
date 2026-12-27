@@ -43,11 +43,11 @@ AERJ's constraints differ from a narrow specialty journal or a methods journal:
 | Premium on            | **Broad significance** + a clear conceptual/theoretical framework             | A narrow, descriptive-only result is off-fit                     |
 | Methods               | Quantitative, qualitative, and mixed methods — judged on their own terms      | Do not force one template onto every paper                       |
 | Publisher / owner     | **SAGE** / **AERA**                                                           | Submitted via **ScholarOne Manuscript Central**                  |
-| Review model          | **Masked (anonymous)**                                                        | Anonymize the manuscript; names only on the title page file      |
+| Review model          | **Masked (anonymous)**                                                        | Remove names and funding sources; names only on the title page file |
 | Fee                   | **No fee to publish or submit** stated; SAGE Choice gold OA available for a fee | Do not budget a submission fee; verify OA terms                 |
 | Length                | Manuscripts **maximum 50 pages** (double-spaced, 12-pt, 1" margins, inclusive) | Plan length including tables, figures, notes, references         |
-| Abstract              | **100–120 words**                                                             | Tight, structured abstract                                       |
-| Style                 | **APA 7th edition** (author-date)                                             | Not Chicago/AERA-house; ORCID for the corresponding author       |
+| Abstract              | **100–120 words**                                                             | Tight abstract; 3 to 5 keywords is typical                       |
+| Style                 | **APA 7th edition** (author-date)                                             | Reference list too; not Chicago, AERA-house, or SAGE Harvard     |
 | Reporting standards   | **AERA reporting standards** (empirical social science; humanities companion) | Report against the standard that matches your method             |
 
 Volatile specifics (editor roster, SAGE Choice fee, portal behavior, policy wording) change. Verify on

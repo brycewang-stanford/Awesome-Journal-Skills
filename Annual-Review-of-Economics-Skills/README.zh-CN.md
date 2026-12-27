@@ -6,7 +6,7 @@
 
 面向 **Annual Review of Economics（AREcon）** 投稿的 12 个 agent skills。本包围绕 commissioned review articles synthesizing major areas of economics for specialists and adjacent economists 设计，帮助稿件区别于 Journal of Economic Literature, Journal of Economic Perspectives, Handbook chapters, and Academy of Management Annals，并强调 agenda-setting synthesis that clarifies what the field knows, disputes, and should do next。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 

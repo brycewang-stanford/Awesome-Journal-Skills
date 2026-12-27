@@ -41,17 +41,22 @@ malformed entries block production:
 - **ACM CCS concepts** are mandatory — pick the specific "Theory of computation~Database theory" (or
   finer) nodes, not a vague top-level one.
 - **Keywords** are mandatory and are how the paper is indexed.
-- **ORCIDs** are expected for each author where available.
+- **ORCIDs** are optional in the LIPIcs macros; add them where available.
+- Keep the class's `plainurl` bibliography style; LIPIcs allows no author-year citations or `natbib`.
+- **AI-use description:** carry over any description of AI use that the submission had to include
+  (ACM authorship policy); Dagstuhl's own policy also asks for substantive use to be disclosed.
 - Fill `\relatedversion` with the arXiv full version so readers reach the complete proofs.
 
 ## Proofs and the full version
 
-- The 15-page camera-ready keeps the same body/appendix split as the submission; ensure the appendix
-  proofs are final and correct after any revision.
+- The call does not say whether the marked appendix stays in the published paper or moves to the full
+  version; check the acceptance instructions. Either way, ensure the appendix
+  proofs are final and correct. The call states the 15 pages for submissions only; follow the final
+  page limit in the acceptance instructions.
 - Post or update the **full version** (arXiv) with all proofs and link it via `\relatedversion`. The
   LIPIcs paper and the full version must state the same theorems and bounds — a divergence between the
   published bound and the arXiv bound is a citation hazard.
-- Incorporate every change promised in the revision letter; the camera-ready is the record of record.
+- Incorporate every change promised in a rebuttal; the camera-ready is the version of record.
 
 ## Licensing and production
 
@@ -60,7 +65,7 @@ malformed entries block production:
 - Submit **LaTeX source** (not just a PDF) so Dagstuhl can produce the final; keep the `lipics-v2021`
   class **unmodified** — no custom `\usepackage` hacks that the production check rejects, and no
   reformatting that changes the page geometry.
-- Provide the exact page count within budget; the marked appendix is part of the published paper.
+- Keep the paper within the page budget given in the acceptance instructions.
 - After production, the paper appears open access on **DROPS** with a **DOI**; verify author names,
   affiliations, ORCIDs, and the CCS/keywords render correctly in the DROPS entry.
 
@@ -79,7 +84,7 @@ malformed entries block production:
 - The required LIPIcs class revision (`lipics-v2021` as of 2026/2027) and the current metadata
   checklist.
 - The camera-ready deadline relative to notification and the event.
-- Whether ORCID is mandatory or expected, and the current CC-BY version.
+- The final page limit, and the current CC-BY version.
 
 ## Output format
 

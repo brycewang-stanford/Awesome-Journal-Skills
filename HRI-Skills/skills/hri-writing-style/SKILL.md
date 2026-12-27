@@ -8,7 +8,7 @@ description: Use when drafting or revising an ACM/IEEE HRI full paper's structur
 HRI reviewers come from robotics, HCI, psychology, and design at once. A sentence that a roboticist
 finds obvious may be opaque to a psychologist and vice versa, so HRI prose must be **legible across
 disciplines** while making a **rigorous** contribution its home track can judge. You have **8 pages**
-(including figures, excluding references) in the ACM `acmart` template — a tight budget that rewards
+(including figures, excluding references) in the ACM `acmart` `sigconf` template — a tight budget that rewards
 a clear arc and punishes throat-clearing. This skill builds the paper for that audience and budget.
 
 ## The HRI first-page arc

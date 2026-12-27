@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/journal-Language-4a2545)](https://www.cambridge.org/core/journals/language)
-[![Field](https://img.shields.io/badge/field-Linguistics-1f6feb)](https://www.linguisticsociety.org/publications/language)
+[![Field](https://img.shields.io/badge/field-Linguistics-1f6feb)](https://www.lsadc.org/language)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 English | [简体中文](README.zh-CN.md)
@@ -24,7 +24,7 @@ This repository is opinionated. It is **not** a generic linguistics-writing tool
 subfield journal (*NLLT*, *Phonology*, *Journal of Semantics*, *Language Variation and Change*) pack
 renamed. *Language*'s bar is breadth of readership plus depth of analysis: reviewers come from across
 subfields under **double-anonymous** review, data are given in **numbered, Leipzig-glossed examples**,
-references follow the **Language / Unified Style Sheet** (not APA or Chicago), and quantitative claims
+references follow the **LSA Journals Style Sheet** (not APA or Chicago), and quantitative claims
 are expected to rest on **properly specified models** (mixed-effects in R) with shared data.
 
 ---
@@ -36,18 +36,18 @@ are expected to rest on **properly specified models** (mixed-effects in R) with 
 | Constraint | Language (LSA) | Implication |
 |------------|----------------|-------------|
 | Owner / publisher | **LSA** / **Cambridge University Press** (since Jan 2026; previously Project MUSE / JHU Press) | Submit via **CUP ScholarOne**; Overleaf template |
-| Access | **Fully open access** from Volume 102 (2026) | Check APC / waivers / read-and-publish terms |
+| Access | **Fully open access** from Volume 102 (2026) | APC USD 3,655 (LSA members 3,105); agreements and waivers available |
 | Premium on | **Theoretically grounded analysis** for a general audience | A descriptive data dump is off-fit (a desk return) |
 | Framework stance | **Engage across frameworks** | Single-formalism parochialism is punished |
 | Scope | Every subfield, each judged by its own standard | Do not force one template onto every paper |
-| Review model | **Double-anonymous** | Anonymize the file; neutralize self-citations |
-| Length | **General Research Article ≤ 18,000 words** (inclusive of notes/tables/appendices, excl. references); **> 12,000** held to a stricter bar | Long is tolerated, not rewarded; earn every page |
+| Review model | **Double-anonymous** | Upload an anonymized PDF; cite yourself in the third person |
+| Length | **General Research Article ideally ≤ 12,000, max 18,000 words** (inclusive of notes/tables/appendices, excl. references); **> 12,000** held to a stricter bar; abstract ≤ 200 words, 5–7 keywords | Long is tolerated, not rewarded; earn every page |
 | Examples | **Numbered, Leipzig-glossed**; **IPA** in Unicode | Misaligned glosses / faked IPA are common errors |
-| Style | **Language / Unified Style Sheet** (author-date) | **Not** APA or Chicago |
-| Data | Documented, reproducible; ethical for consultants/communities | Share what you ethically can; do not over-state a mandate |
+| Style | **LSA Journals Style Sheet** (author-date) | **Not** APA or Chicago; binding at acceptance, not for review |
+| Data | **Data availability and ethics statements mandatory**; deposit encouraged | Share what you ethically can; explain what you cannot |
 
 Volatile specifics (word/abstract limits, accepted formats, open-access terms, current masthead, data
-policy) changed with the 2026 publisher move and are still settling. The refresh notes in
+policy) changed with the 2026 publisher move and were re-verified on 2026-12-27. The refresh notes in
 [`resources/official-source-map.md`](resources/official-source-map.md) route each fact to an official
 LSA, Cambridge University Press, or Style Sheet source; live-check operational details in a browser
 immediately before upload.
@@ -55,11 +55,12 @@ immediately before upload.
 ### Sections at a glance
 
 - **General Research Article** — in-depth, advances linguistic theory for a general audience (≤18,000 words).
-- **Research Report** — a smaller, targeted contribution.
-- **Review Article** — state-of-the-art synthesis (≤5,000 words).
-- **Discussion Notes**, **Reviews / Book Notices**.
-- **Online-only (since 2013):** **Perspectives** (target article + Commentaries + Rejoinder),
-  **Phonological Analysis**, **Language and Public Policy**, **Teaching Linguistics**.
+- **Research Report** — a smaller, targeted contribution (under 9,000 words).
+- **Language and Public Policy**, **Language Revitalization and Documentation**, **Teaching Linguistics** —
+  specialized sections with their own editors.
+- **Perspectives** (target article ≤10,000 words + Commentaries + Rejoinder) and stand-alone **Commentaries**.
+- **By invitation only:** **Review Articles** (≤5,000 words) and **Book Reviews** (2,000–4,000 words).
+- The former **Phonological Analysis** section is not in Cambridge's current list.
 
 ---
 
@@ -119,8 +120,8 @@ lang-rebuttal
 ```
 
 `lang-workflow` is the router — it tells you which skill to use next based on your stage and whether the
-piece is a **General Research Article**, a **Research Report**, a **Review Article**, a **Discussion
-Note**, or a **Perspectives** target article. *Language* papers typically loop theory ↔ data ↔ analysis
+piece is a **General Research Article**, a **Research Report**, a **Commentary**, or a
+**Perspectives** target article. *Language* papers typically loop theory ↔ data ↔ analysis
 several times before writing-style; the account that explains the pattern usually sharpens late.
 
 ---
@@ -137,7 +138,7 @@ several times before writing-style; the account that explains the pattern usuall
 | `lang-data-analysis` | Analysis norms; mixed-effects modeling; effect sizes; no pseudoreplication |
 | `lang-data-and-transparency` | Documented, reproducible data; sourced glosses; consultant/community ethics |
 | `lang-tables-figures` | Numbered examples, Leipzig glossing, IPA, trees/tableaux, figure alt text |
-| `lang-writing-style` | General-audience prose; Language / Unified Style Sheet; front-load the claim |
+| `lang-writing-style` | General-audience prose; LSA Journals Style Sheet; front-load the claim |
 | `lang-submission` | ScholarOne preflight — anonymization, word limits, glossing, style, open access |
 | `lang-review-process` | Double-anonymous review; desk-return filters; decision categories |
 | `lang-rebuttal` | R&R response letter + Perspectives author Rejoinder |
@@ -165,7 +166,7 @@ several times before writing-style; the account that explains the pattern usuall
 ## Related
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — Index of journal-specific skill packs
-- [Language (LSA)](https://www.linguisticsociety.org/publications/language) — the journal at the Linguistic Society of America
+- [Language (LSA)](https://www.lsadc.org/language) — the journal at the Linguistic Society of America
 - [Language on Cambridge Core](https://www.cambridge.org/core/journals/language) — publisher home, author instructions, current issues
 
 ---

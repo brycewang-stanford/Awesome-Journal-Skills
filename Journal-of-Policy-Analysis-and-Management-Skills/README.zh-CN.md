@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/journal-JPAM-8a5a12)](https://onlinelibrary.wiley.com/journal/15206688)
-[![Field](https://img.shields.io/badge/field-Public%20Policy-1f6feb)](https://www.appam.org/news/jpam/)
+[![Field](https://img.shields.io/badge/field-Public%20Policy-1f6feb)](https://www.appam.org/news-publications/jpam/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 [English](README.md) | 简体中文
@@ -22,9 +22,9 @@
 **成本—收益与分配分析**、**不夸大的政策含义**、**双盲匿名**准备、**APPAM 会员资格或投稿费**门槛，以及可复现的
 **已归档复制包**。
 
-> **官方信息核验于 2026-06-20** —— 事实锚定于 APPAM 的 JPAM 页面、Wiley 期刊/作者入口、Wiley
-> 2026 年 editor note 的检索呈现，以及 RePEc `wly:jpamgt` 记录。投稿入口与文件要求会变化，正式上传前
-> 以 Wiley Research Exchange 的实时提示为准。
+> **官方信息核验于 2026-12-27** —— 事实锚定于 APPAM 的 JPAM 页面、Wiley 作者指南（经检索呈现读取）、
+> JPAM Style Guide，以及 RePEc `wly:jpamgt` 记录。投稿入口与文件要求会变化，正式上传前
+> 以 Wiley Authors 的实时提示为准。
 
 ---
 
@@ -38,21 +38,21 @@ JPAM 的约束不同于经济学领域期刊或公共管理期刊：
 | 核心看重 | 政策/项目效应的**可信因果识别** | 仅靠可观测变量控制通常达不到门槛 |
 | 独特层次 | **成本—收益 + 分配分析**——谁受益、谁付费 | 仅有效应量不够，还要回答"是否值得做" |
 | 写作风格 | **清晰、不夸大的政策含义** | 论断须与估计量匹配，并明示边界 |
-| 出版方 / 所有者 | **Wiley** / **APPAM** | 经 Wiley Authors / **Research Exchange** 投稿 |
-| 评审模式 | **双盲 / 匿名化预检** | 匿名化正文；准备单独标题页 |
+| 出版方 / 所有者 | **Wiley** / **APPAM** | 经 **Wiley Authors** 投稿 |
+| 评审模式 | **双盲** | 匿名化正文；另附单独标题页文件 |
 | 投稿门槛 | **APPAM 会员资格 或 投稿费**（可申请减免） | 会员免费；非会员 **USD 100 专业 / USD 40 学生** |
-| 透明度 | **归档数据 + 代码；数据可得性声明** | 对受限行政数据要尽早规划 |
+| 透明度 | **发表以归档数据 + 代码为前提**；数据可得性声明 | 对受限行政数据要尽早规划 |
 | 独特栏目 | **Point/Counterpoint**（约稿，非同行评审）+ Policy Insights | 先选对文章类型 |
 
-易变项会变动。来源图区分已经由 APPAM/Wiley 支撑的事实与上传时必须复核的 Research Exchange 实时提示。
+易变项会变动。来源图区分已经由 APPAM/Wiley 支撑的事实与上传时必须复核的事项。
 
 ### 文章类型
 
 - **Feature Research Articles** —— 完整、可信识别的政策评估（核心格式）。
 - **Methods for Policy Analysis** —— 面向政策分析者的方法学进展（同行评审）。
-- **Policy Retrospectives** —— 对某政策或文献的回顾性反思。
+- **Policy Retrospectives** —— 对某一政策、研究或方法领域的回顾与综合。
 - **Point/Counterpoint** —— **约稿、非同行评审**，就时事政策议题展开学术辩论。
-- **Policy Insights** —— **约稿、非同行评审**，短文（≤ 3,000 词）快速回应。
+- **Policy Insights** —— **开放投稿、非同行评审**，短文（≤ 3,000 词）快速回应。
 - **Book Reviews** —— 约稿/编辑组稿。
 
 ---
@@ -112,8 +112,8 @@ jpam-submission
 jpam-rebuttal
 ```
 
-`jpam-workflow` 是路由器——它根据你所处阶段与适配的**文章类型**告诉你下一步用哪个技能。若拟投约稿类型
-（Point/Counterpoint、Policy Insights），动笔前请先确认约稿与篇幅规则。
+`jpam-workflow` 是路由器——它根据你所处阶段与适配的**文章类型**告诉你下一步用哪个技能。Point/Counterpoint
+为约稿；Policy Insights 开放投稿，但上限为 3,000 词。
 
 ---
 
@@ -131,7 +131,7 @@ jpam-rebuttal
 | `jpam-writing-style` | 清晰、不夸大的政策含义；跨学科可读性 |
 | `jpam-transparency-and-data` | 复制包 + 数据可得性声明；受限数据路径 |
 | `jpam-review-process` | 双盲评审、桌拒筛查、文章类型、决定类别 |
-| `jpam-submission` | Research Exchange 投稿前检查（匿名化、会员/费用、ORCID、数据声明） |
+| `jpam-submission` | Wiley Authors 投稿前检查（匿名化、会员/费用、ORCID、数据声明） |
 | `jpam-rebuttal` | 面向"识别评审人"与"政策评审人"的修回回复 |
 
 ### 资源
@@ -148,7 +148,7 @@ jpam-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定主编或评审人的口味
-- 不把易变元数据写死为永久规则；正式上传前请复核 Research Exchange 的实时提示
+- 不把易变元数据写死为永久规则；正式上传前请复核 Wiley Authors 的实时提示
 - 不替你判断选题是否具有政策相关性、设计是否可信——这是研究者的责任
 
 ---
@@ -168,7 +168,7 @@ jpam-rebuttal
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) —— 期刊专属技能包索引
 - [JPAM（Wiley Online Library）](https://onlinelibrary.wiley.com/journal/15206688) —— 出版方主页
-- [JPAM（APPAM）](https://www.appam.org/news/jpam/) —— 所有者、作者指南、文章类型与费用
+- [JPAM（APPAM）](https://www.appam.org/news-publications/jpam/) —— 所有者、作者指南、文章类型与费用
 
 ---
 

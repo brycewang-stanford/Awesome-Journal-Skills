@@ -42,12 +42,15 @@ This is the most-scrutinized table in a methods paper. Design rules:
 
 ## ASA and SAGE formatting discipline
 
-- Follow **ASA style** for table titles, notes, and numbering (检索于 2026-06；以官网为准); put method
+- Follow **ASA style** for table titles, notes, and numbering (检索于 2026-12-27；以官网为准); put method
   abbreviations and Monte Carlo details in the table note so the exhibit is self-contained.
 - Under **double-anonymized** review, exhibits must not deanonymize: no author-identifying file paths,
   software-account names, or "as in our earlier work" captions.
-- Confirm figure/table file-format and resolution requirements on the live SAGE author page before
-  final submission.
+- For review, place tables and figures **in the text near their first citation**; articles typically carry up
+  to six, with the rest in the online supplement. Print is grayscale, so color figures must also read in
+  black and white. Production files: at least 300 dpi for raster images and 800 dpi for line art.
+- SMR recommends point estimates with **confidence intervals**; stars or p-values need standard errors or
+  intervals beside them and a statement of whether tests are one- or two-sided.
 
 ## Checklist
 

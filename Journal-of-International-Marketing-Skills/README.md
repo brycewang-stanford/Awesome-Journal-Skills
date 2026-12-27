@@ -11,7 +11,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at the **Journal of International Marketing (JIM)** — the American Marketing Association's specialist top journal for international marketing, published quarterly by SAGE. The pack is built around JIM's defining bar: the international dimension must be the **theoretical engine** of the paper, backed by multi-country evidence with **measurement-invariance** discipline and implications a border-crossing manager can act on. It keeps a manuscript distinct from JIBS, Journal of Marketing, and International Marketing Review, and engineers around JIM's known desk-reject patterns (single-country data with a token international label, culture as a post-hoc explanation, uninvariant cross-cultural scales).
 
-**Official basis checked 2026-07-16** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -21,7 +21,7 @@ Twelve agent skills for manuscripts targeted at the **Journal of International M
 | Equivalence bar | Multi-country scales need translation protocols and a configural→metric→scalar invariance ladder before any comparison |
 | Dual contribution | A theory delta for international marketing **and** a decision rule for firms operating across borders |
 | Hard format caps | 50 formatted pages all-inclusive, 200-word third-person abstract, double-anonymized two-file split via ScholarOne |
-| Source discipline | Volatile process facts are dated (checked 2026-07-16) or flagged "re-check on the official site" |
+| Source discipline | Volatile process facts are dated (checked 2026-12-27) or flagged "re-check on the official site" |
 
 ## Quick Start
 
@@ -58,7 +58,7 @@ jim-workflow → jim-topic-selection → jim-theory-development → jim-literatu
 ## Resources
 
 - [`resources/README.md`](resources/README.md) — resource index
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official AMA/SAGE URLs and volatile-fact ledger (checked 2026-07-16)
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official AMA/SAGE URLs and volatile-fact ledger (checked 2026-12-27)
 - [`resources/external_tools.md`](resources/external_tools.md) — country-level data, multi-country panels, invariance/multilevel software
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — twelve canon papers, venue-labeled
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — annotated JIM-shaped introduction (fictional)

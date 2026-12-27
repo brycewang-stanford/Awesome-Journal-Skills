@@ -2,7 +2,7 @@
 
 This directory routes SIGMETRICS authors to the repository-level shared tooling. It stays
 deliberately thin: SIGMETRICS-specific *policy* (the rolling three-deadline POMACS process, the
-one-shot revision, mandatory shepherding, double-anonymous review, ACM badging) lives in the skills
+Resubmit outcome, mandatory shepherding, double-anonymous review, reproducibility declaration) lives in the skills
 and in [`../official-source-map.md`](../official-source-map.md); reusable *tooling* lives in the
 shared kits so packs do not carry diverging copies.
 
@@ -14,8 +14,8 @@ shared kits so packs do not carry diverging copies.
   — dependency-free smoke checker for package layout.
 - [`../../../shared-resources/submission-readiness/readiness-checklist.md`](../shared/submission-readiness/readiness-checklist.md)
   and [`../../../shared-resources/submission-readiness/response-to-referees.md`](../shared/submission-readiness/response-to-referees.md)
-  — generic pre-submission and response scaffolding; adapt the latter to the **one-shot revision**
-  response letter in [`../../skills/sigmetrics-author-response/SKILL.md`](../../skills/sigmetrics-author-response/SKILL.md).
+  — generic pre-submission and response scaffolding; adapt the latter to the change
+  ledger for a **Resubmit** decision in [`../../skills/sigmetrics-author-response/SKILL.md`](../../skills/sigmetrics-author-response/SKILL.md).
 
 ## Typical use for a SIGMETRICS package
 
@@ -42,12 +42,13 @@ papers and the SIGMETRICS skills for experiments, reproducibility, and artifact 
 - **Measurement provenance is pinned.** For a measurement or trace-driven paper, record the trace
   source, collection window, sanitization, and access terms; archive the *processed* dataset (or
   document access) rather than only the collection script.
-- **The one-shot-revision loop is single-shot.** Unlike an open-ended journal R&R, the revision is
-  re-reviewed once against a list of required changes; the package and response must close every
-  listed item in that single round (`../../skills/sigmetrics-author-response/SKILL.md`).
+- **A resubmission is a new submission.** After a Resubmit decision the revision may go to one of the
+  next three deadlines and may get different reviewers; the package must stand on its own, not lean on
+  an earlier exchange (`../../skills/sigmetrics-author-response/SKILL.md`).
 - **Badge readiness rides on the ACM scheme.** A DOI-issuing archive, an open license, and
-  evaluator-proof docs target the ACM Available/Functional/Reusable/Reproduced badges; confirm
-  whether an artifact track runs this cycle (`../../skills/sigmetrics-artifact-evaluation/SKILL.md`).
+  evaluator-proof docs target the ACM Available/Functional/Reusable/Reproduced badges, but the
+  SIGMETRICS 2027 site describes no artifact track; the binding item is the release declaration made at
+  submission (`../../skills/sigmetrics-artifact-evaluation/SKILL.md`).
 
 This is not the econometrics/Stata kit used by the journal packs in this repository, and
 SIGMETRICS evidence is not an ML leaderboard: do not import DiD notebooks or benchmark-score

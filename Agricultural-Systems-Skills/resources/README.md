@@ -38,7 +38,7 @@ uncertainty, and multi-objective packages) is catalogued in
    [`../skills/agsy-impact-and-implications`](../skills/agsy-impact-and-implications/SKILL.md) — name the
    decision and the trade-off, scoped to the system you modelled.
 4. **Polish and prepare front matter** with
-   [`../skills/agsy-writing-style`](../skills/agsy-writing-style/SKILL.md) (abstract ≤ 250 words,
+   [`../skills/agsy-writing-style`](../skills/agsy-writing-style/SKILL.md) (structured abstract ≤ 250 words,
    Highlights, graphical abstract).
 5. **Benchmark** against verified papers in [`exemplars/library.md`](exemplars/library.md); confirm
    submission, review, and data/model policy in

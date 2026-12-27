@@ -22,7 +22,8 @@ stakes, and the contribution. Verify the current length and abstract limits on t
 - **Abstract:** **100–120 words** — state purpose, design/method, key findings, significance.
 - **Length:** manuscript **maximum 50 pages**, double-spaced, 12-pt, 1" margins, **inclusive** of
   tables, figures, notes, and references.
-- **Masked:** no author-identifying language; self-citations neutralized (see `aerj-submission`).
+- **Keywords:** supply a few; AERA journals typically list **3 to 5**.
+- **Masked:** no author-identifying language; own work cited as "Author, year" (see `aerj-submission`).
 
 ## How to write for the field
 

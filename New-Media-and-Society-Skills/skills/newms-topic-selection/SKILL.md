@@ -16,6 +16,12 @@ to readers across sociology, media and communication, STS, political science, an
 - A reader said the work is "too niche," "just a case study," or "atheoretical"
 - Framing a study of one platform so it speaks to digital media and society broadly
 
+## Article-type gate (check first)
+
+NM&S publishes **only original research articles** that show substantial conceptual or methodological
+novelty. It **no longer publishes review articles or book reviews** and currently does not accept
+special-issue proposals (guidelines read 2026-12-27).
+
 ## The four-part fit test
 
 A strong NM&S topic clears all four:

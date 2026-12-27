@@ -5,7 +5,7 @@ description: Use when drafting or revising ASPLOS prose — engineering the firs
 
 # ASPLOS Writing Style
 
-Two 2027 mechanics dictate ASPLOS prose (CFP, checked 2026-07-08): the rapid review
+Two 2027 mechanics dictate ASPLOS prose (CFP, re-read 2026-12-27): the rapid review
 reads **only the first two pages**, and the 11-page limit counts **all text,
 figures, tables, and footnotes** — references excluded. The first makes pages 1-2 a
 survival organ; the second makes every figure a budget decision. Style here is

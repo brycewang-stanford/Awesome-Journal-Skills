@@ -14,7 +14,7 @@ description: Use when deciding whether a question is a Journal of Health Economi
 
 ## The JHE fit test
 
-JHE asks whether the paper advances understanding of the **value, production, or distribution of health or healthcare**, or directly informs **health policy** (检索于 2026-06；以官网为准). The decisive question is not "is there health data?" but "is the economic mechanism a *health-system* mechanism?" A paper where the health setting is interchangeable with any other market belongs elsewhere. Run the question through these health-econ cores and confirm at least one is the engine, not the backdrop:
+JHE asks whether the paper advances understanding of the **value, production, or distribution of health or healthcare**, or directly informs **health policy** (检索于 2026-12-27；以官网为准). The decisive question is not "is there health data?" but "is the economic mechanism a *health-system* mechanism?" A paper where the health setting is interchangeable with any other market belongs elsewhere. Run the question through these health-econ cores and confirm at least one is the engine, not the backdrop:
 
 | Health-econ core | What makes it a JHE question (not a sibling's) |
 |------------------|------------------------------------------------|

@@ -1,6 +1,6 @@
 {
   "name": "aamas-skills",
-  "description": "A 12-skill depth pack for AAMAS submissions on autonomous agents and multiagent systems: venue routing, OpenReview submission checks, the double-blind rebuttal, IFAAMAS/ACM camera-ready, artifacts, reproducibility, supplementary material, review process, writing style, related work, experiments, and workflow. Grounded in the official AAMAS 2026 Call for Papers, submission instructions, important dates, IFAAMAS proceedings, and the AAMAS 2027 OpenReview group checked on 2026-07-09.",
+  "description": "A 12-skill depth pack for AAMAS submissions on autonomous agents and multiagent systems: venue routing, OpenReview submission checks, the double-blind rebuttal, IFAAMAS/ACM camera-ready, artifacts, reproducibility, supplementary material, review process, writing style, related work, experiments, and workflow. Grounded in the official AAMAS 2027 Call for Papers, submission instructions, author Q&A, track calls, and OpenReview group checked on 2026-12-27.",
   "version": "1.2.0",
   "author": {
     "name": "Bryce Wang",

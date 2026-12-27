@@ -1,6 +1,6 @@
 ---
 name: hri-workflow
-description: Use to plan an ACM/IEEE HRI campaign backward from the full-paper deadline through the abstract-then-paper two-step, the rebuttal, the program-committee meeting, camera-ready, and the March conference, coordinating the parallel alt.HRI, Late-Breaking Reports, video, and Student Design deadlines.
+description: Use to plan an ACM/IEEE HRI campaign backward from the full-paper deadline through the abstract-then-paper two-step, the rebuttal, the program-committee meeting, camera-ready, and the March conference, coordinating the parallel Short Contributions, alt.HRI, Late-Breaking Reports, video, and Student Design deadlines.
 ---
 
 # HRI Workflow
@@ -9,23 +9,27 @@ HRI runs an **annual** cycle that lands the conference in **March**, with the fu
 previous **early fall**. The trap is that the study — a human-subjects study of an embodied robot —
 takes far longer than the writing, and IRB approval plus participant recruiting cannot be
 compressed in the final weeks. Plan backward from the deadline and start the study early. Dates
-below are the **HRI 2026** cycle (see `resources/official-source-map.md`); HRI 2027 (Santa Clara,
-8-12 Mar 2027) is the live next target — reopen its call for exact dates.
+below are the **HRI 2027** cycle (see `resources/official-source-map.md`), whose full-paper deadline has
+passed. The next target is **HRI 2028** (Sapporo, Japan, March 13-17, 2028); its call is not published
+as of 2026-12-27, so do not project these dates.
 
 ## The cycle, backward from the deadline
 
-- **Abstract deadline (HRI 2026: 22 Sep 2025, AoE)** — mandatory for *every* full paper, about a
-  week before the paper. Locks title, authors, abstract, and track. No abstract → no paper slot.
-- **Full-paper deadline (HRI 2026: 30 Sep 2025, AoE)** — the anonymized 8-page PDF plus supplement
-  and video, via **PCS**.
-- **Reviews + rebuttal (HRI 2026: rebuttal ~12 Nov 2025, AoE)** — you receive reviews from three
-  externals (mediated by a 1AC/2AC) and write one rebuttal. See `hri-author-response`.
-- **Discussion + PC meeting (Nov-Dec)** — reviewers discuss online; the program committee meets and
-  makes decisions. Some venues use light shepherding/conditional acceptance (**待核实** per cycle).
-- **Decisions (HRI 2026: December 2025)**.
-- **Camera-ready (HRI 2026: ~9-12 Jan 2026)** — de-anonymize, complete ACM+IEEE metadata, finalize
+- **Abstract deadline (HRI 2027: September 11, 2026, AoE)** — mandatory for *every* full paper, a
+  week before the paper. Title, abstract, and authors must be complete; the track is confirmed by the
+  paper deadline. No abstract → no paper slot.
+- **Full-paper deadline (HRI 2027: September 18, 2026, AoE)** — the anonymized 8-page PDF plus any
+  supplement and video, via **PCS**.
+- **Reviews + rebuttal (HRI 2027: reviews October 28, rebuttal November 3, 2026, AoE)** — you receive
+  three external reviews and a 1AC meta-review and write one rebuttal of up to 5000 characters. See
+  `hri-author-response`.
+- **Discussion + PC meeting (November)** — reviewers discuss online; a 2AC joins; the program committee
+  meets and makes decisions.
+- **Decisions (HRI 2027: November 30, 2026)**.
+- **Camera-ready (HRI 2027: December 18, 2026)** — de-anonymize, complete ACM+IEEE metadata, finalize
   the video. See `hri-camera-ready`.
-- **Conference (HRI 2026: 16-19 Mar 2026, Edinburgh)** — at least one author registers and presents.
+- **Conference (HRI 2027: March 8-12, 2027, Santa Clara)** — at least one author registers (by February
+  8, 2027) and presents.
 
 Everything after the deadline is short and fixed; only the **pre-deadline study window** is yours to
 manage — so protect it.
@@ -48,17 +52,18 @@ cycle and a full paper next — not a rushed study.
 
 ## Parallel tracks and their own deadlines
 
-HRI is a multi-track conference; the full paper is one lane. For the 2026 cycle:
+HRI is a multi-track conference; the full paper is one lane. For the 2027 cycle:
 
-- **alt.HRI (17 Oct 2025)** — bold/unconventional full-length work; separate call, companion
-  proceedings.
-- **Late-Breaking Reports (8 Dec 2025)** — 2-4 pages, early-stage; a good newcomer entry and a home
+- **Short Contributions (October 1, 2026)** — 4 pages on a dataset, code, or a replication study;
+  reviewed like full papers.
+- **alt.HRI (October 1, 2026)** — bold/unconventional full-length work or pictorials; separate call.
+- **Late-Breaking Reports (December 8, 2026)** — 2-4 pages, early-stage; a good newcomer entry and a home
   for a study that is not yet full-paper-complete.
-- **Interactivity / Videos & Demos (8 Dec 2025)** — a live demo or video of an interactive system.
-- **Student Design Competition (8 Dec 2025)** — themed design challenge; at least one author
+- **Videos & Demos (November 20, 2026)** — a live demo or video of an interactive system.
+- **Student Design Competition (November 20, 2026)** — themed design challenge; at least one author
   registers.
 - **Workshops & Tutorials + HRI Pioneers** — proposals and applications run on their own earlier
-  timelines; Pioneers is a doctoral-consortium-style workshop held the first day.
+  timelines (2027: October 5 and October 18, 2026); Pioneers is a doctoral-consortium-style workshop held the first day.
 
 Decide up front which lanes you are entering; a study can seed both a full paper (this cycle or
 next) and a demo/video.
@@ -70,14 +75,15 @@ next) and a demo/video.
   clear them with the shepherd before camera-ready (**待核实** whether the cycle uses this).
 - **Reject** → re-route with `hri-topic-selection` (RO-MAN, THRI, next HRI, or CHI), reuse the study,
   and mine the reviews for the resubmission. HRI has no in-cycle major-revision round — a reject is
-  a reject for that edition.
+  a reject for that edition, unless the committee nominates it for the **THRI Revision Option** (opt in
+  on the submission form).
 
 ## Reverify each cycle
 
 - The exact dates, and whether the abstract-then-paper two-step and its one-week gap persist.
 - Whether the edition uses shepherding/conditional acceptance.
-- The short-track deadlines (they sometimes move independently of the full-paper date).
-- The camera-ready date and whether separate ACM/IEEE author kits apply.
+- The short-track deadlines (they move independently of the full-paper date and differed from 2026).
+- The camera-ready date and the publisher's instructions.
 
 ## Output format
 
@@ -86,6 +92,6 @@ next) and a demo/video.
 [Abstract locked] title/authors/track by the earlier abstract deadline? yes/no
 [Study readiness] IRB approved? data collected? analysis pre-registered?
 [Critical path] <item blocking the deadline> — start-by date
-[Parallel lanes] alt.HRI / LBR / video / Student Design — in or out
+[Parallel lanes] Short Contributions / alt.HRI / LBR / video / Student Design — in or out
 [Post-decision] camera-ready date · presenter registered · reroute plan if rejected
 ```

@@ -11,36 +11,37 @@ response, publishing the accepted paper as a **PACMPL Issue PLDI** journal
 article, and earning the Functional / Reusable / Available badges through
 post-acceptance artifact evaluation on Zenodo.
 
-Official basis checked on **2026-07-08**: the PLDI 2026 Call for Papers (47th
-edition), the pldi26.sigplan.org research-papers, research-artifacts,
-important-dates, and organizing-committee pages, the SIGPLAN "PLDI will join
-PACMPL" announcement, the PACMPL pages on the ACM Digital Library, and the
-SIGPLAN Empirical Evaluation Guidelines. Direct fetches of `sigplan.org` and
-`pldi26.sigplan.org` returned 403 in the verification environment, so official
-pages were read via search-engine renderings of the exact URLs and cross-checked
-against the ACM DL and dblp; the full trail — including everything still marked
+Official basis re-verified on **2026-12-27** by direct fetch: the PLDI 2027 Call for Papers
+(48th edition) with its double-blind FAQ, the PLDI 2027 artifact, committee and HotCRP pages,
+the PLDI 2025/2026 papers tracks, and the SIGPLAN Empirical Evaluation Guidelines. The
+SIGPLAN "PLDI will join PACMPL" announcement and the PACMPL pages on the ACM Digital Library
+were last read on 2026-07-08 (the ACM DL refuses automated fetches); the full trail — including everything still marked
 待核实 — is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes PLDI structurally unusual
 
-Five verified mechanics drive most of the advice in this pack, and most of the
+Six verified mechanics drive most of the advice in this pack, and most of the
 mistakes made by authors arriving from ML conferences or SE venues:
 
 - **A conference that publishes a journal.** Since PLDI 2023, accepted papers
   appear as PACMPL — Proceedings of the ACM on Programming Languages — Issue
-  PLDI (Vol 7 = 2023, Vol 8 = 2024, Vol 9 = 2025), joining POPL, OOPSLA, and
+  PLDI (Vol 7 = 2023, Vol 8 = 2024, Vol 9 = 2025, Vol 10 = 2026), joining POPL, OOPSLA, and
   ICFP in the same Gold Open Access journal. Reviewing stays a conference
   cycle; the output is a journal article, cited in journal form.
-- **One November deadline a year.** PLDI 2026 papers were due November 13,
-  2025, via HotCRP (`pldi2026.hotcrp.com`), with author response February
-  17-21, notification March 5, and the conference in Boulder June 15-19, 2026.
+- **One November deadline a year, then two reviewing rounds.** PLDI 2027 papers were due
+  November 12, 2026, via HotCRP (`pldi2027.hotcrp.com`), with author response February
+  16-18, 2027, conditional acceptance March 4, revisions due March 23, final acceptance
+  April 1, camera-ready April 15, and the conference in Atlanta June 5-11, 2027.
   Miss November and the next chance is next year.
-- **A hard format with a stated penalty.** At most 20 pages of text excluding
-  bibliography, in single-column `acmsmall` (10 pt / 12 pt), chosen for PACMPL
+- **A hard format with a stated penalty.** At most 20 pages of text — an AI Use
+  section counts, the Data-Availability Statement and references do not — in single-column `acmsmall` (10 pt / 12 pt), chosen for PACMPL
   compatibility — with **summary rejection** named as the price of deviating.
+- **New 2027 submission duties.** A Data-Availability Statement before the references, an
+  "AI Use" section when AI tools produced code, proofs, data or tests, mechanized proof
+  scripts supplied with the paper, and, unless exempt, a senior author registered as reserve reviewer.
 - **An artifact culture with teeth.** Artifact evaluation runs after
   acceptance; badges are Functional, Reusable, and Available; the Available
-  badge requires an archival Zenodo snapshot with a DOI, and Zenodo versioning
+  badge requires a public archive (a Zenodo snapshot with a DOI, or the ACM DL), and Zenodo versioning
   replaces any artifact camera-ready deadline. Badges print on the PACMPL
   article.
 - **A published measurement rubric.** SIGPLAN's Empirical Evaluation Guidelines
@@ -51,11 +52,10 @@ mistakes made by authors arriving from ML conferences or SE venues:
 
 Also verified: reviewing is double-blind and has been for years; up to 10% of
 accepted papers may be named Distinguished Papers (PLDI 2025: 6 of 89); the
-PACMPL APC was 400 USD with SIGPLAN covering authors who cannot pay and ACM
-fully open access since January 1, 2026; leadership rotates per edition (2026:
-General Chair Bor-Yuh Evan Chang, Program Chair Manu Sridharan). The PLDI 2027
-site was still a placeholder at the check date — its deadline is 待核实, not
-"November 2026."
+2027-conference APC is $500 for ACM/SIG members and $750 for non-members, nothing for authors
+at ACM Open institutions, with waivers described as rare; leadership rotates per edition
+(2027: General Chair Satish Chandra, Program Chair Zhendong Su). No PLDI 2028 page was
+published at the check date — its deadline is 待核实, not "November 2027."
 
 ## The twelve skills
 
@@ -94,9 +94,9 @@ Process:
   Paper mechanics.
 - [`pldi-author-response`](skills/pldi-author-response/SKILL.md) — the
   four-bucket triage (soundness first), no-new-contributions rules, and a
-  working response skeleton for the five-day window.
+  working response skeleton for the short window (three days in 2027).
 - [`pldi-workflow`](skills/pldi-workflow/SKILL.md) — backward planning from
-  November plus the long tail: February response, March decision, spring
+  November plus the long tail: February response, March decision and revision, spring
   artifact evaluation, June talk.
 
 After acceptance:
@@ -111,7 +111,7 @@ After acceptance:
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md) —
-  twelve dated official sources, the verified-facts list, and the 待核实
+  eighteen dated official sources, the verified-facts list, and the 待核实
   register.
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — five
   venue-verified exemplars from DART (2005) to a badged PACMPL-era artifact
@@ -136,10 +136,11 @@ After acceptance:
 3. **Final month:** close the claim ledger, run the related-work delta audit,
    assemble the supplement with its anonymity sweep, and clear the
    summary-rejection table in `pldi-submission` before uploading to HotCRP.
-4. **February:** execute the response playbook within the five-day window —
+4. **February:** execute the response playbook within the window —
    soundness objections first, section-and-line pointers, no new
    contributions.
-5. **On acceptance:** start artifact packaging the same week
+5. **On conditional acceptance (early March):** deliver the required revision within about
+   three weeks, start artifact packaging the same week
    (`pldi-artifact-evaluation`), then run the camera-ready diff and PACMPL
    metadata pass (`pldi-camera-ready`), and put the June talk on someone's
    calendar.
@@ -152,20 +153,19 @@ After acceptance:
 - "The page limit has journal slack" — the 20-text-page cap carries a summary
   rejection penalty despite the journal-format output.
 - "Artifacts are optional polish" — badges print on the article, evaluation
-  starts immediately after notification, and Available requires a DOI-stamped
-  Zenodo archive, not a GitHub link.
+  starts immediately after notification, and Available requires a public archive with a DOI
+  (Zenodo or the ACM DL), not a GitHub link.
 - "A big speedup table is an evaluation" — SIGPLAN's published checklist asks
   for claims, comparisons, benchmark justification, and variance; reviewers
   apply it line by line.
 
 ## Maintenance notes
 
-- Every dated fact above is a **2026-cycle snapshot**, most of it read through
-  search renderings because direct fetches were blocked; open the live pages
+- Every dated fact above is a **2027-cycle snapshot**; open the live pages
   before acting on any deadline, cap, or badge rule.
-- PLDI 2027's dates, location, and deadline were unpublished on 2026-07-08.
+- PLDI 2028's dates, location, and deadline were unpublished on 2026-12-27.
   Do not extrapolate "mid-November" into advice; check
-  https://conf.researchr.org/home/pldi-2027 and the SIGPLAN announcements page.
+  https://conf.researchr.org/series/pldi and the SIGPLAN announcements page.
 - Chairs, HotCRP instances, AE mechanics, response-window mechanics, and
   open-access terms rotate or evolve every edition; the source map lists what
   is known to be volatile.

@@ -23,25 +23,34 @@ official page first.
 - **Submission:** electronic only — **e-mail** (`the.art.bulletin@collegeart.org`) or **large-file
   transfer**; **Microsoft Word, not PDF**.
 - **Review model:** **double-blind** — strip all author-identifying information from text and notes.
-- **Article length:** **up to 16,000 words including endnotes** (待核实; confirm current cap).
+- **Article length:** **up to 16,000 words including endnotes** (checked 2026-12-27). Do **not** include a
+  bibliography.
+- **Language / originality:** English; not previously published in print or online.
 - **Abstract:** **no more than 100 words**; **biographical statement ≤ 50 words** on the cover sheet.
 - **Illustrations:** **maximum 20 images** with captions in a **single Word file ≤ 10 MB** at
-  submission; **high-resolution files supplied promptly on acceptance**.
-- **Style:** **The Chicago Manual of Style**, **endnotes** (CMOS ch. 14); 12-pt, double-spaced.
+  submission; **high-resolution files supplied promptly on acceptance**. **Each image file counts as one
+  figure** — multi-image figures are not accepted, and a detail is its own figure. Separate JPEG/TIFF
+  files are not accepted at submission; a file over 10 MB cannot go to reviewers.
+- **Style:** **The Chicago Manual of Style, 18th ed.**, **endnotes**; 12-pt Times New Roman,
+  double-spaced.
+- **Title:** no longer than **85 characters including the subtitle** — stated for accepted manuscripts, so
+  draft within it now.
+- **Reviews:** all reviews are **commissioned**; unsolicited ones are not accepted.
+- **AI use:** no generative-AI rule appears on the CAA submission or preparation pages; Taylor & Francis's
+  instructions page could not be read. Ask the editors before relying on AI tools.
 - **Permissions:** the **author** secures and pays for reproduction rights and photography (fair use
   per the CAA code).
 - **Fee:** no submission fee stated; optional open-access **APC** under T&F Open Select after
-  acceptance (confirmed as the model 2026-06-22; the APC amount is set by Taylor & Francis — check the
-  live T&F page if choosing open access).
+  acceptance (no APC if you do not choose open access; the amount is in T&F's APC finder).
 
 ## Preflight checklist
 
 ### Files (separate Word files)
-- [ ] Manuscript (Word, 12-pt, double-spaced, **endnotes**)
+- [ ] Manuscript (Word, 12-pt Times New Roman, double-spaced, **endnotes**, **no bibliography**); title, not author, repeated on the first page
 - [ ] Abstract (**≤ 100 words**)
-- [ ] Illustrations file (single Word file **≤ 10 MB**, **≤ 20 images** with captions)
+- [ ] Illustrations file (single Word file **≤ 10 MB**, **≤ 20 images** with captions; no multi-image figures)
 - [ ] Separate captions/list-of-illustrations file
-- [ ] Cover sheet (author, **≤ 50-word bio**, contact, **word count**)
+- [ ] Cover sheet (author, **≤ 50-word bio** ending with affiliation and addresses in brackets, contact, **total word count including endnotes**)
 
 ### Anonymity (double-blind)
 - [ ] No author name/affiliation/acknowledgments in manuscript or notes
@@ -51,6 +60,7 @@ official page first.
 
 ### Length, style & images
 - [ ] Article ≤ ~16,000 words **including endnotes**
+- [ ] Title ≤ 85 characters including subtitle
 - [ ] Chicago notes/endnotes; "Figure n" references consistent; full credit-line captions
 - [ ] Permissions secured or clearly underway; high-res image plan ready for acceptance
 
@@ -81,7 +91,8 @@ it lists as *not checked* still needs the manual items below.
 - Submitting a **PDF** (cannot be anonymized — breaks the process)
 - Leaving author identifiers in text, notes, or file metadata
 - Over 16,000 words once endnotes are counted; abstract over 100 words
-- More than 20 illustrations or an illustration file over 10 MB
+- More than 20 illustrations, composite multi-image figures, or an illustration file over 10 MB
+- Appending a bibliography, or sending an unsolicited review
 - Treating permissions as a post-acceptance problem only
 
 ## Desk-reject and return-without-review triggers at this venue

@@ -37,19 +37,20 @@ AA 的约束不同于单一子领域期刊或定量社会科学期刊：
 | 出版方／所有方  | **Wiley** ／ **AAA**                                                | 经 **Research Exchange** 平台投稿（2025 年 4 月起） |
 | 评审模式        | **匿名**同行评审，秉持**关怀伦理**                                  | 正文**与文件名**均匿名；单独提供标题页              |
 | 费用            | **无投稿费与发表费**                                                | 不要预算费用（仅选开放获取时有 OnlineOpen APC）     |
-| 篇幅            | 研究论文 **≤ 8,000 词**；**摘要 200 词**；短栏目各有上限             | 字数含图、表、参考文献与脚注                        |
+| 篇幅            | 研究论文 **≤ 8,000 词**；**摘要 200 词**；短栏目各有上限             | 字数含图、表、参考文献与注释（AA 用尾注）           |
 | 体例            | **芝加哥作者—年份**；接受**自由格式**首投；参考文献附 DOI            | 首投无需严格套模板；ORCID 依 Wiley 要求             |
 | 伦理            | **知情同意、匿名化、遗产／归还、问责**为核心                        | 伦理须在设计阶段嵌入，并影响能否发表                |
-| 特色栏目        | Vital Topics Forum · World／Public／Multimodal Anthropologies · 书评 | 提前选对栏目                                         |
+| 特色栏目        | World／Public／Multimodal Anthropologies · 书评论文 · Vital Topics Forum（**暂停接收提案**） | 提前选对栏目                         |
 
-> **官方依据核对于 2026-06-20** —— 事实锚定于 AA 编辑部网站、AAA 伦理与新闻页面、
+> **官方依据核对于 2026-12-27**（AA 编辑部网站与 Wiley 工作簿；AAA 伦理页面上次读取为 2026-06-20）—— 事实锚定于 AA 编辑部网站、AAA 伦理与新闻页面、
 > AnthroSource/Wiley，以及 Wiley Author Compliance Tool。Research Exchange 实时提示、APC 与编辑团队
 > 会变化，正式上传或接收后开放获取付款前请复核官网。
 
 ### 栏目一览
 
 - **Research Articles（研究论文）** —— 完整研究，**≤ 8,000 词**（接收后可酌情扩至约 10,500 词）。
-- **Vital Topics Forums** —— 就重大议题组织的多作者论坛（通常为约稿／提案）。
+- **Vital Topics Forums** —— 就重大议题组织的多作者论坛；**目前 AA 不接收该栏目及专题栏目（special section）
+  的提案**（核对于 2026-12-27）。
 - **World Anthropologies** —— 来自英语中心之外的人类学，去中心化经典。
 - **Public Anthropologies** —— 介入式、行动主义、面向公众的学术。
 - **Multimodal Anthropologies** —— 以图像／声音／影像本身作为论证，被视为独立的学术形式。
@@ -132,7 +133,7 @@ amanthro-rebuttal
 | `amanthro-writing-style`           | 芝加哥作者—年份；面向四领域；关怀性、包容性语言                            |
 | `amanthro-transparency-and-data`   | 伦理与问责：知情同意、匿名化、遗产／归还                                    |
 | `amanthro-review-process`          | 匿名评审、关怀伦理、筛查、栏目、决定类别                                    |
-| `amanthro-submission`              | Research Exchange 投稿前核查（匿名、字数、伦理声明、ORCID）                |
+| `amanthro-submission`              | Research Exchange 投稿前核查（匿名、字数、伦理说明、ORCID）                |
 | `amanthro-rebuttal`                | 面向跨子领域评审人与主编的 R&R 回复信策略                                  |
 
 ### 资源

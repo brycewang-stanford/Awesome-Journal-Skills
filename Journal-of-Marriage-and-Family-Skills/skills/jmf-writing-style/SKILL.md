@@ -42,7 +42,8 @@ reaching the family-science audience and respecting the format — not generatin
 ## Format to modified APA
 
 - **Citations**: author-date per JMF's **modified APA**; keep one consistent style (Zotero/BibTeX).
-- **Document**: Microsoft Word, 12-point font, double-spaced (confirm current spec).
+- **Document**: Microsoft Word, 12-point Times New Roman, double-spaced, ragged right, 1-inch margins; no
+  footnotes or endnotes.
 - **Bias-free language**: follow APA guidelines (gender, sexual orientation, race/ethnicity,
   family form) — describe families and identities respectfully and precisely.
 - **Anonymize**: JMF is **double-blind** — no names, affiliations, contact info, or acknowledgements;
@@ -50,7 +51,8 @@ reaching the family-science audience and respecting the format — not generatin
 
 ## Fit the page limit (~35 pp. article / ~25 pp. brief report; includes tables/figures)
 
-- Move full model tables, robustness, and measurement detail to **supplementary materials**.
+- The reference list does not count toward the Article total; it does count inside a Brief Report's 25 pages (at most 4 pages of references).
+- Move full model tables, robustness, and measurement detail to **supplementary materials** (≤ 10 pages).
 - Cut throat-clearing and literature dumps; engage the debate, not every paper
   (see `jmf-literature-positioning`).
 - Prefer one decisive figure to three redundant tables.

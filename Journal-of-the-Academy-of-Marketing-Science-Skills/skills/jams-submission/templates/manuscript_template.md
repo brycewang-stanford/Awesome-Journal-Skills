@@ -6,7 +6,7 @@ A concise title naming the mechanism or contribution.
 
 ## Abstract
 
-State the question, design or review frame, key finding, and implication. Re-check any journal-specific word limit.
+State the question, design or review frame, key finding, and implication. Keep it to at most 150 words, then give 4 to 6 keywords.
 
 ## 1. Introduction
 
@@ -33,3 +33,11 @@ Organize by threat, not by appendix order.
 ## 6. Conclusion
 
 Name what changes for the field and what remains unresolved.
+
+## Declaration (immediately before the References)
+
+If there is no conflict of interest, say so here without naming the authors; put funding, data availability and all other declarations on the separate title page.
+
+## References
+
+APA reference formatting, alphabetical by first author.

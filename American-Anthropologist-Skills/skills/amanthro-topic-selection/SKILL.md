@@ -47,11 +47,13 @@ A strong AA paper usually clears all four:
 
 - **Research Article** — full study, broad claim, **≤ 8,000 words** (extendable to ~10,500 at the
   editors' discretion on acceptance).
-- **Vital Topics Forum** — a curated multi-author debate on a pressing issue (often invited/proposed).
+- **Vital Topics Forum** — a curated multi-author debate on a pressing issue. AA is currently **not
+  accepting proposals** for these or for special sections; recheck the submissions page.
 - **World Anthropologies** — anthropology produced beyond the Anglophone center; decenters the canon.
 - **Public Anthropologies / Multimodal Anthropologies** — engaged, activist, or media-based work where
   image/sound/film is part of the argument (see `amanthro-tables-figures`).
-- **Review Essay** — a synthetic essay across **2–5** recent books (≤ 5,000 words).
+- **Review Essay** — a synthetic essay across **2–5** recent publications (≤ 5,000 words); send a 500-word
+  proposal to the book-reviews editors first.
 
 ## Anti-patterns
 

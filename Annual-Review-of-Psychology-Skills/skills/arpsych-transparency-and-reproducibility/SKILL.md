@@ -42,9 +42,11 @@ Then you have run original analysis and must meet quantitative-synthesis standar
 
 Deposit data and code in a public repository (e.g., **OSF**) and cite the DOI in the review.
 
-## Required declarations (检索于 2026-06；以官网为准)
+## Required declarations (检索于 2026-12-27；以官网为准)
 
-Annual Reviews requires authors to **disclose potential sources of bias / conflicts of interest** and to state funding; prepare these per the author pages. **AI tools are not authors.** Re-confirm the exact disclosure format on the live Annual Reviews pages.
+Annual Reviews requires every author to sign a **disclosure-of-bias form after acceptance** (interests, including funding within the past three years); funding that is not a conflict goes in Acknowledgments. When the review contains its own data, such as a meta-analysis, include a **data-availability statement** and deposit the data under FAIR principles.
+
+**AI tools are not authors**, and they must not produce the outline or first draft. Any other AI use — text, figures, readability edits — must be noted in **Acknowledgments** and at the point of use where it was targeted. Check every reference an AI tool touched: Annual Reviews singles out the integrity of the Literature Cited list.
 
 ## Checklist
 
@@ -55,7 +57,8 @@ Annual Reviews requires authors to **disclose potential sources of bias / confli
 - [ ] If meta-analytic: coding protocol + inter-coder reliability reported
 - [ ] If meta-analytic: effect-size data + analysis code deposited (OSF DOI cited)
 - [ ] If meta-analytic: heterogeneity and publication-bias diagnostics reported
-- [ ] COI / potential-bias disclosure + funding prepared; AI not listed as author
+- [ ] COI / potential-bias disclosure + funding prepared; AI not listed as author, and any AI use noted in Acknowledgments
+- [ ] Unpublished or non-peer-reviewed sources avoided, or labeled as such
 
 ## Anti-patterns
 

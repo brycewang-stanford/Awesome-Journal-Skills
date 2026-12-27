@@ -41,14 +41,14 @@ Materials figures are dense by nature; discipline keeps them readable:
 
 - Design for the journal's two-column layout; check legibility at final printed width.
 - Fonts, axis labels, and tick numbers legible at print size; keep a consistent typeface across figures.
-- Vector formats for line art/schematics; high-resolution raster (meeting Wiley's DPI requirement) for micrographs — verify the current DPI/format spec.
-- Color is free in Adv. Mater. (online and print), but keep palettes color-blind-safe and distinguishable in grayscale; never encode by color alone.
+- Vector formats for line art/schematics; high-resolution raster for micrographs, at least 300 dpi: about 1000 pixels wide for one column (8.5 cm) and 2100 pixels for two columns (17.8 cm).
+- Keep palettes color-blind-safe and distinguishable in grayscale; never encode by color alone. No color-charge statement was found in the guidelines read; ask the editorial office if print color matters.
 - Define every symbol, abbreviation, and unit in the caption; give micrographs their scale and technique.
 - Match nomenclature and units to the main text; use SI units and consistent significant figures.
 
 ## The TOC graphic and cover art
 
-- The TOC entry (graphic + short text) is a required, high-visibility asset — design it to communicate the advance to a non-specialist in one glance.
+- The TOC entry (graphic + short text) is a required, high-visibility asset — design it to communicate the advance to a non-specialist in one glance. Text: 50–60 words, third person. Image: 55 mm × 50 mm or 110 mm × 20 mm. AI-generated images are not accepted for figures or covers.
 - If aiming for cover consideration, prepare a separate high-resolution cover image; do not repurpose a cramped data panel. Verify current cover-submission format and dimensions.
 
 ## Checklist

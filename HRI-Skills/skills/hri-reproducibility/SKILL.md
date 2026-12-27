@@ -65,7 +65,8 @@ HRI artifacts contain **people**, which raises obligations a code-only artifact 
 ## Openness at HRI (calibrated to the venue)
 
 HRI's open-science and artifact-badge culture is **less formalized than SIGSOFT's** — there is not a
-long-standing, uniformly enforced ACM badge track for every edition (**待核实** per cycle). So treat
+long-standing, uniformly enforced ACM badge track for every edition, and the HRI 2027 pages offer none.
+HRI 2027 does run a Short Contributions track for datasets, code, and replication studies. So treat
 openness as a **credibility and community-norm** move, not a checkbox:
 
 - Share what ethics allows via a DOI-issuing archive (e.g., OSF, Zenodo, figshare); avoid a personal

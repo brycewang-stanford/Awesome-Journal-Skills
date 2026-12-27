@@ -34,8 +34,10 @@ Annals 的约束维度与实验科学期刊（PRL、JACS）以及一般的专业
 | 叙述（exposition） | 先陈述后证明；记号一致；分节清晰              | 须让相邻领域的专家也能读懂                   |
 | 补充材料     | 没有科学期刊式的"补充材料"；要点留在正文              | 附录用于缓解篇幅，而非藏匿难点               |
 | 篇幅        | 可以很长，但每一节都必须必要                       | 惩罚注水与冗余，但不惩罚深度                 |
-| 审稿        | 专家逐步核验证明，常需一年以上                     | 须为缓慢、彻底、对抗式的阅读做准备            |
-| 格式        | AMS-LaTeX；摘要 + MSC 分类；严谨引用文献           | 对所引定理的含糊转述是危险信号               |
+| 审稿        | 专家逐步核验证明；规划时可按一年以上预留（官网未给出审稿周期）                     | 须为缓慢、彻底、对抗式的阅读做准备            |
+| 格式        | 以 **PDF** 投稿；摘要约 200 词以内；须含参考文献；鼓励 LaTeX | 对所引定理的含糊转述是危险信号               |
+| AI 政策     | **每篇**稿件都必须包含 AI USE DECLARATION          | AI 工具贡献的想法或证明须说明并标明位置       |
+| 投稿系统     | 自 2026 年 8 月 22 日起一律使用 MSP **EditFlow**    | 旧的投稿方式说明已过时                      |
 
 通用的"科研写作"或"数学写作"Skill 包不会处理这些约束。
 
@@ -121,6 +123,7 @@ anmath-revision
 
 - [`skills/anmath-submission/templates/manuscript_template.md`](skills/anmath-submission/templates/manuscript_template.md) —— AMS-LaTeX 稿件骨架（前置信息、定理环境、分节、参考文献）
 - [`skills/anmath-submission/templates/checklist.md`](skills/anmath-submission/templates/checklist.md) —— 投稿前 8 类自检清单
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 期刊事实对应的 Annals 官方链接与机器可读规则块（re-verified 2026-12-27）
 - [`resources/external_tools.md`](resources/external_tools.md) —— TeX/AMS 宏包、MathSciNet / zbMATH / arXiv、证明助手（Lean / Coq / Isabelle）、绘图工具（`tikz-cd`）
 
 ---
@@ -134,7 +137,7 @@ anmath-revision
 | 方法部分     | 证明策略与架构                  | 材料、实验流程、仪器               |
 | 补充材料     | 附录；要点在正文                | 大量补充信息                     |
 | 致命缺陷     | 单个逻辑漏洞                   | 不可复现 / 夸大                  |
-| 审稿周期     | 常需一年以上                   | 数周至数月                      |
+| 审稿周期     | 官网未说明；规划时可按一年以上预留                   | 数周至数月                      |
 
 ---
 

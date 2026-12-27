@@ -86,26 +86,26 @@ licenses and current access terms before use, and verify any *Governance*-specif
 - Colorblind-safe palettes and figures legible in grayscale; vector output (PDF/EPS) for print
 
 ## 5. Writing & references
-- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — keep one consistent style; confirm the current
-  *Governance* reference style on the live author guidelines (待核实 in `official-source-map.md`)
+- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — keep one consistent style (any style is accepted
+  at initial submission)
 - Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) or Word; prepare a **double-blind** manuscript
   (no identifying metadata, no obvious self-references) plus a **separate title page**
-- Put the **word count on the title page**; provide an ORCID iD per Wiley norms (待核实)
+- Put funding, conflict-of-interest and ethics statements on the title page; have an ORCID iD ready
 
 ## 6. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **Wiley submission system ("Wiley Authors" / Research Exchange)** — confirm current URL (检索于 2026-06；older sources reference ScholarOne — verify live) |
+| Submission portal | **Wiley Authors** (`authors.wiley.com/journal/GOVE`) (检索于 2026-12-27；以官网为准) |
 | Owner / publisher | In association with **IPSA SOG (RC27)** / **Wiley(-Blackwell)** |
 | Review model | **Double-blind** — at least two referees review anonymously; anonymize the manuscript + separate title page |
-| Article length | **≤ 9,000 words excluding citations/bibliography** (official working cap; a third-party listing says 3,000–5,000 — 待核实); abstract **~150 words** |
+| Article length | **≤ 9,000 words excluding citations/bibliography** ; Practitioner's Perspective 3,000–5,000 words; title usually ≤ 12 words; abstract **~150 words** |
 | Data policy | **Data Availability Statement required**; DOI-citable deposit recommended; anonymized pre-analysis plan may be supplied as supplementary material |
-| Submission fee | None stated; any open-access APC handled by Wiley after acceptance (待核实) |
+| AI use | **AI Use Declaration Statement** at submission if generative AI was used |
+| Submission fee | None stated; optional open access USD 3,820 / GBP 2,490 / EUR 3,210 before tax |
 
 ## 7. Cautions
-1. **Verify volatile specifics** (editors, exact word/abstract caps, submission portal, fee/APC,
-   reference style, ORCID) on the official Wiley/IPSA SOG pages — they change; unverified items are
-   marked 待核实.
+1. **Verify volatile specifics** (editors, exact word/abstract caps, submission portal, fee/APC, AI
+   declaration) on the official Wiley pages — they change.
 2. **Anonymize properly** — *Governance* is double-blind; strip author metadata and obvious
    self-references, and supply a separate title page.
 3. **Match method to question** — *Governance* judges quantitative, qualitative, comparative-historical,

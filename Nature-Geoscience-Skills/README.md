@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **Nature Geoscience (Nat. Geosci.)** — the Nature Portfolio's Earth-science flagship, publishing broad-interest advances across the **solid Earth, atmosphere, oceans, cryosphere, climate, and planetary science**.
 
-This repository is opinionated. It is **not** a generic Earth-science writing toolbox. It is a **Nature-Geoscience-specific** stack built around the journal's defining constraint: a result must be a **broad, cross-disciplinary Earth-system advance**, grounded in **quantitative evidence with quantified uncertainty**, communicated **accessibly to non-specialists** inside the strict Nature Article container, with reproducible detail pushed to the online **Methods** and **Supplementary Information**.
+This repository is opinionated. It is **not** a generic Earth-science writing toolbox. It is a **Nature-Geoscience-specific** stack built around the journal's defining constraint: a result must be a **broad, cross-disciplinary Earth-system advance**, grounded in **quantitative evidence with quantified uncertainty**, communicated **accessibly to non-specialists** inside the strict Nature Article container, with reproducible detail pushed to the online **Methods**, **Extended Data**, and **Supplementary Information**.
 
 ---
 
@@ -27,13 +27,13 @@ Nature Geoscience imposes constraints that differ materially from community Eart
 | Triage                | In-house editors desk-reject most submissions **before review** | The cover letter's breadth case is decisive; there is **no presub route** |
 | Audience              | All Earth scientists, not just your subfield                    | Manuscripts are edited to be accessible to non-specialists          |
 | Evidence bar          | Quantitative data / data-validated models, with uncertainty     | Model-only or uncertainty-free results are desk-rejected             |
-| Length                | Article ~3,000 words; abstract ~200 words (verify)              | Ruthless partitioning to online Methods and SI                       |
+| Length                | Article up to 3,000 words; abstract up to 200 words              | Ruthless partitioning to online Methods and SI                       |
 | Display items         | 4–6 figures/tables (verify)                                     | Fig. 1 must carry the advance and its uncertainty at a glance        |
 | Structure             | Separate online **Methods**; **"Here we show"** abstract        | The reproducible protocol lives outside the word count               |
-| Compliance            | Reporting Summary + data + code availability                    | These gate **acceptance**, not just submission                       |
-| Review                | Single-blind default; **double-blind opt-in**                   | Anonymise if you opt in                                              |
+| Compliance            | Data availability statement; code availability for central custom code | Check both before upload; a Reporting Summary is required for life, behavioural/social, and ecological/environmental science papers, otherwise if the editor asks |
+| Review                | Single-anonymized default; **double-anonymized opt-in**; transparent peer review opt-in | Anonymise if you opt in                       |
 
-Generic "scientific writing" packs do not address the broad-interest desk-triage, the no-presub cover-letter burden, the online-Methods split, or the Reporting-Summary and data/code-availability gates.
+Generic "scientific writing" packs do not address the broad-interest desk-triage, the no-presub cover-letter burden, the online-Methods split, or the data/code-availability requirements.
 
 > Volatile specifics (current word/display-item/reference limits, content types, Reporting Summary, portal, APC) change — always verify on the official Nature Geoscience author pages.
 
@@ -111,7 +111,7 @@ ngeo-revision
 | `ngeo-writing-style`      | Nature house style, non-specialist accessibility, calibrated claims          |
 | `ngeo-length-management`  | Fit ~3,000 words + 4–6 display items + ~50 references                        |
 | `ngeo-cover-letter`       | Argue broad interest to the in-house editor (no presub route)               |
-| `ngeo-submission`         | Preflight + Reporting Summary, data/code availability, Editorial Manager     |
+| `ngeo-submission`         | Preflight + Reporting Summary, data/code availability, tracking-system upload |
 | `ngeo-referee-strategy`   | Suggested / excluded referees; pre-empt breadth + grounding objections       |
 | `ngeo-revision`           | Point-by-point response, resubmission, and the Nature Portfolio appeal route  |
 

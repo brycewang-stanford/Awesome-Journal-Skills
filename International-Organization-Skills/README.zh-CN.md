@@ -41,13 +41,13 @@ IO 的重心不同于全学科旗舰刊，也不同于通用的领域定量刊�
 | **透明度** | **条件接受时提交数据/代码；终审接受前 IO 工作人员核验结果 + 证明** | 从第一天起就打造可重跑材料包 + 可核验证明 |
 
 易变的具体信息（现任编辑与任期、确切摘要上限、费用/APC、政策措辞、文章类型）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **待核实**。
+[`resources/official-source-map.md`](resources/official-source-map.md) 中单独列出。
 **请以官方页面为准。**
 
 ### 标志性差异：终审接受前的验证
 
-许多期刊只要一份复现材料包；IO 在**发表前会重跑材料并核验证明**。作者**初次投稿不提交数据**（与双向匿名
-评审一致）。在**条件接受（conditional acceptance）**时，编辑部索取数据与命令文件；**IO 工作人员重跑定量
+许多期刊只要一份复现材料包；IO 在**发表前会重跑材料并核验证明**。作者**初次投稿不提交数据**，但
+**形式化模型的完整证明、问卷工具与实验方案须在初次投稿时提交**。在**条件接受（conditional acceptance）**时，编辑部索取数据与命令文件；**IO 工作人员重跑定量
 结果并核验形式化模型的证明**，编辑**在所有报告分析的全部结果都被确认之前不会发出终审接受**。终审接受时，
 材料存入 Harvard Dataverse 上的 **IO Dataverse**（并生成 **DOI** 写入文章），参考文献前须有一份
 **数据可得性声明（Data Availability Statement）**；定性研究**强烈建议**存入
@@ -66,7 +66,7 @@ IO 的重心不同于全学科旗舰刊，也不同于通用的领域定量刊�
 - **Research Article（研究论文）**——完整原创 IR 研究，可推广理论 + 证据，**≤ 14,000 词**。
 - **Research Note（研究札记）**——一个精炼的 IR 贡献（决定性检验、聚焦的再评估、测量或理论推进），
   **≤ 8,000 词**。不是被注水的研究论文。
-- **Essay（评论文章）**——概念性、议程设定或论争性文章，**≤ 10,000 词**（确切定位请在官方页面核实——待核实）。
+- **Essay（评论文章）**——概念性、议程设定或论争性文章，**≤ 10,000 词**（官方举例：领域综述、应用、议程设定与阐释性文章）。
 
 ---
 
@@ -152,7 +152,7 @@ io-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — IR 数据源（COW / UCDP-PRIO / ACLED / 联大投票 / DESTA / AidData / V-Dem）+ R / Stata / Python 与二元/网络/形式化/CAQDAS 工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 IO / 剑桥 / Harvard Dataverse 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 IO / 剑桥 / Harvard Dataverse 官方 URL，未核实项单独列出
 
 ---
 
@@ -160,7 +160,7 @@ io-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（现任编辑与任期、确切摘要上限、费用/APC、政策措辞、文章类型）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑与任期、确切摘要上限、费用/APC、政策措辞、文章类型）——请以官方页面为准；未核实项单独列出
 - 不替你跑过 IO 的验证——IO 工作人员会重跑你的结果并核验证明；本包只负责准备可重跑的材料包与可核验的证明附录
 - 不替你判断你的问题是否真的是国际关系贡献——那是研究者的判断
 

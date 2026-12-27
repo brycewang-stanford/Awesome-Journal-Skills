@@ -5,8 +5,8 @@ description: Use when packaging ICASSP code, data, audio or image samples, model
 
 # ICASSP Artifact Evaluation
 
-Use this for evidence packaging around ICASSP. There is **no formal artifact-evaluation
-committee or badge** at ICASSP as of the 2026 cycle; artifacts are voluntary and their value is
+Use this for evidence packaging around ICASSP. No **artifact-evaluation
+committee or badge** is described on the ICASSP 2027 pages read on 2026-12-27; artifacts are voluntary and their value is
 in review credibility and post-publication impact. Because review is **single-blind**, a
 repository can carry your name from day one — no anonymous mirror is required.
 
@@ -68,8 +68,8 @@ python3 score.py \
   README reproduces the main number in one command.
 - Do not confuse a released toolkit with an artifact: ICASSP reviewers want the exact recipe that
   produced *this paper's* numbers, not a general library dump.
-- Formats and sizes for any uploaded supplementary media are cycle-specific; verify against the
-  current paper kit rather than past years.
+- The 2027 kit describes no supplementary-media upload with the paper; the policies point authors of
+  accepted papers to IEEE DataPort, Code Ocean and SigPort. Verify against the current kit.
 
 ## Output format
 

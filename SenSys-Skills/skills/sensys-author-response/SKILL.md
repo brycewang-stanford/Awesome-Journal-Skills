@@ -11,6 +11,18 @@ Response to Reviewers**, the response's job is to prove that each concern the re
 has been *closed in the revised paper* — most often with a new measurement, not an argument. A
 response that argues instead of measures is the most common way a resubmission fails again.
 
+## The required form (SenSys 2027 call, re-read 2026-12-27)
+
+- It goes **at the end of the paper as an appendix**, in the same two-column format, **at most
+  4 pages**. It is not a separate upload.
+- It opens with the title and paper number of the first-deadline submission, then short bullets on
+  the main improvements (new experiments, new hardware or software designs).
+- Then, for each concern: the concern, the reviewer(s) who raised it, and how it is addressed.
+- A missing statement or a substantially unchanged paper is desk-rejected. The paper is fully
+  re-reviewed as a new submission.
+- For a paper rejected at *another* conference, a description of the earlier concerns is optional.
+  It is anonymized and uploaded through the form as a separate document.
+
 ## The response is a change-map
 
 For every reviewer point, produce a row: the concern, the change you made, and where in the
@@ -64,7 +76,7 @@ where it changes the verdict.
 - **Every promise appears in the paper.** Reviewers read the response against the revised PDF;
   a change described but not present is worse than not promising it.
 - **Stay anonymous and in-form.** The response is part of a double-blind resubmission; do not
-  de-anonymize, and keep to the length/format the CFP specifies (待核实 for the exact form).
+  de-anonymize, and keep to the 4-page appendix form above.
 - **Prioritize blocking over wishlist.** Spend your revision budget on the points that made the
   reviewers not believe the paper, not on cosmetic wishlist items.
 
@@ -81,7 +93,8 @@ scoping, not by rhetoric.
 [ ] Each "CLOSED" row's change is actually present in the revised PDF.
 [ ] New measurements were run on real hardware, not asserted.
 [ ] Partial closes are stated honestly with the scope limit named.
-[ ] Response is anonymous and within the CFP's stated form/length.
+[ ] Response is anonymous, two-column, at the end of the paper, and at most 4 pages.
+[ ] It opens with the original title, paper number, and improvement bullets.
 [ ] The revised paper's abstract/intro reflect the strengthened evidence.
 [ ] Blocking points prioritized over wishlist items in the revision budget.
 ```

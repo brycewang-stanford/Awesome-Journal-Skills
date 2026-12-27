@@ -7,11 +7,11 @@ description: Use when drafting the SODA (ACM-SIAM Symposium on Discrete Algorith
 
 SODA runs a short rebuttal, and short is the operative word. For the 2027 cycle,
 initial reviews reach authors by **September 1, 2026** and responses are due
-**September 4, 2026** (checked 2026-07-08 via the SIAM SODA27 submission page,
-read through search rendering). SODA 2026's rebuttal phase opened September 8,
+**September 4, 2026** (re-checked 2026-12-27 via the SIAM SODA27 submission page,
+read through search rendering; that window has closed). SODA 2026's rebuttal phase opened September 8,
 2025, in a record-submission year — the window is a house institution now, not an
 experiment, but its exact dates, length caps, and mechanics are reset per cycle
-(caps for 2027: 待核实 on the HotCRP response form when it opens).
+(caps for 2027: 待核实; the public pages do not state them).
 
 ## What three days buys — and what it cannot
 
@@ -101,9 +101,9 @@ until the form opens, and surprises cost exactly the buffer you kept.
 There is no discussion phase with referees. Decisions and final-version
 instructions arrive from the PC in October (2027 cycle). If the outcome is
 rejection, fold the reviews into the resubmission plan — the natural next
-deadlines from a September/October SODA rejection are ITCS (if the contribution is
-conceptual), STOC in early November if the fixes are fast, or ESA/ICALP in the
-new year (`soda-workflow` has the calendar).
+deadlines from an October SODA rejection are STOC in early November if the fixes are
+fast, or ESA/ICALP in the new year; ITCS (if the contribution is conceptual) closes in
+early September, so it means the following year (`soda-workflow` has the calendar).
 
 ## Output format
 

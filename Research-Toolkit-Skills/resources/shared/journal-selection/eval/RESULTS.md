@@ -18,12 +18,12 @@ This is a retrieval floor, not a ceiling on the capability: an agent reads each 
 
 | Configuration | n | R@1 | R@5 | R@10 | R@20 | MRR | any-rank | wrong-lane@10 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `title` | 861 | 24.5% | 53.5% | 65.7% | 76.2% | 0.375 | 96.2% | 4.2% |
-| `title (scope only)` | 861 | 18.2% | 36.1% | 46.3% | 54.4% | 0.271 | 84.8% | 6.7% |
-| `title+abstract` | 409 | 31.1% | 59.9% | 71.9% | 81.7% | 0.442 | 100.0% | 3.7% |
-| `title+context` | 861 | 42.0% | 71.7% | 81.6% | 87.2% | 0.548 | 97.8% | 4.4% |
-| `title+discipline` | 861 | 36.6% | 69.0% | 77.7% | 83.4% | 0.508 | 96.2% | 3.9% |
-| `oracle-discipline` | 861 | 44.6% | 77.1% | 84.2% | 89.5% | 0.584 | 96.2% | 3.9% |
+| `title` | 861 | 24.7% | 53.8% | 65.7% | 75.8% | 0.377 | 96.1% | 4.1% |
+| `title (scope only)` | 861 | 18.4% | 36.4% | 46.2% | 54.9% | 0.272 | 84.6% | 6.5% |
+| `title+abstract` | 409 | 32.0% | 59.9% | 72.4% | 82.2% | 0.449 | 100.0% | 3.8% |
+| `title+context` | 861 | 42.3% | 72.0% | 81.4% | 87.0% | 0.549 | 97.7% | 4.4% |
+| `title+discipline` | 861 | 36.4% | 69.1% | 77.8% | 83.3% | 0.507 | 96.1% | 3.9% |
+| `oracle-discipline` | 861 | 44.5% | 77.1% | 84.4% | 89.3% | 0.584 | 96.1% | 3.9% |
 | _random baseline_ | — | 0.1% | 0.7% | 1.3% | 2.7% | — | — | — |
 
 `any-rank` = the true venue was retrieved at all, at any depth (it shares at least one index term with the query, in either vocabulary) — the ceiling every cutoff above is working against. It stops bounding anything once the query is long: `title+abstract` sends a median of 130 terms against a 900-deep index, so *some* term reaches the true venue essentially always, and its 100% is a property of the query length rather than a solved problem. Read it on the title rows. `wrong-lane@10` = share of top-10 slots given to a venue that publishes no empirical work, for a paper whose true venue does — the cheapest kind of obviously wrong suggestion, and the one an author notices first.
@@ -34,8 +34,8 @@ The matcher has five weighting constants (`RANK_DECAY`, `PHRASE_BONUS`, `PART_DI
 
 | Half | n | R@10 | MRR |
 |---|---:|---:|---:|
-| `dev` (tuned on) | 877 | 66.6% | 0.388 |
-| `test` (reported) | 861 | 65.7% | 0.375 |
+| `dev` (tuned on) | 877 | 66.6% | 0.387 |
+| `test` (reported) | 861 | 65.7% | 0.377 |
 
 A large gap between the two rows would mean the constants had been fitted to noise; they track each other closely, which is the point of publishing both.
 

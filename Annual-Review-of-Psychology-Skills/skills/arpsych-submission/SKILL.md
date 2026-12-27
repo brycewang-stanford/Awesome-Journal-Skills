@@ -12,23 +12,28 @@ description: Use when running the final delivery preflight for a commissioned An
 - Confirming length, reference completeness, and figure specs are Annual Reviews-ready
 - Verifying transparency obligations for any quantitative synthesis the review reports
 
-## Process facts (检索于 2026-06；以官网为准 — re-confirm on the Annual Reviews author pages)
+## Process facts (检索于 2026-12-27；以官网为准 — re-confirm on the Annual Reviews author pages)
 
-- **Publisher / venue.** ARPsych is published by **Annual Reviews** (nonprofit), founded **1950**, as an **annual volume**, co-edited by **Susan T. Fiske** (since 2000) **and Daniel L. Schacter** (co-editors listed for Volume 77, 2026; web-verified 2026-06-22, re-verify before relying); it is a **review series**, distinct from *Psychological Bulletin* (submitted reviews/meta-analyses), *Annual Review of Clinical Psychology* (clinical sister), and *Perspectives on Psychological Science* (essays). Articles are **commissioned by the Editorial Committee**; there is **no cold-submission portal for unsolicited manuscripts** — delivery happens within the invited-article workflow (检索于 2026-06；以官网为准).
-- **Open access.** Volumes are published **open access under the Subscribe-to-Open (S2O) model** (since 2023), under a Creative Commons license — there is **no author-facing APC** under S2O (检索于 2026-06；以官网为准). Do not treat S2O as a pay-to-publish APC.
-- **Length.** Each article has a **length assigned in the invitation letter**, including figures and tables; keep to it (检索于 2026-06；以官网为准). There is no single journal-wide word limit — it is per-invitation.
-- **Manuscript prep.** Annual Reviews asks for material **double spaced in 12-point type**; references must be complete and accurate (检索于 2026-06；以官网为准). House reference/format style is applied at production copyediting, so the delivered draft need not pre-conform — but reference data must be complete.
-- **Disclosure (required).** Annual Reviews requires authors to **disclose potential sources of bias / conflicts of interest**; funding sources are stated. Prepare per the author pages (检索于 2026-06；以官网为准).
-- **Transparency of the review itself.** A pure review reports no new data; the obligation bites on the **documented search** (from `arpsych-literature-synthesis`) and on **any meta-analysis** the review contributes — its data and code should be reproducible and depositable (检索于 2026-06；以官网为准).
-- **Figures / permissions.** Confirm figure specs and secure permission for any reproduced/adapted exhibit (检索于 2026-06；以官网为准).
+- **Publisher / venue.** ARPsych is published by **Annual Reviews** (nonprofit), founded **1950**, as an **annual volume**, edited by **Susan T. Fiske** (listed as Editor by Annual Reviews, page archived 2026-12-22; a June 2026 check also recorded **Daniel L. Schacter** as co-editor for Volume 77, not re-confirmed, 待核实); it is a **review series**, distinct from *Psychological Bulletin* (submitted reviews/meta-analyses), *Annual Review of Clinical Psychology* (clinical sister), and *Perspectives on Psychological Science* (essays). Articles are **commissioned by the Editorial Committee**; **unsolicited manuscripts are not considered**, though topic **proposals** are (see `arpsych-proposal-and-commissioning`). Your Production Editor sends the upload URL and due date (检索于 2026-12-27；以官网为准).
+- **Open access.** Volumes since 2023 are published under **Subscribe to Open (S2O)**: the final article is open (CC BY-NC-ND 4.0) **if the year's subscription threshold is met**, and paywalled otherwise. Annual Reviews **charges no author fees** either way (检索于 2026-12-27；以官网为准). If your funder mandates open access, ask the Production Editor about your volume's status.
+- **Length.** Each article has a **length assigned in the invitation letter**, including figures and tables; keep to it (检索于 2026-12-27；以官网为准). There is no single journal-wide word limit — it is per-invitation. The **maximum number of references** also comes from your Production Editor.
+- **Front matter.** Abstract **150 words maximum**; **as many as 6 keywords**; running title up to 40 characters; title page with every author's affiliation and e-mail, plus ORCID iDs if available (检索于 2026-12-27；以官网为准).
+- **Manuscript prep.** **Double spaced in 12-point type**, Word or LaTeX, plus a PDF of the whole article. The author handbook asks for references **formatted to the journal's specification**: *Psychology* uses Annual Reviews' **Harvard (name-and-year) style** — not APA — with EndNote and LaTeX style files on the Author Resource Center (检索于 2026-12-27；以官网为准). Copyediting polishes this; it does not replace it.
+- **Optional elements.** Up to 8 Summary Points, up to 8 Future Issues, up to 20 defined terms, up to 10 annotated references, and sidebars of 50–200 words.
+- **Disclosure (required).** Every author signs a **disclosure-of-bias form after acceptance**, covering interests including funding and grants from the past three years; it becomes the published disclosure statement. The author handbook also asks you to flag financial interests at submission. Funding that is not a conflict goes in Acknowledgments (检索于 2026-12-27；以官网为准).
+- **Author contributions.** The submitting author indicates each author's contribution areas during submission.
+- **Generative AI.** AI may query completeness or improve readability, but must **not** replace the authors in producing the outline or first draft, text or figures. **Any** use must be noted in **Acknowledgments** (and in the caption of an AI-made figure). Every submitted article is run through an AI-text detector and iThenticate (检索于 2026-12-27；以官网为准).
+- **Transparency of the review itself.** A pure review reports no new data; the obligation bites on the **documented search** (from `arpsych-literature-synthesis`) and on **any meta-analysis** the review contributes — where that applies, Annual Reviews asks for a data-availability statement and deposit under FAIR principles (检索于 2026-12-27；以官网为准).
+- **Figures / permissions.** Separate, editable, high-resolution files, plus one PDF with all figures. Obtain permission for any reproduced/adapted exhibit, and pay any fee, **before submitting** (检索于 2026-12-27；以官网为准).
+- **Preprints.** You may post a preprint or accepted manuscript with the required acknowledgment wording, but not the typeset proof. Avoid citing non-peer-reviewed work; label it as unpublished if you must.
 
 ## Preflight checklist
 
 ### Article & files
 - [ ] This is a **commissioned/invited** article delivered in the invited workflow (not a cold submission)
 - [ ] Manuscript within the **assigned length** (figures and tables included)
-- [ ] Double-spaced, 12-point; references complete and accurate (house style applied at production)
-- [ ] Title page: title, complete author affiliations, keywords; review-style abstract
+- [ ] Double-spaced, 12-point; references complete, accurate, in Annual Reviews Harvard style, and within the Production Editor's maximum
+- [ ] Title page: title, complete author affiliations and e-mails; up to 6 keywords; review-style abstract of at most 150 words
 - [ ] Figures meet current specs; reproduced exhibits have permission and attribution
 
 ### Transparency
@@ -38,10 +43,10 @@ description: Use when running the final delivery preflight for a commissioned An
 ### Declarations
 - [ ] Conflict-of-interest / potential-bias disclosure prepared per Annual Reviews policy
 - [ ] Funding sources stated
-- [ ] AI not listed as an author
+- [ ] AI not listed as an author; any AI use noted in Acknowledgments; no AI-generated outline or first draft
 
 ### Volatile re-confirms
-- [ ] Assigned length, current reference style, figure specs, disclosure format, S2O/OA status — re-checked on the Annual Reviews author pages (检索于 2026-06)
+- [ ] Assigned length, current reference style, figure specs, disclosure format, S2O/OA status — re-checked on the Annual Reviews author pages (检索于 2026-12-27)
 
 ## Automated preflight (run this first)
 
@@ -79,10 +84,10 @@ it lists as *not checked* still needs the manual items below.
 ```text
 【Article type】commissioned/invited review (not cold submission)? Y/N
 【Length】within the assigned length (figures/tables included)? Y/N
-【Manuscript prep】double-spaced 12pt; references complete + accurate? Y/N
-【Abstract + front matter】review-style abstract, keywords, affiliations? Y/N
+【Manuscript prep】double-spaced 12pt; references complete + accurate + Harvard style? Y/N
+【Abstract + front matter】review-style abstract ≤ 150 words, ≤ 6 keywords, affiliations? Y/N
 【Transparency】search documented; meta-analysis (if any) reproducible? Y/N
-【Disclosure】COI / bias disclosure + funding prepared? Y/N
+【Disclosure】COI / bias disclosure + funding prepared; AI use acknowledged? Y/N
 【Figures】specs met; permissions secured? Y/N
 【Volatile re-confirms】length / style / OA / disclosure checked on Annual Reviews pages? Y/N
 【Next step】deliver to Annual Reviews → arpsych-revision when the editor/peer-review letter arrives

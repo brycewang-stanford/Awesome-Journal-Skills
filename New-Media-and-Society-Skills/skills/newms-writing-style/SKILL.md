@@ -31,7 +31,9 @@ Front-load the contribution; do not make the reader reach the discussion to lear
 
 - **SAGE Harvard referencing** (author-date in text, alphabetical reference list). Format consistently;
   reference managers help but verify the output. Confirm the current style on the live guidelines.
-- **Unstructured abstract ~150 words** stating purpose, approach, and findings; **≥4 keywords**.
+- **Unstructured abstract ~150 words** stating purpose, approach, and findings; **4–10 keywords**.
+- **Mechanics.** UK or US spelling; single quotation marks with double inside; dates as 1 May 1998; no
+  points in acronyms; display and indent quotations over 40 words.
 - **Gloss travelling concepts.** Define "affordance," "datafication," "context collapse," "platformization"
   the first time — a cross-field reader should not have to know the lineage to follow you.
 - **Plain, precise voice.** Avoid both engineering jargon and untethered theory-speak; name the platform

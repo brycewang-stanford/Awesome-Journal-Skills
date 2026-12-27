@@ -93,4 +93,4 @@ from 1623, with a provenance gap," naming the document that would close it.
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — archives, provenance indexes, technical-art-history resources
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — Chicago notes citation (CMOS ch. 14)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — Chicago notes citation (CMOS 18th ed.)

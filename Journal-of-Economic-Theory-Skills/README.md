@@ -30,13 +30,13 @@ JET's constraints differ materially from an empirical flagship (QJE) or an econo
 | "Identification"      | **Assumptions, results, proof exposition, generality**               | There is no causal design — credibility is proof + minimal assumptions |
 | References            | Elsevier style; **abstract references in full**; no personal comms   | Abbreviated abstract cites / personal communications are off-norm |
 | Review                | **Single-anonymized**, **≥2 referees**, editors decide               | Referees verify proofs; reputation is visible (single-blind)      |
-| Governance            | **Lead Editor Faruk Gul + Editors** routing by field                 | Name the subfield so the right editor picks the paper up          |
+| Governance            | **Several Editors, no Lead Editor listed** (home page, 2026-10-17)    | Name the subfield, not an editor; check the live masthead         |
 | Data / replication    | Elsevier **Option C** for research data; pure theory still centers proofs | Deposit/link data when present, or explain why not; make computation reproducible |
-| AI use                | **Authors disclose** at submission; **referees/editors barred**       | Disclosure is a submission step, not optional                     |
+| AI use                | **Authors disclose** at submission; **referees/editors may not upload manuscripts to AI tools** | Disclosure is a submission step, not optional                     |
 
-Core policy facts were refreshed from official ScienceDirect pages on 2026-06-20: Editorial Manager submission, Lead Editor Faruk Gul, single-anonymized review, 250-word abstract, 1-7 keywords, optional Highlights, author-year proof-stage references, SSRN posting, generative-AI disclosure, and Elsevier Option C data policy. See [`resources/official-source-map.md`](resources/official-source-map.md).
+Core policy facts were re-checked on 2026-12-27: Editorial Manager submission, single-anonymized review, 250-word abstract, 1-7 keywords, encouraged Highlights, CRediT author contributions, author-year proof-stage references, generative-AI disclosure, and Elsevier Option C data policy. Faruk Gul is no longer listed as Lead Editor. See [`resources/official-source-map.md`](resources/official-source-map.md) for sources and how each was read.
 
-> **Fee vs. APC, do not conflate:** the inspected official pages do not list a JET submission fee, but JET is a hybrid journal with a separate **open-access APC of USD 3,130** that applies only if you choose open access *after* acceptance.
+> **Fee vs. APC, do not conflate:** the Guide text read does not state a JET submission fee, but JET is a hybrid journal with a separate **open-access APC of USD 3,190** excluding taxes that applies only if you choose open access *after* acceptance.
 
 ---
 

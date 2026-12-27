@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at **Sociological Theory (ST)** — t
 
 This repository is opinionated. It is **not** a generic sociology-writing toolbox and it is **not** an empirical-sociology stack. It is an **ST-specific, theory-construction** stack covering theoretical-problem framing, tradition positioning, concept and proposition construction, argument validity, boundary conditions, conceptual exhibits, ASA house style, Manuscript Central submission, and the double-anonymous review.
 
-> Official basis checked 2026-06. Volatile specifics (editorial team, exact length/abstract limits, processing fee, ASA Style edition, portal URL) change; verify on the official ST / SAGE author page before submitting.
+> Official basis re-verified 2026-12-27. Volatile specifics (editorial team, exact length/abstract limits, processing fee, ASA Style edition, portal URL) change; verify on the official ST / SAGE author page before submitting.
 
 ---
 
@@ -34,7 +34,7 @@ ST imposes constraints that differ materially from empirical sociology journals 
 | Boundary conditions   | Stated as part of the theory                                  | Treated as contribution, not as a disclaimer                 |
 | Contribution          | Differentiated "before → after"; what theory can now *see*    | "Not differentiated from existing theory" is the top reject reason |
 | Figures               | Conceptual: mechanism diagrams, typologies, process models    | No data plots — every box a concept, every arrow earned      |
-| Length                | Max ~14,500 words **inclusive of footnotes, references, tables, figures, appendices** (verify) | References and footnotes are inside the cap     |
+| Length                | Max 14,500 words **inclusive of footnotes, references, tables, figures, appendices**; abstract fewer than 150 words | References and footnotes are inside the cap     |
 | Review                | Double-anonymous, multi-round (Manuscript Central)            | Multiple rounds are normal; the bar rises across rounds      |
 
 Generic "scientific writing" or empirical-sociology skill packs do not address these constraints.

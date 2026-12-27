@@ -1,8 +1,8 @@
 # IPSN Replication-Package Code Adapter
 
 This directory routes IPSN authors to the repository-level shared tooling. It stays deliberately
-thin: IPSN-specific *policy* (the IP/SPOTS tracks, double-blind review, CPS-IoT Week logistics, the
-Best Research Artifact Award, the SenSys merger) lives in the skills and in
+thin: IPSN-specific *policy* (the IP/SPOTS heritage, double-blind review, CPS-IoT Week logistics,
+artifact badges, the SenSys merger) lives in the skills and in
 [`../official-source-map.md`](../official-source-map.md); reusable *tooling* lives in the shared
 kits so packs do not carry diverging copies.
 
@@ -14,8 +14,8 @@ kits so packs do not carry diverging copies.
   — dependency-free smoke checker for package layout.
 - [`../../../shared-resources/submission-readiness/readiness-checklist.md`](../shared/submission-readiness/readiness-checklist.md)
   and [`../../../shared-resources/submission-readiness/response-to-referees.md`](../shared/submission-readiness/response-to-referees.md)
-  — generic pre-submission and response scaffolding; adapt the latter to the IPSN double-blind
-  rebuttal in [`../../skills/ipsn-author-response/SKILL.md`](../../skills/ipsn-author-response/SKILL.md).
+  — generic pre-submission and response scaffolding; adapt the latter to the SenSys
+  Response to Reviewers in [`../../skills/ipsn-author-response/SKILL.md`](../../skills/ipsn-author-response/SKILL.md).
 
 ## Typical use for an IPSN package
 

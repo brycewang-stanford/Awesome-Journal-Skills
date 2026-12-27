@@ -19,12 +19,12 @@ Advanced Materials editors desk-triage on **advance and impact before sending an
 
 ## Structure (one page, tight)
 
-1. **Submission line** — article type (Communication / Research Article), title, and that it is submitted to Advanced Materials.
+1. **Submission line** — article type (Research Article / Review / Perspective / Correspondence), title, and that it is submitted to Advanced Materials.
 2. **The advance in two sentences** — the new material / mechanism / property, stated plainly. Lead with the finding, not the background.
 3. **Why it is an advance, not an increment** — name the design rule or the trade-off it breaks; contrast explicitly with the prior state of the art (including your own prior work if relevant).
 4. **Why broad impact** — name the concrete out-of-subfield or device community that will build on this, and why. This is the leg most letters omit.
 5. **Evidence in brief** — the multi-technique characterization proves the structure–property claim, and the device is benchmarked against the best reported systems.
-6. **Housekeeping** — originality and not-under-consideration-elsewhere; any prior preprint (e.g. ChemRxiv/arXiv) disclosed; related manuscripts under review; suggested and opposed referees (see `advmat-referee-strategy`).
+6. **Housekeeping** — originality and not-under-consideration-elsewhere; any prior preprint (e.g. ChemRxiv/arXiv) disclosed; related manuscripts under review; if the paper was previously rejected by the journal, say so and explain in detail what changed (Wiley requires this, and resubmission needs the handling editor's consent); suggested and opposed referees (see `advmat-referee-strategy`).
 
 ## What makes the impact case land
 

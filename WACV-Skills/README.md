@@ -4,26 +4,21 @@ Twelve agent skills for papers targeting **WACV — the IEEE/CVF Winter Conferen
 Applications of Computer Vision**, the applications-first winter member of the Computer
 Vision Foundation's four-venue calendar (CVPR in summer, ICCV/ECCV in autumn, WACV in
 winter). The pack covers the whole arc of a WACV campaign as it actually runs: choosing the
-**Applications or Algorithms track**, deciding **which of two submission rounds** to enter,
-building constraint-aware evidence, clearing OpenReview's double-blind checks, writing the
-optional **one-page Round 1 rebuttal**, executing a **Revise-and-Resubmit** revision into
-the **no-rebuttal Round 2**, and landing the paper in CVF open access and IEEE Xplore.
+**Applications, Algorithms, or Evaluations & Datasets track**, deciding **which of two submission rounds** to enter,
+building constraint-aware evidence, clearing OpenReview's double-blind checks, executing a
+**Revise-and-Resubmit** revision with its **one-page rebuttal**, and landing the paper in CVF open access and IEEE Xplore.
 
-Official basis cross-checked on **2026-07-09**: the WACV 2027 Call for Papers, Author
-Guidelines, and Dates page; the WACV 2027 Round 1 / Round 2 OpenReview groups; the WACV 2026
-Author/Reviewer Guides and conference page; the IEEE Computer Society WACV call; CVF
-open-access and IEEE Xplore records; dblp; and the official `@wacv_official` account's posted
-round statistics. Direct fetches of `wacv.thecvf.com` and `openaccess.thecvf.com` were
-blocked (HTTP 403) in the verification environment, so official pages were read through
-search-engine renderings of the exact URLs and cross-checked against OpenReview, dblp, IEEE
-Xplore, and archived per-year WACV sites; the full trail — including everything still marked
+Official basis checked on **2026-12-27** by direct fetch: the WACV 2027 Call for Papers, Author
+Guidelines, author kit, Dates, Reviewer and Area Chair Guidelines, registration, venue and
+presentation pages, and the WACV 2026 author guide. The IEEE Computer Society call, CVF
+open-access and IEEE Xplore records, dblp, and the `@wacv_official` round statistics were last
+checked on 2026-07-09. The full trail — including everything still marked
 待核实 — is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
-**Cycle status:** WACV 2026 (Tucson, March 6-10, 2026) is the most recent completed cycle
-and supplies the verified formatting anchors. The **WACV 2027 cycle is live and mid-flight**:
-as of 2026-07-09 the Round 1 paper deadline (reported June 26, 2026) has passed and we are
-inside the Round 1 review window, with the Round 2 deadline (reported August 28, 2026)
-imminent. The exact 2027 conference dates and host city are still 待核实.
+**Cycle status (2026-12-27):** WACV 2027 (January 4-8, 2027, Hilton Orlando Lake Buena Vista,
+Florida) is the latest published call. Both submission rounds are decided and camera-ready is
+closed. No WACV 2028 dates or rules are published yet, so treat everything below as the 2027
+rules, not the next ones.
 
 ## What makes WACV unlike its CVF siblings
 
@@ -37,12 +32,13 @@ share:
 - **The revision lap is the main event.** In WACV 2025's Round 1, of 1,381 submissions
   roughly 12% were accepted outright, ~37% rejected, and **~51% invited to revise** — most
   papers are decided in the Revise-and-Resubmit lap, not the first review.
-- **The rebuttal exists only in Round 1.** Authors may file an optional one-page rebuttal
-  after Round 1 reviews; **Round 2 has no rebuttal**, so a rushed revision cannot be argued
-  back later.
-- **Two tracks, two review criteria.** An **Applications track** (judged on systems-level
-  innovation, domain novelty, and comparative assessment under real constraints) and an
-  **Algorithms track** (judged on algorithmic novelty and matched-baseline evaluation).
+- **The rebuttal travels with the revision.** Round 1 reviews and decisions arrive together. A
+  paper invited to revise returns with a revised PDF and a **one-page rebuttal**; new Round 2
+  papers get **no rebuttal**, and a Round 1 reject cannot re-enter as a new Round 2 paper.
+- **Three tracks, three review criteria.** An **Applications track** (judged on systems-level
+  innovation, domain novelty, and comparative assessment under real constraints), an
+  **Algorithms track** (judged on algorithmic novelty and matched-baseline evaluation), and,
+  new in 2027, an **Evaluations & Datasets track** (datasets, benchmarks, evaluation practice).
   Authors pick one primary track, and the choice reshapes the first page.
 - **Applications-first identity.** WACV exists to review computer vision that works under
   real-world constraints — low-power inference, data scarcity, in-the-wild robustness — not
@@ -50,15 +46,15 @@ share:
 - **Familiar CVF plumbing.** Eight pages including figures and tables (references-only
   overflow), double-blind OpenReview submission with a valid-profile-or-desk-reject rule, an
   anonymized supplement, and dual publication in CVF open access (free, watermarked) plus
-  IEEE Xplore (version of record). No article-processing charge; chairs rotate each edition,
+  IEEE Xplore (version of record). The 2027 kit says "no extra page charges"; chairs rotate each edition,
   so there is no standing editor-in-chief.
 
 ## Skills
 
 | Skill | What it does |
 | --- | --- |
-| [`wacv-topic-selection`](skills/wacv-topic-selection/SKILL.md) | Test whether a project is an applications-under-constraint contribution, route between WACV and CVPR/ICCV/ECCV/3DV/journals, and choose the Applications vs Algorithms track. |
-| [`wacv-workflow`](skills/wacv-workflow/SKILL.md) | Run the branching two-round calendar: round/track choice, Round 1 submission and rebuttal, the Accept/Revise-and-Resubmit/Reject fork, the Round 2 revision, camera-ready, and the winter conference. |
+| [`wacv-topic-selection`](skills/wacv-topic-selection/SKILL.md) | Test whether a project is an applications-under-constraint contribution, route between WACV and CVPR/ICCV/ECCV/3DV/journals, and choose among the three tracks. |
+| [`wacv-workflow`](skills/wacv-workflow/SKILL.md) | Run the branching two-round calendar: round/track choice, Round 1 submission, the Accept/Revise-and-Resubmit/Reject fork, the revision with its one-page rebuttal, camera-ready, and the winter conference. |
 | [`wacv-writing-style`](skills/wacv-writing-style/SKILL.md) | Write the first page for your track and for the two-round reviewer, so the obvious revision question is answered before it is asked. |
 | [`wacv-related-work`](skills/wacv-related-work/SKILL.md) | Cover the vision, sibling-venue, concurrent, and application-domain shelves; keep self-citations double-blind; verify cited "WACV papers" are WACV papers. |
 | [`wacv-experiments`](skills/wacv-experiments/SKILL.md) | Build track-appropriate evidence — constraint-aware systems results or matched-baseline novelty — with comparative assessment and honest uncertainty. |
@@ -66,17 +62,17 @@ share:
 | [`wacv-supplementary`](skills/wacv-supplementary/SKILL.md) | Split content between the 8-page body and the anonymized supplement; package videos as evidence without breaking double-blind. |
 | [`wacv-artifact-evaluation`](skills/wacv-artifact-evaluation/SKILL.md) | Build the sealed anonymous review artifact and the public release, including constraint reproduction and dataset licensing. |
 | [`wacv-submission`](skills/wacv-submission/SKILL.md) | Final OpenReview audit: round and track fields, profiles, page cap, anonymity sweep, dual submission, desk-reject triage. |
-| [`wacv-review-process`](skills/wacv-review-process/SKILL.md) | Model the two-round pipeline, the three Round 1 recommendations, the no-rebuttal Round 2, and where author leverage actually exists. |
-| [`wacv-author-response`](skills/wacv-author-response/SKILL.md) | Write the one-page Round 1 rebuttal and, separately, the Revise-and-Resubmit change summary that carries a paper into Round 2. |
+| [`wacv-review-process`](skills/wacv-review-process/SKILL.md) | Model the two-round pipeline, the three Round 1 recommendations, the revision-only rebuttal, and where author leverage actually exists. |
+| [`wacv-author-response`](skills/wacv-author-response/SKILL.md) | Build the Revise-and-Resubmit package: the revised paper plus the one-page rebuttal that shows the area chair what changed. |
 | [`wacv-camera-ready`](skills/wacv-camera-ready/SKILL.md) | Deliver the version of record: de-anonymization, real links, dataset release, CVF/IEEE dual publication, and the winter presentation. |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Thirteen official sources with access dates, the verified two-round and formatting facts, the access-method disclosure, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Seventeen official sources with access dates, the verified two-round and formatting facts, the access-method disclosure, and the explicit 待核实 list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces (both OpenReview round groups) plus five author-side verification passes. |
-| [`resources/exemplars/library.md`](resources/exemplars/library.md) | Metadata-verified WACV papers across the two tracks (GeoDiffuser, Re-Evaluating LiDAR Scene Flow), plus a sibling-venue misattribution guard. |
+| [`resources/exemplars/library.md`](resources/exemplars/library.md) | Metadata-verified WACV papers across the Applications and Algorithms tracks (GeoDiffuser, Re-Evaluating LiDAR Scene Flow), plus a sibling-venue misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional applications-track first page rebuilt for the two-round reviewer, before → after. |
 | [`resources/code/README.md`](resources/code/README.md) | Adapter to the shared ML-conference reproducibility kit, with WACV-only notes on round-syncing and constraint reproduction. |
 
@@ -124,14 +120,13 @@ WACV-Skills/
 Three classes of statement are kept distinguishable throughout the pack:
 
 1. **Verified facts** — trace to a numbered source in the source map (the two-round model
-   and its three Round 1 outcomes, the 8-page-including-figures cap, the double-blind
+   and its three Round 1 outcomes, the 2027 dates and tracks, the 8-page-including-figures cap, the double-blind
    OpenReview rule, the WACV 2025 Round 1 statistics, the CVF/IEEE dual publication).
 2. **Reported facts** — consistent secondary or single-first-party sources, labeled as such
-   (the reported WACV 2027 round dates read via search rendering, blended acceptance-rate
+   (blended acceptance-rate
    bands, best-paper designations beyond the verified GeoDiffuser item).
-3. **Unverifiable-at-check-time items** — explicitly 待核实 (the exact WACV 2027 conference
-   dates and city, supplementary size caps, camera-ready page allowance and forms,
-   presentation obligations, any AI-disclosure requirement).
+3. **Unverifiable-at-check-time items** — explicitly 待核实 (whether camera-ready grants an extra
+   page, detailed camera-ready steps, and everything about WACV 2028).
 
 If a skill states class-2/3 material as class 1, treat it as a bug and fix it against the
 live official pages.
@@ -141,9 +136,9 @@ live official pages.
 - Every date and rule here is a **cycle snapshot**. WACV policies are re-set annually by
   rotating chairs — reopen `wacv.thecvf.com` for the current cycle, and remember it runs
   **two OpenReview groups**, before deadline-sensitive advice.
-- The reported WACV 2027 round dates were read through search renderings; reconfirm them on
-  the live Dates page, and treat the conference dates/city as 待核实.
-- The two-round model, the three Round 1 outcomes, and the Applications/Algorithms split are
+- WACV 2027's own pages disagree on a few decision dates (October 9 vs October 14, 2026); the
+  source map records both.
+- The two-round model, the three Round 1 outcomes, and the track structure are
   the load-bearing distinctives — if a future cycle changes them, most of this pack must be
   re-reasoned, not just re-dated.
 - When adding exemplars, follow the verification recipe at the bottom of

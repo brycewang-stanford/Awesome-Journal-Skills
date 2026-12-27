@@ -32,10 +32,10 @@ Because environmental variation is spatial, a map often does identification work
 ## House-style and craft rules
 
 1. **Translate to welfare units in the exhibit.** Report the implied dollar damage, $ WTP, or % capitalization in the table or note — not just a regression coefficient the reader must convert.
-2. **Show uncertainty as CIs, not just stars.** Confidence intervals and standard errors communicate magnitude; report them prominently. Significance stars are acceptable in Elsevier style but must never substitute for the magnitude and its CI.
+2. **Show uncertainty as CIs, not just stars.** Confidence intervals and standard errors communicate magnitude; report them prominently. The JEEM guide states no rule on significance stars, but they must never substitute for the magnitude and its CI.
 3. **Make maps honest.** State the projection, the unit, and the color scale; avoid rainbow scales that exaggerate; show the treatment and the outcome on comparable geographies.
 4. **Self-contained notes.** Each table/figure note states the sample, the unit of observation, the clustering/spatial-SE choice, and the estimand — a referee should not need the text to read the exhibit.
-5. **Follow the Elsevier/JEEM mechanics** (检索于 2026-06；以官网为准): high-resolution figures, color used meaningfully, consistent decimal places, units in column headers. Re-check the current artwork and table guidance in the guide for authors.
+5. **Follow the Elsevier/JEEM mechanics** (检索于 2026-12-27；以官网为准): editable tables without vertical rules or shading, figures as separate files, high-resolution figures, color used meaningfully, consistent decimal places, units in column headers. Re-check the current artwork and table guidance in the guide for authors.
 
 ## Showing nonlinearity in dose-response
 
@@ -60,7 +60,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - [ ] Maps state projection, unit, and a non-misleading color scale
 - [ ] Every table/figure note is self-contained (sample, unit, SE choice, estimand)
 - [ ] Decimal places, units, and variable labels are consistent across exhibits
-- [ ] Figure resolution and format meet current Elsevier artwork specs (待核实)
+- [ ] Figures are vector EPS/PDF, or TIFF/JPG/PNG at ≥300 dpi (halftones), ≥500 dpi (combinations), ≥1000 dpi (line art)
 
 ## Worked vignette (illustrative)
 
@@ -72,7 +72,7 @@ The single most common JEEM exhibit failure is leaving the result as a regressio
 
 ## Significance stars vs. magnitude
 
-Elsevier house style permits significance stars, and JEEM does not ban them — but at this journal the persuasive object is the *magnitude and its uncertainty*, not the asterisk. Lead with the point estimate and its confidence interval in interpretable (welfare) units; let stars, if used, be a secondary cue. A table where the reader's eye lands on a row of asterisks instead of on a dollar damage or a WTP has buried the contribution. The discipline is the same as in the robustness suite: show that the welfare-relevant number is both economically meaningful and precisely estimated, and let the reader judge significance from the interval.
+The JEEM guide states no rule for or against significance stars — but at this journal the persuasive object is the *magnitude and its uncertainty*, not the asterisk. Lead with the point estimate and its confidence interval in interpretable (welfare) units; let stars, if used, be a secondary cue. A table where the reader's eye lands on a row of asterisks instead of on a dollar damage or a WTP has buried the contribution. The discipline is the same as in the robustness suite: show that the welfare-relevant number is both economically meaningful and precisely estimated, and let the reader judge significance from the interval.
 
 ## Anti-patterns
 

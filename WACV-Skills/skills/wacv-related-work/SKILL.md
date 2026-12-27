@@ -8,7 +8,7 @@ description: Use when writing or auditing a WACV related-work section, covering 
 Use this to position a WACV paper so reviewers see the gap it fills, not a wall of
 citations. WACV's applications identity adds a shelf most vision venues underweight — the
 **domain literature** — and its two-round model means a thin related-work section is a
-predictable revision request. Facts are the WACV 2026/2027 cycles as read on 2026-07-09.
+predictable revision request. Facts are the WACV 2027 cycle as read on 2026-12-27.
 
 ## The shelves to cover
 
@@ -41,10 +41,15 @@ For each closely related recent preprint/paper:
                                             or ignore it. Reviewers know the arXiv timeline.
 ```
 
+The 2027 rules protect you here: authors need not compare with recent arXiv reports (but must cite
+those that inspired them), and failing to cite or beat one should not be the sole ground for
+rejection. Cite the published version when a preprint has one, and check every entry: papers
+citing non-existent material may be rejected without review.
+
 ## Double-blind self-citation
 
 Cite your own prior work in the **third person** ("Prior work [12] showed…"), never "our
-previous paper." Keep repository and project-page links out of the submission. A revised
+previous paper." An unreviewed arXiv version of the same submission need not be cited. Keep repository and project-page links out of the submission. A revised
 Round 2 paper must stay just as anonymous as the Round 1 version — do not let a revision
 reintroduce an identifying citation.
 

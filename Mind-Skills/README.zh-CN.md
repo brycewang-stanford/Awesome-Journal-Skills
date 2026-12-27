@@ -34,11 +34,11 @@ Mind 的约束不同于经验类期刊，也不同于泛用写作指南：
 | 唯一标准 | **质量**——不排除任何领域、风格、学派 | 题材是否时髦无济于事；论证必须出色 |
 | 出版方 / 所有者 | **牛津大学出版社** / **Mind 学会** | 通过 **ScholarOne** 投稿 |
 | 评审模式 | **三向匿名（triple-anonymous）** | 编辑与审稿人均不知作者；须按匿名准备 |
-| 准备门槛 | **未按匿名评审准备的稿件不会被阅读** | 去除自我指认的引用与致谢 |
-| 篇幅 | 论文**约 8,000 词**；摘要**50–200 词**（刊出版） | 一个干净的论点胜过三个半成品 |
-| 投稿限制 | **同一通讯作者每 12 个月仅可投一篇论文** | 选你最强的那一篇 |
-| 评审稿格式 | **须加行号**；Word 或 PDF + 高清图片 | 上传前加行号（LaTeX `lineno` / Word） |
-| 体例 | **MIND house style**（MIND Stylesheet），接受后采用 | 泛用 Chicago/APA 导出并非该体例 |
+| 准备门槛 | 编辑部在分配编辑前**先检查匿名化与行号** | 以第三人称引用自己的论文；不写致谢与资助信息 |
+| 篇幅 | **无正式字数上限**（原 8,000 词上限已取消），但篇幅须与论点**相称**；摘要 **50–200 词** | 一个干净的论点胜过三个半成品 |
+| 投稿限制 | **同一通讯作者每 12 个月仅可投一篇论文**；未受邀的重投稿不予阅读 | 选你最强的那一篇 |
+| 评审稿格式 | **须加全文连续行号**；PDF 或 Word，最好为单一文件 | 上传前加行号（LaTeX `lineno` / Word） |
+| 体例 | 接受后采用 **MIND house style**；初投时任何前后一致的格式均可 | 泛用 Chicago/APA 导出并非该体例 |
 | 费用 | 未列**投稿费**；接受后有可选开放获取收费 | 不要预算投稿费 |
 
 易变的具体信息（编辑与任期、确切上限、开放获取收费、体例细节、所收稿件类型）会变化——未直接核实项
@@ -47,10 +47,10 @@ Mind 的约束不同于经验类期刊，也不同于泛用写作指南：
 
 ### Mind 发表的稿件类型
 
-- **Articles（论文）**——原创、独立成立的论证，**约 8,000 词**；主力形式。
-- **Discussions（讨论）**——针对某篇已发表论文的简短、精准回应。
-- **Book reviews（书评）**——对学科近期著作的评价性综述。
-- **Critical notices（评论性述评）**——对某书较长篇幅的回应，并发展作者**自己的**观点。
+- **Articles（论文）**——原创、独立成立的论证；无正式字数上限，以约 8,000 词为参照；主力形式。
+- **Discussions（讨论）**——针对**曾在 Mind 发表**的作品的简短讨论；以 4,000 词为上限参考。
+- **Book reviews（书评）**——对近期著作的评价性综述；**仅限约稿**，不超过 4,000 词。
+- **Critical notices（评论性述评）**——对某书较长篇幅的回应，并发展作者**自己的**观点；**仅限约稿**，不超过 6,000 词。
 
 ---
 
@@ -125,16 +125,16 @@ mind-revision-and-response
 | `mind-thesis-and-argument` | 陈述论点；构建有效、可靠的论证（前提 → 结论） |
 | `mind-objections-and-replies` | 预设最强反驳；反驳、让步并限定、或承担代价 |
 | `mind-conceptual-analysis-and-method` | 精确概念、区分、思想实验、简约、方法选择 |
-| `mind-structure-and-exposition` | 在约 8,000 词内编排，使论证清晰展开 |
+| `mind-structure-and-exposition` | 以与论点相称的篇幅编排，使论证清晰展开 |
 | `mind-writing-style` | 面向广大读者的清晰文字；对技术内容作非形式化解说 |
-| `mind-citation-and-style` | MIND house style / Stylesheet；行号；匿名化引用 |
+| `mind-citation-and-style` | MIND house style；行号；匿名化引用 |
 | `mind-review-process` | 三向匿名评审、质量唯一标准、专家审稿、预期 |
-| `mind-submission` | ScholarOne 投稿前检查（匿名化、字数/摘要上限、行号、规则） |
+| `mind-submission` | ScholarOne 投稿前检查（匿名化、篇幅、摘要、行号、规则） |
 | `mind-revision-and-response` | 回应专家审稿意见而不稀释论点 |
 
 ### 资源
 
-- [`resources/external_tools.md`](resources/external_tools.md) — 哲学参考工具（SEP / IEP / PhilPapers / JSTOR）、逻辑与论证图工具、LaTeX `lineno`、MIND Stylesheet
+- [`resources/external_tools.md`](resources/external_tools.md) — 哲学参考工具（SEP / IEP / PhilPapers / JSTOR）、逻辑与论证图工具、LaTeX `lineno`、MIND house style
 - [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / Mind 官方 URL，未核实项标 待核实
 
 ---

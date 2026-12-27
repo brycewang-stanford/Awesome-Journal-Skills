@@ -15,8 +15,8 @@ HPCA runs a **double-blind** review. After the late-July gate, papers are assign
 program-committee reviewers, reviews are written through the autumn, and — in recent
 cycles — authors get a **single combined rebuttal/revision window**: one period in
 which you both respond to reviews and may revise the paper, rather than two separate
-review rounds. Decisions follow a program-committee meeting; HPCA 2027's reported
-notification is November 6, 2026 (待核实 the exact rebuttal window).
+review rounds. Decisions follow a program-committee meeting. For HPCA 2027 the window
+ran **September 28 - October 11, 2026** and notification was November 6, 2026.
 
 ## What the single window means
 
@@ -52,10 +52,10 @@ the deciding one loses.
 ## Confidentiality and preprints
 
 Reviews and PC discussion are confidential; do not solicit or reveal reviewer
-identities, and do not de-anonymize yourself mid-cycle. Recent HPCA guidance asks PC
-members not to penalize arXiv/CAL preprints, so a preprint is allowed — but posting
-one that reveals authorship does not change the double-blind obligation on the
-submission itself.
+identities, and do not de-anonymize yourself mid-cycle. The 2027 call allows arXiv and
+CAL versions and says the chairs will advise PC members not to consider them, but it
+asks authors to modify the title for HPCA. A public preprint does not change the
+double-blind obligation on the submission itself.
 
 ## Expectation-setting pass
 
@@ -77,4 +77,4 @@ submission itself.
 ```
 
 Reopen the current CFP for the exact review calendar and window dates — the pipeline
-timing is per-edition and was unconfirmed for 2027 at pack time.
+timing is per-edition; the dates above are HPCA 2027's.

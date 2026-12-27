@@ -1,6 +1,6 @@
 ---
 name: conbio-workflow
-description: Use as the entry point for any Conservation Biology manuscript. Routes to the right conbio sub-skill based on where you are in the science lifecycle and which article type (Contributed Paper, Research Note, Review, Essay, Conservation Practice and Policy, Comment) fits. It dispatches; it does not draft content.
+description: Use as the entry point for any Conservation Biology manuscript. Routes to the right conbio sub-skill based on where you are in the science lifecycle and which article type (Contributed Paper, Research Letter, Review, Essay, Practice and Policy, Methods, Comment) fits. It dispatches; it does not draft content.
 ---
 
 # Conservation Biology Workflow Router (conbio-workflow)
@@ -21,11 +21,11 @@ transferable implications for the conservation of biological diversity**, not ju
 
 | Situation | Article type | Route to |
 |-----------|--------------|----------|
-| Full empirical study, IMRAD, broad relevance | **Contributed Paper** (7,000 words in current Wiley listings) | normal pipeline below |
-| Focused or preliminary result | **Research Note** | normal pipeline, tighter scope |
+| Full empirical study, IMRAD, broad relevance | **Contributed Paper** (7,000 words) | normal pipeline below |
+| Focused or preliminary result | **Research Letter** (3,500 words) | normal pipeline, tighter scope |
 | Synthesis of a well-developed literature | **Review** | `conbio-literature-positioning` + `conbio-writing-style` |
 | Forward-looking argument on a conservation issue | **Essay** | `conbio-conservation-relevance-and-implications` |
-| Applied tools, policy, or management lessons | **Conservation Practice and Policy** | `conbio-study-design` + relevance |
+| Applied tools, policy, or management lessons | **Practice and Policy** | `conbio-study-design` + relevance |
 | Response to a published paper | **Comment** | `conbio-literature-positioning` |
 
 > Use the live Instructions for Authors page for upload-week per-type limits and article-type
@@ -59,13 +59,13 @@ Iterate: most papers loop design ↔ analysis ↔ relevance several times before
 
 The first question decides the whole route, so resolve these edge cases before dispatching:
 
-- **Contributed Paper vs. Research Note** — if the study answers one focused question or reports a
-  preliminary result, route to Note and hold its scope tight; do not pad it toward the ~7,000-word
+- **Contributed Paper vs. Research Letter** — if the study answers one focused question or reports a
+  preliminary result, route to Research Letter and hold its scope tight; do not pad it toward the ~7,000-word
   Contributed-Paper benchmark just to look complete.
 - **Contributed Paper vs. Essay** — if the contribution is a *forward-looking argument* grounded in
   existing evidence rather than a new dataset, it is an Essay; send it to
   `conbio-conservation-relevance-and-implications` to sharpen the thesis.
-- **Contributed Paper vs. Conservation Practice and Policy** — an applied tool, management lesson, or
+- **Contributed Paper vs. Practice and Policy** — an applied tool, management lesson, or
   policy analysis fits Practice and Policy; lead with `conbio-study-design` plus relevance.
 - **Review vs. everything else** — only route to Review when the literature is well-developed enough to
   synthesize; a thin literature is an Essay or an empirical paper, not a Review.
@@ -89,7 +89,7 @@ unresolved fit problem wastes the pass.
 
 - Treating a sound-but-inconsequential study as publishable — the journal demands conservation relevance
 - Forcing every study into one statistical template (match design to the ecological question)
-- Padding a Research Note into a Contributed Paper, or vice versa
+- Padding a Research Letter into a Contributed Paper, or vice versa
 - Polishing writing-style before the design ↔ relevance loop has converged
 - Leaving the data/code archive until acceptance instead of building it as you go
 
@@ -109,7 +109,7 @@ Treat this skill as an executable review pass, not a prose hint. First lock the 
 
 ```
 【Stage】idea / positioning / design / analysis / exhibits / data-policy / writing / relevance / review / submit / revise
-【Article type】Contributed Paper / Research Note / Review / Essay / Practice & Policy / Comment
+【Article type】Contributed Paper / Research Letter / Review / Essay / Practice & Policy / Methods / Comment
 【Route to】conbio-<skill>
 【Why】one line
 【Then】the next skill after that

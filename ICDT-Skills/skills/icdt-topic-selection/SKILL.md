@@ -24,8 +24,8 @@ data-management payoff. Use the finer signals below and the live deadlines to ch
 
 | Signal in your project | Better home | Why |
 |---|---|---|
-| Foundational data-management theorem; you want European co-location and the next ICDT cycle is nearer | **ICDT** | Two-cycle LIPIcs venue with a Cycle-1 revision option; co-located with EDBT |
-| Same kind of theorem, but PODS's single annual cycle lands better or you want the SIGMOD stage | **PODS** | The other database-theory flagship; ACM PACMMOD, co-located with SIGMOD |
+| Foundational data-management theorem; you want European co-location and the next ICDT cycle is nearer | **ICDT** | Two-cycle LIPIcs venue with no revision round; co-located with EDBT |
+| Same kind of theorem, but one of PODS's two cycles lands better, you want its revision phase, or you want the SIGMOD stage | **PODS** | The other database-theory flagship; ACM PACMMOD, co-located with SIGMOD |
 | The contribution is a *system*, an algorithm with an experimental evaluation, or a benchmark | **EDBT** (co-located) or a systems venue | Experimental data management, not a theorem — the reproducibility track lives here |
 | The core is generic finite model theory / logic with no data-management consequence | **LICS / ICALP / STACS** | EATCS/logic venues reward the theory itself; ICDT wants the querying/constraints payoff |
 | The result is too long, or wants a full journal treatment with all proofs | **ACM TODS / LMCS / TheoretiCS** | Journals with no page ceiling; some are the natural home for the extended version |
@@ -36,8 +36,8 @@ data-management payoff. Use the finer signals below and the live deadlines to ch
 - **A theorem about querying or data.** A new expressiveness result, a tight complexity bound for
   evaluating a query language, a decidability/undecidability result for a class of constraints, a
   dichotomy — with the database-theory consequence stated, not implied.
-- **Matching upper and lower bounds** where the field expects them; a one-sided bound is often a
-  "revise," not an accept.
+- **Matching upper and lower bounds** where the field expects them; a one-sided bound
+  invites a reject, and ICDT has no revision round in which to add the other side.
 - **A model that connects to data management.** Finite structures, relational/graph/semistructured
   data models, incomplete or inconsistent databases, provenance semirings, integration mappings —
   the "database" in the name is load-bearing.
@@ -58,7 +58,7 @@ data-management payoff. Use the finer signals below and the live deadlines to ch
 
 An idea sits at different doors depending on how finished the proof is. A conjecture with partial
 evidence is a workshop or "in action" contribution, not a regular ICDT paper; a theorem with a gap
-you can close belongs in **Cycle 1** where the revision option exists; a fully worked, book-length
+you can close should wait for the **next cycle**, because no revision round exists; a fully worked, book-length
 treatment belongs in a **journal**. Submitting a one-sided bound when the field expects a matching
 one costs a cycle.
 
@@ -70,7 +70,8 @@ one costs a cycle.
 [Citations] is your bibliography majority ICDT/PODS/LICS/TODS/LMCS?
            -> majority systems venues => you may actually have an EDBT/SIGMOD paper
 [Calendar] compare the next ICDT cycle deadline with the PODS deadline and journal timelines
-           -> route to the nearest honest fit; ICDT's two cycles give you two shots a year
+           -> route to the nearest honest fit; ICDT has two deadlines a year, but a Cycle-1
+              reject cannot go to Cycle 2 unless the reviewers ask for it
 ```
 
 ## Decision procedure

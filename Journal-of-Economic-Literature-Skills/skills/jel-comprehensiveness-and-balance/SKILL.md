@@ -14,13 +14,15 @@ description: Use when calibrating completeness vs. selectivity and ensuring fair
 
 ## Completeness vs. selectivity: the JEL contract
 
-A JEL survey must be **comprehensive in coverage** yet **selective in emphasis**. The reader should trust that nothing important is missing, while the prose foregrounds what matters. Resolve the tension by **tiering** the corpus:
+JEL's own guidance asks for **selective coverage**: "It is not necessary to cite every paper in an area"; the reader relies on the author to pick out the work that is important and convincing (检索于 2026-12-27). It also says a good synthesis has a **point of view, clearly acknowledged**, with opposing views explained fairly. So read comprehensively, but select in what you cite as well as in what you discuss.
+
+A JEL survey must be **comprehensive in its reading** yet **selective in emphasis**. The reader should trust that nothing important is missing, while the prose foregrounds what matters. Resolve the tension by **tiering** the corpus:
 
 | Tier | Treatment |
 |------|-----------|
 | **Foundational / field-defining** | discussed in the text, with what they established and their limits |
 | **Important contributions** | grouped and weighed within the framework's cells; cited with their finding |
-| **Confirmatory / incremental** | cited in clusters ("see also …") to demonstrate coverage without bloating prose |
+| **Confirmatory / incremental** | cited in short clusters ("see also …") where they add support; leave out what adds nothing |
 | **Tangential** | cited only where they bear on a specific claim; not every adjacent paper belongs |
 
 Comprehensiveness is proven by the *citation set* (the saturation log from `jel-literature-synthesis`); selectivity is exercised in the *prose*. A survey that discusses every paper at equal length has abdicated the editorial judgment that is its value.

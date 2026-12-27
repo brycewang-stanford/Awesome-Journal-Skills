@@ -27,8 +27,8 @@ the editor's desk.
    how they interpret *their* system because of your result?
 3. **Decisiveness.** Does the dataset actually discriminate between competing hypotheses, or is it
    consistent with all of them?
-4. **Letter economy.** Can the advance be delivered in a main text near the ~6,500-word cap (re-check
-   on the official site) with a handful of figures? If not, the venue or the scope is wrong.
+4. **Letter economy.** Can the advance be delivered in a main text within the 6,500-word cap, with at
+   most 10 figures and tables together? If not, the venue or the scope is wrong.
 
 ## Fit-versus-redirect decision table
 

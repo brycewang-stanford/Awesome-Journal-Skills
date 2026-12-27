@@ -57,12 +57,13 @@ is specialist, descriptive, or already preempted.
 ## Track sizing
 
 - **Article** — original, ambitious scholarship; encouraged **< 25,000 words incl. footnotes**
-  (~50 Journal pages) (检索于 2026-06；以官网为准).
+  (~50 Journal pages) (检索于 2026-12-27；以官网为准).
 - **Essay** — a pointed contribution; encouraged **< 15,000 words incl. footnotes** (~30 pages).
-- **Feature** — curated set / symposium; coordinate with editors via `ylj-placement-strategy`.
-- **Note / Comment** — **Yale Law students only**; route to `ylj-student-editor-review` for the Notes
-  Development process and the first-time word caps.
-- **Forum** — short, timely online piece, encouraged **< 10,000 words incl. footnotes** (~20 pages).
+- **Feature** — **solicitation-only**; YLJ no longer accepts Features submissions.
+- **Book Review** — encouraged **< 10,000 words incl. footnotes**; proposals or full drafts.
+- **Note / Comment** — **Yale Law students only**; route to `ylj-student-editor-review` for the
+  Development Editor process and the first-time word limits.
+- **Forum** — short, timely online piece, encouraged **6,000–10,000 words incl. footnotes** (~20 pages at the top).
 
 ## Checklist
 

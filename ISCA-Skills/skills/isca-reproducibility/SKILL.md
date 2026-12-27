@@ -71,14 +71,14 @@ artifact: a full configuration table (structures, sizes, latencies, DRAM
 timing), the workload list with inputs and build flags summarized, the region/
 warm-up policy, and a variability statement wherever hardware was measured. Under
 double-blind rules the repository link, if given, must be fully anonymized
-(verified 2026 rule — see `isca-submission`); the common pattern is an
+(verified rule — see `isca-submission`); the common pattern is an
 anonymized-mirror link at submission, replaced by the real archival link in the
 camera-ready.
 
 ## Resurrectability: the February requirement
 
-The 2026 cycle's rebuttal/revision window (Feb 16 - Mar 6) arrived three months
-after submission. Teams whose environment had rotted — simulator tree no longer
+The rebuttal/revision window (Feb 16 - Mar 8, 2027; Feb 16 - Mar 6 in 2026) arrives
+three months after submission. Teams whose environment had rotted — simulator tree no longer
 building, cluster images recycled, workload binaries lost — entered the window
 unable to run the experiments that would have saved the paper. Protocol:
 
@@ -121,6 +121,6 @@ unable to run the experiments that would have saved the paper. Protocol:
 | Hardware-state records | Reviewer variance questions, Functional-badge documentation |
 | `METHODS.md` running log | Every "why did we choose X" question from reviewers and evaluators |
 
-Venue facts (AE program, badging, double-blind link rule) verified 2026-07-08 in
+Venue facts (AE program, badging, double-blind link rule) verified 2026-12-27 in
 `../../resources/official-source-map.md`; the engineering protocol above is
 community best practice, applicable regardless of cycle.

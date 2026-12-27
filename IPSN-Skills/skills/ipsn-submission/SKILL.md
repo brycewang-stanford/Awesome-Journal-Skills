@@ -1,36 +1,39 @@
 ---
 name: ipsn-submission
-description: Use when auditing an IPSN-lineage submission for HotCRP readiness, covering the IP-vs-SPOTS track choice, the ACM Primary Article Template and ≤12-page inclusive budget, the double-blind sweep for hardware/deployment papers, dataset/artifact links, and desk-reject triage — routed to the current successor (SenSys) call because IPSN no longer runs standalone.
+description: Use when auditing an IPSN-lineage submission for HotCRP readiness, covering the IP-style vs SPOTS-style framing, the ACM two-column template and the 12-page budget, the double-blind sweep for hardware/deployment papers, dataset/artifact links, and desk-reject triage — routed to the current successor (SenSys) call because IPSN no longer runs standalone.
 ---
 
 # IPSN Submission
 
-Run this audit before uploading. IPSN research papers were **double-blind**, on the **ACM Primary
-Article Template**, **≤12 pages** inclusive of everything, submitted through **HotCRP** — and split
-into the **IP** and **SPOTS** tracks. IPSN merged into **SenSys (Embedded AI and Sensing Systems)**
-from 2025-2026, so reopen the current SenSys call first: the numbers below are the IPSN 2024 (23rd,
-Hong Kong) snapshot read on 2026-07-09 (see `resources/official-source-map.md`) and the successor may
-differ (SenSys 2026 posted full 12 / short 6 pages).
+Run this audit before uploading. IPSN merged into **SenSys (Embedded AI and Sensing Systems)** from
+2025-2026, so the rules that bind you are the SenSys rules. The numbers below are the SenSys 2027 call,
+with IPSN 2024 for comparison, both re-read on 2026-12-27 (see `resources/official-source-map.md`).
+Both SenSys 2027 deadlines have passed and no SenSys 2028 call is published, so reopen the live call
+first. Both venues are **double-blind**, use the **ACM** template, and submit through **HotCRP**.
 
-## Pick the track before the PDF
+## Settle the framing before the PDF
 
-- **IP track** (Information Processing): algorithms, estimation, signal processing, inference,
+IPSN once had two tracks. The 2015 call was the last to name them, IPSN 2024 had none, and the SenSys
+2027 call has none. Use them as a framing test, not as a form field:
+
+- **IP style** (Information Processing): algorithms, estimation, signal processing, inference,
   learning, localization. Reviewed by method reviewers who check soundness, baselines, and whether
   the information-processing claim holds.
-- **SPOTS track** (Sensor Platforms, Tools and Design Methods): hardware, embedded software, tools,
+- **SPOTS style** (Sensor Platforms, Tools and Design Methods): hardware, embedded software, tools,
   measurement, deployments. Reviewed for reusability, measured design trade-offs, and real-system
   evidence.
 
-A mis-tracked paper draws the wrong reviewers and loses on the wrong axis. Confirm whether the
-successor keeps this split or uses a single track with categories (待核实).
+In SenSys 2027 your topic choices steer the reviewer pool instead. The one separate category is
+Visions, Experiences, Tools, Datasets, and Benchmarks, which can be a full or a short paper.
 
 ## Format and page budget
 
-- **ACM Primary Article Template**, unmodified, two-column, **9 pt** (IPSN 2024). This is a compact
+- **ACM `acmart.cls`, `sigconf` preferred**, unmodified, two-column, **9 pt** (SenSys 2027; IPSN 2024 was the same). This is a compact
   two-column budget — not FSE's generous single-column journal budget; do not carry that habit over.
-- **Page budget (verify per cycle):** IPSN 2024 posted **≤12 pages inclusive** of figures, tables,
-  and references — there is no separate reference allowance. SenSys 2026 posted **12** (full) / **6**
-  (short). Everything a reviewer must read to judge the paper lives inside the budget.
+- **Page budget (verify per cycle):** SenSys 2027 allows **≤12 pages** (full) or **≤6** (short, only in
+  the category above), with **references and optional appendices unlimited and outside the cap**. IPSN
+  2024 counted references inside its 12 pages; that no longer applies. Reviewers need not read
+  appendices, so everything needed to judge the paper lives inside the budget.
 - Margins, font, and column layout are fixed by the template; editorial compression, not template
   tampering, recovers space.
 
@@ -70,31 +73,35 @@ identifying hardware imagery.
 
 | Finding at audit time | Severity | Real fix |
 |---|---|---|
-| Main text over the page budget | Desk-reject-grade | Cut or move to the artifact; there is no separate reference allowance in the 12-page inclusive budget |
-| Template altered (margins, shrunk font, single-column) | Named desk-reject ground | Recompile clean on the ACM template, recover space editorially |
+| Main text over the page budget | Desk-reject-grade | Cut or move to the artifact; references and appendices are already outside the cap |
+| Template altered (margins, shrunk font, single-column) | Format violation: the SenSys 2025 call refused review for it; the 2027 call names no penalty | Recompile clean on the ACM template, recover space editorially |
 | Identity leak in PDF, board photo, testbed name, or dataset link | Anonymity violation (desk-reject risk) | Re-anonymize imagery and re-host artifacts; scrub PDF metadata |
-| Wrong track (platform paper in IP, or estimator in SPOTS) | Reviewer mismatch | Re-file under the matching track before the deadline |
+| Topics that do not match the contribution (platform paper tagged as an estimator, or the reverse) | Reviewer mismatch | Fix the topic choices before the deadline |
+| Short paper outside the visions/experiences/tools/datasets/benchmarks category | Wrong paper type | Submit as a full paper |
+| Human-participant study without an ethical statement | Missing required statement | Add it in generic wording, no institution named |
 | No dataset/firmware release story | Scored against the paper | Add an anonymized package + a release statement |
 | Same work under review elsewhere | Dual-submission exposure | Withdraw one venue; verify the current concurrent-submission wording |
 
 ## Final-week order of operations
 
-1. Confirm the **live successor (SenSys) call**, its deadline, and whether the track split survives.
+1. Confirm the **live successor (SenSys) call** and which of its two deadlines you target.
 2. Freeze the body early; measurements and figures can be re-plotted, the argument cannot.
-3. Register title/abstract/authors/conflicts and pick the track before the cutoff.
+3. Register title/abstract/authors/conflicts and topics before the abstract cutoff (one week before
+   the paper deadline in SenSys 2027).
 4. Build the anonymized dataset/firmware package and place its link and release statement in the paper.
 5. Run the mechanical anonymity checks on the *final* PDF and archive, plus an eyes-on pass over
    every board photo, scope screenshot, and testbed name.
-6. Fill every HotCRP field — topic tags matching your track, conflicts for every coauthor's
+6. Fill every HotCRP field — topic tags matching your contribution, conflicts for every coauthor's
    institution and recent collaborators — a day early.
 7. Re-download the uploaded PDF and read it cold.
 
 ## Reverify each cycle
 
 - That the venue is the current SenSys edition at CPS-IoT Week (IPSN does not run standalone).
-- Track structure (IP/SPOTS vs single track), the page budget, and the ACM template revision.
-- Rebuttal mechanics, dual-submission wording, artifact/award timing, and any AI-disclosure rule —
-  all cycle-volatile.
+- The paper categories, the page budget, and the ACM template revision.
+- Dual-submission wording and artifact timing — cycle-volatile. SenSys 2027 has no rebuttal stage in
+  its timeline, and follows the ACM authorship policy on AI: describe AI used in the research in the
+  methods section.
 
 ## Automated preflight (run this first)
 
@@ -122,7 +129,7 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 [IPSN/SenSys submission status] ready / blocked / needs work
-[Track] IP / SPOTS (or successor category), matches the primary novelty? yes/no
+[Framing] IP-style / SPOTS-style + SenSys paper category; topics match the primary novelty? yes/no
 [Format] pages used, ACM template compliance (two-column 9 pt)
 [Anonymity] clean / leaks: <PDF metadata | board photo | testbed name | dataset link>
 [Dataset/artifact] anonymized link present? release statement present?

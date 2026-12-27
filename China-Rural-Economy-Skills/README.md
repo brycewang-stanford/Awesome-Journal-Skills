@@ -23,20 +23,20 @@ This repository is opinionated. It is **not** a generic Chinese-economics writin
 
 | Constraint                | China Rural Economy                                        | Implication                                                |
 |---------------------------|------------------------------------------------------------|------------------------------------------------------------|
-| Discipline                | Agricultural & rural economics (三农)                       | Off-scene "generic" empirics are off-fit                   |
+| Discipline                | Mainly agricultural & rural economics (三农); other strong economics / management papers accepted | Non-rural papers must argue national importance |
 | Topic                     | Theory + China rural-policy reality, in a 三农 scene        | Must say "why this is a rural problem, why now"            |
 | Contribution sentences    | 3–5 explicit "边际贡献" bullets in intro                    | Cannot be a single paragraph                               |
 | Data                      | Micro household / village surveys (CFPS, CHFS, CLDS, 固定观察点) | Province-panel descriptives alone read as a working paper |
-| Identification            | Quasi-experimental + farmer self-selection handled         | OLS / descriptive stats often desk-rejected                |
+| Identification            | Quantitative papers: quasi-experimental + farmer self-selection handled (the journal also invites case studies and essays) | OLS / descriptives alone are weak |
 | Endogeneity               | Self-selection into co-ops / migration / land transfer     | Ignoring it is a desk-reject signal                        |
 | Mechanism                 | Near-mandatory, anchored at the household level             | Macro narratives without a farmer rarely accepted          |
 | Heterogeneity             | Strongly preferred, in rural-relevant dimensions           | "East / Central / West" only reads as lazy                 |
 | Policy implications       | Significance-level but anchored in concrete 三农 targets    | The "加强完善推进" formula is punished                      |
-| Length                    | ~15–25k Chinese characters incl. exhibits (verify on site)  | Full structure expected                                    |
+| Length                    | ~15–25k Chinese characters incl. exhibits (rule of thumb; no official limit) | Full structure expected                                    |
 
 Generic "scientific writing" or "economics writing" skill packs do not address these constraints.
 
-> Accuracy note: exact word limits, reference caps, figure counts, the submission URL, and review specifics change year to year. This pack describes the durable norms — verify the current numbers on the journal's official 投稿须知 page.
+> Accuracy note: the journal's written rules (double-blind review, similarity ≤ 10%, written AI-use statement at submission, data/code terms, no fees) and their check dates are in [`resources/official-source-map.md`](resources/official-source-map.md). The site states no length, reference or exhibit cap. Re-open zgncjj.ajcass.com before you submit.
 
 ---
 
@@ -109,7 +109,7 @@ cre-rebuttal
 | `cre-identification`      | Micro-household quasi-experimental design (DID / IV / RDD / PSM) + self-selection |
 | `cre-mechanism`           | Household-level mechanism paths and writing template           |
 | `cre-heterogeneity`       | Rural-relevant heterogeneity cuts (beyond East/Central/West)   |
-| `cre-tables-figures`      | Three-line tables, variable-definition table, figure aesthetics |
+| `cre-tables-figures`      | Tables per the official style sheet, variable-definition table, black-and-white figures |
 | `cre-policy-implication`  | Significance-level policy framing anchored in 三农 targets      |
 | `cre-abstract`            | Five-sentence abstract + blacklist-phrase removal              |
 | `cre-style`               | Language polish: empty significance / "加强完善推进" → concrete  |
@@ -128,10 +128,10 @@ cre-rebuttal
 
 | Dimension          | China Rural Economy             | China Rural Survey               |
 |--------------------|---------------------------------|----------------------------------|
-| Emphasis           | Causal-identification empirics  | More open to qualitative / cases |
-| Method bar         | High (DID / IV / RDD / PSM-DID) | More tolerant                    |
+| Emphasis           | Mostly causal empirics; official guide also invites case studies and essays | More open to qualitative / cases |
+| Method bar         | High for quantitative papers (DID / IV / RDD / PSM-DID) | More tolerant                    |
 | Policy observation | Less common                     | Accepted                         |
-| Both               | 三农 scene required, hosted by RDI-CASS | Same                       |
+| Both               | Mainly 三农, hosted by RDI-CASS | Same                       |
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: fcr-submission
-description: Use when running the final pre-submission preflight for Field Crops Research (FCR) via Editorial Manager — article-type selection, abstract (<=400 words) and highlights (3-5 bullets of <=85 characters), complete agronomic reporting, data-availability statement, generative-AI declaration, Elsevier formatting, and the cover letter. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for Field Crops Research (FCR) via Editorial Manager — article-type selection, structured abstract (<=400 words, four headings) and highlights (3-5 bullets of <=85 characters), complete agronomic reporting, data-availability statement, generative-AI declaration, Elsevier formatting, and the cover letter. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (fcr-submission)
@@ -23,12 +23,20 @@ prompts, or article-type menus (see `../../resources/official-source-map.md`).
 - **Review model:** **single anonymized** — typically ≥ 2 reviewers.
 - **Article types:** Original Research Paper · Short Communication · Review (usually invited) · Opinion
   Paper · Loomis Review (invited).
-- **Abstract:** **≤ 400 words**.
+- **Abstract:** **≤ 400 words**, **structured** under four required headings: Context and Objective;
+  Methods; Results and Conclusions; Significance.
+- **Keywords:** 1 to 7, in English.
 - **Highlights:** **3–5 bullets, each ≤ 85 characters** including spaces.
-- **Multi-environment rule:** field experiments should span **≥ 2 seasons and/or multiple
-  environments** (unless exceptional circumstances are justified).
+- **Multi-environment rule:** field experiments **must be repeated in at least two seasons or
+  locations**; the guide states no exception, and lists one-year studies in one location as out of scope.
 - **Data availability:** must be **stated at submission**.
-- **Generative AI:** **declare any use** in manuscript preparation.
+- **Generative AI:** **declare any use** in manuscript preparation at first submission, in a section
+  before the references (basic grammar/spelling/reference tools exempt).
+- **Declarations:** competing-interest Word file from Elsevier's declarations tool (always completed),
+  funding sources and sponsor roles, and CRediT roles.
+- **References / lines:** any consistent reference style at submission; number lines continuously from the
+  title page.
+- **Open access (optional):** APC **USD 3,950** excluding taxes; the subscription route has no fee.
 
 ## Preflight checklist
 
@@ -37,10 +45,10 @@ prompts, or article-type menus (see `../../resources/official-source-map.md`).
 - [ ] Article type chosen; Review/Opinion proposal cleared with editors if required
 
 ### Manuscript & format
-- [ ] Abstract ≤ 400 words; states purpose, environments, quantitative result, conclusion
+- [ ] Abstract ≤ 400 words, under the four required headings; states purpose, environments, quantitative result, conclusion
 - [ ] **3–5 highlights**, each ≤ 85 characters, findings not topics
 - [ ] Structure: focused intro → complete methods → concise results → interpretive discussion
-- [ ] SI units; consistent Elsevier/FCR reference style; grammatically sound English
+- [ ] SI units; one consistent reference style; continuous line numbers; grammatically sound English
 - [ ] Figures/tables self-contained with units and **SED/LSD/CI** (see `fcr-figures-and-tables`)
 
 ### Reporting completeness
@@ -98,7 +106,7 @@ it lists as *not checked* still needs the manual items below.
 ## Anti-patterns
 
 - Submitting controlled-environment-only or single-site/single-season work
-- Abstract over length; highlights that are topics or exceed 85 characters
+- Abstract over length or without its four headings; highlights that are topics or exceed 85 characters
 - Methods missing soil/weather-vs-phenology/management (not reproducible)
 - Blank data-availability statement; missing generative-AI declaration
 - A discussion that repeats results; means with no error term
@@ -119,7 +127,7 @@ Treat this skill as an executable review pass, not a prose hint. First lock the 
 
 ```
 【Scope & type】field-based + ≥2 seasons/envs + field crop + general; type chosen? [Y/N]
-【Abstract & highlights】≤400 words; 3-5 bullets ≤85 chars? [Y/N]
+【Abstract & highlights】≤400 words + four headings; 3-5 bullets ≤85 chars? [Y/N]
 【Reporting complete】cultivar/site/soil/weather-vs-phenology/management/design/stats? [Y/N]
 【Declarations】data availability + generative-AI + CRediT/funding? [Y/N]
 【Cover letter】scope fit + contribution stated? [Y/N]

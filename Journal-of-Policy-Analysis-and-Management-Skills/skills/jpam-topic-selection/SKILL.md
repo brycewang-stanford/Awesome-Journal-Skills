@@ -42,7 +42,7 @@ policy, public finance, program administration. Domestic **and** international p
 | If the work is… | Type | Note |
 |-----------------|------|------|
 | A full, credibly identified evaluation | Feature Research Article | the core of the journal |
-| A short, timely, decision-relevant take | Policy Insights (≤ 3,000 words, not peer-reviewed) | confirm invitation/rules (检索于 2026-06) |
+| A short, timely, decision-relevant take | Policy Insights (≤ 3,000 words, not peer-reviewed) | open to submissions; no regression tables or equations in the main text |
 | A methods advance for policy analysts | Methods for Policy Analysis | route to `jpam-research-design` |
 | A reflective look back at a policy/literature | Policy Retrospective | route to `jpam-theory-building` |
 

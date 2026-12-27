@@ -11,10 +11,11 @@ description: Use when a Journal of Economic Geography (JEG) decision letter arri
 - The two referees pull in opposite directions — the economist wants more identification, the geographer wants more mechanism/context
 - A referee asks for spatial work (different scale, weight matrix, spillover analysis) and you must decide how far to go
 - You need a response letter that reads as responsive to *both* communities and to the editor
+- An **Emerging Voices** decision arrived: the journal expects most of these to be publish-or-reject after round one, with any revision modest and returned within **2 months** (检索于 2026-12-27；以官网为准)
 
 ## Read the panel before you write a word
 
-At JEG the reports almost always come from **both communities**, and the most common rebuttal failure is answering the referee you understand and brushing off the other. Before drafting, classify every comment by where it comes from and what it really wants:
+At JEG expect reports that may come from **both communities** (the journal publishes no pairing rule), and the most common rebuttal failure is answering the referee you understand and brushing off the other. Before drafting, classify every comment by where it comes from and what it really wants:
 
 | Comment type | Likely source | What it actually demands |
 |--------------|---------------|--------------------------|

@@ -12,9 +12,9 @@ description: Use when managing scope, length, deadlines, and the production rela
 - The Editor or a Committee member has questions about scope or overlap with another review
 - You need to understand the Annual Reviews production timeline before delivery
 
-## Who you are working with (检索于 2026-06；以官网为准)
+## Who you are working with (检索于 2026-12-27；以官网为准)
 
-ARPsych is run by its **Editors** (Susan T. Fiske since 2000, co-editing with **Daniel L. Schacter** for the 2026 volume; web-verified 2026-06-22, re-verify before relying) plus an **Editorial Committee** of associate editors and rotating members, supported by **Annual Reviews production staff** (检索于 2026-06；以官网为准). Unlike a normal journal, the editorial relationship begins at invitation and runs through commissioning, scope-setting, peer review, and production. The Editor cares about three things you can manage proactively: **scope fit within the volume**, **balance/accuracy** (see `arpsych-comprehensiveness-and-balance`), and **hitting length and deadline**.
+ARPsych is run by its **Editor**, Susan T. Fiske (Annual Reviews page archived 2026-12-22; **Daniel L. Schacter** was recorded as co-editor for Volume 77 in June 2026 but not re-confirmed, 待核实), plus an **Editorial Committee** whose members serve five-year terms, supported by a **Production Editor** at Annual Reviews (检索于 2026-12-27；以官网为准). Unlike a normal journal, the editorial relationship begins at invitation and runs through commissioning, scope-setting, peer review, and production. The Editor cares about three things you can manage proactively: **scope fit within the volume**, **balance/accuracy** (see `arpsych-comprehensiveness-and-balance`), and **hitting length and deadline**.
 
 ## The levers you control
 
@@ -28,10 +28,10 @@ ARPsych is run by its **Editors** (Susan T. Fiske since 2000, co-editing with **
 
 ## The production timeline (plan backward from it)
 
-After delivery, the Annual Reviews process runs: **Committee/peer review for accuracy, rigor, and balance → revision → copyediting to house style → proofs → publication in the annual volume** (检索于 2026-06；以官网为准). Implications:
-- The delivered draft does **not** need to pre-conform to house reference style (production copyedits), but references must be **complete and accurate**.
-- Build in time for **proof checking**, especially of figures Annual Reviews re-renders.
-- ARPsych also offers early online publication ahead of the bound volume for many articles (检索于 2026-06；以官网为准) — confirm current practice on the author pages.
+After delivery, the Annual Reviews process runs: **review by one or more Committee members and/or an external reviewer → revision → copyediting → galley proofs → typeset page proofs → publication in the annual volume** (检索于 2026-12-27；以官网为准). Although invited, a review can still be rejected or held for the following volume. Implications:
+- Deliver references in **Annual Reviews Harvard (name-and-year) style**, as the author handbook asks; copyediting corrects style but does not convert it for you. They must also be **complete and accurate**: Annual Reviews checks that cited work exists and says what you claim.
+- Build in time for **proof checking**, especially of figures Annual Reviews re-renders. Annual Reviews aims to send copyedited galleys within about 16 weeks of submission; stylistic changes end at that stage (author page archived June 2025).
+- With your approval the uncorrected typeset proof can go online early as a **Review in Advance**, behind the paywall until the volume converts under S2O (检索于 2026-12-27；以官网为准).
 
 ## Communicating with the Editor
 
@@ -46,7 +46,7 @@ After delivery, the Annual Reviews process runs: **Committee/peer review for acc
 - [ ] Scope boundary with neighboring commissioned reviews confirmed with the Editor
 - [ ] Balance approach for any contested area signaled to the Editor early
 - [ ] Reproduced-figure permissions flagged well ahead of delivery
-- [ ] References complete and accurate (house style applied at production, not by you)
+- [ ] References complete, accurate, and in Annual Reviews Harvard style; count within the Production Editor's maximum
 - [ ] Time reserved for peer-review revision and proof checking
 - [ ] Early-online vs. volume publication practice re-checked on author pages
 
@@ -54,7 +54,7 @@ After delivery, the Annual Reviews process runs: **Committee/peer review for acc
 
 - Going silent until delivery, then revealing the draft is 50% over length
 - Treating the due date as soft — a slip can cost a full annual cycle
-- Pre-formatting to house reference style instead of ensuring reference accuracy
+- Delivering APA-formatted references and expecting production to convert them
 - Discovering a permissions problem at the proof stage
 - Asking to expand length late instead of narrowing the organizing question
 - Ignoring scope overlap with a sibling commissioned review in the same volume

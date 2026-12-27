@@ -6,7 +6,7 @@ description: Use when anticipating how a Comparative Political Studies (CPS) man
 # Review Process (cps-review-process)
 
 Knowing how CPS evaluates a paper lets you preempt the objections before submitting. CPS uses
-**anonymous peer review** via **SAGE Track (ScholarOne)**; the manuscript is screened by an editor first,
+**double-anonymized peer review** via **SAGE Track (ScholarOne)**; the manuscript is screened by an editor first,
 then sent to reviewers if it clears desk evaluation. Comparativists review for comparative leverage,
 travel, and methodological soundness on the paper's own terms.
 
@@ -24,7 +24,9 @@ travel, and methodological soundness on the paper's own terms.
    IR journal; insufficient contribution; serious methodological or ethical problems; not ready in
    English/format. Make the comparative contribution unmissable on page one to clear this screen.
 2. **Anonymous peer review.** Reviewers (typically comparativists matched to subfield and method)
-   evaluate the contribution, design, and execution. Editors weigh reviews and decide.
+   evaluate the contribution, design, and execution. CPS states that **three independent reviews** are
+   required for a manuscript to reach a Revise or Accept decision. The guidelines also say the journal
+   cannot accept author recommendations of reviewers (December 2024 archived copy).
 
 ## What CPS reviewers reward and punish
 
@@ -44,8 +46,8 @@ travel, and methodological soundness on the paper's own terms.
 - **Conditional acceptance / acceptance** — for quantitative papers, **final acceptance is gated on the
   CPS Dataverse deposit** (see `cps-transparency-and-data`).
 
-> Exact decision labels, timelines, desk-reject rates, and number of reviewers are not fixed public
-> figures — confirm on the SAGE author page; treat the above as the working model (检索于 2026-06；以官网为准).
+> CPS publishes no desk-reject rate. The journal home page showed an average of 33 days from submission
+> to first decision (archived November 2025). The page does not say whether desk rejections are included; not a promise.
 
 ## Pre-submission stress test
 

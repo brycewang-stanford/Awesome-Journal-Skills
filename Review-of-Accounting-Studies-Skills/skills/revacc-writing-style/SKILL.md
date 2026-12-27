@@ -15,7 +15,7 @@ description: Use when the prose is the bottleneck for a Review of Accounting Stu
 
 ## Write the contribution first, everywhere
 
-RAST's first-round-decision culture rewards a manuscript whose contribution is unmissable on page one. The intro should reach the **result and its accounting implication within the first page** — not after three pages of institutional background. Use the canonical accounting-paper intro arc, compressed:
+RAST's policy of early accept-reject decisions rewards a manuscript whose contribution is unmissable on page one. The intro should reach the **result and its accounting implication within the first page** — not after three pages of institutional background. Use the canonical accounting-paper intro arc, compressed:
 
 1. **The accounting question** in one or two sentences, with why it matters for reporting/markets.
 2. **What you do** — the setting, design or model, in one paragraph.
@@ -25,7 +25,7 @@ RAST's first-round-decision culture rewards a manuscript whose contribution is u
 
 ## The abstract has to do real work
 
-Within the journal's limit (~150–250 words, 待核实; 检索于 2026-06), the abstract must state the question, the design/data or the model, the **finding with direction**, and the implication. Cut "this paper examines"; lead with what is true. A topic-only abstract that withholds the result reads as thin to a journal that often decides in one round.
+Within the journal's limit (150 words maximum; re-verified 2026-12-27), the abstract must state the question, the design/data or the model, the **finding with direction**, and the implication. Cut "this paper examines"; lead with what is true. A topic-only abstract that withholds the result reads as thin to a journal that aims to commit to accept-reject decisions early.
 
 ## The accounting house voice
 
@@ -62,7 +62,7 @@ Polish prose **last**, after identification/model, exhibits, and contribution ar
 
 ```text
 【Intro arc】question → what we do → finding → credibility → contribution (all on p.1?)
-【Abstract】question + design/model + finding-with-direction + implication; within limit (待核实)
+【Abstract】question + design/model + finding-with-direction + implication; within 150 words
 【Voice】active? construct defined once? channel in the verbs?
 【Analytical】intuition-before-notation? proofs in appendix?
 【Consistency】abstract = intro = conclusion story

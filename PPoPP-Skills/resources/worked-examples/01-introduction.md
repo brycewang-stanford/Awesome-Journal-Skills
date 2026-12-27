@@ -125,7 +125,7 @@ Mapped to the skill checklists:
 - **Honest about limits** — the single-thread overhead and the low-contention narrowing are stated,
   which strengthens rather than weakens the paper (`ppopp-experiments`).
 - **Reproducibility captured** — topology, pinning, and seeds are in the artifact, matching the
-  post-acceptance, CGO-shared AE expectations (`ppopp-reproducibility`,
+  post-acceptance AE expectations (`ppopp-reproducibility`,
   `ppopp-artifact-evaluation`).
 
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified PPoPP

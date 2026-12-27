@@ -4,7 +4,7 @@ A structural skeleton for a *Progress in Human Geography* **review article**. Th
 not an empirical paper — there is **no methods or results section**. The spine is a synthetic argument
 about a literature. Delete the guidance notes before submitting. Keep the whole essay **within ~8,000 words
 including endnotes** (excluding the bibliography); prepare it **double-anonymous** with a separate title
-page. (检索于 2026-07-16；以官网为准.)
+page. (检索于 2026-12-27；以官网为准.)
 
 ---
 
@@ -83,5 +83,10 @@ page. (检索于 2026-07-16；以官网为准.)
 - Full title
 - Author name(s), affiliation(s), ORCID(s)
 - Corresponding author contact
-- Acknowledgments, funding, competing-interests, and AI-use disclosures (per SAGE policy)
+- Acknowledgments, then Author Contributions (CRediT roles)
+- Statements and Declarations: ethical considerations; consent to participate; consent for publication;
+  conflicting interests; funding; data availability (write "Not applicable" where so)
+- AI declaration of use or non-use, covering preparation, writing, and formatting (required for every
+  submission; Sage policy wants actual AI use disclosed here and within the main manuscript; confirm on the
+  live page where a non-use declaration goes)
 - Positionality statement where relevant

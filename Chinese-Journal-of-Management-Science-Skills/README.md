@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at **《中国管理科学》 (Chines
 
 This repository is opinionated. It is **not** a generic "Chinese management journal" toolbox, and it is emphatically not a theorem-proving stack. CJMS descends from Hua Luogeng's mission of putting quantitative methods to work in the real economy: it publishes **applied modeling with computational and empirical validation** — a real management setting turned into a model, solved, computed, tested against benchmarks, and translated into managerial insight. The stack therefore routes by the journal's three live strands (optimization modeling / data-driven forecasting / financial-engineering empirics), enforces the 12-page limit and the equation-editor discipline the editorial office actually checks, and screens out the classic mismatch: theorem-heavy papers that belong at 《管理科学学报》 and regression-plus-policy narratives that belong at 《管理世界》.
 
-> Durable norms only. Editors, fees, portal behavior and templates change — always verify on the official pages at **www.zgglkx.com** (facts in this pack checked 2026-07-16; see [`resources/official-source-map.md`](resources/official-source-map.md)).
+> Durable norms only. Editors, fees, portal behavior and templates change — always verify on the official pages at **www.zgglkx.com** (submission rules in this pack checked 2026-12-27; see [`resources/official-source-map.md`](resources/official-source-map.md)).
 
 ---
 
@@ -28,11 +28,12 @@ CJMS's constraints differ in kind from both its mathematical sibling and the emp
 | Mission | Applied modeling in real management settings (Hua Luogeng tradition) | "Textbook model + Chinese background" fails; the setting must shape the model |
 | Deliverable | Model + algorithm/method + calibrated computation or real-data test | Pure regressions and pure theorems are both off-strand |
 | Strands | Optimization / forecasting / financial engineering side by side | Advice must branch by strand; validation bars differ |
-| Length | Papers capped at ~12 pages (official guide) | Exhibit density is a design constraint, not an afterthought |
-| Style | Prescribed section order, 100–200-char abstract, CLC number, equation-editor formulas | Form review rejects before content review begins |
-| References | Sequential coding (顺序编码制), directly-read published sources only | Citation order must follow argument order |
+| Length | Papers capped at 12 pages (official guide; what counts is not stated) | Exhibit density is a design constraint, not an afterthought |
+| Style | Prescribed section order, CLC number, equation-editor formulas; no official abstract length | Form review rejects before content review begins |
+| References | Sequential coding (顺序编码制), no unpublished sources, first three authors then "et al" | Citation order must follow argument order |
 | Portal | www.zgglkx.com only; editorial office warns against agent submission | No email or third-party submission |
-| Fees/timeline | Conflicting public figures — flagged 待核实 in this pack | Re-check announcements at submission; never rely on cached numbers |
+| Fees/timeline | No amounts on the official site; two official pages disagree on when an unanswered submission is free to go elsewhere (6 vs 4 months) | Re-check announcements at submission; never rely on third-party numbers |
+| Integrity | Similarity at most 10%; generative-AI use must be described in the manuscript, with screenshots | Check before submission |
 | Community | NSFC Management Science A-list journal; FMS T1; annual 中国管理科学学术年会 | Referees come from the Chinese OR/MS community — cite its recent work |
 
 Generic "scientific writing" packs, and even the sibling 管理科学学报 pack, do not address these constraints.
@@ -111,14 +112,14 @@ cjms-rebuttal
 | `cjms-numerical-experiments` | Grounded parameter calibration, experiment matrix, sensitivity and boundaries |
 | `cjms-managerial-insights` | Condition–decision–effect rules; the slogan blacklist |
 | `cjms-tables-figures` | Three-line tables, equation-editor formulas, algorithm boxes, 12-page density |
-| `cjms-writing-style` | Prescribed section order, 100–200-char abstract, CLC number, 结语, sequential-coded references |
+| `cjms-writing-style` | Prescribed section order, self-contained abstract, CLC number, 结语, sequential-coded references |
 | `cjms-submission` | zgglkx.com preflight; fee/timeline caveats; checklist + manuscript template |
 | `cjms-rebuttal` | Comment classification, revise-then-respond discipline, point-by-point 修改说明 |
 
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — strand-by-strand toolkit (solvers and test libraries; decomposition-forecasting stack; financial databases; sequential-coding reference tools)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official zgglkx.com / CAS URLs behind every verified fact (checked 2026-07-16), with an honest 待核实 ledger for fees, editorship and anonymity mode
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official zgglkx.com / CAS URLs behind every verified fact (checked 2026-12-27), with an honest 待核实 ledger for fee amounts and anonymity mode
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — URL-verified CJMS papers by topic × form, with sister-journal disambiguation
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — before → after CJMS-style introduction (fictional shipping-alliance optimization paper)
 - [`resources/code/`](resources/code/) — vendored Stata + Python causal-inference skeleton for the empirical strand

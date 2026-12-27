@@ -13,23 +13,25 @@ revision, so plan for the paper to be complete at submission.
 
 PerCom is an IEEE Computer Society conference: it has **no standing editor-in-chief** and **no APC**
 in the open-access sense. Rotating leadership is the per-edition General and TPC (Program) Co-Chairs
-(PerCom 2027 full roster **待核实** as of 2026-07-09), and the cost model is IEEE registration with
+(PerCom 2027: General Co-Chairs Jiannong Cao and Sandip Chakraborty, TPC Chair Delphine Reinhardt),
+and the cost model is IEEE registration with
 at least one author presenting **in person**.
 
 ## Milestones
 
-- **Venue fit:** confirm PerCom over ACM UbiComp/IMWUT, MobiCom, SenSys, or IPSN, and confirm the
-  paper is ready this cycle (`percom-topic-selection`).
+- **Venue fit:** confirm PerCom over ACM UbiComp/IMWUT, MobiCom, or SenSys (which now includes IPSN), and
+  confirm the paper is ready this cycle (`percom-topic-selection`).
 - **Data collection lock:** IRB/consent secured, subjects recruited, sensing protocol frozen — the
   long pole for a human-subjects paper.
 - **Evidence lock:** freeze claims, cross-subject splits, baselines, metrics, limitations, and the
   dataset contents. Nothing can be added in the rebuttal.
 - **Registration:** submit real title, abstract, authors, topics by the earlier registration
-  deadline (PerCom 2027: 4 Sep 2026).
-- **Submission:** upload the anonymized PDF and the open-data plan (PerCom 2027: 11 Sep 2026 AoE).
+  deadline (PerCom 2027: 11 Sep 2026, after an extension).
+- **Submission:** upload the anonymized PDF and the open-data plan (PerCom 2027: 18 Sep 2026 AoE,
+  after an extension).
 - **Early-rejection gate:** notification (~20 Nov 2026) either early-rejects or invites a rebuttal.
 - **Rebuttal (if invited):** answer explicit reviewer questions from existing evidence, anonymously
-  (~26 Nov 2026).
+  (PerCom 2027: 27 Nov 2026).
 - **Decision:** accept/reject (~18 Dec 2026); archive reviews, rebuttal, and every submitted
   version.
 - **Acceptance:** prepare the IEEE Xplore camera-ready (PDF eXpress, eCopyright, ORCID), deposit the
@@ -56,8 +58,9 @@ cannot be rushed in the final month.
 
 ## Cycle reality: one shot per year, gated early
 
-PerCom runs one annual research deadline. As of 2026-07-09, PerCom 2026 (Pisa) has concluded, so the
-live next target is **PerCom 2027** (Goa; deadline 11 Sep 2026). Two planning consequences:
+PerCom runs one annual research deadline. As of 2026-12-27 the **PerCom 2027** cycle (Goa, 8-12 March
+2027; papers due 18 Sep 2026) is closed and **no PerCom 2028 call was found** — treat the next deadline
+as unknown until it is posted. Two planning consequences:
 
 - **There is no revision cycle.** A paper that is not complete — especially one lacking cross-subject
   evidence — cannot be rescued in the rebuttal; it will likely be early-rejected. Finish the

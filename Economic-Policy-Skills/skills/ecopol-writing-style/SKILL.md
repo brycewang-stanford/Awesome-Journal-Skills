@@ -34,7 +34,7 @@ Notice rigor comes *after* the policy payoff, not before. This inverts the typic
 - **Verbs over nouns, prose over notation.** "Firms above the threshold cut hiring by 8%" beats "the estimated coefficient on the treatment indicator is −0.08 (s.e. 0.02)."
 - **Define every term a policymaker might not know** on first use, in one clause.
 - **Move equations to the appendix** unless an equation *is* the clearest way to state a policy relationship; even then, gloss it in words.
-- **The abstract is a policy abstract:** question → finding (magnitude) → implication. Confirm the exact abstract length in the live guidelines (待核实).
+- **The abstract is a policy abstract:** question → finding (magnitude) → implication. The public guidelines set **no abstract word limit** (only that it be in English); use the commissioning template (检索于 2026-12-27).
 - **Anticipate the two discussants in the writing:** address the academic's likely concern in a footnote/appendix pointer and the policy reader's "so what" in the text.
 - **Avoid hedging fog.** Policymakers need a clear bottom line with its caveats stated, not a paragraph of qualifications that obscures the conclusion.
 
@@ -46,7 +46,7 @@ Notice rigor comes *after* the policy payoff, not before. This inverts the typic
 - [ ] Policy implication stated explicitly, with caveats but a clear bottom line
 - [ ] Equations/proofs/full estimators relegated to the technical appendix
 - [ ] Jargon defined on first use; a non-economist could follow the main text
-- [ ] Abstract is question → magnitude → implication (length per guidelines — 待核实)
+- [ ] Abstract is question → magnitude → implication (no public limit; check the commissioning template)
 
 ## Anti-patterns
 
@@ -65,7 +65,7 @@ Notice rigor comes *after* the policy payoff, not before. This inverts the typic
 【Intro order】policy Q → magnitude → plain identification → implication? Y/N
 【Main text legible to non-economist】Y/N
 【Notation in main text】minimal / needs moving to appendix
-【Abstract】question → magnitude → implication (length 待核实)
+【Abstract】question → magnitude → implication (no public length limit)
 【Bottom line】one clear policy sentence present? Y/N
 【Next skill】ecopol-replication-package
 ```

@@ -32,7 +32,7 @@ There is no page limit to game at this venue. The verified landmarks in
 `resources/exemplars/library.md` span roughly 50 pages (Zhang 2014) to about 100
 (Marques–Neves 2014; Wiles 1995); what they share is density — nearly every page is new
 mathematics or the minimum scaffolding a verifier needs. Because refereeing here is
-line-by-line verification, often over a year, every non-essential page taxes the one
+line-by-line verification, possibly over a year, every non-essential page taxes the one
 expert whose verdict decides the paper: cutting bloat shortens the verification
 critical path.
 

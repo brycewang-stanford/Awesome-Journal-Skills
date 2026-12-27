@@ -20,23 +20,31 @@ relying on them.
 
 - **Publisher / affiliate:** Oxford University Press / American Association for Public Opinion Research (AAPOR).
 - **Portal:** **ScholarOne Manuscripts** (`mc.manuscriptcentral.com/poq`).
-- **Review model:** **double-blind** — anonymize the manuscript; provide a separate title page.
+- **Review model:** **double-blind** — anonymize the manuscript (body, references, appendices and any
+  intended online supplement); upload a separate title page file.
 - **Submission types & caps (text + notes; exclude figures, tables, references, appendices):**
   Original Article **≤ 6,500**; Research Note **< 3,000**; Polls in Context **≤ 2,500**; Research
-  Synthesis **≤ 6,500** (incl. notes); Book Review **~1,200**.
+  Synthesis **≤ 6,500** (incl. notes; title begins RESEARCH SYNTHESIS); Book Review **~1,200**, usually
+  solicited. Polls in Context is usually not reviewed unsolicited: contact the section editor first.
 - **AAPOR disclosure:** **Appendix A: Disclosure Elements** for all data reported (funding, exact
   wording, population, sample design, mode + dates, response rate per AAPOR definitions, sample sizes +
   precision, clustering/weighting design effects).
-- **Data policy:** replication package to **POQ's Harvard Dataverse**; **Data Availability Statement**
-  in the endmatter; materials archived **before typesetting**.
-- **Fee:** no submission fee stated (consistent as of 2026-06-22); any open-access APC handled by OUP
-  after acceptance — re-verify current charges on the OUP page before submission (待核实).
+- **Format:** PDF or Word; 12-point, double spaced, one-inch margins; any conventional citation format at
+  first submission; **exact p-values in all tables**; **alt text** under each figure legend.
+- **Data policy:** you pledge to follow the replication policy when you submit. On acceptance: package to
+  **POQ's Harvard Dataverse** before **typesetting**, plus a **Data Availability Statement** in the
+  endmatter. Ask for an exemption or embargo at submission if you can.
+- **Conflicts of interest:** disclosed, or declared absent, when submitting.
+- **Prior POQ rejection:** a revised version of a declined paper is not considered.
+- **Fee:** the guidelines mention no submission fee (they do not say "free"); an open-access charge
+  applies only if you choose an open-access licence after acceptance (amount 待核实).
 
 ## Preflight checklist
 
 ### Type & length
 - [ ] Type chosen and its word cap met (Article ≤ 6,500 / Note < 3,000 / Polls ≤ 2,500 — text + notes)
-- [ ] Abstract present and within the current requirement (待核实 on exact cap)
+- [ ] Abstract present and short (no length stated in the current guidelines)
+- [ ] Exact p-values in every table; "Alt text:" under every figure legend
 - [ ] Footnotes/endnotes counted toward the cap; long methods moved to appendices (excluded)
 
 ### AAPOR disclosure (the POQ-specific gate)
@@ -46,13 +54,14 @@ relying on them.
 
 ### Anonymity (double-blind)
 - [ ] No author names, affiliations, or acknowledgments in the manuscript
-- [ ] No obvious self-references; self-citations neutralized
+- [ ] Self-citations in the **third person** (not "AUTHOR 2018"); no identifying grant numbers, data links
+      or non-anonymized preregistration links
 - [ ] Identifying **file metadata stripped** (document properties, comments)
 - [ ] Separate (non-anonymous) title page prepared as a distinct file
 
 ### Data & files
 - [ ] Replication package staged for **POQ's Dataverse** (reproduces every table/figure)
-- [ ] **Data Availability Statement** drafted for the endmatter
+- [ ] **Data Availability Statement** drafted for the endmatter (required on acceptance)
 - [ ] Ethics / IRB / human-subjects compliance addressed
 - [ ] Figures/tables self-contained and accessible (see `poq-tables-figures`)
 
@@ -63,19 +72,17 @@ passes on the first look:
 
 1. **Anonymity sweep** — the anonymized main document is opened first. A name in the running
    header, an "as we showed (Author 2023)" self-citation, or author initials in tracked-changes
-   metadata sends the package back before any editor reads the abstract. Export a fresh PDF/DOCX
+   metadata can send the package back: POQ returns poorly blinded manuscripts before review. Export a fresh PDF/DOCX
    and check File → Properties, not just the visible text.
 2. **Type-and-cap check** — the declared submission type is compared against the word count you
-   enter. Count text + notes yourself before upload; an Article-length manuscript declared as a
-   Research Note is returned, not silently retyped.
+   enter. Count text + notes yourself before upload.
 3. **Disclosure scan** — the office looks for Appendix A by name. Label it exactly "Appendix A:
    Disclosure Elements," one block per dataset, response-rate formula named (e.g., AAPOR RR3), so a
    screener can verify completeness without reading the methods section.
-4. **Endmatter** — Data Availability Statement present, Dataverse plan stated, IRB noted. Missing
-   endmatter is the most common cause of a revise-before-review email.
+4. **Human subjects** — consent, protection against re-identification, and debriefing after any
+   deception are reported, so reviewers can assess how participants were protected.
 
-A package that survives all four screens goes to the editor with no round-trip — often saving two
-weeks of calendar time before first decision.
+This order is a working aid, not a published POQ procedure.
 
 ## Automated preflight (run this first)
 
@@ -105,7 +112,6 @@ it lists as *not checked* still needs the manual items below.
 - A missing or incomplete Appendix A; a response rate with no AAPOR definition
 - Sending a long paper to the Research Note or Polls in Context track
 - Counting figures/tables against the cap (they are excluded) while ignoring footnotes (they count)
-- Budgeting for a submission fee that is not charged (verify)
 
 ## Output format
 

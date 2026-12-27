@@ -7,7 +7,7 @@ description: Use when partitioning content between an Advanced Materials main te
 
 ## When to trigger
 
-- The manuscript is over the Communication/Article format and detail must move out of the body
+- The manuscript is well over the typical length and detail must move out of the body
 - A reader cannot judge the material without opening the SI
 - You have extended datasets, full recipes, or control experiments with no home
 - You are unsure what belongs in the SI versus what must stay in the main text

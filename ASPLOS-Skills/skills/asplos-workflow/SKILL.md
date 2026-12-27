@@ -1,30 +1,32 @@
 ---
 name: asplos-workflow
-description: Use when planning an ASPLOS campaign across the two-deadline cycle — sequencing evidence building, the September 9, 2026 submission gate, author-response windows, the December 21 notification, Major Revision resubmission six weeks later, artifact evaluation, and the April 2027 conference in Crete, with owners per risk.
+description: Use when planning an ASPLOS campaign across the two-deadline cycle — sequencing evidence building, the submission gate, author-response windows, notification (December 21, 2026 for the last 2027 cycle), Major Revision resubmission six weeks later, artifact evaluation, and the April 2027 conference in Crete, with owners per risk.
 ---
 
 # ASPLOS Workflow
 
 An ASPLOS campaign is a pipeline with two entry gates per edition and a revision
 side-channel, not a single deadline sprint. All dates below are the verified 2027
-cycle (CFP and conference site, checked 2026-07-08); reopen the official pages before
-committing a team to any of them.
+cycle (CFP and conference site, re-read 2026-12-27); reopen the official pages before
+committing a team to any of them. Both 2027 submission gates have closed. A new paper
+targets ASPLOS 2028, for which no call or dates were published on that date.
 
 ## The 2027 cycle as a calendar
 
 | Gate | April cycle | September cycle |
 |---|---|---|
-| Full-paper deadline (11:59 PM AoE) | April 15, 2026 — **passed** | **September 9, 2026 — the live gate** |
-| Author response | July 6-9, 2026 — **open this week** (as of 2026-07-08) | December 1-4, 2026 |
+| Full-paper deadline (11:59 PM AoE) | April 15, 2026 — **passed** | September 9, 2026 — **passed** |
+| Author response | July 6-9, 2026 | December 1-4, 2026 |
 | Notification | July 27, 2026 | December 21, 2026 |
 | Major Revision due | camera-ready deadline, 6 weeks after notification | camera-ready deadline, 6 weeks after notification |
+| Artifact submission (accepted papers) | August 13, 2026 | December 29, 2026 (kick-the-tires January 8, reviews January 21, 2027) |
 | Conference | April 11-15, 2027, Heraklion, Crete, Greece | same |
 
-There is no separate abstract deadline in 2027, and no mid-year third round — the
-edition moved from three deadlines to two. Missing September means waiting for the
+There is no separate abstract deadline in 2027, and no third round — ASPLOS 2025 had
+three deadlines, ASPLOS 2026 and 2027 two. Missing September means waiting for the
 next edition's first gate.
 
-## Working backward from September 9, 2026
+## Working backward from a September gate (2027 cycle as the worked example)
 
 A credible countdown for a systems paper with hardware-dependent evidence:
 
@@ -59,25 +61,29 @@ T-0  Sep 9, 11:59 PM AoE HotCRP status shows *complete*, not draft.
 
 1. **Accept** → switch to `asplos-camera-ready` immediately; camera-ready lands
    ~6 weeks out, and artifact evaluation (`asplos-artifact-evaluation`) runs in
-   parallel with its own appendix and deadlines (2027 AE calendar 待核实).
+   parallel and starts first: the AE page's second-cycle artifact deadline is
+   December 29, 2026, eight days after notification.
 2. **Major Revision** → treat as a funded contract, not a consolation: the revision
    is due at the camera-ready deadline and *counts as a submission*; scope revision
    work to exactly what the decision letter requires, tracked in a change log that
    will become the resubmission note.
 3. **Reject at rapid review** → the diagnosis is almost always positioning: the
-   first two pages did not establish the intersection or the evidence. Fix framing
-   before considering a new venue.
+   first two pages did not establish which ASPLOS pillar the work advances, or the
+   evidence. Fix framing first, but note that the CFP bars any rejected paper, rapid
+   or full, from the next ASPLOS cycle, so the immediate target is another venue.
 4. **Reject after full review** → mine the reviews for the evidence matrix, then
    re-run `asplos-topic-selection`; some full-review rejects are strong ISCA, SOSP,
    or PLDI papers mis-aimed at the intersection.
 
 ## Cross-edition cautions
 
-- The two-deadline structure is itself new for 2027; do not assume it for 2028.
+- The deadline count changes: three in ASPLOS 2025, two in 2026 and 2027. Do not
+  assume two for 2028.
 - ASPLOS logistics genuinely change year to year — the 2025 edition (30th, Rotterdam)
   ran jointly with EuroSys; 2026 (31st) was standalone in Pittsburgh; 2027 is in
-  Crete. Travel, visa, and registration planning must restart per edition (fees and
-  attendance rules for 2027: 待核实).
+  Crete. Travel, visa, and registration planning must restart per edition. For 2027
+  one author of each accepted paper is expected to attend and present in person,
+  barring serious limitations such as visas or care duties; registration fees 待核实.
 - Program leadership rotates every edition; there is no standing editorial memory to
   appeal to. A policy answer from a previous year's chairs is expired.
 
@@ -100,8 +106,8 @@ camera-ready and any Major Revision work land ~6 weeks after December 21 —
 squarely across the holiday break, which the six-week plan must acknowledge —
 followed by artifact evaluation, then travel logistics for an April conference
 in Greece (visa timelines for some team members exceed the gap; start at
-notification). Presentation format, registration requirements, and speaker
-obligations for 2027 were 待核实 at pack-check time: read the acceptance email
+notification). One author must plan to present in person (CFP); presentation format
+and registration fees were still 待核实 on 2026-12-27: read the acceptance email
 before assigning the talk.
 
 ## Pipelining across gates
@@ -117,10 +123,10 @@ in the same six weeks.
 ## Output format
 
 ```text
-[Cycle chosen] September 2026 / next edition (reason)
+[Cycle chosen] <edition + gate, from a published CFP> (reason)
 [Countdown health] on-track items · at-risk items with dates
 [Owners] two-page / evidence / compliance / response — names attached?
 [Branch plans] accept · major-revision · rapid-reject · full-reject, one line each
-[Calendar holds] Dec 1-4 response window + 6-week revision block reserved? Y/N
+[Calendar holds] response window + 6-week revision block reserved? Y/N
 [Facts to re-verify] <official pages to reopen before relying on this plan>
 ```

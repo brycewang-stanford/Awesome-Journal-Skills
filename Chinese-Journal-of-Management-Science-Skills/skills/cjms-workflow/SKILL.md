@@ -102,7 +102,7 @@ description: Use when deciding which cjms-* sub-skill to invoke next, or when se
 5 [empirical] 卡点：只有全样本内拟合 → 补滚动样本外 + DM 检验 + 危机子样本
 6 [numerical] 分解层数 K 拍脑袋 → 补 K 的敏感性扫描与边界报告
 7 [insights] "助力双碳战略"命中口号黑名单 → 改写为配额调节的参数校准建议
-8 [style] 摘要 260 字超限 → 压到 180 字、五要素齐
+8 [style] 摘要 260 字且缺结果 → 删背景铺垫、补齐五要素
 9 [submission] 13 页超红线 → 附加实验表移附录，12 页达标 → 可投
 ```
 

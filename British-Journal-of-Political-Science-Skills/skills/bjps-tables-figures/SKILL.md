@@ -7,7 +7,7 @@ description: Use when building tables and figures for a British Journal of Polit
 
 Exhibits are where an expert reviewer checks whether the result is real. At BJPS they must also fit
 **Cambridge's physical limits** — tables within roughly **190 × 120 mm**, figures within roughly
-**200 × 133 mm at ≥ 300 dpi** (待核实 exact current figures) — and they count against the word budget,
+**200 × 133 mm at ≥ 300 dpi** — and they count against the word budget,
 so every exhibit must pull its weight.
 
 ## When to trigger
@@ -27,7 +27,7 @@ so every exhibit must pull its weight.
 3. **Accessible.** Colourblind-safe palettes; legible in grayscale; no chartjunk, no 3D, no needless
    colour. Reviewers and readers must parse it quickly.
 4. **Fit Cambridge's limits.** Size tables/figures to the page box; supply figures at ≥ 300 dpi in a
-   vector or high-resolution format; keep fonts legible after reduction (待核实 exact specs).
+   vector or high-resolution format; keep fonts legible after reduction.
 5. **Main text vs. appendix.** Keep the few exhibits that carry the argument in the article; move
    balance tables, full specifications, and robustness grids to the **online appendix** (excluded from
    the word count). This is also how you fit under the word cap.
@@ -85,7 +85,7 @@ design one. Keep one decisive figure in the main text; relegate the supporting g
 ## Calibration anchors (hedged)
 
 - Exhibits cost words and page space, and BJPS holds figures to Cambridge's size and resolution box —
-  design for the printed page, not just the screen (待核实 exact current specs).
+  design for the printed page, not just the screen.
 - Because the materials are deposited to the BJPolS Dataverse, every printed number must trace to the
   master script; an exhibit the deposited code cannot regenerate is a transparency liability.
 - A figure with intervals almost always beats a stars-only table for showing magnitude and uncertainty

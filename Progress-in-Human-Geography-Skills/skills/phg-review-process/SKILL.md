@@ -40,6 +40,10 @@ An editor can decline before review. The common triggers for a review essay:
 - **An uncommissioned "Progress Report"** — that genre is invited, not open.
 - **Over-length or wrong style** — well past the ~8,000-word inclusive cap; non-Harvard.
 
+Separately from these judgment calls, the editors' 2026 AI policy statement requires a declaration of AI use
+or non-use with every submission and treats AI standing in for the author's own reading, thinking and
+writing as an ethics breach; papers may later be withdrawn or corrected for it.
+
 ## Likely reviewer objections → the pre-emption
 
 | Objection | The fix before submission |

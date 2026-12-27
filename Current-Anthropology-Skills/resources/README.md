@@ -9,7 +9,7 @@ linguistic, plus ethnohistory, prehistory, applied), published by the **Universi
 the Wenner-Gren Foundation**. Its craft is **ethnographic and qualitative research, archival and material
 analysis, reflexivity, and ethically accountable engagement with communities**, with appropriate
 **quantitative/lab** methods in the biological and archaeological subfields — and its signature is the
-**CA✩ Treatment**, in which an accepted Major Article is published with signed Comments and the author's
+**CA✩ Treatment**, in which an accepted Major Article submitted with commentaries is published with signed Comments and the author's
 Reply. Accordingly, **this pack ships no code kit**: there is no `resources/code/` directory and nothing
 to run. The resources here are reading and modeling aids for prose, argument, evidence, and ethics.
 

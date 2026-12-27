@@ -11,7 +11,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at the **Journal of Public Policy & Marketing (JPP&M)** — the AMA journal at the intersection of marketing, public policy, and consumer/societal welfare. The pack is built around JPP&M's hard policy-relevance bar: every paper must join a live policy conversation (consumer protection, warnings and labeling, privacy and data policy, public-health marketing, sustainability, financial well-being, vulnerable consumers, marketplace equity) and close the loop with implications a named regulator, NGO, or regulated marketer can act on.
 
-**Official basis checked 2026-07-16** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -58,7 +58,7 @@ jppm-workflow → jppm-topic-selection → jppm-theory-development → jppm-lite
 ## Resources
 
 - [`resources/README.md`](resources/README.md) — resource index
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official URLs and volatile checks (checked 2026-07-16)
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official URLs and volatile checks (checked 2026-12-27)
 - [`resources/external_tools.md`](resources/external_tools.md) — regulatory records, evaluation data, software
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — canonical marketing-and-policy papers with guardrails
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — annotated JPP&M-style introduction

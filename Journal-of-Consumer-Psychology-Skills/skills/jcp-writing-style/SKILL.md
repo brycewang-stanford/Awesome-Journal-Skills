@@ -15,7 +15,7 @@ description: Use when writing or revising the prose of a Journal of Consumer Psy
 
 ## Write the mechanism as the protagonist
 
-JCP papers are stories about the **consumer's mind**. The reader should learn, early, *which mental process* the paper is about and *why it matters* — then watch each study tighten the case. The house voice is APA-scientific: precise, hypothesis-driven, economical. Unlike JCR's longer, more discursive intros, JCP prose is tight and process-forward, and the Research Report format (<4,000 words; 检索于 2026-06；以官网为准) rewards severe economy. Do the writing **last**: an intro that promises a mechanism cannot be finalized until the mediation/moderation evidence is settled.
+JCP papers are stories about the **consumer's mind**. The reader should learn, early, *which mental process* the paper is about and *why it matters* — then watch each study tighten the case. The house voice is APA-scientific: precise, hypothesis-driven, economical. Unlike JCR's longer, more discursive intros, JCP prose is tight and process-forward, and the Research Report format (<4,000 words, not counting abstract, references, tables, and figures) rewards severe economy. Do the writing **last**: an intro that promises a mechanism cannot be finalized until the mediation/moderation evidence is settled.
 
 ## The process-led introduction
 
@@ -30,7 +30,7 @@ Lead with the mechanism, not "Marketing managers care about…". The managerial 
 
 ## The abstract
 
-The abstract must name the **effect, the process, and the boundary** in a few sentences: what shifts, the mental mechanism that drives it, the moderator that proves the mechanism, and the contribution. Reviewers and the editor decide fit from the abstract; an abstract that reports only an effect signals an effect-only paper.
+The abstract is limited to **175 words**, must stand alone, and should avoid references. It must name the **effect, the process, and the boundary** in a few sentences: what shifts, the mental mechanism that drives it, the moderator that proves the mechanism, and the contribution. Reviewers and the editor decide fit from the abstract; an abstract that reports only an effect signals an effect-only paper.
 
 ## Sentence-level craft
 
@@ -43,7 +43,7 @@ The abstract must name the **effect, the process, and the boundary** in a few se
 ## Checklist
 
 - [ ] The intro names the psychological process within the first page
-- [ ] The abstract states effect + process + boundary + contribution
+- [ ] The abstract states effect + process + boundary + contribution in ≤175 words
 - [ ] The contribution is process-led ("because [M]"), not effect-led, throughout
 - [ ] Hypotheses are clean, a priori, and mapped to the study chain
 - [ ] Managerial relevance is present but subordinate to the theoretical process

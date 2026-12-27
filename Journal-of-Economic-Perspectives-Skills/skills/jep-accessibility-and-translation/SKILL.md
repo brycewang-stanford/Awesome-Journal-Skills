@@ -14,7 +14,7 @@ description: Use when translating technical results, models, and methods into pl
 
 ## The JEP accessibility bar
 
-JEP articles should be readable by **90 percent or more of the AEA membership** and useful to economists **not conversant with the author's subspecialty**; the journal is "scholarly without relying too heavily on mathematical notation," explaining ideas through **economic intuition** rather than derivations (检索于 2026-06；以官网为准). Translation is **not** simplification of the *ideas* — it is removing the *barriers* (notation, jargon, insider shorthand) that hide the ideas from a smart non-specialist.
+JEP articles should be readable by **90 percent or more of the AEA membership** and useful to economists **not conversant with the author's subspecialty**; the journal is "scholarly without relying too heavily on mathematical notation," explaining ideas through **economic intuition** rather than derivations, which the guidelines would usually leave to an appendix or another publication (检索于 2026-12-27；以官网为准). Translation is **not** simplification of the *ideas* — it is removing the *barriers* (notation, jargon, insider shorthand) that hide the ideas from a smart non-specialist.
 
 ## Translation moves (technical → JEP)
 

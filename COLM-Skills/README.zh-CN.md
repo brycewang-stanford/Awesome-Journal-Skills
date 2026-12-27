@@ -6,21 +6,30 @@ skills。COLM 是一个年轻的会议（2023 年 10 月公布，2024 年首届�
 周期——判断项目是否是 COLM 形状、构建抗污染且版本锁定的实验证据、打赢 OpenReview
 rebuttal、把 7 月的录用变成 8 月的 camera-ready 和 10 月的现场报告。
 
-官方依据首次核验于 **2026-07-08**，并于 **2026-11-23 直接抓取复核**：COLM 官网已迁至
+官方依据首次核验于 **2026-07-08**，并于 **2026-12-27 直接抓取复核**：COLM 官网已迁至
 **`colm.cc`**（`colmweb.org` 现仅显示迁址提示）。已核验 COLM 2026 的 Call for Papers、
-Dates、submission instructions、author guide、FAQ、Organizers 页面与
+Dates、submission instructions、author guide、FAQ、Organizers 页面、COLM blog 与
 `proceedings.colm.cc`，以及 COLM 2026 OpenReview group、2024/2025 两届 accepted
 papers 列表和 Outstanding Paper Awards 的独立机构报道。完整来源链与所有仍标注
 **待核实** 的条目见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-## 当前周期状态（截至 2026-11-23）
+## 当前周期状态（截至 2026-12-27）
 
 **COLM 2026 已举办**（10 月 6-9 日，旧金山 Hilton Union Square；主会 10 月 6-8 日，
-workshop 日 10 月 9 日），预论文集已发布于 `proceedings.colm.cc`。它仍是 COLM 已公布的
-最新一届：官方页面上**尚无下一届（2027 年）的征稿、日期或地点**。据此：
+workshop 日 10 月 9 日），预论文集已发布于 `proceedings.colm.cc`。它的征稿仍是最近
+一次：官方页面上**尚无 COLM 2027 的征稿、日期或地点**。但 COLM 已于 2026 年 12 月 16 日发布
+[**COLM 2027 评审准入政策**](https://colmweb.org/colm-blog/2026/12/16/reviewing-admission-policy-2027/)，
+直接影响规划：
+
+- 摘要截止比全文早数周，随后逐篇决定是否准入评审。持有 credit 的投稿（来自 COLM
+  2025/2026 录用论文、现任 AC 或组委会成员）预计直接准入，其余随机抽取。
+- 评审总量约 3,000 篇，每位作者最多 **5 篇**进入评审；准入的论文需缴纳投稿费，金额随征稿
+  公布。
+
+据此：
 
 - **规划新工作？** 你面向的是下一届 COLM——日期未公布（待核实；2026 年的截止在 3 月
-  下旬，只是工作假设，不是已公布日期），规划类 skills 以已核验的 2026 日历为模板教学
+  下旬，只是工作假设，不是已公布日期，且 2027 年摘要截止会更早），规划类 skills 以已核验的 2026 日历为模板教学
   周期形状。
 - **2026 年被拒？** 走 [`colm-review-process`](skills/colm-review-process/SKILL.md)
   的被拒分支：ICLR / NeurIPS / 下一届 COLM 的转投日历。
@@ -68,7 +77,7 @@ workshop 日 10 月 9 日），预论文集已发布于 `proceedings.colm.cc`。
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 21 条带日期的官方来源、届次状态、访问方式说明、已核验 2026 事实、仅有二手报道的条目与明确的待核实清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 24 条带日期的来源、届次状态、访问方式说明、已核验 2026 事实、仅有二手报道的条目与明确的待核实清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | COLM 2024-2025 全部 8 篇 Outstanding Paper 的定位笔记、自检问题与"防止张冠李戴"守则。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构的"刷榜式"首页如何重建为 COLM 形状：现象先行、污染上首页、模型锁定、结论限定。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口与上传前的五道作者侧核验。 |
@@ -123,7 +132,7 @@ claude plugin install colm-skills
   OpenReview 公开出版。
 - 政策：全体作者确认 Code of Ethics；按 2026 政策披露 LLM 使用；互惠审稿含
   per-submission 与 per-reviewer 两层要求，4 篇及以上投稿自动入池；每位作者最多
-  25 篇投稿。
+  25 篇投稿（2027 年：最多 5 篇进入评审）。
 - 到场：每篇录用论文至少一位作者注册主会；COLM 仅限线下，不支持远程报告。
 - 历届：2024 费城（UPenn）· 2025 蒙特利尔 · 2026 旧金山；前两届各评出 4 篇
   Outstanding Paper。
@@ -136,8 +145,8 @@ claude plugin install colm-skills
    6/8-7/8-8/7 日期链、LLM 政策）。
 2. **仅有报道的事实**——只见于二手渲染并如实标注（COLM 2024 首届截止日期；2026
    camera-ready 日期——现行 Dates 页已不再显示）。
-3. **待核实条目**——注册费金额、rebuttal 期间能否改 PDF、录用率、是否有 artifact
-   track、2027 全部日期——一律写成"待解决的问题"，绝不写成事实。
+3. **待核实条目**——注册费金额、rebuttal 期间能否改 PDF、最终录用率、是否有 artifact
+   track、2027 全部日期与投稿费金额——一律写成"待解决的问题"，绝不写成事实。
 
 若发现任何 skill 把第 2、3 类当第 1 类陈述，视为 bug，对照官方页面修正。
 

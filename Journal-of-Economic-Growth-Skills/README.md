@@ -36,9 +36,10 @@ of Jerusalem) and published by **Springer Nature** (est. 1996, quarterly; ISSN
 
 - **Submission** runs through the Springer Nature "Submit manuscript" portal
   (`submission.nature.com/new-submission/10887/3`) — *not* Editorial Express.
-- **No submission/handling fee.** Hybrid journal; optional open access (Open Choice)
-  carries an APC of GBP 3,090 / USD 4,590 / EUR 3,590 (current as of 2026-06-01;
-  revised periodically — verify).
+- **Submission fee: check on the submission form.** The guidelines as archived on 2025-12-19 require a non-refundable **USD 100** fee, whether or not the paper is sent to referees; the version archived on 2026-06-08 no longer has that sentence, and no official page says the fee was dropped.
+- **Hybrid journal;** optional open access (Open Choice) carries an APC of GBP 3,090 /
+  USD 4,590 / EUR 3,590 (checked 2026-12-27; set at acceptance and revised yearly).
+  The subscription route carries no charge.
 - **LaTeX preferred** (Springer Nature template), **Word (.docx) accepted**. An
   **editable source file is required at every submission and revision.**
 - **References** are author-year in-text with an **APA 7th edition** reference list.
@@ -47,11 +48,13 @@ of Jerusalem) and published by **Springer Nature** (est. 1996, quarterly; ISSN
   **Statements/Declarations** section.
 - **No stated manuscript word/length limit.**
 - **Data Availability Statement** required (Springer Nature research data policy).
-  There is **no AEA/Econometrica-style mandatory code archive or data editor** stated
-  for JEG (待核实 — see source map).
+  Repository deposit is strongly encouraged; the guidelines state **no
+  AEA/Econometrica-style mandatory code archive or data editor**.
 - **Author Contribution** and **Competing Interest** declarations are entered in the
-  portal at submission; **LLMs cannot be authors** and their use must be disclosed.
-- **Peer-review model (single- vs double-blind) is not stated officially — 待核实.**
+  portal at submission, and competing interests also go in the manuscript's Statements and
+  Declarations; **LLMs cannot be authors** and their use must be documented (copy editing exempt).
+- **Peer-review model (single- vs double-blind): 待核实.** The guidelines do not state it and
+  the journal's ethics page could not be read.
 
 > Anything not confirmable on an official Springer page is flagged **待核实** in the
 > skills and in [`resources/official-source-map.md`](resources/official-source-map.md).
@@ -82,7 +85,7 @@ Each skill is self-contained and names the JEG-specific facts it relies on.
 
 ## Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — every used fact, its official URL, accessed 2026-06-01, with 待核实 flags.
+- [`resources/official-source-map.md`](resources/official-source-map.md) — every used fact, its official URL, accessed 2026-12-27, with 待核实 flags.
 - [`resources/external_tools.md`](resources/external_tools.md) — data sources and software for growth empirics **and** theory.
 
 ## License

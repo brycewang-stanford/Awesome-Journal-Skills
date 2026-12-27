@@ -14,7 +14,7 @@ description: Use when crafting a proposal to the Journal of Economic Perspective
 
 ## Why a proposal, not a manuscript
 
-JEP articles are **primarily solicited by the editorial team**, and even unsolicited ideas should enter as a **2–5 page proposal**, not a finished paper (检索于 2026-06；以官网为准). Historically only about **10–15%** of published articles originate as unsolicited proposals, so the proposal is the real competition — it must convince the editors that a *broad, accessible, balanced* article exists here and that *you* can write it. Send proposals and papers as Word or PDF email attachments to **jep@aeapubs.org** (re-confirm the address on the official page).
+JEP articles are **primarily solicited by the editorial team**, and even unsolicited ideas should enter as a **2–5 page proposal**, not a finished paper (检索于 2026-12-27；以官网为准). Historically only about **10–15%** of published articles originate as unsolicited proposals, so the proposal is the real competition — it must convince the editors that a *broad, accessible, balanced* article exists here and that *you* can write it. Send proposals and papers as Word or PDF email attachments to **jep@aeapubs.org** (re-confirm the address on the official page).
 
 ## What a single-article proposal contains
 
@@ -23,7 +23,7 @@ A JEP proposal is a persuasive 2–5 page document, not an abstract. Cover, in p
 1. **The question and why it matters now** — one paragraph a non-specialist editor grasps immediately (the `jep-topic-selection` "why now").
 2. **The synthesis you will deliver** — what body of work you will distill and the *through-line* (not a chapter list). What will a reader *understand* after reading that they didn't before?
 3. **Three to five takeaways** — the memorable points the article will land. This is the spine; if you can't list them, the article isn't ready.
-4. **Balance plan** — the competing views/debates you will treat fairly, and the open questions you will flag (signals you are writing synthesis, not advocacy).
+4. **Point of view and balance plan** — the view you will argue, where it departs from others, how you will treat those views fairly, and the open questions you will flag. JEP asks for "original, opinionated perspectives" and does not publish literature reviews.
 5. **Accessibility plan** — how you will keep it readable by 90% of AEA members (intuition over notation; examples; selective evidence).
 6. **Your standing to write it** — why you can synthesize this fairly (often your own work plus command of the broader literature).
 7. **Rough shape** — approximate length and 2–4 exhibits you envision (not a full outline).

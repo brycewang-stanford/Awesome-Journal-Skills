@@ -86,7 +86,7 @@ description: Use when deciding which cte-* sub-skill to invoke next, or when seq
 
 - 更一般的理论贡献、非财经专属 → 《经济研究》《管理世界》
 - 纯金融资产定价 / 公司金融 → 《金融研究》
-- 国际贸易 / 开放宏观 → 《世界经济》《国际贸易问题》
+- 开放宏观、或专业性很强的国际贸易 → 《世界经济》《国际贸易问题》（一般国际经济与贸易选题属本刊官网明列范围）
 - 更专门的财政 / 税收政策 → 《财政研究》《税务研究》
 
 ## 反模式
@@ -94,4 +94,5 @@ description: Use when deciding which cte-* sub-skill to invoke next, or when seq
 - **不要**跳过 `cte-literature-review` 直接进识别——审稿人首先看财经理论定位与文献对话
 - **不要**让 `cte-tables-figures` 在识别策略未立住时就美化表格
 - **不要**让 `cte-rebuttal` 在你修订正文之前生成回复信
+- **不要**为了"像本刊"而堆砌计量——编辑部鼓励质性研究，并提示审稿人关注过度定量化（见 cte-topic-selection）
 - **不要**把脱离中国财经制度背景的"通用"实证硬投本刊——制度契合是第一道关

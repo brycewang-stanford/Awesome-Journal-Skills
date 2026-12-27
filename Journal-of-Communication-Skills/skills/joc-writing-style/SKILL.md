@@ -34,7 +34,10 @@ skill is about reaching the field and respecting the format — not about genera
 - **Manuscript**: **Word (.docx)** (not PDF); **12-pt Times New Roman, double-spaced, 1.0-inch margins**.
 - **Anonymize**: JoC is **double-anonymous** — no author names/affiliations/acknowledgments in the main
   document **or supplemental materials**; write **self-citations in the third person**; strip file metadata.
-- **Abstract**: **≤ 150 words**, stating question, approach, and finding.
+- **Page 1**: centered title, abstract (**≤ 150 words**: question, approach, finding), and **at least 5
+  keywords**. Page 2 restarts with the title and the main text; references start a new page; tables,
+  figures, and endnotes follow the references.
+- **Running head and page numbers** in the top-right header of every page.
 
 ## Fit the page limit (35 pages include abstract, text, references, tables, figures, endnotes)
 
@@ -43,7 +46,7 @@ skill is about reaching the field and respecting the format — not about genera
   `joc-literature-positioning`).
 - Tighten endnotes — they count toward the limit.
 - Prefer one decisive figure to three redundant tables.
-- For a **JoC Forum** piece, hold to **3,000–6,000 words**.
+- For a **JoC Forum** review essay (three or more books), hold to **3,000–6,000 words**.
 
 ## Editor and referee expectations on prose (what trips the desk and the review)
 

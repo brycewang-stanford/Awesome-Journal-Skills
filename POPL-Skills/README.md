@@ -11,20 +11,17 @@ acceptance into a satisfactory revision, getting a mechanized proof development
 through artifact evaluation with zero `admit`s, and publishing the result as a
 **PACMPL Issue POPL** journal article presented at the January symposium.
 
-Official basis checked on **2026-07-08**: the POPL 2027 research-papers call and
-important-dates pages (popl27.sigplan.org), the POPL 2027 and POPL 2026 conference
-sites, the POPL 2025/2026 artifact-evaluation tracks, the PACMPL journal and issue
-pages on the ACM Digital Library, and dblp records for every exemplar. Direct
-fetches of the sigplan.org and conf.researchr.org sites returned HTTP 403 in the
-verification environment, so official pages were read via search-engine renderings
-of the exact URLs and cross-checked against the ACM DL and dblp. The full trail —
+Official basis checked on **2026-12-27** by reading the live pages directly: the POPL 2027
+research-papers call and FAQ, important dates, organizing committee, artifact track and
+HotCRP front page, and the POPL 2026 papers track. The PACMPL pages on the ACM Digital
+Library and the dblp records for the exemplars were last read on 2026-07-08 (the ACM DL
+refuses automated fetches). The full trail —
 including everything still marked 待核实 — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
-**A timing warning baked into this pack:** the POPL 2027 submission deadline was
-**July 9, 2026, 11:59 PM AoE — one day after the verification date above**. Any
-agent using these skills near that date must check the live pages before telling an
-author the window is open.
+**Timing:** the POPL 2027 submission deadline, **July 9, 2026, 11:59 PM AoE, has
+passed**, and no POPL 2028 call was published on the check date. The POPL 2027 rules
+below are the latest published ones; do not project their dates onto POPL 2028.
 
 ## What makes POPL structurally distinctive
 
@@ -32,7 +29,8 @@ Six verified mechanics drive the advice in this pack:
 
 - **A July deadline for a January conference.** POPL 2027 (the 54th edition):
   papers due July 9, 2026 via `popl27.hotcrp.com` with **no abstract deadline**,
-  notification October 5, 2026, symposium January 10-16, 2027 at the Hilton Mexico
+  author response September 7-10, notification October 5, revision due October 26,
+  camera-ready November 30, 2026, symposium January 10-16, 2027 at the Hilton Mexico
   City Reforma. One deadline per year; the fall belongs to revision, artifacts, and
   travel.
 - **Full double-blind, by explicit contrast with its own past.** Since POPL 2023
@@ -45,9 +43,11 @@ Six verified mechanics drive the advice in this pack:
 - **A 25-page text budget with a stated penalty.** At most 25 pages of text
   excluding bibliography, in the single-column acmart/`acmsmall` PACMPL layout
   (10 pt / 12 pt); deviating formats are grounds for **summary rejection**, and
-  Word is not accepted.
+  Word is not accepted. Appendices are uploaded as supplementary material, never inside the
+  main PDF.
 - **Proof artifacts are the native artifact.** Artifact evaluation is by invitation
-  for conditionally accepted papers; badges are Artifacts Evaluated - Functional,
+  for conditionally accepted papers, single-blind, and (in 2027) prefers a VM image over
+  Docker; badges are Artifacts Evaluated - Functional,
   Artifacts Evaluated - Reusable, and Artifacts Available (archival Zenodo/ACM DL
   snapshot). The AE pages name Coq/Isabelle proof libraries as their examples of
   reusable artifacts and require completeness for reusable proof claims — **no
@@ -55,14 +55,16 @@ Six verified mechanics drive the advice in this pack:
 - **A conference that publishes a journal.** Accepted papers appear as PACMPL —
   Proceedings of the ACM on Programming Languages — Issue POPL: Vol 2 = 2018,
   Vol 7 = 2023, Vol 10 = 2026 (published January 8, 2026, 2675 pages). PACMPL is
-  Gold Open Access; the APC was 400 USD with SIGPLAN covering authors who cannot
-  pay, and ACM has been fully open access since January 1, 2026.
+  Gold Open Access: no charge at ACM Open institutions, otherwise $500 (ACM/SIG members) or
+  $750 (non-members) for 2027 conferences.
 
 Also verified: at most 10% of accepted papers are designated Distinguished Papers;
 POPL 2026 (the 53rd edition) ran January 11-17, 2026 in Rennes, France, with CPP
 co-located — as it is again in 2027; and POPL is sponsored by SIGPLAN in
-cooperation with SIGACT and SIGLOG. The POPL 2027 author-response window, revision
-deadline, and chair names had not rendered at check time and are logged as 待核实.
+cooperation with SIGACT and SIGLOG. POPL 2027 accepted 108 of 585 submissions; its General
+Chair is Armando Solar-Lezama and its Program Chair Sharon Shoham. New in the 2027 call:
+mechanized proofs should be uploaded at submission (missing ones cannot be presented at
+author response), and each paper, unless exempt, registers a senior author as reserve reviewer.
 
 ## The twelve skills
 
@@ -116,9 +118,9 @@ After the decision:
 
 ## Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — twelve
-  dated sources, the verified-fact list, the 待核实 register, and the access-method
-  note for the 403-blocked official sites.
+- [`resources/official-source-map.md`](resources/official-source-map.md) — seventeen
+  dated sources, the verified-fact list, the 待核实 register, the access-method note, and the
+  machine-readable rules block.
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — six
   dblp/ACM-DL-verified landmarks from Cousot & Cousot 1977 to RustBelt in PACMPL
   2(POPL), plus the LICS/JCSS/FPCA/CGO misattribution traps.
@@ -165,11 +167,10 @@ After the decision:
 
 ## Maintenance notes
 
-- Every dated fact here is a **single-cycle snapshot read on 2026-07-08**, much of
-  it through search renderings because direct fetches were blocked. Reopen the live
-  call before acting on any deadline, cap, or badge rule.
+- Every dated fact here is a **single-cycle snapshot**; POPL 2027 mechanics were read
+  directly on 2026-12-27. Reopen the live call before acting on any deadline, cap, or
+  badge rule.
 - The July 9, 2026 deadline is POPL 2027's, not a law of nature; do not project it
-  onto later cycles, and treat the unrendered response window and revision deadline
-  as unknown until the dates page is opened directly.
+  onto later cycles.
 - Chair identities, HotCRP instances, badge wording, and double-blind mechanics are
   per-edition decisions; the source map's volatility list says what to recheck.

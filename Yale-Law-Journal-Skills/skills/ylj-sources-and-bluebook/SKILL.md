@@ -6,7 +6,7 @@ description: Use when building and formatting the citation apparatus for a The Y
 # Sources & Bluebook (ylj-sources-and-bluebook)
 
 Legal scholarship is carried in its **footnotes**, and YLJ formats them in **Bluebook** form (The
-Bluebook: A Uniform System of Citation), supplemented by the Journal's own citation requirements. Every
+Bluebook: A Uniform System of Citation, 22d ed. 2025, per the Volume 136 Style Guide), supplemented by the Journal's own citation requirements. Every
 sentence that asserts law or fact carries a footnote with a **pinpoint** cite to authority that actually
 supports it. This skill builds correct, supported cites as you draft; the line-by-line editorial verify
 happens later in `ylj-footnotes-and-cite-check`.

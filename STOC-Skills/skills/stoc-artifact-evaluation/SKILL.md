@@ -6,11 +6,11 @@ description: Use when deciding what evidence objects a STOC (ACM Symposium on Th
 # STOC Artifact Evaluation
 
 STOC has no artifact-evaluation committee, no badges, and no code-upload channel:
-nothing of that kind appears in the STOC 2026 Call for Papers (checked
-2026-07-08). Importing an ML-conference artifact checklist would answer questions
+nothing of that kind appears in the STOC 2027 Call for Papers (checked
+2026-12-27). Importing an ML-conference artifact checklist would answer questions
 this venue never asks. But STOC is not artifact-free either — the 2026 CFP
-*expects* accepted authors to place the full paper, with all proofs, on arXiv or
-ECCC by camera-ready. So the venue's real artifact policy is: **the extended
+*expected* accepted authors to place the full paper, with all proofs, on arXiv or
+ECCC by camera-ready, and STOC 2027 posts every submission publicly itself. So the venue's real artifact policy is: **the extended
 abstract advertises; the public full version is the object of record.** Plan your
 evidence around that split.
 
@@ -54,9 +54,8 @@ tar czf stoc-full.tar.gz full-version.tex macros.tex refs.bib anc/
 
 ## The full version as the artifact of record
 
-Before camera-ready (and ideally before submission, since theory reviewers
-routinely search for the full version even under double-blind), audit it as you
-would a released artifact:
+Before camera-ready (and before submission in a cycle like 2027, where the submitted
+PDF itself is made public), audit it as you would a released artifact:
 
 - **Completeness:** no proof step deferred to "the full version" *inside* the
   full version; that document is the end of the chain.
@@ -65,10 +64,9 @@ would a released artifact:
 - **Versioning:** arXiv revisions are the community's errata mechanism. When a
   bug is found post-publication, the corrected arXiv version plus a changelog
   note in the abstract field is standard practice; silent replacement is not.
-- **Anonymity timing:** if the full version goes up before notification, keep it
-  consistent with the double-blind submission rules of the current cycle
-  (待核实 each year — the interaction between preprint posting and STOC's newly
-  adopted anonymization is exactly the kind of policy that gets refined).
+- **Timing:** STOC 2027 recommends posting to arXiv, ECCC or ePrint alongside the
+  submission, for a dated, citable version; STOC 2026, although double-blind, also
+  allowed preprints. Check the live CFP each year.
 
 ## Worked vignette: a construction found by search
 
@@ -97,10 +95,12 @@ search over labeled graphs. The evidence plan under STOC norms:
 - A **reference implementation** of a new algorithm helps readers, but do not let
   it drift into benchmark claims the paper does not make — that invites the
   question of why the paper is not at an experimental venue.
-- The STOC 2026 opt-in **LLM pre-submission feedback** experiment (full paper due
-  November 1, output visible only to authors) is a free adversarial reader for
-  rigor, not an artifact process; treat its output as hints to verify, never as
+- The opt-in **pre-submission AI feedback** (offered for STOC 2026 and, through Google
+  DeepReview, for STOC 2027; output visible only to authors) is an adversarial reader
+  for rigor, not an artifact process; treat its output as hints to verify, never as
   verification.
+- AI used to find or write a proof is a disclosure item: STOC 2027 wants it in the AI
+  methodology statement at the end of the paper.
 
 ## Quick decision rubric
 

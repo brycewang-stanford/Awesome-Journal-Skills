@@ -36,7 +36,12 @@ The ACM e-rights process gates the final. Complete it precisely:
 | Rights stamp | Paste ACM's rights text and conference string verbatim into the template | Reprint / erratum |
 | Author metadata | Names, affiliations, ORCIDs match the form and the PDF | ACM DL record errors |
 | Title/abstract | Match the accepted paper exactly | Indexing mismatch |
-| Template version | Use the ACM double-column version the CFP names (待核实 per cycle) | Production rejection |
+| Template version | ACM `acmart`, `sigconf`, two-column (the 2027 CFP); follow the acceptance packet for the source upload | Production rejection |
+| Open access | All ACM proceedings are open access since January 1, 2026: check the ACM Open list for your institution, otherwise plan for an APC or a waiver | Unplanned charge |
+| Registration | One full (non-student) registration per paper by the camera-ready deadline, and one author presenting in person | Paper may be withdrawn from program and proceedings |
+
+For SenSys 2027 the camera-ready date is March 30, 2027 on the CPS-IoT Week site, while the SenSys
+page still says TBD (checked 2026-12-27); the acceptance message controls.
 
 Extra camera-ready pages are sometimes granted for reviewer-requested additions; confirm the exact
 allowance for the cycle before spending them.

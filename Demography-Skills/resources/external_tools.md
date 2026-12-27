@@ -97,17 +97,17 @@ current access terms before use, and verify any Demography-specific policy in
 | Submission portal | **ScholarOne Manuscripts** (since May 31, 2024 — confirm current link) |
 | Owner / publisher | **Population Association of America (PAA)** / **Duke University Press** |
 | Review model | **Double-blind** — avoid self-identifying references |
-| Access model | **Subscribe to Open (S2O)** — free to readers; not an APC journal |
+| Access model | **Subscribe to Open (S2O)** — a volume opens if its threshold is met by March 31 (2021-2023 and 2026 are open); not an APC journal |
 | Article types | Research Article (<= 8,000 words) · Research Note (<= 4,000) · Commentary (<= 2,000) |
 | Front matter | Abstract **<= 200 words**; **up to 5 keywords**; **3-5 highlights** (<= 85 chars each) |
-| Fees | **$35 submission** + **$1,000 editorial-management at acceptance** (both waivable; not an OA APC) |
+| Fees | **$50 submission** (nonrefundable; sole student authors exempt) + **$1,000 editorial-management at acceptance** (waivable without institutional/grant support; not an OA APC) |
 | Data policy | **Data availability statement** at acceptance + persistent IDs; reproducible code encouraged |
 
 ## 8. Cautions
 1. **Verify volatile specifics** (editor, exact caps, fee amounts/waivers, which volume is open this
    year, portal link, data-policy wording) on the official PAA/Duke pages — they change; unverified
    items are marked 待核实.
-2. **The $1,000 fee is not an open-access charge** — Demography is free to read under S2O; do not
+2. **The $1,000 fee is not an open-access charge** — open access follows from the S2O threshold; do not
    describe it as an APC.
 3. **Match the method to the demographic question** — life tables, decomposition, event history, APC,
    multistate, and microsimulation each answer different questions; pick deliberately.

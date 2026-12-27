@@ -7,4 +7,5 @@
 5. Sources: current process facts are backed by `resources/official-source-map.md` or marked 待核实.
 6. Reproducibility: code, data, or review coding materials are packaged where applicable.
 7. Declarations: funding, conflicts, ethics, AI use, and data availability are ready.
-8. Final pass: the next action is submission, not another uncontrolled rewrite.
+8. ETP limits: Original Article ≤40 double-spaced pages all-inclusive; unstructured 100-word abstract; 2–5 keywords; "Statements and Declarations" on the title page.
+9. Final pass: the next action is submission, not another uncontrolled rewrite.

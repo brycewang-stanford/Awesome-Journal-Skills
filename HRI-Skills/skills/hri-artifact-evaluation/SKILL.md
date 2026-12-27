@@ -7,7 +7,8 @@ description: Use when packaging the artifacts of an accepted ACM/IEEE HRI paper 
 
 HRI's artifact and reproducibility culture is **less formalized than software-engineering venues'**:
 there is not a long-standing, uniformly enforced ACM artifact-badge track at every HRI edition, and
-whether a given year runs a formal reproducibility/artifact evaluation is **待核实 per cycle**. So
+the HRI 2027 pages (read 2026-12-27) offer no badges. What HRI 2027 does have is a **Short
+Contributions** track for datasets, code, and replication studies. So
 treat artifact work at HRI as a **credibility and openness** move first, and follow a formal badge
 process only if this edition offers one. Either way, the artifact of an HRI paper is unusual: it is
 the **study**, not a runnable system that reproduces a number. This skill packages it honestly. It
@@ -16,8 +17,13 @@ builds on `hri-reproducibility` and the shared kit in
 
 ## First: does this edition run a formal evaluation?
 
-- Check the current call for a **reproducibility/artifact track**, its badges, and its own deadline
-  (**待核实**). If it exists, follow its instructions exactly.
+- Check the current call for a **reproducibility/artifact track**, its badges, and its own deadline. If
+  it exists, follow its instructions exactly.
+- Consider **Short Contributions** when the dataset, code, or replication *is* the contribution: 4
+  pages excluding references, double-blind, archived in the ACM DL, with the anonymized code or data
+  uploaded as a zip (links are not accepted). The HRI 2027 deadline was October 1, 2026.
+- A full paper may introduce an artifact. Upload it anonymized, with a **text file on clearance and
+  release** (IRB clearance for participant data, organizational clearance for software or hardware).
 - If ACM badges are offered, they follow the ACM scheme (Artifacts Available / Evaluated -
   Functional / Reusable / Results Reproduced). Map your package to whichever the edition supports.
 - If no formal track runs, **still** release an open, well-documented artifact — reviewers and

@@ -1,6 +1,6 @@
 ---
 name: tacas-supplementary
-description: Use when deciding what belongs in a TACAS (ETAPS) paper body versus its appendix, supplementary website, and artifact, covering the 16-page (or 6-page) llncs.cls budget that excludes references and appendix, the rule that decision-critical content stays in the reviewed pages, category-appropriate anonymity of supplementary material, and how to split a verification paper between body, appendix, and a mandatory-or-voluntary artifact.
+description: Use when deciding what belongs in a TACAS (ETAPS) paper body versus its appendix, supplementary website, and artifact, covering the 18-page (or 6-page) llncs.cls budget that excludes references and appendix, the rule that decision-critical content stays in the reviewed pages, category-appropriate anonymity of supplementary material, and how to split a verification paper between body, appendix, and a mandatory-or-voluntary artifact.
 ---
 
 # TACAS Supplementary
@@ -27,7 +27,7 @@ comparison is fair, the paper is mis-partitioned — move that into the body.
 
 ## The page-budget discipline
 
-TACAS's `llncs.cls` budget (16 pages for research / case-study / regular tool; **6 pages** for
+TACAS 2027's `llncs.cls` budget (18 pages for research / case-study / regular tool; **6 pages** for
 tool-demonstration) **excludes references and a clearly marked end appendix**. Consequences:
 
 - Keep the **soundness claim, the core algorithm, and the headline comparison in the body** — they
@@ -41,9 +41,10 @@ tool-demonstration) **excludes references and a clearly marked end appendix**. C
 ## Category-appropriate anonymity of supplementary material
 
 ```text
-[Research (double-blind)]  appendix, website, and any review artifact must be anonymous: no authors,
-                           affiliations, acks, grants, cluster paths, tool identity, or repo owners;
-                           route the website through an anonymizing host
+[Research (double-blind)]  appendix and website must be anonymous: no authors, affiliations, or
+                           identifying acks; route the website through an anonymizing host. Keep the
+                           tool's real name; the artifact, reviewed after acceptance, need not be
+                           anonymized
 [Tool / case-study (single-blind)]  supplementary material is named; the tool identity is expected,
                            but still ship a clean archive (no credentials, no .git cruft)
 [Clean archive]            no .git history, .DS_Store, credentials, caches, or huge irrelevant files
@@ -71,7 +72,7 @@ decision-critical — soundness or comparison fairness — lives only outside th
 ```text
 [Supplement status] ready / needs fixes / not ready
 [Partition check] anything decision-critical (soundness/fairness) outside the body? <none / move: what>
-[Page budget] body within 16/6 limit? references + appendix excluded correctly? yes/no
-[Anonymity] (research) appendix/website/artifact clean of identity + metadata? passed/issues
+[Page budget] body within 18/6 limit? references + appendix excluded correctly? yes/no
+[Anonymity] (research) appendix/website clean of identity + metadata? passed/issues
 [Body dependency] <what a reviewer can decide without opening the appendix/artifact>
 ```

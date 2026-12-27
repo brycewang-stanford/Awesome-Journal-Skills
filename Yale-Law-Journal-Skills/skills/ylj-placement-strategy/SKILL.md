@@ -21,11 +21,18 @@ from the generic model. It does not run the upload checklist (`ylj-submission`).
 
 - **YLJ uses its own online submission system — NOT Scholastica or ExpressO.** You still multi-submit
   across the market via Scholastica/ExpressO, but YLJ must be submitted (and expedited) through its own
-  author portal (检索于 2026-06；以官网为准).
+  author portal (检索于 2026-12-27；以官网为准).
+- **Intake status:** Volume 136 (including Forum) is **closed**; Volume 137 opens in **early 2027** (read
+  2026-12-27). Do not assume a fall window at YLJ.
+- **Exclusive window:** YLJ strongly encourages submitting to it **exclusively for at least ten days**; tick
+  the exclusive-submission box on the portal's "Details" page and give the date you will go elsewhere.
+- **Seven days to decide:** YLJ and peer journals committed (2011 joint letter) to give authors at least
+  seven days on any publication offer.
 - **Expedite gives NO competitive advantage at YLJ.** YLJ states it will not depart from its rigorous
   review process for expedited pieces; an offer elsewhere does **not** move you to the front. Request an
-  expedite via your YLJ author account; if facing an imminent deadline you may also email the
-  submissions office (检索于 2026-06；以官网为准).
+  expedite via the YLJ portal (deadline + name of the offering journal). For each **additional** offer, email
+  submissions@yalelawjournal.org with the piece title, "Additional Expedite Request" and the deadline in the
+  subject line (检索于 2026-12-27；以官网为准).
 - **Anonymized review.** The Articles & Essays Committee reviews pieces without the author's name,
   affiliation, or prior-publication record — so prestige signaling in the manuscript does nothing.
 - **Length weighs.** Over-length pieces weigh against acceptance (Article < 25k / Essay < 15k / Forum
@@ -36,7 +43,7 @@ from the generic model. It does not run the upload checklist (`ylj-submission`).
 | Window | Character | Strategy |
 |--------|-----------|----------|
 | **Spring (Feb–Mar)** | The main cycle; front-loaded into early-mid February | Submit when the piece is genuinely near-final; the slate is busiest |
-| **Fall (Aug)** | Smaller cycle | Viable if the piece misses spring or is timely; fewer slots |
+| **Fall (Aug)** | Smaller cycle at some reviews; not a stated YLJ window | Viable elsewhere if the piece misses spring; check whether YLJ is open |
 
 Submitting a *not-yet-finished* draft early to "be first" backfires: student editors evaluate a
 finished manuscript, and a rough draft draws a fast pass.
@@ -54,6 +61,7 @@ finished manuscript, and a rough draft draws a fast pass.
 - [ ] Slate chosen across tiers; YLJ targeted via its **own** portal, not Scholastica
 - [ ] Submitted to YLJ only when near-final (not a placeholder draft)
 - [ ] Season chosen deliberately (Feb–Mar main / Aug smaller)
+- [ ] Ten-day exclusive window at YLJ considered before sending elsewhere
 - [ ] Expedite, if any, backed by a real written offer + deadline
 - [ ] Understood that a YLJ expedite confers no queue priority
 - [ ] Manuscript anonymized of prestige cues (review is name-blind)

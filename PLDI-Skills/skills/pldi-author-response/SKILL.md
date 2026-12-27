@@ -5,9 +5,9 @@ description: Use when drafting a PLDI author response inside the short February 
 
 # PLDI Author Response
 
-PLDI 2026 gave authors a five-day response window, February 17-21, 2026, between
-review delivery and the March 5 notification (dates from `pldi26.sigplan.org`,
-read 2026-07-08; every cycle re-times this). The response is read by people who
+PLDI 2027 gives authors a three-day response window, February 16-18, 2027, before the
+March 4 notification (dates from `pldi27.sigplan.org`, read 2026-12-27; every cycle re-times
+this — PLDI 2026 ran February 17-22). The response is read by people who
 build compilers and verifiers for a living: precision beats rhetoric, and a
 pointer into your own submitted PDF beats a paragraph of reassurance.
 
@@ -34,13 +34,15 @@ your first and best paragraph there.
 - **No new contributions.** New numbers are acceptable only when they answer a
   direct question and come from the already-described setup — for instance, a
   requested baseline flag configuration. A new algorithm or proof in a rebuttal
-  reads as an admission the submission was premature.
+  reads as an admission the submission was premature. The 2027 call makes one case
+  explicit: mechanized proofs that were not supplied at submission cannot be presented now.
 - **Quote yourself by section and line, not by memory.** Reviewers reread exactly
   what you cite; a wrong pointer costs credibility twice.
 - **Budget by damage.** Give the most negative *substantive* review the most
   space; do not spend a page thanking the champion reviewer.
 - **Stay anonymous.** Double-blind persists through the response; no links that
-  resolve to your lab.
+  resolve to your lab. If reviewers would benefit from your code, the FAQ's route is to say so
+  without a URL and upload an anonymized zip as supplementary material.
 
 ## A working skeleton
 
@@ -63,8 +65,8 @@ Out of scope by design (§2); AOT-only assumptions are used in §4.3.
 
 ## After the window
 
-Archive the response beside the submitted PDF. If the decision is acceptance,
-your camera-ready and artifact must actually deliver every "we will" sentence —
+Archive the response beside the submitted PDF. If the decision is conditional acceptance,
+your revision, camera-ready and artifact must actually deliver every "we will" sentence —
 PLDI reviewers routinely check; see `pldi-camera-ready` and
 `pldi-artifact-evaluation`. If it is rejection, the response doubles as the
 revision plan for the next November.

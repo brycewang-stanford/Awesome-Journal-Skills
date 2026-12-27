@@ -29,12 +29,12 @@ JCP publishes **theory-driven research on the psychology of consumers** — how 
 
 The JCP–JCR boundary is the one teams get wrong most. Both run behavioral experiments; the tell is that JCR also embraces interpretive/CCT work and frames contributions as advancing broad **theory of consumption**, while JCP is tightly **psychological-mechanism** in its center of gravity. If your paper's contribution sentence is "we identify the mental process by which X shapes consumer Y," it is a JCP paper.
 
-## Choosing the manuscript type (检索于 2026-06；以官网为准)
+## Choosing the manuscript type (核验于 2026-12-27；以官网为准)
 
 - **Research Article** — full multi-study package; ≤50 double-spaced pages including abstract, references, tables, and figures.
 - **Research Report** — a tight, important finding; **<4,000 words** excluding abstract, references, tables, and figures. Use when one mechanism is cleanly demonstrated and a 50-page treatment would pad it.
 - **Conceptual Review** — integrative review building new theory; ≤50 pages.
-- **Research Dialogue** — exchange/commentary format.
+- **Research Dialogue** — target article with commentaries, **by invitation**; not a route for an unsolicited paper.
 Pick the type before writing: a Research Report cannot carry four studies and a Research Article should not be one study stretched thin.
 
 ## Checklist
@@ -60,7 +60,7 @@ Pick the type before writing: a Research Report cannot carry four studies and a 
 【Phenomenon】one-line consumer phenomenon
 【Process candidate】the mental mechanism that would be the contribution
 【Outlet verdict】JCP / reroute to JCR / JM / JMR / Psych Science (+ reason)
-【Manuscript type】Research Article / Research Report / Conceptual Review / Research Dialogue
+【Manuscript type】Research Article / Research Report / Conceptual Review (Research Dialogue: invited only)
 【Why not the closest sibling】one sentence
 【Next skill】jcp-theory-development
 ```

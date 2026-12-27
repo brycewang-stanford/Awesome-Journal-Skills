@@ -43,7 +43,7 @@ JIM caps the abstract at **200 words**, written in third person (per the AMA/SAG
 
 ## AMA-journal surface conventions
 
-Author–date citations in AMA marketing-journal style — e.g., (Katsikeas, Leonidou, and Morgan 2000); "and" spelled out, no ampersand in text; references formatted per the current JIM guidelines (re-check the SAGE author instructions rather than trusting a reference manager's "AMA" preset, which is the *medical* AMA style — a classic trap). First-person plural is acceptable and often cleaner than passive voice. Define each acronym at first use; CET, PBG, and MNE are not universal knowledge even here.
+Author–date citations in AMA marketing-journal style — e.g., (Katsikeas, Leonidou, and Morgan 2000); "and" spelled out, no ampersand in text; references formatted per the current JIM guidelines (re-check the SAGE author instructions rather than trusting a reference manager's "AMA" preset, which is the *medical* AMA style — a classic trap). Up to three authors are all named in text; four or more become "et al." Reference lists use full first names. Do not number section headings, use at most three levels, and keep the title within 25 words. First-person plural is acceptable and often cleaner than passive voice. Define each acronym at first use; CET, PBG, and MNE are not universal knowledge even here.
 
 ## Checklist
 

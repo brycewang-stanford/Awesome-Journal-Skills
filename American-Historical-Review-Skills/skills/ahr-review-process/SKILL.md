@@ -21,7 +21,8 @@ the article must be significant, well-argued, and source-criticized before it go
 1. **Anonymous review.** The manuscript is masked; reviewers do not know the author. Prepare
    accordingly (see `ahr-submission`).
 2. **Editorial screening, then external review.** A portion of submissions advance to full external
-   review (roughly a quarter), recommended by board members and sent to specialists.
+   review (roughly a quarter): editorial staff evaluate first, the most promising go anonymously to the
+   Board of Editors, and board-recommended essays go to specialists for double-anonymous review.
 3. **At least six readers.** "Every article published in the *AHR* has been reviewed by at least six
    scholars, and sometimes more" — an unusually intensive process. Expect demanding, expert reports.
 4. **Timeline.** The editors aim to decide within **six to eight months** of submission.
@@ -39,10 +40,12 @@ the article must be significant, well-argued, and source-criticized before it go
 
 ## The review (book/media) section is separate
 
-- The AHR runs a large **commissioned** review section (~650 reviews/year) covering books, exhibits,
+- The AHR runs a large **commissioned** review section (more than 600 reviews/year) covering books, exhibits,
   films, podcasts, video games, and digital history. Reviews are **invited** — "we do not assign book
-  reviews to scholars at their own suggestion." You may propose to review, but assignment is by staff
-  judgment; this is distinct from submitting a research article.
+  reviews to scholars at their own suggestion." Reviewers need an earned doctorate in history or a
+  related field and register through the AHA's reviewer interest form; you cannot nominate yourself for a
+  specific book, though anyone may propose a non-book work (exhibit, podcast). Reviews run **800–1,000
+  words** with no footnotes. This is distinct from submitting a research article.
 
 ## Anti-patterns
 

@@ -1,6 +1,6 @@
 ---
 name: geb-replication-and-data-policy
-description: Use when planning data and code sharing for a Games and Economic Behavior (GEB) manuscript. GEB encourages but does NOT mandate a replication archive — unlike AER/Econometrica/JAE — so this skill helps you share well voluntarily and avoid assuming requirements that do not exist here.
+description: Use when planning data and code sharing for a Games and Economic Behavior (GEB) manuscript. GEB applies Elsevier Option C — deposit research data and cite/link it, or state why it cannot be shared — without the AEA-style code verification of AER/Econometrica, so this skill covers what is asked and what is not.
 ---
 
 # Replication & Data Policy (geb-replication-and-data-policy)
@@ -8,21 +8,21 @@ description: Use when planning data and code sharing for a Games and Economic Be
 ## When to trigger
 
 - You have experimental data, simulation code, or solver inputs and are unsure what GEB requires
-- You assumed GEB has a mandatory data archive (it does not) and are budgeting effort accordingly
+- You assumed GEB either ignores data sharing or runs an AEA-style archive check (it does neither)
 - You want to make a theory paper's numerical examples reproducible
 - An accepted-stage checklist is being assembled
 
-## The GEB data policy — encouraged, not required
+## The GEB data policy — Option C: deposit, or explain
 
-This is a **meaningful distinction** for a journal that publishes experimental work: GEB does **not** operate a mandatory data/code replication archive comparable to the AEA journals (AEJ/AER), Econometrica, or the JAE Data Archive. GEB follows Elsevier's **"encourages and enables"** research-data stance (Option C): authors are *invited* to deposit data and code in a repository (e.g., **Mendeley Data**, free and open access), to include a **data-availability statement**, or to publish a **Data Brief** — but deposit is **not a condition of publication**. Do not assume a required openICPSR-style archive; verify the current wording on the Guide for Authors (some details here are 待核实 — drawn from secondary sources).
+The current Guide for Authors (read 2026-12-27) puts GEB under Elsevier's **Option C** research-data instructions: authors are **required** to deposit research data in a relevant repository and **cite and link** it in the article, or, if that is not possible, to **state why the data cannot be shared**. "Research data" can include software, code, models and protocols. A data statement at submission is encouraged. What the Guide text does **not** describe is an AEA-style step in which a data editor re-runs your code (AER, Econometrica), so do not budget for one. Mendeley Data is supported, and a separate data description can be co-submitted to Data in Brief.
 
-Even though it is optional, sharing well is good practice and pre-empts referee doubts about your experiment or computation.
+A pure theorem paper with no research data has nothing to deposit; computation should still be reproducible, because it pre-empts referee doubts.
 
-## What to prepare (voluntarily, but recommended)
+## What to prepare
 
 ### For experimental papers
 - **Raw and cleaned data** plus the analysis scripts that produce every table and figure.
-- **Experiment code** (oTree / z-Tree) and the **instructions** shown to subjects.
+- **Experiment code** (oTree / z-Tree) and the **instructions** shown to subjects. The March 2024 Guide asks for an **appendix with the verbatim subject instructions** and other instructional materials, translated into English if necessary.
 - A **README** describing variables, sessions, treatments, and how to run the pipeline.
 - An **IRB / ethics** note where applicable.
 
@@ -32,14 +32,14 @@ Even though it is optional, sharing well is good practice and pre-empts referee 
 - A short README mapping each script to the corresponding result in the paper.
 
 ### Statement and deposit
-- Add a **data-availability statement** even when depositing voluntarily.
+- Add a **data-availability statement**: the deposit link, or the reason the data cannot be shared.
 - Deposit on a stable repository (Mendeley Data, Zenodo, or OSF) and cite it.
 - Disclose any **generative-AI** use in the dedicated declaration section (separate from data policy, but part of the same transparency package).
 
-## Why voluntary sharing still pays at GEB
+## Why a full deposit pays at GEB
 
-No mandate does not mean referees ignore reproducibility — the check simply
-moves from an editorial gate to referee judgment:
+The rule asks for data; referees judge reproducibility, so the check mostly
+sits with them rather than with an editorial gate:
 
 - **Experimental referees** routinely ask for instructions-to-subjects and
   session structure; deposited oTree/z-Tree code and instructions let you
@@ -54,7 +54,7 @@ moves from an editorial gate to referee judgment:
 
 - *Weak:* "Data are available from the authors upon reasonable request." —
   unverifiable, and gives a referee nothing to act on.
-- *Stronger (voluntary deposit):* "Experimental instructions, oTree code, raw
+- *Stronger (deposit):* "Experimental instructions, oTree code, raw
   session data, and the scripts reproducing every table and figure are
   deposited at [repository DOI]; seeds and pinned versions are in the README."
   — checkable today. If ethics or consent limits sharing, state exactly what
@@ -62,11 +62,11 @@ moves from an editorial gate to referee judgment:
 
 ## Anti-patterns
 
-- Assuming GEB will block publication without a deposited archive (it will not)
-- ...but also shipping an experiment with no reproducible analysis path
+- Depositing nothing and saying nothing: Option C asks for one or the other
+- Shipping an experiment with no reproducible analysis path
 - Numerical examples with no seeds or pinned versions, so referees cannot regenerate them
 - A data file with no README or variable documentation
-- Confusing GEB's optional policy with the mandatory archives of AER/Econometrica/JAE
+- Confusing Option C (deposit or explain) with the code-verification archives of AER/Econometrica
 - An "upon reasonable request" statement standing in for a plan you could deposit today
 
 
@@ -83,7 +83,7 @@ Use this as a second-pass capability check. First lock the primitives, equilibri
 
 ```
 【Paper type】experimental / computational-theory / pure-theory
-【GEB requirement】sharing encouraged, NOT mandatory (verify wording)
+【GEB requirement】Option C: deposited and linked, or reason stated
 【Prepared】data + code + README + (exp) instructions/IRB? [Y/N each]
 【Reproducible computation】seeds + pinned versions + run_all? [Y/N / NA]
 【Deposit plan】Mendeley Data / Zenodo / OSF + availability statement? [Y/N]

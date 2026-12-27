@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "geb-skills",
   "version": "1.2.0",
-  "description": "An opinionated agent skill stack for manuscripts targeted at Games and Economic Behavior (GEB), the leading specialist game-theory journal (Elsevier; Game Theory Society).",
+  "description": "An opinionated agent skill stack for manuscripts targeted at Games and Economic Behavior (GEB), a leading specialist game-theory journal (Elsevier).",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

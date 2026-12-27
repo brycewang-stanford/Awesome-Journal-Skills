@@ -1,6 +1,6 @@
 ---
 name: popdevr-workflow
-description: Use when starting or orienting any Population and Development Review (PDR, Wiley / Population Council) manuscript and unsure which skill applies — the entry-point router that dispatches to the right PDR sub-skill by lifecycle stage and article type (Research Article, Notes & Commentary, Data & Perspectives, Archives, Book Review). It dispatches; it does not draft content.
+description: Use when starting or orienting any Population and Development Review (PDR, Wiley / Population Council) manuscript and unsure which skill applies — the entry-point router that dispatches to the right PDR sub-skill by lifecycle stage and article type (Research Article, Notes & Commentary, Data & Perspectives, Book Review). It dispatches; it does not draft content.
 ---
 
 # Population and Development Review Workflow Router (popdevr-workflow)
@@ -26,7 +26,6 @@ population data.
 | Full original study or substantial synthetic/conceptual essay | **Research Article** (typically ~8,000–10,000 words) | normal pipeline below |
 | Short, focused argument or response on a current population question | **Notes & Commentary** (short) | `popdevr-literature-positioning` + `popdevr-writing-style` |
 | A new dataset, indicator, or interpretation of population statistics | **Data & Perspectives** | `popdevr-data-analysis` + `popdevr-transparency-and-data` |
-| Archival population document or official-agency text with framing | **Archives** | `popdevr-writing-style` |
 | Evaluative review of a population/development book | **Book Review** (usually invited) | `popdevr-writing-style` |
 
 > Length is a norm, not a hard portal cap. Confirm current limits and types on the Wiley author page
@@ -44,7 +43,7 @@ Are the exhibits clear?              -> popdevr-tables-figures
 Does it read for a broad audience?   -> popdevr-writing-style
 Data statement & sharing plan?       -> popdevr-transparency-and-data
 How will it be judged?               -> popdevr-review-process
-Ready to submit (ScholarOne)?        -> popdevr-submission
+Ready to submit (Research Exchange)? -> popdevr-submission
 Got an R&R / decision?               -> popdevr-rebuttal
 ```
 
@@ -86,7 +85,7 @@ policy scholars — who inspect both the population evidence and its development
 
 ```
 【Stage】idea / positioning / theory / design / analysis / exhibits / writing / data / review / submit / rebut
-【Type】Research Article / Notes & Commentary / Data & Perspectives / Archives / Book Review
+【Type】Research Article / Notes & Commentary / Data & Perspectives / Book Review
 【Route to】popdevr-<skill>
 【Why】one line
 【Then】the next skill after that

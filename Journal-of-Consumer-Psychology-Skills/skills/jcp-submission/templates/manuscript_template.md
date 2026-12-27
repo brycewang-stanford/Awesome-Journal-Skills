@@ -6,7 +6,7 @@ A concise title naming the mechanism or contribution.
 
 ## Abstract
 
-State the question, design or review frame, key finding, and implication. Re-check any journal-specific word limit.
+State the question, design or review frame, key finding, and implication. Limit: 175 words, no references.
 
 ## 1. Introduction
 
@@ -33,3 +33,7 @@ Organize by threat, not by appendix order.
 ## 6. Conclusion
 
 Name what changes for the field and what remains unresolved.
+
+## Methodological Details Appendix (required for empirical papers)
+
+Full question and scale wording, scenario text, sample stimuli, procedure details, and extra statistics; no author or location identifiers.

@@ -6,19 +6,20 @@ description: Use when interpreting where a POPL submission stands — the full d
 # POPL Review Process
 
 POPL's pipeline is a conference cycle that ends in a journal issue. The shape below
-is the POPL 2027 process as posted (read 2026-07-08 via search renderings; author
-response window and revision deadline were not fully rendered — 待核实).
+is the POPL 2027 process as posted (read directly 2026-12-27). That cycle was run by Program
+Chair Sharon Shoham with six Associate Chairs, who monitor reviews and recruit outside
+experts; chairs rotate every year.
 
 ## Pipeline
 
 | Stage | POPL 2027 anchor | What is actually being decided |
 |---|---|---|
 | Submission | July 9, 2026 AoE, `popl27.hotcrp.com`, no abstract deadline | Format compliance (summary rejection is real) and reviewer assignment |
-| Reviewing | full double-blind, as in POPL 2023-2026 | Correctness plausibility, novelty of the formal idea, significance to PL principles |
-| Author response | optional, multi-day, concise | Whether standing objections survive your best factual answer |
+| Reviewing | full double-blind, as in POPL 2023-2026 | The stated criteria: significance, originality, relevance, correctness, clarity |
+| Author response | September 7-10, 2026; optional, concise | Whether standing objections survive your best factual answer |
 | Decision | notification October 5, 2026 | Reject vs **conditional acceptance** — no unconditional accept exists |
-| Revision gate | deadline set by the committee (待核实 for 2027) | Whether the revision satisfies the committee's stated conditions; failure risks rejection |
-| Publication | PACMPL Issue POPL (Vol 10 = 2026, published Jan 8, 2026) | Journal article, presented at the January symposium (2027: Mexico City, Jan 10-16) |
+| Revision gate | revision due October 26, final acceptance November 9, 2026 | Whether the revision satisfies the committee's stated conditions, as confirmed by the original reviewers; failure risks rejection |
+| Publication | camera-ready November 30, 2026; PACMPL Issue POPL (Vol 10 = 2026, published Jan 8, 2026) | Journal article, presented at the January symposium (2027: Mexico City, Jan 10-16) |
 
 ## How a POPL committee reads
 
@@ -46,8 +47,9 @@ fix-and-resubmit (misread contribution, presentation collapse) versus fundamenta
 handles the second kind.
 
 Distinguished Papers are capped at 10% of acceptances, chosen by the committee for
-relevance, originality, significance, and clarity (POPL 2026 call wording); at least
-one 2026 award is publicly attested. It is not something authors apply for.
+relevance, originality, significance, and clarity: 8 of 92 papers in 2026, 10 of 108 in 2027.
+It is not something authors apply for. For calibration, POPL 2027 accepted 108 of 585
+submissions, per its HotCRP front page.
 
 ## Output format
 

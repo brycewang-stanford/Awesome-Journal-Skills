@@ -44,12 +44,14 @@ target that does not skip its review stages for expedites.
 ## HLR-specific placement facts (verify on the official page)
 
 - HLR itself intakes on its **own electronic submission system** — **not Scholastica**; you still run the
-  broad multi-submit/expedite **ladder on Scholastica for peer journals** (检索于 2026-06；以官网为准 for any
-  additional channel/email).
+  broad multi-submit/expedite **ladder on Scholastica for peer journals** (检索于 2026-12-27；以官网为准).
 - HLR states it makes every effort to honor expedite requests but **does not omit any of its review
   stages** in response — an HLR expedite does not buy a shortcut, only attention.
 - HLR and several peer journals have committed to give every author **at least seven days** to decide
-  whether to accept an offer of publication — build that window into your ladder. (检索于 2026-06；以官网为准.)
+  whether to accept an offer of publication — build that window into your ladder. (检索于 2026-12-27；以官网为准.)
+- The two seasons above are market practice, **not** an HLR rule: HLR says there is "no best time" to
+  submit, that it never rejects for lack of space, and that authors who prefer it should submit **at least
+  two weeks before** sending the piece elsewhere.
 - HLR is a **reach** target for most authors; pair it with realistic peers in your submission set.
 
 ## Building the submission set

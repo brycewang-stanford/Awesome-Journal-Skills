@@ -37,9 +37,9 @@ PDR's constraints differ from a methods-forward demography or a development-econ
 | Scope                 | **Population ↔ development** — fertility, mortality, migration, ageing, **environment**, policy | The paper must connect a population process to development, not just use the data |
 | Premium on            | **Broad interest** + a clear contribution, incl. **synthetic/conceptual essays**          | A narrow estimate, or a pure framework with no payoff, is off-fit    |
 | Methods               | Life tables, decomposition, event history, APC, projections, causal — **plus** conceptual synthesis | Pick the method that answers the population-and-development question |
-| Publisher / owner     | **Wiley** (publisher) / **Population Council** (owner); founded **1975**                   | Submitted via **ScholarOne**; APA-style house referencing           |
+| Publisher / owner     | **Wiley** (publisher) / **Population Council** (owner); founded **1975**                   | Submitted via **Wiley Research Exchange** (not ScholarOne); Harvard author-date house referencing |
 | Review model          | **Double-anonymized** (≥2 referees), editorial/committee screen first, ~3-month decision   | Remove all co-author identifiers; reviewers and authors anonymous    |
-| Submission format     | **Free Format** first round — references in any consistent style; APA applied at revision  | Don't over-format the first submission; keep it consistent           |
+| Submission format     | **Free Format** first round — references in any consistent style; Harvard style once accepted | Don't over-format the first submission; keep it consistent           |
 | Fees                  | **No author fees** — no submission fee, **no APC** under the standard model                | Budget nothing; an Online Open choice may carry a separate Wiley APC |
 | Length                | Research Articles typically **~8,000–10,000 words**; Notes & Commentary short             | Treat as norms; confirm any portal cap on the author page           |
 | Transparency          | **Data availability statement** + persistent IDs; ORCID; reproducible code                 | PDR hosts no repository — you deposit in a FAIR one                  |
@@ -54,8 +54,9 @@ page.**
 - **Research Article** — full original study or substantial synthetic essay; typically **~8,000–10,000 words**.
 - **Notes & Commentary** — short, focused argument or response on a current population question.
 - **Data & Perspectives** — a new dataset, indicator, or interpretation of population statistics.
-- **Archives** — archival population documents or official-agency texts, with framing.
-- **Book Review** — evaluative review of a population/development book (usually invited).
+- **Book Review** — evaluative review of a population/development book (committee-written or invited).
+
+Archival documents have appeared in PDR, but **Archives is not a section open to submissions**.
 
 ---
 
@@ -132,10 +133,10 @@ contribution is the framework, not a new estimate.
 | `popdevr-research-design`      | Choose and defend the method (life table, decomposition, EHA, APC, projection)   |
 | `popdevr-data-analysis`        | Rate/exposure construction, uncertainty, comparability, development meaning      |
 | `popdevr-tables-figures`       | Pyramids, age schedules, survival curves, projection fans, comparative exhibits  |
-| `popdevr-writing-style`        | Lucid essayistic prose; abstract/keywords; Free Format; APA at revision          |
+| `popdevr-writing-style`        | Lucid essayistic prose; abstract/keywords; Free Format; Harvard references at the end |
 | `popdevr-transparency-and-data` | Data availability statement, FAIR deposit, DHS/census licensing, ORCID          |
 | `popdevr-review-process`       | Editorial screen, double-anonymized review, ~3-month decision                    |
-| `popdevr-submission`           | ScholarOne preflight (anonymization, Free Format, data statement, no fees)       |
+| `popdevr-submission`           | Research Exchange preflight (anonymization, Free Format, data statement, no fees)       |
 | `popdevr-rebuttal`             | R&R response strategy for cross-field referees + the deciding editor             |
 
 ### Resources

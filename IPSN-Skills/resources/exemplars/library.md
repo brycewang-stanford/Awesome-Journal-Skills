@@ -88,7 +88,7 @@ the self-check question before claiming your paper is "IPSN-shaped."
 | Deployment | Kim et al., "Health Monitoring of Civil Infrastructures..." | IPSN 2007 | 64-node Golden Gate Bridge structural-health-monitoring WSN |
 
 > Three verified papers across IPSN's three native modes — an **IP-track theory** result, a
-> **SPOTS-track platform**, and a **real deployment**. Together they show why IPSN kept two tracks:
+> **SPOTS-track platform**, and a **real deployment**. Together they show why IPSN once ran two tracks:
 > the questions "is the estimator sound?" and "is the platform reusable?" are judged differently.
 
 ---

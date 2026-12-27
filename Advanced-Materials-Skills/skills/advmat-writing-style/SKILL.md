@@ -19,7 +19,7 @@ description: Use when polishing the prose of an Advanced Materials manuscript fo
 - **Argue, don't log.** Write "the doping raises carrier density, which lifts conductivity to X" — not "first we synthesized, then we measured, then we observed."
 - **Nomenclature discipline.** Define every abbreviation and material acronym on first use; keep chemical formulae, phase labels, and sample names identical across text, figures, and SI.
 - **Units and numbers.** SI units throughout, consistent significant figures, a space between number and unit, and every headline metric with its uncertainty and measurement conditions.
-- **British or American English** consistently (Wiley accepts either) — do not mix within a manuscript.
+- **American English.** The Advanced Materials guidelines require it; convert British spellings throughout.
 - **References** follow the current Wiley Advanced Materials style; cite the prior art that establishes novelty and the work a reader needs to trust the characterization.
 
 ## Concision moves
@@ -82,7 +82,7 @@ What changed: "novel/unprecedented/facile/remarkable/significant" all deleted; t
 - Chronological lab-log narration instead of an argument
 - Prose that transcribes figure values instead of interpreting them
 - Subfield jargon in the opening that excludes the broad readership
-- Mixed British/American spelling within one manuscript
+- British spellings left in the manuscript (American English is required)
 
 ## Output format
 

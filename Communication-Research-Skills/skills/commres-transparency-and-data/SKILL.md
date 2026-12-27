@@ -9,7 +9,8 @@ CR is a quantitative, social-scientific journal, and its reviewers increasingly 
 that let others scrutinize how the numbers were produced. SAGE supports a **data-availability
 statement** and open-practices options; build the statement and supporting materials **as you write**
 so submission and any open-practice claim go smoothly. Confirm the journal's current wording on the
-SAGE author page (待核实 on exact policy).
+SAGE author page. As read 2026-12-27, the policy *encourages* data sharing and a data-availability
+statement, and lists that statement among the items for the (non-anonymous) **title page**.
 
 ## When to trigger
 
@@ -29,7 +30,8 @@ SAGE author page (待核实 on exact policy).
    - **Preregistration** — a time-stamped, registered design/analysis plan; note it in the cover letter.
 3. **Quantitative materials.** Data, code, codebook, scale items, and documentation sufficient to
    regenerate every reported result; master script + README + pinned versions + seeds.
-4. **ORCID and ethics.** Provide ORCID where requested; state IRB/ethics approval and informed consent;
+4. **ORCID and ethics.** The submitting author's ORCID iD is required; state IRB/ethics approval and
+   informed consent on the title page (repeat ethics approval in Methods only in anonymized form);
    for content analysis, deposit the codebook and intercoder-reliability report.
 
 ## When data cannot be shared (restricted-data path)

@@ -86,7 +86,7 @@ verify any SF-specific policy in [`official-source-map.md`](official-source-map.
   submission). Keep one consistent style.
 - **Remember references count toward the 10,000-word limit** — trim redundant citation strings and
   avoid citation padding; this is a real constraint, not a formality.
-- Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) or Word/.odt; prepare a **double-anonymized**
+- File format: the main document must be **Word or .odt**, so convert a LaTeX draft before upload. Prepare a **double-anonymized**
   manuscript with all identifying information on a **separate title page**.
 
 ## 6. Process & portal
@@ -97,7 +97,8 @@ verify any SF-specific policy in [`official-source-map.md`](official-source-map.
 | Review model | **Double-anonymized** — anonymize the manuscript; separate title page |
 | Length | **≤ 10,000 words including text, endnotes, AND references**; **≤ 10 tables and figure panels** |
 | Style | **Chicago Manual of Style, 17th ed. (author-date)** at final submission |
-| Fee | **$50 non-refundable processing fee** ($20 for student-only manuscripts); **no page charges** |
+| Fee | **$50 non-refundable processing fee** ($20 for student-only manuscripts), charged even on desk rejection |
+| AI use | Disclose in the **cover letter** and in **Methods or Acknowledgements**; AI cannot be an author |
 | Data policy | **Data availability statement required**; deposit in a public repository where ethically feasible |
 
 ## 7. Cautions

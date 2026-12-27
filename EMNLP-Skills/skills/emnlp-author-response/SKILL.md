@@ -7,7 +7,7 @@ description: Use when drafting an EMNLP author response in the ACL Rolling Revie
 
 Use this when ARR reviews land. In the May 2026 cycle the author response and
 author-reviewer discussion ran July 7-13, with meta-reviews released July 30 and EMNLP
-commitment due August 2 — a pipeline where the response is written once but read three
+commitment due August 2; the EMNLP 2027 windows are not announced. It is a pipeline where the response is written once but read three
 times: by reviewers who may update, by the AC composing the meta-review, and by the
 conference SACs who see the whole record after commitment. Confirm the current window
 mechanics on the live ARR pages before drafting.
@@ -27,17 +27,19 @@ Sort every reviewer point by which score it threatens:
 
 ## What can and cannot be added
 
-The response box takes text and, in ARR practice, a revised PDF may accompany a
-resubmission rather than a same-cycle response — do not build the plan around uploading
-new material unless the current cycle's instructions explicitly allow it. Within text:
+ARR's author page (re-read 2026-12-27; its banner says the text will be updated after the August
+2026 cycle, so recheck) sets hard limits: **one general response plus one
+response per review, at most 5,000 characters each, text only.** External links lead to desk
+rejection. There is no back-and-forth thread. A revised PDF belongs to a resubmission, not to
+the response. Within text:
 
 | Addition | Safe? | Why |
 |---|---|---|
-| Numbers from runs completed during the window | Usually | Reviewers can weigh them; label as new |
+| Numbers from runs completed during the window | Only as a minor add-on answering a reviewer's question | ARR allows a new ablation, setting or baseline comparison on request; label as new |
 | A significance test on already-reported results | Yes | It re-analyzes existing evidence |
 | A promised camera-ready rewrite | Yes, if scoped | Commit to wording, not to new experiments |
-| A brand-new experimental direction | No | Unreviewable in-window; save it for revise-and-resubmit |
-| Links to external results pages | No | Anonymity and auditability both break |
+| Unsolicited new results or a brand-new experimental direction | No | Not allowed by ARR; save it for revise-and-resubmit |
+| Links or images | No | Text only; a link is a desk-rejection ground |
 
 ## Anatomy of a reply that moves a meta-review
 
@@ -61,7 +63,7 @@ every number to a location in the submitted record.
 
 - **"Results may reflect data contamination."** Point to the contamination audit
   (overlap statistics, cutoff dates) in the submission. If none exists, run the overlap
-  analysis during the window and report it — this objection does not age away.
+  analysis during the window and report it in reply to that question — this objection does not age away.
 - **"No error analysis."** If the paper has one, the reviewer missed it — cite the
   section. If it doesn't, a compact categorization of 50-100 sampled failures, added as
   in-window text, is feasible and persuasive.
@@ -101,10 +103,12 @@ the same reviewers will see the gap actually closed. A maximal rebuttal that con
 nothing, against a unanimous packet, damages the record that the SACs will later read
 at commitment time.
 
-## Discussion-window conduct
+## Response-window conduct
 
-- Reply early; a July 7 response can get a reviewer follow-up, a July 12 response
-  cannot.
+- Reply early, and make each response complete in itself: you get one per review, and
+  reviewers are not obliged to answer it.
+- Do not press reviewers to raise scores, and do not send repeated reminders. If a reviewer
+  ignores a clear correction, use the review-issue report form after the window closes.
 - Keep the whole response skimmable — ACs in a 17,000-submission cycle read dozens of
   these; a one-screen summary block on top ("three concerns, three fixes") earns
   goodwill.

@@ -20,11 +20,11 @@ CAR's format rules (author guidelines + CAR Style Guide) govern exhibits directl
 - In-text notes are **footnotes, not endnotes**; tables use table notes to define every variable, sample, and significance convention.
 - Pages are numbered sequentially after the abstract page; the manuscript itself is **blind** (no author identifiers in exhibit titles, file names, or footnotes).
 - The main text is held to **30 pages** within a **50-page overall** limit; push large or supplementary exhibits into the **online-only supplementary appendix** rather than padding the main body.
-- LaTeX authors may use Wiley's New Journal Design (NJD) template for accepted papers; confirm exact table/figure formatting against the current CAR Style Guide.
+- Final versions follow the CAR Style Guide (May 2026): tables come at the end of the article in editable form, with **test statistics in parentheses below coefficient estimates**; asterisks, when used, share the cell with the value (0.10 / 0.05 / 0.01) and are explained in the notes; each figure is also supplied as a separate image file.
 
 ## Build exhibits the reviewers expect, by tradition
 
-- **Archival / capital-markets.** Provide (1) a **variable-definitions appendix** with exact construction and data sources — this is mandatory in spirit under the Data Integrity policy; (2) a descriptive-statistics table (N, mean, median, SD, key percentiles), noting winsorizing/truncating; (3) a correlation table (Pearson/Spearman); (4) results tables with coefficients, standard errors (clustered), and the SE-clustering and fixed-effects structure stated in the notes. Report economic magnitude, not just stars.
+- **Archival / capital-markets.** Provide (1) a **variable-definitions appendix** with exact construction and data sources — this is mandatory in spirit under the Data Integrity policy; (2) a descriptive-statistics table (N, mean, median, SD, key percentiles), noting winsorizing/truncating; (3) a correlation table (Pearson/Spearman); (4) results tables with coefficients, test statistics in parentheses below them (the Style Guide's format), and the SE-clustering and fixed-effects structure stated in the notes. Report economic magnitude, not just stars.
 - **Experimental.** Provide a cell-means table (means, SDs, n per condition), the ANOVA/contrast table, and manipulation-check results; a figure of the predicted interaction aids interpretation.
 - **Analytical.** Present propositions/results cleanly; figures should illustrate comparative statics or equilibrium regions, with parameter assumptions noted.
 
@@ -49,7 +49,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 
 - [ ] Each exhibit starts on a new page; footnotes (not endnotes) used throughout
 - [ ] Variable-definitions appendix present (archival) with sources and construction
-- [ ] Descriptive, correlation, and results tables report clustered SEs and FE structure
+- [ ] Descriptive, correlation, and results tables report test statistics, the SE clustering and the FE structure
 - [ ] Experimental cell-means, ANOVA/contrasts, and manipulation checks tabulated
 - [ ] Economic magnitudes (not only significance) reported
 - [ ] Exhibits blind; supplementary material routed to the online-only appendix

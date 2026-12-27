@@ -7,7 +7,7 @@ description: Use when responding to a Current Anthropology (CA) decision OR writ
 
 CA gives you **two** response tasks, and they are not the same. Before acceptance, you may face a normal
 **revise-and-resubmit** — a private point-by-point letter to referees and the editor. After a Major
-Article is accepted, you face the distinctive **CA✩ Reply**: a **public, signed response to the
+Article submitted with commentaries is accepted, you face the distinctive **CA✩ Reply**: a **public, signed response to the
 international Comments** that will be **printed alongside your article and its commentators**. The Reply
 is not an R&R — it is a published piece of scholarship in its own right. Diagnose which task you are in,
 then use the matching playbook.

@@ -18,17 +18,19 @@ and the **ETAPS steering committee**; the cost model is registration, and ETAPS 
 access centrally. Chairs rotate yearly — re-check the current TACAS page rather than carrying a name
 forward.
 
-## The reported TACAS 2026 timeline (verify on the live page)
+## The TACAS 2027 timeline (all AoE; read 2026-12-27)
 
-- **Paper submission:** 16 Oct 2025 (AoE).
-- **Mandatory artifact** (regular tool + tool-demonstration): 30 Oct 2025.
-- **Rebuttal / author response:** 8-10 Dec 2025.
-- **Notification:** 22 Dec 2025.
-- **Voluntary artifact** (accepted research + case-study): 8 Jan 2026.
-- **Conference:** ETAPS 2026, Turin, 11-16 Apr 2026 (main conferences 13-16 Apr).
+- **Paper submission:** Oct 15, 2026.
+- **Mandatory artifact** (regular tool + tool-demonstration): Oct 29, 2026; smoke-test notification
+  Nov 9; **open artifact rebuttal** Nov 28 - Dec 4.
+- **Paper rebuttal:** Dec 7-9, 2026.
+- **Notification:** Dec 22, 2026.
+- **Voluntary artifact** (accepted research + case-study): Jan 11, 2027; notification Feb 11.
+- **Final version:** Jan 25, 2027.
+- **Conference:** ETAPS 2027, Copenhagen, Apr 10-15, 2027 (main conferences Apr 12-15).
 
-As of 2026-07-09 the TACAS 2026 edition has already taken place, so the **live next target is TACAS
-2027** (ETAPS 2027, Copenhagen, 10-15 Apr 2027).
+As of 2026-12-27 the 2027 submission window is closed. The next edition is at ETAPS 2028 (Karlsruhe,
+Apr 2-7, 2028); its call is not published, so plan from the pattern but take no date from it.
 
 ## Milestones
 
@@ -37,13 +39,15 @@ As of 2026-07-09 the TACAS 2026 edition has already taken place, so the **live n
 - **Evidence + tool lock:** freeze the algorithm/tool, the benchmark set, the baselines, and the
   artifact contents.
 - **Submission:** upload the LNCS PDF via EasyChair; anonymize if it is a **research** paper.
-- **Mandatory artifact (tool/tool-demo):** submit the clean-VM artifact on its firm deadline; it
-  gates acceptance.
-- **Rebuttal:** answer the reviews in the ETAPS response window.
+- **Mandatory artifact (tool/tool-demo):** submit the artifact on OpenReview by its firm deadline,
+  already archived with a DOI (Functional and Available are both expected); it feeds acceptance.
+- **Rebuttal:** answer the paper reviews in the three-day ETAPS window; tool papers first go through the
+  separate open rebuttal with the artifact reviewers.
 - **Notification:** archive reviews and every submitted version.
 - **Voluntary artifact (research/case-study):** if pursuing badges, submit after acceptance.
-- **Camera-ready + presentation:** prepare the LNCS camera-ready, complete Springer rights, register,
-  and present.
+- **Camera-ready + presentation:** prepare the LNCS camera-ready with its mandatory data availability
+  statement, complete Springer rights, register,
+  and present on-site (a condition of submission).
 
 ## Backward plan from the paper deadline
 

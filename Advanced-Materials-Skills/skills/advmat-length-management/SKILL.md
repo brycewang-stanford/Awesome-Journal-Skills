@@ -1,35 +1,35 @@
 ---
 name: advmat-length-management
-description: Use when an Advanced Materials manuscript must be fit to its article-type format — Communication versus Research Article — where word count and display items are budgeted together against a typeset page limit. Manages the length budget; does not restructure the science or polish prose line by line.
+description: Use when an Advanced Materials manuscript must be matched to an article type — Research Article, Review, Perspective, or Correspondence — and sized to the typical word and display-item range for it. Manages the length budget; does not restructure the science or polish prose line by line.
 ---
 
 # Advanced Materials Length Management (advmat-length-management)
 
 ## When to trigger
 
-- You are unsure whether the work is a Communication or a full Research Article
-- The manuscript overruns the typeset page limit for its article type
+- You are unsure which article type fits, or an old guide told you to write a Communication
+- The manuscript is far outside the typical range for its article type
 - Figures/schemes are large and you must trade display items against text
-- A reviewer or editor asked you to condense to a Communication, or expand to an Article
+- A reviewer or editor asked you to condense the paper
 - You are in late polish, after the science and figures are stable
 
-## Article type sets the budget
+## Article type sets the range
 
-Advanced Materials counts length in **typeset published pages**, not manuscript pages — a double-spaced 25-page manuscript may typeset to far fewer pages in the two-column layout. Word count and **display items (figures, schemes, tables) count together** against the page budget. Approximate targets (verify current limits on the author page):
+The Advanced Materials guidelines state **no page limit**. They give a *typical* size for each type and say longer manuscripts are acceptable when the scientific content justifies the length. (Re-verified 2026-12-27 through search renderings of the live author page and a Wayback snapshot of 2024-09-30.)
 
-| Article type       | Typeset budget (approx.)     | Abstract                          | Display items (approx.) |
+| Article type       | Typical size (whole manuscript) | Abstract                       | Display items (typical) |
 |--------------------|------------------------------|-----------------------------------|-------------------------|
-| Communication      | ~4 published pages (~3500 words) | none — opening paragraph acts as abstract | ~4 figures/tables       |
-| Research Article   | ~10 published pages (~3000–8000 words) | short abstract (~200 words) + 3–7 keywords | ~3–8 display items       |
-| Review / Progress  | longer, by invitation/agreement | structured per type            | many                    |
+| Research Article   | ~3000–8000 words             | ≤200 words + 3–7 keywords         | 3–8                     |
+| Review             | ~10,000–20,000 words         | ≤200 words + 3–7 keywords         | 5–15                    |
+| Perspective        | any length, but to the point | ≤200 words + 3–7 keywords         | as needed               |
 
-A large or multi-panel figure consumes a disproportionate slice of the page budget: adding a panel can cost a paragraph of text.
+**Communications are no longer a listed article type.** Many published *Adv. Mater.* papers carry that label, and older guides give it a four-page limit with the opening paragraph serving as the abstract; do not format a new submission that way.
 
-## Choosing Communication vs. Article
+## Sizing a Research Article
 
-- **Communication** — one sharp, urgent advance that a specialist audience needs now; concise, high-impact, no room for exhaustive characterization in the body (it goes to the SI).
-- **Research Article** — the same class of advance but requiring the full structure → property → function story, multiple device configurations, or a mechanism study that a Communication cannot hold.
-- If your "Communication" needs eight figures to be believed, it is an Article. If your "Article" has one figure and one claim, it is a Communication.
+- **One sharp advance** — aim for the lower end of the range; a short Research Article is fine, and exhaustive characterization goes to the SI.
+- **Full structure → property → function story**, several device configurations, or a mechanism study — use the upper end, and go beyond it only when each added part carries evidence.
+- If the paper needs far more than eight display items to be believed, check whether it is two papers.
 
 ## Trimming order (cut in this sequence)
 
@@ -45,40 +45,40 @@ Never trim: the decisive characterization, the benchmarking, or the headline met
 
 ## Fit-check routine
 
-- Typeset a draft in the Wiley template to see real page count, not manuscript pages.
-- Budget each figure by its printed area; tally figures + text together.
-- Leave a margin under the limit so revision additions do not overrun.
-- If still over after trimming padding, the honest fixes are: promote to a Research Article, or move a supporting result wholesale to the SI — not shrinking fonts or figures below legibility.
+- Count words for the whole manuscript, as the guideline does, and count display items separately.
+- Compare both with the typical range; write one sentence justifying any excess.
+- Leave room for revision additions.
+- If the paper is still long after trimming padding, move a supporting result wholesale to the SI — do not shrink fonts or figures below legibility.
 
 ## Checklist
 
-- [ ] Article type chosen deliberately (Communication vs. Research Article) and matches the content
-- [ ] Length measured as typeset pages in the Wiley template, not manuscript pages
-- [ ] Display items counted together with text against the budget
+- [ ] Article type chosen deliberately (Research Article, Review, Perspective, or Correspondence) and matches the content
+- [ ] Word count of the whole manuscript compared with the typical range
+- [ ] Display items counted and compared with the typical range
 - [ ] Hype words and background padding removed first
 - [ ] Optimization/secondary data moved to the SI, not deleted
 - [ ] No double-column figure unless the data require it
-- [ ] Abstract/keywords conform to the article type
+- [ ] Abstract ≤200 words and 3–7 keywords
 - [ ] Decisive characterization, benchmarking, and statistics untouched
 
 ## Anti-patterns
 
-- Trimming characterization or benchmarking to hit the page limit
-- Counting manuscript pages instead of typeset pages and being surprised at proof
+- Trimming characterization or benchmarking to hit a word target
+- Treating the typical range as a hard cap, or ignoring it altogether
 - Shrinking figures below legibility to save space
-- Forcing a full study into a Communication by hiding the evidence in the SI
-- Padding a thin Communication into an Article with filler characterization
-- Discovering the overrun only at production, after acceptance
+- Hiding decisive evidence in the SI to look shorter
+- Padding a thin result with filler characterization
+- Formatting a new submission as a Communication from an outdated guide
 
 ## Output format
 
 ```
-【Article type】Communication / Research Article — matches content?  yes / reconsider
-【Typeset page estimate】within budget?  yes / over by ~X
-【Display items】counted with text?  N figures + M tables
+【Article type】Research Article / Review / Perspective / Correspondence — matches content?  yes / reconsider
+【Word count】within the typical range?  yes / over by ~X, justified by ...
+【Display items】N figures + M tables (typical 3–8)
 【Trim done】hype / prose / secondary-data-to-SI / figures / refs
 【Untouched】characterization + benchmarking + statistics intact?  yes
 【Next】advmat-cover-letter or advmat-submission
 ```
 
-> Page limits, word counts, abstract/keyword rules, and display-item allowances differ by article type and change — verify all on the official Wiley Advanced Materials author page.
+> Article types, word counts, abstract/keyword rules, and display-item allowances differ by article type and change — verify all on the official Wiley Advanced Materials author page.

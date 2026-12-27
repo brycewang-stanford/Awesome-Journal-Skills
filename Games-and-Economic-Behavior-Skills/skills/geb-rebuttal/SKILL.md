@@ -43,12 +43,17 @@ It addresses the concern because [logic tied to equilibrium/proof/design].
 
 ## Who reads the GEB response
 
-- The **Editor in Charge** — one of the seven Editors, publicly known to you,
-  with final decision authority — decides whether the revision returns to
+- The **Editor in Charge** — with final decision authority — decides whether the revision returns to
   referees or is settled directly. Open the letter with a half-page summary
   written for that person: which objections were resolved, and how the main
   theorem or finding changed (or did not).
-- The **Advisory Editor** who recommended the decision remains anonymous, as do
+- **Check who that is now.** All seven Editors left in November 2026, and
+  Hervé Moulin's statement of 1 December 2026 says papers in late revision
+  rounds were reassigned to Elsevier staff who did not oversee the earlier
+  review. Save the decision letter and reports, ask geb@elsevier.com who holds
+  the paper and whether earlier commitments stand, and make the summary
+  readable to someone who has not seen the first round.
+- Any **Advisory Editor** consulted on the decision remains anonymous, as do
   referees; never guess identities or address evaluators by name.
 - Under GEB's single-anonymized model, a referee may be an author of the
   nearest prior result. Meet novelty objections with theorem-level precision,
@@ -77,7 +82,7 @@ Referee: "Proposition 2 appears to be a special case of [prior theorem]."
 - [ ] Keep theorem/section numbering stable where possible; if numbering moved,
       give an old-to-new map at the top of the letter
 - [ ] New simulations or sessions added in revision: update seeds, scripts, and
-      the voluntary data statement (see geb-replication-and-data-policy)
+      the data deposit or statement (see geb-replication-and-data-policy)
 - [ ] Abstract still within the **250-word cap** after any reframing
 - [ ] Generative-AI declaration still accurate if AI tools touched the revision
 

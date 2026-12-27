@@ -2,12 +2,12 @@
 
 Copy this into your submission notes and tick every box before uploading to **SAGE Track**. Verify volatile
 specifics (cap, abstract length, keyword minimum, ORCID requirement, OA/fee, policy wording) on the
-official SAGE / PiHG pages first (检索于 2026-07-16；以官网为准).
+official SAGE / PiHG pages first (检索于 2026-12-27；以官网为准).
 
 ## 1. Genre & fit
 - [ ] The piece is a **critical review / theory essay**, NOT an empirical study or a detailed case
 - [ ] Delete-the-data test passed: the spine is an argument about a literature, with no findings section
-- [ ] Genre correct: **review article** (open submission) vs. **Progress Report / PiHG Lecture** (invited only)
+- [ ] Genre correct: **review article** (open submission) vs. **Progress Report** (invited only); Viewpoints, Forums and PiHG lectures are no longer published
 - [ ] One-line statement of the intervention/contribution for the cover letter
 
 ## 2. The argument (why PiHG will want it)
@@ -29,7 +29,7 @@ official SAGE / PiHG pages first (检索于 2026-07-16；以官网为准).
 - [ ] No author names, affiliations, funding, or acknowledgments in the manuscript
 - [ ] Self-citations neutralized; no "as we argued in…"
 - [ ] File metadata stripped (document properties, comments)
-- [ ] Separate, non-anonymous title page prepared as a distinct file
+- [ ] Separate, non-anonymous title page prepared as a distinct file, carrying acknowledgments and declarations
 
 ## 6. Style & references
 - [ ] SAGE Harvard (author–date) referencing, consistent throughout
@@ -43,11 +43,13 @@ official SAGE / PiHG pages first (检索于 2026-07-16；以官网为准).
 - [ ] Exhibit count disciplined for a short review
 
 ## 8. Ethics & policy
-- [ ] Competing interests / funding disclosed per SAGE policy
-- [ ] Generative-AI use disclosed per SAGE policy (if any)
+- [ ] Title page has a "Statements and Declarations" section: ethical considerations, consent to participate,
+      consent for publication, conflicting interests, funding, data availability ("Not applicable" where so)
+- [ ] AI declaration included **whether or not AI was used**, covering preparation, writing, and formatting;
+      actual AI use disclosed on the title page and within the main manuscript (Sage policy)
 - [ ] Positionality statement where relevant to the argument
 - [ ] For a structured/systematic review: search documented (databases, dates, queries) if applicable
-- [ ] ORCID ready for the submitting author (verify requirement)
+- [ ] ORCID ready for the submitting author (required)
 
 ## 9. Final
 - [ ] Cover letter states genre, the intervention, and fit with PiHG

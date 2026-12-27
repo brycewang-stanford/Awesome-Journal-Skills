@@ -8,24 +8,24 @@ description: Use when planning a SOSP campaign across the annual cycle — back-
 Use this to place a project on the SOSP calendar and to decide what to do in the
 current phase. SOSP has been **annual since 2024** (the SIGOPS announcement is at
 `sigops.org/2023/sosp-is-going-annual/`), which changed campaign planning from a
-two-year bet into a rolling circuit. All dates below were checked 2026-07-08.
+two-year bet into a rolling circuit. All dates below were re-checked 2026-12-27.
 
 ## The 2026 cycle as the template
 
 | Milestone (2026 cycle) | Date | Phase it opens |
 |---|---|---|
-| Abstract registration | March 27, 2026 (Apr 1 AoE window rendered in EDT on HotCRP) | Freeze title/authors/conflicts |
-| Full paper deadline | April 2, 2026, 7:59:59 AM EDT | Review |
-| Author response window | Announced with reviews, pre-PC-meeting | `sosp-author-response` |
+| Abstract registration | March 26, 2026 AoE (March 27, 7:59:59 AM EDT on HotCRP) | Freeze title/authors/conflicts |
+| Full paper deadline | April 1, 2026 AoE (April 2, 7:59:59 AM EDT on HotCRP) | Review |
+| Author response window | June 22-24, 2026 | `sosp-author-response` |
 | Notification | July 3, 2026 | Camera-ready + AE (accepted) or retarget (rejected) |
+| Artifact submission | July 13, 2026 AoE | Artifact evaluation, badge decisions August 25 |
 | Camera-ready | August 28, 2026 | Shepherded final version |
 | Conference | Sep 29 - Oct 2, 2026, Prague, Czech Republic | Talk, posters, workshops |
 
-As of **2026-07-08 the notification has just landed**: teams are either five days
-into the acceptance track or five days into retargeting. SOSP 2027 dates are
-unpublished (待核实 at `sigops.org` and `sosp.org`); the annual pattern implies a
-spring 2027 deadline, but never back-schedule against an implied date — only
-against a posted one.
+As of **2026-12-27 the 2026 cycle is over** and the next edition has no call: a SIGOPS
+announcement names **Vancouver, Canada** as the SOSP 2027 site, but no SOSP 2027 page,
+dates or deadline is posted on `sigops.org`. The annual pattern implies a spring 2027
+deadline, but never back-schedule against an implied date — only against a posted one.
 
 ## Accepted: three threads, two months
 

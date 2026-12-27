@@ -7,16 +7,14 @@ arc of an HRI campaign: deciding whether a project is HRI-shaped or belongs at C
 RO-MAN, CoRL, or a journal; choosing among HRI's **five full-paper tracks**; designing a
 human-subjects study that survives an interdisciplinary reviewer pool (Wizard-of-Oz,
 between/within-subjects, power, effect sizes *and* qualitative rigor, validated scales, IRB);
-packaging the double-blind **PCS** submission with its mandatory video figure; working the
+packaging the double-blind **PCS** submission and its optional video; working the
 **two-phase review with a rebuttal**; and delivering the ACM+IEEE dual-published camera-ready.
 
-Official basis checked on **2026-07-09**: the HRI 2026 (Edinburgh) full-papers call, Overview of
-Review Process, and Reviewer Guidelines; the alt.HRI, Late-Breaking Reports, video, and Student
-Design calls; the ACM Digital Library and IEEE Xplore HRI proceedings; the IEEE-RAS co-sponsorship
-listing; dblp; and the HRI 2027 (Santa Clara) announcement. Direct fetches of
-`humanrobotinteraction.org`, `dl.acm.org`, and `ieeexplore.ieee.org` returned 403 in the
-verification environment, so official pages were read via search-engine renderings of the exact
-URLs and cross-checked against ACM DL, IEEE Xplore, dblp, and IEEE-RAS; the full trail, including
+Official basis re-checked on **2026-12-27** by direct fetch: the HRI 2027 (Santa Clara) full-papers
+call, authorship and anonymization page, reviewer guidelines, THRI Revision Option, Short
+Contributions, alt.HRI, Late-Breaking Reports, Videos & Demos, Student Design and registration pages,
+the HRI 2026 full-papers call, and the SIGCHI event pages for HRI 2027 and 2028. The ACM Digital
+Library, IEEE Xplore, dblp and IEEE-RAS were last read on 2026-07-09. The full trail, including
 everything still marked 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -27,7 +25,7 @@ everything still marked 待核实, is in
 
 ## What makes HRI different from its siblings
 
-These venue mechanics, verified for the 2026 cycle, drive most of the advice in the skills — and
+These venue mechanics, verified for the 2027 cycle, drive most of the advice in the skills — and
 most of the mistakes made by authors arriving from CHI, from a pure-robotics venue (ICRA/IROS/CoRL),
 or from a psychology program:
 
@@ -43,16 +41,17 @@ or from a psychology program:
   **User Studies · Technical · Design · Theory and Methods · Systems**, and are reviewed by the
   subcommittee matched to that contribution type. Reviewers judge the paper *as* that kind of
   contribution — a design paper is not held to a User Studies bar and vice versa.
-- **Two-phase double-blind review with a rebuttal.** Each paper gets a 1AC and 2AC, three external
-  reviewers, an **author rebuttal**, an online reviewer discussion, and a **program-committee
-  meeting** where decisions are made. The rebuttal is a real lever — it routinely moves scores.
-- **The video figure is a first-class artifact.** HRI interaction is temporal and embodied; a
-  supplementary **video** that shows the interaction is expected and materially affects how
-  reviewers understand the contribution.
+- **Double-blind review with a rebuttal.** Each paper gets a 1AC and three external reviewers, an
+  **author rebuttal** (5000 characters, no links), an online reviewer discussion, a 2AC who reads it
+  all afterwards, and a **program-committee meeting** where decisions are made. A few promising rejects
+  may be nominated for revision at the journal THRI.
+- **The video is optional but useful.** HRI interaction is temporal and embodied, and a supplementary
+  **video** can show it. The HRI 2027 call says videos are "not mandatory" and caps them at 3 minutes
+  and 300 MB.
 - **ACM + IEEE, and the ACM `acmart` template.** HRI is dual-sponsored (ACM SIGCHI / AI SIG and
   IEEE RAS); accepted papers appear in **both** the ACM DL and IEEE Xplore. Full papers use the
-  ACM Primary Article Template at **8 pages** (incl. figures, **excl.** references) — not a CHI
-  page budget, not an IEEEtran robotics box.
+  ACM `sigconf` template at **8 pages** (incl. figures, **excl.** references) — not the SIGCHI format,
+  not an IEEEtran robotics box.
 - **Human-subjects ethics is enforced.** Submitting binds you to ACM's Policy on Research Involving
   Human Participants and Subjects; IRB/ethics review, informed consent, and honest reporting are
   community norms the reviewer pool actively checks.
@@ -62,15 +61,15 @@ or from a psychology program:
 | Skill | What it does |
 | --- | --- |
 | [`hri-topic-selection`](skills/hri-topic-selection/SKILL.md) | Route between HRI and its siblings (CHI, ICRA/IROS, RO-MAN, CoRL, THRI) with the robot-embodiment and human-in-the-loop tests, then pick the right one of the five HRI tracks. |
-| [`hri-workflow`](skills/hri-workflow/SKILL.md) | Run the cycle backward from the September abstract deadline through the rebuttal, the PC meeting, camera-ready, and the March conference — with the parallel alt.HRI / LBR / video / Student Design calendars. |
+| [`hri-workflow`](skills/hri-workflow/SKILL.md) | Run the cycle backward from the September abstract deadline through the rebuttal, the PC meeting, camera-ready, and the March conference — with the parallel Short Contributions / alt.HRI / LBR / video / Student Design calendars. |
 | [`hri-writing-style`](skills/hri-writing-style/SKILL.md) | Build the HRI paper for an interdisciplinary reader: contribution and research questions up front, hypotheses and measures made explicit, the robot described, claims proportional to the study. |
 | [`hri-related-work`](skills/hri-related-work/SKILL.md) | Cover HRI's crossing literatures (robotics + HCI + psychology + design), position with a delta, and keep self-citation double-blind. |
 | [`hri-experiments`](skills/hri-experiments/SKILL.md) | Design the human-subjects study: between/within-subjects, Wizard-of-Oz done honestly, power and sample size, statistics *with effect sizes*, mixed methods, validated scales, manipulation checks, pre-registration. |
 | [`hri-reproducibility`](skills/hri-reproducibility/SKILL.md) | Make an embodied, human-subjects study as reproducible as it can be: WoZ reporting, study materials, robot-behavior specs, pre-registration, and honest limits of replication. |
-| [`hri-supplementary`](skills/hri-supplementary/SKILL.md) | Plan the mandatory-in-practice **video figure**, supplementary study instruments, and appendices — split by what a reviewer must see to judge the interaction. |
-| [`hri-submission`](skills/hri-submission/SKILL.md) | Final PCS audit: the two-step abstract+paper deadline, track choice, the 8-page acmart anonymous format, the double-blind sweep, the human-subjects acknowledgment, desk-reject triage. |
-| [`hri-review-process`](skills/hri-review-process/SKILL.md) | Model the pipeline — desk check, 1AC/2AC + 3 externals, rebuttal, online discussion, PC meeting, per-track subcommittees — and where author leverage exists. |
-| [`hri-author-response`](skills/hri-author-response/SKILL.md) | Write the single, high-stakes rebuttal that answers three reviewers and two area chairs, triages study-design and statistics critiques, and promises only what a camera-ready can deliver. |
+| [`hri-supplementary`](skills/hri-supplementary/SKILL.md) | Plan the optional **video**, study instruments, and separate appendices within HRI's limits — split by what a reviewer must see to judge the interaction. |
+| [`hri-submission`](skills/hri-submission/SKILL.md) | Final PCS audit: the two-step abstract+paper deadline, track choice, the 8-page `sigconf` format, the double-blind sweep, the human-subjects acknowledgment, desk-reject triage. |
+| [`hri-review-process`](skills/hri-review-process/SKILL.md) | Model the pipeline — desk check, 1AC + 3 externals, rebuttal, discussion, 2AC, PC meeting, THRI option, per-track subcommittees — and where author leverage exists. |
+| [`hri-author-response`](skills/hri-author-response/SKILL.md) | Write the single, high-stakes rebuttal that answers three reviewers and the 1AC meta-review in 5000 characters, triages study-design and statistics critiques, and promises only what a camera-ready can deliver. |
 | [`hri-artifact-evaluation`](skills/hri-artifact-evaluation/SKILL.md) | Package code, robot behaviors, datasets, and study materials for openness and any ACM badges HRI offers — with honest limits on reproducing an embodied human study. |
 | [`hri-camera-ready`](skills/hri-camera-ready/SKILL.md) | De-anonymize, complete ACM+IEEE dual-publication metadata (CCS concepts, ORCID, rights form), finalize the video, and pass production checks. |
 
@@ -78,7 +77,7 @@ or from a psychology program:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten sources with URLs and access dates; verified 2026 facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates; verified HRI 2027 facts; the access-method note; the explicit 待核实 list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Verified HRI conference papers across contribution shapes, with sibling-venue guards and self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional social-robot study's abstract and introduction rebuilt to the HRI arc, before → after. |
@@ -132,7 +131,7 @@ HRI-Skills/
 2. **While running the study** — pre-register where you can, log Wizard-of-Oz behavior, and collect
    validated-scale data with `hri-experiments` and `hri-reproducibility` open.
 3. **While writing** — `hri-writing-style` for the interdisciplinary arc against the worked example,
-   `hri-supplementary` to plan the video figure, `hri-related-work` for cross-community positioning.
+   `hri-supplementary` to plan the video, `hri-related-work` for cross-community positioning.
 4. **Deadline weeks** — submit the abstract before the earlier cutoff, then `hri-submission` end to
    end on the final anonymized PDF and video.
 5. **After submission** — `hri-review-process` to calibrate, `hri-author-response` for the single
@@ -141,30 +140,29 @@ HRI-Skills/
 
 ## 2026/2027-cycle anchor facts (historical snapshot, not permanent rules)
 
-- HRI 2026 is the **21st** edition, theme **"HRI Empowering Society"**: **Edinburgh, Scotland, UK,
-  16-19 March 2026**. Full-paper **abstract 22 Sep 2025**, **paper 30 Sep 2025** (AoE);
-  **rebuttal ~12 Nov 2025**; decisions Dec 2025; camera-ready ~Jan 2026. As of the 2026-07-09
-  access date this edition has already concluded.
-- HRI 2027 is the **22nd** edition: **Santa Clara, California, USA, 8-12 March 2027** — the live
-  next full-paper target as of 2026-07-09. Reopen its call for the exact dates and budget.
-- Full papers: **8 pages** (incl. figures, **excl.** references), **ACM `acmart`** anonymous
-  review format, **PCS** portal, **five tracks** (User Studies / Technical / Design / Theory and
+- HRI 2027 is the **22nd** edition, theme **"Innovative HRI"**: **Santa Clara, California, USA,
+  March 8-12, 2027**. Full-paper **abstract September 11, 2026**, **paper September 18, 2026** (AoE);
+  **rebuttal November 3**; decisions November 30; camera-ready December 18, 2026. **The full-paper
+  deadline has passed.**
+- HRI 2028 is announced for **Sapporo, Japan, March 13-17, 2028**. Its call is not published as of
+  2026-12-27.
+- HRI 2026 was the **21st** edition (Edinburgh, 16-19 March 2026) and has concluded.
+- Full papers: **8 pages** (incl. figures, **excl.** references), **ACM `acmart` `sigconf`** format, **PCS** portal, **five tracks** (User Studies / Technical / Design / Theory and
   Methods / Systems), **double-blind two-phase** review with a **rebuttal**, published in **ACM DL
-  and IEEE Xplore**. Companion tracks: **alt.HRI** (17 Oct 2025), **LBR / video / Student Design**
-  (8 Dec 2025).
+  and IEEE Xplore**. Other 2027 tracks: **Short Contributions** and **alt.HRI** (October 1, 2026),
+  **Videos & Demos** and **Student Design** (November 20), **LBR** (December 8, 2026).
 
 ## Fact discipline
 
 This pack separates three classes of statement, and the skills are written to keep them
 distinguishable:
 
-1. **Verified 2026 facts** — carry dates/budgets and trace to a numbered source in the source map
-   (e.g., the five tracks, the 8-page budget, the two-phase-with-rebuttal review, PCS).
+1. **Verified HRI 2027 facts** — carry dates/budgets and trace to a numbered source in the source map
+   (e.g., the five tracks, the 8-page budget, the review with rebuttal, the video limits, PCS).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., exact
-   acceptance counts, per-track best-paper winners, camera-ready exact date).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the exact `acmart` class
-   options for the current cycle, any AI-use disclosure policy, whether a formal artifact-badge
-   track runs).
+   acceptance counts, per-track best-paper winners).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., every HRI 2028 deadline
+   and rule, whether an edition uses shepherding, whether artifact badges are offered).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

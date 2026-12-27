@@ -31,7 +31,8 @@ contribution, and keep the revision coherent. The editor adjudicates; reviewers 
 5. **Protect the contribution.** Add robustness, clarify scope, strengthen the framework — but resist
    changes that dilute the broad-significance claim that earned the R&R. Defend scope conditions rather
    than over-claiming.
-6. **Keep masking and standards intact.** The revised manuscript stays **anonymized**; update analyses,
+6. **Keep masking and standards intact.** The revised manuscript stays **anonymized**, and so must the
+   **response letter**: AERJ's guidelines ask for an anonymized version because reviewers read it; update analyses,
    exhibits, and the data/reporting materials so everything remains reproducible and standards-compliant
    (see `aerj-transparency-and-data-policy`).
 

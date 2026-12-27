@@ -9,8 +9,11 @@ Use this for artifact/reproducibility packaging. SIGMETRICS sits in the ACM ecos
 artifact track runs, follows the **ACM Artifact Review and Badging** scheme. Two things to
 internalize: badges are earned by evaluators actually using your package, and — distinctively for
 SIGMETRICS — the package usually has to let an evaluator **regenerate the figures from a seeded
-simulation and see them match the analytic prediction**, not only run a tool. Confirm on the current
-cycle whether a formal artifact track exists and its timing (**待核实**).
+simulation and see them match the analytic prediction**, not only run a tool. **No artifact track,
+chair, or badge call is described on the SIGMETRICS 2027 site as of 2026-12-27.** What the call does
+require is a **reproducibility declaration at submission** — which data, code, and artifacts will be
+released, where (preferably Zenodo or similar), or why not — and, after acceptance, a short paragraph
+in the contribution section of the introduction, **verified by the shepherd**.
 
 ## The ACM badges (verify the current set and names)
 
@@ -73,10 +76,9 @@ the full (slow) simulation sweep.
 
 ## Calibration
 
-- Whether an artifact/reproducibility track runs a given cycle, its badges, timing, and whether it
-  is mandatory or optional — all cycle-volatile; confirm on the current call (**待核实**).
-- For POMACS, badges are typically pursued around/after acceptance; do not conflate the artifact
-  process with the paper's shepherding.
+- Do not promise a badge: the 2027 call mentions none. Whether a later cycle adds an artifact track is
+  cycle-volatile; confirm on the current call.
+- The shepherd checks the reproducibility paragraph, so release what you declared before camera-ready.
 
 ## Output format
 

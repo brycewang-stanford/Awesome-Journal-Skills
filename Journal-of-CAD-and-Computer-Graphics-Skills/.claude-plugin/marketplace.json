@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "jcadcg-skills",
   "version": "1.2.0",
-  "description": "《计算机辅助设计与图形学学报》(Journal of Computer-Aided Design & Computer Graphics, JCAD&CG) 中文投稿深度技能包：CCF A 类计算机图形学/CAD 方向中文月刊的选题栏目、审稿流程、多轮修回答复、GB/T 7714 中文写作规范、图形与几何实验、代码数据可用性与录用定稿校样全流程。",
+  "description": "《计算机辅助设计与图形学学报》(Journal of Computer-Aided Design & Computer Graphics, JCAD&CG) 中文投稿深度技能包：CCF A 类计算机图形学/CAD 方向中文月刊的选题栏目、审稿流程、多轮修回答复、中文写作与参考文献规范、图形与几何实验、代码数据可用性与录用定稿校样全流程。",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

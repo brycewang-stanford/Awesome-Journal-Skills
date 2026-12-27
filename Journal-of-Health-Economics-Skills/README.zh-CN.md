@@ -6,7 +6,7 @@
 
 面向 **Journal of Health Economics（JHE）** 投稿的 12 个 agent skills。本包围绕 health economics, insurance, provider incentives, medical technology, health policy, and health behavior 设计，帮助稿件区别于 American Journal of Health Economics, Journal of Public Economics, Health Economics, and AEJ Economic Policy，并强调 policy-relevant causal evidence with institutional health-system detail。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 
@@ -14,7 +14,7 @@
 |-------------------|--------------|
 | 范围 | 主张必须服务于 health economics, insurance, provider incentives, medical technology, health policy, and health behavior |
 | 同门边界 | 说明为什么不是 American Journal of Health Economics, Journal of Public Economics, Health Economics, and AEJ Economic Policy |
-| 证据标准 | 设计、模型、综述或质性证据必须匹配 policy-relevant causal evidence with institutional health-system detail |
+| 证据标准 | 设计、模型或质性证据必须匹配 policy-relevant causal evidence with institutional health-system detail |
 | 来源纪律 | 当前流程事实必须有来源，或明确标记 待核实 |
 
 ## 快速开始

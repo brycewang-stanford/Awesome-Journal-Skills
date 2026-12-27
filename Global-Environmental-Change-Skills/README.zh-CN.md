@@ -41,7 +41,7 @@ GEC 的约束不同于单一学科的社会科学刊或自然科学刊：
 | 透明度 | 爱思唯尔 **Option C** 研究数据政策；**数据可得性声明** | deposit/cite/link 数据，或解释为何不能共享 |
 | 意义 | 多尺度：地方过程伴随**全球/跨尺度后果** | 把案例连接到超越地方的尺度 |
 
-官方 ScienceDirect 页面已于 **2026-06-20** 刷新进
+官方 ScienceDirect 信息已于 **2026-12-27** 重新核对，记录在
 [`resources/official-source-map.md`](resources/official-source-map.md)。投稿级建议前仍须重开 live 页面，
 因为 APC、编辑名单、special call 与政策文字可能变化。
 
@@ -134,7 +134,7 @@ gec-revision-and-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 环境变化数据源（IPCC / ND-GAIN / FAOSTAT / WVS / Global Forest Watch）+ R / Stata / Python 与定性/CAQDAS 及系统方法工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 当前流程事实背后的爱思唯尔 / ScienceDirect 官方 URL，2026-06-20 已刷新
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 当前流程事实背后的爱思唯尔 / ScienceDirect 官方 URL，2026-12-27 已刷新
 
 ---
 

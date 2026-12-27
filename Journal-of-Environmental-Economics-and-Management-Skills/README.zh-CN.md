@@ -6,7 +6,7 @@
 
 面向 **Journal of Environmental Economics and Management（JEEM）** 投稿的 12 个 agent skills。本包围绕 environmental economics, resource economics, climate policy, regulation, valuation, and natural-resource management 设计，帮助稿件区别于 Review of Environmental Economics and Policy, AEJ Economic Policy, Journal of Public Economics, and Nature Climate Change，并强调 economic identification linked to environmental mechanisms and policy welfare。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 
@@ -14,7 +14,7 @@
 |-------------------|--------------|
 | 范围 | 主张必须服务于 environmental economics, resource economics, climate policy, regulation, valuation, and natural-resource management |
 | 同门边界 | 说明为什么不是 Review of Environmental Economics and Policy, AEJ Economic Policy, Journal of Public Economics, and Nature Climate Change |
-| 证据标准 | 设计、模型、综述或质性证据必须匹配 economic identification linked to environmental mechanisms and policy welfare |
+| 证据标准 | 设计、模型或质性证据必须匹配 economic identification linked to environmental mechanisms and policy welfare |
 | 来源纪律 | 当前流程事实必须有来源，或明确标记 待核实 |
 
 ## 快速开始

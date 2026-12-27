@@ -9,7 +9,7 @@ description: Use when running the final Journal of Economic Growth submission pr
 
 - Submitting to JEG this week
 - Checking Springer Nature file and metadata requirements
-- Confirming no submission fee, optional APC, declarations, and source files
+- Checking the submission fee, optional APC, declarations, and source files
 
 ## Preflight checklist
 
@@ -18,9 +18,12 @@ description: Use when running the final Journal of Economic Growth submission pr
 - [ ] Title page includes author details, ORCID, corresponding-author email,
       abstract, 4-6 keywords, JEL codes, and Statements/Declarations
 - [ ] Editable source files provided: LaTeX preferred, Word accepted
+- [ ] Submission fee checked on the form: a non-refundable USD 100 fee was stated in the guidelines archived 2025-12-19,
+      and is absent from the version archived 2026-06-08; budget for it until the form shows otherwise
 - [ ] Data Availability Statement included
-- [ ] Author Contribution and Competing Interest information ready
-- [ ] LLM use disclosed if applicable; LLM not listed as author
+- [ ] Competing Interests in a "Statements and Declarations" section (submissions without it are returned as incomplete)
+- [ ] Author Contribution and Competing Interest information also ready for the submission interface
+- [ ] LLM use documented in the Methods section if applicable (AI-assisted copy editing is exempt); LLM not listed as author
 - [ ] Subscription route chosen unless Open Choice APC is intentionally selected
 - [ ] APC amount and editor facts re-verified on live Springer pages
 
@@ -91,6 +94,6 @@ it lists as *not checked* still needs the manual items below.
 [Files] tex/docx + pdf + figures + bib
 [Metadata] abstract / keywords / JEL / ORCID
 [Declarations] DAS / contributions / competing interests / LLM
-[Fees] no submission fee; OA APC only if chosen
+[Fees] submission fee checked on the form (USD 100 stated until at least 2025-12); OA APC only if chosen
 [Next step] submit or fix listed gaps
 ```

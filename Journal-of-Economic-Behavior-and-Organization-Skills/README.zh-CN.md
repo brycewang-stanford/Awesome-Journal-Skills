@@ -6,7 +6,7 @@
 
 面向 **Journal of Economic Behavior and Organization（JEBO）** 投稿的 12 个 agent skills。本包围绕 behavioral economics, organization, institutions, experiments, and decision-making outside frictionless textbook settings 设计，帮助稿件区别于 Experimental Economics, Games and Economic Behavior, Management Science, and Journal of Public Economics，并强调 mechanism-forward behavioral evidence with transparent experimental or institutional design。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（投稿前需复核易变细节；注意投稿费 175 美元，不退还）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 

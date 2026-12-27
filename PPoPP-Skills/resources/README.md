@@ -2,7 +2,7 @@
 
 Action-oriented resources for the PPoPP skill pack. The `skills/` give advice; this directory lets
 an agent model a PPoPP-shaped paper, benchmark against verified exemplars, and prepare a
-reproducible parallel-performance artifact for the double-blind review and the CGO-shared,
+reproducible parallel-performance artifact for the double-blind review and the
 post-acceptance artifact-evaluation track.
 
 ## What's here

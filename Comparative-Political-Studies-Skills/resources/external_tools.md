@@ -99,20 +99,20 @@ and design. Check licenses and current access terms before use, and verify any C
 - Link the **ORCID** for the submitting author in SAGE Track
 
 ## 6. Process & portal
-| Item | Note (检索于 2026-06；以官网为准) |
+| Item | Note (checked 2026-12-27) |
 |------|------|
 | Submission portal | **SAGE Track (ScholarOne)** — reuse an existing account if you reviewed/authored within the past year |
 | Publisher | **SAGE Publications** (CPS since 1968) |
-| Review model | **Anonymous** — anonymize the manuscript; identifying info on a separate title page |
-| Article length | Articles **max 11,000 words**; references, tables, figures **excluded**; abstract **~150 words, unstructured** |
+| Review model | **Double-anonymized** — anonymize the manuscript; identifying info on a separate title page |
+| Article length | Articles **max 11,000 words**; references, tables, figures **excluded**; abstract **150 words, unstructured**; at least 2 keywords |
 | References | **APA-style author-date** |
 | Identifiers | **ORCID required for the submitting author** |
-| Submission fee | None stated (verify); any open-access APC handled by SAGE after acceptance |
-| Data policy | Quantitative papers deposit replication materials to the **CPS Dataverse**; **data availability statement** required |
+| Submission fee | None to submit or publish (Sage author page); optional open access is charged separately under Sage's options |
+| Data policy | Quantitative papers deposit replication materials to the **CPS Dataverse**; **data availability statement** required on the title page |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editors, exact caps, fee/APC, data-policy wording, reference style) on
-   the official SAGE page — they change; unverified items are marked 待核实.
+   the official SAGE page — they change; unverified items are flagged in the source map.
 2. **Anonymize properly** — CPS uses anonymous review; strip author metadata and obvious self-references.
 3. **Show comparative leverage** — match the data and design to a genuinely comparative claim, not a
    single-case snapshot.

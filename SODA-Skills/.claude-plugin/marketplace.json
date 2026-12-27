@@ -15,7 +15,7 @@
       "name": "soda-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve SODA-specific skills for algorithms-conference submission strategy, grounded in the SODA 2027 SIAM conference and submission pages, the soda27 HotCRP site, SIAM epubs proceedings volumes, and dblp, checked on 2026-07-08.",
+      "description": "Twelve SODA-specific skills for algorithms-conference submission strategy, grounded in the SODA 2027 SIAM conference and submission pages, the soda27 HotCRP site, SIAM epubs proceedings volumes, and dblp, checked on 2026-07-08; SODA 2027 rules re-checked on 2026-12-27.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

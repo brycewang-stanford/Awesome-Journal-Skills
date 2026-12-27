@@ -47,7 +47,8 @@ robotics habit of writing "in our prior work [7] we developed this platform":
   for load-bearing details; if the detail matters, it must be in the paper.
 - Platform lineage may still be described factually (sensor suite, DOF, payload)
   without possessives; anonymity is about grammar and links, not omitting specs.
-- Verify the anonymity policy each cycle — it is one year old and could be tuned.
+- RAS asks for few self-citations and for hiding a robot's individual name unless it is
+  widespread (Nao, Spot). Verify the anonymity policy each cycle.
 
 ## Positioning against commercial and closed systems
 
@@ -80,11 +81,10 @@ The final claim must be narrow. "First learning-based grasping system" is
 falsifiable in seconds; "first to close the loop on slip detection using only
 joint-torque sensing on a collaborative arm" is a defensible novelty statement.
 
-## Mechanics: IEEE numeric citations under a 2-page cap
+## Mechanics: IEEE numeric citations inside the 8 pages
 
-The 2026 geometry gave references their own 2-page allowance at submission but
-folded them into the 8-page total at camera-ready — so bibliography discipline
-pays twice:
+References count in the 8-page total, at submission and in the final version (ICRA
+2026 and 2027) — so every entry costs body space:
 
 - IEEE numeric style, abbreviated venue strings ("Proc. IEEE Int. Conf. Robot.
   Autom. (ICRA)"), no URLs except for artifacts and standards.

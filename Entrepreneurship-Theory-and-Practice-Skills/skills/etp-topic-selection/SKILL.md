@@ -15,7 +15,7 @@ JBV/SEJ/AMJ) is the right home. Locks the question; it does not build the theory
 
 ## What makes a question an ETP question
 
-ETP is the **theory-and-practice flagship** of entrepreneurship (SAGE for Baylor; official journal of USASBE).
+ETP is the **theory-and-practice flagship** of entrepreneurship (published by SAGE; among USASBE's listed publications).
 A topic clears the ETP bar when it is **about the distinctively entrepreneurial** — the creation of new economic activity under uncertainty — *and* it promises to **move a theory conversation** while saying something a practitioner (founder, investor, family-firm owner, policymaker, educator) could act on.
 ETP's historical roots in small business and its USASBE affiliation mean it takes practice seriously; its current identity is high-theory.
 A good ETP topic lives at that intersection.

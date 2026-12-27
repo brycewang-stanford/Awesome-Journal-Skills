@@ -2,8 +2,8 @@
 
 A last-pass checklist for a *Review of Educational Research* (RER) **review / systematic review / meta-analysis**
 before submitting via Manuscript Central (`mc.manuscriptcentral.com/rer`). Verify volatile specifics
-(submission fee, current editors/contact, exact length limit, policy details) on the official SAGE/AERA
-RER pages — 检索于 2026-06；以官网为准.
+(current editors/contact, length limit, policy details) on the official SAGE/AERA
+RER pages — 检索于 2026-12-27；以官网为准.
 
 ## 1. Venue fit (is this an RER review at all?)
 - [ ] The artefact is a **comprehensive, critical, integrative review** of education research
@@ -32,24 +32,25 @@ RER pages — 检索于 2026-06；以官网为准.
 - [ ] (Narrative) strength-of-evidence judged; a drop-the-weakest sensitivity check run
 
 ## 5. Exhibits & accessibility
-- [ ] PRISMA flow, study-characteristics table (with risk-of-bias), forest/funnel (meta) embedded in the Word file
+- [ ] PRISMA flow, study-characteristics table (with risk-of-bias), forest/funnel (meta) in the Word file, tables after the references and figures after the tables
 - [ ] Tables compare only **commensurable** outcomes; finding columns carry a credibility note
 - [ ] A conceptual figure renders the framework for an integrative synthesis
 - [ ] A broad, cross-disciplinary education reader can follow the manuscript start to finish
 
-## 6. House style & front matter (检索于 2026-06；以官网为准)
+## 6. House style & front matter (检索于 2026-12-27；以官网为准)
+- [ ] **≤ 65 pages (or 15,000 words)** including tables, figures, appendices, notes, and references; excess in a supplementary file
 - [ ] **APA 7th edition** throughout (citations, references, headings, tables/figures, bias-free language)
-- [ ] **Abstract ≤ 150 words** with keywords, in both required locations (separately + page 2 after the blinded title page)
+- [ ] **Abstract ≤ 150 words** with 3 to 5 keywords, in both required locations (separately + page 2 after the blinded title page)
 - [ ] **Microsoft Word** file (not PDF)
-- [ ] File set: separate **unblinded title page** + APA-7 Author Note; **blinded** main manuscript; **Author Bios**
+- [ ] File set: separate **unblinded title page** + APA-7 Author Note; **blinded** main manuscript; **Author Bios**; **cover letter** (authorship agreement, originality, not under review elsewhere, any overlap)
 
 ## 7. Masking & declarations
 - [ ] Body **anonymized** for masked review; only **limited-circulation** self-citations (forthcoming/in press/unpublished) anonymized — ordinary published self-cites kept visible
 - [ ] Coding dataset, codebook, search strings, and analysis code shared (OSF/repository, DOI) where possible
-- [ ] Confirmed not under review elsewhere; AI is **not** listed as an author
+- [ ] Confirmed not under review elsewhere; AI is **not** listed as an author; material AI use disclosed on the title page and in the manuscript (Sage policy)
 - [ ] PRISMA + APA **Reporting Standards** (MARS/JARS) checklists completed and ready to attach
 
-## 8. Volatile re-confirms (检索于 2026-06；以官网为准)
-- [ ] Submission **fee** (if any) re-checked on the SAGE/AERA RER page — not asserted from memory
-- [ ] Current **editors**, contact email, and Manuscript Central portal specifics re-confirmed
+## 8. Volatile re-confirms (检索于 2026-12-27；以官网为准)
+- [ ] No fee to submit or publish, per the SAGE guidelines page; re-checked
+- [ ] Current **editors** (a Johns Hopkins team takes over for 2027–2029), contact email, and Manuscript Central portal specifics re-confirmed
 - [ ] Exact **length limit**, abstract rule, and formatting requirements re-confirmed on the RER pages

@@ -6,8 +6,8 @@ description: Use when deciding whether a project belongs at UAI, where uncertain
 # UAI Topic Selection
 
 Use this before writing a line. UAI — the AUAI's annual conference, running since the
-1980s — is the venue where uncertainty is the subject, not the seasoning. The 2026 CFP
-invited novel theory, methodology, and applications spanning AI, machine learning, and
+1980s — is the venue where uncertainty is the subject, not the seasoning. The 2027 CFP
+invites novel theory, methodology, and applications spanning AI, machine learning, and
 statistics, but the reviewer pool and the accepted-paper record reward a specific
 shape: papers whose contribution is a probabilistic representation, an inference
 procedure, a causal identification result, or a decision rule under uncertainty.
@@ -61,9 +61,8 @@ ready. Never let timing overrule fit — a misrouted paper burns a cycle anyway.
    efficiency, SHD improvement, regret bound. This becomes the page-1 promise.
 3. Check the evidence shape fits an 8-page main part with appendices — one decisive
    exact-truth experiment beats six benchmark sweeps here.
-4. Scan the current CFP's topic list (2026 spanned inference families, optimization,
-   probabilistic programming, and application areas from computational biology to
-   robotics) to phrase your subject areas in the venue's own vocabulary.
+4. Scan the current subject-area list (UAI publishes one per edition, from inference
+   families and optimization to application areas) to phrase your subject areas in the venue's own vocabulary.
 
 ## Borderline vignettes
 

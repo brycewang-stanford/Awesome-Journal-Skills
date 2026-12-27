@@ -86,6 +86,6 @@ Either way, the deliverable from this stage is a *question*, not a finding — d
 【Three-property check】broad✓/theory✓/managerial✓ or the missing one
 【Why JAMS not sibling】JM / JMR / MktSci / JCR boundary reasoned
 【Audience champion vs. desk-reject risk】[...]
-【Source status】verified / 待核实 / 检索于 2026-06
+【Source status】verified / 待核实
 【Next skill】jams-theory-development
 ```

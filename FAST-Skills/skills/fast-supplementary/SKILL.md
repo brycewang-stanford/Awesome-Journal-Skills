@@ -28,8 +28,11 @@ mis-partitioned — move that evidence into the body.
 
 ## The page-budget discipline
 
-FAST's USENIX two-column budget (FAST '27: ≤12 pages long / ≤6 short, **references excluded**) is
-firm, and it counts figures and tables. References are uncapped, so a rich bibliography costs no body
+FAST's USENIX two-column budget (FAST '27 and '28: ≤12 pages long / ≤6 short, **references
+excluded**) is firm, and it counts everything else, including figures, tables, and any in-paper
+appendix. The submission form takes supplemental material as **one separate, anonymized PDF without a
+page limit**, which reviewers are not required to read; the call describes no upload slot for a code or
+trace archive, so do not rely on one being opened. References are uncapped, so a rich bibliography costs no body
 space, but everything else competes. Consequences:
 
 - Keep the **headline storage metric, the device table, and the durability/consistency check** in the
@@ -59,8 +62,8 @@ space, but everything else competes. Consequences:
 - Distinguish the **review-time artifact** (anonymized, for the paper's reviewers) from the **artifact
   appendix** added post-acceptance for the AEC and badges (`fast-artifact-evaluation`); do not
   conflate them.
-- Confirm on the current call whether any in-paper appendix counts against the page budget; this
-  varies and changes the split.
+- An extension of a prior workshop paper must include an anonymized copy of that paper as supplemental
+  material.
 
 ## Vignette: splitting a file-system design paper
 

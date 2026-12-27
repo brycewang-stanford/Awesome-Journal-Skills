@@ -1,6 +1,6 @@
 ---
 name: gcb-workflow
-description: Use as the entry point for any Global Change Biology (GCB) manuscript. Routes to the right GCB sub-skill based on where you are in the lifecycle and which article type (Primary Research Article, Technical Advance, Review / Research Review, Opinion / Perspective) fits. It dispatches; it does not draft content.
+description: Use as the entry point for any Global Change Biology (GCB) manuscript. Routes to the right GCB sub-skill based on where you are in the lifecycle and which article type (Research Article, Technical Advance, Review / Mini Review, Opinion / Perspective) fits. It dispatches; it does not draft content.
 ---
 
 # GCB Workflow Router (gcb-workflow)
@@ -22,13 +22,13 @@ conservation-management plan.
 
 | Situation | Article type | Route to |
 |-----------|--------------|----------|
-| Completed original study, broad global-change relevance | **Primary Research Article** | normal pipeline below |
+| Completed original study, broad global-change relevance | **Research Article** (up to 8,000 w) | normal pipeline below |
 | New tool / method / modelling approach | **Technical Advance** | `gcb-study-design` + `gcb-data-analysis` |
-| Integrative synthesis of a literature | **Research Review** (open) / **GCB Review** (invited) | `gcb-literature-positioning` + `gcb-writing-style` |
-| Argued position / forward-looking view | **Opinion** (~3,000–5,000 w) / **Perspective** (~1,500 w) | `gcb-topic-selection` + `gcb-writing-style` |
+| Integrative synthesis of a literature | **Review** (up to 8,000 w) / **Mini Review** (3,000 w); **GCB Review** is commissioned | `gcb-literature-positioning` + `gcb-writing-style` |
+| Argued position / forward-looking view | **Opinion** or **Perspective** (caps changing: check) | `gcb-topic-selection` + `gcb-writing-style` |
 
-> GCB Reviews are **commissioned**; the **Research Reviews** section is open for unsolicited submission.
-> Live-check the current article-type list and caps in the official Wiley guidance before submission.
+> GCB Reviews are **commissioned**. In the October 2024 guidelines Opinions ran 3,000-5,000 words and
+> Perspectives up to 1,500; the current page appears to give Perspectives 3,000-5,000 words. Live-check the current article-type list and caps in the official Wiley guidance before submission.
 
 ## Routing map (stage → skill)
 
@@ -40,7 +40,7 @@ Are the analyses sound?          → gcb-data-analysis
 Are the exhibits mechanistic?    → gcb-figures-and-tables
 Data & code archived?            → gcb-reporting-and-data-policy
 Does it read for GCB?            → gcb-writing-style
-Cover letter for the editor?     → gcb-cover-letter
+Submission questions / letter?   → gcb-cover-letter
 How will it be judged?           → gcb-review-process
 Ready to submit?                 → gcb-submission
 Got a decision / revision?       → gcb-revision-and-rebuttal
@@ -87,14 +87,14 @@ illustrative.
 
 - Pitching a local case study with no global-change mechanism or broad relevance
 - Confusing GCB with a conservation-practice journal (mechanism/ecosystems, not action plans)
-- Submitting an unsolicited "GCB Review" (those are by invitation — use Research Reviews)
+- Submitting an unsolicited "GCB Review" (those are commissioned — use Reviews)
 - Leaving data/code archiving until acceptance — deposit is a condition of publication
 
 ## Output format
 
 ```
 【Stage】idea / positioning / design / analysis / exhibits / data-policy / writing / cover-letter / review / submit / revise
-【Article type】Primary Research Article / Technical Advance / Research Review / Opinion / Perspective
+【Article type】Research Article / Technical Advance / Review / Opinion / Perspective
 【Route to】gcb-<skill>
 【Why】one line
 【Then】the next skill after that

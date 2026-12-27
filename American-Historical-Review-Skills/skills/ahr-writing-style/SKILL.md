@@ -36,8 +36,10 @@ This skill is about voice and readability — not about generating claims (that 
 
 - **Manuscript format:** Word document, **8½ × 11, Times New Roman 12 pt, double-spaced, numbered
   pages** — and **masked** (no identifying details) for anonymous review.
-- **Style authority:** *Chicago Manual of Style* for prose and notes (see `ahr-citation-and-style`).
-- **Length:** ideally **≤ 8,000 words** of text (notes/tables/charts excluded; verify current figure).
+- **Style authority:** *Chicago Manual of Style*, 18th edition, for prose and notes (see `ahr-citation-and-style`).
+- **Length:** **≤ 8,000 words** of text (notes/tables/charts excluded); footnotes **≤ 5,000 words**.
+- **House points:** no headings or signposting; American-style dates (February 23, 2005); first and last
+  names at first mention; no successive short paragraphs.
 
 ## Anti-patterns
 

@@ -20,7 +20,7 @@ at least two reviewers**.
 1. **Editor scope screening first.** Editors assess suitability before review. The most common
    **desk-rejection** grounds are scope failures:
    - **Controlled-environment only** — greenhouse, pots, or any root-restricting system as the main evidence.
-   - **Single site, single season** — not the expected ≥ 2 seasons and/or multiple environments.
+   - **Single site, single season** — field experiments must be repeated in at least two seasons or locations.
    - **Descriptive / corroborative / local** — no new scientific insight of general relevance.
    - **Out-of-scope species** — horticultural, woody-perennial, medicinal, or non-cultivated species.
    - **Inadequate English** or methods too incomplete to evaluate.

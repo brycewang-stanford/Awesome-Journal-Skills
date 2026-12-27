@@ -6,8 +6,8 @@ description: 当你在收到《自动化学报》(Acta Automatica Sinica, AAS) �
 # 《自动化学报》退修说明与答复信
 
 本技能帮你为《自动化学报》(Acta Automatica Sinica, AAS) 撰写退修说明与逐条答复。AAS 双盲三审制下
-大修常重新送审，一封清晰、逐条、可核对的答复信能显著提高录用概率。以下方法于 2026-07-09 核验框架
-（见 `resources/official-source-map.md`）；退修期限以编辑部通知为准（**待核实**）。
+大修常重新送审，一封清晰、逐条、可核对的答复信能显著提高录用概率。以下方法于 2026-12-27 核验框架
+（见 `resources/official-source-map.md`）；官网流程图标注大修 20 天、小修 10 天，以退修通知为准。
 
 ## 一、答复信总体结构
 

@@ -7,9 +7,9 @@ description: Use when formatting citations and notes for an American Historical 
 
 The AHR uses **Chicago Manual of Style notes**: every citation lives in a **footnote or endnote**,
 there is **no separate bibliography / works-cited list**, and there are **no in-text parenthetical
-citations**. The note apparatus is substantial — a guideline of roughly **2:1 text-to-notes** at
-initial submission. This skill gets the notes right (verify the current CMOS edition and any AHR house
-departures on the live guides).
+citations**. The note apparatus is substantial but capped: **footnotes no more than 5,000 words**, with a
+guideline of **2:1 text-to-notes** at initial submission. The AHR's 2027 style guide follows the
+***Chicago Manual of Style*, 18th edition**. This skill gets the notes right.
 
 ## When to trigger
 
@@ -22,23 +22,26 @@ departures on the live guides).
 
 1. **All citation in the notes.** No bibliography page, no works cited, no `(Author year)` in the text.
 2. **Full first citation, shortened thereafter.** First note gives the full reference; later notes use
-   **author last name + short title + page**. Follow the current CMOS rules for *ibid.* / shortened
-   forms (confirm the AHR house preference).
-3. **Books:** Author, *Title* (Place: Publisher, Year), page.
+   **author last name + short title + page**. In a shortened note list up to two authors; for more than
+   two, give the first plus "et al." The AHR guide sets no *ibid.* rule of its own, so follow CMOS 18.
+3. **Books:** Author, *Title* (Publisher, Year), page. **No place of publication** — CMOS 18 and the AHR
+   guide no longer require it.
 4. **Articles:** Author, "Title," *Journal* volume, no. issue (Year): page.
 5. **Archival / manuscript sources:** document description and date, **collection**, **box/folder**,
    **archive** and location. Be specific enough that another scholar could retrieve it.
 6. **Digitized sources:** cite the original, then the **database / stable URL** and date consulted.
-7. **Translations & foreign-language titles:** follow CMOS conventions; provide translations where
+7. **One note number per sentence, placed at its end.** Captions cannot carry footnotes; notes to tables
+   and charts stay with them and are not numbered with the text notes.
+8. **Translations & foreign-language titles:** follow CMOS conventions; provide translations where
    needed and note them.
 
 ## Note density (the AHR norm)
 
 - Notes carry the evidentiary apparatus *and* qualifications, side-evidence, and historiographical
   asides that would clog the text — but they are not a dumping ground for undigested material.
-- Target roughly **2:1** text-to-notes at submission; references typically grow during revision.
-  Concretely, a typical **8,000-word article** (the AHR target length, not counting notes) carries
-  about **4,500–5,500 words of notes**. Confirm current figures on the live Author Guidelines.
+- Target **2:1** text-to-notes at submission and stay under the **5,000-word** footnote cap; references
+  typically grow during revision. The OUP page's figure of **4,500–5,500 words of notes** describes a
+  typical *published* 8,000-word article, not a submission target.
 
 ## Anti-patterns
 
@@ -57,9 +60,9 @@ journal's current submission guidelines.
 
 | Source type | First-note shape (full) | Later notes (short) |
 |-------------|-------------------------|---------------------|
-| Monograph | Author, *Title* (Place: Publisher, Year), page | Author, *Short Title*, page |
+| Monograph | Author, *Title* (Publisher, Year), page | Author, *Short Title*, page |
 | Journal article | Author, "Title," *Journal* vol, no. (Year): page | Author, "Short Title," page |
-| Edited-volume chapter | Author, "Chapter," in *Title*, ed. Name (Place: Publisher, Year), page | Author, "Short Chapter," page |
+| Edited-volume chapter | Author, "Chapter," in *Title*, ed. Name (Publisher, Year), page | Author, "Short Chapter," page |
 | Manuscript / archival | Document, date, Collection, box/folder, Repository, City | Document, Collection, box/folder |
 | Digitized primary source | Original citation; Database (URL), accessed date | Original short form, Database |
 | Foreign-language work | Original title; supply a translation where the wording carries the argument | short title in the original |
@@ -69,7 +72,7 @@ journal's current submission guidelines.
 A draft note reads: "National Archives, war records." A reviewer for the AHR — who expects another scholar
 to be able to retrieve the document — will flag it. The repaired first note specifies the document, its
 date, the named collection, the box and folder, the repository, and the city: "Quartermaster's return,
-14 March 1863, Records of the Office of the Quartermaster General, RG 92, box 41, folder 3, National
+March 14, 1863, Records of the Office of the Quartermaster General, RG 92, box 41, folder 3, National
 Archives, Washington, DC." A later citation of the same series shortens to "Quartermaster's return, RG 92,
 box 41." No bibliography entry is created; the note carries the full apparatus, and a related qualification
 about the return's incompleteness rides in the same footnote rather than interrupting the prose.
@@ -85,10 +88,8 @@ about the return's incompleteness rides in the same footnote rather than interru
 
 ## Calibration anchors
 
-- Target roughly **2:1 text-to-notes** at submission; the note apparatus is one of the AHR's
-  distinguishing features and typically grows during revision (confirm against the journal's current
-  submission guidelines). As a concrete anchor, a typical **8,000-word** article carries about
-  **4,500–5,500 words of notes**.
+- Target **2:1 text-to-notes** at submission, never above **5,000 words** of footnotes; the note apparatus
+  is one of the AHR's distinguishing features and typically grows during revision.
 - Notes carry side-evidence, provenance, and historiographic asides — not undigested material dumped to
   pad the apparatus.
 - All citation is in footnotes or endnotes; there is no in-text parenthetical and no separate reference
@@ -101,7 +102,7 @@ about the return's incompleteness rides in the same footnote rather than interru
 【First vs. short】full first citation, shortened thereafter? [Y/N]
 【Archival form】collection + box/folder + archive specified? [Y/N]
 【Digitized】original + database/URL + date consulted? [Y/N]
-【Note density】~2:1 text-to-notes at submission?
+【Note density】~2:1 text-to-notes, footnotes ≤ 5,000 words?
 【Next】ahr-review-process
 ```
 

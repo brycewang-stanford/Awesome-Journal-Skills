@@ -6,25 +6,25 @@ A concise title naming the mechanism or contribution.
 
 ## Abstract
 
-State the question, design or review frame, key finding, and implication. Re-check any journal-specific word limit.
+State the question, design, key finding, and implication. Maximum 250 words.
 
 ## 1. Introduction
 
 - Problem for the JEEM audience.
-- Main result or synthesis.
+- Main result.
 - Contribution relative to Review of Environmental Economics and Policy, AEJ Economic Policy, Journal of Public Economics, and Nature Climate Change.
 
 ## 2. Background and Framework
 
 Use the terms that matter: environmental externality, regulatory design, valuation evidence, climate adaptation, resource management.
 
-## 3. Evidence / Model / Review Design
+## 3. Evidence / Model
 
-Document data, assumptions, review protocol, or qualitative coding.
+Document data, assumptions, or qualitative coding.
 
-## 4. Results or Synthesis
+## 4. Results
 
-Report estimates, mechanisms, conceptual framework, or evidence map.
+Report estimates and mechanisms.
 
 ## 5. Robustness / Alternative Explanations
 

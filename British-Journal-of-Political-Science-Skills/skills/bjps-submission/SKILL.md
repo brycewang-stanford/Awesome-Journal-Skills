@@ -19,26 +19,43 @@ page before relying on them.
 
 - **Owner / publisher:** **Cambridge University Press** (BJPS / BJPolS). Associated with the British
   Academy; awards the Brian Barry Prize.
-- **Portal:** the journal's online submission system (Editorial Manager, `editorialmanager.com/bjpols`;
-  the seed flagged ScholarOne vs Editorial Manager — 检索于 2026-06；以官网为准).
+- **Portal:** Editorial Manager (`editorialmanager.com/bjpols`; confirmed on the Cambridge
+  "Submitting your materials" page 2026-12-27).
 - **Review model:** **double-blind** — anonymize the manuscript; provide a separate title page.
-- **Formats:** **Research Articles** (~10,000 words), **Letters** (short articles, ~4,000 words),
-  **Comments**. (Word caps 待核实 — confirm current figures and what they include.)
-- **Abstract:** **≤ 150 words** (required for all article types).
-- **Style:** **Cambridge house style** — **Harvard author-date** citations and reference list.
+- **Formats:** **Research Articles** (generally 4,000–10,000 words; longer only "in exceptional
+  circumstances"), **Letters** (up to 4,000 words), **Comments** (occasional replies to BJPS pieces).
+  Everything counts — notes, tables, captions, abstract — **except the appendix and the bibliography**.
+- **Abstract:** **≤ 150 words** (required for all article types), plus **5–7 keywords**.
+- **Style:** in-text **author-date** citations with a **"Cambridge A"** reference list (the journal's name
+  for its Harvard-type format).
 - **Manuscript prep:** double spacing, ≥ 12-point type, margins per the style guide; accepted in
   **MS Word or LaTeX**.
-- **ORCID:** encouraged/required per Cambridge policy (待核实 current requirement).
-- **Fee:** no submission fee. BJPS is now **wholly Gold Open Access** (verified 2026-06-22): accepted
-  Articles and Letters are published Gold OA with Cambridge's standard 2026 APC of **£2,610 / US $3,655**
-  (plus tax), commonly covered by institutional read-and-publish agreements, the Cambridge Open Equity
-  Initiative, or a waiver. Re-verify the current APC and waiver routes before submission.
+- **ORCID:** **required** for the corresponding author at submission.
+- **Declarations:** the journal asks for **competing-interests** ("The author(s) declare none" if none) and
+  **funding** declarations under their own headings at the back of the manuscript; data-availability and
+  ethics statements are listed as optional. Cambridge's linked anonymising guide says to keep funding,
+  acknowledgements and disclosures out of the file reviewers see, so put any identifying wording on the
+  title page and ask the editorial office (`bjpols@cambridge.org`) if unsure.
+- **AI use:** declare any AI use that generated text or images (translation included) or analysed data —
+  tool, version, dates, how used — in the acknowledgements or a footnote, the methods, or the figure
+  caption. AI help with drafting must also be noted in the **cover letter** and the
+  Acknowledgements (omitting it "may lead to disqualification"); basic spelling/language
+  checks are exempt. AI cannot be an author.
+- **Preregistration:** encouraged. If you mention preregistered hypotheses you must link proof that
+  registration preceded analysis (OSF or EGAP preferred); an anonymized PDF plus the non-anonymized link
+  for the editor is accepted.
+- **Preprints:** allowed anywhere at any time, including before submission.
+- **Fee:** the fees page lists no submission fee. BJPS is **wholly Gold Open Access** (re-verified
+  2026-12-27): accepted Articles and Letters carry an APC of **£2,610 / US $3,655** (plus tax), commonly
+  covered by institutional agreements or the Cambridge Open Equity Initiative; any other corresponding
+  author can request a discount or full waiver after acceptance. **Comments carry no APC.**
 
 ## Preflight checklist
 
 ### Format & length
-- [ ] Format chosen and its word cap met (Article ~10,000 / Letter ~4,000; 待核实)
-- [ ] Abstract ≤ 150 words, states question + approach + finding
+- [ ] Format chosen and its word range met (Article 4,000–10,000 / Letter ≤ 4,000), counting everything
+      but the appendix and bibliography
+- [ ] Abstract ≤ 150 words, states question + approach + finding; **5–7 keywords**
 
 ### Anonymity (double-blind)
 - [ ] No author names, affiliations, acknowledgments, or **funding notes** in the manuscript
@@ -48,13 +65,15 @@ page before relying on them.
 - [ ] Separate (non-anonymous) title page prepared as a distinct file
 
 ### Format & metadata
-- [ ] Cambridge **Harvard author-date** formatting; consistent reference list
+- [ ] In-text author-date citations; **Cambridge A** reference list, consistent and complete
 - [ ] MS Word or LaTeX file; double-spaced, ≥ 12-point, correct margins
-- [ ] Corresponding-author **ORCID** ready (待核实)
+- [ ] Corresponding-author **ORCID** ready (required)
 - [ ] Figures/tables self-contained, sized to Cambridge's box at ≥ 300 dpi (see `bjps-tables-figures`)
 
 ### Compliance & files
 - [ ] Ethics / consent / human-subjects compliance addressed
+- [ ] Competing-interests and funding declarations written; nothing identifying left in the reviewer file
+- [ ] AI use declared (and noted in the cover letter) if it went beyond basic language checks
 - [ ] Original work; preprint status checked against Cambridge preprint policy
 - [ ] Replication data + code staged for the **BJPolS Dataverse** at acceptance
       (see `bjps-transparency-and-data`)
@@ -84,18 +103,19 @@ it lists as *not checked* still needs the manual items below.
 ## Anti-patterns
 
 - Leaving author identifiers, funding notes, or website links that break anonymity
-- Abstract over 150 words
+- Abstract over 150 words, or missing the 5–7 keywords
 - Sending a long paper to the Letter format (or vice versa)
-- Using a non-Harvard citation style or mixing styles
-- Budgeting for a submission fee that is not charged (none as of 2026-06-22); note BJPS is now wholly Gold OA, so accepted Articles/Letters carry an APC unless covered by an agreement or waiver
+- Using a non-author-date citation style or mixing styles
+- Budgeting for a submission fee that is not charged (none listed as of 2026-12-27); note BJPS is now wholly Gold OA, so accepted Articles/Letters carry an APC unless covered by an agreement or waiver
 
 ## Output format
 
 ```
 【Format】Research Article / Letter / Comment (caps met? Y/N)
 【Anonymized】text + self-refs + funding + file metadata clean? [Y/N]
-【Abstract】word count (≤150)
-【Harvard author-date + MS Word/LaTeX + ORCID】[Y/N]
+【Abstract】word count (≤150) + 5–7 keywords
+【Declarations】competing interests + funding + AI use handled? [Y/N]
+【Author-date (Cambridge A) + MS Word/LaTeX + ORCID】[Y/N]
 【Repro package】staged for BJPolS Dataverse? [Y/N]
 【Next】await decision → bjps-rebuttal on R&R
 ```

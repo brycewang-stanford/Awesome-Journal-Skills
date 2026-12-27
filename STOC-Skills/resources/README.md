@@ -11,7 +11,7 @@ the handful of code checks that make sense at a proofs-first venue.
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a journal-style opening get rebuilt into a STOC first page: result, lineage, barrier, technique, consequences. Fully fictional; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Calibrate "STOC-scale" against five dblp/ACM-verified STOC papers across eras, with a STOC-vs-FOCS misattribution guard. |
-| [`official-source-map.md`](official-source-map.md) | Trace every 2026-cycle fact to its official URL, see the access-method note, and read the explicit 待核实 list. |
+| [`official-source-map.md`](official-source-map.md) | Trace every 2027- and 2026-cycle fact to its official URL, see the access-method note, and read the explicit 待核实 list. |
 | [`external_tools.md`](external_tools.md) | Open the official surfaces (acm-stoc.org, HotCRP, SIGACT, ACM DL, arXiv/ECCC, dblp) and run the six author-side verification passes. |
 | [`code/README.md`](code/README.md) | Apply the few shared-kit tools that survive contact with a no-artifact-track venue, plus STOC-native grep/diff/tarball checks. |
 

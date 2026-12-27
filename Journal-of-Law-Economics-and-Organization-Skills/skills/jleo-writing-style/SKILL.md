@@ -41,7 +41,7 @@ JLEO prose is the prose of institutional and organizational economics: it leads 
 - [ ] The identification or the model's core assumption is previewed before the results
 - [ ] Every results paragraph restates the institutional meaning of the number
 - [ ] The register is economics-of-institutions, not JLE price-theory or Org-Science behavioral
-- [ ] The abstract states a claim about how an institution/organization works, not a methods recap
+- [ ] The abstract states a claim about how an institution/organization works, not a methods recap, in **150 words or fewer** (检索于 2026-12-27；以官网为准)
 
 ## Anti-patterns
 

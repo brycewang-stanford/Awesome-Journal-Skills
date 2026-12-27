@@ -20,7 +20,7 @@ paleomagnetism, cosmochemistry, and planetary interiors.
 
 This repository is opinionated. It is **not** a generic geoscience-writing toolbox, and it is **not**
 another discipline's pack with the nouns swapped. It is an **EPSL-specific** stack built around what
-actually decides an EPSL paper: the **letters format** (a main text capped near 6,500 words carrying
+actually decides an EPSL paper: the **letters format** (a main text capped at 6,500 words carrying
 *one* decisive advance), a **process-level claim** rather than a regional case study, **full
 analytical-uncertainty reporting** for isotope and geochronology data, **FAIR data deposition** in
 the community's repositories (EarthChem, PANGAEA, IRIS/EarthScope, MagIC, NASA PDS), and framing
@@ -34,25 +34,27 @@ EPSL's constraints differ from both a specialist geoscience journal and a genera
 
 | Constraint | EPSL | Implication |
 |------------|------|-------------|
-| Format | **Letters** — concise, ~6,500-word main text (re-check) | one decisive result; companion papers discouraged |
+| Format | **Letters** — concise: main text ≤ 6,500 words, ≤ 10 figures + tables, ≤ 70 references | one decisive result; companion papers discouraged |
 | Premium on | frontier, **process-level** insight | regional case studies without portable insight are desk-declined |
 | Scope | physical/chemical/mechanical processes of **Earth and planets** (incl. extrasolar) | planetary work is in-scope, descriptive locality work is not |
 | Readership | geochemists + geophysicists + geodynamicists + planetary scientists | referees typically span two sub-fields |
 | Rigor | full uncertainty budgets, standards/blanks/decay constants, MSWD, resolution tests | an undefined ± draws a query |
-| Data | data-availability statement + **FAIR repositories** (EarthChem, PANGAEA, IRIS, MagIC, PDS) | "available on request" is a red flag |
+| Data | Elsevier research-data **Option C**: deposit, cite and link the data, or state why it cannot be shared — **FAIR repositories** (EarthChem, PANGAEA, IRIS, MagIC, PDS) | "available on request" is a red flag |
+| Review | **single anonymized**; typically at least two reviewers | author names stay on the manuscript |
+| Front matter | abstract ≤ 250 words; 1–7 keywords; **Highlights required** (3–5 bullets, ≤ 85 characters each) | prepare the separate Highlights file before upload |
 | Publisher / portal | Elsevier / **Editorial Manager** | Elsevier declarations: COI, CRediT, funding, AI use |
 | Article types | Letters; **invited** Frontiers Papers; Comments/Replies | never self-select Frontiers |
 
-Volatile specifics (the exact word cap, highlights requirement, reference formatting, editor roster,
-any APC) change — such items are flagged **re-check** in
+Volatile specifics (limits, highlights, editor roster, the APC) change. The figures above were read on
+2026-12-27 through search renderings of the Guide, because the live page blocks automated reads; details in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official journal pages.**
 
 ### Article types (details re-check on the official site)
 
-- **Letter** — the standard type: a concise, high-significance original study (main text ≤ ~6,500 words).
+- **Letter** — the standard type: a concise, high-significance original study (main text ≤ 6,500 words).
 - **Frontiers Paper** — field-spanning synthesis, **by editor invitation only**.
-- **Comment / Reply** — formal exchange on a published EPSL paper.
+- **Comment / Reply** — formal exchange on a published EPSL paper (≤ 2,000 words, 1 figure, 10 references).
 - **Erratum / Corrigendum** — corrections.
 - **Special-Issue papers** — per the issue's call.
 
@@ -139,7 +141,7 @@ uncertainty budget closes.
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — FAIR repositories (EarthChem, PANGAEA, IRIS/EarthScope, MagIC, NASA PDS), GMT/PyGMT, GPlates, ObsPy, IsoplotR/ET_Redux/iolite, geodynamic and phase-equilibrium codes
-- [`resources/official-source-map.md`](resources/official-source-map.md) — the official Elsevier/EPSL URLs behind every fact, checked 2026-07-16, with re-check flags
+- [`resources/official-source-map.md`](resources/official-source-map.md) — the official Elsevier/EPSL URLs behind every fact, re-verified 2026-12-27, with re-check flags and a machine-readable rules block
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — landmark EPSL papers by sub-field, each with a self-check question
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a before→after abstract + introduction in EPSL house style
 
@@ -149,7 +151,7 @@ uncertainty budget closes.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (exact word cap, highlights rules, reference format details, editor roster, APC) — items it cannot pin are flagged re-check against [`resources/official-source-map.md`](resources/official-source-map.md)
+- It does not assert volatile metadata (editor roster, a single APC figure) — items it cannot pin are flagged re-check against [`resources/official-source-map.md`](resources/official-source-map.md)
 - It does not decide whether your result moves a frontier — that judgment stays with the researcher
 
 ---

@@ -11,8 +11,23 @@ description: Use when running the final pre-submission preflight for an Annals o
 - Final check before clicking submit on the portal
 - Unsure what files and metadata the submission system needs
 
-> Verify all volatile specifics (portal URL, accepted formats, length expectations, whether
-> a cover letter is collected) on the journal's official submission page first — these change.
+> Venue facts below were read on the official guidelines page on 2026-12-27. Re-check that page before
+> submitting: the portal changed in August 2026, and AI rules are likely to keep moving.
+
+## Required by the Annals guidelines
+
+- [ ] Submitted through **EditFlow**, https://ef.msp.org/submit/annals (papers submitted before
+      August 22, 2026 stay in the old database)
+- [ ] A single **PDF**, written in **English, French or German**
+- [ ] **AI USE DECLARATION** in the manuscript — mandatory for every paper. If an AI tool or LLM
+      contributed an idea or proof, describe it and give its location. AI agents cannot be authors
+- [ ] **Abstract of about 200 words or less**, self-contained, with no reference to the bibliography;
+      a non-English paper needs a second abstract in English
+- [ ] **Bibliography** complete, with article titles and page ranges; every entry cited in the text
+- [ ] Not previously published, not a thesis, not under consideration elsewhere, and not a revision of a
+      paper the Annals rejected (unless the board invited resubmission)
+- [ ] Every coauthor knows of the submission and has their own valid email address
+- [ ] No article publishing charge (APC) to budget for
 
 ## Preflight checklist
 
@@ -28,7 +43,8 @@ description: Use when running the final pre-submission preflight for an Annals o
 
 - [ ] Title, author(s), affiliations, and contact consistent with portal entries
 - [ ] Abstract present, self-contained, states the Main Theorem in plain terms
-- [ ] MSC subject classification: primary + secondary, matching the headline result
+- [ ] MSC subject classification: primary + secondary, matching the headline result (good practice; the
+      guidelines do not ask for it)
 - [ ] Keywords (if requested) chosen to match the area
 - [ ] Acknowledgments and funding stated as the journal requires
 
@@ -62,15 +78,20 @@ description: Use when running the final pre-submission preflight for an Annals o
 ### Logistics
 
 - [ ] arXiv preprint id ready to declare (if you posted one)
-- [ ] Cover letter prepared if the portal requests it (see anmath-cover-letter)
+- [ ] Cover letter prepared if the portal requests it — the guidelines do not mention one (see
+      anmath-cover-letter)
 - [ ] File size / format within portal limits
 - [ ] Coauthors have approved the final version
 
 ## Submission system notes (verify currency)
 
-- Submission is electronic; check the official page for the current portal and the exact
-  upload format (compiled PDF for review; TeX source typically requested on acceptance).
-- Be prepared for a long review — detailed proof verification can take a year or more.
+- EditFlow takes the PDF for review; source material is requested by email after acceptance. LaTeX is
+  encouraged and BibTeX preferred; the `aomart` class is optional.
+- Holiday notice on the portal (read 2026-12-27): the office is closed until **4 January 2027**; please
+  send no status queries before 31 January 2027.
+- The portal warns that manuscripts generated largely by AI, or claiming major open problems without
+  valid new methods, can lead to limits on an author's ability to submit.
+- Be prepared for a long review — allow a year or more as a planning assumption; the journal states no timeline.
 - Keep the exact submitted source under version control for later `latexdiff` revisions.
 
 ## Automated preflight (run this first)
@@ -98,6 +119,8 @@ it lists as *not checked* still needs the manual items below.
 ## Anti-patterns
 
 - Submitting a PDF that does not match the source you will later provide
+- Omitting the AI USE DECLARATION, or listing an AI tool as an author
+- Emailing a new submission instead of using EditFlow
 - Broken cross-references ("Theorem ??") left in the compiled file
 - Missing or mismatched MSC classification
 - Bibliography in a default reference-manager style, inconsistent abbreviations
@@ -108,7 +131,8 @@ it lists as *not checked* still needs the manual items below.
 
 ```
 【Compiles cleanly】yes / no
-【Abstract + MSC】present / missing: ...
+【AI USE DECLARATION】present / MISSING (blocker)
+【Abstract ≤ ~200 words + MSC】present / missing: ...
 【Proof gaps】none / BLOCKER: ...
 【References】in-text↔bib reconciled; preprints labeled
 【Figures/diagrams】none / vector & referenced

@@ -30,12 +30,14 @@ is about reaching ESR's audience and respecting the format — not generating cl
 
 ## Format to OUP/ESR conventions
 
-- **Citations**: author-date, parenthetical (e.g., "(Gans, 1962)"); one consistent style (manage with
-  Zotero/BibTeX). **Endnotes and references count toward the ~8,000 words.**
+- **Citations**: first submission is format-free; house style is author-date, parenthetical (e.g.,
+  "(Gans, 1962)"), one consistent style (manage with Zotero/BibTeX). **Endnotes and references count toward the ~8,000 words.**
 - **Anonymity**: no author-identifying information anywhere in the manuscript; you **may cite your own
-  work** but must word it so it does not identify you ("in our prior study" → "in a prior study").
+  work** but must word it so it does not identify you ("in our prior study" → "in a prior study"). Do not
+  redact the reference as "Author A".
 - **Abstract**: **≤200 words**, with no identifying information; keywords as requested.
-- **Language**: English; figures/tables placed per OUP instructions.
+- **Language**: English; figures and tables inline at first submission is recommended. No more than two
+  levels of subheadings; notes are endnotes.
 
 ## Fit the length (incl. text + endnotes + references; tables/figures excluded)
 

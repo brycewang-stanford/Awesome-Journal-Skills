@@ -1,6 +1,6 @@
 ---
 name: crim-topic-selection
-description: Use when deciding whether a project fits Criminology (ASC / Wiley) and whether to target a full Article or a Research Note. Criminology is the discipline's interdisciplinary flagship, so the test is a general criminological contribution about the etiology, patterning, or control of crime — not a dataset-specific correlation. Helps frame the question; it does not collect data.
+description: Use when deciding whether a project fits Criminology (ASC; Wiley through 2026, Taylor & Francis from January 2027) and whether to target a full Article or a Research Note. Criminology is the discipline's interdisciplinary flagship, so the test is a general criminological contribution about the etiology, patterning, or control of crime — not a dataset-specific correlation. Helps frame the question; it does not collect data.
 ---
 
 # Topic Selection & Fit (crim-topic-selection)
@@ -45,8 +45,8 @@ A strong *Criminology* paper usually clears all four:
 
 - **Article** — full study, full theoretical argument, complete evidentiary load.
 - **Research Note** — one focused, self-contained contribution (a decisive test, a measurement advance,
-  a targeted reappraisal). Do not pad it into an Article; check the live Wiley Research Note description
-  for the current numeric cap before committing to the format.
+  a targeted reappraisal). Strictly **5,000 words** including abstract, notes and references, with at most
+  **two** figures or tables combined. Do not pad it into an Article.
 
 ## Anti-patterns
 
@@ -57,7 +57,7 @@ A strong *Criminology* paper usually clears all four:
 
 ## What an ASC-flagship editor screens for (desk-reject grid)
 
-*Criminology* is the official journal of the American Society of Criminology, published by Wiley, and
+*Criminology* is the official journal of the American Society of Criminology, and
 its editorial team triages hard at the desk. The disposition column is the common pattern, not a rule —
 editor discretion governs, so confirm scope wording against the journal's current submission guidelines.
 

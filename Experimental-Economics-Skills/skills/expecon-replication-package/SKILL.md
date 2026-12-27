@@ -8,13 +8,13 @@ description: Use when assembling the data, code, instructions, and experiment so
 ## When to trigger
 
 - You are preparing to submit and must attach **participant instructions** (required at submission) and a data/code appendix
-- The ESA **Data and Replication Policy** deposit (trusted repository) is not yet assembled
+- A paper is nearing acceptance and the Data Editor will evaluate the package, or the ESA **Data and Replication Policy** deposit (trusted repository) is not yet assembled
 - z-Tree / oTree code, raw session data, and analysis scripts are scattered and not runnable end-to-end
 - A referee or editor asks whether someone could **reproduce your numbers and re-run your experiment**
 
 ## What ExpEcon reproducibility actually requires
 
-Experimental Economics is an ESA journal, and since 2021 the **ESA Data and Replication Policy** requires authors to deposit, in a trusted online repository, the materials needed to **reproduce or replicate** the study (检索于 2026-06；以官网为准). Reproducibility here is stronger than at most economics journals because it has **two layers**:
+Experimental Economics is an ESA journal, and since 2021 the **ESA Data and Replication Policy** requires authors to deposit, in a trusted online repository, the materials needed to **reproduce or replicate** the study. The journal's own page adds that a paper reporting an experiment must supply its package **before acceptance**, for evaluation by the **Data Editor**; it must contain the original instructions (with an English translation if needed), subject eligibility/selection rules, all programs, configuration files and scripts, the raw data as an ASCII or text file, and a readme (检索于 2026-12-27；以官网为准). Reproducibility here is stronger than at most economics journals because it has **two layers**:
 
 - **Reproduce the analysis** — raw data + cleaning + analysis code regenerate every table and figure.
 - **Replicate the experiment** — instructions + experiment software let another lab *re-run* the study.
@@ -25,7 +25,7 @@ Treat the package as a deliverable engineered for both.
 
 1. **Instructions** — the exact instructions subjects received, per treatment, in the original language (translation if relevant). These are **required at submission**, not just at acceptance; reviewers read them to check for deception and comprehension.
 2. **Experiment software** — the **z-Tree `.ztt` treatment files** or the **oTree app** (full project, `settings.py`, requirements pinned). Include screenshots or the comprehension quiz as run. This is what makes re-running possible.
-3. **Raw data** — session-level exports as collected (z-Tree `.xls`/`.sbj`, oTree CSV), with a codebook for every variable and the session/treatment/matching-group identifiers.
+3. **Raw data** — session-level exports as collected (z-Tree `.xls`/`.sbj`, oTree CSV; the journal wants ASCII/text, so convert `.xls` exports), with a codebook for every variable and the session/treatment/matching-group identifiers.
 4. **Analysis code** — scripts (Stata/R/Python) that run from raw to results with a single master file; set and record the **random seed** for any simulation/permutation test.
 5. **README** — repository map, software versions, run order, expected runtime, and a table mapping each exhibit in the paper to the script that produces it.
 6. **Pre-registration / PAP link** — the registry entry and timestamp; for a Registered Report, the in-principle-acceptance Stage-1 protocol.

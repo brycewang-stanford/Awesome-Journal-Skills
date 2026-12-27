@@ -1,7 +1,7 @@
 # EPSL Submission Checklist
 
 > Scope note: items marked **[official]** were checked against Elsevier/EPSL pages (see
-> `resources/official-source-map.md`, checked 2026-07-16); items marked **[re-check]** are volatile or
+> `resources/official-source-map.md`, re-verified 2026-12-27 through search renderings and an archived copy); items marked **[re-check]** are volatile or
 > community-experience values — confirm on the live Guide for Authors
 > (sciencedirect.com/journal/earth-and-planetary-science-letters/publish/guide-for-authors) before
 > submitting.
@@ -9,12 +9,14 @@
 ## Format & letters discipline
 
 - [ ] Article type is a Letter; "Frontiers Paper" selected only with an editor's invitation [official]
-- [ ] Main text (introduction through conclusions) within the letters cap (~6,500 words) [re-check]
+- [ ] Main text (introduction through conclusions) ≤ 6,500 words [official]
+- [ ] Figures + tables ≤ 10 together; references ≤ 70 [official]
 - [ ] No companion manuscript submitted or planned — EPSL discourages companion papers [official]
 - [ ] Title concise, process-forward, informative; abbreviations avoided where possible [official]
-- [ ] Abstract self-contained: question, approach, headline number ± uncertainty, consequence
-- [ ] Highlights included if the current guide requires them [re-check]
-- [ ] Keywords chosen per the current guide's count [re-check]
+- [ ] Abstract ≤ 250 words [official] and self-contained: question, approach, headline number ± uncertainty, consequence
+- [ ] Highlights file included (required): 3–5 bullets, ≤ 85 characters each including spaces [official]
+- [ ] 1–7 keywords in English [official]
+- [ ] Continuous line numbers and double spacing (asked for in the April 2024 guide) [re-check]
 
 ## Scientific content
 
@@ -37,7 +39,7 @@
 
 ## Data, code & supplement
 
-- [ ] Data-availability statement written, with resolvable DOIs/accessions [official — Elsevier policy]
+- [ ] Data deposited, cited and linked, or a statement why it cannot be shared (Option C) [official]
 - [ ] Geochemical/isotope tables → EarthChem (or PANGAEA as appropriate)
 - [ ] Seismic waveform/station products → IRIS/EarthScope, cited by network DOI
 - [ ] Paleomagnetic data → MagIC; planetary mission products → NASA PDS / ESA PSA
@@ -47,10 +49,10 @@
 
 ## Declarations & metadata
 
-- [ ] Declaration of competing interests [official — Elsevier]
+- [ ] Declaration of competing interests completed in Elsevier's declarations tool and uploaded as its own Word file, even if there is nothing to declare [official]
 - [ ] Authorship contributions (CRediT) drafted and agreed by all authors [re-check exact format]
 - [ ] Funding sources listed
-- [ ] Generative-AI use disclosed per Elsevier policy, if applicable [official — Elsevier]
+- [ ] Generative-AI use, if any, declared in a section before the references [official — Elsevier]
 - [ ] Corresponding-author ORCID linked in Editorial Manager
 - [ ] All coauthors have approved this exact version
 - [ ] Preprint status noted if the manuscript is on a server
@@ -58,11 +60,11 @@
 ## Editorial Manager entries
 
 - [ ] Cover letter final: advance + number + portability, one page (see `epsl-cover-letter`)
-- [ ] Suggested reviewers entered — spanning the paper's sub-fields, no recent co-authors,
+- [ ] Suggested reviewers entered (the April 2024 guide asked for five) [re-check] — spanning the paper's sub-fields, no recent co-authors,
       no shared institutions
 - [ ] Opposed reviewers (if any) named with a brief factual reason
 - [ ] Editor preference (where offered) matched to the paper's subject area [re-check roster]
-- [ ] References in the journal's author–date house style, DOIs included [re-check formatting details]
+- [ ] References complete and in one consistent style, DOIs included; journal style is applied at proof [official]
 
 ## Final sweep
 

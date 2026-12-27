@@ -1,6 +1,6 @@
 ---
 name: stoc-related-work
-description: Use when positioning a STOC (ACM Symposium on Theory of Computing) paper against the theory literature — tracing bound-improvement lineages, citing conference/journal/preprint version pairs correctly, handling concurrent arXiv and ECCC work, and keeping self-citation double-blind-safe.
+description: Use when positioning a STOC (ACM Symposium on Theory of Computing) paper against the theory literature — tracing bound-improvement lineages, citing conference/journal/preprint version pairs correctly, handling concurrent arXiv and ECCC work, and handling self-citation under the cycle's anonymity rule (named submissions for STOC 2027, double-blind for STOC 2026).
 ---
 
 # STOC Related Work
@@ -68,10 +68,12 @@ years. Norms as practiced:
   how to notify the chair; check the cycle's instructions (待核实) rather than
   improvising contact with the PC.
 
-## Double-blind self-positioning
+## Self-positioning, named or blind
 
-STOC 2026 was double-blind (checked 2026-07-08). Your prior work is often the
-nearest related work, so:
+**STOC 2027 is not anonymous** (checked 2026-12-27): cite your own prior work openly,
+state the delta from it as sharply as you would for a stranger's paper, and expect
+reviewers to know the lineage. The rules below apply only in a double-blind cycle such
+as STOC 2026:
 
 - Cite yourself in third person, with no ownership markers ("building on the
   framework of [7]" — not "our framework [7]").
@@ -111,9 +113,8 @@ nearest related work, so:
 
 ## Cycle-volatility warnings
 
-- Anonymity rules for citing your own preprints follow the live CFP's
-  double-blind wording (待核实 per cycle; the policy is new at STOC and may be
-  refined).
+- Whether self-citations must be neutral follows the live CFP: double-blind in 2026,
+  named in 2027, re-decided every cycle.
 - Deadline-week literature sweeps must include ECCC and the current FOCS/SODA
   accepted-paper lists, which shift the frontier between CFPs.
 
@@ -124,5 +125,5 @@ nearest related work, so:
 [Barrier account] addressed / silent <- fix before review
 [Version hygiene] statements matched to cited versions? dblp-verified?
 [Concurrency] <preprints found in final sweep; comparison note drafted?>
-[Self-citation] double-blind-safe / leaks: <list>
+[Self-citation] matches the cycle's rule (named / double-blind)? issues: <list>
 ```

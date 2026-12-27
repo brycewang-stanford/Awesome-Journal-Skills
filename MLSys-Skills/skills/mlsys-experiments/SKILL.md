@@ -79,7 +79,7 @@ sweep:
 
 - Plot trends, not points: gain versus model size, versus load, versus GPU count. A
   single-configuration win invites the "will this survive scale?" objection you cannot
-  answer in the four-day response window.
+  answer in the three-to-four-day response window.
 - Log everything; regenerate every figure from logs by script (measurement mechanics
   and variance rules live in `mlsys-reproducibility`).
 

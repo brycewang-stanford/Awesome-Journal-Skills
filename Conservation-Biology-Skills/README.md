@@ -39,8 +39,8 @@ Conservation Biology's constraints differ from a general ecology journal or a me
 | Methods               | Field ecology, modeling, synthesis, human dimensions — judged on own terms    | Match design to the question; don't force one template           |
 | Publisher / owner     | **Wiley** / **Society for Conservation Biology (SCB)**                         | Submit via **ScholarOne Manuscript Central**, not Editorial Manager |
 | Review model          | **Double-blind** (adopted 2014)                                               | Anonymize manuscript *and* author identities                     |
-| Length                | Contributed Papers **7,000** in current Wiley listings; **abstract ≤ 300**     | Word count runs Abstract → Literature Cited (excludes tables)    |
-| Exhibits              | About **one table/figure per four pages** of text                             | Every exhibit must earn its space; rest goes to SI               |
+| Length                | Contributed Papers **7,000**; **abstract ≤ 300**                                  | Word count runs Abstract → Acknowledgments (excludes references, tables) |
+| Exhibits              | About **one table/figure per 1,000 words** (2023 Style Guide)                  | Every exhibit must earn its space; rest goes to SI               |
 | Transparency          | **Data-availability statement**; shareable data/code deposit encouraged        | Build the package as you go; protect sensitive species data      |
 | Sensitive data        | Mask precise locations of threatened / trafficked taxa                        | A map must not aid poaching or disturbance                       |
 
@@ -51,12 +51,11 @@ file prompts.
 
 ### Main article types
 
-- **Contributed Papers** — full empirical study, IMRAD, broad relevance (current Wiley listings show
-  7,000 words).
-- **Research Notes** — focused or preliminary contributions.
+- **Contributed Papers** — full empirical study, IMRAD, broad relevance (7,000 words).
+- **Research Letters** (3,500 words; Research Notes are no longer listed) — focused or preliminary contributions.
 - **Reviews** — comprehensive synthesis of a well-developed literature.
 - **Essays** — forward-looking, evidence-grounded arguments on conservation issues.
-- **Conservation Practice and Policy** — applied tools, policy, and management lessons.
+- **Practice and Policy** — applied tools, policy, and management lessons.
 - **Comments / Diversity / Letters** — short formats (no abstract). Registered Reports where offered.
 
 ---
@@ -136,7 +135,7 @@ track; most papers loop design ↔ analysis ↔ conservation relevance before fi
 | `conbio-writing-style`                           | Journal Style Guide; accessible prose within the per-type word cap            |
 | `conbio-conservation-relevance-and-implications` | Sharpen the so-what; actionable, transferable recommendations                 |
 | `conbio-review-process`                          | Double-blind review, editorial screening, decision categories, Registered Reports |
-| `conbio-submission`                              | ScholarOne preflight (anonymization, caps, Style Guide, data statement)       |
+| `conbio-submission`                              | ScholarOne preflight (anonymization, caps, cover page, data statement)        |
 | `conbio-revision-and-rebuttal`                   | Response-letter strategy for multiple reviewers + handling editor             |
 
 ### Resources

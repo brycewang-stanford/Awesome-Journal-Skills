@@ -6,8 +6,8 @@ description: Use when converting a SODA (ACM-SIAM Symposium on Discrete Algorith
 # SODA Camera-Ready
 
 For SODA 2027, acceptance notices and final-paper instructions go out in **October
-2026**, and the conference runs **January 24-27, 2027 in Philadelphia** (checked
-2026-07-08 via the SIAM SODA27 pages, read through search renderings). SODA
+2026**, and the conference runs **January 24-27, 2027 in Philadelphia** (re-checked
+2026-12-27 via archived and search-rendered SIAM SODA27 pages). SODA
 proceedings are produced through SIAM's publication machinery and appear in the
 SIAM Publications Library (`epubs.siam.org`) as "Proceedings of the [year] Annual
 ACM-SIAM Symposium on Discrete Algorithms" — e.g., DOI prefix
@@ -47,6 +47,7 @@ Restore, in one pass:
 ```text
 [ ] Author block: names, affiliations, emails — order agreed by all coauthors
 [ ] Funding and grant acknowledgements (agency rules on wording checked)
+[ ] AI-use disclosure kept in the Acknowledgements if there was any beyond language editing
 [ ] Personal acknowledgements (colleagues, referees if the PC permits)
 [ ] Self-citations returned to natural first-person phrasing where clearer
 [ ] ORCID / author-metadata fields in whatever form SIAM's system requests
@@ -61,9 +62,10 @@ now read strangely, no `\ifanon` branches still active.
 - Follow the macro/style instructions in the acceptance email exactly; SIAM
   copyediting is format-strict, and the proceedings are typeset from what you
   hand over. Package name and options for 2027: 待核实.
-- A copyright or publication agreement with SIAM is part of the process; the
-  signer must be authorized by all authors. Terms and any open-access mechanics
-  for the 2027 volume: 待核实 (do not assume another society's defaults).
+- SODA uses a **copyright transfer agreement**: at signing, the author must affirm that no
+  copyright transfer agreement permitting publication of a similar paper in a journal or
+  elsewhere has been signed (SODA27 submissions page). Any open-access option for the
+  2027 volume: 待核实 (do not assume another society's defaults).
 - The DOI for your paper will hang off the volume's `10.1137/1.978...` prefix —
   cite the proceedings version by that DOI once live, not by a HotCRP link.
 
@@ -100,9 +102,12 @@ will fossilize whatever you put in front of them first:
 
 - SODA talks are the visible payoff; slots are short. Build the talk around one
   theorem, one picture of the technique, one open problem.
-- Presentation/registration requirements (who must register, remote options if
-  any) are stated in the SIAM acceptance materials: 待核实 per cycle. Assume at
-  least one author attends in person and budget for a January North-American trip.
+- **All speakers must register**, and SIAM does not permit remote or pre-recorded
+  presentations; a speaker who cannot come should find an alternate presenter,
+  preferably a co-author (SODA27 pages, checked 2026-12-27).
+- Budget the fee, which covers SODA, ALENEX and SOSA. SODA27 standard rates from
+  December 22, 2026: $850 ACM/SIAM member, $1070 non-member, $390 student member, $415
+  student non-member; post-docs do not get the student rate.
 - Coordinate with co-located ALENEX and SOSA schedules if coauthors have papers
   there — the satellite talks share the venue and the audience.
 

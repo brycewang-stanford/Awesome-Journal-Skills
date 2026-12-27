@@ -6,7 +6,7 @@ description: Use when deciding what belongs in a SOSP supplementary document ver
 # SOSP Supplementary Material
 
 Use this while splitting content between the SOSP paper and its optional supplement.
-The CFP (2026 cycle, checked 2026-07-08 via `sigops.org/s/conferences/sosp/2026/cfp.html`
+The CFP (2026 cycle, re-checked 2026-12-27 via `sigops.org/s/conferences/sosp/2026/cfp.html`
 and the `sosp26.hotcrp.com` submission form) allows supplementary material as a
 **separate document** uploaded alongside the anonymized PDF. Its charter is narrow:
 content that supports the paper but is **not critical to evaluating it** — formal
@@ -30,9 +30,9 @@ This produces a simple sorting rule for every candidate paragraph, proof, and fi
 
 The classic failure: page pressure at T-minus-two-weeks pushes the failure-recovery
 evaluation into the supplement, a reviewer never opens it, and the review reads "no
-failure experiments." During SOSP's response phase you may point back to the
-supplement — it was part of the submission — but a pointer in a sub-500-word response
-is a weak substitute for evidence on the reviewed pages.
+failure experiments." The response phase cannot rescue it: the
+CFP says responses must not rely on the existence of supplementary materials, because PC
+members are not required to read them.
 
 ## Anonymity extends to the supplement
 
@@ -64,7 +64,9 @@ Teams routinely conflate three artifacts with different clocks and audiences:
    non-anonymous, exercised by a separate committee (see `sosp-artifact-evaluation`).
    Do not burn April effort polishing container images no paper reviewer will run.
 3. **Camera-ready appendix** — final papers get 13 pages (14 with shepherd approval),
-   so some supplement content may graduate into the paper itself after acceptance
+   so some supplement content may graduate into the paper itself after acceptance. A
+   separate appendix beyond the page limit is also possible if the shepherd approves a
+   request (due August 7 in 2026) and it is marked as not peer-reviewed
    (see `sosp-camera-ready`).
 
 Plan the April supplement knowing routes 2 and 3 exist: its only job is to survive

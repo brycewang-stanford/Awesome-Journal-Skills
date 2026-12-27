@@ -1,6 +1,6 @@
 ---
 name: jop-topic-selection
-description: Use when deciding whether a political-science project fits The Journal of Politics (JOP) and which category to target. JOP is a general-interest journal across all subfields that prizes theoretical innovation and methodological diversity, and it counts pages (Research Article <= 35, Short Article <= 10), not words. Helps frame the question and pick the category; it does not collect data.
+description: Use when deciding whether a political-science project fits The Journal of Politics (JOP) and which category to target. JOP is a general-interest journal across all subfields that prizes theoretical innovation and methodological diversity, and it counts pages (Research Article <= 35, Short Article <= 14), not words. Helps frame the question and pick the category; it does not collect data.
 ---
 
 # Topic Selection & Fit (jop-topic-selection)
@@ -13,7 +13,7 @@ fit — and to decide between a **Research Article** and a **Short Article** und
 
 - Choosing among possible projects or framings for a JOP submission
 - A colleague said the paper feels "too incremental" or "of interest only to specialists"
-- Deciding between a **Research Article** (≤ 35 pp) and a **Short Article** (≤ 10 pp)
+- Deciding between a **Research Article** (≤ 35 pp) and a **Short Article** (≤ 14 pp)
 - Unsure whether the contribution is sharp enough to land within JOP's page limits
 
 ## The JOP fit test
@@ -29,7 +29,7 @@ A strong JOP paper usually clears all four:
    computational, qualitative, or normative — JOP's conception of method is "broad and encompassing,"
    but each must be done rigorously (see `jop-research-design`).
 4. **Answerable within the page budget.** Sharp enough to convince within **35 pages** (Research
-   Article) or **10 pages** (Short Article), double-spaced — overflow goes to the **≤ 25-page Online
+   Article) or **14 pages** (Short Article), double-spaced — overflow goes to the **≤ 25-page Online
    Appendix**, not into a bloated main text.
 
 ## Subfield framing (write for the general reader)
@@ -47,7 +47,7 @@ A strong JOP paper usually clears all four:
 
 - **Research Article** — full study, broad claim, **≤ 35 pages** (incl. notes, refs, exhibits).
 - **Short Article** — one crisp contribution (a decisive test, a measurement advance, a focused
-  reappraisal), **≤ 10 pages**. Faster to read and review; do not inflate it into a Research Article.
+  reappraisal), **≤ 14 pages**. Faster to read and review; do not inflate it into a Research Article.
 
 ## Anti-patterns
 
@@ -74,7 +74,7 @@ A scholar has survey-experiment data on how ballot design affects vote choice in
 "first test of ballot design in State X," it reads incremental. Reframed around the general mechanism —
 how cognitive load at the ballot shapes choice, a logic that travels to any electoral system — it becomes
 general-interest. Because the contribution is one clean experimental result, the Short Article category
-(≤ 10 pages) fits better than padding it toward a Research Article.
+(≤ 14 pages) fits better than padding it toward a Research Article.
 
 ## Referee pushback patterns and the JOP fix
 
@@ -89,7 +89,7 @@ general-interest. Because the contribution is one clean experimental result, the
 【Question】one sentence
 【General interest】who outside the subfield cares, and why
 【Innovation】new theory / mechanism / measure / reconceptualization / decisive test
-【Category】Research Article (≤35 pp) / Short Article (≤10 pp)
+【Category】Research Article (≤35 pp) / Short Article (≤14 pp)
 【Fit verdict】strong / needs reframing / off-fit (why)
 【Next】jop-literature-positioning
 ```

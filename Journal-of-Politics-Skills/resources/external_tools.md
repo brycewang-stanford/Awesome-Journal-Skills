@@ -67,7 +67,7 @@ JOP-specific policy in [`official-source-map.md`](official-source-map.md).
 
 ## 3. Fitting the JOP page budget (not a word count)
 
-JOP counts **pages**, not words: Research Articles **≤ 35 pages**, Short Articles **≤ 10 pages**,
+JOP counts **pages**, not words: Research Articles **≤ 35 pages**, Short Articles **≤ 14 pages**,
 **double-spaced, 12-point, one-inch margins**, inclusive of text, notes, references, and exhibits.
 - Push robustness grids, derivations, and secondary results into the **Online Appendix (≤ 25 pages)**,
   which is excluded from the 35 — but keep the main text self-standing.
@@ -98,13 +98,14 @@ JOP counts **pages**, not words: Research Articles **≤ 35 pages**, Short Artic
 ## 7. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **Editorial Manager** (`editorialmanager.com/jop`) — confirm current URL |
+| Submission portal | **Editorial Manager** (`editorialmanager.com/jop`) |
 | Owner / publisher | **SPSA** / **University of Chicago Press** (publisher since Jan 2015) |
 | Review model | **Double-blind** — anonymize the manuscript |
-| Categories | **Research Article** (≤ 35 pp) · **Short Article** (≤ 10 pp); Online Appendix ≤ 25 pp |
+| Categories | **Research Article** (≤ 35 pp) · **Short Article** (≤ 14 pp; some JOP pages still say 10) · **Registered Report**; Online Appendix ≤ 25 pp |
 | Length basis | **Pages**, double-spaced 12-pt — *not* a word count (unlike APSR / AJPS) |
 | Abstract | **≤ 150 words**, 4–5 keywords |
-| Upload-stage charge / OA fee | No separate upload-stage charge identified in the refreshed official snippets; UChicago snippets show an optional open-access request fee of USD 2,500 to confirm on the live page |
+| Upload-stage charge / OA fee | No submission fee mentioned in the Instructions; optional gold open access is USD 2,500 (CC BY-NC) |
+| AI use | AI may not write or rewrite text or generate arguments; mandatory disclosure of any other AI tool use, with versions and dates, on the title and abstract page and in the submission questionnaire |
 | Data policy | Replication package to the **JOP Dataverse**, assessed by a **JOP replication analyst** at conditional acceptance; non-replicable papers are rejected |
 
 ## 8. Cautions

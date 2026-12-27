@@ -71,10 +71,11 @@ and why.
 
 ## Consistency and camera-ready pass
 
-- Before submission: every reported number traces to the artifact; the availability statement
-  matches reality; if the cycle is double-blind, the artifact carries no identity strings.
+- Before submission: every reported number traces to the artifact; the required
+  **Artifacts** section (right before the references) matches reality; supplemental material is
+  uploaded or linked on a page without access monitoring.
 - Before camera-ready: deposit the package in a **DOI-issuing archive** (Zenodo, figshare, Software
-  Heritage) with an OSI-approved license, replace any anonymized links with the permanent ones, and
+  Heritage) with an OSI-approved license, replace any temporary links with the permanent ones, and
   make the statement consistent with the open-access OpenProceedings record
   (`edbt-artifact-evaluation`, `edbt-camera-ready`).
 

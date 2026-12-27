@@ -45,6 +45,7 @@ SF's constraints differ from a subfield journal, a methods journal, and from its
 | Length                | **≤ 10,000 words including text, endnotes, AND references**                    | References count — unusually tight; budget citations             |
 | Exhibits              | **≤ 10 tables and figure panels** total; supplementary materials **≤ 10 pages** | Every exhibit must earn its slot                               |
 | Style                 | **Chicago Manual of Style, 17th ed.** (author-date) at final submission        | **Not** the ASA Style Guide and **not** AJS's house style        |
+| AI use                | Disclose in the **cover letter** and in **Methods or Acknowledgements**; AI is never an author | Applies to text, images, code, data processing and translation |
 | Transparency          | **Data availability statement required**; deposit where ethically feasible    | A required statement, not an editor-run replication check        |
 
 Volatile specifics (editor and term, exact caps, fee/APC, abstract length, data policy) change — items

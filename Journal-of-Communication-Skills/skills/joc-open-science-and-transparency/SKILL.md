@@ -11,7 +11,7 @@ statement and supporting materials as you write so submission and any badge clai
 
 ## When to trigger
 
-- Drafting the **Data Availability Statement** (a submission requirement)
+- Drafting the **Data Availability Statement** (required for every published article; the guidelines do not say at which stage)
 - Deciding whether to pursue **Open Science Badges** (open data / open materials / preregistration)
 - Preparing a **preregistration** for a prospective design (note it in the cover letter)
 - Data cannot be fully shared (privacy, ethics, platform/legal restrictions) and you need the path forward
@@ -20,11 +20,15 @@ statement and supporting materials as you write so submission and any badge clai
 
 1. **Data Availability Statement (required).** State where the data are (repository + identifier),
    under what conditions they can be accessed, and — if they cannot be shared — **why**, with
-   instructions for how others might obtain them.
+   instructions for how others might obtain them. Use the heading "Data availability", and cite public
+   datasets in the reference list with a DOI/accession number and the `[dataset]` tag.
 2. **Open Science Badges (optional, earned).**
    - **Open Data** — data and a codebook deposited in a trusted repository with a persistent identifier.
    - **Open Materials** — stimuli, instruments, code, and protocols deposited so the study can be reproduced.
-   - **Preregistration** — a time-stamped, registered design/analysis plan; note it in the cover letter.
+   - **Preregistration** — a time-stamped, registered design/analysis plan; note it in the cover letter,
+     and make sure the published preregistration carries no author information.
+   - Indicate the badge you want **at submission** and include the completed badge application form;
+     eligibility is confirmed on acceptance.
 3. **Quantitative / computational materials.** Data, code, codebook, and documentation sufficient to
    regenerate every reported result; master script + README + pinned versions + seeds; for automated
    text measures, include the human-validation materials.

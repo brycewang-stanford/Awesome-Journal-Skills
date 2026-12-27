@@ -1,35 +1,37 @@
 ---
 name: ipsn-review-process
-description: Use when reasoning about how an IPSN-lineage submission is evaluated, covering double-blind review, the per-track (IP / SPOTS) program committees, the rebuttal, Best Paper and Best Research Artifact judging, and how IPSN's process differs from SenSys's revision model, OpenReview venues, and CPS-IoT Week neighbors.
+description: Use when reasoning about how an IPSN-lineage submission is evaluated, covering double-blind review, how reviewers read IP-style and SPOTS-style papers, the successor SenSys two-deadline model without a rebuttal stage, IPSN's best paper and artifact awards, and how this differs from OpenReview venues and CPS-IoT Week neighbors.
 ---
 
 # IPSN Review Process
 
-Model the pipeline before interpreting any single review. IPSN's process is **double-blind,
-per-track, and conference-style** (not journal-style): a submission is read by a program committee
-matched to its track — **IP** or **SPOTS** — and returns an accept/reject decision, usually with a
-rebuttal opportunity. Because IPSN merged into **SenSys**, confirm the successor's exact mechanics on
-the current call; the structure below is the IPSN-lineage model and what to expect.
+Model the pipeline before interpreting any single review. IPSN's process was **double-blind and
+conference-style** (not journal-style), ending in accept or reject. IPSN merged into **SenSys**, so the
+live mechanics are SenSys's (2027 call, read 2026-12-27): **two deadlines a year, each a self-contained
+round, with no rebuttal stage in the timeline and no major-revision round**. A paper rejected at the
+first deadline can return at the second only with a substantive revision and a "Response to Reviewers".
 
 ## Process model
 
 - Submission and review run on **HotCRP** with **double-blind** anonymity: author identities are
   hidden from reviewers and reviewer identities from authors.
-- Papers are matched to reviewers **by track**. An **IP-track** paper is read by method reviewers
-  (estimation, signal processing, learning, localization); a **SPOTS-track** paper by
-  platform/systems reviewers (hardware, embedded software, tools, deployment). This is why the track
-  choice in `ipsn-submission` matters so much.
+- There is one program committee, not one per track. (IPSN's IP and SPOTS tracks had their own TPC
+  co-chairs in 2012-2013 and had left the calls by 2017.) An **IP-style** paper still suits method
+  reviewers (estimation, signal processing, learning, localization), and a **SPOTS-style** paper
+  platform/systems reviewers (hardware, embedded software, tools, deployment), so the topic choices in
+  `ipsn-submission` matter.
 - Reviewers weigh: the **soundness** of the information-processing method or platform design; whether
   the **evidence is real** (real sensors, ground truth, measured energy/latency, honest deployment
   numbers); **novelty** against the sensing literature; and **reproducibility / artifact** support.
-- A **rebuttal** typically lets authors correct factual misreadings before the decision (verify the
-  window and format on the current call).
-- Accepted papers appeared in **both ACM DL and IEEE Xplore**; the successor publishes regular papers
+- **No rebuttal stage** is listed for SenSys 2027. IPSN itself ran a short one by
+  invitation in 2018 and 2019 (selected papers, roughly 24 hours); IPSN 2024 only let reviewers ask authors clarifying questions anonymously.
+- SenSys 2027 sends consensus rejections early, about six weeks before the full results.
+- IPSN papers appeared in **both ACM DL and IEEE Xplore**; the successor publishes regular papers
   in the **ACM** proceedings and demos/posters in the **IEEE** proceedings.
 
-## What each track's reviewers check first
+## What reviewers check first, by framing
 
-| Track | Reviewer's first question | Common reject trigger |
+| Framing | Reviewer's first question | Common reject trigger |
 |---|---|---|
 | IP | Is the estimator/inference sound, and is the baseline fair? | Simulation-only, or a proxy metric standing in for the real sensing outcome |
 | SPOTS | Is the platform/tool reusable, and are the design trade-offs measured? | A one-off build with a datasheet but no measured power/robustness story |
@@ -39,16 +41,16 @@ the current call; the structure below is the IPSN-lineage model and what to expe
 
 | Signal in the reviews | What it means | Author move |
 |---|---|---|
-| "Only simulated / no real hardware" | Evidence-realism doubt (fatal at IPSN) | If possible add a real-sensor result in rebuttal; otherwise reroute |
+| "Only simulated / no real hardware" | Evidence-realism doubt (fatal at IPSN) | Add a real-sensor result in the revision; otherwise reroute |
 | "Baseline is not a real alternative / untuned" | Soundness doubt | Add or justify a fair baseline; report the comparison |
 | "Deployment numbers look idealized" | Honesty/realism doubt | Report yield, sync error, energy as measured, with limits |
 | "Artifact would strengthen this" | Reproducibility gap | Commit to (and anonymize) a firmware+dataset artifact |
-| "Wrong track / out of scope" | Track or venue mismatch | Hard to fix in rebuttal; a `ipsn-topic-selection` lesson for next time |
+| "Out of scope" | Framing or venue mismatch | Hard to fix by revising; a `ipsn-topic-selection` lesson for next time |
 
 ## How IPSN differs from its neighbors and successor
 
 - **vs. SenSys (pre-merger):** SenSys is the sibling embedded-networked-sensing flagship; IPSN's
-  distinctive move was the **IP/SPOTS split** and its **information-processing/estimation** flavor.
+  distinctive moves were its early **IP/SPOTS split** and its **information-processing/estimation** flavor.
   Post-merger the two communities share one venue — but an IP-track *style* paper is still judged on
   its estimation/inference soundness.
 - **vs. OpenReview ML venues:** IPSN is not open-review, not score-thread public, and not
@@ -61,36 +63,35 @@ the current call; the structure below is the IPSN-lineage model and what to expe
 ## Where author leverage actually exists
 
 ```text
-[Before submission]  track choice + topic tags -> reviewer pool           (largest lever)
-[Initial reviews]    factual corrections, a real-hardware number a reviewer said was missing
-[Rebuttal]           narrow, evidence-backed answers to soundness/realism doubts
-[After reject]       no journal-style guaranteed revision round; reroute or resubmit next cycle
+[Before submission]  framing + topic tags -> reviewer pool                (largest lever)
+[First-deadline reject] substantive revision + Response to Reviewers (≤4 pages) at the second deadline
+[Second-deadline reject] no further round; reroute or wait for the next edition's call
+[Rebuttal]           only if the live call adds one
 ```
 
-A rebuttal moves borderline papers when it corrects a misread table or supplies a measured number a
-reviewer flagged; it does not move papers that argue taste or promise experiments not yet run.
+The SenSys 2027 call says borderline or mixed first-deadline papers are the realistic resubmissions,
+usually with new experiments. Papers with consistently low scores rarely become competitive in time.
 
 ## Best Paper and Best Research Artifact judging
 
 IPSN gave a **Best Paper Award** and a **Best Research Artifact Award**. The artifact award is a
 distinct incentive: a firmware+dataset package that an evaluator can actually run and reuse is judged
-on more than the paper's claims. Target it deliberately (`ipsn-artifact-evaluation`) — verify whether
-it persists under the successor (待核实).
+on more than the paper's claims. The SenSys 2027 calls do not mention a research-artifact award, so
+whether it persists is 待核实; the live target is the three ACM badges (`ipsn-artifact-evaluation`).
 
 ## Misreadings to avoid
 
-- **Expecting a journal-style Major Revision** — IPSN is conference-style accept/reject with a
-  rebuttal, not a guaranteed revise-and-resubmit round (unlike a journal or a Major-Revision venue).
-- **Treating the rebuttal as a debate** — the PC discussion decides; the rebuttal is evidence for an
-  advocate, not a closing argument.
-- **Assuming the successor keeps IPSN's exact mechanics** — the merged SenSys may differ; confirm.
+- **Expecting a journal-style Major Revision** — SenSys treats a resubmission as a new submission and
+  re-reviews it fully.
+- **Planning on a rebuttal** — none is in the SenSys 2027 timeline. The evidence must be in the paper.
+- **Assuming the successor keeps IPSN's mechanics** — it does not; confirm each edition's call.
 
 ## Output format
 
 ```text
-[Process stage] pre-submission / awaiting reviews / rebuttal / decision / accepted
-[Track] IP / SPOTS (or successor category)
-[Criterion map] each review point -> soundness | evidence-realism | novelty | reproducibility | track-fit
+[Process stage] pre-submission / awaiting reviews / rejected at first deadline / decision / accepted
+[Framing] IP-style / SPOTS-style + SenSys category
+[Criterion map] each review point -> soundness | evidence-realism | novelty | reproducibility | scope-fit
 [Leverage plan] the next-stage action that can actually change the outcome
 [Forbidden moves] identity leak / unrun experiments promised as done / arguing taste
 ```

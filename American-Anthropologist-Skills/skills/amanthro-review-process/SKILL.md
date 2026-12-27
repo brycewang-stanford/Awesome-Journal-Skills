@@ -29,9 +29,9 @@ ethical evidence.
    the same — constructive, non-destructive review. This does not lower the bar; it shapes the tone.
 4. **Decision categories.** Reject; major or minor revisions (revise-and-resubmit); accept. R&R is the
    common positive outcome; exact portal labels and acceptance-rate figures are not fixed in this pack.
-5. **Section-specific paths.** Vital Topics Forums and special sections are often **invited or proposed**
-   (and AA may not always be accepting proposals); Multimodal and Public Anthropologies have their own
-   editors and expectations; Review Essays are commissioned or pitched.
+5. **Section-specific paths.** Vital Topics Forums and special sections run on **proposals, which AA is
+   currently not accepting**; Multimodal and Public Anthropologies have their own editors and
+   expectations; Review Essays start from a 500-word proposal.
 
 ## Shape the paper to pass
 

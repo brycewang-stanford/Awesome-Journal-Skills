@@ -44,10 +44,11 @@ CI's constraints differ from a field journal, a methods journal, or a social-sci
 | Other formats         | **Critical Response ≤ 3,000**; **Review ≤ 500**                               | Choose the right format up front                                 |
 | Citations             | **Chicago Manual of Style (17th ed.)** footnotes; **no works-cited list**     | Not author-date; full info lives in the notes                    |
 | Manuscript / images   | **Microsoft Word**; images as **separate 300 ppi JPEG/TIFF**, author-cleared  | Clear image permissions yourself, early                          |
+| Generative AI         | **Not accepted** if composed or enhanced with generative AI                   | Narrow research uses must be disclosed and documented             |
 | Fee                   | No separate submission fee listed; optional Gold OA fee **$2,500**            | Live-check OA only if selecting Gold OA                           |
 
-`resources/official-source-map.md` was refreshed on 2026-06-20 from the CI submissions, overview, and
-editorial-staff pages. It records current editors, caps, Gold OA terms, CMOS wording, permissions, and
+`resources/official-source-map.md` was refreshed on 2026-12-27 from the CI submissions, overview, and
+editorial-staff pages. It records current editors, caps, the generative-AI policy, Gold OA terms, CMOS wording, permissions, and
 the live-check items to reopen immediately before upload.
 
 ### Three submission formats
@@ -55,7 +56,7 @@ the live-check items to reopen immediately before upload.
 - **Article** — the journal's main form: a full interdisciplinary argument, **≤ 9,500 words**
   (including discursive notes and all bibliographical information).
 - **Critical Response** — a focused reply to or debate with a published CI piece, **≤ 3,000 words**.
-- **Review** — a short notice of a book or exhibition, **≤ 500 words**.
+- **Review** — a short notice of a single, current monograph, **≤ 500 words**.
 
 ---
 
@@ -141,7 +142,7 @@ most of the weight; a **Review** goes almost directly to writing-style and submi
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — archives, text and image sources (HathiTrust / museum open access / Artstor / EEBO), the theory and criticism reference shelf, Chicago-notes and image-prep tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official CI / University of Chicago Press URLs behind every fact, refreshed 2026-06-20
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official CI / University of Chicago Press URLs behind every fact, refreshed 2026-12-27
 
 ---
 

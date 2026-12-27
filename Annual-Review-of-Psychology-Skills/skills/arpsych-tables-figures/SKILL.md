@@ -33,8 +33,8 @@ A structured table that compresses the evidence matrix into reader-facing form �
 | Forest / effect plot | a quantitative synthesis | shown without search protocol or heterogeneity |
 | Timeline / paradigm map | the evolution of ideas | decorative chronology with no argument |
 
-### Production constraints (检索于 2026-06；以官网为准)
-Annual Reviews copyedits to **house format** at production and re-renders figures; deliver editable source and high-resolution files, and **secure permission for any reproduced/adapted exhibit** (检索于 2026-06；以官网为准). Color is used in the online/OA version; ensure figures remain legible if printed grayscale. Confirm exact figure specs on the author pages.
+### Production constraints (检索于 2026-12-27；以官网为准)
+Annual Reviews copyedits to **house format** at production and re-renders figures; deliver editable source and high-resolution files, one separate file per figure with its caption, tables after the Literature Cited or in a separate editable file, and **secure permission for any reproduced/adapted exhibit, paying any fee, before you submit** (检索于 2026-12-27；以官网为准). Color is used in the online/OA version; ensure figures remain legible if printed grayscale. Confirm exact figure specs on the author pages.
 
 ## Checklist
 

@@ -30,8 +30,10 @@ Reviewers typically evaluate:
 
 - Submission runs through the Springer Nature manuscript portal.
 - Editor-in-Chief listed in the source map: Oded Galor.
-- Peer-review model was not confirmed as single- or double-blind; do not assume.
-- No submission/handling fee; optional OA APC applies only if chosen.
+- Peer-review model is still not confirmed as single- or double-blind (the journal's ethics page could not be read on 2026-12-27); do not assume.
+- Members of the editorial board take an active part in refereeing each paper (aims and scope page).
+- Median time from submission to first decision was 13 days on the journal home page archived 2026-08-09; a first decision can be a desk decision, so do not read it as the time to referee reports.
+- Submission fee: a non-refundable USD 100 fee was stated in the guidelines archived 2025-12-19 and is absent from the version archived 2026-06-08; check the submission form. The optional OA APC applies only if chosen.
 
 ## Pre-review risk table
 

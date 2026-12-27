@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Journal of the Academy of Marketing Science (JAMS)**. The pack is tuned to marketing strategy, consumer behavior, channels, branding, innovation, and marketing theory; it keeps the manuscript distinct from Journal of Marketing, Journal of Marketing Research, Marketing Science, and Journal of Consumer Research and emphasizes marketing scholarship with clear managerial implications and theory contribution.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis re-verified 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 

@@ -6,10 +6,11 @@ description: Use when preparing the data-availability statement and reproducibil
 # Transparency & Data (popdevr-transparency-and-data)
 
 PDR sits within **Wiley's** author and research-integrity framework: a **data availability statement** is
-expected, ORCID is encouraged/required for submitting authors, and authors are expected to make data and
+expected, an ORCID iD is on the journal's "you will need" list, and authors are expected to make data and
 materials available where ethics and licensing permit. PDR hosts no repository of its own — *you* choose
 a **FAIR** repository and provide persistent identifiers. Build the materials as you go so revision and
-acceptance do not stall. Verify current wording on the Wiley author page and the data-policy page. 待核实.
+acceptance do not stall. PDR is an **Expects Data** journal: archive the data in a public repository, and
+put the statement on the separate title page at first submission.
 
 ## When to trigger
 

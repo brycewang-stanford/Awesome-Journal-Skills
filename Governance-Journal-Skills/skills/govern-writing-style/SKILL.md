@@ -36,20 +36,20 @@ respecting the format — not about generating claims.
 
 ## Format to the journal's guidelines
 
-- **Citations**: author-date style is typical for the field; confirm the exact style on the live Wiley/
-  journal guidelines page and keep it consistent (manage with Zotero/BibTeX). References are excluded
-  from the word count. (待核实 — verify the precise reference style on the current author guidelines.)
-- **Title page**: separate, non-anonymous file with the word count; corresponding author gives an
-  **ORCID iD** per Wiley norms (待核实).
+- **Citations**: any style is accepted at initial submission if it is consistent; author-date is typical for
+  the field (manage with Zotero/BibTeX). References are excluded from the word count.
+- **Title page**: separate, non-anonymous file with author details and the funding, conflict-of-interest and
+  ethics statements that apply; have an **ORCID iD** ready.
+- **Title**: descriptive and short, usually **not more than 12 words**. Use American English spelling.
 - **Anonymize**: *Governance* is **double-blind** — no author names, affiliations, or acknowledgments
   in the manuscript, no obvious self-references ("as we showed in…"), and strip identifying file
   metadata (see `govern-submission`).
-- **Abstract**: **~150 words**, stating the question, the comparative approach, and the finding.
+- **Abstract**: **~150 words**, summarizing rather than introducing the paper: state the question, the comparative approach, and the finding.
 
-## Fit the word cap (≤ 9,000 words excluding citations/bibliography; 检索于 2026-06；以官网为准)
+## Fit the word cap (≤ 9,000 words excluding citations/bibliography; 检索于 2026-12-27；以官网为准)
 
-- Treat **9,000 words excluding citations/bibliography** as the working cap (a third-party listing cites
-  3,000–5,000; treat the official 9,000 as binding, 待核实).
+- Treat **9,000 words excluding citations/bibliography** as the cap for a research article. (The
+  3,000–5,000 range is for Practitioner's Perspective pieces only.)
 - Move balance tables, full specifications, and extended robustness to **supplementary material**.
 - Cut throat-clearing and literature dumps; engage the debate, not every paper (see
   `govern-literature-positioning`).
@@ -83,7 +83,7 @@ respecting the format — not about generating claims.
 【Reads across PA + comparative + policy?】jargon defined / acronyms spelled? [Y/N]
 【Abstract】word count (~150)
 【Word count】≤ 9,000 excl. citations/bibliography? [Y/N]
-【Style + anonymized + ORCID】author-date consistent; double-blind clean? [Y/N]
+【Style + anonymized + ORCID】citation style consistent; double-blind clean? [Y/N]
 【Next】govern-transparency-and-data
 ```
 

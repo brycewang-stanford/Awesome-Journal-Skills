@@ -8,7 +8,7 @@ description: Use when reasoning about how an ASPLOS submission will be judged �
 ASPLOS 2027 runs a staged pipeline that differs from every sibling venue in two
 places: an explicit **rapid-review screen on the first two pages**, and a **Major
 Revision** outcome with journal-like mechanics. Everything below is the 2027 cycle
-as verified 2026-07-08; stage design is re-decided per edition.
+as re-read on the CFP 2026-12-27; stage design is re-decided per edition.
 
 ## Stage map
 
@@ -27,9 +27,13 @@ submissions may not advance past it, and the point is to concentrate expert
 reviewer effort on papers where the committee can review with high confidence. Two
 consequences for authors:
 
-- The screen **prioritizes work at the architecture-languages-OS intersection**.
-  A paper that reads like a pure single-community result in its first two pages is
-  the archetypal rapid casualty, whatever its page-7 content.
+- The screen asks how the work advances **four pillars**: architecture, operating
+  systems, programming languages, or an entirely new domain that also pertains to one
+  of the three. It **prioritizes work at the intersection**; a single-pillar paper is
+  welcome only with breakthrough results, so a routine single-community result is the
+  archetypal rapid casualty, whatever its page-7 content.
+- Papers the committee lacks expertise to review are returned promptly, and papers
+  not advanced get only brief feedback.
 - Rapid rejection is cheap and fast for the PC but carries little diagnostic signal
   for you beyond "the first two pages did not make the case." Re-aim the framing
   before re-aiming the venue.
@@ -68,8 +72,9 @@ The 2027 windows are short and fixed (April cycle: July 6-9, 2026; September cyc
 December 1-4, 2026), and the CFP scopes rebuttals to correcting factual errors and
 answering reviewers' questions, with ~800 words of expected reader attention.
 Strategy and drafting live in `asplos-author-response`; the process fact to hold
-here is that **no new experiments can be demanded of reviewers' attention** — the
-rebuttal reallocates credit across existing evidence, nothing more.
+here is that the 2027 CFP **permits new experiments and data** when they directly
+address a reviewer's concern, as text typed into HotCRP with no attachments or figures.
+Rebuttals are optional but strongly encouraged; silence may read as disinterest.
 
 ## Confidentiality and conduct facts
 
@@ -77,8 +82,10 @@ rebuttal reallocates credit across existing evidence, nothing more.
   identification, and keep review content off public channels.
 - Program leadership rotates per edition — precedent from a previous year's chairs
   binds nothing this year.
-- Decisions are final within a cycle; the sanctioned second chance is the September
-  gate or the revision channel, not appeal.
+- Decisions are final within a cycle; the sanctioned second chance is the revision
+  channel, not appeal. A rejected paper (rapid or full, or withdrawn after reviews are
+  out) is barred from the next ASPLOS cycle, so an April reject could **not** go to
+  September.
 
 ## Reading a review packet for structure, not sentiment
 
@@ -98,7 +105,7 @@ When reviews arrive, extract three structural facts before reacting to tone:
 
 ## The pipeline on a calendar
 
-For the live September gate: submission September 9, 2026 → rapid + full review
+For the 2027 September cycle: submission September 9, 2026 → rapid + full review
 through the autumn → author response December 1-4 → notification December 21 →
 Major Revision (if offered) due at the camera-ready deadline ~6 weeks later →
 conference April 11-15, 2027 in Heraklion. The structural implication: between

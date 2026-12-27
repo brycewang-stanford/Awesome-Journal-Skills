@@ -84,7 +84,7 @@ a conserved β-hairpin grips the lagging strand and one subunit's hydrolysis pac
 
 ## The Cell Press front-matter artifacts (from `molcell-highlights`)
 
-**Highlights** (3–4 telegraphic bullets, each ≤85 characters incl. spaces; phenomenon → mechanism →
+**Highlights** (three or four telegraphic bullets, each ≤85 characters incl. spaces; phenomenon → mechanism →
 causality → consequence):
 
 ```

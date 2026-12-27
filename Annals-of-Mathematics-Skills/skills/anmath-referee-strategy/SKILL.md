@@ -15,7 +15,7 @@ description: Use when anticipating how an expert Annals of Mathematics referee w
 ## How Annals referees read
 
 Expect a referee who is an **expert and verifies proofs in detail**, often over a long
-period (a year or more is common). They do not skim; they reconstruct each step. Their
+period (plan for a year or more; the journal states no timeline). They do not skim; they reconstruct each step. Their
 implicit questions:
 
 1. **Is it important enough?** Significance is judged again at the report stage.

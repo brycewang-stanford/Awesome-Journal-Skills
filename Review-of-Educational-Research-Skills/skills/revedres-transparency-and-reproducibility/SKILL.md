@@ -18,7 +18,7 @@ Because RER reviews are **submitted and peer-reviewed** (not invited), a reader 
 
 ## Reporting standards RER points to
 
-RER directs authors of systematic reviews and meta-analyses to specific reporting standards (检索于 2026-06；以官网为准):
+RER directs authors of systematic reviews and meta-analyses to specific reporting standards (检索于 2026-12-27；以官网为准):
 
 - **PRISMA** — the systematic-review/meta-analysis reporting checklist and flow diagram. Report against every applicable item; include the flow diagram (see `revedres-tables-figures`).
 - **APA "Reporting Standards for Research in Psychology"** (the JARS family, incl. **MARS** for meta-analyses) — RER's submission guidance cites the *American Psychologist* reporting-standards article. Use MARS to ensure the meta-analysis reports its eligibility, search, coding, effect-size metric, model, and heterogeneity/bias analyses completely.

@@ -15,7 +15,7 @@ description: Use when responding to Economic Policy (EP) discussant comments and
 
 ## EP rebuttal is unusual: your reply is published next to the critique
 
-At EP there is no private response-to-referees letter. The **two discussants' comments are published alongside your final paper**, and a summary of the panel discussion may accompany it (检索于 2026-06；以官网为准). So your "rebuttal" is mostly **the revised paper itself**: the reader will see the critique and your paper side by side and judge whether you answered it. This reshapes strategy:
+At EP there is no private response-to-referees letter. The **two discussants' comments are published alongside your final paper**, and the Managing Editor oversees your revision (检索于 2026-12-27；以官网为准). If external referee reports were commissioned before the conference, answer those to the Managing Editor as well. So your "rebuttal" is mostly **the revised paper itself**: the reader will see the critique and your paper side by side and judge whether you answered it. This reshapes strategy:
 
 1. **You cannot bury a concession in a private letter.** If a discussant is right, fix it in the paper or address it openly — the reader sees both documents.
 2. **Defending in the text, not in correspondence.** Where you disagree, the paper must contain the argument/evidence that answers the point, because there is no separate venue to make your case.

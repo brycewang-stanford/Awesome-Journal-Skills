@@ -9,8 +9,8 @@ reproducibility tooling adapter.
 
 | File | Purpose |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Every official URL used to ground the pack, access-dated 2026-07-08, with the access-method disclosure (gateway-blocked domains verified via search renderings and cross-checks) and the full 待核实 register. |
-| [`external_tools.md`](external_tools.md) | Live links an author needs during a WSDM cycle: conference sites, EasyChair, ACM DL, dblp, plus the per-cycle re-check list. |
+| [`official-source-map.md`](official-source-map.md) | Every official URL used to ground the pack, re-verified 2026-12-27, with the access-method disclosure and the full 待核实 register. |
+| [`external_tools.md`](external_tools.md) | Live links an author needs during a WSDM cycle: conference sites, submission portal, ACM DL, dblp, plus the per-cycle re-check list. |
 | [`exemplars/library.md`](exemplars/library.md) | Five DOI-verified WSDM papers spanning the venue's lineages (click models, unbiased LTR, sequential recommendation, off-policy RL for recommendation, community detection), with self-check questions and a venue-misattribution guard list. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | A fictional before/after abstract+introduction rewrite into the WSDM register: behavior-first framing, bias-aware evaluation claims, self-containment for a no-rebuttal review. |
 | [`code/README.md`](code/README.md) | Adapter to the repo-shared ML-conference reproducibility kit, with the WSDM-specific caveats (appendix-inclusive budget, log-data manifests). |

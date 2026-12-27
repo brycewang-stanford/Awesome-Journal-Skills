@@ -36,7 +36,7 @@ JUE is one of the few economics journals where a **map is often the central exhi
 1. **Headline coefficient first**, controls collapsed to "Yes/No" rows — the reader should find the estimate in two seconds.
 2. **Report spatial standard errors** (Conley / spatial cluster) alongside or instead of naive; note the distance cutoff in the table notes.
 3. **Self-contained notes:** sample, geography, FE level, clustering, units. A JUE table should be readable without the text.
-4. **House style:** follow the journal's significance-reporting convention (检索于 2026-06；以官网为准); always show standard errors, and prefer reporting the magnitude in interpretable units (% capitalization, elasticity).
+4. **House style:** no JUE rule on significance stars was found in the pages read (待核实); always show standard errors, and prefer reporting the magnitude in interpretable units (% capitalization, elasticity).
 5. **Figures legible in grayscale** for print; do not encode the only signal in color.
 
 ## Execution bridge (StatsPAI / Stata MCP)

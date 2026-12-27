@@ -13,7 +13,7 @@ secondary stream of behavioral and experimental work. The resources here are sco
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a **game-theory** paper introduction in GEB house style (question → result-in-words-then-formally → key idea → scope; the contribution sentence on page one). Illustrative fictional model + equilibrium result — no invented policy. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified GEB (Elsevier) papers** organized by theme × method (theory, solution concepts, learning, behavioral, experimental, market design). Design positioning only — no fabricated results — with a sibling-confusion guard against Econometrica / JET / Theoretical Economics / Games (MDPI) / IJGT. |
-| [`official-source-map.md`](official-source-map.md) | **GEB-specific policy & facts:** Editorial Manager submission, elsarticle / `elsarticle-num`, the 250-word abstract cap, the Game Theory Society affiliation, the Editor-in-Charge / Advisory-Editor process, data policy (*encouraged, not mandatory*), and explicit 待核实/to-verify flags. The authoritative pack source. |
+| [`official-source-map.md`](official-source-map.md) | **GEB-specific policy & facts:** Editorial Manager submission, author-year references (`elsarticle-harv`), the 250-word abstract cap, the November 2026 departure of all seven Editors and end of the Game Theory Society affiliation, the Editor-in-Charge process, Option C data policy, and explicit 待核实/to-verify flags. The authoritative pack source. |
 | [`external_tools.md`](external_tools.md) | Game-theory toolkit referenced by the pack: theorem typesetting; equilibrium computation (Gambit, `nashpy`, SymPy, QuantEcon); mechanism/market-design solvers; experiment platforms (oTree, z-Tree); and session-level experimental inference. |
 
 ## Scope note: no econometric code kit (game-theory venue)
@@ -23,8 +23,8 @@ code kit** (DID / IV / RDD / DML Stata + Python pipeline). GEB is a specialist *
 the relevant computational tools are **equilibrium solvers, symbolic proof-checkers, and experiment
 platforms**, not panel-data estimators. Those tools — and how to use them so a numerical example is a
 verifiable *illustration* of a proof, never a substitute for it — are documented in
-[`external_tools.md`](external_tools.md). For the *encouraged-but-not-mandatory* GEB data/replication
-stance, see [`official-source-map.md`](official-source-map.md).
+[`external_tools.md`](external_tools.md). For GEB's Option C (deposit or explain) data
+policy, see [`official-source-map.md`](official-source-map.md).
 
 ## Suggested workflow
 

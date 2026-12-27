@@ -1,13 +1,13 @@
 ---
 name: fast-camera-ready
-description: Use when preparing an accepted USENIX FAST paper for its open-access camera-ready, covering de-anonymization, the USENIX two-column template and the larger camera-ready page allowance, integrating shepherd- or revision-required changes without scope creep, permanentizing trace and code availability, adding the artifact appendix and USENIX badges, and meeting the final-files deadline.
+description: Use when preparing an accepted USENIX FAST paper for its open-access camera-ready, covering de-anonymization, the USENIX two-column template and the final page limit, integrating shepherd- or revision-required changes without scope creep, permanentizing trace and code availability, adding the artifact appendix and USENIX badges, and meeting the final-files deadline.
 ---
 
 # FAST Camera Ready
 
 Use this after acceptance. FAST papers are published **open access by USENIX**, free to the public,
 so the camera-ready is a production step with no APC and no paywall — but with firm final-files dates
-(FAST '27 Spring: 28 Jul 2026; Fall: 26 Jan 2027) and USENIX formatting requirements. Reopen the
+(FAST '27 Fall: 26 Jan 2027; FAST '28 Spring: 27 Jul 2027, Fall: 25 Jan 2028) and USENIX formatting requirements. Reopen the
 current instructions-for-authors, the decision/shepherd email, and the Call for Artifacts before
 advising.
 
@@ -15,16 +15,18 @@ advising.
 
 - **De-anonymize completely:** restore the author block, affiliations, acknowledgements, funding, and
   the real system/tool and repository names that double-blind forced you to hide.
-- **Apply the final format:** the USENIX two-column template within the current camera-ready
-  allowance (reported larger than submission — e.g. 13 pages long / 7 short, references excluded).
-  Use the extra space for shepherd-required additions, not scope creep.
+- **Apply the final format:** the USENIX two-column template within the current final-paper
+  limit. FAST '27 holds final papers to **12 pages long / 6 short, references excluded** — the same as
+  submission (FAST '26 had allowed 13 / 7). Shepherd-required additions must be paid for by cuts.
+  Suppress page numbers and embed all fonts.
 - **Integrate the required changes** from the reviews, the shepherd, or the one-shot revision
   faithfully — without strengthening claims beyond what was evaluated.
 - **Permanentize availability:** replace every anonymized artifact/trace link with a public,
   licensed, DOI-issuing archive, and update the availability statement to point at it.
 - **Add the artifact appendix and badges** if you went through artifact evaluation: badges appear on
   the first page and the appendix details the artifact (`fast-artifact-evaluation`).
-- **Confirm registration and presentation** obligations; at least one author presents.
+- **Confirm registration and presentation** obligations: one full-price (non-student) registration per
+  paper, and for FAST '28 presentation in person only.
 
 ## De-anonymization sweep
 
@@ -40,7 +42,7 @@ advising.
 ## USENIX production checks
 
 ```text
-[Template]   USENIX two-column template, current revision; no manual margin/font edits; 10pt/12pt
+[Template]   USENIX two-column template, current revision; no manual margin/font edits; 10pt/12pt; US letter; no page numbers
 [Metadata]   title, authors, affiliations match HotCRP and the PDF; abstract consistent
 [Testbed]    the device/firmware table is complete and final; device-state caveats intact
 [References] complete, consistent; DOIs where available; references excluded from the page count
@@ -55,8 +57,8 @@ advising.
 The revision required adding a steady-state write-amplification comparison and a crash-consistency
 test. Camera-ready move: keep the added §5.3 table and §6 crash-test exactly as evaluated, restore
 the real system name in those sections and the artifact, point the availability statement at the
-now-public DOI archive, and — using the larger camera-ready budget — expand the device-state caveat
-into a clear paragraph rather than inflating the claim the AEC and reviewers accepted.
+now-public archive, and state the device-state caveat clearly within the same 12-page limit rather than
+inflating the claim the AEC and reviewers accepted.
 
 ## Hedged logistics
 

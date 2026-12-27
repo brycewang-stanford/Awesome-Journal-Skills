@@ -38,8 +38,14 @@ an afterthought. Verify the current edition and wording on the official page.
 
 ## Micro-example — first note, short form, and the trim
 
-- **First citation:** `1. Author Name, *Title of the Book* (City: Publisher, Year), 45–47.`
-- **Short form thereafter:** `14. Name, *Title*, 52.` — the same short title every time.
+CI's own examples depart from standard Chicago: book notes give **city and year, no publisher**, and use
+**"p."/"pp."** before page numbers.
+
+- **First citation (CI's example):** `1. Edward W. Said, *Orientalism* (New York, 1994), p. 96.`
+- **Journal article (CI's example):** `2. See Barbara Johnson, "Rigorous Unreliability," *Critical
+  Inquiry* 11 (Winter 1984): 278–85.`
+- **Later references:** author's last name and the title — `14. Said, *Orientalism*, p. 52.` Never
+  "op. cit."
 
 **The trim.** Before: *"It is worth noting that the debate over this term has a long history that
 cannot be rehearsed here, though see [six sources], which complicate the picture in ways deserving
@@ -67,6 +73,7 @@ or shrink to its citations.
 - Embedding low-resolution images in the Word file
 - Assuming permissions are the publisher's job — they are the author's
 - Mixing citation styles or leaving short/long forms inconsistent
+- Pasting a reference manager's default Chicago output, which adds the publisher and drops "p."
 
 
 ## Citation pass for Critical Inquiry

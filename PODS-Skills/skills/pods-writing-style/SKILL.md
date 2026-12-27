@@ -1,6 +1,6 @@
 ---
 name: pods-writing-style
-description: Use when revising an ACM PODS paper for a precise model and result on the first page, exact theorem statements with matching bounds, complete and self-contained proofs (body plus at-submission appendix), honest assumptions and open cases, double-anonymous wording, and disciplined use of the acmsmall 15-page budget.
+description: Use when revising an ACM PODS paper for a precise model and result on the first page, exact theorem statements with matching bounds, complete and self-contained proofs (body plus at-submission appendix), honest assumptions and open cases, double-blind wording, and disciplined use of the acmsmall 15-page budget.
 ---
 
 # PODS Writing Style
@@ -22,12 +22,13 @@ whose theorems are stated loosely enough that no one can tell what was proved.
   and state the open case rather than hiding it behind "we leave this to future work" without a
   precise statement.
 - **Every stated result has a complete proof.** In the body if it fits, otherwise in the appendix
-  incorporated with the submission — PODS forbids online/external appendices, so a proof "omitted" or
+  incorporated with the submission. The committee reads the appendix at its discretion, so give the
+  crux in the body; a proof "omitted" or
   "in the full version" with nothing in the appendix is a reject.
 - **Respect the acmsmall budget as a design constraint.** 15 pages excluding references, plus
   unlimited references, plus the appendix; the body must be a self-contained mathematical narrative,
   with routine or long proofs pushed to the appendix behind clear forward references.
-- **Maintain lightweight double-anonymity** in self-citations, named systems, acknowledgements, and
+- **Maintain double-blind wording** in self-citations, named systems, acknowledgements, and
   funding — phrase your own prior work in the third person.
 
 ## Theory-paper skeleton

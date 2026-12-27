@@ -86,9 +86,9 @@ Politics* is theory-forward and method-pluralist.
   - **Why it is an exemplar:** a **review essay** that takes stock of work on electoral authoritarianism
     and pushes the field toward synthesis and sharper theory — exactly the review-article role
     `wp-topic-selection` describes (analyze a related body of work *and* advance how the field should
-    proceed). Confirm current commissioning norms before pitching one (待核实 / TO VERIFY on commissioning).
+    proceed). Send the Executive Editor a short proposal and tentative book list before drafting one.
   - **Self-check:** does your review **reorganize a literature and set its agenda**, rather than annotate
-    it? (And is it commissioned / cleared with the editors?)
+    it? (And has the proposal gone to the editor?)
 
 ### Methodological article (concepts & inference in comparative-historical work)
 

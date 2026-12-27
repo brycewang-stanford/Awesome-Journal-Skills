@@ -8,7 +8,7 @@ description: Use when preparing the data, code, and model materials for an Agric
 AgSy is a modelling journal, so reproducibility is not just about data — it is about whether someone
 else could **re-run or re-implement your model**. Elsevier's research-data policy explicitly counts
 **software, code, models, algorithms, protocols, and methods** as research data. Build the package as
-you go so submission and revision do not stall. The 2026-06-20 Guide for Authors refresh says
+you go so submission and revision do not stall. The Guide for Authors (re-read 2026-12-27) says
 Agricultural Systems applies **Option C**: deposit research data, cite and link it, or state why
 sharing is not possible.
 

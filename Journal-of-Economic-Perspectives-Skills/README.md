@@ -9,7 +9,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for **Journal of Economic Perspectives (JEP)** articles and proposals. The pack is tuned for accessible, non-technical economics writing: choosing a topic with broad AEA-member interest, pitching a proposal or symposium contribution, building a narrative arc, translating technical evidence, designing reader-friendly exhibits, preserving balance, working with editors, submission, and revision.
 
-**Official basis checked 2026-06**: see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27**: see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Quick Start
 

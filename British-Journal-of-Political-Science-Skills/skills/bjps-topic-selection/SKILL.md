@@ -28,8 +28,8 @@ A strong BJPS paper usually clears all four:
    a new mechanism, a decisive test, a reconceptualization, a corrected record.
 3. **Credible on its own methodological terms.** Quantitative, qualitative, formal, experimental, or
    interpretive — each is welcome, but each must be done rigorously (see `bjps-research-design`).
-4. **A clean, answerable scope.** Sharp enough to answer convincingly within ~10,000 words (Article) or
-   ~4,000 (Letter) (caps 待核实 — confirm on the live page).
+4. **A clean, answerable scope.** Sharp enough to answer convincingly within 10,000 words (Article) or
+   4,000 (Letter).
 
 ## Travel past your case and your subfield
 
@@ -46,14 +46,16 @@ A strong BJPS paper usually clears all four:
 
 ## Format choice
 
-- **Research Article** — full study, broad claim, ~10,000 words (待核实).
+- **Research Article** — full study, broad claim, generally 4,000–10,000 words.
 - **Letter** — one decisive contribution (a clean test, a measurement advance, a focused reappraisal),
-  ~4,000 words (待核实). A complete short paper, not a truncated Article.
+  up to 4,000 words. A complete short paper, not a truncated Article.
 - **Comment** — a critique, correction, or reappraisal of a specific published BJPS article (engage the
   original directly; see `bjps-literature-positioning`).
 
 ## Anti-patterns
 
+- A history-of-political-thought paper: BJPS covers political theory but its scope statement expressly
+  excludes the history of political thought
 - "It's never been studied in country X" as the whole contribution (descriptive, single-case)
 - A clever method demo with no substantive political-science payoff
 - A sprawling question that cannot be answered within the length cap
@@ -90,7 +92,7 @@ the data — which is why topic selection precedes positioning.
 - BJPS is international by design: a single-country study is welcome, but only when framed as speaking to
   a general comparative question others can use.
 - Pick the format for impact, not habit — a decisive single result often lands harder as a **Letter**
-  than as a padded Article; confirm the current caps on the live page (待核实).
+  than as a padded Article.
 
 ## Supplementary resources
 

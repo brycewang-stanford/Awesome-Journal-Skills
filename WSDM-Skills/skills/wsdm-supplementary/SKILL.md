@@ -6,17 +6,16 @@ description: Use when deciding what goes where in a WSDM submission whose append
 # WSDM Supplementary Material
 
 Allocate content across WSDM's three containers. The defining constraint,
-verified for the 2026 edition: **appendices are inside the 9-page cap**, and
-only references plus the required ethical-considerations section sit outside
-it (2025: 8 pages + at most 2 for references-plus-ethics). WSDM has kept a
-famously lean budget since its early editions, and no separate
-supplementary-upload channel was verified for current cycles (待核实 - if the
-current CFP adds one, re-plan around it). So "put it in the supplement" is not
+verified for the 2026 and 2027 editions: **appendices are inside the 9-page cap**, and
+only references plus the ethical-considerations section sit outside
+it (2025: 8 pages + at most 2 for references-plus-ethics). The 2027 call describes no
+supplementary upload, only references to external, strictly anonymous repositories that
+reviewers may choose to read (WSDM 2025 did accept a .zip in CMT). So "put it in the supplement" is not
 an available sentence here; the real containers are:
 
 | Container | Counted? | Reviewer obligation | Right contents |
 |---|---|---|---|
-| Body (≤9 pp incl. appendices, 2026) | Yes | Read | Claims, method, all decisive evidence |
+| Body (≤9 pp incl. appendices, 2026-27) | Yes | Read | Claims, method, all decisive evidence |
 | References | No | Consulted | Complete citations - never compressed |
 | Ethics section | No | Read as ethics | Societal impact, privacy, misuse, mitigations |
 | Cited anonymous repository | No | Voluntary | Code, configs, raw results, full prompts, extra ablations |
@@ -78,7 +77,7 @@ or to results that mismatch the paper's numbers, is worse than no pointer.
 Run this a week before the deadline, not the night of:
 
 ```text
-page budget (2026 anchor)        9.00
+page budget (2027 anchor)        9.00
 - title/abstract/intro           1.25
 - related work                   0.75
 - method                         2.50
@@ -100,20 +99,20 @@ gate reproducibility, limitations, or the decisive ablation.
 ## Edge cases
 
 - **Short-track papers** (track introduced in 2026) compress the same triage
-  into a smaller budget: there is no room for any in-budget appendix at all,
-  so the split is binary - body or repository. Verify the short-paper cap in
-  the current call; the pack could not pin the 2026 number (待核实).
-- **Demonstrations** were capped at 4 pages *inclusive of references* in 2026
+  into **4 pages including appendices**, plus uncounted references and ethics
+  (2026 and 2027): there is no real room for an in-budget appendix,
+  so the split is binary - body or repository.
+- **Demonstrations** are capped at 4 pages *inclusive of references* (2026 and 2027)
   - a different counting rule than the long track in the same year. Never
   assume counting rules transfer across tracks of the same edition.
 - **Theory-heavy papers**: when full proofs genuinely cannot fit in budget,
   the honest structures are (a) a shortened conference claim whose proof does
   fit, or (b) a companion technical-report/preprint cited openly - checking
-  first that the current anonymity rules permit citing it without breaking
-  blinding (an anonymized preprint pointer in the repo is the safe default).
+  first that it does not break blinding: the 2027 call allows public preprints but
+  bars explicitly associating the submission with them.
 - **Cross-edition drift**: the 2025→2026 change moved references and ethics
-  from a shared 2-page allowance to unrestricted space while pulling
-  appendices inside the cap. Assume the containers change again; re-derive
+  from a shared 2-page allowance to unrestricted space, named appendices
+  inside the cap, and dropped the .zip upload. Assume the containers change again; re-derive
   this skill's table from the current CFP before applying it.
 
 ## Output format

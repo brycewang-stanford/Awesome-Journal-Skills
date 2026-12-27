@@ -17,59 +17,74 @@ volatile specifics on the SAGE author page before relying on them.
 
 ## Process facts (verify volatile items on the official page)
 
-- **Publisher:** SAGE Publishing. Founded **1974**; bimonthly; ISSN **0093-6502** (print) / **1552-3810**
+- **Publisher:** SAGE Publishing. Founded **1974**; 8 issues per year; ISSN **0093-6502** (print) / **1552-3810**
   (online).
 - **Portal:** **SAGE Track** (ScholarOne); author guidelines at
-  `journals.sagepub.com/author-instructions/crx` (检索于 2026-06；以官网为准).
+  `journals.sagepub.com/author-instructions/crx` (检索于 2026-12-27；以官网为准).
 - **Review model:** **double-anonymized** — anonymize the main document **and** supplemental materials;
   provide a separate title page. An **initial evaluation precedes peer review**; **two independent
   reviews** are required to back a Revise or Accept. Reviewers recommend to the **Co-editors, who make
   the final decision**.
 - **Reviewer suggestions:** the **journal assigns reviewers and does not accept author
   recommendations** — do not include a suggested-reviewer list.
-- **Length:** manuscript **no more than 45 pages, double-spaced, inclusive of references**;
-  **supplementary files do not count toward the page limit**.
+- **Length:** manuscript **no more than 45 pages, double-spaced, inclusive of the abstract, main text,
+  references, tables, and figures**; **supplementary files / online appendices do not count**. Put
+  figures and tables at the **end of the manuscript file**, numbered in order; tables editable and in
+  APA format. Word is the preferred file type.
 - **Abstract:** **unstructured, no more than 150 words**, placed between title and main body;
-  clinical-trial registration details (if applicable) go at the **end of the abstract**.
+  clinical-trial registration details (if applicable) go at the **end of the abstract**. List **at
+  least 4 keywords** after the abstract.
 - **Special issues:** CR **does not publish special issues and does not work with guest editors**.
 - **Preprints:** accepted as **prior posting** — supply the **DOI at submission**, and add the
   final-version link if accepted.
 - **Style & reporting:** **APA**; report statistics in line with APA — standard deviations and **effect
-  sizes** where applicable; power analysis, confidence intervals for bootstrapping, and correlation
-  matrices (as an online appendix) are encouraged where relevant.
+  sizes** where applicable. **Confidence intervals must be reported when bootstrapping is used**; a power
+  analysis and correlation matrices (as an online appendix) are strongly recommended. The relevant
+  **EQUATOR** reporting guideline applies by study type, with its checklist uploaded.
 - **Self-citations:** written in the **third person**.
-- **Transparency:** **data-availability statement** expected; note any **preregistration** in the cover
-  letter; deposit **open-materials/data** if claiming open practices; provide **ORCID** where requested.
-- **Fee:** no submission fee for the standard (subscription) route (verified 2026-06-22); an optional
+- **Statements go on the title page, not in the anonymized manuscript:** acknowledgments plus a
+  **Statements and Declarations** section with every sub-heading (ethical considerations, consent to
+  participate, consent for publication, conflicting interest, funding, data availability); write "Not
+  applicable" rather than dropping a heading.
+- **Data:** sharing data and including a **data-availability statement** are *encouraged*, and the
+  statement is on the title-page list — prepare it. The guidelines set no preregistration rule; noting
+  a preregistration in the cover letter is this pack's advice.
+- **AI use:** Sage policy requires material AI use (analysis, coding, literature synthesis, code,
+  figures, translation) to be disclosed on the **title page and in the manuscript**; routine
+  grammar/formatting help is exempt. AI cannot be an author.
+- **ORCID iD** of the submitting author is required at submission; co-authors should link theirs before
+  acceptance.
+- **Fee:** no submission fee for the standard (subscription) route (re-verified 2026-12-27); an optional
   **open-access APC** applies only if you choose OA after acceptance — SAGE sets the amount on its live
   OA page (confirm before quoting).
-- **Editors:** final decisions rest with the **Co-Editors** — **Silvia Knobloch-Westerwick (Ohio State)
-  & Jennifer Gibbs (UC Santa Barbara)** (verified 2026-06-22); editor roles rotate, so confirm the
+- **Editors:** final decisions rest with the **Co-Editors** — **Silvia Knobloch-Westerwick (TU Berlin)
+  & Stephen A. Rains (University of Arizona)** (verified 2026-12-27); editor roles rotate, so confirm the
   current masthead on the live SAGE page before naming them.
 
 ## Preflight checklist
 
 ### Format & length
-- [ ] Manuscript ≤ **45 pages**, double-spaced, **inclusive of references**
+- [ ] Manuscript ≤ **45 pages**, double-spaced, **inclusive of abstract, references, tables, and figures**
 - [ ] Full specifications, scale items, robustness grids, codebooks moved to the **online supplement**
 - [ ] Abstract **unstructured, ≤ 150 words**, between title and main body; states question + design + tested mechanism + finding
+- [ ] **≥ 4 keywords** after the abstract; figures/tables at the end of the file
 
 ### Anonymity (double-anonymized)
 - [ ] No author names, affiliations, or acknowledgments in the **main document**
 - [ ] **Supplemental materials also anonymized** (no identifying links/paths)
 - [ ] **Self-citations in the third person** ("Smith and Lee (2024) showed…", not "as we showed…")
 - [ ] Identifying **file metadata stripped** (document properties, comments)
-- [ ] Separate (non-anonymous) **title page** with contact info + brief bio prepared as a distinct file
+- [ ] Separate (non-anonymous) **title page** with full author list/affiliations, corresponding-author contact, acknowledgments, and all Statements and Declarations
 
 ### Reporting & metadata
 - [ ] **APA** formatting; statistics reported with SDs and **effect sizes**, CIs, df, exact p
 - [ ] Mediation reported with **bootstrap CIs**; moderated mediation with the index
 - [ ] Figures/tables self-contained, accessible (see `commres-tables-figures`)
-- [ ] **ORCID** provided where requested
+- [ ] Submitting author's **ORCID iD** ready (required)
 
 ### Compliance & files
-- [ ] Ethics / IRB / human-subjects compliance stated
-- [ ] **Data-availability statement** included; preregistration noted in cover letter if applicable
+- [ ] Ethics / IRB committee name + approval number (or waiver) and consent statement on the **title page**
+- [ ] **Data-availability statement** on the title page; AI use disclosed if material; preregistration noted in cover letter if applicable
 - [ ] Open-materials/data staged if claiming open practices (see `commres-transparency-and-data`)
 
 ## Desk-reject and return-to-author patterns (avoidable before upload)
@@ -81,14 +96,14 @@ volatile specifics on the SAGE author page before relying on them.
 | Stars-only results, no effect sizes | returned for APA reporting | add d/η²ₚ/β + CIs; report SDs |
 | Qualitative/descriptive submission | declined without review | re-route to a generalist/digital sibling, or add a tested mechanism |
 | Abstract over 150 words or structured | returned incomplete | trim to ≤ 150 words, unstructured, between title and body |
-| No data-availability statement | flagged incomplete | add the statement (repository + identifier, or exemption) |
+| Missing declaration heading on the title page | returned for amendment | add every heading, incl. data availability; "Not applicable" where so |
 
 ## Calibration anchor: what "ready" means at CR (hedged)
 
 A CR-ready submission clears three bars at once: a **tested communication mechanism** (not a bare
 effect), **valid, reliably measured constructs** an expert referee will trust, and **APA-standard
 reporting** with effect sizes and uncertainty. Volatile specifics — exact caps, APC, masthead,
-timelines — drift; **confirm against the current SAGE author page (待核实)**.
+timelines — drift; **confirm against the current SAGE author page**.
 
 ## Worked micro-example: a 5-minute anonymity sweep (illustrative)
 
@@ -126,17 +141,17 @@ it lists as *not checked* still needs the manual items below.
 - First-person self-references ("as we previously found") instead of third-person
 - Reporting significance without effect sizes (an APA-reporting failure at CR)
 - Manuscript over 45 double-spaced pages because supplements were not used
-- Omitting the data-availability statement
+- Putting funding, ethics, or data statements in the anonymized manuscript instead of the title page
 
 ## Output format
 
 ```
 【Anonymized】main doc + supplements + file metadata clean? [Y/N]
 【Self-citations third person】[Y/N]
-【Length】≤ 45 double-spaced pp incl. references? [Y/N]
+【Length】≤ 45 double-spaced pp incl. references, tables, figures? [Y/N]
 【APA reporting】effect sizes + CIs/SDs, mediation bootstrap CIs? [Y/N]
-【Title page】separate non-anonymous file with bio + ORCID? [Y/N]
-【Data-availability statement】included? [Y/N]
+【Title page】separate non-anonymous file with all declarations; ORCID ready? [Y/N]
+【Data-availability statement】on the title page? [Y/N]
 【Next】await decision → commres-rebuttal on R&R
 ```
 

@@ -22,7 +22,8 @@ not an ML-conference or economics pack. Do not import the OpenReview/PMLR machin
 Stata/DiD/IV/RDD econometrics kit. CoNEXT evidence is networking evidence: real testbeds and
 deployments, honest baselines, reproducible measurements from pinned traces and configs, and an
 inspectable artifact carried through a double-anonymous, one-shot-major-revision review that lands
-in a PACMNET issue.
+in a PACMNET issue. Every paper needs an ethics statement, and a reject bars resubmission for 12
+months.
 
 ## Suggested Workflow
 

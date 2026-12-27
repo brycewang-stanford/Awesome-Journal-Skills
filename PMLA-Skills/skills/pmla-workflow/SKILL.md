@@ -23,12 +23,13 @@ from data.
 | Situation | Venue | Route to |
 |-----------|-------|----------|
 | Full original argument, broad interest | **Regular article** (6,000–9,000 words) | normal pipeline below |
-| Timely comment on recent scholarship / a method | **Theories and Methodologies** (~3,500 words) | `pmla-theory-and-method` early |
-| New or emerging field, state of the profession | **The Changing Profession** (~3,500 words) | `pmla-scholarly-positioning` early |
-| A newly translated critical text | **Criticism in Translation** | `pmla-citation-and-style` (translation policy) |
-| An archival find made available with commentary | **Little-known Documents** | `pmla-textual-evidence-and-close-reading` |
+| A **cluster** you would coordinate on a timely issue or recent scholarship | **Theories and Methodologies** (proposal; ≤ 3,500 words per essay) | `pmla-theory-and-method` early |
+| A **cluster** you would coordinate on a new or emerging field | **The Changing Profession** (proposal; ≤ 3,500 words per essay) | `pmla-scholarly-positioning` early |
+| A newly translated critical text | **Criticism in Translation** (proposal) | `pmla-citation-and-style` (translation policy) |
+| An archival find made available with commentary | **Little-known Documents** (proposal) | `pmla-textual-evidence-and-close-reading` |
 
-> Special features have their own caps and a proposal deadline (待核实 — confirm on the live page).
+> Special features are clusters of typically 6–10 essays proposed by a coordinator; a single essay on
+> spec goes in as a **regular article**. See `pmla-submission` for proposal contents and the deadline.
 > If unsure, default to the regular-article pipeline.
 
 ## Routing map (stage → skill)

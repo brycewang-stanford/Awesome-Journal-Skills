@@ -27,7 +27,7 @@ claims something about *practice* that the asymptotic bound alone does not settl
 ## Making the theoretical evidence airtight
 
 - **Tightness:** if you claim a bound is tight, prove both directions and label which is the upper
-  and which the lower. A one-sided bound presented as a complete answer is the classic "revise."
+  and which the lower. A one-sided bound presented as a complete answer is a classic reason to reject.
 - **The right complexity measure:** be explicit about data vs combined vs query complexity, and prove
   the bound in the measure you claim it for.
 - **Worked examples and counterexamples:** a small concrete database and query that illustrates the

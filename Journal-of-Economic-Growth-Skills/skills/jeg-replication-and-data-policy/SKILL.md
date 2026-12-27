@@ -15,7 +15,8 @@ description: Use when preparing Journal of Economic Growth (JEG) data availabili
 
 JEG follows Springer Nature research-data policy: original research articles need
 a Data Availability Statement. A journal-specific mandatory data editor or code
-archive was not confirmed in the source map, but reproducible materials are still
+archive is not stated in the guidelines (depositing data in a public repository is
+"strongly encouraged"), but reproducible materials are still
 expected for credible growth work.
 
 ## Package checklist

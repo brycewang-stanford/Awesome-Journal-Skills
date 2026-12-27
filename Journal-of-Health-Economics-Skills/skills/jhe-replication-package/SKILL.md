@@ -1,6 +1,6 @@
 ---
 name: jhe-replication-package
-description: Use when assembling the data, code, and access documentation for a Journal of Health Economics (JHE) manuscript — where much health data is restricted (claims, administrative, EHR) and the journal's policy encourages rather than mandates deposit. Packages reproducibility and a credible restricted-data access path; it does not run the analysis.
+description: Use when assembling the data, code, and access documentation for a Journal of Health Economics (JHE) manuscript — where much health data is restricted (claims, administrative, EHR) and, since May 2026, the journal requires a Data Availability Statement at submission and a replication package (code always) on acceptance. Packages reproducibility and a credible restricted-data access path; it does not run the analysis.
 ---
 
 # Replication Package (jhe-replication-package)
@@ -14,7 +14,7 @@ description: Use when assembling the data, code, and access documentation for a 
 
 ## What JHE actually requires (and what it does not)
 
-JHE follows the Elsevier **Research Data** policy: authors are **encouraged** to deposit data in a repository and to **state data availability at submission** — this is *not* the AEA's mandatory pre-publication openICPSR build-and-verify gate (检索于 2026-06；以官网为准). That softer baseline is precisely why credibility here rests on **how well you document the path to reproduction**, not on a public dataset that often cannot exist. The health-economics reality is that most rich data is restricted by privacy law (HIPAA), Data Use Agreements, and IRB. The professional standard JHE referees increasingly expect: **code is shareable even when data is not**, the Data Availability Statement is honest and specific, and another researcher could in principle obtain the same data and re-run the code.
+JHE strengthened its policy on **6 May 2026** (检索于 2026-12-27；以官网为准). Under Elsevier's research-data **Option C**: (1) **every submission must include a Data Availability Statement**; (2) **on acceptance, authors of empirical papers must provide a replication package** with code and, where permitted, the underlying data; (3) data go to an appropriate public repository and are cited and linked in the article; (4) **code must always be made available**, and data unless licensing or confidentiality prevents it, in which case the statement must say so. The announcement does not describe an AEA-style build-and-verify check, so credibility still rests on **how well you document the path to reproduction** when a public dataset cannot exist. The health-economics reality is that most rich data is restricted by privacy law (HIPAA), Data Use Agreements, and IRB. The professional standard JHE referees increasingly expect: **code is shareable even when data is not**, the Data Availability Statement is honest and specific, and another researcher could in principle obtain the same data and re-run the code.
 
 ## Build the package around the data's access tier
 
@@ -35,7 +35,7 @@ JHE follows the Elsevier **Research Data** policy: authors are **encouraged** to
 
 ## Checklist
 
-- [ ] Data Availability Statement names the data, holder, access mechanism, and realistic path/cost/wait
+- [ ] Data Availability Statement (mandatory at submission) names the data, holder, access mechanism, and realistic path/cost/wait
 - [ ] Code shared even though data is restricted; master script + exhibit-to-code manifest present
 - [ ] Environment pinned (versions, packages, seeds); skew/zero estimators reproducible
 - [ ] Construction code separated from analysis code; sample-build documented
@@ -45,7 +45,7 @@ JHE follows the Elsevier **Research Data** policy: authors are **encouraged** to
 
 ## Why this matters more at JHE than at the AEA journals
 
-Because JHE only *encourages* deposit rather than running a mandatory pre-publication build-and-verify, the burden of credibility shifts onto the author. There is no Data Editor who will catch a broken pipeline before publication, which cuts both ways: less friction at acceptance, but a higher reputational cost if a reader later cannot reproduce your work from the materials you provided. Treat the package as your own quality control — a colleague should be able to run the public portions today and, with the documented access path, rebuild the restricted portions later. That standard, not the letter of the policy, is what protects the paper.
+JHE now requires a replication package on acceptance, but its policy describes no pre-publication build-and-verify step, so do not count on anyone catching a broken pipeline for you. That cuts both ways: less friction at acceptance, but a higher reputational cost if a reader later cannot reproduce your work from the materials you provided. Treat the package as your own quality control — a colleague should be able to run the public portions today and, with the documented access path, rebuild the restricted portions later. That standard, not the letter of the policy, is what protects the paper.
 
 ## Anti-patterns
 
@@ -54,7 +54,7 @@ Because JHE only *encourages* deposit rather than running a mandatory pre-public
 - A package that silently leaks small cells or PHI into logs or example outputs
 - Unpinned environment so the skewed-spending estimator cannot be reproduced
 - No mapping from exhibits to scripts, so reproduction is unauditable
-- Treating the encouraged Elsevier policy as "nothing required" and shipping no DAS
+- Relying on the old "deposit is encouraged" wording: since May 2026 a DAS is mandatory at submission and code is mandatory on acceptance
 
 ## Common restricted health-data sources and their access reality
 
@@ -66,7 +66,7 @@ Name the holder and mechanism precisely; "available on request" is not a path. T
 - **Linked administrative / register data (e.g., Scandinavian registers)** — national-statistics-agency application; remote-access servers; long lead times.
 - **Public-use surveys (NHANES, MEPS, BRFSS, NHIS)** — public; here a one-command rebuild from the cited extract *is* expected, so do it.
 
-The DAS should let a reader estimate the cost, time, and eligibility to obtain the same data — that is what substitutes for a public deposit at JHE.
+The DAS should let a reader estimate the cost, time, and eligibility to obtain the same data — that is what the policy asks for when the data themselves cannot be deposited.
 
 ## Worked vignette (illustrative)
 
@@ -82,7 +82,7 @@ A paper uses 100% Medicare claims through the CMS VRDC enclave; the data cannot 
 【Code】shared + master script + exhibit-to-code manifest? [Y/N]
 【Environment】versions/packages/seeds pinned? [Y/N]
 【Privacy】small-cell suppression, no PHI in package? [Y/N]
-【Policy note】Elsevier "encouraged" deposit (检索于 2026-06；以官网为准)
+【Policy note】Option C: DAS at submission; code (+ data if permitted) on acceptance (检索于 2026-12-27；以官网为准)
 【Next skill】jhe-referee-strategy
 ```
 

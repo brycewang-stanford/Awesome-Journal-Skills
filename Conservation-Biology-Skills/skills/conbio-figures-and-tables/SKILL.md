@@ -1,13 +1,13 @@
 ---
 name: conbio-figures-and-tables
-description: Use when building tables, figures, and maps for a Conservation Biology manuscript so exhibits are self-contained, accessible, and respect the journal's exhibit budget (about one table or figure per four pages of text). Covers maps, effect plots, and masking sensitive species locations. Designs exhibits; it does not run the analysis.
+description: Use when building tables, figures, and maps for a Conservation Biology manuscript so exhibits are self-contained, accessible, and respect the journal's exhibit budget (about one table or figure per 1,000 words). Covers maps, effect plots, and masking sensitive species locations. Designs exhibits; it does not run the analysis.
 ---
 
 # Figures, Tables & Maps (conbio-figures-and-tables)
 
 Exhibits are where an expert reviewer checks whether the result is real, and in *Conservation Biology*
-they are also **rationed**: the Style Guide asks for roughly **one supporting element (table or figure)
-per four pages of text** from the Abstract through Literature Cited. So every exhibit must earn its
+they are also **rationed**: the 2023 Style Guide asks for no more than **one supporting element (table or
+figure) per 1,000 words** from the Abstract through the References. So every exhibit must earn its
 space. (Word counts exclude tables and figure legends, but exhibit count is constrained.)
 
 ## When to trigger

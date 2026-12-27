@@ -7,21 +7,17 @@
 单栏 14 页的 LNCS 版式，是本包与 CVPR / ICCV 两个姊妹包在机制层面的真实
 分界线，也是所有 skill 的组织主线：投 ECCV 是一笔以两年为单位的下注。
 
-官方依据核验日期：**2026-07-08**。已核验 ECCV 2026 的 Dates、Call for
-Papers、Submission Policies、What's New、FAQ、Reviewer Guide 页面，ECCV 2026
-OpenReview group，SpringerLink 的 ECCV 论文集系列，以及 ECVA papers 门户。
-核验环境直接访问 `eccv.ecva.net` 返回 HTTP 403，因此官方页面内容通过对精确
-官方 URL 的搜索引擎渲染读取，并与 OpenReview、SpringerLink、ECVA、dblp
-交叉核对。完整的来源链——URL、访问日期、"仅为转述"的事实与全部**待核实**
+官方依据核验日期：**2026-12-27**（直接读取）。已核验 ECCV 2026 的 Dates、Call for
+Papers、Submission Policies、作者模板、What's New、FAQ、Suggested Practices、
+Reviewer Guide、Registration 页面，以及 camera-ready 说明。SpringerLink 的 ECCV
+论文集系列、ECVA papers 门户与 OpenReview group 上次核验为 2026-07-08。
+完整的来源链——URL、访问日期、"仅为转述"的事实与全部**待核实**
 条目——见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-**周期状态（2026-07-08）：** ECCV 2026（瑞典马尔默，9 月 8–13 日，Malmö
-Arena 与 Malmömässan）正处周期中段：3 月 5 日投稿截止、5 月 2–11 日
-rebuttal 窗口、6 月 17 日录用通知均已过去，6 月 30 日 AoE 的 camera-ready
-截止刚刚结束。因此本包重点教**当前进行时**的阶段——Springer camera-ready
-收尾、6 月到 9 月的 artifact 发布跑道、会前约四周出现的 ECVA 开放获取副本、
-以及被拒论文向 CVPR 11 月截止日的改投——并给出 **ECCV 2028** 的整周期
-规划（2028 的一切细节均未公布，待核实）。
+**周期状态（2026-12-27）：** ECCV 2026（第 19 届，瑞典马尔默，9 月 8–12 日，Malmö
+Arena 与 Malmömässan）已经举办，Springer 论文集各卷已出版。本包把 2026 规则作为
+最新已公布的锚点，用于复盘、改投，以及 **ECCV 2028** 的整周期规划（2028 的一切
+细节均未公布，待核实）。
 
 ## 本包依据的核心事实
 
@@ -34,20 +30,22 @@ rebuttal 窗口、6 月 17 日录用通知均已过去，6 月 30 日 AoE 的 ca
   11 点 **CET**（不是 AoE；聚合站因时区换算相差一天）→ 补充材料 3 月
   12 日。CVF 系姊妹会议已取消的"补充材料晚一周"结构在 ECCV 仍然保留。
 - **Springer LNCS 版式。** 单栏 14 页，**图表计入页数**，超出部分只允许
-  参考文献；模板自 2024 年后已更换。与任何双栏 CVF 版式的页面经济学
+  参考文献，正文 PDF 不得含附录；模板自 2024 年后已更换。与任何双栏 CVF 版式的页面经济学
   完全不同。
 - **五月的一页纸。** 5 月 2 日出评审；rebuttal 可选，5 月 11 日截止，
   一页双栏 PDF 且**参考文献计入页内**；5 月 12 日送达审稿人；6 月 17 日
   出结果。
+- **贡献类型。** 作者选定一个主要类型；选 Datasets/Benchmarks 即承诺在
+  camera-ready 前提供公开数据 URL。
 - **面向作者的执法。** 全体作者都被要求在受邀时愿意审稿；迟交或"高度
   不负责任"的评审——包括违反与 CVPR 2026 对齐的 LLM 禁令——会使该审稿人
-  **名下全部投稿**面临 desk rejection。
-- **Springer + ECVA 出版。** Camera-ready 6 月 30 日 AoE（延期后）；出版
-  以至少一位作者注册参会为前提；开放获取副本经 Springer 和/或 ECVA
+  **名下全部投稿**面临 desk rejection（由程序主席裁量）。
+- **Springer + ECVA 出版。** Camera-ready 6 月 30 日 AoE（延期后），不含参考文献
+  15 页；出版以一位署名作者的 full registration 为前提；开放获取副本经 Springer 和/或 ECVA
   在会前不早于约四周上线；免费镜像在 ecva.net，而非 openaccess.thecvf.com。
 - **规模锚点（转述级）。** ECCV 2024（米兰，第 18 届）：LNCS 第 15059–15147
   卷，8,585 篇投稿录用 2,387 篇。
-- **生态。** 2026 年列出 93 个 workshop（9 月 8–9 日）；ECVA 的 Koenderink
+- **生态。** 2026 年列出约 93 个 workshop（9 月 8–9 日）；ECVA 的 Koenderink
   Prize 每届授予十年前发表于 ECCV 的论文——本包将其用作"耐久性"品味
   信号，而非规则。
 
@@ -72,7 +70,7 @@ rebuttal 窗口、6 月 17 日录用通知均已过去，6 月 30 日 AoE 的 ca
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十条来源及访问日期，"已核验/转述/待核实"三级分级，以及访问方式披露。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十五条来源及访问日期，"已核验/转述/待核实"三级分级，以及访问方式披露。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，加五个作者侧核验流程（时钟、模板、政策、审稿义务、出版记录）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经 Springer 溯源核验的 ECCV 范文（COCO、SSD、Perceptual Losses、NeRF、RAFT），附自检问题与三大会误归属防呆清单。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构稀疏视角重建论文的首页，改写前 → 改写后，附迁移清单。 |
@@ -112,10 +110,9 @@ skill 路径）、双语 README、MIT `LICENSE`，以及 `assets/cover.svg`
    链、含图表的 14 页规则、参考文献占页的一页 rebuttal、审稿义务执法、
    Springer/ECVA 出版路径）。
 2. **转述级事实**——多个二手渲染一致但未在原始页面重验（2024 录用数据、
-   camera-ready 15 页限额及其计页口径、93 个 workshop）。
-3. **待核实条目**——以开放问题的形式表述（2026 届的正式届数、rebuttal
-   新结果规则的原文、补充材料大小上限、参会报告义务，以及 2028 的
-   全部流程）。
+   93 个 workshop）。
+3. **待核实条目**——以开放问题的形式表述（补充材料大小上限、2026 投稿与
+   录用数量，以及 2028 的全部流程）。
 
 任何 skill 把第 2/3 级材料当第 1 级陈述都是 bug，应对照在线页面修正。
 

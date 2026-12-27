@@ -38,8 +38,9 @@ A strong research article usually clears all four:
 - **Research article** — full original study (theory + empirics), **≤ 12,500 words** including notes
   and references.
 - **Review article** — analyzes and compares a set of **thematically related books** *and* advances
-  how the field should pursue future work (distinct from a book review). **Usually commissioned**;
-  pitch the editors before drafting (待核实 on current commissioning practice).
+  how the field should pursue future work (distinct from a book review). **Propose first**:
+  the journal asks for a paragraph or two on the topic plus a tentative list of books, sent to the
+  Executive Editor. It does not review books by Princeton University authors or PIIRS publications.
 
 ## Differentiation (so you target the right venue)
 
@@ -56,7 +57,7 @@ A strong research article usually clears all four:
 - "It's never been studied in country X" as the whole contribution (single-case, doesn't travel)
 - A method demonstration with no comparative/IR substantive payoff
 - An opinion, policy, theory-only, historical, or journalistic piece (out of scope)
-- Drafting an unsolicited review article without confirming the commissioning norm
+- Drafting a review article without first sending the editor a proposal and book list
 
 ## Fit-objection patterns and the venue-specific fix
 

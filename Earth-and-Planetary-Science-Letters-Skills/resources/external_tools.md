@@ -74,15 +74,14 @@ and access terms change; verify before relying on any of them, and confirm journ
 |------|------|
 | Submission system | **Editorial Manager** (Elsevier) — entry via the ScienceDirect journal page |
 | Templates | Elsevier Word guidance / `elsarticle` LaTeX class |
-| References | journal author–date house style; managers: Zotero, Mendeley, BibTeX (re-check the current CSL/style file) |
+| References | no strict format at submission if consistent; Elsevier applies the journal's author–date style at proof; ≤ 70 references; managers: Zotero, Mendeley, BibTeX |
 | Declarations | competing interests, CRediT roles, funding, generative-AI use (Elsevier policy) |
-| Identifiers | ORCID for the corresponding author; IGSN for samples where applicable |
+| Identifiers | ORCID for the corresponding author; IGSN for samples where applicable, tagged "IGSN: number" |
 
 ## 8. Cautions
 
-1. **Re-check volatile specifics** — the letters word cap, highlights requirement, reference
-   formatting, editor roster, and any open-access fee — on the official Elsevier/EPSL pages; this
-   pack flags them "re-check" rather than asserting stale values.
+1. **Re-check volatile specifics** — the limits, highlights rule, editor roster, and any open-access
+   fee — on the official Elsevier/EPSL pages; `official-source-map.md` records how each was last read.
 2. **Deposit in the community archive, not a catch-all** — a geochemist expects EarthChem, a
    seismologist IRIS/EarthScope, a paleomagnetist MagIC; a generic upload reads as evasion.
 3. **Uncertainty budgets are the currency** — internal vs external vs systematic terms, σ-levels

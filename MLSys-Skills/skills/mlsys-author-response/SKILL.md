@@ -7,10 +7,12 @@ description: Use when drafting MLSys author responses on OpenReview under the ve
 
 Use this when MLSys reviews land. The controlling fact about this venue's rebuttal is
 **time**: in the 2026 cycle, reviews were released January 12 and author responses were due
-January 16 — four days, including whatever new measurements you attempt. Verify the current
+January 16 — four days, including whatever new measurements you attempt. For MLSys 2027 the
+official pages disagree: the archived call says January 18 to January 21, 2027 (three days),
+the newer dates page February 12 to February 16, 2027 (four days). Verify the current
 window on the mlsys.org dates page the day reviews are scheduled, then plan hours, not weeks.
 
-## Hour-zero triage (the four-day clock)
+## Hour-zero triage (a four-day clock; compress it if you get three)
 
 | Window | Action |
 |---|---|
@@ -58,6 +60,9 @@ add at most one new number with its run count and variance, commit to a specific
 
 - Stay anonymous — research-track responses must not reveal company, cluster names, or
   internal system identities even when doing so would answer the question crisply.
+- The packet may include one labeled AI-generated review (MLSys 2027). It carries no score
+  and is supplementary; correct a factual error in it briefly, and spend the budget on the
+  human reviewers.
 - Do not paste external links or point to updated arXiv versions unless the current cycle's
   instructions explicitly allow it; assume the submitted record is the whole record.
 - Do not restructure the paper in prose ("we will rewrite Sections 3-5") — meta-reviewers
@@ -108,8 +113,8 @@ and nothing else. Six half-answered points lose to three closed ones.
 
 ## Cycle-volatility warnings
 
-- The four-day window, the response format, and whether a discussion phase follows the
-  response are all cycle-specific; the 2026 numbers here are anchors, not promises.
+- The three-to-four-day window, the response format, and whether a discussion phase follows the
+  response are all cycle-specific; the dates here are anchors, not promises.
 - Whether reviewers may see updated PDFs during response varies — check the current
   OpenReview instructions rather than assuming.
 

@@ -1,13 +1,13 @@
 ---
 name: mind-review-process
-description: Use to understand how Mind evaluates a submission — triple-anonymous peer review, quality as the sole criterion, the role of expert referees, and what it means for a journal that receives over 800 submissions a year. Sets expectations and shapes the paper to survive review; it does not contact editors.
+description: Use to understand how Mind evaluates a submission — triple-anonymous peer review, quality as the sole criterion, the role of expert referees, and what it means for a journal that receives roughly 900 submissions a year and desk-rejects most of them. Sets expectations and shapes the paper to survive review; it does not contact editors.
 ---
 
 # Review Process (mind-review-process)
 
 Knowing how Mind screens and decides lets you pre-empt the failure modes before submitting. Mind runs a
-**triple-anonymous** process, takes **quality as the sole criterion**, and receives **over 800
-submissions a year** judged by expert referees. The selection is severe; the paper must be decisive on
+**triple-anonymous** process, takes **quality as the sole criterion**, and receives **roughly 900
+submissions a year**, most of them desk-rejected before any reviewer sees them. The selection is severe; the paper must be decisive on
 its own terms.
 
 ## When to trigger
@@ -19,18 +19,25 @@ its own terms.
 
 ## How Mind review works
 
-1. **Triple-anonymous.** Author identity is **not revealed to editors or referees** unless and until
-   the paper is accepted. This is stronger than ordinary double-anonymous review — neither the handling
+1. **Triple-anonymous.** Author identity is **not revealed to editors, associate editors, or
+   reviewers**; manuscripts stay anonymous even at "accept subject to minor revisions". This is stronger than ordinary double-anonymous review — neither the handling
    editor nor the referees know who you are. Prepare the manuscript accordingly (see `mind-submission`).
-2. **Preparation is a gate.** Papers **not prepared for anonymous refereeing will not be read** —
-   revealing acknowledgements and self-identifying references must be removed.
-3. **Expert referees.** Editors seek advice from a large pool of expert referees, associate editors,
-   and the Editorial Board. Assume the referee knows the debate and the strongest objection to your
+2. **Preparation is a gate.** The editorial office checks that the manuscript is anonymized and
+   line-numbered, and may ask for changes, before it is assigned to an (Associate) Editor.
+3. **Desk decision, then expert reviewers.** Most submissions are rejected by the assigned (Associate)
+   Editor **without comments**. The rest typically go to **two** specialist reviewers, asked to report
+   within 6 weeks; Mind aims for a decision within four months but says delays happen. Assume the referee knows the debate and the strongest objection to your
    argument better than you do.
 4. **Quality is the sole criterion.** No area, no style, no school is excluded — but the paper must be
    excellent: a significant thesis, a sound argument, the best objection answered.
-5. **Severe selection.** With **>800 submissions a year**, most are declined. A paper that merely
-   "adds something" rarely clears the bar; the argument must be decisive.
+5. **"Generative" work.** Mind defines what it wants as a combination of **surprise** (not anticipated
+   by previous work), **rigour**, and **significance** for other philosophical questions. A paper that
+   merely "adds something" rarely clears that bar.
+6. **Length is reviewed.** There is no formal word limit, but the review asks whether the length is
+   proportionate to the point being made.
+7. **Outcomes.** Reject, revise and resubmit (changes marked; usually the same reviewers; again aimed at
+   within four months), or accept subject to minor revisions. All reviewer comments go to the author;
+   the Editors make the final decision. Appeals go to the editorial office and rarely succeed.
 
 ## Shape the paper to pass
 
@@ -39,11 +46,11 @@ its own terms.
   `mind-objections-and-replies`).
 - Engage the **best version** of the target view, not a strawman (see `mind-literature-positioning`).
 - Keep technical material **glossed informally** so a non-specialist referee follows it.
-- **Anonymize fully** — a non-anonymized manuscript may simply not be read.
+- **Anonymize fully** — a non-anonymized manuscript is stopped at the office check.
 
 ## Anti-patterns
 
-- Submitting a manuscript that reveals the author (it will not be read)
+- Submitting a manuscript that reveals the author, or emailing the Editors about it
 - A competent-but-incremental paper at a venue where quality is the sole, severe criterion
 - Leaving the strongest objection for the referee to raise
 - Targeting a strawman version of the view you oppose
@@ -72,4 +79,4 @@ Use this as a second-pass capability check. First lock the target thesis, argume
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — triple-anonymous policy, quality-only criterion, >800 submissions/year
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — triple-anonymous policy, quality-only criterion, desk-rejection practice, review timing

@@ -25,7 +25,7 @@ is honest and complete.
    accession number, or the access process for restricted data.
 2. **Deposit where ethically feasible.** Authors are encouraged to deposit data (and ideally analysis
    code) in a **public repository** with persistent identifiers — e.g., openICPSR, Harvard Dataverse,
-   OSF, Zenodo. This is encouraged, not a journal-run verification step (待核实 on any evolving policy).
+   OSF, Zenodo. This is encouraged, not a journal-run verification step.
 3. **Documentation that supports reproducibility.** A master script + README + pinned versions + seeds,
    so the reported tables and figures can in principle be regenerated.
 

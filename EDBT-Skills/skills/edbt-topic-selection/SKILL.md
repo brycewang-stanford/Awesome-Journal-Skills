@@ -1,6 +1,6 @@
 ---
 name: edbt-topic-selection
-description: Use when deciding whether a data-management project belongs at EDBT or should be routed to SIGMOD, VLDB/PVLDB, ICDE, the co-located ICDT theory venue, or a database journal, and when choosing the EDBT paper shape (Regular / Experiments-&-Analysis / Vision) and the nearest submission cycle.
+description: Use when deciding whether a data-management project belongs at EDBT or should be routed to SIGMOD, VLDB/PVLDB, ICDE, the co-located ICDT theory venue, or a database journal, and when choosing the EDBT paper shape (Regular / short / Experiments-&-Analysis / Vision) and the nearest submission cycle.
 ---
 
 # EDBT Topic Selection
@@ -22,7 +22,7 @@ cycle fits this paper now?"** Two EDBT-specific pulls tilt the answer:
   ready paper rarely waits long; if SIGMOD/ICDE/PVLDB's next window is months out, the near EDBT
   cycle can be the rational choice for a finished contribution.
 - **Open access matters to some authors and funders.** OpenProceedings' CC-BY-NC-ND, author-retained
-  copyright, no-APC model is a genuine reason to prefer EDBT over the paywalled ACM/IEEE DLs.
+  copyright model is a genuine reason to prefer EDBT over the paywalled ACM/IEEE DLs.
 
 ## Sibling-venue routing table
 
@@ -46,7 +46,8 @@ cycle fits this paper now?"** Two EDBT-specific pulls tilt the answer:
 - **Applied data management / experience** — extending a working system to a real operational need,
   reported honestly → **Regular**.
 - **Forward-looking idea** — a well-argued new direction not yet fully built or evaluated →
-  **Vision** paper (short).
+  **Vision** paper (6 pages).
+- **Focused result** — a complete but small contribution → **short** research paper (6 pages).
 
 ## The theory-vs-systems test (the EDBT/ICDT boundary)
 

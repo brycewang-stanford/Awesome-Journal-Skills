@@ -12,6 +12,13 @@ paper and recorded in the ACM DL. The hard part at SenSys is that your evidence 
 an evaluator usually does not have your motes, your harvester, or your deployment, so the
 artifact must be built to be judged *without* them.
 
+**SenSys 2027 call for artifacts (read 2026-12-27).** Open to conditionally accepted papers;
+submission December 1, 2026 and notification January 15, 2027, at `sensys27ae.hotcrp.com`. No
+artifact date is stated for papers accepted at the second paper deadline. Submit the camera-ready
+manuscript plus an artifact description of at most three pages, with hardware and software
+requirements and a minimum working example. The page calls the evaluation single-blind, yet also
+"best-effort double-blind" in one place, so ask the chairs before you put names in the package.
+
 ## Choose the badges deliberately
 
 | Badge | Bar | Hardest part at SenSys |
@@ -25,7 +32,9 @@ the **hardware-optional path** earns its keep.
 
 ## Build the hardware-optional path first
 
-Most AEC members will not have your testbed. Give them a graded way in:
+Most AEC members will not have your testbed. For hardware-dependent artifacts the 2027 call makes
+the authors provide **remote access** that gives reviewers full control, plus a demo video where
+conditions or human subjects matter. Alongside that, give them a graded way in:
 
 ```text
 Tier 0 — Available:   archived repo (DOI), firmware sources, traces, README.
@@ -33,7 +42,8 @@ Tier 1 — Bench/replay: recorded sensor + power traces the analysis re-runs on 
                        reproducing the paper's figures from stored data.
 Tier 2 — Emulation:   a QEMU/renode-class emulator or a single dev board that reaches
                        "it runs" without the full deployment.
-Tier 3 — Full HW:     scripts + BOM for an evaluator who does have the platform.
+Tier 3 — Full HW:     remote access to your setup, plus scripts + BOM for an evaluator who
+                       does have the platform.
 ```
 
 A **trace-replay** path is the single most valuable thing you can ship: it lets an evaluator
@@ -74,7 +84,7 @@ If the replay does not regenerate a figure on a clean machine, no badge claim is
 
 The committee may ask for revisions and iterate with you. Respond fast and concretely: a missing
 dependency or an unclear step is a quick fix, and the AEC is trying to award the badge, not deny
-it. Keep the anonymity rules of the round if evaluation overlaps the review window.
+it.
 
 ## Output format
 

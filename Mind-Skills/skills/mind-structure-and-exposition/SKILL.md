@@ -1,6 +1,6 @@
 ---
 name: mind-structure-and-exposition
-description: Use when organizing a Mind article so the argument unfolds in the clearest possible order within the ~8,000-word limit. The job is architecture, not prose polish — a roadmap, the right order of premises, signposting, and a conclusion that claims exactly what was earned. Structures the paper; it does not write the sentences (see mind-writing-style).
+description: Use when organizing a Mind article so the argument unfolds in the clearest possible order at a length proportionate to its point (no formal limit; ~8,000 words is the benchmark). The job is architecture, not prose polish — a roadmap, the right order of premises, signposting, and a conclusion that claims exactly what was earned. Structures the paper; it does not write the sentences (see mind-writing-style).
 ---
 
 # Structure & Exposition (mind-structure-and-exposition)
@@ -8,13 +8,13 @@ description: Use when organizing a Mind article so the argument unfolds in the c
 A Mind reader should never be lost about **what is being claimed, why, and where they are**. A strong
 argument poorly arranged reads as confused; the same argument well arranged reads as inevitable. This
 skill is about **architecture** — the order in which the thesis, premises, objections, and replies
-appear — within the **~8,000-word** article limit. (Sentence-level polish is `mind-writing-style`.)
+appear — with **~8,000 words** as the working benchmark (Mind no longer sets a formal limit). (Sentence-level polish is `mind-writing-style`.)
 
 ## When to trigger
 
 - The argument is sound but the draft "wanders" or reviewers "can't find the thesis"
 - Deciding the order of sections, and where objections should go
-- Over the word limit and needing to cut structurally, not just trim words
+- Running long and needing to cut structurally, not just trim words
 - Writing the introduction's roadmap or the conclusion
 
 ## A reliable shape for a Mind article
@@ -40,14 +40,17 @@ appear — within the **~8,000-word** article limit. (Sentence-level polish is `
 - **Move the inessential out.** Long ancillary proofs or tangents can go to a footnote or appendix —
   but the **core argument must stand in the main text**.
 
-## Fit the ~8,000-word limit
+## Keep the length proportionate
+
+Mind has no formal limit but sets "a high premium on article length" and asks in review whether the
+length is proportionate to the point. Treat ~8,000 words as the figure past which you need a reason.
 
 - Cut throat-clearing, literature dumps, and re-explanation of well-known views.
 - Each paragraph should advance the argument; delete any that only decorates it.
 - Tighten or fold footnotes — digressive notes are where word budgets quietly bleed.
-- If still over, the cut is usually a **second, weaker argument** for the same thesis: keep the best one.
+- If still long, the cut is usually a **second, weaker argument** for the same thesis: keep the best one.
 
-## A default word budget for the ~8,000
+## A default word budget for ~8,000 words
 
 | Section | Share | Discipline |
 |---------|-------|------------|
@@ -78,7 +81,7 @@ been thought through.
 - Sections that summarize the literature without advancing the argument
 - All objections quarantined in a final section, disconnected from where they arise
 - A conclusion that introduces a brand-new claim or overstates what was shown
-- Padding to look comprehensive while drifting over the word limit
+- Padding to look comprehensive while the length drifts beyond what the point needs
 
 ## Output format
 
@@ -87,10 +90,10 @@ been thought through.
 【Section map】intro → setup → argument → objections/replies → conclusion (adapted)
 【Premise order】clearest for the reader? [Y/N]
 【Objections placed where they bite?】[Y/N]
-【Within ~8,000 words?】[Y/N] — what to cut
+【Length proportionate (~8,000 words or justified)?】[Y/N] — what to cut
 【Next】mind-writing-style
 ```
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — ~8,000-word article limit and accessibility expectation
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — length policy (no formal limit) and accessibility expectation

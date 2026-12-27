@@ -7,7 +7,7 @@ description: Use when starting or unblocking a Journal of International Marketin
 
 ## Overview
 
-Router skill for manuscripts aimed at the *Journal of International Marketing* (JIM) — the American Marketing Association's specialist top journal for **international marketing**, published quarterly by **SAGE** (ISSN 1069-031X print / 1547-7215 online; founded 1993 by S. Tamer Cavusgil). Editor-in-Chief: **Ayşegül Özsomer** (Koç University), in office since 2024 — re-check the masthead on ama.org before relying on it (checked 2026-07-16). Submission runs through **ScholarOne** (mc.manuscriptcentral.com/ama_jim), review is **double-anonymized**, the abstract cap is **200 words**, and the whole manuscript — title through print appendices — must fit **50 formatted pages**.
+Router skill for manuscripts aimed at the *Journal of International Marketing* (JIM) — the American Marketing Association's specialist top journal for **international marketing**, published quarterly by **SAGE** (ISSN 1069-031X print / 1547-7215 online; founded 1993 by S. Tamer Cavusgil). Editor-in-Chief: **Ayşegül Özsomer** (Koç University), in office since 2024 — re-check the masthead on ama.org before relying on it (checked 2026-12-27). Submission runs through **ScholarOne** (mc.manuscriptcentral.com/ama_jim), review is **double-anonymized**, the abstract cap is **200 words**, and the whole manuscript — title through print appendices — must fit **50 formatted pages**.
 
 What makes JIM unlike its AMA siblings (JM, JMR, JPP&M) is a single gate every paper must clear: the **international dimension has to be the theoretical engine**, not the setting. Crossing a border must change the theory — through cultural, institutional, or economic variation across countries — and the empirics must earn cross-national comparison, usually via multi-country data with **measurement invariance** evidence. A solid domestic study relabeled "…in emerging markets" is the house desk-reject.
 
@@ -91,5 +91,5 @@ else:                            -> jim-topic-selection
 【International engine】what the border-crossing does for the theory (one line)
 【Bottleneck】topic / theory / positioning / design / analysis / framing / exhibits / style / submission / revision
 【Next skill】<one jim-* skill>
-【Fact status】volatile facts (editor, limits, portal) verified 2026-07-16 or flagged re-check
+【Fact status】volatile facts (editor, limits, portal) verified 2026-12-27 or flagged re-check
 ```

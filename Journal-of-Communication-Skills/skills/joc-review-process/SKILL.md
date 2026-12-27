@@ -1,6 +1,6 @@
 ---
 name: joc-review-process
-description: Use to understand how the Journal of Communication (JoC) evaluates a manuscript — double-anonymous review, editorial screening for fit, external review by two or three referees, decision categories, and editor discretion. Sets expectations and shapes the paper to survive review; it does not contact editors.
+description: Use to understand how the Journal of Communication (JoC) evaluates a manuscript — double-anonymous review, editorial screening for fit, action-editor-led external review, decision categories, and editor discretion. Sets expectations and shapes the paper to survive review; it does not contact editors.
 ---
 
 # Review Process (joc-review-process)
@@ -23,16 +23,20 @@ Knowing how JoC screens and decides lets you pre-empt the failure modes before s
 2. **Editorial screening first.** Manuscripts judged to fit the interests of JoC are sent out for
    external review; those that do not fit — too narrow, off-scope, or insufficiently significant for a
    field-wide flagship — may be declined without full review.
-3. **External review.** Manuscripts that pass are sent to expert referees, **usually two or three**,
-   under the double-anonymous model.
+3. **External review.** An editor-in-chief oversees the paper as action editor or assigns an associate
+   editor, who secures the reviewers and judges on their feedback plus their own reading. The guidelines
+   do not state how many reviewers (待核实).
 4. **Decision categories**: typically **reject**, **revise and resubmit** (major or minor), or
-   **accept** — with the final call **at the editor's discretion**, weighing reviewer recommendations.
-5. **Timeline.** Authors can generally expect a first decision within roughly **90 days** (treat as
-   approximate; see 待核实).
+   **accept** — the **editors-in-chief send the final decision**, weighing action-editor and reviewer input.
+5. **Timeline.** "In most instances" authors can expect a decision on an initial submission within
+   **90 days**; the journal says this may vary.
+6. **Editorial handover.** A new five-person editor-in-chief team (Dani Madrid-Morales, Julia Sonnevend,
+   Herman Wasserman, Sung-Un Yang, Weiyu Zhang) began its term in September 2026, with full
+   responsibility from January 2027 (per NUS). Re-read the guidelines after the handover.
 
 ## Open science in review
 
-- A **Data Availability Statement** is expected; **preregistration** (if any) should be noted in the
+- A **Data Availability Statement** is required for published articles; **preregistration** (if any) should be noted in the
   cover letter; **Open Science Badge** materials must be deposited to be claimed (see
   `joc-open-science-and-transparency`).
 
@@ -50,7 +54,7 @@ A JoC manuscript passes two distinct evaluations; a paper can be strong at one a
 | Gate | Who decides | What kills a paper here | Pre-empt by |
 |------|-------------|-------------------------|-------------|
 | Editorial fit screen | handling editor / EIC | "too narrow," off-scope, not significant enough | front-loading cross-subfield significance |
-| External expert review | ~2–3 referees, double-anonymous | weak theory advance, shaky measurement, no mechanism | answering the strongest objection in the design |
+| External expert review | reviewers chosen by the action editor, double-anonymous | weak theory advance, shaky measurement, no mechanism | answering the strongest objection in the design |
 
 The fit screen is fast; external review is slow and substantive. Both judge against ICA's breadth.
 Referee count, timeline, and decision wording are volatile — **confirm against the journal's current
@@ -94,4 +98,4 @@ Treat this skill as an executable review pass, not a prose hint. First lock the 
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — double-anonymous review, referee count, decision timeline, editor discretion
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — double-anonymous review, decision timeline, editor discretion

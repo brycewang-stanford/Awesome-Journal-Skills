@@ -31,7 +31,7 @@ State the bottom line early. A survey that withholds its conclusions to a final 
 
 ## The abstract
 
-A survey abstract describes **what the survey does for the reader**, not a single empirical finding: the field, why a synthesis now, the organizing idea, and the headline state-of-knowledge takeaway. Avoid "we estimate / we find a coefficient of…"; that is a primary-paper abstract. (Confirm any length/format limits in the AEA JEL style guide via `jel-submission`.)
+A survey abstract describes **what the survey does for the reader**, not a single empirical finding: the field, why a synthesis now, the organizing idea, and the headline state-of-knowledge takeaway. Avoid "we estimate / we find a coefficient of…"; that is a primary-paper abstract. The JEL Style Guide caps abstracts at **150 words, and 100 for review articles**, so write to 100 (检索于 2026-12-27).
 
 ## Length and the reader's stamina
 

@@ -6,7 +6,7 @@ A concise title naming the mechanism or contribution.
 
 ## Abstract
 
-State the question, design or review frame, key finding, and implication. Re-check any journal-specific word limit.
+State the question, design or review frame, key finding, and implication. Limit: 100 words (standard articles and Emerging Voices), followed by four keywords and JEL codes.
 
 ## 1. Introduction
 

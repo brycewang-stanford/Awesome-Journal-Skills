@@ -1,6 +1,6 @@
 ---
 name: lang-submission
-description: Use when running the final pre-submission preflight for Language (LSA) via the Cambridge University Press ScholarOne portal — double-anonymous anonymization, the section and word-limit rules (General Research Article ≤18,000 words; Review Article ≤5,000), the abstract, Leipzig glossing, IPA, the Language Style Sheet, figure alt text, and open-access status. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for Language (LSA) via the Cambridge University Press ScholarOne portal — double-anonymous anonymization, the section and word-limit rules (General Research Article ideally ≤12,000 and never over 18,000 words; Research Report under 9,000), the 200-word abstract, 5-7 keywords, cover letter, ethics and data-availability statements, Leipzig glossing, IPA, the Language Style Sheet, figure alt text, and open-access status. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (lang-submission)
@@ -9,7 +9,7 @@ The last check before you press submit on **Cambridge University Press ScholarOn
 *Language* since **January 2026**, when the journal moved to CUP and became **fully open access from
 Volume 102**. *Language* is **double-anonymous**, so the most common avoidable failures are an
 under-anonymized manuscript and self-citations that unmask the author. Also verify the **section and
-word limits**, the **Language Style Sheet** citations, and the **Leipzig glossing / IPA** before upload.
+word limits**, the **mandatory statements**, and the **Leipzig glossing / IPA** before upload.
 Verify all volatile items on the live CUP/LSA author pages immediately before submission.
 
 ## When to trigger
@@ -18,52 +18,74 @@ Verify all volatile items on the live CUP/LSA author pages immediately before su
 - Unsure which section, files, or metadata ScholarOne expects
 - Confirming anonymization, word count, abstract, glossing, style, and alt text are all handled
 
-## Process facts (verify volatile items on the official page)
+## Process facts (checked 2026-12-27; verify volatile items on the official page)
 
-- **Publisher / portal:** **Cambridge University Press**; submit via **ScholarOne** (since Jan 2026).
-  An **Overleaf template** is available; ScholarOne accepts LaTeX and Word workflows — confirm current
-  accepted formats.
-- **Access:** **fully open access from Volume 102 (2026)**; check the current APC / waiver and any
-  read-and-publish agreement on the CUP page.
+- **Publisher / portal:** **Cambridge University Press**; submit via **ScholarOne**
+  (`mc.manuscriptcentral.com/lsa-language`).
+- **File for review:** an **anonymized PDF** uploaded as "Main Document", with all figures and tables
+  embedded; double-spaced if not LaTeX. Do **not** upload LaTeX source or a Word file while under review —
+  the journal warns they can expose your identity. Word or LaTeX source is needed only for the accepted
+  version. An Overleaf template is available.
+- **Access and cost:** **fully open access from Volume 102 (2026)**; APC **USD 3,655 / GBP 2,610** (LSA
+  members USD 3,105 / GBP 2,220). Institutional agreements cover many authors, and any corresponding author
+  without cover can request a discount or full waiver after acceptance.
 - **Review model:** **double-anonymous** — remove author names, affiliations, acknowledgments, and
-  identifying self-references; every effort must prevent authors and reviewers from identifying each
-  other.
-- **Editors:** Shelome Gooden and Michael Putnam (verify the current masthead before naming an editor
+  identifying self-references, and strip file metadata. At least **2 external reviewers** by default. The
+  journal **discourages replacing your name with "Author"**: cite your own work in the third person
+  ("Coetzee (2013) argued…").
+- **Submission cap:** at most **two papers in review at once**, and at least one must be co-authored.
+- **Editors:** Shelome Gooden (Editor) and Michael Putnam (Co-Editor) (verify the current masthead before naming an editor
   in any submission-facing document; editorship rotates).
 - **Sections & limits:**
   - **General Research Article** — up to **18,000 words** *inclusive of notes, charts, tables, and
     appendices but excluding references*; submissions **over 12,000 words** are assessed for
-    appropriateness and may face more stringent review.
-  - **Research Report** — a smaller, targeted contribution (shorter; confirm the current cap).
-  - **Review Article** — up to **5,000 words** (excluding references).
-  - **Discussion Notes**, **Reviews/Book Notices**, and the four **online-only sections** (Perspectives,
-    Phonological Analysis, Language and Public Policy, Teaching Linguistics).
-- **Abstract:** required; short (target ~150 words — confirm the current limit on the author page).
-- **House style:** the **Language Style Sheet** / **Unified Style Sheet for Linguistics** (author-date);
-  not APA or Chicago.
+    appropriateness and may face more stringent review ("ideally max. 12,000").
+  - **Research Report** — a smaller, targeted contribution, **under 9,000 words** (same counting rule).
+  - **Language and Public Policy**, **Language Revitalization and Documentation** — same length rule as a
+    General Research Article.
+  - **Teaching Linguistics** — up to **10,000 words** (excluding references and appendices).
+  - **Perspectives** target article — up to **10,000 words** *including references and appendices*;
+    contact the Editor first. **Commentary / Rejoinder** — up to **5,000 words**.
+  - **By invitation only:** **Review Article** (≤5,000 words excluding references) and **Book Review**
+    (2,000–4,000 words); unsolicited book reviews are not accepted, and Review Article ideas go to the
+    Editor first.
+- **Abstract:** required, **maximum 200 words**. **Keywords:** **5–7**.
+- **Cover letter:** required; briefly make the case for the paper and its relevance to *Language*.
+- **Statements:** a **data availability statement** is required in every submitted manuscript (back matter,
+  before the References). An **ethics statement** (50–80 words) is mandatory and should name the committee,
+  approval number, and consent type at submission, or say "Ethical approval was not required." A
+  **competing-interest declaration** covering every author goes on the **title page** ("Competing interests:
+  The author(s) declare none" if none), not in the anonymized PDF. Funding is disclosed where relevant. Do not let a funding line or acknowledgments break anonymity.
+- **AI use:** declare AI-generated text (acknowledgments or a footnote), AI data work (methods), and
+  AI-made figures (caption), with tool, version, dates, and use. Basic spelling or language checking is
+  exempt.
+- **ORCID:** required for the corresponding author. **Preprints:** allowed anywhere, at any time.
+- **House style:** **not required for review**; accepted papers must follow the LSA journals style sheet
+  (author-date, full first names), not APA or Chicago.
 - **Examples:** numbered; **Leipzig interlinear glossing**; **IPA** in a Unicode font.
 - **Figures:** provide **alt text / descriptive captions**; vector where possible.
-- **Data:** include a data-availability statement; share analysis data/code where ethical (see
+- **Data:** sharing data and code is encouraged, not mandated; explain any restriction in the statement (see
   `lang-data-and-transparency`).
 
 ## Preflight checklist
 
 ### Section & length
-- [ ] Correct section selected (General Research Article / Research Report / Review Article / other)
+- [ ] Correct section selected (General Research Article / Research Report / specialized section / Perspectives / Commentary)
 - [ ] Within the section's word limit; General Research Article word count computed on the inclusive rule
 - [ ] Over 12,000 words only if the length is genuinely earned
 
 ### Anonymity (double-anonymous)
 - [ ] No author names, affiliations, or acknowledgments in the manuscript
-- [ ] Self-citations worded to avoid unmasking ("Author 2020", neutral phrasing)
-- [ ] Identifying **file metadata stripped**; a separate title page if the portal requires it
+- [ ] Self-citations in the third person under your real name (the journal discourages "Author 2020")
+- [ ] Identifying **file metadata stripped**; anonymized PDF only, cover letter also in PDF
 
 ### Content & format
-- [ ] Abstract present, within the current word target, states question + data + finding
-- [ ] Language Style Sheet citations and reference list (NOT APA/Chicago)
+- [ ] Abstract ≤ 200 words, states question + data + finding; 5–7 keywords; cover letter ready
+- [ ] Complete, consistent references (the LSA style sheet becomes binding at acceptance)
 - [ ] Numbered examples, aligned Leipzig glosses, abbreviations listed, correct IPA
 - [ ] Figure alt text / descriptive captions
-- [ ] Data-availability statement accurate (no over-stated mandate)
+- [ ] Data-availability statement before the References; ethics statement included
+- [ ] Competing-interest declaration on the title page, kept out of the anonymized PDF
 - [ ] Not under review elsewhere (concurrent submission violates publishing ethics)
 
 ## Avoidable-failure triage (what bounces a submission, and the fix)
@@ -72,7 +94,7 @@ Verify all volatile items on the live CUP/LSA author pages immediately before su
 |-----------------------|-------------------|
 | Author identity leaks (names, acknowledgments, metadata, unmasking self-cites) | anonymize text + strip metadata + neutralize self-references |
 | Over the word limit / unearned length past 12,000 | cut to the section cap; earn every page |
-| APA/Chicago references | convert to the Language/Unified Style Sheet |
+| Missing data-availability or ethics statement | add both; neither is optional |
 | Misaligned glosses / faked IPA | fix Leipzig alignment; use a Unicode IPA font |
 | Descriptive data dump, no theoretical stakes | frame the general claim (route to `lang-theory-building`) |
 
@@ -82,9 +104,8 @@ Reflects *Language*'s house and culture, not universal rules; confirm on the liv
 common avoidable failure is an under-anonymized file under double-anonymous review; the second is a word
 count that misreads the **inclusive** General Research Article rule (notes and tables count; references
 do not). Illustrative: a 12,800-word General Research Article catches three triage issues at preflight —
-an acknowledgments footnote naming a grant and a collaborator, references still in APA from a prior
-subfield-journal attempt, and two figures with no alt text — and after fixes the file is anonymous,
-Style-Sheet-conformant, and within a defensible length.
+an acknowledgments footnote naming a grant and a collaborator, no ethics or data-availability statement,
+and a 260-word abstract — and after fixes the file is anonymous, complete, and within a defensible length.
 
 ## Automated preflight (run this first)
 
@@ -112,20 +133,20 @@ it lists as *not checked* still needs the manual items below.
 
 - Leaving author identifiers in the text, acknowledgments, or file metadata (breaks double-anonymous)
 - Miscomputing the inclusive word limit or pushing past 12,000 without earning it
-- APA/Chicago references instead of the Language/Unified Style Sheet
+- Uploading a .docx or .tex file for review instead of an anonymized PDF
 - Submitting a descriptive data dump with no theoretical claim (a desk return)
 - Submitting while the paper is under review at another journal
 
 ## Output format
 
 ```
-【Section】General Research Article / Research Report / Review Article / other
+【Section】General Research Article / Research Report / specialized section / Perspectives / Commentary
 【Length】within cap on the inclusive rule; earned past 12,000? [Y/N]
 【Anonymized】text + self-cites + metadata clean? [Y/N]
 【Abstract】present, within limit, states question/data/finding? [Y/N]
-【House style】Language/Unified Style Sheet (NOT APA/Chicago)? [Y/N]
+【Keywords / cover letter / ORCID】5–7 keywords, letter, corresponding-author ORCID? [Y/N]
 【Glossing/IPA/alt text】examples, transcription, figures conform? [Y/N]
-【Data statement】accurate, not over-stated? [Y/N]
+【Statements】data availability + ethics in the manuscript; competing interests on the title page? [Y/N]
 【Next】lang-review-process → lang-rebuttal on R&R
 ```
 

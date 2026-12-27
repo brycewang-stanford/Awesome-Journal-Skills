@@ -27,9 +27,11 @@ mis-partitioned — move that evidence into the body.
 
 ## The page-budget discipline (per shape)
 
-EDBT's budget depends on the paper shape (EDBT 2022 CFP; reverify per cycle): **Regular** and
-**Experiments & Analysis** papers ≤12 pages; **Vision** papers ≤6; **references are unlimited** and
-do not count. Consequences:
+EDBT's budget depends on the paper shape (EDBT 2027 call; reverify per edition): **Regular** and
+**Experiments & Analysis** papers ≤12 pages; **short** and **Vision** papers ≤6; **references are
+unlimited** and do not count. Neither does the required **Artifacts** section, placed right before
+the references. Supplemental material (one ZIP, or a link without access monitoring) is required;
+if you cannot supply it, document why at submission. Consequences:
 
 - **References do not eat your budget** — cite generously; the constraint is body text, figures,
   tables, and in-body appendices.
@@ -46,8 +48,8 @@ do not count. Consequences:
 [Runnable]     the artifact builds and runs from its README on a clean machine; a demo run succeeds
 [Provenance]   dataset versions, workload derivation, engine build/commit, and seeds are pinned
 [Consistency]  every body number traces to a script in the package
-[Clean archive] no stray credentials, caches, or huge irrelevant files; (if double-blind) no
-                identity strings, owner paths, or cluster names
+[Clean archive] no stray credentials, caches, or huge irrelevant files; no access monitoring on
+                a linked page (it would expose the reviewers)
 [Opens clean]  verify the archive unpacks and the README orients a reader in one minute
 ```
 
@@ -57,8 +59,8 @@ do not count. Consequences:
   page number.
 - Keep each appendix section referenced from the body at least once — orphaned material is invisible
   under discretionary review.
-- Confirm on the current call whether in-body appendices count against the page budget (they usually
-  do) versus supplementary material attached separately; this changes the split.
+- In-body appendices **count** against the page budget (EDBT 2027); material in the supplemental ZIP
+  or link does not.
 
 ## Vignette: splitting a distributed-systems paper
 
@@ -73,9 +75,9 @@ discretionary and the reviewers judge from the pages.
 
 ```text
 [Supplement status] ready / needs fixes / not ready
-[Shape + budget] Regular | Experiments-&-Analysis | Vision — body within limit?
+[Shape + budget] Regular | short | Experiments-&-Analysis | Vision — body within limit?
 [Partition check] anything decision-critical outside the body? <none / move: what>
 [Reproducibility] artifact runnable + provenance pinned + consistent with paper? yes/no
-[Clean archive] (if double-blind) identity-free; no stray files? passed/issues
+[Clean archive] no credentials or stray files; link unmonitored? passed/issues
 [Body dependency] <what a reviewer can decide without opening the artifact>
 ```

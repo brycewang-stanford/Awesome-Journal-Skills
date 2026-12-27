@@ -61,16 +61,16 @@ When a paper includes numerical examples, simulations, or computed equilibria:
 
 ## 6. AI-use transparency
 
-- **Authors must disclose generative-AI use at submission.** Reviewers and editors are barred from
-  using generative-AI tools during evaluation — do not paste a manuscript under review into such a
-  tool when acting as a referee.
+- **Authors must disclose generative-AI use at submission**, in a section before the reference list. Reviewers and editors may
+  not upload an unpublished manuscript into a generative-AI tool (limited help, such as polishing the
+  language of a report, is allowed) — do not paste a manuscript under review into one as a referee.
 
 ## 7. Cautions
 
 1. **Re-check volatile specifics** (editor roster, APC amount, calls, and submission-system details) on
    the official ScienceDirect guide for authors and editorial-board pages before a live submission.
 2. **Do not conflate** the (apparent) no-submission-fee status with the separate open-access APC of
-   USD 3,130 — the APC applies only if you choose open access after acceptance.
+   USD 3,190 — the APC applies only if you choose open access after acceptance.
 3. **Theory-first scope gate**: an empirical/computational result with no theoretical contribution is
    off-fit regardless of execution quality.
 4. **Submit editable `.tex`**, not PDF source; embed full abstract references.

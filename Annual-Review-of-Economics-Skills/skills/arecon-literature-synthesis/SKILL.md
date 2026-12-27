@@ -19,7 +19,7 @@ An ARE review's credibility rests on the reader's belief that you read **everyth
 1. **Seed set.** Start from the pitch's key references and the field's canonical pieces.
 2. **Forward + backward snowball.** Backward: every paper's reference list. Forward: who cites the seeds (Google Scholar / Scopus). Iterate until new searches stop turning up unseen important work (*saturation*).
 3. **Keyword + JEL-code sweep.** Search EconLit / RePEc / NBER / SSRN by topic keywords **and** by the relevant JEL classification codes, to catch work indexed under adjacent labels.
-4. **Working papers + adjacent fields.** A current review must include recent working papers (the frontier) and the bordering literatures the field draws on, or referees flag staleness and siloing. ARE's annual cadence makes frontier coverage especially visible — a review that stops at last year's published work reads as dated on arrival.
+4. **Working papers + adjacent fields.** Read the recent working papers and the bordering literatures, so the review is neither stale nor siloed. But **cite unreviewed work sparingly**: Annual Reviews asks authors to avoid citing preprints and working papers whenever possible, and to say so in the text when a cited item has not been peer reviewed. Look for the published version first (检索于 2026-12-27).
 5. **Saturation log.** Record when each search stops yielding new must-cite work — this is your evidence of comprehensiveness for the balance audit in `arecon-evidence-standards`.
 
 ## From reading to synthesis (not summary)
@@ -39,14 +39,15 @@ This matrix is the raw material for the organizing framework, the summary tables
 
 ## Synthesis depth vs. ARE's accessibility mandate
 
-Unlike a Handbook chapter (exhaustive) or a JEL survey (deeper and longer), an ARE review must stay **readable by an outsider in ~25–40 pages** (检索于 2026-06；以官网为准). So the matrix serves a second purpose: it lets you cite the confirmatory tier in clusters while reserving prose for the field-defining work. Read exhaustively; *write* selectively. Coverage is proven by the citation set; accessibility is exercised in the prose.
+Unlike a Handbook chapter (exhaustive) or a JEL survey (deeper and longer), an ARE review must stay **readable by an outsider in ~20–35 typeset pages** (a planning figure from recent volumes; your invitation letter sets the actual length). So the matrix serves a second purpose: it lets you cite the confirmatory tier in clusters while reserving prose for the field-defining work. Read exhaustively; *write* selectively. Coverage is proven by the citation set; accessibility is exercised in the prose.
 
 ## Checklist
 
 - [ ] Seed set drawn from canonical pieces + pitch references
 - [ ] Forward and backward snowball iterated to saturation
 - [ ] EconLit / RePEc / NBER / SSRN swept by keyword **and** JEL code
-- [ ] Recent working papers and adjacent literatures included (no staleness, no silo)
+- [ ] Recent working papers and adjacent literatures read; unreviewed work cited only where needed and labelled as unpublished
+- [ ] Every reference checked to exist and to say what the review claims (Annual Reviews stresses this)
 - [ ] Saturation log records where searches stopped yielding new must-cites
 - [ ] Evidence matrix captures estimand + method + finding + credibility appraisal + tensions
 - [ ] Non-comparable studies flagged as such (not pooled into a false consensus)
@@ -57,7 +58,7 @@ Unlike a Handbook chapter (exhaustive) or a JEL survey (deeper and longer), an A
 - Citing from memory or from a personal reading list (predictable coverage gaps the surveyed authors will spot)
 - Summarizing paper-by-paper instead of synthesizing across papers
 - Pooling studies that estimate *different* objects into one "the literature finds…" claim
-- Ignoring working papers (looks stale at an annual cadence) or ignoring adjacent fields (looks siloed)
+- Leaning on working papers without checking for a published version or labelling them, ignoring the frontier altogether (looks stale) or ignoring adjacent fields (looks siloed)
 - Re-running or "correcting" primary studies — an ARE review appraises, it does not re-estimate
 - Leaning on review databases without the JEL-code sweep that catches adjacently-indexed work
 

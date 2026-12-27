@@ -47,7 +47,8 @@ A topic that survives all three is rare and worth the investment; one that fails
 - The empirical/spatial frontier is genuinely moved, not merely extended to one more country or city — but JEG does reward a clean, well-identified spatial result with a sharp mechanism over grand-but-vague theory.
 - The unit and scale of analysis (region, commuting zone, NUTS-2/3, grid cell, firm-location) are chosen for substantive spatial reasons, and you can name why that scale and not another.
 - There is a one-sentence answer to "what do we now know about *space and the economy* that we did not before?"
-- The shorter **Emerging Voices** format exists for tighter contributions (≈5,000 words, few exhibits) — note if the question fits that lane (检索于 2026-06；以官网为准).
+- The shorter **Emerging Voices** format exists for tighter contributions — note if the question fits that lane (≤5,000 words excluding references, tables and figures; ≤4 tables or figures; ≤100-word abstract; 检索于 2026-12-27；以官网为准).
+- **Pick the section now.** Submissions go to either **Economics** or **Geography**, by where the main contribution sits. Economics carries a USD 75 non-refundable submission fee, and clearly-Economics work sent to the Geography section will be rejected (检索于 2026-12-27；以官网为准).
 
 ## Worked vignette (illustrative)
 

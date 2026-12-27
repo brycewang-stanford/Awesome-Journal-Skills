@@ -74,7 +74,7 @@ question reads as unanalyzed output.
 - Move full configuration matrices to the separately-uploaded appendix, but keep the
   fairness-critical facts (baseline tuning budget) in the body — reviewers are not
   obliged to open the appendix.
-- References are excluded from the 10 pages and must list all authors (2026 rule), so
+- References are excluded from the 10 pages and must list all authors (2026 and 2027 rule), so
   never compress by mutilating the bibliography.
 
 ## Figures and tables carry the paper
@@ -111,7 +111,8 @@ Systems reviewers form their judgment from the exhibits, then read prose to conf
 Blinding at a systems venue tempts authors to delete the deployment context that makes
 the paper credible. Keep the facts, drop the identity: "a production recommendation
 service serving tens of millions of daily requests" survives review; the company name
-returns at camera-ready. Scrub cluster hostnames and internal codenames from figures —
+returns at camera-ready. If a public version exists, the submission needs a different system
+name and title (2027 rule). Scrub cluster hostnames and internal codenames from figures —
 profiler screenshots are the classic leak.
 
 ## Output format

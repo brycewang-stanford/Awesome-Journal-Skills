@@ -10,8 +10,10 @@ excluded) that must carry the whole argument, an appendix of full proofs and
 auxiliary definitions, and — usually — an anonymized proof development or prototype.
 Reviewers are typically expected to judge the paper from the body alone, so the split
 is an argumentation decision, not a storage decision. Format and anonymity rules per
-the POPL 2027 call, read 2026-07-08; confirm the current cycle's supplement wording
-before uploading.
+the POPL 2027 call, read 2026-12-27; confirm the current cycle's supplement wording
+before uploading. That call is explicit on two points: **all appendices are submitted as
+supplemental material, not in the main PDF**, and the supplement is a single file (PDF or
+tarball) that reviewers may but need not examine.
 
 ## What lives where
 
@@ -48,14 +50,21 @@ grep -rInE '(Copyright|Author|@[a-z]+\.(edu|org|fr|de))' \
   --include='*.v' --include='*.lean' --include='*.agda' extracted/ | head
 ```
 
-Also rename the development if its public name is googleable to your group, and
-strip institutional CI configuration.
+Strip institutional CI configuration too, but do **not** rename an existing system or
+development for anonymity: the POPL FAQ answers that question with a plain no. A
+publicly available development you build on may be named, with its authors credited, in the
+README.
+
+If mechanized proofs are a main contribution, the scripts belong in this upload. The 2027
+call strongly encourages it and says proofs missing at submission cannot be presented at
+author response. If anonymizing them is unusually hard, write to the Program Chair well
+before the deadline.
 
 ## Version-lock the trio
 
 - Tag the exact commit that generated the submitted PDF, appendix, and archive; the
   author response will need to quote them line-precisely months later.
-- If the appendix is a separate PDF, give it the same section numbering scheme as
+- The appendix is a separate PDF from the paper, so give it the same section numbering scheme as
   the body so "App. C.2" resolves unambiguously.
 - Late theorem renumbering must propagate to the correspondence table and README —
   do it with a script, not by hand, in deadline week.

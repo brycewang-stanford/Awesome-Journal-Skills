@@ -98,11 +98,11 @@ sentence, and let the appendix hold the detail.
 
 ## Size, format, and cycle volatility
 
-Upload caps, accepted formats, and whether appendices ride inside the main PDF or as
-separate files are OpenReview-form details that ARR can change between cycles — read
-the current form fields rather than assuming last cycle's layout. When in doubt, put
-appendices in the main PDF after references (the prevailing ACL-family pattern) and
-reserve the separate upload for genuinely non-PDF material.
+The ARR CFP (re-read 2026-12-27) is explicit: appendices come after the references in the
+submitted PDF, in the double-column format. Software goes in one `.tgz` or `.zip` archive and
+data in another. Google Drive and Dropbox links are not accepted because they can track
+downloads; use an anonymized repository instead. No upload size cap is stated there, and ARR can
+change any of this between cycles, so read the current form fields too.
 
 ## Short papers: the compressed stack
 

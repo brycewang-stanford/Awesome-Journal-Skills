@@ -27,10 +27,10 @@ credibly to experts who scrutinize the comparative/longitudinal design and the m
    comparative/panel design, the modeling (level, clustering, invariance, few-cluster inference), and
    the evidence-to-claim link.
 4. **Decisions.** Reject, revise and resubmit (major or minor), or (rarely on first round) accept. R&R
-   is the normal path; expect substantial revision. **Replication packages are checked around
-   conditional acceptance** for statistical/computational work.
-5. **Ethics.** Submitting elsewhere while under ESR review is not allowed; prior appearances must be
-   disclosed; English quality is the author's responsibility.
+   is the normal path; expect substantial revision. **Replication packages are due at
+   conditional acceptance** for statistical/computational work and are not part of the editorial review.
+5. **Ethics.** Submitting elsewhere while under ESR review is not allowed; any prior publication in a
+   non-English language must be disclosed; English quality is the author's responsibility.
 
 ## What reviewers weigh
 
@@ -48,7 +48,8 @@ credibly to experts who scrutinize the comparative/longitudinal design and the m
 - Anticipate the toughest modeling objection (measurement equivalence, macro-N inference) and answer it.
 - Present robustness and leave-one-country-out checks honestly — reviewers trust candor.
 - Engage the comparative frontier, not just one national literature.
-- Have the replication package ready in spirit even before it is requested.
+- State in the initial submission that you meet the replication standard or claim an exemption, and have
+  the package close to ready.
 
 ## Stage-by-stage failure points
 

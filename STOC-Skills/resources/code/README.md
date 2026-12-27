@@ -21,7 +21,8 @@ seed/compute reporting framing into the paper itself — that is venue confusion
 ## STOC-native checks (no dependencies)
 
 ```bash
-# 1. Anonymity: metadata and self-reference sweep (double-blind cycles)
+# 1. Anonymity: metadata and self-reference sweep (double-blind cycles such as STOC 2026;
+#    STOC 2027 requires author names, so skip this there)
 pdfinfo submission.pdf | grep -i author
 grep -rn --include='*.tex' -iE 'our (paper|previous|earlier)|acknowledg' src/
 

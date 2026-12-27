@@ -17,11 +17,13 @@ your notification correctly means knowing which move the process is offering you
 |---|---|---|
 | **Accept** | The paper is in the edition the deadline feeds | `sensys-artifact-evaluation` + `sensys-camera-ready` |
 | **Reject** | Not accepted at this deadline | Decide whether to **resubmit with revision** at the next deadline, or route elsewhere |
-| **Resubmit with revision** (next deadline) | The path the two-deadline model offers, not an automatic invitation | Treat the reviews as the required-changes list; see `sensys-author-response` |
+| **Resubmit with revision** (first → second deadline of the same cycle) | The path the two-deadline model offers, not an automatic invitation; the call aims it at borderline or mixed reviews | Treat the reviews as the required-changes list; see `sensys-author-response` |
 
-Note that whether a given cycle also offers an explicit **major-revision channel at
-notification** (distinct from the first→second deadline resubmission) is **待核实** — read the
-current CFP; do not assume a rebuttal or revision stage that the edition does not run.
+SenSys 2027 has **no major-revision channel**: its call says resubmissions are "treated as new
+submissions" and fully re-reviewed, and tells authors not to read first-deadline reviews like
+journal major or minor revisions. The published timeline has no rebuttal stage. Papers with a
+consensus on rejection hear earlier (July 17 and December 17, 2026) than the full results
+(August 31, 2026 and January 28, 2027). Re-check this for each new call.
 
 ## What SenSys reviewers weigh
 
@@ -66,10 +68,11 @@ process, not into the response text. The exact conduct and appeal wording for th
 
 ## Reviewer continuity across deadlines
 
-Because a resubmission returns to the venue with its prior reviews attached, assume **some
-continuity** of reviewer context between deadlines: the response-to-reviewers is read against
-what was promised. This makes the response a **contract** (see `sensys-author-response`), not a
-debate — every promised change must appear in the revised paper.
+A resubmission is fully re-reviewed as a new submission, and the call does not promise the same
+reviewers. What carries over is your own Response to Reviewers, which names the original paper
+number and each concern. Write it so that a new reviewer can follow it, and treat it as a
+**contract** (see `sensys-author-response`), not a debate — every promised change must appear in the
+revised paper.
 
 ## Output format
 
@@ -78,5 +81,5 @@ debate — every promised change must appear in the revised paper.
 [Blocking] the points that must be answered with new measurement, listed
 [Feasible] can the blocking set close by the next deadline given testbed time? Y/N
 [Path]     resubmit here / route elsewhere / proceed to camera-ready
-[Open]     any process ambiguity (major-revision channel? appeal?) marked 待核实
+[Open]     any process ambiguity (rebuttal stage this cycle? appeal?) marked 待核实
 ```

@@ -1,9 +1,9 @@
 # Governance — Pre-Submission Checklist
 
-Run this before uploading to the **Wiley submission system** ("Wiley Authors" / Research Exchange).
+Run this before uploading to the **Wiley Authors** (`authors.wiley.com/journal/GOVE`).
 *Governance: An International Journal of Policy, Administration, and Institutions* is **double-blind**;
-verify every volatile item (caps, portal, citation style, ORCID, fees) on the live author-guidelines
-page before relying on it (检索于 2026-06；以官网为准).
+verify every volatile item (caps, portal, AI declaration, fees) on the live author-guidelines
+page before relying on it (检索于 2026-12-27；以官网为准).
 
 ## 1. Scope fit (desk-rejection guard)
 - [ ] Subject is executive politics / public policy / public administration / organization of the state
@@ -15,9 +15,10 @@ page before relying on it (检索于 2026-06；以官网为准).
       Regulation & Governance (regulatory studies)
 
 ## 2. Length & abstract
-- [ ] Manuscript ≤ **9,000 words excluding citations/bibliography** (working cap; 待核实 against the
-      official page — a third-party listing cites 3,000–5,000)
-- [ ] Word count recorded (on the title page)
+- [ ] Manuscript ≤ **9,000 words excluding citations/bibliography** (3,000–5,000
+      applies only to a Practitioner's Perspective piece; contact the editors first)
+- [ ] Before a revision: basis of the word count confirmed (the author page is not consistent)
+- [ ] Title usually ≤ 12 words
 - [ ] Abstract **~150 words**, stating question + comparative approach + finding
 - [ ] Robustness grids, full specifications, and balance tables moved to **supplementary material**
 
@@ -26,11 +27,11 @@ page before relying on it (检索于 2026-06；以官网为准).
 - [ ] No obvious self-references ("as we showed in…"); self-citations neutralized
 - [ ] Funding/grant acknowledgments removed from the anonymized manuscript
 - [ ] Identifying **file metadata stripped** (document properties, author tags, tracked changes, comments)
-- [ ] Separate, **non-anonymous title page** prepared as a distinct file (authors, affiliations, ORCID,
-      corresponding-author contact, word count, acknowledgments)
+- [ ] Separate, **non-anonymous title page** prepared as a distinct file (authors, affiliations,
+      emails, acknowledgments, and the statements in section 6)
 
-## 4. Data Availability Statement (required at submission)
-- [ ] **Data Availability Statement included** in the manuscript
+## 4. Data Availability Statement (required)
+- [ ] **Data Availability Statement completed** (the author page does not say where it goes; follow the portal)
 - [ ] Statement matches the correct case: openly available / restricted-with-access / not applicable
 - [ ] If shared: a **DOI-citable repository** named (Harvard Dataverse / OSF / Zenodo), with the DOI/URL
 - [ ] If restricted: reason given + exact access route (application, provider contact, data-use agreement)
@@ -40,16 +41,19 @@ page before relying on it (检索于 2026-06；以官网为准).
       pre-publication reproduction check like APSR's Dataverse)
 
 ## 5. References & format
-- [ ] Citations in a single consistent **author-date** style per the live Wiley/journal guidelines (待核实)
+- [ ] Citations in a single consistent style (any style is accepted at initial submission)
 - [ ] Reference list complete; DOIs included where available; references excluded from the word count
 - [ ] Headings, tables, and figures formatted to the journal/Wiley guidelines
 - [ ] Figures/tables **self-contained, colorblind-safe, grayscale-legible**; cross-country comparison
       visible in the layout
 
 ## 6. ORCID & author info
-- [ ] Corresponding-author **ORCID iD** ready (per Wiley norms; 待核实)
+- [ ] **ORCID iD** ready
 - [ ] Author order and contributions agreed
-- [ ] Conflict-of-interest / funding statements prepared for the title page (not the anonymized file)
+- [ ] Funding / conflict-of-interest / ethics-approval / permission statements prepared for the title page
+      (not the anonymized file)
+- [ ] **AI Use Declaration Statement** if generative AI was used: tools and versions, dates, how applied, how
+      outputs were validated, how privacy and compliance were maintained
 
 ## 7. Supplementary & special files
 - [ ] Anonymized **pre-analysis plan** supplied as supplementary material if a preregistration is referenced
@@ -61,10 +65,9 @@ page before relying on it (检索于 2026-06；以官网为准).
 - [ ] Separate non-anonymous title page
 - [ ] Figures/tables per portal requirements (format and resolution)
 - [ ] Supplementary material file(s)
-- [ ] Data Availability Statement present in the manuscript (and DOI links live)
-- [ ] Preprint status checked against Wiley's preprint policy
+- [ ] Data Availability Statement present (DOI links live, and anonymized where reviewers see them)
 
 ## 9. Final gate
 - [ ] Re-read the introduction: is the comparative/institutional contribution unmissable?
-- [ ] Live portal confirmed (Wiley submission system, not legacy ScholarOne)
-- [ ] All 待核实 / volatile items verified against the official author-guidelines page today
+- [ ] Submitting through Wiley Authors, not legacy ScholarOne
+- [ ] All volatile items verified against the official author-guidelines page today

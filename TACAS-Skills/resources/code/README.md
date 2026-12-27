@@ -35,17 +35,17 @@ evaluation.
   **tool-demonstration** paper the artifact is submitted right after the paper and evaluated with
   the PC — a package that does not build on the ETAPS evaluation VM can cost the paper, not just a
   badge (`../../skills/tacas-artifact-evaluation/SKILL.md`).
-- **Design for the clean ETAPS VM.** TACAS artifact evaluation runs inside a provided virtual
-  machine image; pin dependencies, avoid network access at run time, and document expected runtime,
+- **Design for the TACAS VM or Docker.** TACAS 2027 artifacts run on the provided virtual machine or as a
+  Docker image; pin every dependency (network access is allowed only at your own risk), and document
+  expected runtime,
   because "works on my machine" is exactly what the AEC rules out
   (`../../skills/tacas-reproducibility/SKILL.md`).
 - **Badges map to concrete deliverables.** *Available* needs a public DOI-issuing archive (Zenodo/
-  figshare/Software Heritage); *Functional* needs a reproducible run of the paper's claims;
+  figshare/Dryad); *Functional* needs a reproducible run of the paper's claims;
   *Reusable* needs documentation and licensing letting others build on it
   (`../../skills/tacas-artifact-evaluation/SKILL.md`).
-- **Anonymity depends on category.** A **regular research** artifact submitted for review must be
-  anonymized (no owner strings, lab names, or identity-revealing repository URLs); a **tool /
-  case-study** artifact is single-blind and may carry the tool identity
+- **Artifacts need no anonymization.** The TACAS 2027 artifact page says so and tells authors to keep the
+  tool's name; only the regular research **paper** is double-blind
   (`../../skills/tacas-submission/SKILL.md`).
 - **SV-COMP has its own pipeline.** A competition contribution follows the SV-COMP benchmark and
   rule format and its verifier is run by the organizers on the common task set — this is separate

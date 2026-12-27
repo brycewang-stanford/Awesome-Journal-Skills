@@ -9,7 +9,8 @@ Use this after submission, and — more importantly — *before* it. The distinc
 that there is **traditionally no author rebuttal**: reviewer scores and TPC discussion decide, and
 you usually never get a turn to reply. So the "author response" that matters most is the one you
 bake into the PDF. This skill covers the defensive submission, the early-reject checkpoint, the
-post-reject move, and any actual response window a cycle introduces (**待核实** each year).
+post-reject move, and any actual response window a cycle introduces. The INFOCOM 2027 call,
+guidelines, and date list mention no rebuttal (checked 2026-12-27); recheck each year.
 
 ## The response that counts: a self-defending submission
 
@@ -28,7 +29,7 @@ planning to "fix it in the response." At INFOCOM that plan fails silently.
 
 ## Reading an early-reject
 
-INFOCOM's early-reject phase (INFOCOM 2027: 9 Oct 2026) cuts papers before full discussion. Treat
+INFOCOM's early-reject phase (INFOCOM 2027: 9 Oct 2026, now past) cuts papers before full discussion. Treat
 it as signal:
 
 ```text
@@ -53,7 +54,7 @@ round. Read it as "this needs real work," not "this was unlucky."
 
 ## If a cycle introduces a response window (verify first)
 
-Should a given INFOCOM add an author-feedback/rebuttal period (**待核实** — do not assume it),
+Should a given INFOCOM add an author-feedback/rebuttal period (none is stated for 2027 — do not assume it),
 apply the discipline of a scarce turn:
 
 | Pushback | What it signals | Response move |
@@ -61,7 +62,7 @@ apply the discipline of a scarce turn:
 | "The baseline is untuned/unfair" | Soundness doubt | Report the re-run with an equal, documented budget, or justify the choice |
 | "The assumption is unrealistic" | Modeling-validity doubt | Bound the gap empirically or scope the theorem; do not hand-wave |
 | "Doesn't scale beyond a toy topology" | External-validity limit | Point to the largest evaluated size; add one if the format permits |
-| "A proof step is unclear" | Rigor doubt | Give the missing step concisely; point to the appendix/report |
+| "A proof step is unclear" | Rigor doubt | Give the missing step concisely; point to the in-paper appendix (never to an extended report) |
 
 Answer only decision-critical, **verifiable** points; keep it anonymous; do not add claims the
 reviewers could not check.
@@ -77,7 +78,7 @@ reviewers could not check.
 ## Output format
 
 ```text
-[Situation] pre-submission (defensive) / early-reject / final reject / response-window (待核实)
+[Situation] pre-submission (defensive) / early-reject / final reject / response-window (only if the call states one)
 [Defensive audit] <top objection per subarea -> pre-empted in the PDF? yes/no>
 [Early-reject diagnosis] uniform-low / scope / compliance -> action
 [Reroute plan] <SIGCOMM/NSDI | ICNP | ToN/JSAC | resubmit-with-change>

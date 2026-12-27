@@ -11,7 +11,7 @@ simulation cell, or exhibit rarely persuades.
 
 ## SMR's response format
 
-SMR expects authors to **copy each reviewer comment verbatim and respond beneath it** (检索于 2026-06；
+SMR expects authors to **copy each reviewer comment verbatim and respond beneath it** (检索于 2026-12-27；
 以官网为准). Build the response document accordingly:
 
 - One block per comment: the **verbatim comment**, your **response**, and the **exact change** (section,
@@ -19,6 +19,9 @@ SMR expects authors to **copy each reviewer comment verbatim and respond beneath
 - Group nothing silently — every comment gets its own visible block, even if the answer is "see our
   response to Reviewer 2, point 3."
 - Keep a **changelog** at the top summarizing the major revisions so the editor sees the arc quickly.
+- Reviewers see this document, so leave out author information; put anything confidential in a cover letter.
+- Upload a tracked-changes and a clean manuscript. Reviewers see only the clean one by default, so do not
+  refer to tracked changes in the response.
 
 ## Classify each comment, then assign a deliverable
 
@@ -74,7 +77,7 @@ response most likely to draw a second-round rejection.
 ## Output format
 
 ```text
-[Decision] reject / major / minor / conditional accept
+[Decision] reject / revise & resubmit / conditional accept
 [Response format] verbatim-block per comment? yes/no
 [Comment ledger] <comment -> deliverable -> where implemented>
 [Hardest point] <the comment most likely to sink the revision> + plan

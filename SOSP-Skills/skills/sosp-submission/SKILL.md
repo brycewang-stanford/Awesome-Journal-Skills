@@ -1,12 +1,12 @@
 ---
 name: sosp-submission
-description: Use when auditing a SOSP submission for HotCRP readiness, covering the abstract-registration and full-paper deadlines, the 12-page technical-content limit with references excluded, the 7x9-inch two-column format, double-blind rules with paper-ID substitution, conflict declaration under PC-chair audit, and desk-reject triage.
+description: Use when auditing a SOSP submission for HotCRP readiness, covering the abstract-registration and full-paper deadlines, the 12-page technical-content limit with references excluded, the 7x9-inch two-column format, double-blind rules with paper-ID substitution and a renamed system, conflict declaration under PC-chair audit, and desk-reject triage.
 ---
 
 # SOSP Submission
 
 Run this audit before anything is uploaded to the SOSP HotCRP instance. Every number
-below is a 2026-cycle anchor verified on 2026-07-08 against the official CFP and author
+below is a 2026-cycle anchor re-verified on 2026-12-27 against the official CFP and author
 guidelines at `sigops.org/s/conferences/sosp/2026/` and the `sosp26.hotcrp.com`
 deadlines page. SOSP re-issues these rules each year; treat the current cycle's pages
 as controlling and this file as the map of what to check.
@@ -19,8 +19,9 @@ of the anonymized PDF, and conflict screening starts from the registered author 
 
 | Gate (2026 anchors) | Date | What must be final |
 |---|---|---|
-| Abstract registration | March 27, 2026 | Title, abstract, complete author list, topics, conflicts |
-| Full paper upload | April 2, 2026, 7:59:59 AM EDT | Anonymized PDF, optional supplementary document |
+| Abstract registration | March 26, 2026 AoE (March 27, 7:59:59 AM EDT on HotCRP) | Title, abstract, complete author list, topics, conflicts |
+| Full paper upload | April 1, 2026 AoE (April 2, 7:59:59 AM EDT on HotCRP) | Anonymized PDF, optional supplementary document |
+| Author response | June 22-24, 2026 | — |
 | Notification | July 3, 2026 | — |
 | Camera-ready | August 28, 2026 | Shepherd-approved final PDF |
 
@@ -33,8 +34,11 @@ already late.
 - At most **12 pages of technical content** — all text, figures, and tables count.
   **Bibliographic references are not included** in the limit, so never compress the
   bibliography to save space; compress prose instead.
-- 10-point font on 12-point leading, US letter, everything inside a 178 x 229 mm
-  (7 x 9 in) block, two columns separated by 8 mm. Reviewers at this venue have seen
+- 10-point font on 12-point leading, A4 or US letter (the camera-ready is US letter only),
+  everything inside a 178 x 229 mm
+  (7 x 9 in) block, two columns separated by 8 mm. Number all pages
+  and hyperlink in-paper references. The CFP recommends
+  `\documentclass[sigplan,10pt]{acmart}` with `printfolios=true`. Reviewers at this venue have seen
   every margin trick; a format violation reads as an integrity problem, not a typo.
 - Supplementary material goes in a **separate document** and may cover only items that
   are not critical to evaluating the paper (formal proofs, extra analyses,
@@ -46,6 +50,12 @@ already late.
 SOSP asks for a good-faith anonymization effort, judged pragmatically:
 
 - Page one carries the **registered paper ID** where the author block would sit.
+- If your system or project name is already public (arXiv, technical report, talk, social
+  media), the submission **must use a different, anonymized name**. Posting on arXiv is
+  itself explicitly permitted.
+- For a concurrent submission on a related topic, cite an anonymized version, discuss the
+  relation, and email the PC chairs a copy. For a prior workshop paper, upload a copy and
+  a short explanation of the new material through the submission form.
 - No author names, affiliations, acknowledgments, or grant numbers anywhere, including
   in the supplement and PDF metadata.
 - Self-references in third person; do not cite an identifying technical report as "our
@@ -69,8 +79,9 @@ have no basis — naming a PC member as a conflict to dodge a tough reviewer is
 explicitly called out as improper. Papers conflicted with both PC chairs are routed to
 a designated conflict chair. Practical consequences:
 
-- Build the conflict list from real categories (co-authors, advisors, same institution,
-  recent collaboration), and be able to justify every entry if asked.
+- Build the conflict list from the CFP's categories (same institution within two years,
+  PhD advisor/advisee at any time, collaboration within two years, close family), and be
+  able to justify every entry if asked.
 - An undeclared genuine conflict discovered late can poison an otherwise-positive
   review discussion; over-declaration can be reversed by the chairs and damages trust.
 

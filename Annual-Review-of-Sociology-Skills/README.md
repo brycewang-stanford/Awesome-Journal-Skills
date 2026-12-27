@@ -11,18 +11,19 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for **invited review articles** targeted at the **Annual Review of Sociology (ARSoc)** — the Annual Reviews (nonprofit) sociology survey series (founded 1975), whose Editorial Committee commissions authoritative reviews synthesizing sociology subfields (stratification, culture, organizations, networks, race/ethnicity, gender, demography, political and economic sociology) for sociologists across the discipline. Because ARSoc publishes no original empirical findings, the pack replaces identification and replication-package craft with **review craft**: scoping a synthesis-worthy subfield, the commissioning intake route, systematic comprehensive coverage, imposing an analytical spine instead of an annotated bibliography, fairness across schools and methods, who-found-what exhibits, the authoritative-yet-accessible voice that closes on a research agenda, and the transparency of the coverage account.
 
-**Official basis checked 2026-06** (re-check volatile details before delivery): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before delivery): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
 | ARSoc constraint | What it forces |
 |------------------|----------------|
-| Intake | The Editorial Committee **commissions** topics/authors; **unsolicited manuscripts are not accepted** — you pitch a *topic*, not a finished paper |
+| Intake | The Editorial Committee **commissions** topics/authors; **unsolicited manuscripts are not accepted** — you email a short review *proposal* (Annual Reviews takes them for this journal), not a finished paper |
 | Artefact | An **invited review** that synthesizes others' work — no identification strategy, no replication package of your own |
 | Audience | Accessible to **sociologists outside the subfield**, not only specialists |
 | Spine | The contribution is an **analytical framework**, not an annotated bibliography |
 | Balance | Even-handedness across theoretical **schools and methods** (quant, qual, computational, theoretical); no self-promotion |
 | Sibling boundary | Distinct from **ASR / AJS** (primary research), **Sociological Theory** (theory development), and the sister **Annual Review of Psychology / Economics** |
+| Limits | Abstract **150 words** maximum, **up to 6** keywords; article length and reference maximum are set per article by the invitation letter and Production Editor; **no author fees** |
 | Source discipline | Editors, limits, style, and open-access status are cited or marked 待核实 |
 
 ## Quick Start
@@ -83,6 +84,7 @@ This pack ships no `code/` directory: an ARSoc review reports no primary estimat
 - https://www.annualreviews.org/content/journals/soc
 - https://www.annualreviews.org/page/authors/general-information
 - https://www.annualreviews.org/page/authors/editorial-policies
+- https://www.annualreviews.org/page/authors/author-instructions/unsolicited-authors
 
 ## License
 

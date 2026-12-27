@@ -1,6 +1,6 @@
 ---
 name: demog-submission
-description: Use when running the final pre-submission preflight for Demography (PAA / Duke University Press) via ScholarOne Manuscripts — article-type selection, double-blind preparation, word/abstract/highlights/keywords limits, house-style formatting, the $35 submission fee, and the open-access (Subscribe to Open) model. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for Demography (PAA / Duke University Press) via ScholarOne Manuscripts — article-type selection, double-blind preparation, word/abstract/highlights/keywords limits, house-style formatting, the $50 submission fee, and the open-access (Subscribe to Open) model. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (demog-submission)
@@ -18,25 +18,39 @@ with self-identifying references. Verify volatile specifics on the official page
 ## Process facts (verify volatile items on the official page)
 
 - **Owner / publisher:** Population Association of America (PAA) / Duke University Press.
-- **Portal:** **ScholarOne Manuscripts** (since May 31, 2024 — confirm the current submission link).
+- **Portal:** **ScholarOne Manuscripts**, https://mc04.manuscriptcentral.com/dup-dem (since May 31, 2024).
+  You will also complete a **Pre-Submission Author Attestation Form** and a **Relevance to Demography
+  Statement** (seen by the editors only).
 - **Review model:** **double-blind** — avoid self-identifying references; do not name yourself as author.
 - **Article types:** Research Article (<= 8,000 words main text), Research Note (<= 4,000), Commentary
   (<= 2,000). Main-text counts exclude abstract, keywords, footnotes, acknowledgments.
 - **Front matter:** abstract **<= 200 words**; **up to 5 keywords/phrases**; **3-5 highlights** (each a
   complete sentence **<= 85 characters** incl. spaces).
-- **Exhibits:** Articles up to **~8 tables/figures** (recommend **<= 75 references**); Notes **<= 4**
-  (recommend **<= 15 references**); loosely **APA** reference style; Merriam-Webster spelling.
-- **Access model:** **Subscribe to Open (S2O)** — free to readers; **not** an APC journal.
-- **Fees:** **$35 submission fee** at submission (confirmed current 2026-06-22); **$1,000
-  editorial-management fee** at acceptance (waivable; **not** an open-access charge). Re-verify
-  amounts/waiver eligibility on the live page before submission. 待核实.
+- **Element order:** Title; Highlights; Abstract; Keywords; Main text; References; Tables and Figures.
+- **Research Notes** must carry "Research Note" in the title and say so in the abstract.
+- **Exhibits:** Articles **<= 8 tables + figures combined** (recommend **<= 75 references**); Notes and
+  Commentaries **<= 4** (recommend **<= 15 references**); loosely **APA** reference style; Merriam-Webster spelling.
+- **Online appendix:** up to **15** additional tables/figures and **2,500** words of supplemental text,
+  as a separate PDF.
+- **Access model:** **Subscribe to Open (S2O)** — a volume opens only if its threshold is met by March 31
+  (2021-2023 and 2026 are open; 2027 undecided); articles whose corresponding author is at a subscribing
+  institution are guaranteed open. **Not** an APC journal.
+- **Fees:** **$50 submission fee**, nonrefundable, paid at submission (**sole student authors are
+  exempt**); **$1,000 editorial-management fee** at acceptance (waived for authors without institutional
+  or grant support, requested after acceptance; **not** an open-access charge).
+- **Preprints:** allowed. Tell the Editorial Office in the submission letter, do not post an updated
+  version while the paper is under review, and link the preprint to the published version.
+- **AI use:** any AI-assisted analysis, coding, writing or copyediting must be disclosed in **both** the
+  submission cover letter and the Acknowledgments, with tool, version, prompts and role described in the
+  Methods section. AI-generated images need prior editor approval.
 
 ## Preflight checklist
 
 ### Type & length
 - [ ] Article type chosen and its main-text word cap met (Article <= 8,000 / Note <= 4,000 / Commentary <= 2,000)
 - [ ] Abstract **<= 200 words**; **3-5 highlights** each <= 85 chars; **<= 5 keywords**
-- [ ] Tables/figures within the limit (~8 Article / 4 Note); references within recommendation
+- [ ] Tables + figures within the limit (8 Article / 4 Note or Commentary); references within recommendation
+- [ ] Research Note: "Research Note" in the title and identified as such in the abstract
 
 ### Anonymity (double-blind)
 - [ ] No author names, affiliations, or acknowledgments in the manuscript
@@ -52,7 +66,10 @@ with self-identifying references. Verify volatile specifics on the official page
 - [ ] Ethics / human-subjects compliance and disclosures complete
 - [ ] **Data availability statement** drafted; materials staged for a FAIR repository at acceptance
       (see `demog-data-and-reproducibility`)
-- [ ] **$35 submission fee** ready (and waiver path noted if eligible)
+- [ ] Pre-Submission Author Attestation Form and Relevance to Demography Statement ready
+- [ ] AI use (if any) disclosed in the cover letter **and** Acknowledgments, and detailed in Methods
+- [ ] Preprint (if any) flagged in the submission letter
+- [ ] **$50 submission fee** ready (sole student authors are exempt)
 
 ## Automated preflight (run this first)
 
@@ -93,7 +110,7 @@ sees it. Map your type to its caps (confirm current numbers against the journal'
 | Item | Research Article | Research Note | Commentary |
 |------|------------------|---------------|------------|
 | Main-text words | <= 8,000 | <= 4,000 | <= 2,000 |
-| Tables + figures | ~8 | <= 4 | minimal |
+| Tables + figures (combined) | <= 8 | <= 4 | <= 4 |
 | References (recommended) | <= 75 | <= 15 | <= 15 |
 | Abstract / highlights / keywords | <= 200 words / 3-5 (<= 85 chars) / <= 5 | same | same |
 | Double-blind | required | required | required |
@@ -118,7 +135,8 @@ sees it. Map your type to its caps (confirm current numbers against the journal'
 【Exhibits + references】within limits? [Y/N]
 【House style】loosely APA + Merriam-Webster? [Y/N]
 【Data statement】drafted + repo staged? [Y/N]
-【Fees】$35 submission ready (waiver if eligible)? [Y/N]
+【Fees】$50 submission ready (or sole-student exemption)? [Y/N]
+【AI use + preprint】disclosed in cover letter where applicable? [Y/N/NA]
 【Next】await decision -> demog-rebuttal on R&R
 ```
 

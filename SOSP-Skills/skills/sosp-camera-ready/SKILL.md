@@ -6,7 +6,7 @@ description: Use when preparing a SOSP camera-ready after acceptance, working wi
 # SOSP Camera-Ready
 
 Use this between a SOSP acceptance notification and the final-version deadline. The
-2026-cycle anchors (verified 2026-07-08 on the sosp26 HotCRP deadlines page and the
+2026-cycle anchors (re-verified 2026-12-27 on the sosp26 HotCRP deadlines page and the
 official author guidelines): notification July 3, 2026; camera-ready due August 28,
 2026; final papers may use **13 pages of technical content**, and the shepherd may
 approve **one additional page** for a 14-page maximum. References remain uncounted.
@@ -22,6 +22,9 @@ camera-ready. Treat the shepherd as the PC's delegate, not as a copy editor.
   reviewer concern, what will change in the text, and what will not change with a
   one-line reason. Get agreement on scope before rewriting.
 - Batch questions; shepherds are volunteers working around their own deadlines.
+- Need an **appendix**? It sits beyond the page limit but needs a request to the shepherd
+  stating what goes in it and why (due August 7 in 2026), and it must be marked as not
+  peer-reviewed.
 - If you want the extra page, ask early with a concrete use ("the failure-model
   discussion Rev C requested needs ~0.7 pages"), not at upload time.
 - Disagreements about a requested change go through the shepherd to the chairs; never
@@ -61,7 +64,19 @@ pdfinfo final.pdf | grep -iE '^(author|title)'   # metadata should now be real
 
 ## ACM proceedings mechanics
 
-- The ACM rights form arrives per-paper by email after acceptance; the completed rights
+- **Open-access charge.** Since January 1, 2026 all ACM proceedings are open access. The
+  SOSP 2026 CFP states that authors at institutions outside ACM Open pay an APC, at the
+  subsidized 2026 rate of **$250 (ACM/SIG member) or $350 (non-member)**, unless ACM
+  grants a waiver. Check your institution on ACM's participant list before the rights form
+  arrives; that rate was stated for 2026 conferences only. For 2027 ACM conferences the published
+  rate is $500 / $750 (IUI 2027 camera-ready page, read 2026-12-27) — confirm on the SOSP 2027 call.
+- **Final format differs from the submission**: US letter only, and no page numbers,
+  headers, or footers. Fonts must be embedded and Type 1, not Type 3.
+- The final paper and the signed rights form are due on the same day, and each accepted
+  paper needs at least one full (non-student) author registration.
+
+- The ACM rights form is reached through the paper's HotCRP page, and ACM emails the rights
+  text after you complete it; the completed rights
   block text and DOI must be placed in the paper exactly as issued. The title and
   author list on the form must match the PDF character for character.
 - ORCID and author-profile linkage happen through the ACM submission pipeline; make

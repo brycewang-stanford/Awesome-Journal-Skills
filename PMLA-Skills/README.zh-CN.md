@@ -40,6 +40,7 @@ PMLA 的约束既不同于狭窄的专门刊，也不同于社会科学期刊：
 | 篇幅 | **论文 6,000–9,000 词**；含说明性脚注 | Works Cited 与译文不计入字数 |
 | 体例 | 依最新 **MLA Handbook** 的 **MLA 体例**（夹注 + Works Cited） | 非 Chicago/APA；按核心要素模板著录 |
 | AI 披露 | 投稿时须标注一切由 **AI 工具** 生成的内容 | 提前声明 AI 辅助 |
+| 再次投稿 | 不接受此前投过 PMLA 稿件的修改版；距上次投稿不足**一年**可能被直接拒稿 | 一次投出最强的论文 |
 | 特色栏目 | Theories and Methodologies · The Changing Profession · Criticism in Translation · Little-known Documents · 专题特辑 | 投稿前选对栏目 |
 
 易变的具体信息（主编与任期、确切篇幅上限、特色栏目截稿期、会员/费用条款）会变化——未直接核实项在
@@ -49,10 +50,10 @@ PMLA 的约束既不同于狭窄的专门刊，也不同于社会科学期刊：
 ### 栏目类型
 
 - **常规论文（Regular article）**——主力形式；**6,000–9,000 词**，以细读论证一个有意义的问题。
-- **Theories and Methodologies**——就近期研究或某种方法所作的、篇幅较短的及时介入。
-- **The Changing Profession**——论新兴领域与学科现状。
-- **Criticism in Translation**——将一篇重要批评文本译介为英文。
-- **Little-known Documents**——以学术评注呈现的档案新发现。
+- **Theories and Methodologies**——由召集人提案的短文专组，讨论当下议题或近期研究。
+- **The Changing Profession**——同样由召集人提案的短文专组，论新兴领域。
+- **Criticism in Translation**——须先提案：将一篇重要批评文本译介为英文。
+- **Little-known Documents**——须先提案：以学术评注呈现的档案新发现。
 
 ---
 
@@ -111,7 +112,7 @@ pmla-submission
 pmla-revision-and-response
 ```
 
-`pmla-workflow` 是路由器——根据你所处阶段告诉你下一步用哪个技能。若你写的是**特色栏目**
+`pmla-workflow` 是路由器——根据你所处阶段告诉你下一步用哪个技能。若你要提案或参与**特色栏目**
 （Theories and Methodologies、The Changing Profession、Criticism in Translation、Little-known
 Documents），尽早走 `pmla-theory-and-method` 或 `pmla-textual-evidence-and-close-reading`，以契合
 该栏目的期待。

@@ -7,11 +7,14 @@ description: Use when planning a POPL campaign calendar — backward-scheduling 
 
 POPL's seat in the SIGPLAN year is fixed and unforgiving: **submit in July, hear in
 early October, revise and package artifacts in the fall, present in January**. For
-POPL 2027 (verified 2026-07-08): deadline July 9, 2026 AoE; notification October 5,
-2026; symposium January 10-16, 2027, Mexico City. There is no abstract deadline and
-no second call. POPL is a conference — no editor-in-chief, no submission fee; the
-chairs rotate per edition (2027 names 待核实) and publication costs run through
-PACMPL's open-access model, not author-facing page charges in the normal case.
+POPL 2027 (verified 2026-12-27): deadline July 9, 2026 AoE; author response September
+7-10; notification October 5; revision due October 26; final acceptance November 9;
+camera-ready November 30, 2026; symposium January 10-16, 2027, Mexico City. POPL 2028's
+calendar is unpublished (待核实). There is no abstract deadline and
+no second call. POPL is a conference — no editor-in-chief, and the call mentions no submission fee; the
+chairs rotate per edition (2027: General Chair Armando Solar-Lezama, Program Chair Sharon
+Shoham). Publication is open access: free at ACM Open institutions, otherwise a $500 or $750
+ACM charge for 2027 conferences.
 
 ## Backward plan from a July deadline
 
@@ -23,7 +26,7 @@ PACMPL's open-access model, not author-facing page charges in the normal case.
 | 6 | Case studies or prototype evidence frozen (`popl-experiments`) |
 | 4 | Full draft in acmsmall; informal-to-formal ramp reviewed by an outsider |
 | 2 | Mock review by someone who tries to break the theorem, not the prose |
-| 1 | Anonymity sweep of paper + proof archive; correspondence table regenerated |
+| 1 | Anonymity sweep of paper + proof archive; correspondence table regenerated; appendices moved to the supplement; reserve reviewer on TPMS |
 | 0 | HotCRP upload with hours of AoE margin, not minutes |
 
 The distinctive scheduling truth: **theorems do not compress**. An experiment can be
@@ -34,11 +37,12 @@ Freeze the formal core earlier than feels necessary.
 
 October notification opens three parallel tracks that all land before January:
 
-1. **Committee revision** — mandatory, deadline set at notification
+1. **Committee revision** — mandatory; three weeks in the 2027 cycle, October 5 to 26
    (`popl-camera-ready`).
 2. **Artifact evaluation** — by invitation for conditionally accepted papers; the
-   no-admit/no-sorry pass and Zenodo archiving take real days
-   (`popl-artifact-evaluation`).
+   no-admit/no-sorry pass and Zenodo archiving take real days. In 2027 registration closed
+   two days after notification (October 7) and submission a week after (October 12), so
+   build the artifact before the decision (`popl-artifact-evaluation`).
 3. **January logistics** — visa appointment, registration, talk. Mexico City in
    January is an international trip for most authors; start visas the week the
    decision lands.

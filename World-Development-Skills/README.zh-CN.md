@@ -6,7 +6,7 @@
 
 面向 **World Development（World Development）** 投稿的 12 个 agent skills。本包围绕 development studies and development economics across poverty, institutions, sustainability, and policy implementation 设计，帮助稿件区别于 Journal of Development Economics, World Bank Economic Review, Economic Development and Cultural Change, and World Development Perspectives，并强调 development evidence that connects identification to implementation, equity, and institutions。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 

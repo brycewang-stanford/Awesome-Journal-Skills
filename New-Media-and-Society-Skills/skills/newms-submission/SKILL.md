@@ -1,6 +1,6 @@
 ---
 name: newms-submission
-description: Use for the final preflight before submitting a New Media & Society (NM&S) manuscript via Sage Track — word target, abstract, keywords, masking, SAGE Harvard referencing, ethics statement, and ORCID. Runs the checklist; it does not draft content.
+description: Use for the final preflight before submitting a New Media & Society (NM&S) manuscript via Sage Track — word limit, abstract, keywords, mandatory cover letter with AI disclosure, masking, SAGE Harvard referencing, ethics statement, and ORCID. Runs the checklist; it does not draft content.
 ---
 
 # Submission Preflight (newms-submission)
@@ -9,9 +9,8 @@ The last gate before upload. NM&S submits through **Sage Track** at
 `mc.manuscriptcentral.com/nms`. This skill is a mechanical preflight: format, length, masking, and the
 ethics/data statements that an anonymous, ethics-attentive interdisciplinary journal expects. **Verify
 every upload-field prompt on the live SAGE author-instructions page** because details can change.
-As of 2026-09-14: **Crystal Abidin** (Curtin University) and **Christian Katzenbach** (University of
-Bremen) are the co-Editors-in-Chief since July 2026, succeeding Steve Jones (Editor 2006–June 2026).
-Re-verified 2026-09-14; confirm the current masthead on the SAGE editorial-board page before submitting.
+**Crystal Abidin** (Curtin University) and **Christian Katzenbach** (University of Bremen) are the
+co-Editors-in-Chief since July 2026, succeeding Steve Jones. Re-verified 2026-12-27; confirm the current masthead on the SAGE editorial-board page before submitting.
 
 ## When to trigger
 
@@ -21,14 +20,21 @@ Re-verified 2026-09-14; confirm the current masthead on the SAGE editorial-board
 
 ## Hard preflight checklist
 
-- [ ] **Word target 8,000** — *all text including notes, references, tables, and charts*. Submissions
+- [ ] **Original research article** — review articles, book reviews, and special-issue proposals are not
+      accepted.
+- [ ] **Cover letter (mandatory)** — fit with the journal's aims, the paper's novelty, a transparent
+      **AI-use disclosure for all stages** (ideation; data identification, collection, management;
+      analysis; writing), and the all-in word count.
+- [ ] **Word limit 8,000** — *all text including notes, references, tables, and charts*. Submissions
       more than a few hundred words over the target are not considered. Report your count.
 - [ ] **Abstract 150 words**, unstructured, stating purpose, approach, and findings.
-- [ ] **Keywords — at least 4**, after the abstract.
+- [ ] **Keywords — 4 to 10**, after the abstract.
 - [ ] **Masked for anonymous review** — no author names, affiliations, acknowledgments, or
       self-identifying phrasing in the manuscript; provide a separate title page. You may self-cite
       without naming yourself. (Confirm current masking format on the live page.)
 - [ ] **SAGE Harvard referencing** — author-date in text, alphabetical reference list; consistent.
+- [ ] **Title page declarations** — acknowledgments, author contributions, conflicting interest, funding,
+      ethics approval and consent, data availability; keep every heading and write "Not applicable" where so.
 - [ ] **Research-ethics statement** — IRB/ethics approval, consent, anonymization, and (if used) scraping
       method/ToS handled per `newms-transparency-and-data`.
 - [ ] **Data-availability statement** — what is/ isn't shared and why, consistent with consent/ToS.
@@ -41,16 +47,16 @@ Re-verified 2026-09-14; confirm the current masthead on the SAGE editorial-board
 | File | Contents |
 |------|----------|
 | Anonymized manuscript | masked, with abstract, keywords, body, references, tables/figures |
-| Title page (separate) | authors, affiliations, acknowledgments, funding, corresponding-author contact, word count |
+| Title page (separate) | authors, affiliations, corresponding-author contact, acknowledgments, author contributions, funding, conflicts, ethics/consent, data availability |
 | Figures (if separate) | high-resolution, captioned |
 | Supplementary (if any) | clearly limited; not a dumping ground to evade the word target |
-| Cover letter (if invited) | brief fit statement; not required to argue the whole case |
+| Cover letter (**mandatory**) | short: fit and novelty, AI-use disclosure, all-in word count |
 
 ## Volatile specifics to verify
 
 Confirm Sage Track upload fields, optional open-access fee details, and the current masthead on the
 live SAGE pages. See [`../../resources/official-source-map.md`](../../resources/official-source-map.md)
-for the 2026-06-20 official-source baseline.
+for the 2026-12-27 official-source baseline.
 
 ## Worked micro-example (illustrative)
 
@@ -98,13 +104,15 @@ it lists as *not checked* still needs the manual items below.
 - An unmasked manuscript or a forgotten self-identifying acknowledgment
 - Mixed or non-SAGE-Harvard references
 - No research-ethics or data-availability statement on a platform-data study
-- Trusting remembered limits instead of the live page during the editorial transition
+- Trusting remembered limits instead of the live page (the rules changed in 2026)
 
 ## Output format
 
 ```
 【Length】words incl. notes/refs/tables vs. 8,000 target [count]
-【Abstract / keywords】150 words / ≥4 keywords? [Y/N]
+【Article type】original research? [Y/N]
+【Cover letter】fit + AI-use disclosure + word count? [Y/N]
+【Abstract / keywords】150 words / 4–10 keywords? [Y/N]
 【Masked】no identifying info; separate title page? [Y/N]
 【Referencing】SAGE Harvard, consistent? [Y/N]
 【Ethics + data statements】present and accurate? [Y/N]

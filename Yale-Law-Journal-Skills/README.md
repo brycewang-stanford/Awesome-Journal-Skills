@@ -39,7 +39,8 @@ YLJ's constraints differ from a peer-reviewed journal and even from other law re
 | Expedite | **No competitive advantage** at YLJ | An outside offer does not move you up the queue |
 | House style | **Bluebook** + the Journal's own citation requirements | Pinpoint cites; quotations marked; complete apparatus at submission |
 | Verification | **Source-pull** of every footnote on acceptance | Cites must exist, pinpoint, and actually support the sentence |
-| Length (encouraged, incl. footnotes) | **Article < 25k**, **Essay < 15k**, **Forum < 10k**; student **Note ~20k** / **Comment ~7k** | Over-length weighs against acceptance |
+| Length (encouraged, incl. footnotes) | **Article < 25k**, **Essay < 15k**, **Forum < 10k**; student **Note ≤ 20k** / **Comment 4k–8k** (first submission, hard limits) | Over-length weighs against acceptance; over-limit student pieces are not reviewed |
+| Disclosures | One supplementary **[TITLE]_DISCLOSURES** file: conflicts, data, IRB, **AI use** | Prepare it before upload; empirical data go to YLJ's Dataverse within 48 hours |
 | Online companion | **YLJ Forum** (since 2005; relaunched 2014) | Short, timely pieces and responses go online |
 
 Volatile specifics (exact caps per volume, fee, season dates, portal mechanics) change — items not
@@ -50,9 +51,12 @@ directly confirmed are marked **待核实** in [`resources/official-source-map.m
 
 - **Articles** — original scholarship by professional authors; encouraged **< 25,000 words** incl. footnotes.
 - **Essays** — shorter, more pointed professional pieces; encouraged **< 15,000 words** incl. footnotes.
-- **Features** — curated collections / symposium contributions.
-- **Notes & Comments** — long- and short-form scholarship by **Yale Law students** (Notes Development support).
-- **YLJ Forum** — short, timely online pieces and responses; encouraged **< 10,000 words** incl. footnotes.
+- **Features** — **solicitation-only**; YLJ no longer accepts Features submissions.
+- **Book Reviews** — by professors and practitioners, on forthcoming or recent books; encouraged **< 10,000 words** incl. footnotes; proposals accepted.
+- **Notes & Comments** — long- and short-form scholarship by **Yale Law students** (Development Editor support after a Feedback Letter).
+- **YLJ Forum** — short, timely online pieces and responses; encouraged **6,000–10,000 words** incl. footnotes.
+
+> **Intake status (read 2026-12-27):** Volume 136 is closed, including Forum; Volume 137 opens in early 2027.
 
 ---
 

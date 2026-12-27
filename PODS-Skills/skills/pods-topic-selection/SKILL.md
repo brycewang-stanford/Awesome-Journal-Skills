@@ -13,6 +13,10 @@ contribution is a faster system, a benchmark win, or an engineering artifact is 
 rejected as out of scope — that paper is SIGMOD/VLDB/ICDE. PODS reviewers read for a **provable,
 foundational** statement about a cleanly defined model.
 
+The official scope is a little wider than this routing rule: the PODS 2028 call also lists "experimental
+work that sheds light on the scientific foundations of the discipline" and "a rigorous analysis of
+important industry artifacts". Such a paper is in scope, but it must still teach a principle.
+
 ## The routing question that matters most
 
 The decisive question is rarely "is this about databases?" but **"is the contribution a theorem or a
@@ -72,7 +76,7 @@ a half-proved result costs a full cycle even when the topic is perfect.
             subarea -> 3+ recent papers = a reviewer pool exists; 0 = mismatch or ICDT/LICS territory
 [Citations] is your bibliography majority PODS/ICDT/LICS/TODS/JACM, or majority SIGMOD/VLDB?
             -> majority systems venues => reviewers may read you as a systems paper; reframe the intro
-[Calendar]  PODS runs two cycles a year; compare the next PODS cycle with ICDT's and the systems
+[Calendar]  PODS runs two cycles a year (next: PODS 2028 Cycle 1, paper Jun 2, 2027); compare the next PODS cycle with ICDT's and the systems
             deadlines, and route to the nearest honest fit rather than idling
 ```
 

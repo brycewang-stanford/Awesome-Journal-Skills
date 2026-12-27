@@ -11,7 +11,7 @@ description: Use when deciding whether a question is a genuinely spatial, urban-
 - The paper sits on a boundary with **RSUE, Journal of Regional Science, JEG (OUP), or JPubE** and you must decide where it belongs
 - A reviewer or coauthor asks "why is this urban economics?" and the answer is thin
 - You have a clean result but no urban *mechanism* — only a geographic correlation
-- You are choosing between a full JUE article and the short-paper **JUE: Insights** track
+- You are choosing between a full JUE article and the short-paper **JUE Insight** track
 
 ## Is this a JUE paper? The spatial-mechanism test
 
@@ -34,7 +34,7 @@ JUE publishes work where **space is constitutive of the economics**, not a label
 ## Choosing the article format
 
 - **Full JUE article** — a complete contribution: design, mechanism, magnitudes, robustness, policy reading.
-- **JUE: Insights** — a focused, well-identified short result. Cap ≤6,000 words and ≤5 exhibits (each exhibit below five buys +200 words; a zero-exhibit paper ≤7,000 words) (检索于 2026-06；以官网为准). Use it for a single sharp finding (a clean policy evaluation, a measurement contribution) that does not need a full model. The track was launched to publish timely, tightly-identified short papers; do not pad a Insights-sized result into a full article to look weightier.
+- **JUE Insight** (title prefix "JUE Insight:") — a focused, well-identified short result. Cap ≤6,000 words and ≤5 exhibits (each exhibit below five buys +200 words; a zero-exhibit paper ≤7,000 words) (检索于 2026-12-27；以官网为准). Use it for a single sharp finding (a clean policy evaluation, a measurement contribution) that does not need a full model. The track was launched to publish timely, tightly-identified short papers; do not pad a Insights-sized result into a full article to look weightier.
 
 ## What gets desk-rejected at JUE
 
@@ -46,7 +46,7 @@ JUE is a high-volume field flagship and the editors desk-reject freely. The recu
 - **Identification not credible for space** — a cross-location OLS that any urban referee will read as sorting, presented as causal.
 - **Stale question with no new angle** — re-confirming a well-established urban regularity without moving the frontier.
 
-## Timeliness and the JUE: Insights niche
+## Timeliness and the JUE Insight niche
 
 The Insights track was built for results that are sharp and timely — a clean evaluation of a recent policy, a measurement contribution, a decisive null. If your finding is one well-identified estimate that does not need a model and would lose force if delayed by a multi-year full-article cycle, Insights is the right home. Reserve the full article for contributions that need a model, a battery of mechanisms, or a quantitative-spatial counterfactual. Misjudging this — padding an Insights result or compressing a full contribution — is itself a fit error referees notice.
 
@@ -60,7 +60,7 @@ A team has clean admin data showing firms near a new university campus pay highe
 - [ ] The paper engages spatial equilibrium / reallocation rather than assuming a closed location
 - [ ] The marginal contribution is more than "X affects an urban outcome"
 - [ ] The sibling boundary (RSUE / JRS / JEG / JPubE / AEJ:Applied) is explicitly resolved
-- [ ] Format chosen (full article vs JUE: Insights) matches the scope of the result
+- [ ] Format chosen (full article vs JUE Insight) matches the scope of the result
 - [ ] The urban-policy or theory audience who would cite this paper is identifiable
 - [ ] The spatial resolution the design needs exists and is accessible (and depositable)
 - [ ] The result is not a known urban regularity re-confirmed with no new angle
@@ -70,7 +70,7 @@ A team has clean admin data showing firms near a new university campus pay highe
 - A national/firm-level result run on county or city data with no spatial mechanism ("geographic data ≠ urban economics")
 - Ignoring that agents re-sort, so the estimated effect double-counts or omits general-equilibrium reallocation
 - Pitching to JUE a paper whose real contribution is a tax design (→ JPubE) or a spatial-econometrics method (→ RSUE)
-- Forcing a thin result into a full article when JUE: Insights fits better, or vice versa
+- Forcing a thin result into a full article when JUE Insight fits better, or vice versa
 - Claiming "first paper to study X city" as if novelty of setting were novelty of contribution
 
 ## Data-availability shapes feasibility — decide early
@@ -82,7 +82,7 @@ Urban questions are often constrained by what geography you can observe. Before 
 ```text
 【Spatial mechanism】one sentence — what space does in the economics
 【JUE vs sibling】JUE / RSUE / JRS / JEG / JPubE / AEJ:Applied + one-line reason
-【Format】full article / JUE: Insights
+【Format】full article / JUE Insight
 【Marginal contribution】mechanism / design / data / magnitude (pick the real one)
 【Equilibrium engagement】how reallocation is handled
 【Next skill】jue-literature-positioning

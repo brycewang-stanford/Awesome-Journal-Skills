@@ -22,8 +22,8 @@ description: Use when planning the response-to-referees after a Review of Econom
 - **Re-run and re-archive.** If you change the model, calibration, or estimation, **re-run everything** and
   update the data/code archive (and its readme.txt: seeds, execution order, runtime), since RED's code-first
   culture means reviewers expect the archive to track the revision.
-- **Fee note.** A **second-or-later resubmission is exempt from the submission fee** — the review clock,
-  not a new fee, governs the next round.
+- **Fee note.** The **first resubmission after an invitation to revise pays a new submission fee** (USD 195, or
+  USD 100 if every coauthor is a full-time student). Only the **second and later resubmissions are free**.
 - **Disagree respectfully, with evidence.** Where you decline a change, give a model-based or quantitative
   reason (a robustness result, an accuracy check, a theoretical argument), not just an assertion.
 
@@ -33,13 +33,13 @@ description: Use when planning the response-to-referees after a Review of Econom
 - [ ] Model/quantitative concerns addressed first; every change cross-referenced to the manuscript
 - [ ] Code/data archive re-run and updated to match the revision
 - [ ] Declined requests answered with quantitative/theoretical evidence
-- [ ] Resubmission handled as fee-exempt
+- [ ] Fee checked: first invited resubmission pays again; second or later is free
 
 ## Anti-patterns
 
 - A single undifferentiated reply that blurs the two referees' distinct concerns
 - Revising the model but not re-running or re-archiving the code
-- Treating a resubmission as if it requires a new fee
+- Assuming the first resubmission is free: review does not start until its fee is paid
 - Brushing off a substantive identification/accuracy concern instead of confronting it
 
 ## Rerun rule

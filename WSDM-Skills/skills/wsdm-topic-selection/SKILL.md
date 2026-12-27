@@ -34,15 +34,17 @@ Projects strong on one adjective route elsewhere: principled-only theory
 toward theory-friendly venues, practical-only system reports toward industry
 tracks or applied venues.
 
-## Scope coverage check (2026 CFP areas)
+## Scope coverage check (2027 CFP areas)
 
-The 2026 call organized scope roughly as: web search (including query
-analysis, evaluation, user behavior and log analysis, and explicitly "Search
-with Foundation Models"); web mining and content analysis (including
-recommender systems, crawling/indexing); social networks (link prediction,
-community detection, computational social science, influence, trust); fairness,
-accountability, and explainability for ranking, recommendation, and ads; and
-conversational search and assistants. If the project needs a paragraph of
+The 2027 call lists ten areas: web search (including query analysis, evaluation,
+user behavior and log analysis); web mining and content analysis (including
+classic and agentic recommender systems, crawling/indexing); foundation models and
+agentic systems (LLMs for web tasks, web and GUI agents, memory, continual
+learning); web of things, ubiquitous and mobile computing; privacy, fairness,
+interpretability; social networks (link prediction, community detection,
+computational social science, influence, trust); intelligent assistants;
+crowdsourcing and human computation; information integrity; and emerging and
+creative applications. Papers unrelated to the main theme are desk-rejected. If the project needs a paragraph of
 throat-clearing to sound like one of these, note that as a fit warning.
 
 ## Routing table
@@ -66,7 +68,7 @@ that need explaining; (3) calendar position (`wsdm-workflow` maps the chain).
 ## Selectivity realism
 
 Anchor numbers: WSDM 2025 accepted just over 100 of more than 600 submissions
-(~16-17%). Single-track capacity keeps the program small by design. Honest
+(~16-17%). WSDM 2027 adds a poster-only Findings tier below the main program. Honest
 self-assessment questions before committing the August slot:
 
 ```text
@@ -80,7 +82,8 @@ self-assessment questions before committing the August slot:
 
 Blank boxes at question 1-3 usually mean the project is a neighbor-venue paper
 wearing WSDM formatting. A weak answer at 6 with strong answers elsewhere
-suggests the short-paper track (since 2026) over the long track.
+suggests the short-paper track (since 2026) over the long track, or a paper likely
+to land in Findings.
 
 ## Routing vignettes (fictional)
 
@@ -103,9 +106,9 @@ suggests the short-paper track (since 2026) over the long track.
 
 ## Foundation-model-era fit
 
-LLM work is in scope only through the web lens - the 2026 CFP names "Search
-with Foundation Models" and the 2026 Industry Day theme was LLMs and agentic
-AI in industrial settings. The test: does the contribution concern how
+LLM work is in scope only through the web lens - the 2027 CFP has a full "Foundation
+Models and Agentic Systems" area, and one of the two 2027 Industry Day themes is
+foundation models and agentic systems in industrial settings. The test: does the contribution concern how
 foundation models *interact with web-scale search, recommendation, or user
 behavior* (retrieval-augmentation for search, LLM-based ranking or judgment,
 agentic browsing, synthetic-content effects on ranking ecosystems)? A prompt
@@ -117,7 +120,7 @@ word "search" in its title.
 ```text
 [Gate 1] web/social data is the object of study: pass / fail (reason)
 [Gate 2] practical + principled both present: pass / weak adjective named
-[Scope area] 2026-CFP area matched: <area or none>
+[Scope area] current-CFP area matched (2027 list above): <area or none>
 [Routing] WSDM / <neighbor> with tie-breaker rationale
 [Track] long / short / demo / cup / defer a year
 [Confidence] choose-this-paper reason in one sentence

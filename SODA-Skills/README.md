@@ -10,7 +10,9 @@ submission for HotCRP, surviving lightweight double-blind review and the
 three-day September rebuttal, and converting an October acceptance into a SIAM
 proceedings entry and a January talk.
 
-Official basis checked on **2026-07-08**: the SIAM SODA 2027 conference and
+SODA 2027 rules re-checked on **2026-12-27** (Wayback Machine snapshots and search
+renderings, since `siam.org` still refuses direct fetches). Original basis, checked on
+**2026-07-08**: the SIAM SODA 2027 conference and
 submissions pages, the `soda27.hotcrp.com` site, the SIAM ALENEX 2027 and SOSA
 2027 pages, SIAM epubs proceedings volumes (2021-2026), dblp series records, and
 institutional best-paper announcements. Direct fetches of `siam.org`,
@@ -36,6 +38,9 @@ mistakes made by authors arriving with other venues' habits:
 - **Lightweight double-blind.** No names or affiliations on the PDF — but arXiv
   posting and talks stay explicitly permitted, and important references
   (including your own) must not be omitted or anonymized.
+- **AI use is disclosed in the Acknowledgements.** Anything beyond grammar and style
+  editing must be declared there — tool, use, and content affected — so an anonymized
+  submission may still need that section.
 - **A short rebuttal exists.** Reviews reach authors by September 1, 2026;
   responses are due September 4. Three days — preparation is an August
   activity, not a September one.
@@ -68,7 +73,7 @@ mistakes made by authors arriving with other venues' habits:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten primary sources plus award sources, with URLs and access dates; verified 2027-cycle facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten primary sources plus award sources, with URLs and access dates; verified 2027-cycle facts; the access-method note; the machine-readable submission rules; the explicit 待核实 list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces and the five author-side verification passes to run before upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Four attribution-verified best-paper-level SODA exemplars (2021-2025) across four problem lanes, each with a self-check question, plus the venue-verification recipe. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional dynamic-data-structure abstract and overview opening rebuilt before → after for SODA's two readers. |
@@ -116,8 +121,8 @@ SODA-Skills/
 
 ## 2027-cycle anchor facts (snapshot, not permanent rules)
 
-- SODA 2027: **Philadelphia, January 24-27, 2027**; by edition count the 38th
-  (2025 = 36th, 2026 = 37th, both verified; 2027 derived).
+- SODA 2027: **Philadelphia, January 24-27, 2027**; the 38th edition
+  (stated on its HotCRP site).
 - Papers due **July 9, 2026, anywhere on Earth**, via `soda27.hotcrp.com`.
 - Reviews to authors by **September 1, 2026**; responses due **September 4**;
   decisions and final-version instructions **October 2026**.
@@ -126,6 +131,10 @@ SODA-Skills/
   deviations risk summary rejection.
 - Review model: fairly **lightweight double-blind**; arXiv/talks free;
   important references never omitted or anonymized.
+- PC co-chairs: Pankaj K. Agarwal and Kamesh Munagala (Duke University).
+- Only the abstract, references and first ten pages are sure to be read; no simultaneous
+  submission to another conference with published proceedings.
+- All speakers must register; no remote or pre-recorded talks.
 - Co-located: **ALENEX 2027** (Jan 24-25; papers July 20, 2026; artifacts
   Sept 11; AE results by Oct 16) and **SOSA 2027** (Jan 25-26; papers
   Aug 6, 2026). ANALCO, the former third satellite, last appears in dblp
@@ -142,8 +151,7 @@ Three classes of statement, kept distinguishable throughout the skills:
 2. **Reported facts** — from credible secondary sources and labeled as such
    (e.g., the 2026 PC chair's record-submission announcement).
 3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions
-   (2027 PC chairs, camera-ready mechanics, registration duties, proceedings
-   access terms).
+   (camera-ready mechanics, proceedings access terms, the whole SODA 2028 cycle).
 
 Any statement presenting class 2 or 3 as class 1 is a bug; fix it against the
 live SIAM pages.
@@ -156,8 +164,8 @@ live SIAM pages.
   deadline-sensitive advice.
 - The rebuttal is recent house practice (institutionalized by 2026), not ancient
   tradition: confirm its dates and mechanics each cycle rather than assuming.
-- Camera-ready page allowances, SIAM macros, and registration rules ship with
-  acceptance emails and remain 待核实 here — never invent them.
+- Camera-ready page allowances and SIAM macros ship with acceptance emails and remain
+  待核实 here — never invent them.
 - When adding exemplars, follow the recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md): dblp plus
   the epubs DOI, because the SODA/STOC/FOCS boundary is where memory

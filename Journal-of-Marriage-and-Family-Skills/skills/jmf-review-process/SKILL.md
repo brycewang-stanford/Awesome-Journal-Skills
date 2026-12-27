@@ -23,7 +23,7 @@ optional. Use the current NCFR pages for live editor roster, portal, and timelin
    (see `jmf-submission`).
 2. **Editorial handling.** An editor (or designate) screens the manuscript and, if it proceeds,
    identifies reviewers — typically **three** specialists in the topic or method, who are given about
-   **21 days** to complete a review (figures per NCFR editorial-process pages; confirm current).
+   **21 days** to complete a review. About **35%** of submissions are rejected at the screening stage.
 3. **What reviewers weigh.** Family-science contribution and significance; framework and hypotheses;
    appropriateness of design and analysis (including selection and non-independence); clarity; and fit
    with JMF's scope. The **abstract** matters: reviewers are invited on it, so a clear structured

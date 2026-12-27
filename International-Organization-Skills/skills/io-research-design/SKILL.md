@@ -46,7 +46,8 @@ section that matches your work.
 ## Formal-empirical linkage (a core IO design)
 - Make the **empirical test follow from the model's comparative statics**, not a loose analogy.
 - Distinguish predictions **unique to your model** from those shared with rival IR theories.
-- Plan the **proof appendix** the IO editorial staff will verify before final acceptance.
+- Complete the **proof appendix** before first submission (IO requires full proofs then); IO staff verify
+  it before final acceptance.
 
 ## The adjudication test (IO-specific)
 

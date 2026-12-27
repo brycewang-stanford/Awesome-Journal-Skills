@@ -7,7 +7,7 @@ description: Use when choosing suggested and excluded referees for a Nature Geos
 
 ## When to trigger
 
-- The Editorial Manager form asks for suggested / excluded reviewers
+- The submission form or cover letter asks for suggested / excluded reviewers
 - You want to anticipate the objections a Nature Geoscience referee will raise and address them in advance
 - A prior manuscript was declined and you are rethinking who reviews it
 - You are coordinating the cover-letter referee section (see `ngeo-cover-letter`)
@@ -64,8 +64,8 @@ Anticipate the standard Nature Geoscience referee moves and disarm them in advan
 - [ ] Excluded referees (if any) have a brief, factual, professional rationale
 - [ ] The exclusion list is short (within any journal cap)
 - [ ] The manuscript already pre-empts the top objections (breadth, grounding, uncertainty)
-- [ ] Cover-letter referee section is consistent with the Editorial Manager form
-- [ ] Double-blind opt-in decision made and manuscript anonymised if chosen
+- [ ] Cover-letter referee section is consistent with the submission form
+- [ ] Double-anonymized opt-in decision made and manuscript anonymised if chosen
 
 ## Anti-patterns
 
@@ -87,4 +87,4 @@ Anticipate the standard Nature Geoscience referee moves and disarm them in advan
 【Next】ngeo-submission (enter referees) → later ngeo-revision
 ```
 
-> Referee counts, exclusion caps, and double-blind mechanics evolve — verify on the official Nature Geoscience author pages (Checked: 2026-07-16).
+> Referee counts, exclusion caps, and double-anonymized mechanics evolve — verify on the official Nature Geoscience author pages (re-verified 2026-12-27).

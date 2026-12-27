@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "current-anthropology-skills",
   "version": "1.2.0",
-  "description": "An opinionated agent skill stack for manuscripts targeted at Current Anthropology (CA), the transnational all-subfields journal whose Major Articles receive the CA✩ comment-and-reply Treatment, published by the University of Chicago Press for the Wenner-Gren Foundation.",
+  "description": "An opinionated agent skill stack for manuscripts targeted at Current Anthropology (CA), the transnational all-subfields journal whose Major Articles can receive the CA✩ comment-and-reply Treatment, published by the University of Chicago Press for the Wenner-Gren Foundation.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

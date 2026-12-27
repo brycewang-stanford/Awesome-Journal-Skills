@@ -1,7 +1,7 @@
 # ACM SoCC Reproducibility-Package Code Adapter
 
 This directory routes SoCC authors to the repository-level shared tooling. It stays deliberately
-thin: SoCC-specific *policy* (the two-round calendar, dual-anonymous review, the joint
+thin: SoCC-specific *policy* (the round calendar, dual-anonymous review, the joint
 SIGMOD+SIGOPS scope, ACM badging) lives in the skills and in
 [`../official-source-map.md`](../official-source-map.md); reusable *tooling* lives in the shared
 kits so packs do not carry diverging copies.
@@ -45,8 +45,8 @@ evaluation.
   (`../../skills/socc-supplementary/SKILL.md`, `../../skills/socc-camera-ready/SKILL.md`).
 - **ACM badges are the target where the edition offers evaluation.** A DOI-issuing archive
   (Zenodo / figshare / Software Heritage), an open license, and evaluator-proof reproduction docs
-  target the ACM Available / Functional / Reusable / Reproduced badges; **whether SoCC runs a
-  dedicated artifact-evaluation track for a given edition is 待核实** — confirm on the current call
+  target the ACM Available / Functional / Reusable / Reproduced badges; **no SoCC
+  2026 page announced an artifact-evaluation track** — confirm on the current call
   (`../../skills/socc-artifact-evaluation/SKILL.md`).
 
 This is not the econometrics/Stata kit used by the journal packs in this repository, and SoCC

@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "hpca-skills",
   "version": "1.2.0",
-  "description": "Depth pack for HPCA manuscript planning, the July submission gate, double-blind review and rebuttal/revision, IEEE reproducibility badging, and the February/March camera-ready and talk.",
+  "description": "Depth pack for HPCA manuscript planning, the July submission gate, double-blind review and rebuttal/revision, IEEE reproducibility badging, the IEEE camera-ready, and the winter talk.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

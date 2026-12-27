@@ -7,7 +7,7 @@ description: 在为《模式识别与人工智能》(Pattern Recognition and Art
 
 本技能帮助为《模式识别与人工智能》(Pattern Recognition and Artificial Intelligence, PR&AI) 撰写
 审稿答复与修回说明。本刊多轮修回为常态，较大修改可能重新送审，答复质量直接影响再审结论。事实核验
-日期 2026-07-09，见 `resources/official-source-map.md`。
+日期 2026-12-27，见 `resources/official-source-map.md`。
 
 ## 一、答复信总原则
 
@@ -18,6 +18,9 @@ description: 在为《模式识别与人工智能》(Pattern Recognition and Art
 - **专业礼貌**：对批评保持建设性语气，即使不同意也以证据讨论。
 
 ## 二、答复信结构模板
+
+> 官网下载中心有《修改说明格式》：逐条写明 1) 修改建议或问题；2) 作者的答复或修改；3) 答复或修改内容在文中的
+> 具体位置；末尾须**所有作者签字**并注明日期。以该格式为准，下面的模板供组织内容参考。
 
 ```
 尊敬的编辑与各位审稿专家：
@@ -71,7 +74,7 @@ description: 在为《模式识别与人工智能》(Pattern Recognition and Art
 
 ## 七、时间与沟通
 
-- 在编辑部给定的修回期限内提交；确需延期，提前经系统/邮箱 `bjb@iim.cas.cn` 沟通。
+- 在编辑部给定的修回期限内提交；确需延期，提前经系统/邮箱 `bjb@iim.ac.cn` 沟通。
 - 修回材料通常含：答复信、标记修订稿、干净修订稿（以系统要求为准）。
 
 ## 八、与审稿意见类型对应

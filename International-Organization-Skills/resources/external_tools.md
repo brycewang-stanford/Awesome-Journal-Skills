@@ -98,17 +98,17 @@ licenses and current access terms before use, and verify any IO-specific policy 
 ## 6. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **Editorial Manager** — confirm current URL on the official page |
+| Submission portal | **Editorial Manager** (`https://www.editorialmanager.com/io`); all co-authors need accounts |
 | Owner / publisher | **IO Foundation** / **Cambridge University Press** |
 | Review model | **Double-blind** — anonymize the manuscript; third-person self-citation |
 | Article types | Research Article **≤ 14,000 words** · Research Note **≤ 8,000** · Essay **≤ 10,000** (incl. tables/figures/notes; excl. bibliography) |
 | Supplementary material | **Should rarely exceed twenty pages**, especially at initial submission |
-| Data policy | Data/code **requested at conditional acceptance**; **IO staff verify quantitative results + formal proofs before final acceptance**; deposit to **IO Dataverse**; **Data Availability Statement** required |
-| Submission fee | None stated (verify); any open-access APC handled by Cambridge after acceptance |
+| Data policy | **Proofs, survey instruments, and protocols at initial submission**; data/code **requested at conditional acceptance**; **IO staff verify quantitative results + formal proofs before final acceptance**; deposit to **IO Dataverse**; **Data Availability Statement** required for quantitative articles |
+| Submission fee / APC | No submission fee listed; hybrid journal, optional Gold OA APC £2,610 / US $3,655 plus tax |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editors, exact caps, abstract limit, fee/APC, policy wording) on the
-   official Cambridge/IO pages — they change; unverified items are marked 待核实.
+   official Cambridge/IO pages — they change (last checked 2026-12-27).
 2. **Center the international level** — IO is an IR-specialist journal; the international or cross-border
    phenomenon must be a **major cause or effect**, not context for a domestic-politics paper.
 3. **Anonymize properly** — IO is double-blind; strip metadata and cite your own work in the **third

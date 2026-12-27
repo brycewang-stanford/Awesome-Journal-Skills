@@ -20,7 +20,7 @@ WBER exhibits serve **two readers at once**: the applied economist who checks th
 ## Building exhibits that work
 
 - **One question per exhibit.** A table that answers "is the design valid?" should not also try to answer "how big is the effect?" Split them.
-- **Report SEs / CIs, never asterisks.** WBER, like serious applied journals, expects standard errors (and ideally confidence intervals) so readers judge magnitude and precision, not a star count. Note the clustering level in the table.
+- **Report SEs / CIs, not just asterisks.** This is craft advice — the WBER guidelines contain no rule on significance stars — but standard errors (and ideally confidence intervals) let readers judge magnitude and precision, not a star count. Note the clustering level in the table.
 - **Translate to policy units in the table or note.** Beside the coefficient, give the effect as a share of the control mean, a percentage-point change, or a cost-effectiveness figure. State the units and the baseline.
 - **Figures for designs and dynamics.** Event-study leads/lags, RD scatter with fitted lines and bins, and dose-response curves belong in figures — they show pre-trends, manipulation, and functional form at a glance.
 - **Self-contained notes.** Each note states the sample, the data source (LSMS/DHS/admin), the estimator, the clustering, and the units. A practitioner skimming exhibits should understand the paper without the text.
@@ -60,7 +60,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 ## Checklist
 
 - [ ] Each exhibit answers exactly one question
-- [ ] SEs / CIs reported; no significance asterisks; clustering level stated
+- [ ] SEs / CIs reported, not stars alone (craft advice, not a WBER rule); clustering level stated
 - [ ] Headline effect translated into policy units (share of mean / pp / cost per outcome)
 - [ ] Design diagnostics (balance / pre-trends / density / first stage) shown as exhibits
 - [ ] Event-study, RD, and dose-response shown as figures, not buried in tables
@@ -93,7 +93,7 @@ If either reader is lost, the exhibit set has failed. The note line is the bridg
 
 ```text
 【Exhibit inventory】design / main / mechanism / cost — one question each
-【Inference display】SE/CI shown, no asterisks, clustering noted? [Y/N]
+【Inference display】SE/CI shown (not stars alone), clustering noted? [Y/N]
 【Policy-unit translation】effect as share of mean / pp / cost per outcome? [state]
 【Figures】event-study / RD / dose-response as figures? [Y/N]
 【Self-contained notes】source + estimator + clustering + units? [Y/N]

@@ -7,10 +7,12 @@ description: Use when preparing an accepted MLSys paper for publication on proce
 
 Use this after an MLSys acceptance. Two things make this venue's post-acceptance phase
 unusual: proceedings are published on the conference's own open archive
-(proceedings.mlsys.org, no publisher paywall and no APC), and the artifact-evaluation
+(proceedings.mlsys.org, no publisher paywall; no call read states a publication charge), and the artifact-evaluation
 deadline lands in the same post-notification stretch — in 2026, notifications came
 January 25-26 and AE submissions were due March 8, so camera-ready and artifact packaging
-compete for the same weeks. Plan them as one project.
+compete for the same weeks. Plan them as one project. For MLSys 2027 (June 21-25, Bellevue)
+notifications are published as March 16 (dates page) or February 28 (archived call), and no
+2027 AE call or camera-ready page exists yet (checked 2026-12-27).
 
 ## Post-acceptance timeline (2026-cycle anchors)
 
@@ -19,7 +21,7 @@ compete for the same weeks. Plan them as one project.
 | Notification | January 25-26, 2026 | — |
 | Camera-ready deadline | 待核实 — appears in the decision email, not verified on a public page | Missing it silently drops the paper's polish window |
 | Artifact submission to AE site | March 8, 2026 | Same people who owe the camera-ready |
-| AE review window | March 8 - April 8, 2026 | Authors answer AE questions anonymously |
+| AE work and results | March 8 - April 8; results April 16, 2026 | Evaluators are anonymous, authors are not |
 | Conference | May 18-22, 2026, Bellevue | Speaker travel, visas |
 
 The camera-ready page allowance for accepted papers could not be verified from public
@@ -66,8 +68,11 @@ pdfinfo camera_ready.pdf | grep -iE 'author|title'
 - Source files if the instructions require them (待核实 per cycle).
 - Abstract and title in the conference system matching the PDF exactly — these feed the
   proceedings page and the schedule.
-- Artifact Appendix aligned with the AE submission, so the paper's pointers and the
-  evaluated artifact do not diverge.
+- If the artifact earned at least one badge, the 2026 AE call required adding **the badges and
+  the Artifact Appendix to the camera-ready paper**, with unnecessary or confidential
+  information removed.
+- The AI Usage Disclosure section (mandatory at submission in 2027), updated for changes made
+  since; whether it stays in the published version is 待核实.
 - Whatever copyright or release form the decision email specifies (待核实; MLSys's own
   proceedings model means this may be lighter than ACM/IEEE norms — read, don't assume).
 
@@ -101,20 +106,20 @@ what you submit, so errors fossilize:
 
 ## Registration and presentation logistics
 
-- Verified: authors of accepted papers get a two-week window of access to reserved
-  registration tickets (mlsys.org registration FAQ), protecting them if the conference
-  sells out — but the window expires, so register inside it.
+- Verified: if the conference sells out, authors of accepted papers get a two-week window of
+  access to reserved registration tickets (mlsys.org registration FAQ) — the window expires,
+  so register inside it.
 - Whether at least one author must present in person, and any remote-presentation
-  fallback, could not be verified for 2026 (待核实) — confirm from the decision email
+  fallback, could not be verified for 2026 or 2027 (待核实) — confirm from the decision email
   before anyone declines travel.
 - Prepare the talk/poster against the conference's published session format; MLSys mixes
   academic and industry audiences, so lead the talk with the measured bottleneck, not
   related work.
-- Visa timelines are the silent killer for a late-May US conference with late-January
+- Visa timelines are the silent killer for a US conference about three to four months after
   notification; the presenting author's travel paperwork starts the week of acceptance,
   and a backup presenter is named at the same time.
-- Budget the trip against the venue's hotel block early — the 2026 edition ran in a
-  single conference hotel (Hyatt Regency Bellevue), where blocks sell out before
+- Budget the trip against the venue's hotel block early — the 2026 and 2027 editions
+  use a single conference hotel (Hyatt Regency Bellevue), where blocks sell out before
   camera-ready season ends.
 
 ## Output format

@@ -11,17 +11,15 @@ first-deadline reject may return at the second deadline **only with a substantiv
 and its evidence bar is written in the language of the platform — **energy per operation, duty
 cycle, on-device latency and memory, sensor ground truth, and long-term deployment**.
 
-Official basis checked on **2026-07-09**: the SenSys landing and Call-for-Papers pages on
-`sensys.acm.org` (2026 and 2027), the per-edition HotCRP sites, the SenSys artifact-evaluation
-and Test-of-Time pages, and dblp / the ACM Digital Library for exemplar verification. Direct
-fetches of `sensys.acm.org`, `hotcrp.com`, and `dblp.org` returned **HTTP 403** in the
-verification environment, so every fact below was read through search-engine renderings of the
-exact official URLs and cross-checked; the full trail — including everything still marked
-待核实 — is in [`resources/official-source-map.md`](resources/official-source-map.md).
+Official basis re-checked on **2026-12-27** by direct fetch: the SenSys 2027 home, Call-for-Papers,
+Call-for-Artifacts and committee pages on `sensys.acm.org`, the 2026 pages, the HotCRP sites, the
+Test-of-Time page, and the CPS-IoT Week 2027 site. dblp and the ACM Digital Library, used for
+exemplar verification, were last read on 2026-07-09. The full trail — including everything still
+marked 待核实 — is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes SenSys unlike its siblings
 
-Verified for the 2026 edition and the open 2027 cycle; these mechanics drive most of the advice
+Verified for the 2026 edition and the 2027 cycle (both 2027 deadlines have passed); these mechanics drive most of the advice
 in the skills and most of the missteps by authors arriving from a single-deadline or an ML/theory
 venue:
 
@@ -32,7 +30,8 @@ venue:
 - **Two deadlines per cycle, each a self-contained round.** SenSys runs two submission deadlines;
   each is fully reviewed on its own. A paper rejected at the first deadline may enter the second
   **only with a substantive revision and a "Response to Reviewers" statement** mapping each
-  concern to a specific change — the resubmission is a contract, not a fresh coat of paint.
+  concern to a specific change — the resubmission is a contract, not a fresh coat of paint. It is
+  re-reviewed as a new submission; there is no major-revision channel.
 - **Energy is the headline metric.** SenSys reviewers expect power and energy reported with a
   **named measurement method** — source-meter, shunt, or power monitor, with sampling rate and
   wake/sleep boundaries — not the adjectives "lightweight" or "low-power."
@@ -60,7 +59,7 @@ venue:
 | [`sensys-related-work`](skills/sensys-related-work/SKILL.md) | Sweep the sensing/embedded/IoT/on-device-AI lanes, prove venues via dblp/ACM DL against the MobiCom/NSDI/IPSN misattribution traps, and self-cite blind-safely. |
 | [`sensys-experiments`](skills/sensys-experiments/SKILL.md) | Design the real-hardware evaluation: energy and low-power measurement, testbed and deployment realism, sensor ground truth, on-device latency/memory, and honest baselines. |
 | [`sensys-reproducibility`](skills/sensys-reproducibility/SKILL.md) | Keep energy, hardware, firmware, and ground-truth provenance so results survive a different testbed, and decide early what traces and firmware can ship. |
-| [`sensys-supplementary`](skills/sensys-supplementary/SKILL.md) | Place content across the page body, unlimited references and appendices, and HotCRP fields — and keep the response-to-reviewers packet out of the body. |
+| [`sensys-supplementary`](skills/sensys-supplementary/SKILL.md) | Place content across the page body, unlimited references and appendices, and HotCRP fields — and put the response-to-reviewers in its end-of-paper appendix (at most 4 pages). |
 | [`sensys-artifact-evaluation`](skills/sensys-artifact-evaluation/SKILL.md) | Package for the AEC: which of the three ACM badges to claim, a hardware-optional path for evaluators without your testbed, and the smoke run that proves functionality. |
 | [`sensys-submission`](skills/sensys-submission/SKILL.md) | Final audit: right HotCRP site and deadline, AoE cutoff, 12/6-page double-column check, double-blind sweep including hardware/deployment giveaways, and the resubmission contract if applicable. |
 | [`sensys-review-process`](skills/sensys-review-process/SKILL.md) | Read the outcome space of the two-deadline model — reject, resubmit-with-revision at the next deadline, accept — and how reviewer expectations shape the revision. |
@@ -71,7 +70,7 @@ venue:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates, the verified-fact list, the access-method note (sensys.acm.org / hotcrp.com / dblp.org all 403'd), and the explicit 待核实 register. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates, the verified-fact list, the access-method note, and the explicit 待核实 register. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (round/clock, format, blindness, resubmission, artifact/deployment). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five venue-verified SenSys Test-of-Time papers across five contribution types, each with a self-check, plus the directed-diffusion / Glossy / TinyDB misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional batteryless-classifier paper's abstract and introduction rebuilt into the SenSys measured-behavior arc, before → after. |
@@ -134,11 +133,12 @@ SenSys-Skills/
 
 - **SenSys 2026** — the first merged edition — was held **May 11-14, 2026 in Saint-Malo,
   France**; its program is complete and its proceedings are in the ACM DL.
-- **SenSys 2027** is scheduled **May 10-13, 2027 in New York City, NY, USA**, submitting via
-  `sensys27.hotcrp.com`; the **first-round deadline is June 6, AoE**. The second-round deadline
-  and notification dates are 待核实 until confirmed live.
-- Format (2027): **≤ 12 pages** full / **≤ 6 pages** short, **references and appendices
-  unlimited** and outside the cap; **double-blind** on HotCRP with blinded artifact links.
+- **SenSys 2027** is scheduled **May 17-20, 2027 in Boulder, Colorado, USA**. Both paper deadlines
+  have passed: **June 5, 2026** (`sensys27.hotcrp.com`) and **November 5, 2026**
+  (`sensys27nov.hotcrp.com`), AoE. Second-deadline results are due January 28, 2027. No SenSys 2028
+  call is published as of 2026-12-27.
+- Format (2027): **≤ 12 pages** full / **≤ 6 pages** short in 9-pt `acmart` `sigconf`, **references
+  and appendices unlimited** and outside the cap; **double-blind** on HotCRP with blinded artifact links.
 - Artifact evaluation offers the three **ACM badges**; the **SenSys Test-of-Time** award anchors
   the canon.
 
@@ -147,11 +147,11 @@ SenSys-Skills/
 Three classes of statement are kept distinguishable throughout the pack:
 
 1. **Verified cycle facts** — traced to a numbered source in the source map (the merger, the
-   two-deadline model, the 12/6-page format, the June 6 first-round deadline).
-2. **Reported facts** — carried by a single rendering and labeled as such (e.g., specific 2026
-   sub-deadlines and 2027 notification timing).
-3. **待核实 items** — explicitly marked and phrased as questions (the second-round deadline, the
-   2026/2027 chairs, the exact template geometry, the ethics/AI-use wording).
+   two-deadline model and its dates, the 12/6-page format, the template, the ethics and AI-use rules).
+2. **Reported facts** — carried by a single secondary source and labeled as such (e.g., the
+   March 30, 2027 camera-ready date, which only the CPS-IoT Week site gives).
+3. **待核实 items** — explicitly marked and phrased as questions (every SenSys 2028 date and rule,
+   the APC amount, artifact dates for second-deadline papers).
 
 A statement of class 2 or 3 presented as class 1 anywhere in the skills is a bug; fix it against
 the live pages.
@@ -165,8 +165,8 @@ the live pages.
   conversion.
 - The **merged scope** is new — re-check that your contribution still routes to SenSys rather
   than a venue whose community joined the merger under different expectations.
-- Chairs rotate per edition and the 2026/2027 committee names were not cleanly retrievable —
-  check the committee page before naming anyone.
+- Chairs rotate per edition; the source map names the 2027 chairs. Check the committee page before
+  naming anyone for a later edition.
 - New exemplars must pass the venue-verification recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md); the sensing canon's most
   famous papers are the most frequently misfiled across MobiCom, NSDI, and IPSN.

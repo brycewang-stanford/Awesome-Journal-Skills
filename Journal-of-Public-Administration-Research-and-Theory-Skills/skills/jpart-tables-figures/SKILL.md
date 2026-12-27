@@ -6,7 +6,7 @@ description: Use when building tables and figures for a Journal of Public Admini
 # Tables & Figures (jpart-tables-figures)
 
 Exhibits are where an expert public-management reviewer checks whether the result — and the mechanism —
-are real. At JPART they also **cost words**: the manuscript limit (~12,000 words) *includes tables and
+are real. At JPART they also **cost words**: the manuscript limit (12,000 words) *includes tables and
 references*, so every exhibit must earn its space. Numbers must match the public data-and-code package.
 
 ## When to trigger

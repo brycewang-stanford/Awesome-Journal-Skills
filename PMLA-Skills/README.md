@@ -44,6 +44,7 @@ PMLA's constraints differ from a narrow specialist journal or a social-science v
 | Length                | **Articles 6,000–9,000 words**; discursive notes counted                      | Works Cited and translations are excluded from the count         |
 | Style                 | **MLA style** per the most recent **MLA Handbook** (in-text + Works Cited)    | Not Chicago/APA; build entries from the core-elements template   |
 | AI disclosure         | Cite, at submission, all content created by an **AI tool**                    | Declare AI assistance up front                                   |
+| Resubmission          | No revised versions of earlier PMLA submissions; possible desk rejection within a **year** of your last one | Send your strongest essay, once |
 | Distinctive features  | Theories and Methodologies · The Changing Profession · Criticism in Translation · Little-known Documents · special-topic issues | Choose the right venue up front |
 
 Volatile specifics (editor and term, exact caps, special-feature deadlines, membership/fee terms)
@@ -55,10 +56,11 @@ journal page.**
 
 - **Regular article** — the main format; **6,000–9,000 words**, a significant problem argued through
   close reading.
-- **Theories and Methodologies** — a timely, shorter piece on recent scholarship or a method.
-- **The Changing Profession** — on new and emerging fields and the state of the discipline.
-- **Criticism in Translation** — a significant critical text made available in English.
-- **Little-known Documents** — an archival find presented with scholarly commentary.
+- **Theories and Methodologies** — a cluster of short essays, proposed by a coordinator, on a timely
+  issue or recent scholarship.
+- **The Changing Profession** — a cluster, likewise proposed, on new and emerging fields.
+- **Criticism in Translation** — by proposal: a significant critical text made available in English.
+- **Little-known Documents** — by proposal: an archival find presented with scholarly commentary.
 
 ---
 
@@ -118,7 +120,7 @@ pmla-revision-and-response
 ```
 
 `pmla-workflow` is the router — it tells you which skill to use next based on where you are. If you are
-writing a **special feature** (Theories and Methodologies, The Changing Profession, Criticism in
+proposing or contributing to a **special feature** (Theories and Methodologies, The Changing Profession, Criticism in
 Translation, Little-known Documents), route to `pmla-theory-and-method` or
 `pmla-textual-evidence-and-close-reading` early to match the venue's expectations.
 

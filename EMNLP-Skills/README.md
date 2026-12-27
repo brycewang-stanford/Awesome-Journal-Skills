@@ -8,23 +8,35 @@ project is EMNLP-shaped, building contamination-proof and significance-tested ev
 surviving ACL Rolling Review, playing the commitment step well, and converting acceptance
 — Main or Findings — into a correct ACL Anthology record.
 
-Official basis checked on **2026-07-08**: the EMNLP 2026 site and main-conference CFP, the
-ACL Rolling Review CFP, dates, and author pages, the Responsible NLP Research checklist,
-the ARR May 2026 and Industry Track OpenReview groups, and the ACL Anthology's EMNLP
-volumes. The verification environment blocked direct fetches of `2026.emnlp.org` and
-`aclrollingreview.org`, so official pages were read via search-engine renderings of exact
-URLs and cross-checked against OpenReview and the Anthology; the full trail, including
-every item still marked 待核实, is in
+Official basis checked on **2026-12-27** by direct reading: the EMNLP 2027 site, the EMNLP 2026
+main-conference CFP, and the ACL Rolling Review CFP, dates, author, qualification and
+review-form pages. The other EMNLP 2026 pages were last read on 2026-11-23. The full trail,
+including every item still marked 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
+
+## Where the cycle stands (as of 2026-12-27)
+
+**EMNLP 2027 is announced, its call is not.** The official site gives **November 2-7, 2027,
+Barceló Maya Riviera**, and an **ARR submission deadline of April 5, 2027**. Commitment,
+notification and camera-ready dates are TBA, and the call and committee pages say "announced
+soon". EMNLP 2026 (Budapest) is over; its call is the latest published one, and conference-side
+rules here are labelled 2026.
+
+**ARR changed its entry rules after EMNLP 2026.** Since October 2026 a submission is guaranteed
+review only if it names a qualified service contributor; the rest enter a lottery and are
+desk-rejected if not drawn. See [`emnlp-submission`](skills/emnlp-submission/SKILL.md).
 
 ## What makes EMNLP different from its siblings
 
-These mechanics, verified for the 2026 cycle, drive most of the advice in the skills —
+These mechanics, verified for the 2026 cycle and current ARR rules, drive most of the advice in the skills —
 and most of the surprises for authors arriving from non-ARR venues:
 
-- **There is no EMNLP paper deadline.** Papers enter the ACL Rolling Review May 2026
-  cycle (deadline May 25, 2026), get reviewed there, and are *committed* to EMNLP by
-  August 2, 2026. The conference only decides; ARR reviews.
+- **There is no EMNLP paper portal.** Papers enter an ACL Rolling Review cycle (deadline April
+  5, 2027 for EMNLP 2027; May 25 in 2026), get reviewed there, and are then *committed* to
+  EMNLP (by August 2 in 2026; 2027 TBA). The conference only decides; ARR reviews.
+- **Review is not automatic any more.** ARR wants a qualified service contributor per
+  submission (at most 2 submissions each), and caps authors at 20 submissions, 5 as first
+  author, per cycle.
 - **One cycle, two conferences.** The May 2026 cycle also fed AACL-IJCNLP 2026, with the
   intended venue declared at submission time.
 - **The checklist has teeth.** The Responsible NLP checklist is desk-reject enforced for
@@ -49,23 +61,23 @@ and most of the surprises for authors arriving from non-ARR venues:
 | Skill | What it does |
 | --- | --- |
 | [`emnlp-topic-selection`](skills/emnlp-topic-selection/SKILL.md) | Apply the empirical-identity test, match the paper to EMNLP's welcomed genres (including negative results and reproductions), and route among ACL siblings, CoNLL, LREC-COLING, TACL, ML venues, and the industry/demo pipelines. |
-| [`emnlp-workflow`](skills/emnlp-workflow/SKILL.md) | Run the ARR-anchored calendar: backward-plan annotation and experiments to May 25, staff the July response window, and pre-draft the 72-hour commit-vs-revise decision. |
+| [`emnlp-workflow`](skills/emnlp-workflow/SKILL.md) | Run the ARR-anchored calendar: backward-plan annotation and experiments to the ARR deadline (April 5, 2027 for EMNLP 2027), staff the response window, and pre-draft the commit-vs-revise decision. |
 | [`emnlp-writing-style`](skills/emnlp-writing-style/SKILL.md) | Enforce claim scoping to tested languages, load-bearing examples with counted frequencies, content-ful Limitations writing, and calibrated hedging. |
 | [`emnlp-related-work`](skills/emnlp-related-work/SKILL.md) | Cover the five lineage axes (task, dataset ancestry, methods, evaluation critique, adjacent fields), cite Findings/workshop/TACL correctly, and pass the hallucinated-citation gate. |
 | [`emnlp-experiments`](skills/emnlp-experiments/SKILL.md) | Design against the five reviewer probes: baseline fairness, coverage-claim match, contamination, variance, and mechanism — plus prompt-sensitivity grids and designed error analysis. |
 | [`emnlp-reproducibility`](skills/emnlp-reproducibility/SKILL.md) | Answer the checklist as a contract, pin model versions and API query dates, log decoding and prompts, and state an honest release level. |
 | [`emnlp-supplementary`](skills/emnlp-supplementary/SKILL.md) | Divide material across the four surfaces — content pages, uncounted Limitations, appendices, optional uploads — by review contract, not convenience. |
 | [`emnlp-artifact-evaluation`](skills/emnlp-artifact-evaluation/SKILL.md) | Package data, prompts, scoring code, and output dumps for the reviewer's actual inspection order, with data statements and an anonymize-once release plan. |
-| [`emnlp-submission`](skills/emnlp-submission/SKILL.md) | Final pre-upload audit: template and page caps, anonymization sweep, checklist consistency, citation resolution, venue declaration, and reciprocal-reviewing obligations. |
+| [`emnlp-submission`](skills/emnlp-submission/SKILL.md) | Final pre-upload audit: template and page caps, anonymization sweep, checklist consistency, citation resolution, venue declaration, and the ARR service-contributor requirement. |
 | [`emnlp-review-process`](skills/emnlp-review-process/SKILL.md) | Model the two-stage pipeline — ARR scores (soundness / excitement / overall), meta-review, commitment, SAC decision into Main or Findings — and where author leverage lives. |
 | [`emnlp-author-response`](skills/emnlp-author-response/SKILL.md) | Triage objections by score axis, add only in-window-addable evidence, and write for the meta-review and the post-commitment record. |
-| [`emnlp-camera-ready`](skills/emnlp-camera-ready/SKILL.md) | Execute the three-way merge (reviewed PDF + promised edits + de-anonymization), protect Anthology metadata, restore artifacts publicly, and handle Findings and Budapest logistics. |
+| [`emnlp-camera-ready`](skills/emnlp-camera-ready/SKILL.md) | Execute the three-way merge (reviewed PDF + promised edits + de-anonymization), protect Anthology metadata, restore artifacts publicly, and handle Findings and conference logistics. |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Eleven official sources with URLs and access dates, the verified 2026-cycle facts, the access-method note, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates, the verified 2026-cycle facts, what EMNLP 2027 has announced, the access-method note, and the explicit 待核实 list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | The live conference and ARR surfaces plus five author-side verification passes to run before upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Six Anthology-verified EMNLP papers (GloVe to power-analysis methodology) across six topic × method lanes, with an anti-misattribution guard for sibling venues. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional multilingual-summarization abstract and introduction rebuilt from architecture-first to phenomenon-first, before → after. |
@@ -125,7 +137,7 @@ EMNLP-Skills/
 4. **Deadline week** — `emnlp-submission` end to end, including the mechanical
    anonymization and checklist-consistency checks.
 5. **After submission** — `emnlp-review-process` to set expectations,
-   `emnlp-author-response` for the July window, then `emnlp-camera-ready` or the
+   `emnlp-author-response` for the response window, then `emnlp-camera-ready` or the
    revise-and-resubmit path depending on the meta-review.
 
 ## 2026 anchor facts (historical snapshot, not permanent rules)
@@ -139,7 +151,8 @@ EMNLP-Skills/
 - Tiers: Main conference + Findings of EMNLP (2025 anchor: 1,810 main, 1,406 Findings,
   194 industry, 78 demo papers).
 - Industry Track: direct OpenReview submission, deadline June 16, 2026 AoE.
-- Proceedings: ACL Anthology, open access, no author fee.
+- Next edition: EMNLP 2027, November 2-7, 2027, Barceló Maya Riviera; ARR deadline April 5, 2027.
+- Proceedings: ACL Anthology, open access; no article-processing charge is stated.
 
 ## Fact discipline
 
@@ -148,9 +161,9 @@ The pack keeps three classes of statement distinguishable:
 1. **Verified 2026-cycle facts** — dates and caps traceable to a numbered source in the
    source map (e.g., the May 25 deadline, the August 2 commitment).
 2. **Reported facts** — read from renderings or organizers' own posts and labeled as
-   such (e.g., the 2026 chair names).
+   such (e.g., the May 2026 submission count).
 3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions (e.g.,
-   the camera-ready page bonus, Findings presentation options, demo-track dates).
+   Findings presentation options, every EMNLP 2027 date after April 5).
 
 Any statement presenting class 2 or 3 material as class 1 is a bug; fix it against the
 live pages.

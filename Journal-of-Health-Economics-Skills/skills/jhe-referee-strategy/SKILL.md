@@ -14,7 +14,7 @@ description: Use when pre-morteming a Journal of Health Economics (JHE) manuscri
 
 ## Who reviews at JHE and how
 
-Review is **single-anonymized** (referees know the authors; you do not know them) and suitable papers typically go to **at least two reviewers** for independent expert assessment (检索于 2026-06；以官网为准). The referees are **health economists** — they hold the field's canonical results and the institutional facts of the program/market you study. The implication for strategy: you cannot hide behind anonymity, and you cannot bluff institutions. Anticipate the *health-econ-specific* objection, not the generic one, and answer it in the paper before it is asked.
+Review is **single-anonymized** (referees know the authors; you do not know them) and suitable papers typically go to **at least two reviewers** for independent expert assessment (检索于 2026-12-27；以官网为准). The referees are **health economists** — they hold the field's canonical results and the institutional facts of the program/market you study. The implication for strategy: you cannot hide behind anonymity, and you cannot bluff institutions. Anticipate the *health-econ-specific* objection, not the generic one, and answer it in the paper before it is asked.
 
 ## The JHE referee pre-mortem (objections in the order they arrive)
 
@@ -77,7 +77,7 @@ Before submitting a hospital-payment-reform paper, the pre-mortem flags the two 
 ```text
 【Journal】Journal of Health Economics
 【Skill】jhe-referee-strategy
-【Review model】single-anonymized; ≥2 reviewers (检索于 2026-06；以官网为准)
+【Review model】single-anonymized; ≥2 reviewers (检索于 2026-12-27；以官网为准)
 【Top objections (ranked)】1) ... 2) ... 3) ...
 【Pre-empts in main text】[which defense goes where]
 【Welfare/scope discipline】claim matched to design? [Y/N]

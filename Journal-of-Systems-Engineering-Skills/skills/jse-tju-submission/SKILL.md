@@ -1,6 +1,6 @@
 ---
 name: jse-tju-submission
-description: Use when running the final submission preflight for 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), including the official submission domain, account registration, initial screening, manuscript files, template, originality, verified fees, copyright, revised-file upload, contact verification, and fraud prevention without inventing anonymity or review-cycle rules.
+description: Use when running the final submission preflight for 《系统工程学报》 (Journal of Systems Engineering, Tianjin University), including the official submission domain, account registration, initial screening, manuscript files, template, originality, verified fees, copyright, revised-file upload, contact verification, and fraud prevention without overstating what the site says about anonymity or review time.
 ---
 
 # 《系统工程学报》投稿预检（jse-tju-submission）
@@ -14,28 +14,41 @@ description: Use when running the final submission preflight for 《系统工程
 ## 关键事实
 
 以 source map 为准，当前官方入口明确提供在线投稿、账号注册与邮箱激活、初审、模板/排版下载、
-原创性要求、版权协议下载、审稿费和录用后版面费说明。以下事项未获官方页面明确支持时必须写
-“待核实”，不能补猜：
+原创性要求、版权协议下载、审稿费和录用后版面费说明。2026-12-27 复核得到、容易漏掉的几条：
 
-- 完整审稿周期与录用率；
-- 投稿匿名方式或单独匿名稿要求；
+- **评审方式**：2026 年两份专辑/专题征稿启事都写明，稿件“按照《系统工程学报》审稿标准进行严格的双盲同行评议”
+  （O13、O14）。但投稿须知要求来稿注明作者真实姓名、单位和简介，LaTeX 模板首页也有作者栏（O2、O6），
+  官网**没有要求另交匿名稿**。按投稿须知写作者信息；正文避免“笔者前期研究”一类自我暴露的写法。
+- **一作限额**：同一位第一作者每年只发表 1 篇，非第一作者不限（O2）。
+- **文件**：建议用 LaTeX 排版并提交生成的 PDF；录用后再交 LaTeX 源文件和同目录 EPS 图（O6、O15）。
+- **流程参考**：FAQ 写编辑部初审约一周，外审送两位专家、一般三个月左右，意见不一再送第三位，录用一般需一年左右
+  （O15）。该页无日期且仍写旧审稿费 150 元，只当参考，不当承诺。
+- **数据库收录**：不同意被知网、万方、超星全文上网的，要在投稿时声明，否则视为同意（O2）。
+- **投专辑**：标题前加注专辑名称，并在系统里选对应栏目（O13、O14）。
+
+以下事项官方页面没有明确支持，必须写“待核实”，不能补猜：
+
+- 录用率，以及带日期、可引用的审稿周期承诺；
+- 是否需要单独的匿名稿；
 - 审稿费/版面费之外的其他费用；
 - 数据库收录状态的当前完整清单；
 - 任何非官网邮箱、个人账户或中介承诺。
 
 ## 投稿文件 checklist
 
-- [ ] 主文档按官网下载区当前模板和排版要求生成。
+- [ ] 主文档按官网下载区当前模板和排版要求生成（现行 LaTeX 包 2024-03-14 用 pdfLaTeX + CJK/GBK 编译）。
+- [ ] 已核对模板正文里的内容要求：引言写明与从业者等相关人员的访谈、结束语前有假设扩展一节、证明放附录。
+- [ ] 第一作者本年度未在本刊发表过第一作者论文。
 - [ ] 中英文题名、作者、单位、摘要和关键词对应。
 - [ ] 公式、符号、图表、参考文献和附录已通过 `writing-tables-figures`。
 - [ ] 图件格式、清晰度、图题和表题按官网要求复核。
 - [ ] 基金、作者简介、通讯信息与系统字段一致。
 - [ ] 稿件未一稿多投，重复率和已发表内容风险已自查。
 - [ ] 数据、代码、许可和利益冲突/伦理事项按研究实际说明。
-- [ ] 版权协议使用官网当前文件；签署时点按系统/编辑部通知操作。
+- [ ] 版权协议不随投稿提交：FAQ 说明录用并准备刊发时由编辑部主动寄送。
 - [ ] 本地文件名、版本号和最终 PDF/编译结果一致。
 
-官方未明确要求单独匿名稿时，不擅自删除作者信息；若投稿系统字段或当次通知另有要求，以当次官方
+官方要求稿件注明作者信息、未要求单独匿名稿，不擅自删除作者信息；若投稿系统字段或当次通知另有要求，以当次官方
 界面为准并记录。
 
 ## 账号与在线流程 checklist
@@ -108,7 +121,8 @@ submission → 仅核对官方流程、文件和身份
 文件：主稿、图件、附录、声明按系统当次要求
 费用：仅在初审后按官网标准和正式通知核验
 回执：保存稿号、最终文件和系统状态
-未核实：匿名方式、完整周期——不写成确定事实
+评审：征稿启事写双盲，投稿须知要求写作者信息——不另造匿名稿
+未核实：录用率、单独匿名稿要求——不写成确定事实
 ```
 
 ## 输出格式

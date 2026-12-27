@@ -43,6 +43,7 @@ Small-N-countries warning: with fewer than ~10 countries, country-level regressi
 
 - **Invariance table is mandatory** — steps, fit per step, Δ-statistics, decision. It is the first table JIM methods reviewers look for.
 - Per-country descriptives and correlations (or a Web Appendix panel), not pooled-only.
+- **AMA reporting policy (required):** exact p-values (three digits, not thresholds), standard errors in tables, and effect sizes; no significance asterisks in tables or figures.
 - Standardized effects with CIs; for mediation, bootstrapped indirect effects per group or conditional on the country moderator.
 - For every country difference claimed: the formal test of the *difference* (constrained vs. free model; interaction coefficient), never two separate significance verdicts.
 - Translate the headline effect into a cross-border managerial magnitude: adaptation lift in market A vs. B, export-revenue elasticity, the country profile where the strategy flips sign.

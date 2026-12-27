@@ -10,5 +10,5 @@
   <path d="M820 300 L900 360 M820 300 L760 380 M900 360 L760 380" stroke="#0e1b2a" stroke-width="4"/>
   <text x="132" y="180" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="700" fill="#0e1b2a">SoCC</text>
   <text x="136" y="228" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#374151">ACM Symposium on Cloud Computing</text>
-  <text x="136" y="516" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0e1b2a">SIGMOD + SIGOPS · Two rounds · Dual-anonymous · Systems &amp; Data</text>
+  <text x="136" y="516" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0e1b2a">SIGMOD + SIGOPS · Rebuttal · Dual-anonymous · Systems &amp; Data</text>
 </svg>

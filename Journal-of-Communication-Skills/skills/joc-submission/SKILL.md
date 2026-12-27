@@ -21,34 +21,45 @@ volatile specifics on the official page before relying on them.
 - **Portal:** **Manuscript Central** (`mc.manuscriptcentral.com/jcom`).
 - **Review model:** **double-anonymous** — anonymize the main document **and** supplemental materials;
   provide a separate title page.
-- **Formats:** original research article (main document ≤ 35 pages), **JoC Forum** (3,000–6,000 words),
-  special-issue submissions.
-- **Abstract:** **≤ 150 words.**
+- **Files:** one main document, one title page (contact information and a brief biographical statement
+  for each author), and at most **one** supplemental-materials document, all in Word.
+- **Formats:** original research article (main document ≤ 35 pages), **JoC Forum** (review essays on
+  three or more books, 3,000–6,000 words; contact the Forum editors first), special-issue submissions.
+  Responses to articles are by invitation only.
+- **Abstract and keywords:** **≤ 150 words**, on page 1 with the title and **at least 5 keywords**.
 - **Length:** main document **≤ 35 pages**, including the abstract, main text, references, tables,
-  figures, and endnotes.
+  figures, and endnotes; the supplemental document does not count. Effect sizes should be supplied when
+  appropriate. Provide **alt text** for figures.
 - **Style & file:** **APA 7th edition**; **Microsoft Word (.docx)** (PDF not accepted); 12-pt Times New
   Roman, double-spaced, 1.0-inch margins.
 - **Self-citations:** written in the **third person**.
-- **Transparency:** **Data Availability Statement required**; **preregistration is encouraged, not
-  required** — note it in the cover letter; **Open Science Badges** are supported for open data, open
-  materials, and preregistration. No formal **Registered Reports** (Stage 1/Stage 2) track is confirmed
+- **Transparency:** **Data Availability Statement required for published articles**, under the heading
+  "Data availability"; **preregistration is not required** — if you have one, document it in the cover
+  letter and keep author information out of the public record; use the cover letter also to explain any
+  overlap with your other papers on the same primary data; **Open Science Badges** are supported for open data, open
+  materials, and preregistration (submit the badge application form with the manuscript). No formal **Registered Reports** (Stage 1/Stage 2) track is confirmed
   for JoC — do not assume one exists (需复核 on live calls-for-papers).
-- **Review process:** **double-anonymous**; external review is **usually by two or three** referees
-  (需复核); formal desk-screening criteria are not enumerated on the official pages.
-- **Fee & open access:** no submission fee (verified 2026-06-22); **hybrid open-access** option —
+- **AI use:** the JoC guidelines have no AI section; OUP's journals-wide ethics page requires AI use
+  (content, images, code, data processing, translation) to be disclosed **both in the cover letter and in
+  the Methods or Acknowledgements**. AI tools cannot be authors. Acknowledgments are
+  stripped for anonymous review, so Methods is the practical place (this pack's advice).
+- **Review process:** **double-anonymous**; an editor-in-chief or associate editor acts as action editor.
+  The number of reviewers is not stated (需复核); formal desk-screening criteria are not enumerated.
+- **Fee & open access:** the author guidelines mention no submission fee (read 2026-12-27); **hybrid open-access** option —
   authors may pay an OA fee (APC) to make the accepted manuscript freely available. **Read-and-Publish
   agreements may cover the APC**, and OUP offers **Research4Life waivers (Tier 3)** plus discretionary
   waivers. The exact APC amount/currency is maintained separately by OUP and changes — confirm the
   current figure on the live OUP charges page.
-- **Decision timeline:** time-to-first-decision is reported approximately as **within ~90–120 days**;
-  treat as approximate and confirm on the live guidelines page (需复核).
+- **Decision timeline:** "in most instances" within **90 days** for initial submissions; may vary.
+- **Editors:** handover in progress — new editors-in-chief since September 2026, full responsibility from
+  January 2027. Re-read the author guidelines at upload; the new team may revise them.
 
 ## Preflight checklist
 
 ### Format & length
-- [ ] Format chosen and its cap met (article ≤ 35 pages / Forum 3,000–6,000 words)
+- [ ] Format chosen and its cap met (article ≤ 35 pages / Forum review essay 3,000–6,000 words)
 - [ ] Page count includes abstract, text, references, tables, figures, endnotes
-- [ ] Abstract ≤ 150 words, states question + approach + finding
+- [ ] Page 1 = title, abstract ≤ 150 words (question + approach + finding), **≥ 5 keywords**
 
 ### Anonymity (double-anonymous)
 - [ ] No author names, affiliations, or acknowledgments in the **main document**
@@ -65,6 +76,7 @@ volatile specifics on the official page before relying on them.
 ### Compliance & files
 - [ ] Ethics / IRB / human-subjects compliance
 - [ ] **Data Availability Statement** included; preregistration noted in cover letter if applicable
+- [ ] AI use, if any, disclosed in the cover letter **and** in Methods/Acknowledgements (OUP policy)
 - [ ] Open Science Badge materials staged if a badge is claimed (see `joc-open-science-and-transparency`)
 
 ## Desk-reject and return-to-author patterns (avoidable before upload)
@@ -78,7 +90,7 @@ most often trigger a return or an early decline are mechanical — fix them in t
 | Abstract > 150 words | returned for format | cut to ≤ 150; question + approach + finding |
 | Main document > 35 pages (all elements counted) | returned for length | move robustness grids and codebooks out |
 | PDF uploaded as main file | rejected at upload | submit Word (.docx) |
-| No Data Availability Statement | flagged incomplete | add the DAS (repository + identifier, or exemption) |
+| No Data Availability Statement | cannot be published without one | add the DAS (repository + identifier, or exemption) |
 | "Too narrow / platform-specific" intro | declined without review | reframe to field-wide reach |
 
 ## Calibration anchor: what "ready" means at JoC (hedged)
@@ -86,7 +98,7 @@ most often trigger a return or an early decline are mechanical — fix them in t
 A JoC-ready submission clears three bars at once: a **theory-advancing** contribution (not a bare
 effect), **valid message/exposure measurement** an expert referee will trust, and **broad
 significance** legible to ICA's readership. Volatile specifics — page rules, badge mechanics, exact
-APC amount, reviewer count, decision timeline — drift; **confirm against the current submission
+APC amount, decision timeline — drift; **confirm against the current submission
 guidelines**.
 
 ## Worked micro-example: a 5-minute anonymity sweep (illustrative)

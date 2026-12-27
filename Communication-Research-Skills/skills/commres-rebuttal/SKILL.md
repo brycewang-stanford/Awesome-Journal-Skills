@@ -75,7 +75,7 @@ R# (focus: measurement / mechanism / confound / robustness)
 
 ## Anti-patterns
 
-- Satisfying the encouraging reviewer while ignoring the skeptical one (CR needs two on side)
+- Satisfying the encouraging reviewer while ignoring the skeptical one (CR needs two reviews to advance)
 - Treating a measurement or CMV demand as nitpicking instead of answering it with evidence
 - Adding analyses until the paper busts the 45-page limit, with no statement of what moved
 - Letting the data-availability statement / open-practice claims fall out of sync with new analyses

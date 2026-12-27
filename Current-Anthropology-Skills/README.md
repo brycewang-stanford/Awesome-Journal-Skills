@@ -18,12 +18,13 @@ for Anthropological Research**, founded in **1959** by Sol Tax. CA publishes sch
 and linguistic anthropology**, plus ethnohistory, prehistory, and applied work. It is distinctively
 strong on theory, synthesis, and field-shaping interventions for a worldwide audience.
 
-What makes CA unlike any sibling is the **CA✩ Treatment**: when a **Major Article** is accepted, the
-editors solicit **signed Comments from an international range of anthropologists**, publish those Comments
+What makes CA unlike any sibling is the **CA✩ Treatment**: when a **Major Article** submitted **with
+commentaries** is accepted, the editors solicit **signed Comments from an international range of anthropologists**, publish those Comments
 **alongside the article**, and print the **author's Reply** with them. The accepted paper appears *with*
 its critics and the author's response, all at once. This comment-and-reply apparatus shapes the entire
 lifecycle — you write to be **bold enough to be worth commenting on** and **robust enough to survive
-public, signed critique**.
+public, signed critique**. Under the current Instructions the author chooses at submission whether a Major
+Article is considered **with or without commentaries**; the second route is described as likely faster.
 
 This repository is opinionated. It is **not** a generic social-science writing toolbox and it is **not**
 an econometrics pack repurposed for anthropology. It is a **CA-specific** stack: a contribution of
@@ -42,28 +43,33 @@ CA's constraints differ from a single-subfield journal or a quantitative social-
 | Constraint            | Current Anthropology                                                              | Implication                                                       |
 |-----------------------|----------------------------------------------------------------------------------|------------------------------------------------------------------|
 | Scope                 | **All subfields** of anthropology, transnational                                 | The paper must matter beyond its subfield                        |
-| Signature process     | **CA✩ Treatment** — published signed Comments + author's Reply (Major Articles)   | Build the argument to reward *and* survive public critique       |
+| Signature process     | **CA✩ Treatment** — published Comments + author's Reply (Major Articles, **author opts in or out**) | Build the argument to reward *and* survive public critique       |
 | Premium on            | **Field-shaping, agenda-setting intervention** worth international debate          | A narrow, subfield-only description is off-fit for a Major Article|
 | Methods               | **Ethnographic/qualitative first-class**; also material, lab, computational       | Do not force ethnography into a hypothesis-test template          |
 | Publisher / sponsor   | **University of Chicago Press** for the **Wenner-Gren Foundation**               | Submitted via **Editorial Manager**; Wenner-Gren copyright        |
 | Length                | **Major Article 6,000–10,000** words; **Report 3,000–5,000**; **abstract ≤ 200** | Counts include references and endnotes                            |
-| Article types         | Major Article · Report · Forum · Discussion/Comment (≤ 800 words) · Current Applications | Only Major Articles get the full CA✩ commentary          |
+| Article types         | Major Article · Report · Literary ethnographic manuscript · Short manuscript with translation · Visual essay · Discussion item (≤ 800 words) | Only Major Articles can get the CA✩ commentary |
 | Files                 | **`.doc`/`.rtf`** text + **separate TIFF/EPS** figures (not embedded PDF)         | Common avoidable upload failure                                  |
-| Style                 | **Free-format** accepted; final files **Chicago author-date**, refs alphabetized  | DOIs in references; jargon discouraged; legible to nonspecialists |
+| Style                 | **CA Style Guide** author-date; double-spaced, 12-point, numbered endnotes and pages | Format applies at submission; stay legible to nonspecialists |
+| AI tools              | Text and coding tools allowed **if cited**; **no AI images**                     | Disclose in the methods and in an "AI Tools" reference subsection |
 | Ethics                | **Consent, anonymization, heritage/repatriation, accountability** are central     | Ethics is designed in, and is exposed to public Comment           |
 
-> **Official basis checked 2026-06** — facts are anchored to the CA Instructions for Authors (UChicago
+> **Official basis checked 2026-12-27** — facts are anchored to the CA Instructions for Authors (UChicago
 > Press), Wenner-Gren editorial pages, and the journal's About page. Live Editorial Manager prompts,
 > editorial roster, anonymity model, and acceptance figures can change; verify those at submission.
 
 ### Article types at a glance
 
 - **Major Article** — field-shaping intervention, **6,000–10,000 words**, abstract ≤ 200, up to 12
-  figures/tables. **Receives the CA✩ Treatment** (published Comments + Reply).
+  figures/tables; over 10,000 words is returned without review. Choose **with** commentaries (CA✩ Treatment:
+  published Comments + Reply) or **without**.
 - **Report** — sharp finding/provocation/new framework, **3,000–5,000 words**, up to 4 figures/tables.
-- **Forum** — curated multi-author debate on a pressing issue.
-- **Discussion / Comment** — reply/critique of a recent CA piece, **≤ 800 words** including references.
-- **Current Applications** — open-access section bridging academic and applied anthropology.
+- **Literary ethnographic manuscript** — experimental form, **under 5,000 words**, up to 4 figures/tables.
+- **Short manuscript with translation** — English text **under 5,000 words** plus a field-site-language version.
+- **Visual essay** — **1–5 images** plus a **2,000–3,000-word** exegetical essay.
+- **Discussion item** — reply to research published in the previous 8 months, **≤ 800 words** with references.
+- Forums and "Current Applications" are not among the formats the current Instructions describe; ask the
+  editorial office before preparing one.
 
 ---
 
@@ -140,7 +146,7 @@ the CA✩ Treatment, and what will they say?*
 | `curranthro-research-design`        | Defend the design — fieldwork, archival/material, lab/quant — vs. published critique |
 | `curranthro-data-analysis`          | Disciplined interpretation; honest evidence; quant rigor for bio/archaeology   |
 | `curranthro-tables-figures`         | Exhibits: consent, permissions, heritage; figure caps + TIFF/EPS formats       |
-| `curranthro-writing-style`          | Free-format → Chicago author-date; reach all subfields; jargon-light prose      |
+| `curranthro-writing-style`          | CA Style Guide author-date; reach all subfields; jargon-light prose             |
 | `curranthro-transparency-and-data`  | Ethics & accountability: consent, anonymization, repatriation, WG copyright    |
 | `curranthro-review-process`         | Screening, peer review, and the distinctive CA✩ comment-and-reply Treatment     |
 | `curranthro-submission`             | Editorial Manager preflight (caps, file formats, ethics, Wenner-Gren copyright) |

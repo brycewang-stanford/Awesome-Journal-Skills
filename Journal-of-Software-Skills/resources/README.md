@@ -10,7 +10,7 @@
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | 一篇虚构软件工程稿件的中文摘要+引言"改前→改后"示例，演示《软件学报》的写作弧线。示例为教学虚构，不含真实数据、不杜撰政策。 |
 | [`exemplars/library.md`](exemplars/library.md) | 按"贡献形态×方法"组织的、经检索核实的《软件学报》真实论文对标表，附自检问题，并给出兄弟刊（计算机学报/自动化学报等）易混辨析。 |
-| [`official-source-map.md`](official-source-map.md) | 给出可投稿建议前，核对本刊在线投稿、GB/T 7714 格式、审稿链、专刊机制、收录情况的官方与交叉来源，含 access-method note 与 待核实 清单。 |
+| [`official-source-map.md`](official-source-map.md) | 给出可投稿建议前，核对本刊在线投稿、参考文献样式、审稿链、专刊机制、收录情况的官方与交叉来源，含 access-method note 与 待核实 清单。 |
 | [`external_tools.md`](external_tools.md) | 官网、作者园地、CNKI/万方、CCF 目录、ChinaSoft 专刊等入口，以及网关被拦时的交叉核实渠道。 |
 | [`code/README.md`](code/README.md) | 复现材料工具适配：证据—论点矩阵、代码/数据可用性核查、无依赖的目录冒烟检查脚本用法。 |
 

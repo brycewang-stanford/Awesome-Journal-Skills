@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "ssi-skills",
   "version": "1.2.0",
-  "description": "《中国科学：信息科学》(Scientia Sinica Informationis, SSI) 投稿深度包：选题定位、中文科技写作、三审三校审稿、修回答复、校样定稿、代码数据可用性与可复现性，并厘清与英文姊妹刊 Science China Information Sciences 的关系。",
+  "description": "《中国科学：信息科学》(Scientia Sinica Informationis, SSI) 投稿深度包：选题定位、中文科技写作、三级审稿、修回答复、校样定稿、代码数据可用性与可复现性，并厘清与英文姊妹刊 Science China Information Sciences 的关系。",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

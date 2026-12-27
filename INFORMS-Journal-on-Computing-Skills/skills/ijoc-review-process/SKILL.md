@@ -1,6 +1,6 @@
 ---
 name: ijoc-review-process
-description: Use when calibrating expectations for the INFORMS Journal on Computing (IJOC) review cycle — the Area-Editor desk-reject gate, the undisclosed associate editor, single-blind reviewing, decision types, and whether a sibling journal fits better. Sets expectations and strategy; it does not draft the rebuttal (see ijoc-rebuttal).
+description: Use when calibrating expectations for the INFORMS Journal on Computing (IJOC) review cycle — the Area-Editor desk-reject gate, the undisclosed associate editor, the 2026 move to double-anonymous reviewing, decision types, and whether a sibling journal fits better. Sets expectations and strategy; it does not draft the rebuttal (see ijoc-rebuttal).
 ---
 
 # Review Process (ijoc-review-process)
@@ -14,12 +14,13 @@ description: Use when calibrating expectations for the INFORMS Journal on Comput
 
 ## How the IJOC pipeline actually works
 
-The cycle has a structure worth planning around (检索于 2026-06；以官网为准):
+The cycle has a structure worth planning around (检索于 2026-12-27；以官网为准):
 
-1. **Area-Editor suitability gate.** Your chosen technical area routes the paper to an **Area Editor** who first judges fit. Roughly **40% are desk-rejected** here for being out of scope, computing-light, or mismatched to the area. This gate rewards the `ijoc-topic-selection` and `ijoc-contribution-framing` work: an Area Editor who cannot see the computational advance in the abstract and intro will not send it out.
-2. **Associate-editor handling — blind to you.** Survivors are assigned an **associate editor who manages the review and whose identity is never revealed** to authors. You cannot tailor a response to "the AE"; write to the report content, not the person.
-3. **Single-blind refereeing.** Reviewers see your names; you do not see theirs. Reviewers are typically active researchers in your area who will know the current methods and may try to **reproduce your results from the deposit** — another reason the GitHub artifact must actually run.
-4. **Decision.** Outcomes are the usual reject / major revision / minor revision / accept. A major revision on a computational paper often means re-running experiments (more instances, fairer baselines, more seeds), not just rewriting.
+1. **Area-Editor suitability gate.** Your chosen technical area routes the paper to an **Area Editor** who first judges fit. Roughly **40% are desk-rejected** here (editor's note, 2025) for being out of scope, computing-light, or mismatched to the area. This gate rewards the `ijoc-topic-selection` and `ijoc-contribution-framing` work: an Area Editor who cannot see the computational advance in the abstract and intro will not send it out.
+2. **Associate-editor handling — blind to you.** Survivors are assigned an **associate editor who manages the review and whose identity is not revealed** to authors. The associate editor may still reject without referees. You cannot tailor a response to "the AE"; write to the report content, not the person.
+3. **Refereeing — confirm the blinding rule.** You never see the referees' names. Whether they see yours is 待核实: the IJOC ethics page and the INFORMS peer-review page announce double-anonymous review from 2026-01-01, while the submission guidelines (snapshot 2026-02-26) still say single-blind. Reviewers are typically active researchers in your area who will know the current methods and may try to **reproduce your results from the deposit** — another reason the GitHub artifact must actually run. The guidelines say reports come back within two months on average.
+4. **Decision.** The Associate Editor recommends accept, reject, or revise; the Area Editor decides on rejection or revision, and the **Editor-in-Chief** gives the final acceptance. A major revision on a computational paper often means re-running experiments (more instances, fairer baselines, more seeds), not just rewriting.
+5. **After a rejection.** The paper may not be resubmitted to IJOC without written permission from the area editor or the Editor-in-Chief. Appeals are only for significant technical errors, one to eight weeks after the decision.
 
 ## Reading an IJOC decision letter
 
@@ -61,7 +62,7 @@ If the recurring objection is "the contribution is the OR model, not the computi
 【Journal】INFORMS Journal on Computing
 【Skill】ijoc-review-process
 【Stage】pre-submit / in-review / decision-received
-【Gate read】Area-Editor fit risk; AE undisclosed; single-blind noted
+【Gate read】Area-Editor fit risk; AE undisclosed; blinding rule confirmed
 【Decision triage】point → owning skill → re-experiment vs. rewrite
 【Compute budget】re-run plan if major revision
 【Sibling check】stay IJOC / consider OR / MS / MPC / IJOO

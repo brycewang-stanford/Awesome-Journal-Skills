@@ -15,7 +15,7 @@ description: Use when anticipating the objections a Journal of Economic Behavior
 
 ## Who referees for JEBO
 
-JEBO uses **single-anonymized** review (referees anonymous, authors named), typically **two-plus referees** after an editor screen (检索于 2026-06；以官网为准). The modal referee is a behavioral or experimental economist who has *seen the closest prior experiment* and is alert to the standard ways a behavioral claim can fail. Single-anonymized review means your name and prior work are visible — consistency with your own record and the relevant literature matters.
+JEBO uses **single-anonymized** review (referees anonymous, authors named), typically **two-plus referees** after an editor screen (核对于 2026-12-27；以官网为准). The modal referee is a behavioral or experimental economist who has *seen the closest prior experiment* and is alert to the standard ways a behavioral claim can fail. Single-anonymized review means your name and prior work are visible — consistency with your own record and the relevant literature matters.
 
 ## The objections JEBO referees raise most, and how to pre-empt
 

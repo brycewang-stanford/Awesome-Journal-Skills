@@ -15,7 +15,7 @@
       "name": "icra-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve ICRA-specific skills covering robotics venue routing (direct ICRA vs RA-L with conference presentation), PaperPlaza mechanics, the 6+2 page rule, video attachments, real-robot experiment standards, and IEEE camera-ready publication, anchored to the verified ICRA 2026 cycle and announced ICRA 2027 pages.",
+      "description": "Twelve ICRA-specific skills covering robotics venue routing (direct ICRA vs RA-L with conference presentation), PaperPlaza mechanics, the 8-page total limit, video attachments, real-robot experiment standards, and IEEE camera-ready publication, anchored to the ICRA 2027 call and the ICRA 2026 cycle.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

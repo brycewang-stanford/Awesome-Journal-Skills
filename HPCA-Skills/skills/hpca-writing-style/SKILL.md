@@ -58,7 +58,8 @@ report per-workload results with neutral cases marked — not only the mean.
 
 The 11-page body carries the characterization, the mechanism, and the headline
 evidence; exhaustive per-configuration tables, extra sensitivity studies, and the
-artifact go to the appendix and the anonymized mirror. Compress by cutting redundant
+artifact go to the anonymized mirror (the 2027 call exempts only references and the "AI
+use" appendix from the count). Compress by cutting redundant
 background, not by trimming author lists or the fidelity contract. Leave a little
 slack: the single rebuttal/revision window may require small additions, and a body
 already jammed to the last line has no room to answer a reviewer.

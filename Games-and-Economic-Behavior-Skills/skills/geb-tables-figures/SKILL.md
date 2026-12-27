@@ -14,7 +14,7 @@ description: Use when building exhibits for a Games and Economic Behavior (GEB) 
 
 ## What exhibits do at GEB
 
-GEB papers are game-theoretic, so the most valuable exhibits make **strategic structure** and **formal results** instantly legible to a specialist reader. Figures and tables should let the Editor in Charge and referees verify the setup and see the result without re-deriving it. Format note: the published format is **elsarticle** (`elsarticle-num` citations), and both LaTeX and Word are accepted at submission — but exhibits should be print-clear and self-contained regardless of stage.
+GEB papers are game-theoretic, so the most valuable exhibits make **strategic structure** and **formal results** instantly legible to a specialist reader. Figures and tables should let the Editor in Charge and referees verify the setup and see the result without re-deriving it. Format note: the published format is **elsarticle** (author-year citations, `elsarticle-harv`), and both LaTeX and Word are accepted at submission — but exhibits should be print-clear and self-contained regardless of stage.
 
 ## Exhibit types and standards
 

@@ -7,9 +7,8 @@ description: Use when drafting or compressing prose for an Earth and Planetary S
 
 EPSL prose has a recognizable gait: it opens on the process question, lands the decisive number
 early, and spends its limited words on interpretation rather than inventory. The house constraints
-are the **word cap on the main text** (about 6,500 words, introduction through conclusions — re-check
-the exact figure on the official site), an author–date reference style (re-check the current
-formatting instructions), and a readership that spans four sub-fields, so every specialist term costs
+are the **word cap on the main text** (6,500 words, introduction through conclusions), an author–date
+reference style (applied by Elsevier at proof; any consistent style is accepted at submission), and a readership that spans four sub-fields, so every specialist term costs
 you part of the audience.
 
 ## When to trigger
@@ -84,7 +83,7 @@ into one topic sentence plus a pointer to the figure, and move its detail to the
 【Title】process-forward? [Y/N + suggested rewrite]
 【Abstract】question + approach + number±σ + consequence? [Y/N]
 【Intro close】discriminating test stated? [Y/N]
-【Word count】main text vs ~6,500 cap (re-check) [count]
+【Word count】main text vs 6,500 cap; abstract vs 250 [counts]
 【Cross-field legibility】acronyms/notation glossed? [Y/N]
 【Next】epsl-cover-letter
 ```

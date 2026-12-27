@@ -2,60 +2,116 @@
 
 > 刊名：《中国管理科学》（Chinese Journal of Management Science，ISSN 1003-207X，CN 11-2835/G3）
 > 用途：登记本包所引事实的**官方/权威来源 URL**、核实说明与「待核实」清单，便于逐项复核。
-> 访问/核实日期：**2026-07-16**（编辑政策与体例会变动，投稿前务必对照官网最新《投稿指南》与《编辑部公告》）。
->
-> **取证方式说明（2026-07-16）**：本轮建包环境对 `zgglkx.com` 直连抓取返回 403（代理策略拦截），
-> 官方页面内容经**官方 URL 精确命中的搜索引擎渲染内容**取证，并要求 ≥2 个独立来源交叉印证
-> （官网栏目页 / 中科院科技战略咨询研究院期刊页 / 研究会公告 / 本仓库广度束 2026-05–06 两轮核验记录）。
-> 无法钉住的条目一律列入「待核实」，不杜撰。第三方聚合页数值仅作旁证。
+> 核实日期：官网规则页 re-verified 2026-12-27；标注"2026-07-16"的条目本轮没有重读。
+
+## 读取方式（2026-12-27）
+
+- `zgglkx.com` 当日直连返回空响应（curl 52），没有重复尝试。官网各页改读 **Internet Archive 存档**，存档日期逐条列在下表；存档里是完整的官网页面，不是搜索摘要。
+- 作者登录页 zgglkxauthor.manuscriptcloud.com 当日**直接打开**，刊名、刊号、电话与官网一致。
+- casisd.cas.cn 期刊页当日可打开，但返回的 HTML 只有导航栏，没有期刊介绍正文，不作为本轮依据。
+- 存档最新一份是 2026-08-18，之后官网如有改动，本表看不到。
 
 ## 官方来源（一手）
 
-| 来源 | URL | 用途 |
-|------|-----|------|
-| 期刊介绍（官网） | https://www.zgglkx.com/CN/column/column1.shtml | 创刊沿革、主管主办、办刊方针、领域与栏目 |
-| 投稿指南（官网） | https://www.zgglkx.com/CN/column/column6.shtml | 篇幅、书写顺序、公式体例、投稿方式 |
-| 编委会（官网） | http://www.zgglkx.com/CN/column/column3.shtml | 主编与编委名单（本轮未能逐项抓取，见待核实） |
-| 编辑部公告（官网） | https://www.zgglkx.com/CN/column/column9.shtml | 费用、周期、防代投声明等易变项 |
-| 下载中心（官网） | http://www.zgglkx.com/CN/column/column7.shtml | 稿件模板、版权协议等文件 |
-| 中科院科技战略咨询研究院期刊页 | https://casisd.cas.cn/qkxh/zgglkx/ | 主办单位背书、期刊定位 |
-| 中国优选法统筹法与经济数学研究会 | http://www.scope.org.cn/ | 主办学会；FMS 高质量期刊推荐列表发布方之一 |
-| 编辑部联系方式 | 北京市海淀区中关村东路 55 号中科院思源楼 1207 室，100190；010-62542629；zgglkx@casisd.cn | 直接核实渠道 |
+| 来源 | 官网 URL | 本轮读到的版本 | 用途 |
+|------|-----|------|------|
+| 投稿指南 | https://www.zgglkx.com/CN/column/column6.shtml | [2026-07-18 存档](https://web.archive.org/web/20260718214327/https://www.zgglkx.com/CN/column/column6.shtml) | 篇幅、书写顺序、公式、引言要求、文献、六个月期限 |
+| 论文写作要求 | https://www.zgglkx.com/CN/column/column17.shtml | [2026-07-14 存档](https://web.archive.org/web/20260714190330/https://www.zgglkx.com/CN/column/column17.shtml) | 字体字号 |
+| 投稿论文撰写规范指导意见（.doc，2024-10-15） | https://www.zgglkx.com/fileup/1003-207x/ITEM/20241015170318.doc | [2025-11-04 存档](https://web.archive.org/web/20251104104925/https://www.zgglkx.com/fileup/1003-207x/ITEM/20241015170318.doc) | 查重率、标题层级、参考文献、公式、图表 |
+| 关于规范使用生成式人工智能工具的启事（2025 年 10 月） | https://www.zgglkx.com/CN/column/item97.shtml | [2026-07-14 存档](https://web.archive.org/web/20260714185055/https://www.zgglkx.com/CN/column/item97.shtml) | AI 政策 |
+| 出版伦理与学术不端行为声明（2025-04-17） | https://www.zgglkx.com/CN/column/column18.shtml | [2026-08-15 存档](https://web.archive.org/web/20260815193401/https://www.zgglkx.com/CN/column/column18.shtml) | 评审、期限、查重、费用告知、版权 |
+| 郑重声明（2026 年 3 月） | https://www.zgglkx.com/CN/column/item98.shtml | [2026-08-15 存档](https://web.archive.org/web/20260815195919/https://www.zgglkx.com/CN/column/item98.shtml) | 防诈骗、唯一投稿渠道 |
+| 编委会 | https://www.zgglkx.com/CN/column/column3.shtml | [2026-06-06 存档](https://web.archive.org/web/20260606111744/https://www.zgglkx.com/CN/column/column3.shtml) | 主编、副主编 |
+| 联系我们 | https://www.zgglkx.com/CN/column/column12.shtml | [2026-07-18 存档](https://web.archive.org/web/20260718152729/https://www.zgglkx.com/CN/column/column12.shtml) | 电话、地址、邮箱 |
+| 期刊介绍 | https://www.zgglkx.com/CN/column/column1.shtml | [2026-08-18 存档](https://web.archive.org/web/20260818200328/https://www.zgglkx.com/CN/column/column1.shtml) | 定位、领域、收录、荣誉 |
+| 下载中心 | https://www.zgglkx.com/CN/column/column7.shtml | [2026-07-20 存档](https://web.archive.org/web/20260720094913/https://www.zgglkx.com/CN/column/column7.shtml) | 现有两份文件：版权协议书、撰写规范指导意见 |
+| 版权转让协议书（PDF） | https://www.zgglkx.com/fileup/1003-207x/ITEM/20231117104325.pdf | [2026-01-23 存档](https://web.archive.org/web/20260123134315/https://www.zgglkx.com/fileup/1003-207x/ITEM/20231117104325.pdf) | 版权、全体作者签字 |
+| 编辑部公告列表 | https://www.zgglkx.com/CN/column/column9.shtml | [2026-06-15 存档](https://web.archive.org/web/20260615053207/https://www.zgglkx.com/CN/column/column9.shtml) | 公告首页 20 条标题中没有费用公告 |
+| 作者中心登录页 | https://zgglkxauthor.manuscriptcloud.com | 直接读取 | 投稿系统 |
 
-## 第三方索引（佐证用）
+## 第三方索引（佐证用，本轮未重读）
 
 | 来源 | URL |
 |------|-----|
+| 中国优选法统筹法与经济数学研究会 | http://www.scope.org.cn/ |
 | NSFC 关于 FMS 列表的报道 | https://www.nsfc.gov.cn/csc_phone/kqkd29/kjyq1/54811/index.html |
 | RCCSE 期刊评价页 | http://qk.nseac.com/a/1003-207X/ |
-| 本仓库广度束 profile（2026-05/06 两轮核验） | ../../Chinese-SocialScience-Journal-Skills/skills/chinese-journal-of-management-science/SKILL.md |
+| 本仓库广度束 profile（2026-05/06） | ../../Chinese-SocialScience-Journal-Skills/skills/chinese-journal-of-management-science/SKILL.md |
 
-## 已核实的高置信事实（来源见上表）
+## 已核实的高置信事实（2026-12-27，来源见上表）
 
-1. **创刊与沿革**：华罗庚教授 1984 年 12 月创办，原名《优选与管理科学》（季刊）；1993 年更名《中国管理科学》并改双月刊；2014 年起为**月刊**。来源：官网期刊介绍（搜索渲染，交叉多源）。
-2. **主管 / 主办**：中国科学院主管；中国优选法统筹法与经济数学研究会、中国科学院科技战略咨询研究院共同主办。来源：官网、casisd.cas.cn。
-3. **刊号**：ISSN 1003-207X；CN 11-2835/G3；英文刊名 Chinese Journal of Management Science。来源：官网、多家索引。
-4. **投稿方式**：一律经官网 www.zgglkx.com 采编系统在线投稿与查询进度。来源：投稿指南。
-5. **篇幅**：论文篇幅**不超过 12 页**。来源：投稿指南。
-6. **书写顺序**：标题、作者、单位（名称/省市/邮编）、摘要、关键词、中图分类号、正文、结语、参考文献，并附英文标题、作者拼音、单位、英文摘要与关键词。来源：投稿指南。
-7. **公式体例**：外文字母/符号分清大小写、正斜体、上下角标；公式须用公式编译器排印。来源：投稿指南。
-8. **摘要与关键词**：摘要须独立自明，约 100–200 字；关键词 3 个以上；参考文献顺序编码制、仅限公开出版且直接阅读过的文献。来源：本仓库广度束 2026-05 核验（官方稿约口径），本轮交叉未见变动。
-9. **领域与栏目**：覆盖规划与优化、生产与经营管理、项目管理、市场与投资分析、预测与决策、管理信息系统等主要栏目；领域含供应链与物流、金融工程与风险管理、数据科学与智能管理、应急管理等 20 余项。来源：官网期刊介绍。
-10. **学界地位**：FMS 管理科学高质量期刊推荐列表 **T1 级**；国家自然科学基金委管理学部认定的**管理科学 A 级重要期刊**；CSSCI、北大中文核心、CSCD 收录。来源：FMS 2025 版列表相关公告 + 多源一致（收录目录逐条坐实见待核实）。
-11. **学术共同体**：编辑部参与主办"中国管理科学学术年会"，1999 年起连续举办二十余届。来源：官网期刊介绍。
+1. **创刊与沿革**：华罗庚教授 1984 年 12 月创办，原名《优选与管理科学》（季刊）；1993 年更名并改为双月刊；**2014 年**变更为**月刊**（期刊介绍页，2026-08-18 存档）。
+2. **主管 / 主办**：中国科学院主管；中国优选法统筹法与经济数学研究会、中国科学院科技战略咨询研究院共同主办。
+3. **主编**：李建平；荣誉主编蔡晨；副主编许保光、梁昌勇、吴登生；编辑部主任傅继良（编委会页，2026-06-06 存档）。
+4. **投稿方式**：只接受官网在线投稿系统，不接收中介或代投稿件；编辑部只用官方邮箱和办公电话联系作者，不加微信、QQ。
+5. **篇幅**：论文篇幅**不超过 12 页**。没有说明附录、参考文献、英文块是否计入。
+6. **书写顺序**：标题、作者、单位（名称、省市、邮编）、论文摘要、关键词、中图分类号、正文、结语、参考文献；附英文标题、作者拼音、单位、英文摘要及关键词，以及通讯作者简介和联系方式；基金论文注明基金名称及编号，出版伦理声明也要求作者"声明研究资助来源，避免利益冲突"。
+7. **正文**：首段编号为"1 引言"，写明科学问题及重要性、国内外进展（标文献编号）、与已有研究的区别和特色；最后一部分为"结语"；一般四级标题。
+8. **字体**：题目 2 号宋体，作者 4 号楷体，单位 5 号仿宋，摘要与正文 5 号宋体，标题 4 号黑体，参考文献小 5 号，英文 Times New Roman。
+9. **公式**：须用公式编译器排印，居中、编号右对齐；外文字母分清大小写、正斜体、上下角标。
+10. **图表**：三线表，续表重排表头；图片类插图分辨率 800 DPI 以上。
+11. **参考文献**：顺序编码制，只列最主要的，未公开发表的资料不引用；作者三个及以下全列，超过三个列前三位；示例在中文文献后附英文对照。
+12. **英文摘要**：用被动语态；关键词除专有名词外首字母不大写。
+13. **查重**：撰写规范指导意见写查重率不得超过 10%；出版伦理声明写相似率超过 20%（知网 AMLC）的稿件拒稿。两个数字含义不同，按 10% 准备。
+14. **AI 政策**：不接受 AI 署名、撰写或生成的稿件，不得用 AI 生成主体结构、研究假说、核心模型、关键实证结果或最终结论；可用于语言润色、文献检索、数据处理，但须在稿件中说明用途、工具名称、版本、使用时间及相关截图；不得把稿件上传公开的生成式 AI 平台；违规可退稿、撤稿、通报并禁投 5—10 年。
+15. **评审**：至少两位同行专家并行评审；作者不得试图获取审稿人身份。
+16. **期限**：2 周内发收稿确认函；审稿结束后 2 个月内提交所有修改，逾期超过 6 个月可作撤稿；校样 1 周内返回。未收到通知可自行处理的期限，投稿指南写六个月，出版伦理声明写 4 个月并要求告知编辑部，**两页不一致**。
+17. **费用**：出版伦理声明只说"出版费用将在论文发表前通知作者"，学术不端时"不退稿费"；没有金额。
+18. **版权**：录用后由全体作者签署《版权转让协议书》。
+19. **一稿多投**：确认违规后拒稿，第一作者或通讯作者两年内禁止投稿。
+20. **领域**：官网列 22 个研究领域，从一般管理理论与方法、管理决策与优化到人力资源管理；没有列栏目名。
+21. **学界地位**：FMS 推荐列表 **T1 级**、国家自然科学基金委管理学部**管理科学 A 级重要期刊**、CSSCI、北大中文核心、CSCD 收录——均为官网自述，未逐条核对目录原件。
+22. **联系**：010-69943756；zgglkx@casisd.cn；通讯地址北京市海淀区中关村北一条 15 号（北京 8712 信箱）；办公地址中关村东路 55 号中科院思源楼 1207 室，100190。
+
+## 更正记录（2026-12-27）
+
+- 电话：010-62542629 → **010-69943756**（联系我们、投稿指南、登录页三处一致；010-62542628 为传真）。
+- 主编：第三方页"蔡晨"（待核实）→ 官网编委会页为**李建平**，蔡晨列为荣誉主编。
+- 摘要"100–200 字"、关键词"3 个以上"：官网现行各规则页都没有这两个数字，来源只有本仓库广度束的旧记录，已撤下。
+- 参考文献"仅限直接阅读过的文献"：官网现行文本没有这句话，实际规定是"只择最主要的列入""未公开发表的资料请勿引用"。
+- 版权协议：旧走查写成投稿时上传 → 实为录用后签署。
+- 审稿费"100 元、两个月未缴视为放弃"：只见于第三方，已从清单删去。
+- 新增：AI 使用说明、查重 10%、修改 2 个月、800 DPI、2026 年 3 月防诈骗声明。
 
 ## 待核实清单（投稿前应向官网/编辑部确认）
 
-- [ ] **现任主编与编委会名单** —— 第三方评价页（RCCSE）显示主编为"蔡晨"，但官网编委会页本轮未能直接抓取，**未坐实，不作为确定事实写入正文**；以 zgglkx.com 编委会页为准。
-- [ ] **审稿费** —— 第三方信息页多称 100 元、自投稿日起两个月未缴视为放弃；无官网公告快照，**以采编系统缴费提示为准**。
-- [ ] **版面费** —— 广度束 2026-05 核验曾记录"5 页以内约 600 元、超页每页约 150 元"的编辑部早年公布口径；第三方聚合页另有约 3850 元/篇的经验值，**两口径冲突未决**，以录用通知为准。
-- [ ] **审稿匿名模式**（单盲/双盲、是否要求匿名正文）—— 无官方快照，以投稿系统字段与最新公告为准。
-- [ ] **外审与见刊周期** —— 坊间经验外审 1–3 个月、投稿至见刊约 12–15 个月，均系第三方经验数据，非官方承诺。
-- [ ] **收录状态逐条坐实** —— CSSCI（南大目录）、北大核心（2023 版总览）、CSCD 目录级来源本轮未逐条核对原文件。
-- [ ] **稿件模板细节**（字体、行距、页边距）—— 以官网「下载中心」最新模板为准。
+- [ ] **审稿费、版面费金额** —— 官网读到的页面没有列；以系统提示和编辑部通知为准。
+- [ ] **审稿匿名模式** —— 官网没有说明是否向审稿人隐去作者；投稿指南要求来稿写明作者和单位，未要求匿名稿。
+- [ ] **12 页是否包含附录、参考文献和英文块**。
+- [ ] **见刊周期** —— 官网没有承诺；坊间"约 12–15 个月"只是经验值。
+- [ ] **收录状态逐条坐实** —— CSSCI、北大核心、CSCD 目录原件未核对。
+- [ ] **官网 2026-08-18 之后的改动** —— 直连恢复后补核。
 
 ## 维护说明
 
 - 凡写入各 SKILL.md 正文的具体数值/网址/篇目，均须能回溯到上表来源；无法核实者一律标「待核实」，不杜撰。
 - 代表作篇目的核实状态见 `exemplars/library.md`（逐篇登记官方文章页 URL 与核实程度）。
-- 官网直连恢复后，应优先补核：编委会名单、费用两口径、匿名模式三项。
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree. All sources except the portal were read as Internet Archive captures (dates in the table above).
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "中国管理科学 (Chinese Journal of Management Science)",
+  "verified": "2026-12-27",
+  "rules": {
+    "main_text_pages_max": {"value": 12, "source": "https://www.zgglkx.com/CN/column/column6.shtml", "note": "论文篇幅不超过12页; the guide does not say whether references, appendix or the English block count, so plan on all of them counting. Archive capture of 2026-07-18"},
+    "page_limit_includes_references": {"value": null, "note": "the guide says only 论文篇幅不超过12页 and does not say what counts"},
+    "abstract_chars_max": {"value": null, "note": "no abstract length in the 投稿指南, 论文写作要求 or 撰写规范指导意见 (captures read 2026-12-27)"},
+    "keywords_required": {"value": true, "source": "https://www.zgglkx.com/CN/column/column6.shtml", "note": "Chinese and English; no number is given"},
+    "keywords_max": {"value": null, "note": "no keyword count is stated on the official pages read 2026-12-27"},
+    "required_statements": {"value": ["keywords"], "source": "https://www.zgglkx.com/CN/column/column6.shtml", "note": "also required: 中图分类号, English title/abstract/keywords, corresponding author's bio and contact details"},
+    "conditional_statements": {"value": ["ai_use_disclosure", "funding"], "source": "https://www.zgglkx.com/CN/column/item97.shtml", "note": "AI used: state purpose, tool, version, time and add screenshots in the manuscript. Funded: name and grant number (投稿指南)"},
+    "llm_policy": {"value": "AI may not be an author or generate the structure, hypotheses, core model, key results or conclusions; language polishing, literature search and data processing are allowed if disclosed in the manuscript; do not upload the manuscript to public AI platforms; violations: rejection or withdrawal and a 5-10 year ban", "source": "https://www.zgglkx.com/CN/column/item97.shtml", "note": "editorial notice of October 2025, archive capture of 2026-07-14"},
+    "review_mode": {"value": null, "note": "official pages say at least two referees review in parallel but not whether author names are hidden; the guide asks for author names and affiliations in the manuscript"},
+    "reference_style": {"value": "numbered in order of appearance (顺序编码制) with [J]/[M]/[C]/[D] type codes, English punctuation, first three authors then 等/et al; the samples add an English version after each Chinese reference", "source": "https://www.zgglkx.com/fileup/1003-207x/ITEM/20241015170318.doc"},
+    "template": {"value": "投稿论文撰写规范指导意见 (.doc, 2024-10-15) with sample pages, under 下载中心", "source": "https://www.zgglkx.com/fileup/1003-207x/ITEM/20241015170318.doc", "note": "font sizes are on the separate 论文写作要求 page"},
+    "portal": {"value": "作者中心 on www.zgglkx.com, which opens https://zgglkxauthor.manuscriptcloud.com; no submissions through agents", "source": "https://zgglkxauthor.manuscriptcloud.com"},
+    "submission_fee": {"value": null, "note": "no amount on the official pages read 2026-12-27; the ethics statement says publication costs are notified before publication"},
+    "jel_codes_required": {"value": null, "note": "not mentioned; the guide requires a 中图分类号 instead"},
+    "data_code_policy": {"value": null, "note": "not stated on the official pages read 2026-12-27"}
+  }
+}
+```

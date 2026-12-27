@@ -14,7 +14,7 @@ contribution so reviewers see the gap and the advance.
 
 - Writing the introduction's "what is known / what is missing" framing
 - Reconciling a finding with prior global-change studies (and apparent contradictions)
-- Building a Research Review's coverage and argument
+- Building a Review's coverage and argument
 - A reviewer said the framing is "too local" or "misses key literature"
 
 ## How to position for GCB

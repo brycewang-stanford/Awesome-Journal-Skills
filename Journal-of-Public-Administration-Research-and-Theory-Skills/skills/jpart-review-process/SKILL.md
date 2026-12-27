@@ -21,7 +21,7 @@ advice on how to proceed.
 
 1. **Double-blind.** Reviewers do not know the authors and authors do not know reviewers. Anonymize the
    manuscript accordingly (see `jpart-submission`): cite your own work in the third person, keep
-   acknowledgments/funding on the cover sheet only.
+   acknowledgments/funding on the separate title page only.
 2. **Desk screening first.** The editors screen for fit before external review. The decisive grounds are
    typically:
    - **Theory** — no public-management theory contribution; a finding with no mechanism or "implications

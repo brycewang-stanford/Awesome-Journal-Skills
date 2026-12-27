@@ -1,6 +1,6 @@
 ---
 name: mind-writing-style
-description: Use when drafting or polishing the prose of a Mind article so the argument is maximally clear to a broad philosophical readership within the ~8,000-word limit. Mind asks that even technical material be accompanied by informal exposition. Tightens sentences and clarity; it does not generate the argument (see mind-thesis-and-argument).
+description: Use when drafting or polishing the prose of a Mind article so the argument is maximally clear to a broad philosophical readership at a length proportionate to its point (no formal limit; ~8,000 words is the benchmark). Mind asks that even technical material be accompanied by informal exposition. Tightens sentences and clarity; it does not generate the argument (see mind-thesis-and-argument).
 ---
 
 # Writing Style (mind-writing-style)
@@ -15,7 +15,7 @@ and economy at the sentence level — not about generating claims (that is `mind
 - Drafting the introduction or doing a final clarity pass
 - A reader said the prose is "dense," "hard to follow," or "only specialists can read it"
 - A formal passage needs an informal gloss
-- Over the word limit and needing to cut words without losing the argument
+- Running long and needing to cut words without losing the argument
 
 ## Write for a broad philosophical readership
 
@@ -39,7 +39,7 @@ and economy at the sentence level — not about generating claims (that is `mind
 - One consistent citation style throughout (full conversion to MIND house style happens in
   `mind-citation-and-style`).
 
-## Fit the ~8,000-word limit
+## Hold the ~8,000-word benchmark
 
 - Cut hedging, throat-clearing, and re-explanation of views the reader knows.
 - Replace a long paraphrase of an opponent with one precise sentence (or a short quotation).
@@ -70,7 +70,7 @@ Use this as a second-pass capability check. First lock the target thesis, argume
 【Reads for a broad audience?】jargon glossed / formalism explained? [Y/N]
 【Thesis clear early?】[Y/N]
 【Argument-first prose?】connectives explicit? [Y/N]
-【Within ~8,000 words?】[Y/N] — where to trim
+【~8,000 words, or longer for a reason?】[Y/N] — where to trim
 【Quotations purposeful + analyzed?】[Y/N]
 【Next】mind-citation-and-style
 ```
@@ -78,4 +78,4 @@ Use this as a second-pass capability check. First lock the target thesis, argume
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — typesetting (LaTeX `lineno`, Word) and reference managers
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — Mind's accessibility expectation and word limit
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — Mind's accessibility expectation and length policy

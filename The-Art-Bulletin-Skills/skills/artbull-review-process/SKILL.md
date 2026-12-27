@@ -18,7 +18,8 @@ from text and notes. Knowing what referees weigh helps you pre-empt the objectio
 
 ## How the journal evaluates
 
-1. **Double-blind, expert review.** The editor sends anonymized manuscripts to specialist referees;
+1. **Editorial screen, then double-blind review.** CAA's peer-review guidelines say only submissions the
+   editor-in-chief judges viable are sent out, normally to **two** established specialists;
    anonymity protects the process, so any breach (names, "as I argued in…," telltale metadata) is a
    real risk (see `artbull-submission`).
 2. **What referees weigh.** The originality and significance of the **art-historical argument**; the
@@ -27,10 +28,11 @@ from text and notes. Knowing what referees weigh helps you pre-empt the objectio
 3. **Images are part of review.** Referees judge whether the illustrations are adequate and whether
    the visual claims are visible in them — thin or absent figures undermine the case.
 4. **Editorial judgment.** The editor(s)-in-chief weigh referee reports and decide; rigorous peer
-   review is central to the journal's standing. (As of 2026-06-22 The Art Bulletin has two
-   Co-Editors-in-Chief; confirm the current masthead before naming them.)
+   review is central to the journal's standing. (As of 2026-12-27 the Co-Editors-in-Chief are
+   Maya Stanfield-Mazzi and Stephen Whiteman; confirm the current masthead before naming them.)
 5. **Likely outcomes.** Reject; revise and resubmit (the common path for promising work needing more);
-   or accept (often conditional). Plan for an R&R rather than a clean accept.
+   or accept (often conditional). An older CAA preparation page says a manuscript "may be returned for revisions once or more", so
+   plan for an R&R rather than a clean accept.
 
 ## Pre-empt the common objections
 
@@ -95,4 +97,4 @@ detail crops, clearing their permissions early — the figures needed rescuing, 
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — anonymization and manuscript-prep tooling
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — double-blind policy and review wording (待核实)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — double-blind policy and review wording

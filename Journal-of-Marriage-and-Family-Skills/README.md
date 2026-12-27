@@ -41,7 +41,7 @@ JMF's constraints differ from a general sociology, psychology, or economics jour
 | Methods               | Quantitative, qualitative, multi-method — judged on own terms                  | Match design and unit of analysis; respect non-independence       |
 | Publisher / owner     | **Wiley** / **NCFR**                                                            | Submit via **Wiley Research Exchange** (migrated from ScholarOne) |
 | Review model          | **Double-blind anonymous**                                                     | Anonymize fully; strip names, affiliations, acknowledgements      |
-| Length                | Manuscript **≤ ~35 pages**; **Brief Report ≤ ~25** (incl. tables/figures)      | Page budget includes exhibits; use supplements                    |
+| Length                | Manuscript **≤ ~35 pages**; **Brief Report ≤ ~25** (incl. tables/figures)      | Page budget includes exhibits but not the reference list (articles); online appendix ≤ 10 pages |
 | Abstract              | **Structured, ~200–225 words** (Objective/Background/Method/Results/etc.)      | Not a free-form paragraph; reviewers are invited on it            |
 | Style                 | **Modified APA**; bias-free language                                           | Not generic Chicago; describe family forms precisely              |
 | Transparency          | Replication-level detail + **data availability statement** (Wiley policy)      | Plan for restricted-use data: access path + synthetic data        |
@@ -54,8 +54,8 @@ editor roster, file requirements, and any journal-specific policy updates.
 ### Two manuscript formats
 
 - **Article** — full original study, developed framework and analysis; **≤ ~35 pages** including
-  abstract, text, tables, and figures.
-- **Brief Report** — one crisp, complete contribution; **≤ ~25 pages**. JMF explicitly welcomes brief
+  abstract, text, tables, and figures (reference list not counted).
+- **Brief Report** — one crisp, complete contribution; **≤ ~25 pages**, references included. JMF explicitly welcomes brief
   reports for **replications, innovative designs, and important null findings**.
 
 ---

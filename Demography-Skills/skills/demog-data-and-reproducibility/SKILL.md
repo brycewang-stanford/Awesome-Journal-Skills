@@ -29,7 +29,7 @@ stall.
    via FAIRsharing.org or re3data.org.
 3. **Reproducible code (encouraged).** Provide code that regenerates the results, with **software
    versions recorded** and **informative comments** explaining each step. Treat this as expected, not
-   optional, for a quantitative demographic paper.
+   optional, for a quantitative demographic paper. Demography does not edit or validate data or code.
 4. **Restricted data.** Where access is limited to protect confidential or proprietary information,
    **describe the conditions limiting access** and how others may obtain the data, while still aligning
    with FAIR principles as far as possible.
@@ -55,7 +55,7 @@ stall.
 
 ## What a reproducibility reviewer expects at Demography
 
-Demography, the Population Association of America flagship published open access by Duke University
+Demography, the Population Association of America flagship published by Duke University
 Press, draws referees who routinely re-derive a denominator or re-run a Kitagawa split by hand. The
 deposit must let them do so. Calibrate the package against the data class you actually used.
 

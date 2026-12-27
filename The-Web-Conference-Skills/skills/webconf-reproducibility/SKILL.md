@@ -9,7 +9,7 @@ Reproducibility at this venue has a problem no offline-ML venue has: **the objec
 of study mutates**. Pages die, APIs close, ranking systems retrain, platform
 policies change what may be collected at all. A Web Conference paper is
 reproducible to the degree that it *pins what can be pinned and measures what
-cannot*. The 2026 CFP's sanctioned home for this material is the optional appendix
+cannot*. The call's sanctioned home (2026 and 2027) for this material is the optional appendix
 — "details on reproducibility, proofs, pseudo-code" — inside the same 12-page PDF,
 which reviewers are not obliged to read; so the reproducibility *claims* go in the
 main 8 pages and the reproducibility *mechanics* go in the appendix.

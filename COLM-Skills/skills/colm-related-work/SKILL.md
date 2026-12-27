@@ -22,11 +22,12 @@ active in two or three of them and will notice a missing lane immediately:
 | Phenomenon reports | Prior observations of the effect you study, incl. analysis papers | Ignoring negative or contradictory reports |
 | Evaluation infrastructure | The benchmarks/harnesses you use or compete with | Treating a benchmark as neutral ground rather than citable, criticizable work |
 | Model artifacts | The model families your claims are scoped to | Citing a company blog when a technical report exists (or vice versa — cite what actually exists) |
-| Adjacent-venue archive | Related results at ICLR/NeurIPS/ACL/EMNLP and in COLM 2024-2025 | Assuming COLM reviewers only read COLM |
+| Adjacent-venue archive | Related results at ICLR/NeurIPS/ACL/EMNLP and in COLM 2024-2026 | Assuming COLM reviewers only read COLM |
 
-Checking the COLM 2024 and 2025 accepted lists for near neighbors is cheap and
+Checking the COLM 2024, 2025 and 2026 accepted lists for near neighbors is cheap and
 high-yield: citing the venue's own archive signals you know where you are
-submitting, and the archive is only two editions deep (checked 2026-07-08).
+submitting, and the archive is only three editions deep (COLM 2026's accepted list and
+pre-proceedings are now up; checked 2026-12-27).
 
 ## arXiv status honesty
 

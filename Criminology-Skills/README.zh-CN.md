@@ -12,8 +12,8 @@
 [English](README.md) | 简体中文
 
 面向 **《犯罪学》（Criminology）** 投稿的 Agent 技能栈。《犯罪学》是 **美国犯罪学学会（ASC）的旗舰
-跨学科期刊**，创刊于 **1963 年**（最初名为 *Criminologica*，**1970 年** 改为现名），由 **Wiley** 以
-**季刊** 形式出版。《犯罪学》发表关于 **犯罪与越轨行为的成因、模式与控制** 的顶尖研究：犯罪学理论、
+跨学科期刊**，创刊于 **1963 年**（最初名为 *Criminologica*，**1970 年** 改为现名），以**季刊**形式出版：
+2026 年底前由 **Wiley** 出版，**自 2027 年 1 月起由 Taylor & Francis 出版**。《犯罪学》发表关于 **犯罪与越轨行为的成因、模式与控制** 的顶尖研究：犯罪学理论、
 犯罪生涯与生命历程过程、被害（victimization）、社区与犯罪、威慑与程序正义、刑事法律体系——兼收
 社会学、心理学、经济学等学科，定量、定性与混合方法并重。
 
@@ -35,22 +35,21 @@
 | 方法 | 定量/定性/混合——各按其标准评判 | 不要把同一模板硬套到所有论文 |
 | 犯罪测量 | 报案（**UCR/NIBRS**）、被害（**NCVS**）、自我报告各异 | 须说明所测构念；处理**暗数字** |
 | 生命历程论断 | 必须区分**个体内 vs. 个体间**变化 | 发展性论断用固定效应/混合模型 |
-| 出版方 / 所有者 | **Wiley** / **美国犯罪学学会** | 使用 ASC/Wiley 官方页面给出的在线投稿入口 |
+| 出版方 / 所有者 | 2026 年底前 **Wiley**，2027 年 1 月起 **Taylor & Francis** / **美国犯罪学学会** | 先在 ASC 页面确认新稿投往何处；Wiley 的入口与规则即将停用 |
 | 评审模式 | **双匿名评审** | 匿名正文 + 单独标题页 |
 | 体例 | **一种 APA 变体**（其余按 APA 第 6 版）；无偏见、以人为本语言 | 非 Chicago；双倍行距；作者简介 < 100 词 |
 | 独占性 | **一次只投一刊**——不允许同时投稿 | 投稿即承诺在《犯罪学》发表 |
 | 姊妹刊 | 政策评估应投 **Criminology & Public Policy** | 项目评估请投该刊，而非本刊 |
 
-易变信息仍需以投稿当天的官方页面为准。本包只写入
-[`resources/official-source-map.md`](resources/official-source-map.md) 中有来源支撑的当前事实：临时编辑信息、
-Wiley ACT 中的评审/OA/ORCID/预印本字段，以及 Research Note 通道。本包**不写死**字数/页数或摘要上限；
-上传前请看 Wiley 作者指南。
+**出版社变更。** 本包中的投稿规则均为 Wiley 时期的规则（摘要少于 200 词、脚注不超过 12 条、研究札记
+5,000 词）。2026-12-27 未能读取 Taylor & Francis 的作者指南，2027 年投稿前请逐项重新核对。来源与未决问题见
+[`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ### 文章类型
 
 - **Articles（论文）**——推进犯罪学理论或测量的完整原创研究；学科主力形式。
-- **Research Notes（研究札记）**——聚焦、自洽的贡献；《犯罪学》设有独立的研究札记通道。本包不写死
-  数字上限；定稿前请看 Wiley 当前 Research Note 说明。
+- **Research Notes（研究札记）**——聚焦、自洽的贡献；《犯罪学》设有独立的研究札记通道：严格限 **5,000 词**
+  （含摘要、注释与参考文献），图表合计不超过 **2** 个。
 - **复现 / 再评估研究**——重新检验或再现某一有影响力的已发表发现。
 
 ---
@@ -136,7 +135,7 @@ crim-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 犯罪与生命历程数据（UCR / NIBRS / NCVS / NACJD / Add Health / NLSY / PHDCN / Pathways）+ R / Stata / Python（轨迹、生存、空间）与 CAQDAS
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条已写入当前事实背后的 ASC / Wiley 官方 URL
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条已写入当前事实背后的 ASC / 出版社官方 URL
 
 ---
 
@@ -144,7 +143,7 @@ crim-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断官方来源没有给出的易变元数据；投稿当天的 Wiley/ASC 页面决定篇幅上限和入口行为
+- 不臆断官方来源没有给出的易变元数据；投稿当天的 ASC/出版社页面决定篇幅上限和入口行为
 - 不替你判断你的问题是否构成犯罪学贡献——那是研究者的判断
 
 ---
@@ -152,7 +151,8 @@ crim-rebuttal
 ## 相关
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — 期刊专属技能包索引
-- [Criminology（Wiley Online Library）](https://onlinelibrary.wiley.com/journal/17459125) — 出版方主页
+- [Criminology（Taylor & Francis Online）](https://www.tandfonline.com/journals/ucrm20) — 2027 年 1 月起的出版方主页
+- [Criminology（Wiley Online Library）](https://onlinelibrary.wiley.com/journal/17459125) — 2026 年底前的出版方主页
 - [ASC 上的 Criminology](https://asc41.org/publications/criminology-an-interdisciplinary-journal/) — 所有者、范围、编辑
 
 ---

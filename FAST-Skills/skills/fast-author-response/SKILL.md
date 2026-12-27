@@ -24,15 +24,19 @@ must not reveal authors, institutions, systems by name, or a private repository.
 
 ## Turn 1 — the author-response rebuttal
 
-Short and decision-focused, written to fit the response form. One decision-critical point per
+Short and decision-focused. The FAST '27 and '28 calls make it optional and set a **hard limit of 1000
+words**; exceeding it counts against the paper. It may correct factual errors, answer reviewers'
+questions, and clarify the paper's ideas; **new experiments and data are allowed only in response to a
+reviewer's request**. One decision-critical point per
 reviewer beats an exhaustive reply. Concede what is true, correct what is misread, and point to
 exactly where the answer already lives in the submitted paper or artifact. Typical high-value moves
 for a storage paper:
 
 - Point to the testbed table / firmware / preconditioning detail a reviewer thought was missing.
 - Clarify that a number is a device-counter measurement, not an estimate, with the section reference.
-- If asked for a baseline or a crash test you cannot run in the window, say what you *can* commit to
-  and how you would bound the gap — do not paste unverifiable new results.
+- If a reviewer asked for a baseline or a crash test, you may report it; if you cannot run it in the
+  window, say what you *can* commit to and how you would bound the gap. Do not volunteer results
+  nobody asked for.
 
 ## Turn 2 — the one-shot-revision change ledger (the distinctive FAST move)
 
@@ -78,12 +82,13 @@ what causes the reject — there is no third round to fix it.
 - Describe artifact/trace additions without linking an identity-revealing repository or host; use the
   anonymized location.
 - Do not thank a named collaborator, funder, or hardware donor inside the response.
-- Do not name your system, product, or datacenter even when a new result would read better with it.
+- Do not name your system, product, or datacenter even when a new result would read better with it
+  (exception: in a deployed-systems paper the product or company may be named, authors may not).
 
 ## Calibration
 
 - Respond to the criterion the reviewer actually raised, not the one you would rather defend.
-- Length and format norms for the response, and the exact one-shot-revision instructions, vary by
+- The 1000-word limit was re-checked on 2026-12-27 for FAST '27/'28; format norms, and the exact one-shot-revision instructions, vary by
   cycle; follow the current instructions precisely.
 - The revised paper — not the ledger — must carry the argument; the ledger is a map to the changes.
 

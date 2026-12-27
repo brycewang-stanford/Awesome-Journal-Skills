@@ -4,7 +4,7 @@ Reference material behind the `jim-*` skills: official-source discipline, the in
 
 | Resource | Purpose |
 |----------|---------|
-| [`official-source-map.md`](official-source-map.md) | Every hard fact in the skills traced to an official AMA/SAGE page; checked 2026-07-16 |
+| [`official-source-map.md`](official-source-map.md) | Every hard fact in the skills traced to an official AMA/SAGE page; checked 2026-12-27 |
 | [`external_tools.md`](external_tools.md) | Country-level datasets, multi-country panels, and the invariance/multilevel software stack |
 | [`exemplars/library.md`](exemplars/library.md) | Twelve canon papers (venue-labeled) that JIM reviewers treat as shared vocabulary |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Annotated desk-reject vs. JIM-shaped introduction (fictional) |

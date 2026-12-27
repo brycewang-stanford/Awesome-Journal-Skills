@@ -10,7 +10,7 @@ artifact for the rolling, hybrid conference-journal POMACS process.
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before-to-after abstract/introduction rewrite for a performance-evaluation paper that pairs a theorem with a measurement. Illustrative fictional paper; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against real, verified SIGMETRICS/POMACS papers across contribution shapes (queueing theory, measurement, learning-for-systems), and avoid confusion with IMC, SIGCOMM/NSDI, and SIGMOD. |
-| [`official-source-map.md`](official-source-map.md) | Confirm the current-cycle deadlines, page budget, one-shot-revision rules, POMACS publication, and track list before giving submission-ready advice. |
+| [`official-source-map.md`](official-source-map.md) | Confirm the current-cycle deadlines, page budget, Resubmit rules, POMACS publication, and track list before giving submission-ready advice. |
 | [`external_tools.md`](external_tools.md) | Open the official SIGMETRICS, POMACS, per-deadline HotCRP, and ACM artifact surfaces, plus the cross-check sources for when the gateway blocks a direct fetch. |
 | [`code/README.md`](code/README.md) | Use the shared replication-package tooling: a claim-to-evidence matrix, an ACM-badge checklist, and a dependency-free smoke checker for anonymized artifacts. |
 

@@ -22,47 +22,73 @@ page before relying on them.
 - **Portal:** **PMLA's ScholarOne** (`mc.manuscriptcentral.com/pmla`); submit a **Word file**.
 - **Eligibility:** the author and **all coauthors must be MLA members**; the essay must be
   **unpublished** (in any language) and **not under consideration elsewhere**; a revised version of a
-  previously submitted PMLA manuscript is **not** considered.
-- **Review model:** **anonymous (blind)** — anonymize the manuscript; supply a separate cover sheet.
+  previously submitted PMLA manuscript is **not** considered. The MLA also reserves the right to refuse
+  a submission while you have another under review at PMLA, and to **desk-reject** one sent **within a
+  year** of your previous submission.
+- **Out of scope:** book reviews and new works of fiction.
+- **Language:** manuscripts not in English need a detailed English summary (generally 1,000–1,500 words)
+  and must be translated if recommended to the board; **translate every non-English quotation**.
+- **Preprints:** the journal allows preprints anywhere at any time, and an institutional-repository
+  deposit is not prior publication — but a public copy can weaken your anonymity.
+- **Review model:** **anonymous (blind)** — anonymize the manuscript; supply a separate cover sheet
+  with your name, address, and the title.
   Each eligible article is **sent to at least two reviewers**; recommended articles go to the **PMLA
   Editorial Board, which meets periodically with the editor to make final decisions** (the **Advisory
   Committee reports on articles** submitted). Until a final decision, the **author's name is not made
   known to readers, board members, or the editor**, and any reader/board member/editor with a possible
   conflict **recuses** themselves.
-- **Venues:** regular article (6,000–9,000 words); special features — **Theories and Methodologies**
-  and **The Changing Profession** (each limited to about **3,500 words**, incl. discursive endnotes,
-  excl. translations and works cited), plus **Criticism in Translation** and **Little-known Documents**
-  (ongoing categories). Special-feature **proposals** carry a **15 October deadline** and an **abstract
-  not exceeding 100 words** (待核实 — confirm on the live page).
+- **Venues:** regular article (6,000–9,000 words) is the only one you submit as a finished essay on
+  spec. The rest start with a **proposal to the Editorial Board**:
+  - **Theories and Methodologies / The Changing Profession** — a **coordinator proposes a cluster** of
+    typically **6–10 essays**; a single essay cannot be submitted alone. The proposal (2–3-page
+    description and rationale, contributor list, **abstracts of at most 100 words each**) is **emailed**
+    to pmlasubmissions@mla.org; the pages give an annual **15 October** deadline (check the current
+    year's). Each contribution is at most **3,500 words** (incl. discursive endnotes, excl. translations
+    and works cited).
+  - **Criticism in Translation / Little-Known Documents** — a member's proposal through **ScholarOne**:
+    copy of the original, extended English summary, introductory statement as a Word file (**about 2,500
+    words** on the MLA page, about 1,000 on Cambridge's page — ask which applies), copyright
+    status, and a 1,000-word translation sample. The text itself stays within 9,000 words.
 - **Word count:** **6,000–9,000 words** for articles; **includes discursive notes**; **excludes** the
   list of works cited and translations.
-- **Fee / open access:** **no submission fee** (verified 2026-06-22); any post-acceptance open-access
-  (APC) charges are handled by Cambridge — confirm the current figure on the live page.
-- **Decision rate / timeline:** acceptance/desk-rejection rates and time-to-decision are **not stated
-  as fixed numbers** — treat as live-check (需复核).
+- **Fee / open access:** Cambridge states there are **no fees or charges** for publishing in PMLA; the only
+  cost is MLA membership. Its open-access page for PMLA describes green OA and preprints and sets out no
+  gold OA option.
+- **Decision rate / timeline:** the MLA says **about twenty percent** of articles are recommended to the
+  editorial board (not an acceptance rate); no time-to-decision is stated.
 - **Style:** **MLA style** per the most recent **MLA Handbook** (in-text + Works Cited).
-- **AI disclosure:** fully **cite, at submission, any content created by an AI tool**.
-- **Abstract:** not requested for regular articles; a **100-word abstract** applies to special-feature
-  proposals (待核实 — confirm on the live page).
+- **AI disclosure:** fully **cite in the manuscript, at submission, all content created by an AI tool**
+  (text, images, data, or other). The MLA policy also asks authors to indicate **how** AI was used and
+  offers a template "AI Use Statement"; Cambridge exempts basic spelling checks and minor formatting. AI
+  tools cannot be authors.
+- **Competing interests:** Cambridge requires a declaration covering all authors on the **title page**
+  ("Competing interests: The author(s) declare none" if so). For PMLA's anonymous review, put it with
+  the **cover sheet**, not in the anonymized essay.
+- **Third-party material:** written permission, print and electronic, for quotations beyond fair use,
+  illustrations, and other graphics.
+- **Abstract:** none requested for regular articles; abstracts (≤ 100 words) belong to special-feature
+  proposals.
 
 ## Preflight checklist
 
 ### Venue & length
-- [ ] Venue chosen; word range met (article 6,000–9,000; special feature ~3,500 — verify)
+- [ ] Venue chosen; word range met (article 6,000–9,000; accepted special-feature contribution ≤ 3,500)
 - [ ] Count includes discursive notes; excludes Works Cited and translations
-- [ ] If a special-feature **proposal**: abstract ≤ 100 words and **15 October deadline** observed (待核实)
+- [ ] If proposing a special feature: cluster description, contributor list, abstracts ≤ 100 words each, current deadline checked
 
 ### Anonymity (blind review)
 - [ ] No author name in the manuscript text or notes; acknowledgments removed
 - [ ] References to your own prior work are in the **third person**, not first
 - [ ] Identifying **file metadata stripped**; separate **cover sheet** (name, address, title) prepared
+- [ ] **Competing-interests declaration** included with the cover sheet, not in the essay
 
 ### Eligibility & format
 - [ ] Author and all coauthors are **current MLA members**
 - [ ] Essay is unpublished and not under review elsewhere; not a resubmitted prior PMLA manuscript
-- [ ] AI-generated content (if any) fully cited at submission
+- [ ] No other submission of yours under review at PMLA, and none sent there within the past year
+- [ ] AI use (if any) fully cited and described in the manuscript at submission
 - [ ] MLA style per the current MLA Handbook; in-text ↔ Works Cited consistent (see `pmla-citation-and-style`)
-- [ ] Quotations exact; translation policy applied; submitted as a Word file per ScholarOne
+- [ ] Quotations exact; every non-English quotation translated; submitted as a Word file per ScholarOne
 
 ## Automated preflight (run this first)
 
@@ -90,7 +116,7 @@ it lists as *not checked* still needs the manual items below.
 
 - Leaving author name, acknowledgments, or first-person self-references in the manuscript (breaks anonymity)
 - Submitting without MLA membership for every author
-- Sending a regular-article-length piece to a special feature (or vice versa)
+- Sending a stand-alone essay to a special feature (these are proposed as clusters by a coordinator)
 - Resubmitting a previously declined PMLA manuscript as a "revision"
 - Using a non-MLA citation style
 
@@ -102,6 +128,7 @@ it lists as *not checked* still needs the manual items below.
 【Anonymized】no name/first-person self-ref; metadata clean; cover sheet ready? [Y/N]
 【Word count】6,000–9,000 (notes counted; Works Cited/translations not)?
 【MLA style + AI disclosure】[Y/N]
+【Competing interests】declared with the cover sheet? [Y/N]
 【Next】await decision → pmla-revision-and-response if asked to revise
 ```
 

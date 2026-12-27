@@ -70,6 +70,7 @@ in for a critical reading of what the works actually argue.
 |------|------|
 | Referencing style | **SAGE Harvard** (author–date); keep one consistent style; Zotero/EndNote CSL available |
 | Drafting | Word or LaTeX (Overleaf); prepare a **double-anonymous** manuscript + separate title page |
+| AI tools | Declare use **or non-use** with every submission (preparation, writing, formatting); at most editing/proofreading help in writing |
 | Abstract & keywords | **Unstructured abstract ~100 words**; **minimum 5 keywords** after the abstract |
 | Submission portal | **SAGE Track** (ScholarOne-based), via the SAGE journal page |
 | Length | Review article **4,000–8,000 words**, incl. endnotes, **excl. bibliography** (verify) |

@@ -28,7 +28,7 @@ A strong PAR paper usually clears all four:
 3. **Credible practitioner relevance (the PAR signature).** You can write 3–5 honest **Evidence for
    Practice** points: what a public manager, agency, or policymaker should do differently.
 4. **A clean, answerable scope** that fits **≤ 8,000 words** (incl. abstract, endnotes, references)
-   (检索于 2026-06；以官网为准).
+   (检索于 2026-12-27；以官网为准).
 
 ## Sibling-venue fit (decide before you write)
 
@@ -42,11 +42,11 @@ A strong PAR paper usually clears all four:
 ## Article-type choice
 
 - **Scholarly Take** — a full empirical research manuscript; the main research format.
-- **Conceptualizing Public Administration** — a thought/theory piece or "state of PA" essay (route
+- **Conceptualizing Public Administration** — an **invited** thought/theory piece or "state of PA" essay (route
   early to `pubar-theory-building`).
 - **Early Career Intel** — research manuscripts by junior scholars; same rigor, tighter scope.
-- **Practically Speaking** — practitioner–scholar co-authored, often growing from PAR Talk webinars or
-  the On PAR podcast; lead with the practice problem.
+- **Practically Speaking** — needs at least one scholar and one practitioner as co-authors and an
+  Executive Summary of ≤ 1,200 words; lead with the practice problem.
 
 ## Anti-patterns
 

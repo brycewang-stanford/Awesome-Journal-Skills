@@ -10,8 +10,8 @@ claimed theorem without contacting the authors. STOC's structure makes this a
 **two-document problem** that pure-appendix venues do not have: the committee
 reads a 12-page guaranteed window, the community reads the arXiv/ECCC full
 version, and the paper is only as checkable as the *pair* is consistent. No
-checklist form enforces any of this — the STOC 2026 CFP contains none (checked
-2026-07-08) — so the discipline below is self-imposed or absent.
+checklist form enforces any of this — the STOC 2027 CFP contains none (checked
+2026-12-27) — so the discipline below is self-imposed or absent.
 
 ## Statement drift: the STOC-specific failure
 
@@ -106,9 +106,10 @@ Makefile friction.
 ## Cycle-volatility warnings
 
 - If a future CFP introduces any structured checklist, code policy, or
-  supplementary channel, it will say so; the 2026 cycle had none (待核实 yearly).
-- The 12-page guaranteed window and the full-version expectation are 2026
-  wording; both shape where proofs must live, so re-read the live CFP before
+  supplementary channel, it will say so; the 2027 cycle added a required author video but
+  no checklist or code channel.
+- The 12-page guaranteed window (2026, 2027) and the full-version expectation (2026; in
+  2027 submissions are public instead) shape where proofs must live, so re-read the live CFP before
   restructuring.
 
 ## Output format

@@ -15,7 +15,7 @@
       "name": "crim-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve-skill bundle covering the Criminology (ASC / Wiley) manuscript lifecycle, from theory-forward topic selection through crime-data analysis, transparency, blinded review, and R&R rebuttals.",
+      "description": "Twelve-skill bundle covering the Criminology (ASC; Wiley through 2026, Taylor & Francis from January 2027) manuscript lifecycle, from theory-forward topic selection through crime-data analysis, transparency, blinded review, and R&R rebuttals.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

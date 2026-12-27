@@ -34,7 +34,7 @@ Report optimality gaps with their definition, dual bounds where available, and t
 
 ## Assembling the IJOC reproducibility deposit
 
-Accepted IJOC papers deposit artifacts in the **INFORMSJoC GitHub organization**, and the deposit is part of the contribution — design it to *reproduce the paper*. Concretely (检索于 2026-06；以官网为准):
+IJOC papers whose primary contribution is computational experiments must release software in the **INFORMSJoC GitHub organization** before final acceptance (exceptions are possible), and the deposit is part of the contribution — design it to *reproduce the paper*. Concretely (检索于 2026-12-27；以官网为准):
 
 - Start from the **template repository** (`github.com/INFORMSJoC/2019.0000`) and replace placeholders with your manuscript ID `XXXX.YYYY`.
 - Three root files are required: **`README.md`** (with a `## Cite` section as the first subheading, using DOI `10.1287/ijoc.XXXX.YYYY.cd`), **`LICENSE`**, and **`AUTHORS`**.

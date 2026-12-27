@@ -26,6 +26,8 @@ review process, and ties final acceptance to **replicability** assessed by a **J
 3. **External review.** Papers passing the desk go to expert reviewers across the relevant subfield(s).
 4. **Decision categories**: typically **reject**, **revise and resubmit**, or **accept** — and JOP is
    reputed for an **efficient** process (treat speed as a qualitative norm, not a guaranteed clock).
+   The editors' annual report for 2025 gives an average of 45.1 days to first decision and summary rejects at
+   about 41 percent of decisions, with a backlog of about 21 months from acceptance to print.
 5. **Conditional acceptance → replication check.** Acceptance is **contingent on replicability**: a
    **JOP replication analyst** assesses the deposited package before publication, and **non-replicable
    manuscripts are rejected** (see `jop-replication-and-data-policy`).
@@ -34,7 +36,7 @@ review process, and ties final acceptance to **replicability** assessed by a **J
 
 - Make **general interest** explicit early (clears the fit/scope desk screen).
 - Lead with the **theoretical innovation** JOP prizes.
-- Stay **within the page budget** and category (Research Article ≤ 35 pp / Short Article ≤ 10 pp).
+- Stay **within the page budget** and category (Research Article ≤ 35 pp / Short Article ≤ 14 pp).
 - Engineer **replicability from day one** so the post-acceptance analyst check is routine, not a scramble.
 - Clear ethics/IRB and human-subjects compliance up front.
 

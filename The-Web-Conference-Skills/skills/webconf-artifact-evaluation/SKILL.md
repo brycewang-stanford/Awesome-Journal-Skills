@@ -5,12 +5,16 @@ description: Use when packaging datasets, models, or code for the Web Conference
 
 # Web Conference Artifact Evaluation
 
-The Web Conference's 2026 artifact program was an **availability badge, not a
+The Web Conference's 2026 artifact program (the latest with published instructions) was an **availability badge, not a
 reproducibility audit**: a volunteer committee performed a light verification that
 the artifact exists, is downloadable from a publicly accessible *archival*
 repository, and carries minimal instructions. Accepted papers from all tracks of
 the main or companion proceedings — except workshop papers — could apply, with the
-artifact submitted at camera-ready time. Design the artifact to clear that bar
+artifact submitted at camera-ready time. The 2026 instructions also required the
+artifact DOI and a "Resource Availability" statement, placed after `\maketitle` and
+before the introduction, in the camera-ready itself. The 2027 call keeps the badge
+optional and again requires a DOI-bearing archival repository; no separate 2027
+badging page was found on 2026-12-27. Design the artifact to clear that bar
 first, then exceed it for your actual readers.
 
 ## What the badge checks vs. what readers need
@@ -120,5 +124,5 @@ what is gated and why, and what a reader can still verify with the released part
 [Legal check] platform ToS / license conflicts found: <list or none>
 [Decay plan] crawl window stated? checksums? recrawl script?
 [One-command repro] present for headline tables: yes/no
-[Availability statement] drafted for the paper: yes/no
+[Resource Availability statement] DOI + repository link drafted for the paper: yes/no
 ```

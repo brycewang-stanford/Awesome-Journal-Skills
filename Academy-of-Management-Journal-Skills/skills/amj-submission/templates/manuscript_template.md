@@ -19,7 +19,7 @@
 
 A single paragraph: the question and its theoretical motivation; the design and data; the key findings; the theoretical contribution. State what you do and what you find before significance.
 
-**Keywords:** keyword 1; keyword 2; keyword 3; ...
+> Keywords: AMJ takes three, selected from the ScholarOne drop-down list; no Keywords line is needed here.
 
 ### Introduction
 

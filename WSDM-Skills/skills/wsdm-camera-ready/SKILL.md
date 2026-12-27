@@ -1,6 +1,6 @@
 ---
 name: wsdm-camera-ready
-description: Use when preparing a WSDM camera-ready after acceptance - de-anonymization order, ACM rights and TAPS production into the Digital Library proceedings, CCS concepts and keywords, page-allowance verification, artifact link restoration, and registration/presentation duties at a single-track winter conference.
+description: Use when preparing a WSDM camera-ready after acceptance - de-anonymization order, ACM rights and production into the Digital Library proceedings, CCS concepts and keywords, page-allowance verification, artifact link restoration, and registration/presentation duties at a single-track winter conference.
 ---
 
 # WSDM Camera-Ready
@@ -8,10 +8,12 @@ description: Use when preparing a WSDM camera-ready after acceptance - de-anonym
 Turn an accepted WSDM paper into its archival form in the ACM Digital Library.
 WSDM proceedings are ACM proceedings (WSDM '26 is DOI 10.1145/3773966; each
 edition gets its own volume), so the mechanics run through ACM's standard
-production chain. Warning up front: the pack could not verify the current
-edition's camera-ready deadline or final page allowance - both are 待核实 items
-that the acceptance email and author-kit page settle, and nothing here
-substitutes for them.
+production chain. Dates: WSDM 2027 short papers are due January 3, 2027; the full-paper
+call still showed the camera-ready date as "TBD" on 2026-12-27, so the acceptance email
+controls. The latest published instructions are WSDM 2026's: full papers 9 pages and
+short papers 4 pages, **plus unlimited pages for references and ethical considerations
+only**, uploaded through a link emailed by the proceedings vendor (scomminc.com),
+with a separate ACM rights e-form sent to the lead contact author.
 
 ## The order of operations that avoids rework
 
@@ -26,15 +28,15 @@ substitutes for them.
    one) and re-run every link.
 5. Add/verify CCS concepts and keywords via the ACM CCS tool.
 6. Rebuild with the camera-ready class options; check the allowance.
-7. Submit source (TAPS-style production expects LaTeX/Word source,
-   not just a PDF); fix validation errors early - TAPS queues clog
-   near deadlines.
-8. Register an author and confirm who presents (talk and/or poster).
+7. Submit through the vendor or ACM system named in the email, with the
+   files it asks for; fix validation errors early.
+8. Register an author FIRST if the edition sets an earlier date (2027
+   Main/Findings: December 17, 2026) and confirm who presents.
 ```
 
 Steps 2 before 3-6 matters: the rights confirmation dictates copyright text,
-DOI string, and reference format, and TAPS-produced output will be rejected or
-regenerated if the rights block is wrong.
+DOI string, and reference format, and the production system will bounce the paper
+if the rights block is wrong.
 
 ## De-anonymization is an editing pass, not a toggle
 
@@ -48,8 +50,8 @@ Removing `anonymous` from the class options is the trivial part. The real work:
   Industry authors: start internal publication approval the day of acceptance -
   it is the most common cause of missed camera-ready deadlines, not LaTeX.
 - Acknowledge funders and colleagues; ACM's authorship policy governs who may be
-  listed as an author, and additions after acceptance typically need chair
-  approval - ask, never quietly add.
+  listed as an author, and the WSDM 2027 call permits no additions or removals after
+  the abstract deadline.
 
 ## Reviewer-requested changes without a rebuttal record
 
@@ -66,19 +68,17 @@ findable (a sentence in the right section beats a silent table tweak).
 |---|---|---|
 | Rights form | Completed by the listed corresponding author | Form sat in a spam folder |
 | Copyright block | Matches e-rights output exactly | Stale `\setcopyright` from a template |
-| Page allowance | Camera-ready cap per the author kit (待核实 each edition) | Assuming the submission cap carries over |
+| Page allowance | Camera-ready cap per the author kit (2026: 9 or 4 pages + unlimited references and ethics) | Assuming an extra page for revisions |
 | CCS + keywords | Generated from the CCS tool, pasted as XML/commands | Hand-typed concepts that fail validation |
 | Metadata | Title/authors in the form == PDF exactly, including accents | Unicode mismatch breaking DL indexing |
 | Artifact links | Public repo resolvable, tagged release, license file | Link still pointing at the anonymous mirror |
 | Ethics section | Retained in final form | Deleted to reclaim space |
-| ORCID | Current ACM production requests ORCIDs for authors | One coauthor without an ORCID at deadline |
+| ORCID | Required for all authors (2027 call) | One coauthor without an ORCID at deadline |
 
 ## Edge cases that eat deadlines
 
-- **Author changes.** Adding, removing, or reordering authors after acceptance
-  needs explicit chair approval under ACM authorship norms; requests sent the
-  week of the camera-ready deadline often cannot be processed in time. Raise
-  them the day of acceptance.
+- **Author changes.** The 2027 call rules out authorship changes, "including
+  additions or removals", after the abstract deadline. Settle the list in August.
 - **Title or abstract changes.** Meta-review-driven retitles are usually fine
   but must be mirrored in the production system's metadata, or the DL landing
   page and the PDF will disagree forever.
@@ -86,7 +86,7 @@ findable (a sentence in the right section beats a silent table tweak).
   this community, but verify the rights form's language about accepted-version
   posting and embargoes before uploading; the form you signed in step 2
   governs, not habit.
-- **Figure regressions.** TAPS-style recompilation with the publisher's tool
+- **Figure regressions.** Recompilation with the publisher's tool
   chain can shift floats and break subfigure references that looked fine
   locally. Recheck every `\ref` in the produced PDF, not your local build.
 - **Third-party content.** A screenshot of a platform UI or a licensed
@@ -95,16 +95,20 @@ findable (a sentence in the right section beats a silent table tweak).
 
 ## Money and presence
 
-- ACM's open-access arrangements (ACM Open) determine whether your institution
-  faces an APC-like charge for open access; WSDM-specific terms and any
-  registration-bundled publication fee are 待核实 per edition - verify on the
-  edition's registration page before budgeting.
-- WSDM is small and traditionally single-track: an accepted long paper's talk is
-  in front of essentially the whole community, and the poster session is a real
-  hiring/collaboration floor. Decide the presenter early, check visa lead times
-  for the host country (2027: Hong Kong, February 15-19), and confirm whether
-  the edition requires in-person presentation - the pack found no verified
-  remote-presentation policy for current editions.
+- **APC.** Nothing to pay when an ACM Open institution covers the paper; otherwise the
+  2027 subsidised rate is $500 (ACM/SIG members) or $750 (non-members), and 2027 is
+  the subsidy's final year.
+- **Registration covers papers, and students' does not.** Each Main, Findings or Short
+  paper needs a 3-Day or 5-Day *Member or Non-member* registration held by one of its
+  authors. Student and complimentary registrations cover no papers. One registration
+  covers at most two papers, with a Second Paper Fee ($150 Main/Findings, $75 Short).
+  Main/Findings authors had to register by December 17, 2026, earlier than the
+  early-bird date. No refunds.
+- **In person only.** WSDM 2027 has no remote participation. An oral paper needs an
+  author on site or may be moved to a poster after email consultation; a poster can in
+  exceptional cases be shown by another registered attendee. Papers not presented may
+  be removed from the proceedings. Check visa lead times (Hong Kong, February 15-19,
+  2027) as soon as the decision arrives.
 
 ## Two-week runbook (adjust to the real deadline)
 
@@ -127,5 +131,5 @@ Day 13-14 buffer for the error you did not predict
 [De-anonymization] author block / self-citations / acks / links: done or pending
 [Allowance] final page count vs verified cap: pass / over / cap unverified
 [Meta-review conditions] <fix -> location implemented>
-[Presence] registrant, presenter, visa lead time, disclosure approval status
+[Presence] non-student registrant per paper, presenter, visa lead time, disclosure approval status
 ```

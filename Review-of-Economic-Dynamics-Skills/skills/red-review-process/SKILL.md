@@ -21,7 +21,7 @@ description: Use when understanding or planning around the Review of Economic Dy
 - **Speed is a feature, not a guarantee.** The current reviewer page asks reviewers to notify the editor
   if they cannot act within six weeks, and older SED newsletters report fast first-decision performance.
   Treat this as planning guidance, then confirm live expectations in the current author system.
-- **Coordinating Editor.** **Loukas Karabarbounis** (University of Minnesota / Minneapolis Fed) is RED's
+- **Coordinating Editor.** **Loukas Karabarbounis** (University of Minnesota) is RED's
   Coordinating Editor (the editor-in-chief equivalent), cross-checked on SED and ScienceDirect pages.
 
 ## Planning implications
@@ -75,7 +75,7 @@ ROUND LOG — [paper short title]
   Desk decision:             [date]   suitable / not suitable
   Referee reports expected:  [live guidance / historical fast-review benchmark]
   Decision:                  [date]   reject / R&R / accept
-  If R&R — archive rerun:    [date]   resubmission fee: exempt (2nd+ resubmission)
+  If R&R — archive rerun:    [date]   resubmission fee: due on 1st resubmission, free from the 2nd
 ```
 
 Keep this log in the project repository; it disciplines the team's expectations and gives a polite

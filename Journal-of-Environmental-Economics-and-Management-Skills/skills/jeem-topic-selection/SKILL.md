@@ -36,7 +36,7 @@ JEEM is a **field** journal: the environmental, resource, or climate content is 
 
 ## Sibling boundaries (be explicit in the paper)
 
-- **vs. JAERE** — AERE's own journal and the closest substitute; JEEM is the older Elsevier flagship. Position on contribution, not prestige; do not claim "AERE official journal" status without checking current ownership (待核实).
+- **vs. JAERE** — AERE's own journal and the closest substitute; JEEM is the older Elsevier flagship. Position on contribution, not prestige; JEEM is not an AERE journal: AERE publishes JAERE and REEP, and its affiliation with JEEM was set to end after the May 2014 issue.
 - **vs. AEJ: Economic Policy / JPubE** — those reward the general policy/public-finance contribution; JEEM rewards the *environmental* mechanism and field audience.
 - **vs. Ecological Economics** — that journal is pluralist/interdisciplinary; JEEM is neoclassical welfare economics.
 - **vs. Nature Climate Change** — that is a science venue; JEEM needs the economics (preferences, welfare, optimization), not just an impact estimate.
@@ -47,7 +47,7 @@ A team has clean administrative data on a firm subsidy and finds it raised emplo
 
 ## Short-paper route
 
-JEEM accepts short papers / notes that make a contribution comparable to a full paper, with expedited review (检索于 2026-06；以官网为准; exact word ceiling 待核实). This route fits a sharp, single-result environmental contribution: a clean new estimate of one parameter, a decisive robustness correction to a published result, or a focused methodological note for valuation. If the contribution is one crisp number rather than a multi-part argument, scope it as a short paper rather than padding it to full length.
+JEEM accepts short papers / notes that make a contribution comparable to a full paper, with expedited review (maximum 6,000 words excluding tables, figures, and appendices, and 5 exhibits; 检索于 2026-12-27；以官网为准). This route fits a sharp, single-result environmental contribution: a clean new estimate of one parameter, a decisive robustness correction to a published result, or a focused methodological note for valuation. If the contribution is one crisp number rather than a multi-part argument, scope it as a short paper rather than padding it to full length.
 
 ## The desk-reject self-test
 
@@ -69,7 +69,7 @@ Before investing, simulate the editor's scope screen with three blunt questions.
 - Estimating an effect with no welfare interpretation and no number a policymaker could use
 - Picking JEEM for prestige when the audience is really public finance or development
 - A pure climate-science impact paper with no economic model of behavior or welfare
-- Asserting JEEM is "the AERE official journal" without verifying current ownership (待核实)
+- Asserting JEEM is "the AERE official journal" (AERE's own journals are JAERE and REEP)
 
 ## Timeliness without chasing headlines
 

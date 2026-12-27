@@ -41,8 +41,8 @@ The Art Bulletin's constraints differ from a social-science journal — the cent
 | Review model          | **Double-blind**                                                               | Anonymize text *and* notes; submit **Word, not PDF**              |
 | Length                | Article **up to 16,000 words including endnotes**                              | Endnotes count — keep the apparatus disciplined                   |
 | Abstract / bio        | Abstract **≤ 100 words**; biographical statement **≤ 50 words**                | Tight front matter on a separate cover sheet                      |
-| Illustrations         | **Max 20 images** in one Word file **≤ 10 MB**; high-res on acceptance         | Let the argument drive the figure list                            |
-| Style                 | **The Chicago Manual of Style** — **endnotes**, not author-date                | Full credit-line captions; CMOS ch. 14                            |
+| Illustrations         | **Max 20 images** (no multi-image figures) in one Word file **≤ 10 MB**; high-res on acceptance | Let the argument drive the figure list                            |
+| Style                 | **The Chicago Manual of Style, 18th ed.** — **endnotes**, no bibliography      | Full credit-line captions; not author-date                        |
 | Fee                   | No submission fee stated; optional OA **APC** (T&F Open Select)                | Do not budget a submission fee                                    |
 
 Volatile specifics (editor, exact caps, illustration/file limits, Chicago edition, fee/APC, fair-use

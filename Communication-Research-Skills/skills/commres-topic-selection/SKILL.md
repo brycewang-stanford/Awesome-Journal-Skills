@@ -7,7 +7,10 @@ description: Use when deciding whether a communication project fits Communicatio
 
 CR is SAGE's **quantitative, social-scientific** communication journal. The bar is not "new on this
 platform" or "interesting case" — it is **"advances communication science with a testable
-mechanism."** Use this skill to pressure-test fit before you invest.
+mechanism."** Use this skill to pressure-test fit before you invest. (SAGE's aims text asks for
+theoretically driven work using the most rigorous empirical methods **or a review of a research area**,
+so a review article is also in scope. The quantitative emphasis is this pack's reading of what the
+journal publishes; the guidelines do not exclude other methods outright.)
 
 ## When to trigger
 

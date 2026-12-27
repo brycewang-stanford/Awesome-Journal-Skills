@@ -77,5 +77,6 @@ beyond the promises — undercuts trust. Track each promise to a specific edit.
 [Champion test] can a champion win the room with this? (Y/N)
 ```
 
-Reopen the current CFP for the exact window dates and any length limit on the
-response — both are per-edition.
+The HPCA 2027 window ran September 28 - October 11, 2026 for the main track and to
+October 9 for the Industry track. Reopen the current CFP for the exact window dates and
+any length limit on the response — both are per-edition.

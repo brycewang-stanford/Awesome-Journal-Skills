@@ -11,14 +11,11 @@ sees the innovation before the theorem; assembling the lightweight double-blind 
 submission with **complete proofs**; understanding a **no-rebuttal** review; and delivering the
 open-access LIPIcs camera-ready.
 
-Official basis checked on **2026-07-09**: the ITCS 2026 (Bocconi, Milan) HotCRP site and
-deadlines page, the `itcs-conf.org` calls for papers, the LIPIcs/DROPS proceedings (Vol 362 =
-ITCS 2026), dblp's `conf/innovations` stream, the Bocconi Department of Computing Sciences ITCS
-2026 page, and the Wikipedia history entry. Direct fetches of `itcs2026.hotcrp.com`,
-`itcs-conf.org`, `cs.unibocconi.eu`, and `drops.dagstuhl.de` returned 403 in the verification
-environment, so official pages were read via search-engine renderings of the exact URLs and
-cross-checked across at least two independent surfaces; the full trail, including everything
-still marked 待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
+Official basis re-verified on **2026-12-27** by direct reading: the ITCS 2027 call
+(https://itcs-conf.org/), its HotCRP deadlines page and local-information site, the ITCS 2026
+call, the LIPIcs volume page (Vol 362 = ITCS 2026), and the LIPIcs author instructions. dblp and
+the Wikipedia history entry were last read on 2026-07-09. ITCS 2027 is closed for submissions and
+no ITCS 2028 call was published at that date; the full trail, including everything still marked 待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Acronym-collision warning: several unrelated venues abbreviate to "ITCS" (the IEEE Intelligent
 > Transportation Systems Conference is *ITSC*; assorted "Information Technology and Computer
@@ -28,7 +25,7 @@ still marked 待核实, is in [`resources/official-source-map.md`](resources/off
 
 ## What makes ITCS different from its siblings
 
-These venue mechanics, verified for the 2026 cycle, drive most of the advice in the skills — and
+These venue mechanics, verified for the 2027 cycle, drive most of the advice in the skills — and
 most of the mistakes made by authors arriving from STOC/FOCS, from SODA, or from a journal:
 
 - **Conceptual novelty is the selection criterion, not a tiebreaker.** ITCS explicitly seeks
@@ -40,19 +37,23 @@ most of the mistakes made by authors arriving from STOC/FOCS, from SODA, or from
   reproducibility package**. The analogue of "reproducibility" is a **complete, checkable
   proof**; the analogue of "artifact" is a **full-version appendix or arXiv/ECCC posting** that
   lets a reviewer verify every central claim.
-- **One annual deadline, in early September.** ITCS 2026 closed **6 September 2025**, with
-  notification in November and the conference the following January (Bocconi, 27-30 Jan 2026).
+- **One annual deadline, in early September.** ITCS 2027 closed **4 September 2026**, with
+  notification on 6 November and the conference the following January (Berkeley, 12-15 Jan 2027).
   There is a single research deadline per year — no rolling rounds, no second cycle.
 - **Lightweight double-blind.** Submissions omit names, affiliations, and emails, but authors are
   **encouraged to post the full version to arXiv / ECCC / the Cryptology ePrint Archive**, and
   important references are **not** anonymized. It is "lightweight" because deanonymization via a
   preprint is tolerated rather than policed.
-- **No rebuttal.** Following theory-conference norms, ITCS reaches accept/reject decisions
-  **without an author-response round** and without a revise-and-resubmit. There is no second turn
+- **Two declarations at submission.** The 2027 call requires a conflict-of-interest declaration
+  and, when generative AI materially affected substantive content, an "AI Disclosure" statement
+  at the end of the paper.
+- **No rebuttal announced.** Following theory-conference norms, the ITCS 2027 call and dates list
+  **no author-response round** and no revise-and-resubmit. There is no second turn
   to argue in — the submission has to answer the reviewer's objections before it is sent.
 - **LIPIcs open access, no APC.** Papers publish in **LIPIcs** (Schloss Dagstuhl) under the
   `lipics-v2021` class, open access, Creative-Commons-licensed, with **no article-processing
-  charge**. This is the Dagstuhl path, not the ACM `acmart` or IEEE `IEEEtran` box.
+  charge** to authors. This is the Dagstuhl path, not the ACM `acmart` or IEEE `IEEEtran` box.
+  Authors may ask the PC chair to publish only a one-page abstract linking to the full paper.
 - **Generous page budget with full proofs, and a 10-page merits window.** Submissions are single
   column, font >= 11pt, with **no hard page ceiling**; the norm is a first-10-page presentation
   of the paper's merits and significance, followed by **complete proofs** (in an appendix if
@@ -72,7 +73,7 @@ most of the mistakes made by authors arriving from STOC/FOCS, from SODA, or from
 | [`itcs-experiments`](skills/itcs-experiments/SKILL.md) | Match evidence to a *theory* claim: proofs as the primary evidence, worked examples and separations, and the rare, well-scoped illustrative experiment or simulation. |
 | [`itcs-reproducibility`](skills/itcs-reproducibility/SKILL.md) | Make the mathematics checkable: complete proofs, self-contained definitions, a full version on arXiv/ECCC, and dependency tracking of prior results. |
 | [`itcs-supplementary`](skills/itcs-supplementary/SKILL.md) | Split content between the body and the appendix / full version by what a reviewer must verify — no central proof may live only in a preprint the PC need not read. |
-| [`itcs-submission`](skills/itcs-submission/SKILL.md) | Final HotCRP audit: single-column >= 11pt format, the first-10-pages merits window, the lightweight double-blind sweep, full-proof completeness, and the archival-prior-publication check. |
+| [`itcs-submission`](skills/itcs-submission/SKILL.md) | Final HotCRP audit: single-column >= 11pt format, the first-10-pages merits window, the lightweight double-blind sweep, conflict and AI declarations, full-proof completeness, and the archival-prior-publication check. |
 | [`itcs-review-process`](skills/itcs-review-process/SKILL.md) | Model the pipeline — PC + external reviewers, conceptual-novelty weighting, lightweight double-blind, **no rebuttal**, accept/reject — and where (little) author leverage exists. |
 | [`itcs-author-response`](skills/itcs-author-response/SKILL.md) | Handle the reality that ITCS has **no rebuttal**: pre-empt objections in the submission, and manage post-decision correspondence, resubmission routing, and the camera-ready window. |
 | [`itcs-artifact-evaluation`](skills/itcs-artifact-evaluation/SKILL.md) | Adapt "artifact" to pure theory: the full-proof appendix and the arXiv/ECCC full version *are* the artifact — how to make claims independently verifiable without a code track. |
@@ -82,8 +83,8 @@ most of the mistakes made by authors arriving from STOC/FOCS, from SODA, or from
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten sources with URLs and access dates; verified 2026 facts; the access-method note; the explicit 待核实 list. |
-| [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen sources with URLs and access dates; verified 2027 facts; the access-method note; the explicit 待核实 list; the machine-readable rules block. |
+| [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Verified ITCS papers across conceptual-contribution shapes, with self-check questions and a sibling-venue guardrail. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional new-model paper's abstract and introduction rebuilt to the ITCS "innovation-first" arc, before -> after. |
 | [`resources/code/README.md`](resources/code/README.md) | Why this pure-theory pack ships no code kit, and the proof-checkability passes that replace it. |
@@ -145,29 +146,32 @@ ITCS-Skills/
    production pass — or the routing table in `itcs-topic-selection` if the decision goes the
    other way.
 
-## 2026-cycle anchor facts (historical snapshot, not permanent rules)
+## 2027-cycle anchor facts (one-cycle snapshot, not permanent rules)
 
-- ITCS 2026 is the **17th** edition: **Bocconi University, Milan, Italy, 27-30 January 2026**;
-  abstract/registration 4 Sep 2025, submission 6 Sep 2025 (7:59:59 PM EDT), notification
-  ~10 Nov 2025; via `itcs2026.hotcrp.com`. Proceedings: **LIPIcs Volume 362**.
+- ITCS 2027 is the **18th** edition: **Simons Institute, UC Berkeley, 12-15 January 2027**;
+  abstract/registration 2 Sep 2026, submission 4 Sep 2026 (4:59pm PDT), notification
+  6 Nov 2026; via `itcs2027.hotcrp.com`; PC chair Yuval Ishai (Technion and AWS).
+- ITCS 2026 was the **17th** edition: **Bocconi University, Milan, Italy, 27-30 January 2026**;
+  proceedings **LIPIcs Volume 362**, edited by PC chair Shubhangi Saraf.
 - Publication: **LIPIcs** (Schloss Dagstuhl), open access, no APC, `lipics-v2021` class. Review:
   **lightweight double-blind**, **no rebuttal**, accept/reject.
-- Format: single column, font >= 11pt, **no hard page limit**; first-10-page merits window;
-  **complete proofs of all central claims** required (appendix allowed).
-- ITCS 2027 host/dates/deadline are **待核实** as of 2026-07-09 — reopen the current call.
+- Format: single column, font >= 11pt, **no page limit stated**; first-10-page merits window;
+  **clear proofs of all central claims** expected (appendix allowed).
+- Accepted papers: in-person talk by a registered author, plus a 20-25 minute recorded talk.
+- ITCS 2028 host/dates/deadline are **待核实** as of 2026-12-27 — reopen the current call.
 
 ## Fact discipline
 
 This pack separates three classes of statement, and the skills are written to keep them
 distinguishable:
 
-1. **Verified 2026 facts** — carry dates/format and trace to a numbered source in the source map
+1. **Verified 2027 (or labelled 2026) facts** — carry dates/format and trace to a numbered source in the source map
    (e.g., LIPIcs Vol 362, the early-September deadline, the lightweight double-blind rule, the
-   no-rebuttal norm).
+   absence of a rebuttal from the 2027 call).
 2. **Reported facts** — read only via a single secondary rendering and labeled as such (e.g., the
-   ITCS 2026 program-chair name and local-organizer roster).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., ITCS 2027 host/dates,
-   the camera-ready page limit, the 2026 acceptance rate and paper count).
+   ITCS 2026 local-organizer roster).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., ITCS 2028 host/dates,
+   the camera-ready page limit, the 2026 acceptance rate).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

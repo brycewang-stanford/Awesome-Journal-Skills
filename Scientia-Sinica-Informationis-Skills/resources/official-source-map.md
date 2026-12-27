@@ -1,81 +1,165 @@
 # 官方信源地图 — 《中国科学：信息科学》(Scientia Sinica Informationis, SSI)
 
-访问日期：2026-07-09
+核验日期：2026-12-27
 
-本文件记录本深度包所有事实所依赖的官方与交叉核实信源。《中国科学：信息科学》
-(SCIENTIA SINICA Informationis, SSI) 是中国科学院与国家自然科学基金委员会共同主办、
-《中国科学》杂志社出版的**中文信息科学综合旗舰**，与英文姊妹刊 Science China
-Information Sciences (SCIS) 并行。栏目、版面费、审稿周期等均按当期《投稿须知》执行，
-给出"投稿就绪级"建议前，务必重新打开官网当期须知与投稿系统页面核对。
+本文件记录本深度包所有事实所依赖的官方信源。《中国科学：信息科学》(SCIENTIA SINICA Informationis, SSI) 是中国科学院与
+国家自然科学基金委员会共同主办、《中国科学》杂志社出版的**中文信息科学综合旗舰**，与英文姊妹刊 Science China
+Information Sciences (SCIS) 并行。给出"投稿就绪级"建议前，务必重新打开官网当期《投稿须知》与投稿系统页面核对。
 
 ## 访问方式说明 (access-method note)
 
-在 2026-07-09 的验证沙箱中，直接抓取 `scis.scichina.com` 与 `www.sciengine.com`
-均返回 **HTTP 403**（与本仓库核实其他期刊时遇到的网关拦截一致）。因此官方页面通过
-**搜索引擎对确切 URL 的渲染**读取，并与 CNKI 中国知网期刊主页、万方、维普、
-《中国科学》杂志社官网 (scichina.com) 及百度百科条目交叉核实。凡不能在 ≥2 个surface
-上确认的事实，一律标注 **待核实**，绝不杜撰影响因子、录用率、版面费金额、审稿周期或主编姓名。
+2026-12-27 的实际读取情况：
+
+- `scis.scichina.com`：直连被重置（只试一次）。《投稿须知》、首页、编委会名单、LaTeX 模板与专题征稿改读**互联网档案馆
+  快照**，快照日期见下表。《投稿须知》快照为 2026-08-19，文件自身标注 2024 年 1 月。
+- `www.sciengine.com`：正文须脚本加载，直连只得到空壳。关于页（含收费）与期刊介绍页（评审政策）仅由**搜索引擎对该 URL 的渲染**读到，另有
+  2025-06-14 存档可读到刊号等信息。
+- `www.scichina.com`（《中国科学》杂志社）：四份通用政策**直接阅读**（正文由页面自身的公开接口加载）。其中 AI 政策写明与期刊具体政策
+  不一致时以期刊为准。
+- CNKI、万方、维普、百度百科、Springer 的 SCIS 页本次**未重读**，相应事实沿用 2026-07-09 的核对。
 
 ## 主要官方信源
 
-| # | 信源 URL | 核实内容 | 访问日期 |
+| # | 信源 URL | 核实内容 | 访问方式与日期 |
 |---|---|---|---|
-| 1 | http://scis.scichina.com/ | SSI 官网首页：刊名、主办单位、学科范围、栏目、月刊定位 | 2026-07-09 |
-| 2 | http://scis.scichina.com/download/ssi-info-for-authors.pdf | 《中国科学：信息科学》投稿须知（中文版）：栏目定义、投稿方式、LaTeX 排版、版面费、90 天改投条款 | 2026-07-09 |
-| 3 | https://www.sciengine.com/SSI/home | SSI 中文刊在 SciEngine 平台的主页（当期目录、卷期）；403，经渲染读取 | 2026-07-09 |
-| 4 | https://www.sciengine.com/SCIS/home | 英文姊妹刊 Science China Information Sciences (SCIS) 主页 | 2026-07-09 |
-| 5 | https://link.springer.com/journal/11432 | SCIS 英文版 Springer 主页：与 Science China Press 合作、月刊、学科范围 | 2026-07-09 |
-| 6 | https://www.cqvip.com/journal/62331/detail | 维普《中国科学：信息科学》期刊详情（交叉核实主办与出版信息） | 2026-07-09 |
-| 7 | https://www.medsci.cn/cn/journal.do?id=68da105723 | MedSci 期刊介绍页（交叉核实定位与收录） | 2026-07-09 |
-| 8 | https://baike.baidu.com/item/中国科学：信息科学 | 百度百科条目（交叉核实创刊、主办、栏目，仅作二手佐证） | 2026-07-09 |
+| 1 | http://scis.scichina.com/download/ssi-info-for-authors.pdf | 《投稿须知》：栏目、篇幅、投稿、写作、参考文献、版权、版面费、改投条款 | 存档快照 2026-08-19，2026-12-27 阅读： https://web.archive.org/web/20260819210815/http://scis.scichina.com/download/ssi-info-for-authors.pdf |
+| 2 | http://scis.scichina.com/ | 首页：投稿入口、栏目、收录与分级 | 存档快照 2026-04-15，2026-12-27 阅读： https://web.archive.org/web/20260415104410/http://scis.scichina.com/ |
+| 3 | http://scis.scichina.com/download/ssi-editorialboard.pdf | 编委会名单：主编 | 存档快照 2025-09-07，2026-12-27 阅读： https://web.archive.org/web/20250907172529/http://scis.scichina.com/download/ssi-editorialboard.pdf |
+| 4 | http://scis.scichina.com/download/ssi-template.zip | LaTeX 模板：英文摘要长度 | 存档快照 2022-07-23，2026-12-27 阅读： https://web.archive.org/web/20220723110521/http://scis.scichina.com/download/ssi-template.zip |
+| 5 | http://scis.scichina.com/cfp/ssi2026-gyznt.pdf | 2026 年专题征稿：投稿入口 | 存档快照 2026-08-18，2026-12-27 阅读： https://web.archive.org/web/20260818034916/http://scis.scichina.com/cfp/ssi2026-gyznt.pdf |
+| 6 | https://www.sciengine.com/SSI/aboutus | 审稿费、版面费、论文页数、ISSN | 搜索渲染，2026-12-27；刊号另见 2025-06-14 存档 |
+| 7 | https://www.scichina.com/miniPlat/viewDetail?abbreviated=scp&viewType=news&viewId=889e0e4b7bcf4265ac74839961bb491e | 杂志社 AI 使用与披露政策 | 直接阅读，2026-12-27 |
+| 8 | https://www.scichina.com/miniPlat/viewDetail?abbreviated=scp&viewType=news&viewId=302cbcd5439044d1aa42764fa08ce7cc | 杂志社伦理与诚信政策 | 直接阅读，2026-12-27 |
+| 9 | https://www.scichina.com/miniPlat/viewDetail?abbreviated=scp&viewType=news&viewId=9802f8499fa748f3adcb97362893a6b4 | 杂志社作者相关政策：署名、利益冲突、基金声明 | 直接阅读，2026-12-27 |
+| 10 | https://www.scichina.com/miniPlat/viewDetail?abbreviated=scp&viewType=news&viewId=d98964a4910140c0945154f6c5d4644d | 杂志社出版相关政策：评审模式、申诉、预印本、数据可用性 | 直接阅读，2026-12-27 |
+| 11 | https://link.springer.com/journal/11432 与 https://www.sciengine.com/SCIS/home | 英文姊妹刊 SCIS：出版方与刊号 | 2026-07-09；本次未重读 |
+| 12 | https://www.cqvip.com/journal/62331/detail 与 https://baike.baidu.com/item/中国科学：信息科学 | 仅作二手佐证，不作规则依据 | 2026-07-09；本次未重读 |
+| 13 | https://www.sciengine.com/SSI/journal-introduction | 本刊评审政策：单盲、审稿人数、终审 | 搜索渲染，2026-12-27（三次检索结果一致；直连只得空壳，无存档） |
 
 ## 已核实事实（用于各技能）
 
-- **刊名与主办**：《中国科学：信息科学》，英文 **SCIENTIA SINICA Informationis (SSI)**，
-  由**中国科学院**与**国家自然科学基金委员会**共同主办，**《中国科学》杂志社**
-  (Science China Press) 出版（信源 1、6、8）。
-- **学科范围**：力求刊载信息科学领域最高学术水平的**中文**文章，报道**计算机科学与技术、
-  控制科学与控制工程、信息与通信工程、微电子与固体电子学**等领域基础与应用研究的原创成果
-  （信源 1）。这是一本**大信息学科综合刊**，而非单一子学科刊。
-- **出版周期**：**月刊**，每月 20 日出版（信源 1、6）。
-- **栏目**（信源 1、2）：
-  - **评述**：综述代表性成果与最新进展，提出独到见解与未来方向，长度**约 20 页**，
-    一般由**编委邀请**，有意撰写者可向相关编委提议；
-  - **论文**：报道最新研究成果及其科学思想、意义、创新点、实验与理论依据、应用前景；
-  - **快报**：简要介绍最新成果核心内容，长度**不超过 4 页**，**优先发表**；
-  - **学术介绍**：介绍从事信息科学研究的院校、实验室及重大课题、成果。
-- **投稿方式**：访问官网注册"作者账户"，按提示填写投稿信息并将全文（PDF）上传至
-  数据库服务器；稿件要求用 **LaTeX** 排版，模板可从官网下载（信源 2）。
-- **版面费**：对录用稿件收取版面费，出版后向作者**免费提供样刊**；**具体金额待核实**（信源 2）。
-- **改投条款**：作者若在 **90 天**内未收到编辑部关于稿件的具体意见，在通知编辑部后可改投他刊（信源 2）。
-- **中英文关系**：中文版 SSI 与英文版 Science China Information Sciences (SCIS) 是
-  **相对独立的两个刊物**（信源 1、5）。英文版 SCIS 由 Science China Press 与 Springer 合作出版，
-  pISSN **1674-733X** / eISSN **1869-1919**（信源 5）。**注意：此 ISSN 属英文版 SCIS；
-  中文版 SSI 自身 ISSN 待核实。**
+### 期刊信息
+
+- **刊名与主办**：《中国科学：信息科学》，**SCIENTIA SINICA Informationis (SSI)**；**中国科学院**与**国家自然科学基金
+  委员会**共同主办，《中国科学》杂志社出版（信源 1）。
+- **刊号**：**ISSN 1674-7267**（印刷）、**2095-9486**（网络）；**CN 11-5846/TP**（信源 1、6）。英文版 SCIS 的刊号是
+  pISSN 1674-733X / eISSN 1869-1919，不要混用（信源 11）。
+- **主编**：**梅宏**（信源 1、3）。
+- **出版周期**：**月刊**，每月 20 日出版（信源 1）。
+- **学科范围**：计算机科学与技术、控制科学与控制工程、通信与信息系统、微电子与固体电子学、量子信息等（信源 1）。
+- **收录与分级**：首页列 SCOPUS、CSCD、中国科技核心、北大核心；并称为 CCF、CAA、CIC、CAAI 推荐的 A 类与 T1 期刊（信源 2）。
+- **联系**：(010) 64015683；informatics@scichina.org；北京东黄城根北街 16 号，100717（信源 1）。
+
+### 栏目与篇幅（信源 1）
+
+- **评述**：约 20 页，一般由编委邀请，有意撰写者可向编委提议。
+- **论文**：最新研究成果及其科学思想、意义、创新点、实验与理论依据、应用前景，**不超过 16 页**。
+- **快报**：最新成果的核心内容，**不超过 4 页**，优先发表。
+- **学术介绍**：介绍院校、实验室及重大课题与成果。
+- 首页另列观点与争鸣、进展、重大项目介绍、精选文章导读、人物风采、刊讯等栏目（信源 2）。
+
+### 投稿与写作
+
+- **投稿入口**：https://www.scicloudcenter.com/SSI/login/index （信源 2、5）；注册作者账户，上传全文 PDF（信源 1）。
+- **排版**：LaTeX，模板从官网下载（信源 1）。
+- **语种**：**只接受中文投稿**；评审录用后**不能再翻译成另一语种发表**（信源 1）。
+- **摘要**：中英文双语；一般不出现公式和参考文献序号（信源 1）。英文摘要约 200 词（信源 4，2022 版模板，须知本身未写字数）。
+- **关键词**：一般 5~8 个，可参照 EI 的 Controlled term（信源 1）。
+- **题名**：最好不用"……的研究""……的意义""……的特征"等词（信源 1）。
+- **基金**：放在文章首页，格式"项目全称 (批准号: ******) 资助项目"（信源 1）。
+- **图表**：图表中的文字用英文，图题、表题中英文对照（信源 1）。
+- **参考文献**：须知附录的**本刊自有体例，不是 GB/T 7714**：按出现先后编号；列前 3 位作者后加 et al.；刊名按 ISO 缩写；
+  条目末尾不加句点；中文文献在同一条目内附英文对照；未正式发表的文献只能作脚注（信源 1）。
+- **中图分类号**：须知未提及。
+
+### 声明与政策
+
+- **利益冲突**：稿件须在参考文献列表之前写"利益冲突声明"，没有冲突也要写（信源 9）。
+- **数据可用性声明**：政策规定四种写法，位置在致谢之后、参考文献之前；未逐字写明所有稿件必须提供（信源 10）。
+- **生成式 AI**：须在首次投稿时披露，投稿信与稿件（致谢或参考文献前的独立声明）两处都写；属研究方法的另写入方法部分。
+  语言纠错与文献格式整理无需披露；翻译、实质性改写、代码与数据分析均须披露，并写明工具名称版本、用途与作者核查情况。禁止用 AI 生成或篡改科研数据、原始图像、结果图表与引用；说明性图片可用但须披露（信源 7）。
+- **伦理**：涉及人或动物的研究须在稿件中写明伦理批准（含批准编号）与知情同意，并在投稿时提供批准文件（信源 8）。
+- **基金资助声明**：须披露全部资金来源（信源 9）。
+- **预印本**：允许；投稿信中须告知平台名称、DOI 或链接，录用后更新为正式发表信息（信源 10）。
+- **署名变更**：须全体作者签名、单位盖章并说明原因；录用后签《著作权转让声明书》，覆盖各种语言版本（信源 1）。
+  杂志社政策另规定文章接受后不得变更作者（信源 9）。
+
+### 审稿、费用与出版
+
+- **评审**：主编负责组织编委和审稿专家评审，据评审意见确定录用与否（信源 1）。本刊期刊介绍页写明流程为编辑部初审、独立专家同行
+  评审、主编终审；采用**单盲**（审稿人知道作者身份，作者不知道审稿人身份）；副主编安排**至少三位**独立审稿人（信源 13，搜索渲染）。
+- **申诉**：对决定有异议可在 1 个月内申诉，每篇限一次；编辑部直接退稿、未经同行评议的不受理（信源 10）。
+- **改投**：90 天内未收到编辑部具体意见，通知编辑部后可改投他刊（信源 1）。
+- **费用**：对录用稿件收取版面费，出版后免费提供样刊一本（信源 1）。金额据信源 6 的搜索渲染：不收审稿费；黑白 600 元/页；
+  彩色 1000 元/页（彩页不超过 3 页）或 800 元/页（超过 3 页）；每篇上限 24000 元；不足一页按一页计；仅网络版用彩色的按黑白计。同页写论文上限为 16 个印刷页。缴费前以编辑部通知为准。
+- **在线出版**：稿件通过评审后在本刊网站提前在线出版（信源 1）。
 
 ## 中英文姊妹刊关系（诚实说明）
 
-《中国科学：信息科学》(SSI, 中文) 与 Science China Information Sciences (SCIS, 英文) 学科范围、
-主办单位、出版社一致，但官方称二者为**相对独立的两个刊物**（信源 1）。因此：
+- SSI（中文）与 SCIS（英文）学科范围、主办单位、出版社一致，但为**相对独立的两个刊物**，一篇稿件应**择一投稿**。
+- 《投稿须知》写明录用后不能再翻译成另一语种发表，著作权转让也覆盖各种语言版本。
+- 两刊之间能否**转投**，官方未写明，标 **待核实**，本包不臆断。
 
-- 一篇稿件应**择一投稿**，不应中英文一稿两投；是否可在两刊之间**转投/互转**、
-  以及具体操作，**以编辑部当期政策为准，标注待核实**——本包不臆断互转规则。
-- 中文首发后再将同一成果译为英文另投（或反之）属于**重复发表**风险，须事先向编辑部说明并获同意。
-- 撰写时中英文摘要都要高质量：中文刊要求**中、英文双语摘要**，英文摘要是国际可见性的关键。
+## 仍待核实
 
-## 无常任主编断言 / 版面费金额 / 影响因子
+- **"三审三校"**：本次所读官方文件均未见该表述；初审、外审、终审三级流程已有本刊页面依据（信源 13），"三校"仍**待核实**；各轮时限
+  亦未见。
+- **单盲与审稿人数**：只有搜索渲染，未能直接打开该页，投稿前宜复核。
+- **审稿周期、录用率、影响因子**：官方未见数值（**待核实**），不写入具体数字。
+- **收费金额**：只有搜索渲染，未能直接打开该页。
+- **两刊转投细则**、**补充材料与附件的格式和容量**、**代码是否强制公开**：官方未写明（**待核实**）。
 
-- **主编（主编 / 总主编）姓名**：搜索渲染未能在 ≥2 个 surface 稳定确认，标注 **待核实**；
-  勿臆造。编辑委员会由中国科学院与基金委聘任，成员随届次调整。
-- **版面费具体金额、录用率、审稿周期均值、中文版影响因子/复合影响因子**：均**待核实**，
-  以官网与 CNKI 当期数据为准，不写入具体数字。
+## 2026-12-27 更正记录
 
-## 仍随周期变动（每次投稿前重新核对）
+- 论文栏目"无固定短限" → 不超过 16 页（信源 1）。
+- 参考文献格式（GB/T 7714 与否）待核实 → 本刊自有体例，不是 GB/T 7714（信源 1）。
+- SSI 自身 ISSN 待核实 → 1674-7267 / 2095-9486（信源 1、6）。
+- 主编待核实 → 梅宏（信源 1、3）。
+- 版面费金额待核实 → 见上（信源 6，搜索渲染）。
+- 投稿入口由官网首页改记为独立投稿系统（信源 2、5）。
+- 中文图表标题 → 图题、表题中英文对照，图中文字用英文（信源 1）。
+- 译成另一语种发表待核实 → 录用后不允许（信源 1）。
+- AI、利益冲突、数据、预印本政策待核实 → 杂志社通用政策已有规定（信源 7～10）。
+- 中图分类号"是否强制"待核实 → 须知未提及。
+- 外审匿名方式待核实 → 单盲，至少三位审稿人（信源 13，搜索渲染；同日复核时补入）。
 
-- 各栏目页数上限、评述邀请机制、快报"优先发表"的具体时限。
-- 版面费金额、是否分栏目/单位差异化、彩图费。
-- 三审三校的具体轮次时限、外审专家人数、终审机制（**"三审三校"仅在部分 surface 提及，
-  按信源强度标注为报道级，投稿前以官网为准**）。
-- 中英文互转/择一投稿政策、一稿多投判定、生成式 AI 使用披露政策（**待核实**）。
-- 参考文献格式（GB/T 7714 与否）、中图分类号是否强制、基金资助著录格式的当期细则。
-- 数据与代码可用性、补充材料/多媒体附件的当期要求（信息科学类论文是否强制**待核实**）。
+## 使用纪律
+
+标 **待核实** 的项目不得以确定口径写入面向作者的结论；经存档或搜索渲染读到的内容，投稿前须在官网复核。
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "中国科学：信息科学 (Scientia Sinica Informationis, SSI)",
+  "verified": "2026-12-27",
+  "rules": {
+    "review_mode": {"value": "single-blind", "source": "https://www.sciengine.com/SSI/journal-introduction", "note": "本刊期刊介绍页，仅由搜索渲染读到：审稿人知道作者身份，作者不知道审稿人身份，至少三位独立审稿人；《投稿须知》本身未写"},
+    "main_text_pages_max": {"value": 16, "source": "https://web.archive.org/web/20260819210815/http://scis.scichina.com/download/ssi-info-for-authors.pdf", "note": "论文栏目，按印刷页计（印刷页口径见 SciEngine 关于页的搜索渲染）；快报不超过 4 页，评述约 20 页"},
+    "page_limit_includes_references": {"value": null, "note": "《投稿须知》未说明页数是否含参考文献"},
+    "main_text_chars_max": {"value": null, "note": "《投稿须知》只按页数限制，未规定字数"},
+    "abstract_chars_max": {"value": null, "note": "《投稿须知》未规定中文摘要字数"},
+    "abstract_words_max": {"value": 200, "soft": true, "source": "https://web.archive.org/web/20220723110521/http://scis.scichina.com/download/ssi-template.zip", "note": "英文摘要约 200 词，出自 2022-07-23 存档的官方 LaTeX 模板；《投稿须知》本身未写"},
+    "keywords_required": {"value": true, "source": "https://web.archive.org/web/20260819210815/http://scis.scichina.com/download/ssi-info-for-authors.pdf"},
+    "keywords_min": {"value": 5, "soft": true, "source": "https://web.archive.org/web/20260819210815/http://scis.scichina.com/download/ssi-info-for-authors.pdf", "note": "一般 5~8 个"},
+    "keywords_max": {"value": 8, "soft": true, "source": "https://web.archive.org/web/20260819210815/http://scis.scichina.com/download/ssi-info-for-authors.pdf", "note": "一般 5~8 个"},
+    "required_statements": {"value": ["conflict_of_interest"], "source": "https://www.scichina.com/miniPlat/viewDetail?abbreviated=scp&viewType=news&viewId=9802f8499fa748f3adcb97362893a6b4", "note": "利益冲突声明置于参考文献之前，没有冲突也要写"},
+    "conditional_statements": {"value": ["ai_use_disclosure", "funding", "data_availability", "ethics_approval", "informed_consent"], "source": "https://www.scichina.com/miniPlat/viewDetail?abbreviated=scp&viewType=news&viewId=d98964a4910140c0945154f6c5d4644d", "note": "数据可用性声明的写法与位置有规定，但政策未逐字写明所有稿件必须提供；AI 披露仅限使用者，投稿信与稿件两处都写；伦理与知情同意仅限涉及人或动物的研究；有基金资助的按《投稿须知》写在文章首页"},
+    "cover_letter": {"value": null, "note": "《投稿须知》未提及投稿信；杂志社政策要求使用生成式 AI 或已有预印本的作者在投稿信中说明"},
+    "submission_fee": {"value": "不收审稿费（搜索渲染）", "source": "https://www.sciengine.com/SSI/aboutus"},
+    "apc": {"value": "录用后收版面费：黑白 600 元/页；彩色 1000 元/页（不超过 3 页）或 800 元/页（超过 3 页）；每篇上限 24000 元（搜索渲染，以编辑部通知为准）", "source": "https://www.sciengine.com/SSI/aboutus"},
+    "template": {"value": "官网 LaTeX 模板", "source": "https://web.archive.org/web/20260819210815/http://scis.scichina.com/download/ssi-info-for-authors.pdf"},
+    "file_format": {"value": "全文 PDF（用 LaTeX 排版）", "source": "https://web.archive.org/web/20260819210815/http://scis.scichina.com/download/ssi-info-for-authors.pdf"},
+    "language": {"value": "只接受中文投稿；录用后不能再翻译成另一语种发表", "source": "https://web.archive.org/web/20260819210815/http://scis.scichina.com/download/ssi-info-for-authors.pdf"},
+    "reference_style": {"value": "《投稿须知》附录的本刊自有体例，不是 GB/T 7714：按出现先后编号，列前 3 位作者，中文文献附英文对照", "source": "https://web.archive.org/web/20260819210815/http://scis.scichina.com/download/ssi-info-for-authors.pdf"},
+    "portal": {"value": "https://www.scicloudcenter.com/SSI/login/index", "source": "https://web.archive.org/web/20260415104410/http://scis.scichina.com/"},
+    "llm_policy": {"value": "首次投稿时在投稿信与稿件中披露生成式 AI 的使用；语言纠错与文献格式整理无需披露；禁止用 AI 生成或篡改科研数据、原始图像与结果图表", "source": "https://www.scichina.com/miniPlat/viewDetail?abbreviated=scp&viewType=news&viewId=889e0e4b7bcf4265ac74839961bb491e"},
+    "preprint_policy": {"value": "允许；投稿信中须告知平台名称、DOI 或链接，录用后更新预印本信息", "source": "https://www.scichina.com/miniPlat/viewDetail?abbreviated=scp&viewType=news&viewId=d98964a4910140c0945154f6c5d4644d"},
+    "data_code_policy": {"value": "数据可用性声明置于致谢之后、参考文献之前，有四种写法；未见强制公开代码的规定", "source": "https://www.scichina.com/miniPlat/viewDetail?abbreviated=scp&viewType=news&viewId=d98964a4910140c0945154f6c5d4644d"},
+    "supplement_policy": {"value": null, "note": "《投稿须知》未规定补充材料的格式与容量"}
+  }
+}
+```

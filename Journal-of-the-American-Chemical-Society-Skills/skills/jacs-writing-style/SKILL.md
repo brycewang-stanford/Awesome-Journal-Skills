@@ -20,7 +20,7 @@ description: Use when polishing prose to ACS house style and claim discipline fo
 - **Nomenclature.** Correct IUPAC/ACS names or clearly defined trivial names; consistent throughout.
 - **Units and symbols.** SI units, italic variables (e.g., *J*, *T*, *k*), roman unit symbols; spaces between number and unit (5 mol %, 80 °C).
 - **Abbreviations.** Define at first use; use standard ACS abbreviations for reagents/solvents.
-- **Citations.** ACS numbered style (superscript), references in citation order; abbreviated journal titles.
+- **Citations.** ACS numbered style (superscript), references in citation order; article titles included; abbreviated journal titles.
 
 ## Section discipline
 
@@ -74,7 +74,7 @@ description: Use when polishing prose to ACS house style and claim discipline fo
 - [ ] Every "general/efficient/selective/mild" is backed by a number or condition
 - [ ] Compound numbering and nomenclature consistent text/scheme/SI
 - [ ] Units, italics, and spacing follow ACS conventions
-- [ ] Citations are ACS-numbered, in order, with abbreviated titles
+- [ ] Citations are ACS-numbered, in order, with article titles and abbreviated journal titles
 - [ ] No booster from the blacklist survives unreplaced
 - [ ] Conclusion adds the "now enabled", not a copy of the abstract
 

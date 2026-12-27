@@ -40,10 +40,10 @@ and the CoNEXT skills for experiments, reproducibility, and artifact evaluation.
   experiment rather than reproducing yours (`../../skills/conext-experiments/SKILL.md`).
 - **Badge opt-in is a submission-time task, not a post-acceptance one.** Eligibility for the
   optional ACM reproducibility badges requires **opting in before the paper submission deadline**;
-  the one-page artifact description then goes to the reproducibility committee within a week of
-  acceptance (`../../skills/conext-artifact-evaluation/SKILL.md`).
+  the artifact then goes to the evaluation committee by its own post-acceptance deadline, and an
+  artifact summary belongs in the submission's appendix if you plan any release (`../../skills/conext-artifact-evaluation/SKILL.md`).
 - **A DOI-issuing archive backs the availability claim.** Zenodo/figshare/Software Heritage with an
-  open license and evaluator-proof reuse docs target the ACM Available/Functional/Reusable badges;
+  open license and evaluator-proof reuse docs target the ACM Available/Functional/Results Reproduced badges;
   "available upon request" is a scored weakness, not a neutral placeholder
   (`../../skills/conext-reproducibility/SKILL.md`).
 

@@ -39,11 +39,11 @@ AgSy's constraints differ from a field-trial agronomy journal or a generic metho
 | Publisher             | **Elsevier** (ISSN 0308-521X print / 1873-2267 online)                                | Use the current **Submit your article** / Editorial Manager path     |
 | Review model          | **Single anonymized**; minimum two reviewers; editor decides                          | Author identity is visible; argue to expert systems reviewers        |
 | Length                | Research paper **~8,000 words** (short comm. ~4,000; perspective ~2,000; comment ~1,000) | No hard cap, but stay near the guideline                          |
-| Abstract / front      | **Abstract ≤ 250 words** + **Highlights** + **graphical abstract**                    | Prepare all three at submission                                      |
+| Abstract / front      | **Structured abstract ≤ 250 words** + **Highlights** + **graphical abstract**         | Prepare all three at submission                                      |
 | Declarations          | **CRediT** roles + **declaration of competing interest** + funding / AI disclosures   | Add them up front                                                    |
 | Data / code / models  | **Deposit, cite, and link research data** or explain why sharing is not possible      | Elsevier treats code and models as research data — build it as you go |
 
-The current source map was refreshed from live ScienceDirect / Elsevier pages on **2026-06-20**.
+The current source map was refreshed on **2026-12-27**; it records how each ScienceDirect / Elsevier page was read.
 Volatile specifics still need a final live check before a real upload, especially editors, APC,
 submission-system URL, graphical-abstract specs, and article-type consultation rules.
 
@@ -132,7 +132,7 @@ is the contribution, spend most of your time in `agsy-systems-framing-and-modeli
 | `agsy-data-and-model-evaluation`       | Evaluation metrics, sensitivity, uncertainty, trade-off and scenario analysis    |
 | `agsy-figures-and-tables`              | Exhibits for interactions, dynamics, trade-offs, and observed-vs-simulated fit   |
 | `agsy-reproducibility-and-data-policy` | Deposit data, code, and models; model-description standards; exemptions          |
-| `agsy-writing-style`                   | Clear scientific prose; abstract ≤ 250, Highlights, graphical abstract           |
+| `agsy-writing-style`                   | Clear scientific prose; structured abstract ≤ 250, Highlights, graphical abstract |
 | `agsy-impact-and-implications`         | Decision / management / policy relevance — why the systems result matters        |
 | `agsy-review-process`                  | Single-anonymized review, desk screening, reviewer expectations, decision types  |
 | `agsy-submission`                      | Editorial Manager preflight (article type, abstract, declarations, data, files) |

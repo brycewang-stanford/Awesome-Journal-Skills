@@ -1,6 +1,6 @@
 ---
 name: aamas-submission
-description: Use when auditing an AAMAS main-track submission for OpenReview readiness, the 8-page-plus-references limit, the full-paper versus 2-page extended-abstract choice, double-blind anonymity, the supplementary zip cap, track fit across the AAAI/JAAMAS/Blue Sky tracks, dual-submission rules, and desk-reject triggers before upload.
+description: Use when auditing an AAMAS main-track submission for OpenReview readiness, the 8-page-plus-references limit, the Proceedings-versus-Findings option, the reciprocal-reviewer duty, double-blind anonymity, the supplementary zip cap, track fit across the AAAI/JAAMAS/Blue Sky tracks, dual-submission rules, and desk-reject triggers before upload.
 ---
 
 # AAMAS Submission
@@ -13,13 +13,16 @@ AAMAS rotates hosts yearly and the host page may block automated fetches.
 
 AAMAS is a multi-track conference, and choosing the wrong one is a silent rejection.
 
-- Main Technical Track: original agents/multiagent research, submitted as a full paper or a
-  2-page extended abstract.
-- AAAI Track: a strong AAAI submission redirected to AAMAS, in main-track format plus a short
-  response to the AAAI reviews with changes highlighted; the extended-abstract option does not
-  apply.
-- JAAMAS Track: a 2-page extended abstract of a JAAMAS journal article accepted or published in
-  the window before the notification date.
+- Main Technical Track: original agents/multiagent research, submitted as a full-length paper.
+  AAMAS 2027 has **no extended abstracts**; papers not selected for the Proceedings are considered
+  for the archival Findings of AAMAS 2027 unless the authors opt out in the form.
+- AAAI Fast Track (2027 rules): a paper not accepted at the AAAI-27 main track whose human
+  reviewers all rated it 5 or higher. One PDF: original submission, all reviews, the revised paper
+  in AAMAS format with changes highlighted, a response of at most two pages, and a relevance
+  statement.
+- JAAMAS Track: in 2026, a 2-page extended abstract (plus one page of references) of a JAAMAS
+  article accepted or published in the 12 months before the notification date. No 2027 call was
+  posted as of 2026-12-27.
 - Blue Sky Ideas, Demo, Competitions: visionary positions, live systems, and contests, each
   with its own page rule and deadline.
 
@@ -29,21 +32,27 @@ AAMAS is a multi-track conference, and choosing the wrong one is a silent reject
   conference sharing the deadline season.
 - Verify OpenReview profiles, coauthor list, conflicts, subject-area keywords, title, and the
   short plain-text abstract that is due before the paper deadline.
-- Apply the current style file with no margin, spacing, or font hacks. AAMAS 2026 main-track
-  papers were at most 8 pages **plus any number of reference pages**, and typesetting tricks to
-  cram content into 8 pages were disallowed.
-- Decide full paper versus extended abstract deliberately: an extended abstract is archival
-  presence, not a compressed full paper, and cannot carry a full evaluation.
-- Package supplementary material as one zip within the current cap (25 MB in 2026).
-- Enforce double-blind anonymity: replace author names and affiliations on page one with the
-  paper tracking number, remove acknowledgements, and strip identifying metadata, paths, and
+- Apply the current style file with no margin, spacing, or font hacks. AAMAS 2027 main-track
+  papers are at most 8 pages **plus any number of reference pages**; LaTeX is mandatory, and an
+  appendix inside the PDF counts toward the 8 pages.
+- Decide the Findings option deliberately: Findings papers are full-length, archival and citable,
+  so opt out in the form if you would rather resubmit elsewhere.
+- Name a qualified author as reciprocal reviewer (or declare an exemption) by the abstract
+  deadline, and have them accept the invitation by the paper deadline; otherwise the paper may be
+  desk-rejected.
+- If AI helped create hypotheses or methodology, give the prompt, tool and version in the paper or
+  supplement. AI tools cannot be authors.
+- Package supplementary material as one zip within the current cap (25 MB in 2026 and 2027).
+- Enforce double-blind anonymity: compile with the class's `anonymous` option, which puts the
+  submission number in place of author names, remove acknowledgements, and strip identifying metadata, paths, and
   repository owners from the PDF, code, and supplement.
 - Check the dual-submission and prior-publication rules for the chosen track before upload.
 
 ## Blocking risks
 
 - Late abstract or paper upload against an AoE deadline.
-- Overlength main text, or an extended abstract mistaken for a full-paper slot.
+- Overlength main text, including an appendix that pushes the PDF past 8 pages.
+- No reciprocal reviewer accepted and no valid exemption declared.
 - Identity leak in the PDF, supplement, code paths, or metadata.
 - Supplement zip over the size cap or in a rejected format.
 - Wrong track, or a concurrent archival submission the track forbids.
@@ -75,7 +84,7 @@ AAMAS is a multi-track conference, and choosing the wrong one is a silent reject
 - AAMAS uses a two-column proceedings layout; wide algorithm blocks, extensive-form game
   figures, and multi-panel learning curves that fit a one-column draft routinely overflow, so
   compress early rather than on deadline night.
-- The page and supplement numbers above describe the 2026 cycle; treat every value as
+- The page and supplement numbers above describe the 2027 cycle; treat every value as
   provisional and recheck the current CFP before relying on it.
 
 ## Automated preflight (run this first)
@@ -104,7 +113,7 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 [AAMAS readiness] Ready / Needs fixes / Not ready
-[Track] main-full / main-extended-abstract / AAAI / JAAMAS / Blue Sky / Demo / Competitions
+[Track] main (Findings opt-in/opt-out) / AAAI / JAAMAS / Blue Sky / Demo / Competitions
 [Blocking checks] <OpenReview/page/anonymity/supplement/track/dual-submission>
 [Interaction-evidence risk] <one issue about the multiagent claim>
 [Desk-reject risk] <one issue>

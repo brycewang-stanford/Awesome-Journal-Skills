@@ -1,34 +1,47 @@
 ---
 name: wsdm-submission
-description: Use when auditing a WSDM submission before the August deadlines - EasyChair setup, the abstract-then-paper week, the appendix-inclusive page budget, the required ethical-considerations section, anonymization that survives Associate-Chair metadata visibility, and desk-reject exposure at a no-rebuttal venue.
+description: Use when auditing a WSDM submission before the August deadlines - Microsoft CMT setup, the abstract-then-paper week, the appendix-inclusive page budget, the required ethical-considerations section, anonymization that survives Associate-Chair metadata visibility, and desk-reject exposure at a no-rebuttal venue.
 ---
 
 # WSDM Submission
 
 Audit a paper headed for WSDM's single annual deadline. The stakes are unusual:
-WSDM historically runs **no rebuttal**, so whatever enters EasyChair in August is
+WSDM historically runs **no rebuttal** (the 2027 call mentions none), so whatever enters the portal in August is
 the entire case reviewers will ever see. A fixable-in-rebuttal weakness at other
-venues is a terminal weakness here. Every number below is a 2026-edition anchor
-(19th WSDM, Boise); reopen the current edition's CFP before quoting any of it.
+venues is a terminal weakness here. Every number below is a 2027-edition anchor
+(20th WSDM, Hong Kong) unless labelled; reopen the current edition's CFP before quoting any of it.
 
 ## The two-deadline week
 
 WSDM pairs an abstract registration with a full-paper deadline one week later
-(2026: abstracts August 7, papers August 14, 2025, both 23:59 AoE, EasyChair).
+(2027: abstracts August 17, papers August 24, 2026, both 11:59 pm AoE, Microsoft CMT;
+the 2026 edition used EasyChair).
 Use the gap deliberately:
 
 - The abstract you register steers bidding at a venue with a compact, expert PC.
   A vague abstract lands the paper with the wrong specialists; at a no-rebuttal
   venue you cannot later explain what the paper "really" meant.
 - Placeholder titles or abstracts ("TBD") were an explicit desk-reject trigger in
-  the 2026 short-paper call - assume the same hygiene standard everywhere.
-- Author lists and orderings should be final at abstract time. Confirm every
-  coauthor's EasyChair account and conflict declarations that week, not on
+  the 2026 calls (long and short) - assume the same hygiene standard everywhere.
+- The author list locks at the abstract deadline: the 2027 call permits no
+  additions or removals afterwards. Confirm every
+  coauthor's CMT account and conflict declarations that week, not on
   deadline night.
+- Count papers per person: at most **10 full papers** per author, and separately 10
+  short papers, in 2027. Later ones are rejected without review.
+
+## The Findings outcome (new in 2027)
+
+Every main-track submission is also considered for **Findings of WSDM**: sound work
+that misses the main-conference bar, including incremental, specialized or negative
+results. There is nothing extra to submit. If offered Findings, you may commit to
+publication or withdraw. Findings papers are poster-only. Agree the team's answer
+before notification, because publishing in Findings ends the paper's life as a fresh
+submission elsewhere.
 
 ## Page-budget arithmetic: appendices live inside the cap
 
-The 2026 long-paper rule: **9 pages including diagrams, tables, and appendices**,
+The 2027 full-paper rule (same as 2026): **9 pages including diagrams, tables, and appendices**,
 with unrestricted space only for references and the ethical-considerations
 section. The 2025 rule was 8 pages plus at most 2 shared by references and
 ethics. Two consequences that surprise people arriving from KDD or NeurIPS:
@@ -40,7 +53,7 @@ ethics. Two consequences that surprise people arriving from KDD or NeurIPS:
    credibility hit in front of the same SPC who writes your meta-review.
 
 ```latex
-% WSDM 2025-cycle documented setting - verify options against the current CFP
+% WSDM 2027 documented setting (same in 2025 and 2026)
 \documentclass[sigconf,anonymous,review]{acmart}
 % sigconf   : ACM two-column conference layout (WSDM is an ACM conference)
 % anonymous : suppresses the author block for double-blind review
@@ -78,8 +91,9 @@ conflicts. Practical readings:
 | Failure | Why it is severe at WSDM | Recoverable? |
 |---|---|---|
 | Over the 9-page inclusive cap | Explicit CFP bound; appendices count | No, after AoE |
-| Missing ethical-considerations section | Required element of the submission | No |
-| Identity leak in PDF or linked repo | Hybrid-blind policy with an experimental rationale | No |
+| Missing ethical-considerations section | The call says manuscripts "should include" it, before the references | No |
+| Identity leak in PDF or linked repo | Explicitly revealing authorship = rejection without review | No |
+| Non-standard fonts not embedded | Named PDF requirement; unreadable files may be rejected | No |
 | Wrong or "TBD" registered abstract | Bad bidding + placeholder desk-reject rule | Only in the abstract-paper gap |
 | Claim answerable only "in rebuttal" | There is no rebuttal to answer it in | Only by rewriting before the deadline |
 | Ethics section used as overflow appendix | Read by SPC as bad faith | Only before the deadline |
@@ -114,8 +128,8 @@ paragraph reopens it.
    inventory method).
 4. Sweep metadata: PDF author fields, figure-embedded usernames, dataset paths,
    acknowledgements, grant numbers, repository history.
-5. Submit the PDF with hours of AoE margin. EasyChair accepts resubmissions until
-   the deadline - upload early, replace often.
+5. Submit the PDF with hours of AoE margin, then open the stored copy in CMT: the
+   call asks authors to verify it.
 
 ## Automated preflight (run this first)
 

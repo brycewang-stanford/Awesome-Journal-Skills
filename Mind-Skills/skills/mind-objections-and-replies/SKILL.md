@@ -62,7 +62,7 @@ Run one full pass as your own most hostile competent reader:
 - [ ] Every reply tagged (rebut / concede-and-limit / bite-the-bullet) and carrying a reason
 - [ ] The boundary case at the edge of the thesis's scope constructed and explicitly handled
 - [ ] Any objection you cannot fully answer either disarmed by a scope condition or flagged as a
-      residual cost — with over 800 submissions a year, Mind's referees know the hidden-weakness move
+      residual cost — with roughly 900 submissions a year, Mind's referees know the hidden-weakness move
 - [ ] Nothing conceded along the way that quietly falsifies the original thesis
 
 ## Anti-patterns

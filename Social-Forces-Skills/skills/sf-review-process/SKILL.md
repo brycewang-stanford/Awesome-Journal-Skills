@@ -15,7 +15,7 @@ social-science significance**, and a **theoretically grounded** contribution.
 - Before submitting, to stress-test the paper against the likely reviewer concerns
 - Interpreting a decision letter and setting expectations
 - Understanding what reviewers and editors weigh at SF specifically
-- Estimating timeline (the journal reports a ~71-day median review-to-decision; 待核实)
+- Estimating timeline (the journal reports a 71-day median from submission to first decision)
 
 ## How SF review works
 
@@ -25,12 +25,15 @@ social-science significance**, and a **theoretically grounded** contribution.
 2. **Editorial screening.** The editorial office assesses fit for a **general social-science audience**
    and basic soundness before sending out for external review; poorly fit or under-developed papers can
    be declined without full review.
-3. **Expert external review.** Papers that pass are sent to referees who weigh rigor, identification,
+3. **Expert external review.** Papers that pass go to **at least two independent reviewers**, who weigh rigor, identification,
    measurement, significance, and the strength of the theoretical contribution.
 4. **Decision categories**: typically **reject**, **revise and resubmit (major/minor)**, or **accept**.
    Most published papers go through at least one R&R; outright accept on first pass is rare.
-5. **Timeline.** SF reports a **median review-to-decision of ~71 days** (a reported metric, not a
-   guarantee — 待核实).
+5. **Timeline.** SF reports a **median of 71 days from submission to first decision** (2025 figure on
+   its About page). That median is not a forecast for a reviewed paper.
+6. **Editor.** **Neal Caren** (UNC Chapel Hill) has edited the journal since Arne Kalleberg's term ended
+   on June 30, 2026. Papers Kalleberg accepted keep appearing for some issues, so recent issues are a
+   lagging guide to the new editor's choices.
 
 ## Shape the paper to pass
 

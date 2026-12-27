@@ -15,7 +15,7 @@ description: Use when building the exhibits for a Journal of Consumer Psychology
 
 ## Exhibits at JCP must make the process legible
 
-In a JCP paper the exhibits exist to let a reader **see the mechanism**, not just the effect. A condition-means table that shows cells without the contrast that tests the hypothesis wastes space; a mediation figure that shows the indirect path with its coefficient and CI earns its place. Build exhibits in **APA Style** (7th edition; 检索于 2026-06；以官网为准) — table titles and notes, figure captions, decimals and statistics formatted per APA — because JCP formats manuscripts to APA and non-conforming exhibits create friction at every stage.
+In a JCP paper the exhibits exist to let a reader **see the mechanism**, not just the effect. A condition-means table that shows cells without the contrast that tests the hypothesis wastes space; a mediation figure that shows the indirect path with its coefficient and CI earns its place. Build exhibits in **APA Style** (the author guidelines still name the 6th edition; 核验于 2026-12-27) — table titles and notes, figure captions, decimals and statistics formatted per APA — because JCP formats manuscripts to APA and non-conforming exhibits create friction at every stage.
 
 ## What each exhibit type should carry
 
@@ -35,6 +35,7 @@ A path diagram for the focal study and an interaction plot for the key moderatio
 - Keep **decimal places consistent** and follow APA for statistics (e.g., italic test letters, leading zeros per APA convention).
 - Note **Ns before and after exclusions** in the table or its note.
 - Each exhibit must be **interpretable standalone** — title, note defining abbreviations, and units.
+- At submission, tables go after the references and figures after the tables, with captions on a separate sheet and "INSERT TABLE 1 HERE" markers in the text.
 - Do not duplicate the same result in a table and a figure; pick the form that shows the mechanism best.
 
 ## Execution bridge (StatsPAI / Stata MCP)

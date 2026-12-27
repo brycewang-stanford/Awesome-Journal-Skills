@@ -22,7 +22,11 @@ cycle.
 - For **regular tool and tool-demonstration** papers, a **mandatory artifact** is evaluated by the
   Artifact Evaluation Committee **in parallel with the PC**, and the artifact outcome **feeds the
   acceptance decision** — a paper whose artifact does not work is in real jeopardy.
-- There is a short **rebuttal / author-response** window before the PC finalizes decisions.
+- There is a short **rebuttal / author-response** window before the PC finalizes decisions (Dec 7-9 in
+  the 2027 cycle). Tool papers have a separate **open rebuttal** with the artifact reviewers before it
+  (Nov 28 - Dec 4, 2026).
+- Submissions that break the format, the length, the double-blind rule, or the conflict-of-interest
+  declaration may be rejected without review.
 - Accepted papers publish in **Springer LNCS**, gold open access; badges earned by the AEC
   (Available / Functional / Reusable) are printed on the title page.
 

@@ -48,7 +48,7 @@ Do the experiment when the objection is fair. A rebuttal that argues around miss
 
 - Add what the referees asked for; resist bolting on unrelated new results that reopen the length budget.
 - Keep the central advance fixed — a revision that changes the headline claim reads as a new paper.
-- Re-run the fit and pointer audits after adding data (see `advmat-length-management`, `advmat-submission`): new figures may push you over the page budget or break cross-references.
+- Re-run the fit and pointer audits after adding data (see `advmat-length-management`, `advmat-submission`): new figures may push the paper past a justifiable length or break cross-references.
 
 ## Checklist
 

@@ -1,6 +1,6 @@
 ---
 name: crim-theory-building
-description: Use when building the theoretical argument of a Criminology (ASC / Wiley) manuscript into a field-level contribution. Criminology rewards an explicit mechanism, scope conditions, and observable implications over a bare crime correlation, whether the work tests, extends, or adjudicates a criminological theory. Structures the argument; it does not run analyses.
+description: Use when building the theoretical argument of a Criminology (ASC; Wiley through 2026, Taylor & Francis from January 2027) manuscript into a field-level contribution. Criminology rewards an explicit mechanism, scope conditions, and observable implications over a bare crime correlation, whether the work tests, extends, or adjudicates a criminological theory. Structures the argument; it does not run analyses.
 ---
 
 # Theory & Argument Building (crim-theory-building)

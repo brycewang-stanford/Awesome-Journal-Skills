@@ -25,14 +25,16 @@ finished manuscript and then cite-check every footnote.
 |-----------|-------|----------|
 | Full original scholarship by a professional author | **Article** (encourage < 25,000 words incl. footnotes) | normal pipeline below |
 | Shorter, more pointed professional piece | **Essay** (encourage < 15,000 words incl. footnotes) | normal pipeline, tighter scope |
-| Curated multi-piece collection / symposium contribution | **Feature** | `ylj-thesis-and-contribution` + `ylj-placement-strategy` |
-| Student-authored long-form scholarship (Yale Law student) | **Note** (first-time cap ~20,000 words) | `ylj-student-editor-review` (Notes Development) early |
-| Student-authored short piece (Yale Law student) | **Comment** (first-time cap ~7,000 words) | `ylj-student-editor-review` early |
-| Short, timely online response or essay | **YLJ Forum** (encourage < 10,000 words) | `ylj-revision-and-editing` (Forum path) |
+| Solicited contribution | **Feature** — solicitation-only; YLJ no longer accepts Features submissions | choose Article/Essay unless invited |
+| Review of a forthcoming or recent (past 24 months) book | **Book Review** (encourage < 10,000 words; proposals accepted) | `ylj-thesis-and-contribution` |
+| Student-authored long-form scholarship (Yale Law student) | **Note** (first-time limit 20,000 words, enforced) | `ylj-student-editor-review` early |
+| Student-authored short piece (Yale Law student) | **Comment** (first-time 4,000–8,000 words, enforced) | `ylj-student-editor-review` early |
+| Short, timely online response or essay | **YLJ Forum** (encourage 6,000–10,000 words) | `ylj-revision-and-editing` (Forum path) |
 
-> Caps are the figures YLJ "strongly encourages"; over-length weighs against acceptance
-> (检索于 2026-06；以官网为准). Notes/Comments are written by **Yale Law students**; outside authors use
-> Article/Essay/Feature/Forum.
+> Article/Essay/Book Review/Forum figures are what YLJ "strongly encourages"; over-length weighs against
+> acceptance. Note/Comment first-submission limits are hard: out-of-range pieces are not reviewed
+> (Volume 136 guidelines, 检索于 2026-12-27；以官网为准). Notes/Comments are written by **Yale Law
+> students**; outside authors use Article/Essay/Book Review/Forum.
 
 ## Routing map (stage → skill)
 

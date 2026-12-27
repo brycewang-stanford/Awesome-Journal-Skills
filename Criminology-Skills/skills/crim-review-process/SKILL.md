@@ -1,16 +1,16 @@
 ---
 name: crim-review-process
-description: Use to understand how Criminology (ASC / Wiley) evaluates a manuscript — blinded/anonymized peer review, editorial screening, the typical reject / major-revision / minor-revision / accept outcomes, and what expert reviewers weigh in this interdisciplinary, theory-forward field. Sets expectations and shapes the paper to survive review; it does not contact editors.
+description: Use to understand how Criminology (ASC; Wiley through 2026, Taylor & Francis from January 2027) evaluates a manuscript — blinded/anonymized peer review, editorial screening, the typical reject / major-revision / minor-revision / accept outcomes, and what expert reviewers weigh in this interdisciplinary, theory-forward field. Sets expectations and shapes the paper to survive review; it does not contact editors.
 ---
 
 # Review Process (crim-review-process)
 
 Knowing how *Criminology* screens and decides lets you pre-empt failure modes before submitting. The
 journal uses **double-anonymized** review (anonymized main document + separate title page) and is
-handled by the ASC/Wiley editorial team for an interdisciplinary, theory-forward field. As of
-2026-06-22, **Chris Sullivan is Interim Editor** (leadership changed Sept 12, 2025; permanent
-2027-2031 editor search ongoing) — re-check the live ASC/Wiley masthead before submission, since the
-interim status is in flux.
+handled by an ASC editorial team for an interdisciplinary, theory-forward field. **Chris Sullivan** has been
+Interim Editor since September 12, 2025. ASC has named **Sandra Bucerius** (University of Alberta) and **Sonja
+Siennick** (Florida State University) as Co-Lead Editors for the new term, whose first issue is February 2027,
+alongside the move from Wiley to Taylor & Francis in January 2027. Check the masthead when you submit.
 
 ## When to trigger
 

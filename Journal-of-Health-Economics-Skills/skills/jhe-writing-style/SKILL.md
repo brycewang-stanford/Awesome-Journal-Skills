@@ -18,7 +18,7 @@ JHE prose is **policy-relevant causal writing with institutional grounding**. Th
 
 ## Where the writing must work hardest
 
-### Abstract (1–7 keywords required; abstract length 待核实 — re-check the guide)
+### Abstract (at most 250 words; 1–7 keywords required)
 - Sentence 1: the health-economics question and why it matters now.
 - Sentence 2: the setting and source of variation (name the program/market).
 - Sentence 3: the headline estimate with its sign and magnitude.
@@ -51,7 +51,7 @@ JHE prose lives or dies on **scope discipline** — claiming exactly what the de
 ## Checklist
 
 - [ ] Abstract states question, variation, magnitude, mechanism, and policy lesson in plain language
-- [ ] 1–7 English keywords selected (检索于 2026-06；以官网为准)
+- [ ] 1–7 English keywords selected; abstract ≤250 words (检索于 2026-12-27；以官网为准)
 - [ ] Introduction reaches the question within the first page
 - [ ] The headline number appears in the introduction, not only in Section 5
 - [ ] The institutional setting is described concretely enough to judge the variation

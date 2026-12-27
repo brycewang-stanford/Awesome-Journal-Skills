@@ -6,7 +6,7 @@ description: Use when building maps, figures, and tables for an Annals of the Am
 # Maps, Figures & Tables (aaag-tables-figures)
 
 The Annals is a geography journal: **maps are arguments**, and the journal holds them to cartographic
-standards. There is a **Cartography Editor** and **Graphics Guidelines** (检索于 2026-06；以官网为准),
+standards. There is a **Cartography Editor** and **Graphics Guidelines** (检索于 2026-12-27；以官网为准),
 and every exhibit counts toward the **11,000-word cap** (figure captions are included). Make each
 exhibit carry its weight and read correctly in print and grayscale.
 
@@ -70,8 +70,11 @@ effects, and uncertainty diagnostics in one panel stack unless the caption expla
 ## Self-containment & house style
 
 - Every exhibit is **readable standalone**: caption states what, where, when, source, and the takeaway.
-- Follow the **Graphics Guidelines** for resolution, fonts, and file format; vector for line art,
-  high-resolution raster for imagery (verify current specs on the page).
+- Follow the **Graphics Guidelines** for the accepted version: **EPS** for linework and text, **TIFF** at
+  **600 dpi** for imagery (300 dpi only if detail is clear), color in **CMYK**; at most 18 cm wide by 24 cm
+  high (8.4 cm single column); all text above 6 pt; lines at least 0.3 pt; captions as a list in the text file,
+  not in the artwork; composite figures as one lettered file. Never save linework as JPEG.
+- For peer review, tables, figures and captions are embedded in the main text file.
 - Count captions, tables, and figures toward the **11,000-word cap** — budget exhibits deliberately.
 
 ## Common map failure → fix (what the Cartography Editor flags)
@@ -96,7 +99,7 @@ effects, and uncertainty diagnostics in one panel stack unless the caption expla
 - [ ] Model maps/plots name the estimand, spatial unit, uncertainty, and robustness pointer
 - [ ] Exhibit QA note records file name, data source, projection, classification, palette, and print check
 - [ ] Captions self-contained; exhibit budget fits the inclusive word cap
-- [ ] Graphics meet the journal's resolution/format specs (verify)
+- [ ] Graphics meet the Graphics Guidelines (EPS/TIFF, 600 dpi, CMYK, size and text minimums)
 
 ## Anti-patterns
 

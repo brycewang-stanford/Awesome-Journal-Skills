@@ -8,13 +8,13 @@ description: Use when reasoning about how a SODA (ACM-SIAM Symposium on Discrete
 SODA is run jointly by the SIAM Activity Group on Discrete Mathematics and ACM
 SIGACT, with a fresh program committee appointed for each edition — there is no
 standing editorial board, and every policy below is re-decided annually. Anchor
-facts for the 2027 cycle (checked 2026-07-08 via SIAM SODA27 pages read through
-search renderings, plus organizer announcements): submission July 9, 2026 AoE on
-HotCRP; reviews to authors by September 1; responses due September 4; decisions
-and instructions in October 2026. The 2027 PC chairs were not yet indexed at check
-time: 待核实. For scale context, SODA 2026's chair reported the largest submission
-pool in SODA history, roughly a 25% jump year-over-year (reported via the PC
-chair's public announcement; treat as reported, not official).
+facts for the 2027 cycle (re-checked 2026-12-27 via archived and search-rendered SIAM
+SODA27 pages): submission July 9, 2026 AoE on HotCRP; reviews to authors by
+September 1; responses due September 4; decisions and instructions in October 2026. The
+2027 PC co-chairs are Pankaj K. Agarwal and Kamesh Munagala (Duke University). For scale
+context, SODA 2026's chair reported the largest submission pool in SODA history, roughly
+a 25% jump year-over-year, and the STOC 2027 policy document says SODA 2027 received 50%
+more again (both reported, not SIAM figures).
 
 ## Pipeline anatomy
 
@@ -48,7 +48,9 @@ authors post to arXiv freely and cite themselves in third person. In practice
 many referees can guess authorship; the process is designed to remove the
 *default* weight of names from triage, not to guarantee ignorance. Author-side
 consequences: never rely on reputation carrying a thin section, and never burn
-words hiding a self-citation the rules told you to keep visible.
+words hiding a self-citation the rules told you to keep visible. Referees are also barred
+from uploading papers under review to any generative AI tool. PC members (other than the
+co-chairs) may submit.
 
 ## What moves a borderline paper
 

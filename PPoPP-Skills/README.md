@@ -8,15 +8,15 @@ algorithms; and large-scale scalability studies. The pack covers a full PPoPP ca
 whether a project is PPoPP-shaped or belongs at PLDI, CGO, POPL, ASPLOS, or SC; building the twin
 evidence PPoPP demands — **concurrency correctness *and* measured parallel performance**; packaging
 the two-column double-blind HotCRP submission; working the **author-response rebuttal**; and
-delivering the camera-ready plus a CGO-shared, ACM-badged artifact.
+delivering the camera-ready plus an ACM-badged artifact.
 
-Official basis checked on **2026-07-09**: the PPoPP 2026 (Sydney) and PPoPP 2027 (Salt Lake City)
-research-track calls and Important Dates pages, the sigplan.org PPoPP announcements, the PPoPP
-HotCRP sites, the PPoPP/CGO artifact-evaluation pages, the ACM Artifact Review and Badging policy,
-and the ACM Digital Library proceedings. Direct fetches of `conf.researchr.org`, `sigplan.org`,
-and `dl.acm.org` returned 403 in the verification environment, so official pages were read via
-search-engine renderings of the exact URLs and cross-checked against the ACM Digital Library, dblp,
-and the SIGARCH/SIGPLAN calls; the full trail, including everything still marked 待核实, is in
+Official basis re-verified on **2026-12-27** by reading the live pages directly: the PPoPP 2026
+(Sydney) and PPoPP 2027 (Salt Lake City) research-track calls, Important Dates, and
+artifact-evaluation pages, the 2027 committee page, the sigplan.org and sigarch.org announcements,
+and the PPoPP HotCRP sites. The ACM Artifact Review and Badging policy and the ACM Digital Library
+refused automated reads and were last checked on 2026-07-09 through search renderings. **PPoPP 2027
+submission is closed (the camera-ready is due 15 January 2027), and no PPoPP 2028 call was found.**
+The full trail, including everything still marked 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes PPoPP different from its siblings
@@ -29,18 +29,21 @@ and most of the mistakes made by authors arriving from PLDI, POPL, CGO, or an HP
   at **CGO/PLDI**; a new logic for concurrency belongs at **POPL**; a machine/microarchitecture
   result belongs at **ASPLOS/HPCA**. PPoPP wants the parallel-programming lesson.
 - **Two-column ACM format, tight 10 pages.** Submissions use the **two-column `acmart` `sigplan`**
-  proceedings template (`ppopp-acmart-sigplanproc-template.tex`), **10 pages of text and figures**,
-  with **references excluded and unlimited**. This is not PLDI's single-column budget and not an
+  proceedings template at 10 point, **10 pages of text and figures**,
+  with **references excluded and unlimited** and **no appendices** (a separate supplementary PDF or
+  ZIP is read at reviewers' discretion). This is not PLDI's single-column budget and not an
   IEEE box — do not carry either habit over.
 - **Double-blind with a real rebuttal.** Review is **double-blind**; there is a scheduled
   **author-response period** (a rebuttal), reviewer matching may use **TPMS**, and there is an
   **External/Extended Review Committee (ERC)** alongside the PC.
 - **The co-located four-conference week.** PPoPP runs inside the **HPCA / CGO / PPoPP / CC** umbrella
-  event (Sydney 2026; Salt Lake City 2027), so its calendar, artifact process, and even its
-  registration are entangled with CGO's — a fact authors use to their advantage.
-- **A distinctive artifact-badge policy.** The AE committee awards **Functional *or* Reusable** plus
-  **Results Reproduced**; PPoPP deliberately **does not award "Results Replicated"**, and the green
-  **Artifacts Available** badge is granted by the publisher from a deposit link with **no audit**.
+  event (Sydney 2026; Salt Lake City 2027), so venue and registration are shared, while the paper
+  calendar and the artifact committee are PPoPP's own.
+- **A distinctive artifact-badge policy.** A paper earns at most one of **Functional *or* Reusable**;
+  **Results Reproduced** and **Artifacts Available** are assessed separately, the latter on a permanent
+  archival deposit. PPoPP **does not offer "Results Replicated"**.
+- **AI use is disclosed and the author list is frozen.** Generative-AI use must be fully disclosed in
+  the Acknowledgments, and no author can be added or removed after the submission deadline.
 - **Rejected papers are auto-considered for posters.** Papers not accepted for a regular talk are
   automatically considered for the **poster track**, with **two-page summaries in the proceedings** —
   a genuine second outcome, not a consolation email.
@@ -58,11 +61,11 @@ and most of the mistakes made by authors arriving from PLDI, POPL, CGO, or an HP
 | [`ppopp-related-work`](skills/ppopp-related-work/SKILL.md) | Cover the parallel-programming lanes (runtimes, lock-free structures, memory models, GPU), write delta-first positioning, and keep citations double-blind. |
 | [`ppopp-experiments`](skills/ppopp-experiments/SKILL.md) | Match evidence to claim: correctness under concurrency and measured scalability — speedup curves, core sweeps, NUMA/GPU, variance, and honest baselines. |
 | [`ppopp-reproducibility`](skills/ppopp-reproducibility/SKILL.md) | Make parallel results reproducible: pinned hardware/topology, thread pinning, seeds, warm-up, and the environment description evaluators re-run. |
-| [`ppopp-supplementary`](skills/ppopp-supplementary/SKILL.md) | Split content between the 10 reviewed pages and the artifact/appendix by decision-criticality — proofs and full sweeps that decide acceptance stay legible. |
+| [`ppopp-supplementary`](skills/ppopp-supplementary/SKILL.md) | Split content between the 10 reviewed pages and the supplementary file/artifact by decision-criticality — proofs and full sweeps that decide acceptance stay legible. |
 | [`ppopp-submission`](skills/ppopp-submission/SKILL.md) | Final HotCRP audit: the two-column template and 10-page budget, the double-blind sweep, the abstract, conflicts against PC+ERC, and desk-risk triage. |
 | [`ppopp-review-process`](skills/ppopp-review-process/SKILL.md) | Model the pipeline — double-blind, PC+ERC, TPMS matching, the rebuttal, the decision, and the automatic poster consideration — and where author leverage exists. |
-| [`ppopp-author-response`](skills/ppopp-author-response/SKILL.md) | Write the rebuttal for a performance/concurrency paper: answer the missing-baseline and does-it-scale questions with numbers, not adjectives, inside the word cap. |
-| [`ppopp-artifact-evaluation`](skills/ppopp-artifact-evaluation/SKILL.md) | Earn PPoPP's badges (Functional/Reusable + Reproduced; Available via the publisher) on the CGO-shared, post-acceptance AE track with reproducible parallel measurements. |
+| [`ppopp-author-response`](skills/ppopp-author-response/SKILL.md) | Write the rebuttal for a performance/concurrency paper: answer the missing-baseline and does-it-scale questions with numbers, not adjectives, inside a three-day window. |
+| [`ppopp-artifact-evaluation`](skills/ppopp-artifact-evaluation/SKILL.md) | Earn PPoPP's badges (Functional/Reusable, Reproduced, Available) on the post-acceptance AE track with reproducible parallel measurements. |
 | [`ppopp-camera-ready`](skills/ppopp-camera-ready/SKILL.md) | De-anonymize, complete ACM rights/metadata, permanentize the artifact DOI, and pass ACM production checks for the two-column proceedings. |
 
 ## Resources
@@ -92,7 +95,7 @@ frontmatter `description` tells an agent when to trigger it. Typical invocations
 - "Is this a PPoPP paper or should it go to CGO/PLDI/ASPLOS?" → `ppopp-topic-selection`
 - "Audit my draft against the PPoPP research-track rules" → `ppopp-submission`
 - "Reviewers say it doesn't scale — plan the rebuttal" → `ppopp-author-response`
-- "Get this artifact ready for the PPoPP/CGO badges" → `ppopp-artifact-evaluation`
+- "Get this artifact ready for the PPoPP badges" → `ppopp-artifact-evaluation`
 
 ## Pack structure
 
@@ -125,7 +128,7 @@ PPoPP-Skills/
 3. **While writing** — `ppopp-writing-style` for the two-column body against the worked example,
    `ppopp-supplementary` for the 10-page/artifact split, `ppopp-related-work` for delta-first
    positioning.
-4. **Deadline weeks** — register the abstract, then `ppopp-submission` end to end on the final PDF
+4. **Deadline weeks** — `ppopp-submission` end to end on the final PDF
    and double-blind sweep before the AoE cutoff.
 5. **After submission** — `ppopp-review-process` to calibrate, `ppopp-author-response` for the
    rebuttal, then `ppopp-artifact-evaluation` and `ppopp-camera-ready` — or the routing table in
@@ -135,15 +138,18 @@ PPoPP-Skills/
 
 - PPoPP 2026 is the **31st** edition: Sydney, Australia, **January 31 – February 4, 2026**,
   co-located with **HPCA/CGO/CC 2026**. Full-paper submission **1 September 2025**; author response
-  **27–29 October 2025**; notification **10 November 2025**; artifact submission **17 November 2025**;
-  artifact notification **5 January 2026**; final paper **9 January 2026**.
+  **2–4 November 2025**; notification **10 November 2025**; artifact submission **24 November 2025**;
+  artifact notification **5 January 2026**; final paper **9 January 2026** (marked TBC on the call).
 - PPoPP 2027 is the **32nd** edition: Salt Lake City, Utah, **March 20–24, 2027**, co-located with
-  **HPCA/CGO/CC 2027**; a **summer-round** submission **3 August 2026** (`ppopp27-summer.hotcrp.com`),
-  author response **6–8 October 2026**, notification **26 October 2026**. Whether a **fall round**
-  also runs is 待核实. This is the live next target as of 2026-07-09.
-- Format: **two-column `acmart` `sigplan`**, **10 pages** text+figures, **references unlimited**,
-  abstract **100–400 words**. Review: **double-blind** with an **author-response rebuttal**.
-  Artifacts: **Functional/Reusable + Reproduced** (no "Replicated"); **Available** via the publisher.
+  **HPCA/CGO/CC 2027**; submission **3 August 2026** (`ppopp27-summer.hotcrp.com`, the only round
+  listed); author response **13–15 October 2026**; notification **26 October 2026**; artifact
+  submission **9 November 2026**, notification **14 December 2026**; final paper **15 January 2027**.
+  HotCRP reports 69 of 420 submissions accepted.
+- Format: **two-column `acmart` `sigplan`**, **10 pages** text+figures, **references unlimited**, **no
+  appendices**, abstract **100–400 words**. Review: **double-blind** with an **author-response
+  rebuttal**. Artifacts: **Functional/Reusable, Reproduced, Available** (no "Replicated").
+- Publication: ACM open access (CC-BY or CC-BY-NC-ND); without ACM Open coverage the 2027 APC is
+  $500 (ACM or SIG member) or $750 (non-member).
 
 ## Fact discipline
 
@@ -153,9 +159,9 @@ distinguishable:
 1. **Verified 2026/2027 facts** — carry dates/budgets and trace to a numbered source in the source
    map (e.g., the 10-page two-column budget, the double-blind rebuttal, the artifact-badge policy).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., exact
-   organizing-committee rosters beyond the named chairs, TPMS usage).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., a PPoPP 2027 fall-round
-   deadline, any explicit "Revision" decision category, any AI-use disclosure policy).
+   organizing-committee rosters beyond the named chairs).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., everything about PPoPP
+   2028, the camera-ready page allowance, any response length limit).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.
@@ -163,11 +169,11 @@ against the live official pages.
 ## Maintenance notes
 
 - Every date and budget above is a **cycle snapshot**. PPoPP re-decides its structure per edition —
-  including whether a year runs one submission round or two (the 2027 "summer" HotCRP hints at a
-  split) — so verify the cadence on the current Important Dates page before anything else.
+  including whether a year runs one submission round or two (2027 listed one, despite its "summer"
+  HotCRP name) — so verify the cadence on the current Important Dates page before anything else.
 - PPoPP has no standing editor-in-chief; chairs rotate per edition, appointed by ACM SIGPLAN.
-- Because PPoPP shares its week and its artifact culture with CGO, confirm each cycle whether the AE
-  track, deadlines, and badge set are run jointly and which committee owns them.
+- PPoPP and CGO share a week but ran separate artifact committees for 2027; confirm each cycle which
+  committee, deadline, and badge set apply.
 
 ## License
 

@@ -34,8 +34,10 @@ Annals imposes constraints that differ materially from empirical-science journal
 | Exposition              | Statements before proofs; consistent notation; clear sections  | Readable by an expert non-specialist                         |
 | Supplement              | No science-style "supplement"; essentials stay in main text    | Appendices are for length relief, not hidden difficulty      |
 | Length                  | May be long, but every section must be necessary               | Bloat and padding are penalized; depth is not                |
-| Review                  | Expert referees verify proofs in detail; often a year or more  | Plan for slow, thorough, adversarial reading                 |
-| Format                  | AMS-LaTeX; abstract + MSC; careful citation of the literature  | Loose paraphrase of cited theorems is a red flag             |
+| Review                  | Expert referees verify proofs in detail; allow a year or more as a planning assumption (the journal states no timeline) | Plan for slow, thorough, adversarial reading                 |
+| Format                  | **PDF** submission; abstract of about 200 words or less; bibliography; LaTeX encouraged | Loose paraphrase of cited theorems is a red flag             |
+| AI policy               | **Every** manuscript must include an AI USE DECLARATION        | Describe and locate any idea or proof an AI tool contributed |
+| Portal                  | MSP **EditFlow** for all submissions since August 22, 2026     | Older submission instructions are out of date |
 
 Generic "scientific writing" or "math writing" skill packs do not address these constraints.
 
@@ -121,6 +123,7 @@ anmath-revision
 
 - [`skills/anmath-submission/templates/manuscript_template.md`](skills/anmath-submission/templates/manuscript_template.md) — AMS-LaTeX manuscript skeleton (front matter, theorem environments, sectioning, references)
 - [`skills/anmath-submission/templates/checklist.md`](skills/anmath-submission/templates/checklist.md) — 8-section pre-submission self-check
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official Annals URLs behind the venue facts, with a machine-readable rules block (re-verified 2026-12-27)
 - [`resources/external_tools.md`](resources/external_tools.md) — TeX/AMS packages, MathSciNet / zbMATH / arXiv, proof assistants (Lean / Coq / Isabelle), diagram tools (`tikz-cd`)
 
 ---
@@ -134,7 +137,7 @@ anmath-revision
 | Methods section    | Proof strategy & architecture    | Materials, protocols, instrumentation |
 | Supplement         | Appendices; essentials in main text | Extensive supplemental information |
 | Fatal flaw         | A single logical gap             | Irreproducibility / overclaim         |
-| Review timescale   | Often a year or more             | Weeks to months                       |
+| Review timescale   | Not stated; plan for a year or more | Weeks to months                       |
 
 ---
 

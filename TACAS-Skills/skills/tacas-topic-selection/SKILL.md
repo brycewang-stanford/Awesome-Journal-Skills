@@ -36,10 +36,14 @@ page limits, and its artifact-as-first-class model — and check dblp before ass
 
 | Your contribution | Category | Page limit | Note |
 |---|---|---|---|
-| A new algorithm, encoding, decision procedure, or theory with a correctness argument | **Regular research** | ≤16 | Double-blind; artifact voluntary |
-| Applying existing methods/tools to a substantial real system, with lessons | **Case-study** | ≤16 | Single-blind; artifact voluntary |
-| A usable tool realizing a technique, with an evaluation | **Regular tool** | ≤16 | Single-blind; **mandatory artifact** |
+| A new algorithm, encoding, decision procedure, or theory with a correctness argument | **Regular research** | ≤18 | Double-blind; artifact voluntary |
+| Applying existing methods/tools to a substantial real system, with lessons | **Case-study** | ≤18 | Single-blind; artifact voluntary |
+| A usable tool realizing a technique, with an evaluation | **Regular tool** | ≤18 | Single-blind; **mandatory artifact** |
 | A mature tool shown in operation, focused on usage/UI/workflow | **Tool-demonstration** | ≤6 | Single-blind; **mandatory artifact** |
+
+Limits are TACAS 2027's (joint call, read 2026-12-27). The same call defines a tool demonstration as a
+short paper that advertises a tool or a new version of one: no new features, thorough evaluation, or novel
+case study required, but the mandatory artifact must pass.
 
 The category is a commitment: a research paper is judged on the idea and its soundness; a tool paper
 is judged on the tool *and its runnable artifact*; a case-study paper is judged on the realism of

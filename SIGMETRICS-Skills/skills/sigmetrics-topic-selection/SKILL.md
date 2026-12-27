@@ -1,6 +1,6 @@
 ---
 name: sigmetrics-topic-selection
-description: Use when deciding whether a computer-systems performance project belongs at ACM SIGMETRICS or should be routed to IMC, SIGCOMM/NSDI/OSDI, INFOCOM, a learning venue (NeurIPS/ICML), or a performance journal (Performance Evaluation/TON/QUESTA), and when picking the right SIGMETRICS track (Theory / Measurement & Applied Modeling / Learning / Operational Systems).
+description: Use when deciding whether a computer-systems performance project belongs at ACM SIGMETRICS or should be routed to IMC, SIGCOMM/NSDI/OSDI, INFOCOM, a learning venue (NeurIPS/ICML), or a performance journal (Performance Evaluation/TON/QUESTA), and when picking the right SIGMETRICS track (Theory / Measurement & Applied Modeling / Learning / Systems / Operational Systems).
 ---
 
 # SIGMETRICS Topic Selection
@@ -25,11 +25,11 @@ a bigger dataset.
 | Signal in your project | Better home | Why |
 |---|---|---|
 | A model/policy with a **proven performance bound**, or a principled measurement/modeling study | **ACM SIGMETRICS** | Its center: rigorous performance evaluation published in POMACS |
-| The contribution is a **built system**; the design/implementation is the point | **NSDI / OSDI / SIGCOMM** | Systems-building venues; SIGMETRICS wants analysis, not a system artifact |
-| The whole paper is **network measurement** (Internet, CDN, topology, traffic) | **IMC** | The dedicated network-measurement venue; single annual deadline |
+| The contribution is a **built system**; the design/implementation is the point | **NSDI / OSDI / SIGCOMM** | Systems-building venues; the SIGMETRICS **Systems** track takes such work only with modeling and performance analysis ahead of the empirical validation |
+| The whole paper is **network measurement** (Internet, CDN, topology, traffic) | **IMC** | The dedicated network-measurement venue; two deadlines a year |
 | Networking with a systems/protocol contribution | **SIGCOMM / NSDI / INFOCOM** | Networking-systems scope |
 | A **learning-theory** result with no systems performance payoff | **NeurIPS / ICML / COLT** | Learning venues; SIGMETRICS Learning track wants a systems angle or systems-relevant guarantees |
-| A study too long/deep for 20 pages, or wanting multiple revision rounds | **Performance Evaluation / TON / QUESTA** | Journals with no conference page ceiling and open-ended revision |
+| A study too deep for 20 body pages, or wanting a revision handled by the same referees | **Performance Evaluation / TON / QUESTA** | Journals with ordinary revision rounds; check each journal's own length limit |
 
 ## Contribution shapes SIGMETRICS rewards
 
@@ -39,6 +39,8 @@ a bigger dataset.
   characterization it yields about a real system (the Google-Play-study lineage).
 - **Learning for systems** — an online-learning/bandit/RL/control algorithm for a systems problem,
   with **regret/convergence/sample-complexity guarantees** (the learning-to-rank lineage).
+- **Systems with analysis** — design, implementation, or evaluation of a system where modeling and
+  performance analysis precede the empirical validation (the Systems track).
 - **Operational systems** — a deployed system in significant real-world use, analyzed with
   principled measurement and metrics (the Operational Systems Track; may name the system/org).
 
@@ -58,6 +60,8 @@ Two quick tests sharpen a borderline verdict:
 
 - **Theory:** the core is a proof (queueing, scheduling, caching, algorithms, control).
 - **Measurement & Applied Modeling:** the core is data from a real system + a methodology/model.
+- **Systems:** the core is a system's design, implementation, or practical evaluation, with a modeling or
+  performance-analysis contribution. ML-heavy systems papers are steered to Learning.
 - **Learning:** the core is a learning algorithm with analysis, applied to or for systems.
 - **Operational Systems:** the core is a deployed, in-use system; you may reveal its name/org.
 
@@ -71,8 +75,8 @@ validated by measurement). The wrong track routes you to the wrong reviewers.
            -> several recent papers = a reviewer pool exists; none = opening or mismatch
 [Rigor]    does your headline claim reduce to a theorem, a validated model, or a principled
            measurement? -> if not, reconsider SIGMETRICS vs. a systems venue
-[Calendar] the next rolling deadline (summer/fall/winter) is ~a quarter away -> route to the
-           nearest honest fit rather than forcing a rushed proof/measurement
+[Calendar] check the next rolling deadline (winter 2027: abstract 4 Jan, paper 11 Jan 2027) -> route
+           to the nearest honest fit rather than forcing a rushed proof/measurement
 ```
 
 ## Decision procedure

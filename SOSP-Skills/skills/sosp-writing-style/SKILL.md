@@ -6,7 +6,7 @@ description: Use when drafting or revising SOSP prose — leading with a design 
 # SOSP Writing Style
 
 Use this at drafting and revision time for a SOSP paper. The format constants (2026
-cycle, checked 2026-07-08 against the official author guidelines): at most 12 pages
+cycle, re-checked 2026-12-27 against the official CFP): at most 12 pages
 of technical content in submission, 10-point font on 12-point leading, a 7 x 9 inch
 text block in two columns, references uncounted. Those pages are read first by a
 skeptical fast pass and later defended live at a PC meeting — the prose must arm an

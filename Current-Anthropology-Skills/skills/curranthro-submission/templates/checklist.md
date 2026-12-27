@@ -4,7 +4,7 @@ Current Anthropology is the transnational, **all-subfields** journal (sociocultu
 biological/physical, linguistic, plus ethnohistory, prehistory, and applied work), published by the
 **University of Chicago Press for the Wenner-Gren Foundation for Anthropological Research**, submitted
 through **Editorial Manager**. Its defining feature is the **CA✩ Treatment**: an accepted **Major Article**
-is sent to invited international commentators whose **signed Comments are published alongside it**,
+submitted with commentaries is sent to invited international commentators whose **signed Comments are published alongside it**,
 followed by the **author's Reply**. Verify all volatile specifics (caps, portal prompts, anonymity model,
 editors, data policy wording, copyright form) on the official CA / Wenner-Gren / UChicago Press pages
 before submitting.
@@ -13,9 +13,9 @@ before submitting.
 
 - [ ] The contribution matters to anthropology **writ large**, not only the home subfield
 - [ ] The right **article type** is chosen:
-      Major Article (field-shaping; gets the CA✩ Treatment) / Report / Forum / Discussion-Comment /
-      Current Applications
-- [ ] For a **Major Article**: the intervention is bold and synthetic enough that **international
+      Major Article (field-shaping; **with or without** CA✩ commentaries) / Report / literary ethnographic
+      manuscript / short manuscript with translation / visual essay / discussion item
+- [ ] For a **Major Article** with commentaries: the intervention is bold and synthetic enough that **international
       commentators would have substantive things to debate**
 - [ ] Distinguished from siblings (not *American Anthropologist*, *American Ethnologist*, or
       *Cultural Anthropology*) — CA is **Wenner-Gren-sponsored** with the **CA✩ comment-and-reply** format
@@ -24,8 +24,8 @@ before submitting.
 ## 2. Length & abstract
 
 - [ ] **Major Article 6,000–10,000 words** (incl. references and endnotes); **Report 3,000–5,000 words**
-      (incl. refs/notes); **Discussion/Comment ≤ 800 words** including references
-- [ ] **Abstract ≤ 200 words** (Major Article and Report), stating question, approach, and intervention
+      (incl. refs/notes); **discussion item ≤ 800 words** including references. Over the cap = returned without review
+- [ ] **Abstract ≤ 200 words** (every type except discussion items), stating question, approach, and intervention
 - [ ] Figure/table count within cap: **12** (Major Article) / **4** (Report)
 
 ## 3. Files & formats (Editorial Manager)
@@ -33,14 +33,14 @@ before submitting.
 - [ ] Text + tables in a **single `.doc` or `.rtf`** file (**not** a PDF)
 - [ ] Figures (graphs and images) supplied as **separate TIFF (`.tif`) or EPS (`.eps`)** files
 - [ ] Title-page info ready: title, short title, authors and affiliations, corresponding-author contact
+- [ ] Cover letter as a separate `.doc`/`.rtf` file; suggested and opposed reviewers ready
 - [ ] Within portal file-size and file-type limits
 
 ## 4. House style & references
 
-- [ ] **Free-format** acceptable at submission; **final accepted files** use **Chicago Manual of Style
-      author-date**
+- [ ] Double-spaced, 12-point, pages numbered; citations follow the **CA Style Guide** (author-date) at submission
 - [ ] References **alphabetized** and **not embedded in endnotes**
-- [ ] **DOIs** included in references where available
+- [ ] AI-tool use cited in the methods and in an "AI Tools" subsection of the references; no AI-generated images
 - [ ] Every in-text citation is in the list and vice versa; all references real and accurate
 - [ ] Transnational **citational politics** considered — regional/Indigenous scholarship represented
 - [ ] Jargon minimized; main ideas comprehensible to nonspecialists; inclusive, care-ful language

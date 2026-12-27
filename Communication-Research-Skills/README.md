@@ -35,9 +35,9 @@ CR's constraints differ from a generalist or a qualitative communication journal
 | Scope             | **Quantitative, social-scientific** communication science                    | Qualitative/interpretive work is off-fit — re-route to a sibling |
 | Premium on        | A **tested mechanism** (mediation/moderation), not a bare effect             | A main effect with no process rarely clears the bar             |
 | Methods           | Experiments, panel surveys, content analysis with reliability                | Match a quantitative design with valid measurement             |
-| Publisher         | **SAGE Publishing** (founded 1974; bimonthly)                                | Submitted via **SAGE Track** (ScholarOne)                      |
+| Publisher         | **SAGE Publishing** (founded 1974; 8 issues/year)                            | Submitted via **SAGE Track** (ScholarOne)                      |
 | Review model      | **Double-anonymized**; **two independent reviews** to back a Revise/Accept   | Anonymize main doc *and* supplements; satisfy two experts      |
-| Length            | Manuscript **≤ 45 pages, double-spaced, inclusive of references**            | References count; move detail to the online supplement         |
+| Length            | Manuscript **≤ 45 pages, double-spaced, incl. abstract, text, references, tables, figures** | Everything but online appendices counts |
 | Style / reporting | **APA**; report **effect sizes and standard deviations**                     | Stars-only tables are an APA-reporting failure here            |
 | Transparency      | **Data-availability statement**; open materials/data; preregistration        | Build the statement and materials as you go                    |
 | Measurement       | Validated scales (alpha/omega, CFA); intercoder reliability; CMV control     | Reviewers probe construct validity, not just reliability       |
@@ -45,7 +45,7 @@ CR's constraints differ from a generalist or a qualitative communication journal
 Volatile specifics (editors and term, exact caps, fee/APC, data/ORCID requirement level) change — items
 not directly confirmed are marked **待核实** in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official SAGE
-journal page** (检索于 2026-06；以官网为准).
+journal page** (检索于 2026-12-27；以官网为准).
 
 ---
 

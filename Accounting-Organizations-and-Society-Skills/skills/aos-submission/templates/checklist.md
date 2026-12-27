@@ -1,6 +1,6 @@
 # AOS Pre-Submission Checklist
 
-> Verify every volatile item (portal behavior, article types, artwork specs, OA pricing, editors) on the official AOS Guide for Authors at sciencedirect.com/journal/accounting-organizations-and-society/publish/guide-for-authors and in Editorial Manager (editorialmanager.com/AOS) before submitting. Facts below reflect a check on 2026-07-16; see `../../../resources/official-source-map.md`.
+> Verify every volatile item (portal behavior, article types, artwork specs, OA pricing, editors) on the official AOS Guide for Authors at sciencedirect.com/journal/accounting-organizations-and-society/publish/guide-for-authors and in Editorial Manager (editorialmanager.com/AOS) before submitting. Facts below reflect a check on 2026-12-27; see `../../../resources/official-source-map.md`.
 
 ## 1. Scope sanity (the AOS-specific gate)
 
@@ -54,12 +54,12 @@
 
 ## 6. Writing & format
 
-- [ ] Abstract self-contained: question, design, conceptual answer, consequence
-- [ ] Keywords serve both accounting and social-science indexing
+- [ ] Abstract self-contained and ≤ 250 words: question, design, conceptual answer, consequence
+- [ ] 1–7 English keywords that serve both accounting and social-science indexing
 - [ ] Terminology identical across abstract, text, exhibits, appendices
-- [ ] References complete, author–date style per the current guide
+- [ ] References complete, APA (7th ed.) citations per the current guide
 - [ ] Length disciplined — no hard cap published, so every section must earn its pages (re-check the current guide)
-- [ ] Generative-AI use declared per Elsevier policy (if any)
+- [ ] Generative-AI use (if any) declared in a new section before the reference list
 
 ## 7. Final pass
 

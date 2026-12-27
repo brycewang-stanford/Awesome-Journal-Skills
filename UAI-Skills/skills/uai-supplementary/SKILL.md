@@ -5,18 +5,22 @@ description: Use when splitting a UAI paper between the 8-page main part, the un
 
 # UAI Supplementary
 
-UAI's packaging model (2026 cycle, verified 2026-07-08) has three tiers with sharply
+UAI's packaging model (2027 cycle, verified 2026-12-27) has three tiers with sharply
 different review status. Getting content into the right tier is a strategic decision,
 not a formatting chore. Reconfirm tier rules in the current submission instructions
 before finalizing.
 
 ## The three tiers
 
-| Tier | 2026 constraint | Review status | Belongs here |
+| Tier | 2027 constraint | Review status | Belongs here |
 |---|---|---|---|
 | Main part | ≤ 8 pages, UAI template | Read by everyone, judged on all four criteria | Claims, assumptions, method, key evidence, limitations |
 | Appendix | Unlimited, same PDF, after references | Part of the reviewed submission; consulted when reviewers verify | Full proofs, protocols, extra experiments, derivations |
 | Supplementary ZIP | ≤ 50 MB, separate upload | Explicitly optional for reviewers | Code, data, generators, logs, checkpoints |
+
+Between the main part and the references sits uncounted back matter. In 2027 that is the
+mandatory AI-use statement; contributions and acknowledgements are optional and appear only
+at camera-ready.
 
 Two structural consequences follow. First, because the appendix travels inside the
 reviewed PDF, UAI has no "the reviewers never saw my proofs" excuse — but also no mercy
@@ -49,8 +53,10 @@ for that reading style:
 
 ```latex
 % Single-PDF assembly, UAI style: appendix follows references in the same document
-\bibliography{refs}          % references end the main part
-\clearpage
+\subsubsection*{AI Use Statement} % mandatory in 2027, uncounted, at most half a page
+  ...                         % or state that no AI tools were used
+\bibliography{refs}          % references follow the main part
+\newpage\onecolumn           % 2027 template: appendices are single-column
 \appendix
 \section{Proofs for Section 3}\label{app:proofs}
 \paragraph{Assumption A2 (restated).} The mixing weights are bounded away from zero.
@@ -85,8 +91,9 @@ Run after the last content edit, before assembling the final PDF:
       the body's (e.g., Table 7 vs Table A.3 — pick one convention).
 - [ ] No appendix section silently introduces a claim absent from the body; reviewers
       may treat body-less claims as unreviewable.
-- [ ] The references section sits between main part and appendix per the current
-      template's convention.
+- [ ] The order is main part, AI-use statement, references, appendix, per the 2027
+      template.
+- [ ] The merged PDF is at most 20 MB (2027 cap).
 - [ ] Page count of the main part re-verified **after** the merge; late appendix
       edits sometimes push floats forward into page 8.
 - [ ] The ZIP's README points into the appendix ("protocol details in App. C") and

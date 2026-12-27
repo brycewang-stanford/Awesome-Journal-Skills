@@ -15,7 +15,7 @@
       "name": "stoc-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve STOC-specific skills for theoretical-computer-science conference submission strategy, grounded in the official STOC 2026 Call for Papers, HotCRP portal, SIGACT prize and policy pages, and ACM Digital Library proceedings checked on 2026-07-08.",
+      "description": "Twelve STOC-specific skills for theoretical-computer-science conference submission strategy, grounded in the official STOC 2027 Call for Papers and policy documents, HotCRP portal, and SIGACT prize pages checked on 2026-12-27.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

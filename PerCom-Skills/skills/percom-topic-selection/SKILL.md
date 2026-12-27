@@ -1,6 +1,6 @@
 ---
 name: percom-topic-selection
-description: Use when deciding whether a pervasive-computing project belongs at IEEE PerCom or should be routed to ACM UbiComp/IMWUT, MobiCom, MobiSys, SenSys, or IPSN, and when distinguishing PerCom's human-centric ubicomp focus from networked-sensor-systems venues by contribution shape, the human-centricity test, and the IEEE-conference vs. IMWUT-journal model.
+description: Use when deciding whether a pervasive-computing project belongs at IEEE PerCom or should be routed to ACM UbiComp/IMWUT, MobiCom, MobiSys, or SenSys (which now includes IPSN), and when distinguishing PerCom's human-centric ubicomp focus from networked-sensor-systems venues by contribution shape, the human-centricity test, and the IEEE-conference vs. IMWUT-journal model.
 ---
 
 # PerCom Topic Selection
@@ -30,7 +30,7 @@ deadline.
 | Same topic, but you want a journal publication and a rolling deadline | **ACM UbiComp / IMWUT** | Journal model, quarterly submissions, revise cycle |
 | Core is wireless/cellular networking or the mobile *network* itself | **MobiCom / MobiSys** | Mobile-networking and mobile-systems centers |
 | Core is a low-power networked-sensor *system* or sensor-platform design | **SenSys** | Networked sensor systems, not human-centric ubicomp |
-| Core is information processing in sensor networks / signal-level sensing | **IPSN** | Sensor-network information processing |
+| Core is information processing in sensor networks / signal-level sensing | **SenSys** | IPSN no longer runs separately: it and IoTDI merged into SenSys from the 2026 edition |
 | Study is a deep dataset/measurement better as an archival journal article | **IMWUT / IEEE journals** | Journal length and revise cycle |
 
 ## Contribution shapes PerCom rewards
@@ -53,7 +53,7 @@ Two quick tests sharpen a borderline verdict:
 
 - **Human-centricity test:** is a *person* — their activity, context, behavior, or environment —
   the center of the contribution? If the paper is really about the network stack or the sensor
-  hardware with no human at the center, route to MobiCom/MobiSys or SenSys/IPSN.
+  hardware with no human at the center, route to MobiCom/MobiSys or SenSys.
 - **Model-swap test:** if the paper leans on a deep model, ask whether the pervasive-computing
   lesson survives swapping the model for another. If not, the model is the contribution and an ML
   venue fits better; PerCom rewards the ubicomp insight, not the architecture.
@@ -74,7 +74,7 @@ because PerCom runs on an annual rhythm.
           -> 3+ recent papers = a reviewer pool exists; 0 = opening or mismatch
 [Citations] is your bibliography majority ubicomp/mobile/sensing venues (PerCom/UbiComp/IMWUT/
           MobiCom/SenSys)? -> majority non-ubicomp => reviewers read you as a visitor; naturalize first
-[Calendar] compare the next PerCom deadline (annual, ~Sep) with IMWUT's rolling quarterly cutoffs
+[Calendar] compare the next PerCom deadline (annual; September in 2026, 2028 call not out) with IMWUT's rolling quarterly cutoffs
           and MobiCom/SenSys dates -> route to the nearest honest fit, not a year's wait
 ```
 
@@ -83,7 +83,7 @@ because PerCom runs on an annual rhythm.
 ```text
 [Audience] who acts differently if the claim holds? -> ubicomp researchers/practitioners/users?
 [Claim type] recognition / system / tooling-dataset / sensing-consequence / context-modeling
-[Human-centricity] is a person at the center? -> yes: PerCom-family; no: MobiCom/SenSys/IPSN
+[Human-centricity] is a person at the center? -> yes: PerCom-family; no: MobiCom/SenSys
 [PerCom vs IMWUT] both fit? -> conference+rebuttal+annual (PerCom) vs journal+rolling (IMWUT)
 [Verdict] PerCom research track / neighbor venue / journal-first, with a one-line reason
 ```

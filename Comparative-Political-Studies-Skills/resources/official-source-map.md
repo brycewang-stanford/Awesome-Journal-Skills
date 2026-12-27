@@ -1,38 +1,99 @@
 # CPS Official Source Map
 
-Primary source map for *Comparative Political Studies* (CPS)-specific facts
-encoded in this pack. Official pages were re-checked on **2026-06-21**.
+Primary source map for *Comparative Political Studies* (CPS)-specific facts encoded in this pack.
+**Re-verified 2026-12-27.**
 
-## Official journal, submission, and policy pages
+**How the pages were read.** journals.sagepub.com and sagepub.com returned HTTP 403 to automated reads on
+2026-12-27, so the live guidelines were read as **search renderings of the official page** (marked **[S]**
+below) and cross-checked against the newest Internet Archive copy, captured **5 December 2024** (marked
+**[A]**). A fact marked only [A] was not re-surfaced from the live page: confirm it before relying on it.
 
-| # | URL | What it verifies | Accessed |
-|---|---|---|---|
-| 1 | https://journals.sagepub.com/author-instructions/cps | SAGE Submission Guidelines; key journal information; fees; article type; anonymization; word limit; ORCID; data availability and CPS Dataverse requirement; reference style; Sage Track submission | 2026-06-21 |
-| 2 | https://journals.sagepub.com/home/cps | SAGE journal home and masthead context | 2026-06-21 |
-| 3 | https://us.sagepub.com/en-us/nam/comparative-political-studies/journal200828 | SAGE journal description and publisher-side overview | 2026-06-21 |
-| 4 | https://dataverse.harvard.edu/dataverse/cps | CPS Dataverse on Harvard Dataverse; replication-materials repository | 2026-06-21 |
+## Official pages
+
+- **https://journals.sagepub.com/author-instructions/cps** — Sage submission guidelines (search rendering, 2026-12-27).
+- **https://web.archive.org/web/20241205002845/https://journals.sagepub.com/author-instructions/CPS**
+  — full archived copy of the same page, 5 December 2024.
+- **https://journals.sagepub.com/editorial-board/cps** — editorial board (search rendering, 2026-12-27).
+- **https://web.archive.org/web/20251118153659/https://journals.sagepub.com/home/cps** — journal home,
+  archived 18 November 2025: fourteen issues a year; average 33 days from submission to first decision;
+  ISSN 0010-4140 / 1552-3829.
+- **https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy**
+  — Sage's publisher-wide AI policy (search rendering, 2026-12-27).
+- **https://journals.sagepub.com/pb-assets/cmscontent/CPS/CPS_CallsforProposals.pdf** — undated call for
+  special-issue and review-essay proposals (read directly 2026-12-27): review essays are proposed to the
+  editors first and run to at most 5,000 words including references.
+- **https://dataverse.harvard.edu/dataverse/cps** — CPS Dataverse (address given in the guidelines; the site
+  refused an automated read on 2026-12-27).
 
 ## Verified facts encoded in the pack
 
-- **Publisher / identity:** SAGE journal in comparative politics; subscription access; current SAGE author page displays impact factor metrics as contextual figures. (#1, #2)
-- **No standard submit/publish fee:** no fees payable to submit or publish in the journal; optional open access may carry separate charges under SAGE Choice/Open Access agreements. (#1)
-- **Preprints:** CPS considers manuscripts posted on preprint servers; authors should enter the DOI and avoid posting updated versions while the manuscript is under review. (#1)
-- **Review identity:** double-anonymized. (#1)
-- **Article type:** original research articles across the range of comparative-political-science methods; only manuscripts meeting CPS aims, scope, and standards are sent out for review. (#1)
-- **Evaluation criteria:** important political phenomenon or causal process, subfield-wide research question, literature positioning, appropriate research design, method fit, validation of evidence, and transparent data-analysis process. (#1)
-- **Anonymization:** fully anonymized manuscript file sent to peer reviewers; title page withheld from reviewers and carries author names/affiliations, acknowledgments, conflict/funding/ethics/data declarations, and other identifying details. (#1)
-- **Length / format:** maximum 11,000 words; references, tables, and figures excluded; longer submissions not considered; double-spaced, 1-inch margins, 12-point font, Times New Roman preferred. (#1)
-- **Submission route:** Sage Track / ScholarOne. (#1)
-- **ORCID:** ORCID ID required for the submitting author; co-authors are strongly encouraged to link ORCID before acceptance. (#1)
-- **Data availability:** title-page declarations include a data availability statement. (#1)
-- **Replication materials:** quantitative papers are not granted final acceptance until data, code, log files, and related replication materials are deposited at the CPS Dataverse. (#1, #4)
-- **Reference style:** APA reference style; every in-text citation must match a reference-list entry and vice versa. (#1)
+- **Length [S][A]:** maximum **11,000 words**; "references, tables and figures do not count"; "Longer
+  submissions will not be considered". Double-spaced, 1-inch margins, 12-point font (Times New Roman
+  preferred). A 12,000-word all-inclusive limit still seen on an older sagepub.com page is superseded.
+- **Abstract [S][A]:** unstructured, **150 words**, between title and main text; submissions that do not
+  meet this are not considered.
+- **Keywords [S][A]:** a minimum of **2**, after the abstract.
+- **File type [S][A]:** Word preferred. LaTeX accepted, but do not prepare the submission with `Sagej.cls`
+  [A].
+- **Review [S]:** double-anonymized; "three independent reviews are required for a manuscript to reach a
+  Revise or Accept decision". The journal cannot accept author recommendations of reviewers [A].
+- **Anonymization and declarations [S][A]:** the main file is fully anonymized. A separate **title page**,
+  not sent to reviewers, carries authors, contact details, acknowledgments, and a section headed
+  "Statements and Declarations" with every sub-heading: ethical considerations, consent to participate,
+  consent for publication, declaration of conflicting interest, funding statement, data availability. If one
+  does not apply, keep the heading and write "Not applicable".
+- **ORCID [S][A]:** required for the submitting author; co-authors should link theirs before acceptance.
+- **Replication [S][A]:** papers with quantitative analyses are not granted final acceptance until data,
+  code, log files, and related materials are deposited at the CPS Dataverse.
+- **Pre-analysis plans [A]:** allowed, not required; anonymized, as supplementary material.
+- **AI:** AI chatbots may not be listed as authors, and the CPS page refers to Sage's policy [S][A]. That
+  policy asks authors to disclose qualifying AI use on the **title page and in the main manuscript** (tool,
+  purpose, how output was checked); basic language assistance generally needs no disclosure [S].
+- **Fees [S][A]:** "There are no fees payable to submit or publish in this journal"; open access is optional and
+  charged separately.
+- **Preprints [A]:** considered; enter the DOI at submission and do not post updated versions during review.
+- **References [A]:** APA style; in-text citations and list must match.
+- **Submission files and portal [A]:** Sage Track (ScholarOne); cover letter saying why the manuscript is
+  suitable, title page, anonymized manuscript, figures, supplemental material.
+- **Editors [S]:** Benjamin W. Ansell (Oxford), David J. Samuels (Minnesota), Dawn Teele (Johns Hopkins).
 
-## Bounded live-check rules
+## UNVERIFIED / verify-before-quoting
 
-- Current editors verified 2026-06-22 (SAGE CPS editorial-board page; journal home): **David J.
-  Samuels** (University of Minnesota), **Benjamin W. Ansell** (University of Oxford), and **Dawn
-  Langan Teele** (Johns Hopkins University) serve as co-editors. Re-open the live SAGE masthead
-  before relying on the slate, as editorial teams and term dates rotate.
-- Do not encode desk-rejection rate, decision-time distribution, or number-of-reviewer guarantees unless the live page publishes them.
-- Do not infer special tracks such as registered reports from the regular research-article guidelines.
+- **Items marked [A] only** (preprints, APA style, portal, cover letter, reviewer suggestions): last
+  seen in the December 2024 archive (preprints, APA, and portal also in this pack's 21 June 2026 read).
+- **Open-access charge:** no amount seen on a readable official page.
+- **Notes and the word limit:** the exclusion covers references, tables, and figures only; footnotes are not
+  mentioned, so count them.
+- Desk-rejection rate and special tracks such as registered reports: not mentioned on the pages read.
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "Comparative Political Studies",
+  "verified": "2026-12-27",
+  "rules": {
+    "main_text_words_max": {"value": 11000, "source": "https://journals.sagepub.com/author-instructions/cps", "note": "references, tables and figures excluded; footnotes not listed as excluded, so add them. Longer submissions are not considered. Read via search rendering (live page 403)"},
+    "abstract_words_max": {"value": 150, "source": "https://journals.sagepub.com/author-instructions/cps", "note": "'unstructured abstract of 150 words'; submissions without it are not considered"},
+    "abstract_format": {"value": "unstructured", "source": "https://journals.sagepub.com/author-instructions/cps"},
+    "keywords_required": {"value": true, "source": "https://journals.sagepub.com/author-instructions/cps"},
+    "keywords_min": {"value": 2, "source": "https://journals.sagepub.com/author-instructions/cps"},
+    "keywords_max": {"value": null, "note": "no maximum stated in the guidelines (search rendering 2026-12-27; December 2024 archive)"},
+    "review_mode": {"value": "double-blind", "source": "https://journals.sagepub.com/author-instructions/cps", "note": "'double-anonymized'; three independent reviews needed for a Revise or Accept decision"},
+    "separate_upload_statements": {"value": ["ethics_approval", "informed_consent", "conflict_of_interest", "funding", "data_availability", "acknowledgments"], "source": "https://journals.sagepub.com/author-instructions/cps", "note": "on the separate title page under 'Statements and Declarations'; write 'Not applicable' rather than omitting a heading"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy", "note": "if generative AI was used beyond basic language help: Sage policy asks for disclosure on the title page and in the manuscript"},
+    "cover_letter": {"value": "required", "source": "https://web.archive.org/web/20241205002845/https://journals.sagepub.com/author-instructions/CPS", "note": "December 2024 archive of the guidelines; not re-surfaced live"},
+    "submission_fee": {"value": "none to submit or publish; optional open access charged separately", "source": "https://journals.sagepub.com/author-instructions/cps", "note": "search rendering 2026-12-27; same sentence in the December 2024 archive"},
+    "apc": {"value": null, "note": "optional open access only; amount could not be checked because Sage pages refuse automated reads"},
+    "portal": {"value": "Sage Track (ScholarOne)", "source": "https://web.archive.org/web/20241205002845/https://journals.sagepub.com/author-instructions/CPS"},
+    "reference_style": {"value": "APA", "source": "https://web.archive.org/web/20241205002845/https://journals.sagepub.com/author-instructions/CPS"},
+    "file_format": {"value": "Word preferred; LaTeX accepted but not with Sagej.cls; double-spaced, 1-inch margins, 12-point", "source": "https://web.archive.org/web/20241205002845/https://journals.sagepub.com/author-instructions/CPS"},
+    "data_code_policy": {"value": "quantitative papers: data, code and log files on the CPS Dataverse before final acceptance", "source": "https://journals.sagepub.com/author-instructions/cps"},
+    "preprint_policy": {"value": "preprints considered; enter the DOI at submission and do not update the preprint during review", "source": "https://web.archive.org/web/20241205002845/https://journals.sagepub.com/author-instructions/CPS"},
+    "llm_policy": {"value": "AI cannot be an author; Sage policy: disclose generative use on the title page and in the manuscript (tool, purpose, checking)", "source": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy"}
+  }
+}
+```

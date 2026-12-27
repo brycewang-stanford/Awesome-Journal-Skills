@@ -13,13 +13,15 @@
 
 面向 **《哈佛法律评论》（Harvard Law Review, HLR）** 投稿的法学论文写作智能体技能栈。HLR 是美国历史最悠久的
 **学生主编（student-edited）** 法律评论之一（创刊于 **1887 年 4 月 15 日**），覆盖全部法律领域，由
-**哈佛法律评论协会（Harvard Law Review Association）** 出版，隶属 **哈佛法学院（Harvard Law School）**。
+**哈佛法律评论协会（Harvard Law Review Association）** 出版；该协会由学生运营，
+并声明独立于 **哈佛法学院（Harvard Law School）**。
 HLR 刊发校外作者的 **论文（Articles）、随笔（Essays）、书评（Book Reviews）**，由学生编辑撰写的 **不署名
 Notes**，以及每年 11 月的 **联邦最高法院专辑**（含标志性的 **Foreword 前言**）。
 
 本仓库立场鲜明：它 **不是** 把同行评议流程套用到法学上的通用包，也 **不是** 泛泛的学术写作工具箱，而是一套
 **专为 HLR** 打造、围绕美国法律评论独特生态的技能栈：你提交的是一篇 **接近定稿、脚注密集** 的论文；动笔前先做
-**抢先发表检索（preemption check）**；通过 **Scholastica** 同时投给多家期刊；用一份录用要约去 **加急（expedite）**
+**抢先发表检索（preemption check）**；通过 **Scholastica** 同时投给多家同类期刊（HLR 官网列明的渠道是
+**自有电子投稿系统** 或邮寄）；用一份录用要约去 **加急（expedite）**
 撬动排名更高的期刊；在 **2-3 月主季** 与较小的 **8 月季** 内择时投稿；按 **《蓝皮书》（The Bluebook，HLR 是共同
 出版方）** 引注；最后熬过学生编辑的高强度编辑，以及逐条核对每个脚注来源的 **cite-check / source-pull**。
 
@@ -31,16 +33,18 @@ HLR 的约束与同行评议期刊不同：
 
 | 约束维度       | HLR                                                  | 含义                                                   |
 |----------------|------------------------------------------------------|--------------------------------------------------------|
-| 评审模式       | **学生主编**（非同行评议）                            | 面向聪明的法学院学生通才，预期高强度的动手编辑          |
+| 评审模式       | **学生主编**；至少 3 位编辑匿名审读，许多稿件另经教授同行评议环节 | 面向聪明的法学院学生通才，预期高强度的动手编辑          |
 | 范围           | **通才**——覆盖全部法律领域                           | 论点必须超出某一专门领域                                |
 | 关键溢价       | 一个 **原创、规范性** 的论点，并讲清其后果            | 单纯描述性的教义梳理不契合                              |
 | 原创性检验     | 动笔前的 **抢先发表检索**（SSRN / Westlaw / HeinOnline） | 写完才发现论点已被他人发表＝白费一个夏天                |
-| 投稿模式       | 经 **Scholastica** **多投 + 加急**（部分用 ExpressO）  | 只投一家＝放弃唯一的筹码                                |
-| 时机           | **2-3 月主季** + 较小的 **8 月季**                    | 尽早投；顶刊席位最先填满                                |
+| 投稿模式       | HLR 用 **自有电子系统**；同类期刊经 **Scholastica** **多投 + 加急** | 只投一家＝放弃唯一的筹码                                |
+| 时机           | 市场惯例为 **2-3 月主季** + 较小的 **8 月季**；HLR 官网称投稿「没有最佳时间」 | 按季安排同类期刊；若首选 HLR，至少提前两周单独投 |
 | 引注           | **《蓝皮书》**（HLR 为共同出版方）——带精确页码的脚注 | 不带精确页码的松散引注过不了 source-pull               |
 | 编辑           | 高强度实质 + 技术编辑；**逐条 cite-check / source-pull** | 投稿前就要做到来源可调取；回复要快                      |
 | 刊发体裁       | 论文、随笔、书评；学生 Notes；最高法院 Foreword       | Notes 由内部撰写；Foreword 系受邀                       |
-| 所有方 / 出版方 | **哈佛法律评论协会** / 哈佛法学院                     | 经 Scholastica 投稿，而非同行评议门户                   |
+| 所有方 / 出版方 | **哈佛法律评论协会**（独立于哈佛法学院）              | 经 HLR 自有系统投稿，而非 Scholastica                   |
+| AI 使用        | 用 AI 起草的正文须在投稿时以 **单独文件** 披露         | 检索式背景研究与文字校改无需披露                        |
+| 实证研究       | 审稿期间可被索取 **复现包**，录用后公开                | 提前备好；数据不能公开者须 **随首次投稿** 提交豁免表    |
 
 易变细节（确切篇幅指引、费用、投稿渠道、加急/七天政策、当届编辑名单）会变化——未直接确认的项在
 [`resources/official-source-map.md`](resources/official-source-map.md) 中标记为 **待核实**。**请以官网为准。**
@@ -129,7 +133,7 @@ hlr-revision-and-editing
 | `hlr-writing-style`            | 面向通才、学生主编的文风；正文与脚注的分工                              |
 | `hlr-placement-strategy`       | Scholastica 多投 + 加急机制 + 投稿季时机                                |
 | `hlr-student-editor-review`    | 与学生编辑协作；cite-check / source-pull；回应速度                      |
-| `hlr-submission`               | Scholastica 投前自检（接近定稿、脚注、加急设置）                        |
+| `hlr-submission`               | HLR 自有系统投前自检（接近定稿、脚注、披露文件、加急设置）              |
 | `hlr-revision-and-editing`     | 多轮高强度编辑直至清样付印                                              |
 | `hlr-footnotes-and-cite-check` | 密集脚注体系 + source-pull 可调取就绪                                   |
 
@@ -140,7 +144,7 @@ hlr-revision-and-editing
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 一篇 HLR 风格引言的 before→after（虚构示例）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 按 领域 × 体裁 整理、经网络核实的真实 HLR 文章
 
-**官方依据核对于 2026-06。** 易变细节请以 HLR 官方投稿页为准。
+**官方依据核对于 2026-12-27。** 易变细节请以 HLR 官方投稿页为准。
 
 ---
 
@@ -172,7 +176,7 @@ hlr-revision-and-editing
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — 各期刊专属技能包索引
 - [Harvard Law Review](https://harvardlawreview.org/) — 期刊官网
-- [HLR 投稿页](https://harvardlawreview.org/homepage/submissions/) — 作者须知、Scholastica、加急政策
+- [HLR 投稿页](https://harvardlawreview.org/homepage/submissions/) — 作者须知、投稿系统、加急政策
 - [The Bluebook](https://www.legalbluebook.com/) — HLR 共同出版的引注手册
 
 ---

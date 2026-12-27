@@ -35,8 +35,6 @@ the relevant `skills/anmath-*/SKILL.md`.
    "clearly"/"easy to see"), then prepare the manuscript with the TeX/AMS and reference tooling
    in [`external_tools.md`](external_tools.md).
 
-> **Note on `official-source-map.md`.** Some packs in this repo include an
-> `official-source-map.md` of venue-specific policy facts; this pack does **not** have one yet,
-> so it is intentionally **not linked** above. Verify volatile submission details (portal,
-> formats, length) directly on the journal's official page, `annals.math.princeton.edu`. If an
-> `official-source-map.md` is added later, link it from this index.
+> **Venue facts** (portal, AI declaration, abstract length, file format, fees, editors) live in
+> [`official-source-map.md`](official-source-map.md), re-verified 2026-12-27. Verify volatile details
+> on the journal's official page, `annals.math.princeton.edu`, before submitting.

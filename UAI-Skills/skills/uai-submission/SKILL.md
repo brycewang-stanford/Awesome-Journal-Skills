@@ -1,38 +1,53 @@
 ---
 name: uai-submission
-description: Use when auditing a UAI submission for OpenReview readiness, covering the February paper deadline, the 8-page main part with unlimited appendices in one PDF, the 15 MB file cap, the optional 50 MB supplementary ZIP, double-blind rules, the reviewer-volunteer agreement, dual-submission checks, and desk-reject triage before upload.
+description: Use when auditing a UAI submission for OpenReview readiness, covering the February paper deadline, the 8-page main part with unlimited appendices in one PDF, the 20 MB file cap, the optional 50 MB supplementary ZIP, the mandatory AI-use statement, reciprocal-reviewer nomination, double-blind rules, dual-submission checks, and desk-reject triage before upload.
 ---
 
 # UAI Submission
 
 Run this audit before uploading to the UAI OpenReview site. Every number below was read
-from the UAI 2026 pages on 2026-07-08; treat them as one cycle's snapshot and reopen the
+from the UAI 2027 pages on 2026-12-27; treat them as one cycle's snapshot and reopen the
 current Call for Papers and submission instructions at auai.org before acting on any of
-them.
+them. Four things changed from 2026: a mandatory AI-use statement, reciprocal reviewing, a
+10-paper cap per author, and a 20 MB PDF limit.
 
-## What the 2026 cycle required
+## What the 2027 cycle requires
 
 UAI packages the whole submission into a single PDF, which changes how deadline week
 feels compared with venues that collect a separate supplement later:
 
-- Submission ran on OpenReview (the `auai.org/UAI/2026/Conference` group), open from
-  January 25, 2026 and closing February 25, 2026, 23:59 Anywhere on Earth. No separate
-  abstract-registration deadline was posted for 2026 — do not assume one exists, and do
-  not assume one will never appear.
-- The main part of the manuscript could not exceed 8 pages. References and appendices
-  (proofs, experimental protocols, extra detail) were unlimited but had to follow the
-  main part **inside the same PDF**.
-- The PDF itself was capped at 15 MB; an optional supplementary ZIP (source code, data)
-  was capped at 50 MB. Reviewers were not required to look inside the ZIP.
-- Manuscripts had to use the UAI LaTeX template.
-- At least one author of every submission agreed to review for UAI if the Program
-  Chairs asked — plan that reviewing capacity into the group's spring calendar.
+- Submission runs on OpenReview (the `auai.org/UAI/2027/Conference` group), open from
+  January 25, 2027 and closing February 26, 2027, 23:59 Anywhere on Earth, supplementary
+  material included. An OpenReview account is required; the call suggests creating it by
+  January 25 with an institutional email. No separate abstract-registration deadline is
+  posted for 2027.
+- The main part of the manuscript must not exceed 8 pages. References and appendices
+  (proofs, experimental protocols, extra detail) are unlimited but must follow the
+  main part **inside the same PDF**, with appendices starting on a new page.
+- The PDF itself is capped at 20 MB (15 MB in 2026); an optional supplementary ZIP (source
+  code, data) is capped at 50 MB. Reviewers are not required to look inside the ZIP.
+- Manuscripts must use the UAI 2027 LaTeX template (`uai2027.cls`). Overlength or
+  format-violating papers "will be desk-rejected (rejected without review)".
+- **An AI-use statement is mandatory**, placed immediately before the References. Say how AI
+  tools were used in the research and the writing, or state explicitly that none were. It
+  does not count toward the 8 pages; the template asks for at most half a page (one
+  column). Disclosure does not by itself count against the paper; omission breaks a
+  stated rule.
+- **Reciprocal reviewing.** Each submission nominates one author to serve as reviewer or
+  (senior) area chair. The nominee needs at least one accepted publication at UAI, ICML,
+  NeurIPS, ICLR, AISTATS, JMLR, TMLR, CVPR, AAAI, IJCAI, AIJ, JAIR, KDD or COLT. At most
+  five submissions may share a nominee, and an author with three or more submissions must
+  serve. A submission can be exempted only if none of its authors qualifies, and no author
+  may receive more than one exemption.
+- **No author may appear on more than 10 papers.**
 
 ## Anonymity sweep, UAI phrasing
 
 The UAI instructions are specific: refer to your own prior work in the third person, keep
 names out of the acknowledgements, omit detailed grant information, and drop any external
-link that could reveal identity or affiliation. Because appendices ride inside the
+link that could reveal identity or affiliation. The 2027 class file strips the author block,
+contributions and acknowledgements unless the `accepted` option is set, but it cannot clean
+your prose, your links, or an AI-use statement that names an internal lab tool. Because appendices ride inside the
 reviewed PDF, an identity leak in a proof appendix is exactly as fatal as one on page 1.
 
 Sweep in this order: author block, running headers, acknowledgements, grant numbers,
@@ -43,7 +58,7 @@ dataset-hosting links, notebook screenshots in the appendix, and PDF metadata.
 # Pre-upload mechanical checks on the single submission PDF and ZIP
 pdfinfo paper.pdf | grep -Ei 'author|creator'          # metadata identity fields
 pdftotext paper.pdf - | grep -nEi 'github\.com|gitlab|acknowledg|grant no' | head
-du -h paper.pdf supplement.zip                          # 15 MB PDF / 50 MB ZIP caps
+du -h paper.pdf supplement.zip                          # 20 MB PDF / 50 MB ZIP caps (2027)
 unzip -l supplement.zip | grep -Ei '\.git/|DS_Store|/home/|users/' | head
 ```
 
@@ -54,10 +69,12 @@ instructions is written as a requirement on authors, not as advice.
 
 | Finding at audit time | Risk level for UAI | What actually fixes it |
 |---|---|---|
-| Main part runs to page 9 | Rejection-grade format violation | Move protocol detail to the in-PDF appendix, not smaller fonts |
+| Main part runs to page 9 | Stated desk rejection | Move protocol detail to the in-PDF appendix, not smaller fonts |
 | Appendix separated into the ZIP | Reviewers may never read your proofs | Merge appendices back into the single PDF |
-| Identity-revealing link anywhere | Explicitly forbidden by the CFP | Replace with an anonymized archive inside the 50 MB ZIP |
-| PDF over 15 MB | Upload refusal | Downsample figures; vectorize plots instead of PNG screenshots |
+| Identity-revealing link anywhere | Explicitly forbidden by the submission instructions | Replace with an anonymized archive inside the 50 MB ZIP |
+| AI-use statement missing | Breaks a mandatory 2027 rule | Add it before the References, even if the answer is "no AI tools were used" |
+| Reciprocal nominee missing, unqualified, or shared by more than five papers | Desk-rejection ground (reciprocal-reviewing policy) | Reassign nominees across the group's submissions; check each OpenReview profile |
+| PDF over 20 MB | Over the stated cap | Downsample figures; vectorize plots instead of PNG screenshots |
 | Same paper under review elsewhere | Dual-submission violation | Withdraw one venue before the UAI deadline, and say nothing false on the form |
 | First-person self-citations | Anonymity breach | Rewrite in third person; keep the citation itself |
 
@@ -105,7 +122,8 @@ authors:          # complete, ordered, each with an active OpenReview profile
 conflicts:        # domain conflicts for every author, checked against coauthors
 subject_areas:    # chosen for reviewer routing, not breadth (see uai-review-process)
 supplementary:    # ZIP attached? or deliberately none — decide, don't default
-volunteer_ack:    # reviewer-volunteer agreement acknowledged by the author list
+reciprocal_reviewer:  # qualified nominee, on at most five submissions, has agreed to serve
+ai_use_statement: # present in the PDF before the References; same facts as any form field
 dual_submission:  # confirmed false at every coauthor's institution, in writing
 ```
 
@@ -114,11 +132,13 @@ rarely make it back into the form, and reviewers bid on the form.
 
 ## Cycle-volatile items — reverify every year
 
-- Exact deadlines and the AoE convention; 2026's February 25 date is history, not policy.
-- Page, PDF-size, and ZIP-size caps (8 pages / 15 MB / 50 MB were the 2026 numbers).
-- Whether an abstract deadline, checklist, or AI-use disclosure is added in a later cycle
-  (none was posted for 2026 — 待核实 each new cycle).
-- Reviewer-volunteer wording and dual-submission scope.
+- Exact deadlines and the AoE convention; it was February 25 in 2026 and is February 26 in
+  2027.
+- Page, PDF-size, and ZIP-size caps (8 pages / 20 MB / 50 MB are the 2027 numbers).
+- Wording and placement of the AI-use statement, which did not exist in 2026.
+- Whether an abstract deadline, a checklist, or a submission fee is added (none is posted for
+  2027 — 待核实 each new cycle).
+- Reciprocal-reviewing thresholds, the per-author paper cap, and dual-submission scope.
 
 ## Automated preflight (run this first)
 
@@ -148,6 +168,7 @@ it lists as *not checked* still needs the manual items below.
 [UAI submission status] ready / blocked / needs review
 [Format] main-part pages, PDF size, ZIP size vs current caps
 [Anonymity] clean / leaks found: <location list>
+[Policy items] AI-use statement present? reciprocal reviewer named and qualified?
 [Criteria exposure] weakest of: correctness / novelty / backing / clarity
 [Fix queue] <ordered actions before the deadline>
 ```

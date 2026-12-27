@@ -9,7 +9,7 @@ Use this when writing or auditing the related-work section of a SOSP paper. At t
 venue the section is a load-bearing wall: the PC contains authors of the systems you
 must compare against, the meeting will replay any positioning gap out loud, and the
 "how does this differ from X" review is the most common avoidable negative. Rules
-below reflect the 2026-cycle CFP's double-blind policy (checked 2026-07-08).
+below reflect the 2026-cycle CFP's double-blind policy (re-checked 2026-12-27).
 
 ## Know the lineage or be corrected in public
 
@@ -47,9 +47,9 @@ Comparisons that end in a section pointer are meeting-proof: an advocate can ans
 - Cite your own prior work in **third person**, normally, as if written by others.
   Omitting a needed self-citation is worse anonymization than citing it neutrally.
 - The unpublishable case — the submission directly extends your identifiable
-  tech report or workshop paper — is the one place to consult the current CFP's
-  precise language rather than improvise (待核实 per cycle whether anonymized
-  citation or chair consultation is prescribed).
+  tech report or workshop paper — follows the CFP's own rules (2026): upload a copy
+  of the workshop paper and a short explanation of the new material through the submission
+  form; cite a concurrent submission in anonymized form and email the PC chairs a copy.
 - Acknowledgment-style credits ("thanks to the Bar team for traces") leak identity;
   hold them for the camera-ready.
 

@@ -1,6 +1,6 @@
 ---
 name: percom-related-work
-description: Use when positioning an IEEE PerCom submission against the pervasive/ubiquitous-computing literature across PerCom, ACM UbiComp/IMWUT, MobiCom, MobiSys, SenSys, and IPSN, writing delta-first contrast rather than a citation catalog, keeping self-citations double-blind, and handling concurrent, preprint, and prior-version overlap.
+description: Use when positioning an IEEE PerCom submission against the pervasive/ubiquitous-computing literature across PerCom, ACM UbiComp/IMWUT, MobiCom, MobiSys, SenSys, and the former IPSN, writing delta-first contrast rather than a citation catalog, keeping self-citations double-blind, and handling concurrent, preprint, and prior-version overlap.
 ---
 
 # PerCom Related Work
@@ -31,7 +31,7 @@ advising authors.
 |---|---|---|
 | Pervasive-computing flagships | IEEE PerCom, ACM UbiComp/IMWUT | Whether the nearest ubicomp recognizer/system/study is compared or distinguished |
 | Mobile systems & networking | MobiCom, MobiSys | Whether mobile-systems predecessors are credited (and why yours is human-centric) |
-| Networked sensor systems | SenSys, IPSN | Whether prior sensor-platform/sensing work is acknowledged |
+| Networked sensor systems | SenSys (since 2026 including IPSN), older IPSN papers | Whether prior sensor-platform/sensing work is acknowledged |
 | Wearables & activity recognition | ISWC, IMWUT | Whether HAR/wearable predecessors and datasets are engaged |
 | Adjacent fields (when relevant) | HCI (CHI), ML venues | Whether borrowed methods are cited to their real origin |
 

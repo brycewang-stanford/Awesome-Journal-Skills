@@ -1,6 +1,6 @@
 ---
 name: pods-related-work
-description: Use when positioning an ACM PODS submission against the database-theory literature across PODS, ICDT, LICS, and the journals (TODS, LMCS, JACM, VLDBJ), writing delta-first contrast that compares results rather than cataloging citations, keeping self-citations double-anonymous, and handling concurrent, arXiv-preprint, and prior-version overlap.
+description: Use when positioning an ACM PODS submission against the database-theory literature across PODS, ICDT, LICS, and the journals (TODS, LMCS, JACM, VLDBJ), writing delta-first contrast that compares results rather than cataloging citations, keeping self-citations double-blind, and handling concurrent, arXiv-preprint, and prior-version overlap.
 ---
 
 # PODS Related Work
@@ -21,7 +21,7 @@ anonymity, and prior-publication rules before advising authors.
 - **Write delta-first at the level of results.** Each closely related paper gets one sentence naming
   what it *proved* and one naming how your result differs — a stronger bound, a broader class, a
   matching lower bound, a removed assumption. Compare theorems, do not summarize abstracts.
-- **Preserve lightweight double-anonymity.** Cite your own prior work in the third person and never
+- **Preserve double-blind review.** Cite your own prior work in the third person and never
   link reviewers to an identity-revealing arXiv preprint, homepage, or named system.
 - **Declare overlap** with any prior conference/workshop version, an ICDT/journal version, or a
   concurrent submission; do not re-submit an already-published theorem as new.
@@ -52,11 +52,13 @@ the survey had a conjecture.
 
 ```text
 [Concurrent arXiv work]  cite neutrally, state the precise result-level difference, avoid
-                         unverifiable priority claims; keep the citation double-anonymous
-[Your ICDT/workshop ver] declare it; state what the PODS paper adds (a matching lower bound, the
-                         general case, full proofs) beyond the earlier extended abstract
-[Journal full version]   if a journal version exists or is in submission, disclose it; PODS is an
-                         extended abstract venue and overlap must be stated
+                         unverifiable priority claims; keep the citation double-blind
+[Your ICDT/workshop ver] a PODS 2028 paper must be unpublished, and the call applies its rules to
+                         substantial overlap too; if an archival version exists, ask the Program
+                         Chair before submitting and state exactly what is new
+[Journal full version]   if a journal version exists or is in submission, do not submit the
+                         same results: PODS papers are PACMMOD journal articles, and work under
+                         review elsewhere is barred
 [Archival status unclear] declare the overlap in the submission rather than guessing a chair's reading
 ```
 

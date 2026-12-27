@@ -27,7 +27,7 @@ throughput-bar benchmark with "storage" in the title.
   not buried.
 - **Protect the invariant.** If the design defers, batches, or reorders writes, say early that you
   verify crash consistency/durability still holds; do not let the reader wonder.
-- **Respect the USENIX page budget** (FAST '27: ≤12 pages long / ≤6 short, references excluded) as a
+- **Respect the USENIX page budget** (FAST '27/'28: ≤12 pages long / ≤6 short, references excluded) as a
   design constraint. It is a firm two-column limit; recover space editorially, never by shrinking
   the evaluation or the durability discussion.
 - **Maintain double-blind** in self-citations (third person), system/tool names, acknowledgements,

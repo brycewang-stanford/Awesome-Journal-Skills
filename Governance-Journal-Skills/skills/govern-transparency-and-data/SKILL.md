@@ -5,16 +5,16 @@ description: Use when preparing the Data Availability Statement and replication 
 
 # Transparency & Data (govern-transparency-and-data)
 
-*Governance* requires a **Data Availability Statement** with the manuscript — a statement of whether
+*Governance* requires a **Data Availability Statement** — a statement of whether
 replication materials (data, code) exist and how a reader can access them. Be clear-eyed about the bar:
-the **statement is mandatory**, and sharing in a DOI-citable repository is recommended and increasingly
-expected, but *Governance* does **not** run a verified, editor-checked pre-publication reproduction gate
+the **statement is mandatory**, and sharing in a DOI-citable repository is recommended but "not a
+pre-publication requirement" (检索于 2026-12-27；以官网为准). *Governance* does **not** describe a verified, editor-checked pre-publication reproduction gate
 the way APSR's Dataverse workflow does. That makes the statement an honesty-and-access commitment, not a
 reproduction certificate — so write it precisely and build the materials as you go.
 
 ## When to trigger
 
-- Writing the **Data Availability Statement** for submission (it is required at submission)
+- Writing the **Data Availability Statement** for submission (the statement is required)
 - Building the replication package (data, code, documentation) to back that statement
 - Data cannot be fully shared (privacy, ethics, legal/provider restrictions) and you need the
   exemption/access path

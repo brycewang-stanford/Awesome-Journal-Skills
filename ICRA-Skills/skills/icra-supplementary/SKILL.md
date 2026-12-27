@@ -1,24 +1,24 @@
 ---
 name: icra-supplementary
-description: Use when planning ICRA supplementary material, which in this venue means primarily the video attachment — 180 seconds, 20 MB, submitted in fixed PaperPlaza windows — plus external code links; covers storyboarding, showing failures, anonymization of footage, and what may never live only outside the 6+2-page PDF.
+description: Use when planning ICRA supplementary material, which in this venue means primarily the video attachment — 180 seconds, 20 MB, submitted in fixed PaperPlaza windows — plus external code links; covers storyboarding, showing failures, anonymization of footage, and what may never live only outside the 8-page PDF.
 ---
 
 # ICRA Supplementary
 
 At most ML conferences "supplementary" means an unlimited appendix PDF. ICRA has
-no such thing: the 2026-cycle rules cap the reviewed document at 6 content pages
-plus 2 reference-only pages, with no appendix upload. What ICRA has instead is
+no such thing: the ICRA 2027 call caps the complete paper at 8 pages, references
+included, and any supplementary text must fit inside them. What ICRA has instead is
 the **video attachment** — a robotics-native evidence format with hard specs
-(≤ 180 seconds, ≤ 20 MB, mpeg/mp4/mpg in 2026) and its own submission windows.
+(≤ 180 seconds, ≤ 20 MB, mpeg/mp4/mpg, height ≥ 480, ≥ 20 fps in 2027) and its own submission windows.
 This skill treats the video as the serious scientific artifact it is.
 
 ## The self-containment rule
 
-Because reviewers are not obligated to open anything beyond the PDF, and because
-there is no appendix:
+Because reviewers are not obligated to look beyond the paper and the optional video,
+and because there is no appendix:
 
 - Every load-bearing definition, equation, protocol detail, and result **must be
-  in the 6 pages**. The video may demonstrate; it must never be the only place a
+  in the 8 pages**. The video may demonstrate; it must never be the only place a
   claim is supported.
 - External links (project page, code) are pointers to *optional corroboration*.
   Under the double-anonymous policy they must also be anonymized or omitted.
@@ -74,7 +74,8 @@ from advertisement into evidence.
 
 ## Anonymization of footage
 
-Video leaks identity faster than text (2026-cycle double-anonymous rules):
+Video leaks identity faster than text (RAS double-anonymous rules). The robot itself may
+be shown even if it is unique; hide its individual name unless it is widespread:
 
 - Sweep frames for lab posters, door signs, safety-vest logos, license plates,
   reflections in glass, and named equipment tags; blur or reshoot.
@@ -90,16 +91,16 @@ liability during double-anonymous review:
 - If the page already exists (earlier arXiv release), do not link it from the
   submission; reviewers finding it on their own is tolerated, you leading them
   there is a violation pattern.
-- An anonymized mirror (no lab name in domain or footer) may be linked if the
-  cycle's rules permit external material at all — reread the current CFP.
+- An anonymized mirror (no lab name in domain or footer) may be printed as a URL, but
+  the ICRA 2027 call says not to expect reviewers to look at it.
 - Plan the public page for acceptance week: paper, final video, artifact link,
   BibTeX with the IEEE Xplore DOI (`icra-camera-ready` stages this flip).
 
 ## Windows and logistics
 
-In the 2026 cycle videos were accepted only during two windows (Aug 5-Sep 9 and
-Sep 17-22, 2025, 23:59 Pacific) — note the second window closes *after* the paper
-deadline, a grace period for editing but not for shooting. Bank raw footage
+For ICRA 2027 videos were accepted only during two windows (Aug 5-Sep 9 and
+Sep 18-22, 2026, 23:59 PST), with uploads blocked Sep 10-16. A video not submitted then
+is not accepted later. Note the second window closes *after* the paper deadline, a grace period for editing but not for shooting. Bank raw footage
 throughout the experimental campaign (`icra-reproducibility` ties clips to trial
 logs); deadline-week shooting produces both worse videos and worse anonymity
 discipline. Verify the current year's windows and specs on the year-site before
@@ -110,7 +111,7 @@ scheduling the edit.
 1. Paper passes the self-containment test with video deleted.
 2. Storyboard beats present: uncut core, labeled speeds, comparison, failure.
 3. Trial conditions on screen match table conditions in the paper.
-4. Spec check: ≤ 180 s, ≤ 20 MB, allowed container, plays everywhere.
+4. Spec check: ≤ 180 s, ≤ 20 MB, height ≥ 480, ≥ 20 fps, allowed container, plays everywhere.
 5. Anonymity sweep of frames, captions, metadata complete.
 6. Upload inside the posted window; confirmation archived.
 

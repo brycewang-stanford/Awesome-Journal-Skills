@@ -6,7 +6,7 @@
 
 面向**《计算机辅助设计与图形学学报》(Journal of Computer-Aided Design & Computer
 Graphics, JCAD&CG)** 投稿的 12 个中文 agent 技能。《计算机辅助设计与图形学学报》是由
-**中国计算机学会(CCF)主办、中国科学院计算技术研究所承办**、创刊于 **1989 年**的
+**中国计算机学会(CCF)与北京中科期刊出版有限公司主办、中国科学院计算技术研究所承办**、创刊于 **1989 年**的
 **CCF A 类计算机学科中文月刊**(ISSN 1003-9775, CN 11-2925/TP)，是国内计算机类中文刊里
 **最专注计算机图形学(Computer Graphics)、计算机辅助设计(Computer-Aided Design, CAD)、
 计算机辅助几何设计、可视化与可视分析、虚拟现实/增强现实、图像视频处理与计算机视觉**的
@@ -14,11 +14,10 @@ Graphics, JCAD&CG)** 投稿的 12 个中文 agent 技能。《计算机辅助设
 版图、把中文论文写到符合体例、搭建经得起外审的图形与几何证据、按官方口径完成投稿、应对
 多轮修回，直到录用定稿与见刊。
 
-官方依据核验日期：**2026-07-09**。已通过官网 `www.jcad.cn`、中国科学院计算技术研究所
-学术出版页、CNKI 期刊主页与 CCF 推荐中文科技期刊目录**双源交叉核实**关键事实；核验环境对
-官网直接抓取受限，故通过搜索引擎渲染阅读并与 CNKI/CCF 目录交叉核对，完整记录（含全部
-**待核实** 项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
-凡未双源确认的影响因子、版面费、审稿周期、主编等一律标 **待核实**，本包不杜撰。
+官方依据核验日期：**2026-12-27**。官网 `www.jcad.cn` 的投稿指南、收费标准、处理流程、伦理政策与编委会
+等页面及模板均已直接阅读；CNKI 与 CCF 目录为 2026-07-09 核对。完整记录（含全部 **待核实** 项）见
+[`resources/official-source-map.md`](resources/official-source-map.md)。官网未写明的外审匿名方式、
+审稿周期、影响因子等一律标 **待核实**，本包不杜撰。
 
 > 名称辨析：本刊《计算机辅助设计与图形学学报》英文作 Journal of Computer-Aided Design &
 > Computer Graphics (JCAD&CG)，是**图形学/CAD 方向的专门刊**，与综合性的《计算机学报》
@@ -33,9 +32,10 @@ Graphics, JCAD&CG)** 投稿的 12 个中文 agent 技能。《计算机辅助设
   学报》与软件方向的《软件学报》。
 - **图形/几何证据传统**：重视几何精度、渲染质量、可视化有效性、用户研究与主客观评测，而非
   纯榜单分数。
-- **审稿与终审**：以同行评议为基础，编辑初审→专家外审→复审退修→栏目主编组织编委终审；综述
-  稿通过初审后一般由 3~4 名专家审阅（经验值，见来源表）。
-- **中文科技规范**：报道性中英文摘要、中英文关键词、中图分类号(TP)、参考文献 **GB/T 7714**
+- **审稿与终审**：学术不端检测→编辑内审→主编/责任编委初审→专家外审（一般 3-4 名）→主编/责任编委终审→退修→录用。
+- **投稿必交材料**：作者承诺书签字扫描件（缺少即内审退稿）；使用 AI 的须披露并上传签字声明。
+- **费用**：审理费 405 元/篇；版面费黑白 410 元/页、彩色 880 元/页，CCF 会员优惠，第 16 页起加收。
+- **中文科技规范**：报道性中英文摘要、中英文关键词、中图分类号(TP)、参考文献按**本刊《参考文献规范》**
   且中文文献中英文对照、量与单位用法定计量单位。
 - **与 CCF CAD/CG 全国会议同源**：本刊与 CCF 全国计算机辅助设计与图形学学术会议(CAD/CG)
   同属该学科社群，会议优秀论文常被鼓励扩展投本刊（扩展需声明增量）。
@@ -46,13 +46,13 @@ Graphics, JCAD&CG)** 投稿的 12 个中文 agent 技能。《计算机辅助设
 |---|---|
 | [`jcadcg-topic-selection`](skills/jcadcg-topic-selection/SKILL.md) | 判断选题是否落在图形学/CAD/可视化版图、与兄弟刊分工、选栏目 |
 | [`jcadcg-workflow`](skills/jcadcg-workflow/SKILL.md) | 从选题到见刊的全流程时间线与技能编排 |
-| [`jcadcg-writing-style`](skills/jcadcg-writing-style/SKILL.md) | 中文体例：中英文摘要、关键词、中图分类号、GB/T 7714 |
+| [`jcadcg-writing-style`](skills/jcadcg-writing-style/SKILL.md) | 中文体例：中英文摘要、关键词、中图分类号、本刊参考文献规范 |
 | [`jcadcg-related-work`](skills/jcadcg-related-work/SKILL.md) | delta 优先的相关工作与文献综述，确立图形/几何创新性 |
 | [`jcadcg-experiments`](skills/jcadcg-experiments/SKILL.md) | 图形与几何实验：几何精度、渲染质量、可视化有效性、用户研究 |
 | [`jcadcg-reproducibility`](skills/jcadcg-reproducibility/SKILL.md) | 可复现性：环境/种子/数据集/渲染管线固定、复现包 |
 | [`jcadcg-supplementary`](skills/jcadcg-supplementary/SKILL.md) | 按"决定性"划分正文与附录/补充材料/演示视频 |
 | [`jcadcg-artifact-evaluation`](skills/jcadcg-artifact-evaluation/SKILL.md) | 代码与数据可用性现状与诚实声明 |
-| [`jcadcg-review-process`](skills/jcadcg-review-process/SKILL.md) | 审稿流程：初审→外审→复审退修→主编终审与修回轮次 |
+| [`jcadcg-review-process`](skills/jcadcg-review-process/SKILL.md) | 审稿流程：检测与内审→初审→外审→终审→退修与修回轮次 |
 | [`jcadcg-author-response`](skills/jcadcg-author-response/SKILL.md) | 审稿意见答复与修回说明的组织与撰写 |
 | [`jcadcg-submission`](skills/jcadcg-submission/SKILL.md) | 投稿就绪审计：系统、格式、六件套、查重、退稿风险分诊 |
 | [`jcadcg-camera-ready`](skills/jcadcg-camera-ready/SKILL.md) | 录用后定稿、校样清样、版权与出版流程 |

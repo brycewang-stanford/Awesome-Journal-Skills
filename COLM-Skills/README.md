@@ -9,24 +9,34 @@ COLM-shaped at all, building contamination-aware and version-pinned evidence,
 surviving the OpenReview rebuttal, and turning a July acceptance into an August
 camera-ready and an October talk.
 
-Official basis first checked on **2026-07-08** and **re-verified 2026-11-23** by
+Official basis first checked on **2026-07-08** and **re-verified 2026-12-27** by
 direct fetch of the new official site, **`colm.cc`** (`colmweb.org` now only points
 there): the COLM 2026 Call for Papers, Dates, submission instructions, author guide,
-FAQ and organizers pages, plus `proceedings.colm.cc`, the COLM 2026 OpenReview
+FAQ and organizers pages, the COLM blog, plus `proceedings.colm.cc`, the COLM 2026 OpenReview
 group, the 2024/2025 accepted-paper lists, and independent coverage of the
 Outstanding Paper Awards. The full trail, including every item still marked 待核实,
 is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
-## Where the cycle stands (as of 2026-11-23)
+## Where the cycle stands (as of 2026-12-27)
 
 **COLM 2026 has met** (October 6-9, Hilton Union Square, San Francisco; main program
 October 6-8, workshops October 9), and its pre-proceedings are posted at
-`proceedings.colm.cc`. It is still the newest edition COLM has published: there is
-**no COLM 2027 call, date or location** on any official page yet. Practically:
+`proceedings.colm.cc`. Its call is still the latest one: there is
+**no COLM 2027 call, date or location** on any official page yet. But COLM has published the
+[**COLM 2027 reviewing admission policy**](https://colmweb.org/colm-blog/2026/12/16/reviewing-admission-policy-2027/)
+(December 16, 2026), and it changes how you plan:
+
+- Abstracts are due several weeks before full papers, and each one is then admitted to review or
+  not. A paper with a credit (from a paper accepted at COLM 2025/2026, or an area chair or
+  organizer) is expected to be admitted; the rest are drawn at random.
+- About 3,000 submissions will be reviewed, at most **5 per author**, and admitted papers pay a
+  submission fee whose amount comes with the call.
+
+Practically:
 
 - **Planning new work?** You are planning for the next COLM — dates unannounced
   (待核实; the 2026 deadlines fell in late March, which is a working assumption,
-  not a published date), so the planning skills teach the cycle shape from the
+  not a published date, and the 2027 abstract will come earlier), so the planning skills teach the cycle shape from the
   verified 2026 calendar.
 - **Rejected in 2026?** The reject branch of
   [`colm-review-process`](skills/colm-review-process/SKILL.md) maps the
@@ -81,7 +91,7 @@ October 6-8, workshops October 9), and its pre-proceedings are posted at
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Twenty-one dated sources, the edition status, the access-method caveat, verified 2026 facts, reported-only items, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Twenty-four dated sources, the edition status, the access-method caveat, verified 2026 facts, reported-only items, and the explicit 待核实 list. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | The eight Outstanding Papers of COLM 2024-2025 with positioning notes, self-check questions, and venue-attribution guards. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional leaderboard-style first page rebuilt into COLM shape: phenomenon first, contamination on page one, pinned models, scoped claims. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes. |
@@ -143,7 +153,7 @@ COLM-Skills/
 - Policy: Code of Ethics acknowledgment required from all authors; LLM-usage
   disclosure per the 2026 policy; per-submission and per-reviewer reciprocal
   reviewing, with automatic pool entry at 4+ submissions; at most 25 submissions
-  per author.
+  per author (2027: 5 admitted to review).
 - Attendance: at least one author per accepted paper registers for the main
   conference; COLM is in-person only, with no remote presentation.
 - Editions: 2024 Philadelphia (UPenn) · 2025 Montreal · 2026 San Francisco; four
@@ -159,8 +169,8 @@ Three statement classes run through the pack, kept deliberately distinguishable:
 2. **Reported facts** — found only in secondary renderings and labeled as such
    (COLM 2024's first-cycle deadlines; the 2026 camera-ready date, which the live
    Dates page no longer shows).
-3. **待核实 items** — registration fee amounts, rebuttal PDF-revision rules,
-   acceptance rates, artifact-track existence, all 2027 dates — phrased as
+3. **待核实 items** — registration fee amounts, rebuttal PDF-revision rules, final
+   acceptance rates, artifact-track existence, all 2027 dates and the 2027 fee — phrased as
    questions to resolve, never as facts.
 
 If any skill statement presents class 2 or 3 material as class 1, treat it as a bug

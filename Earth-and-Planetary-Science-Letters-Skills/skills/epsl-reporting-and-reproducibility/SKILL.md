@@ -10,7 +10,9 @@ method details, standards data, model configurations — into the supplement and
 That makes the supplement and deposit *part of the reviewed science*, not an afterthought. EPSL sits
 inside Elsevier's research-data framework (data statements, repository linking), and its communities
 run mature FAIR infrastructure; reviewers know the canonical archive for each data type and notice
-absences. Re-check the current mandate wording on the official Guide for Authors.
+absences. The Guide applies Elsevier's research-data
+**Option C**: deposit your data in a relevant repository and cite and link it, or state why it cannot be
+shared (read 2026-12-27 via search rendering).
 
 ## When to trigger
 

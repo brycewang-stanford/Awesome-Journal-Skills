@@ -38,8 +38,8 @@ meaning** while keeping the editor confident the revision is convergent.
    alternative projections) and clarifications; resist changes that dilute the population-and-development
    claim or flatten a synthetic essay into a literature summary. Defend scope conditions rather than
    over-claiming.
-6. **Keep anonymity intact** in the revised manuscript (still double-anonymized), apply the **APA-style**
-   house formatting now that Free Format's first round is over, and **update the data availability
+6. **Keep anonymity intact** in the revised manuscript (still double-anonymized), apply the **house**
+   formatting (Harvard author-date references once accepted) now that Free Format's first round is over, and **update the data availability
    statement and reproducibility materials** so new exhibits remain reproducible (see
    `popdevr-transparency-and-data`).
 
@@ -124,8 +124,8 @@ the location of every change so the editor and referees can verify quickly.
 【Contribution protected】no dilution of the population-and-development claim? [Y/N]
 【Claim changes】kept / narrowed / reframed / deferred, with locations
 【Materials sync】new exhibits reflected in DAS, appendix, and reproducibility files? [Y/N]
-【Anonymity + APA formatting + materials updated】[Y/N]
-【Next】resubmit via ScholarOne
+【Anonymity + house formatting + materials updated】[Y/N]
+【Next】resubmit through the link in the decision letter (new submissions use Research Exchange)
 ```
 
 ## Supplementary resources

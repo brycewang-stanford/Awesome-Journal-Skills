@@ -67,6 +67,10 @@ step.
   software and version, and the exact claim verified.
 - Make the **code and data available** (archive, repository, or supplement permitted by the
   journal) so a referee can reproduce or audit it.
+- The Annals editors' statement: computer-assisted proofs of **exceptionally important** theorems are
+  considered; the human part is refereed traditionally, while the computer part is examined for how you
+  eliminated or minimized error (e.g. interval arithmetic, surveyable code, redundant calculation). You
+  provide code, documentation and output, which the journal keeps on its website.
 - The human-readable argument must make clear **how** the computation closes the proof; the
   computation is evidence within a proof, not a substitute for exposition.
 

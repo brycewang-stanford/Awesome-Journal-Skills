@@ -29,7 +29,7 @@ At JLE the **effect of the legal rule should be findable in seconds**, and every
 
 1. **One exhibit for the headline.** A reader should get the legal effect, its SE, and N without flipping pages.
 2. **Make the identification visible as a figure.** Event-study leads around the effective date, RD continuity with a density panel, or treated/control market paths convince more than prose.
-3. **Standard errors and clustering always.** Put SEs in parentheses and state the clustering level (usually the jurisdiction) in the note; if stars are used, define them — but the SE is the load-bearing object.
+3. **Standard errors and clustering always.** Put SEs in parentheses and state the clustering level (usually the jurisdiction) in the note; if stars are used, define them — but the SE is the load-bearing object. JLE house notation is **+ P < .10; * P < .05; ** P < .01** in the table notes, not the usual */**/*** scale, so convert software defaults (archived instructions 2024-12-08，检索于 2026-12-27；以官网为准).
 4. **Self-contained, institution-aware notes.** Each note states the sample, the legal variation, the treatment date used, the clustering level, and controls — a referee should read the table without the text.
 5. **Right precision.** Two to three significant figures; do not report a litigation effect to five decimals.
 
@@ -50,6 +50,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - [ ] Identification figure present (event-study around the effective date with CIs / RD with density / treated-vs-control paths)
 - [ ] Standard errors everywhere; clustering level stated; stars (if used) defined
 - [ ] Notes name the legal variation and the treatment date used, and make each exhibit self-contained
+- [ ] Figures readable in black and white: JLE style asks for no color or shading (use hatching), at most 4.5 inches wide, Times Roman lettering of 7 pt or more (applies to accepted papers; easier to design in now)
 - [ ] Figures are clean vector output, legible, no chartjunk, consistent scales
 - [ ] Precision sensible (2–3 sig figs); no redundant exhibits
 

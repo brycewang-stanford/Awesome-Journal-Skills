@@ -1,7 +1,7 @@
 # 《软件学报》复现材料代码适配 (Journal of Software, JOS)
 
 本目录把《软件学报》(Journal of Software, JOS) 作者引导到仓库级共享工具，保持"薄适配"：
-本刊**政策**（中文同行评审、GB/T 7714 格式、代码/数据可用性现状）留在各技能与
+本刊**政策**（中文同行评审、参考文献样式、代码/数据可用性现状）留在各技能与
 [`../official-source-map.md`](../official-source-map.md)；可复用**工具**放在共享套件里，避免各
 期刊包各存一份逐渐分叉的拷贝。
 
@@ -30,8 +30,8 @@ reproducibility / artifact-evaluation 技能为准。
 
 ## 通用工具无法替代的《软件学报》专属核查
 
-- **中文写作与 GB/T 7714 著录**：复现包的 README 与论文正文都需中文规范表达，参考文献用
-  GB/T 7714 著录，英文摘要术语与正文一致（见 `../../skills/jos-writing-style/SKILL.md`）。
+- **中文写作与参考文献著录**：复现包的 README 与论文正文都需中文规范表达，参考文献用
+  本刊自有样式著录，英文摘要术语与正文一致（见 `../../skills/jos-writing-style/SKILL.md`）。
 - **代码/数据可用性是加分而非强制**：本刊尚无公开的强制 artifact 评审轨道（现状待核实），
   但提供可复现材料显著增强说服力；"可根据要求提供"是弱表述，应尽量给出可访问链接
   （见 `../../skills/jos-reproducibility/SKILL.md`）。

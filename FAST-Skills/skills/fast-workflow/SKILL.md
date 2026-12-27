@@ -15,15 +15,17 @@ FAST is a USENIX conference: it has **no standing editor-in-chief** and **no art
 charge**. Rotating leadership is the per-edition Program Co-Chairs and the program committee, and
 the cost model is registration plus USENIX membership — proceedings are open access. Chairs and the
 Artifact Evaluation Committee rotate yearly; re-check the current committee page rather than carrying
-a name forward (FAST '27 rosters: **待核实** beyond what the CFP names).
+a name forward (FAST '28 Program Co-Chairs: Ali R. Butt and Danny Harnik; its PC and AEC were still TBA
+on 2026-12-27).
 
 ## Choose the deadline, then plan backward
 
-FAST '27 offers **Spring** (submit 17 Mar 2026, notify 4 Jun 2026, final files 28 Jul 2026) and
-**Fall** (submit 15 Sep 2026, notify 8 Dec 2026, final files 26 Jan 2027). Pick by *evidence
+FAST '28 (preliminary call) offers **Spring** (submit 16 Mar 2027, response 17-19 May, notify 3 Jun
+2027, final files 27 Jul 2027) and **Fall** (submit 7 Sep 2027, response 15-17 Nov, notify 7 Dec 2027,
+final files 25 Jan 2028). Pick by *evidence
 readiness* — storage measurements at steady state on real, aged devices take real calendar time —
-not by whichever is nearest. As of 2026-07-09 the Spring round is notified and the live target is
-the **Fall deadline, 15 Sep 2026**.
+not by whichever is nearest. As of 2026-12-27 both FAST '27 rounds are decided (accepted Fall papers
+owe final files by 26 Jan 2027) and the live target is the **FAST '28 Spring deadline, 16 Mar 2027**.
 
 ## Milestones
 
@@ -31,16 +33,18 @@ the **Fall deadline, 15 Sep 2026**.
   (`fast-topic-selection`).
 - **Evidence lock:** freeze the testbed (devices, firmware, kernel), the workloads/traces, the
   device-state protocol (aging, fill, TRIM), the baselines, and the metrics.
-- **Registration:** register real title, abstract, authors, topics, and conflicts on the *correct*
-  Spring/Fall HotCRP instance.
+- **Registration:** enter real title, abstract, authors, topics, and conflicts on the *correct*
+  Spring/Fall HotCRP instance. There is no separate abstract deadline, but FAST '28 freezes the author
+  list at submission and caps each person at 4 submissions.
 - **Submission:** upload the anonymized, double-blind PDF and the availability statement.
 - **Author response:** during the response window, answer reviewer questions with existing evidence
   or a concrete, feasible plan.
-- **Decision:** Accept / Accept-with-shepherding / **One-shot Revision** / Reject.
+- **Decision:** Accept (always shepherded) / **One-shot Revision** / Reject.
 - **Shepherding or one-shot revision (if issued):** make the required changes; a one-shot revision
   may demand *new experiments* and is resubmitted at the next deadline.
 - **Acceptance:** prepare the open-access camera-ready, pursue USENIX artifact badges on the AEC's
-  own timeline, register, and present.
+  own timeline, register (at least one author at the full, non-student rate), and present — in person
+  only for FAST '28.
 
 ## Backward plan from the submission deadline
 
@@ -54,7 +58,7 @@ the **Fall deadline, 15 Sep 2026**.
 | 3 | Internal mock review by a storage reader |
 | 2 | Caveats hardened, related-work delta sharpened, page limit met |
 | 1 | Double-blind sweep on PDF and artifact; availability statement final |
-| 0 | Register the abstract on the correct HotCRP, then upload |
+| 0 | Upload to the correct HotCRP instance; author list final |
 
 These offsets are planning heuristics only — anchor every one to the current Important Dates block,
 never to a previous cycle's calendar. Note that storage runs (aging a drive, replaying a long trace,
@@ -64,7 +68,10 @@ an endurance test) can dominate the schedule; size them explicitly.
 
 - **Missing one deadline is not a lost year.** The other FAST deadline is months away — but so is a
   sibling (OSDI/ATC/EuroSys) date; factor that into routing rather than idling.
-- **A one-shot revision is a second full deadline, not a formality.** Its instructions can require
+- **A Spring reject is out for that edition.** It cannot be resubmitted to the same edition's Fall
+  deadline.
+- **A one-shot revision is a second full deadline, not a formality.** For FAST '28 only Spring papers
+  can receive one, resubmitted in the Fall. Its instructions can require
   specific new experiments, the revised paper is re-read, and it can be rejected. Budget the
   revision window like a fresh submission, and note the paper stays *under review at FAST* during it,
   so it cannot go elsewhere in parallel.

@@ -40,11 +40,11 @@ JAAR's constraints differ from a specialist religion journal and from any social
 | Selectivity           | **~90% rejection** (~8 articles/issue, ~32/year)                               | Field-level significance is non-negotiable                       |
 | Length                | **~8,000–12,000 words** including references and footnotes                      | Notes count; reserve them for substance                          |
 | Abstract              | **≤ 150 words**                                                               | Concise statement of problem, argument, contribution             |
-| Citations             | **In-text author-date** (NOT footnote citations); CMOS as fallback             | Footnotes are for substantive remarks only                       |
+| Citations             | **In-text author-date**, `(Wolf 1996, 33)` (NOT footnote citations); CMOS 18th ed. | Footnotes are for substantive remarks only                       |
 | Book reviews          | **Commissioned only** (no unsolicited; none from graduate students)            | Not an entry point                                               |
 
-Volatile specifics (editors and term, exact length, CMOS edition, OA APC) change — items not directly
-confirmed are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
+Author-guideline facts were re-verified on 2026-12-27. Volatile specifics (editors, OA APC) change — items
+not directly confirmed are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official journal page.**
 
 ---
@@ -121,7 +121,7 @@ gate is always the **reframing test**: state what your article teaches the study
 | `jaar-theory-and-method`       | Method-conscious, reflexive, non-confessional framing; responsible comparison |
 | `jaar-structure-and-exposition`| Architecture of a humanities essay within the word budget                     |
 | `jaar-writing-style`           | Clear, analytic prose; gender-neutral, serial comma, italicized foreign terms |
-| `jaar-citation-and-style`      | **In-text author-date** citations; CMOS fallback; year-keyed reference list   |
+| `jaar-citation-and-style`      | **In-text author-date** citations; CMOS 18th ed.; year-keyed reference list   |
 | `jaar-review-process`          | Editor pre-screen, double-blind review, ~90% rejection, timeline              |
 | `jaar-submission`              | ScholarOne preflight (anonymized doc + title page, framing, abstract)         |
 | `jaar-revision-and-response`   | Response to readers' reports across traditions/methods                        |
@@ -137,7 +137,7 @@ gate is always the **reframing test**: state what your article teaches the study
 
 - It does not write a submittable article for you
 - It does not simulate any specific editor's or reader's taste
-- It does not assert volatile metadata (current editors and term, exact length, CMOS edition, OA APC) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, OA APC) — verify on the official page; unverified items are marked 待核实
 - It does not decide whether your work is of broad and fundamental interest to the study of religion — that is the scholar's call
 
 ---

@@ -20,7 +20,7 @@ This demonstrates the **FCR framing arc** assembled from this pack's own skills:
   design and the **G×E** structure that lets the result generalise.
 - **`fcr-data-analysis`** — report **estimated marginal means with SED/LSD**, effect sizes with
   uncertainty, and G×E done properly (not pooled plots, no a/b/c letters on a quantitative dose).
-- **`fcr-writing-style`** — abstract ≤ 400 words stating the **quantitative** finding in **SI units**;
+- **`fcr-writing-style`** — structured abstract ≤ 400 words stating the **quantitative** finding in **SI units**;
   a discussion that **interprets rather than repeats**; highlights that are findings, not topics.
 
 **Illustrative paper (fictional):** *"Closing the rainfed wheat yield gap with delayed nitrogen
@@ -61,21 +61,21 @@ strategies. All quantities below are invented.
 
 ## After (FCR arc — general gap → multi-environment design → quantified G×E result → interpretation)
 
-> **Abstract.** Delayed nitrogen can lift rainfed wheat yield, but whether the benefit is **consistent**
+> **Abstract.** **Context and Objective.** Delayed nitrogen can lift rainfed wheat yield, but whether the benefit is **consistent**
 > or **environment-dependent** is unresolved, which limits its use as a general recommendation. We
-> evaluated two nitrogen-timing strategies — a conventional sowing-plus-tillering split versus a
+> asked when it pays. **Methods.** We evaluated two nitrogen-timing strategies — a conventional sowing-plus-tillering split versus a
 > **delayed split that shifts 40% of N to stem elongation** — for four cultivars across **nine
 > site-years** (three rainfed Mediterranean-climate sites × three seasons) spanning **280–520 mm**
 > in-season rainfall. Treatments were a split-plot within a randomised complete block design (cultivar as
 > main plot, N timing as sub-plot, four replicates), analysed with a **linear mixed model** (environment,
 > block, and genotype-within-environment as random effects); we report **estimated marginal means with
 > SED**, and partition genotype × environment × management with a Finlay–Wilkinson stability analysis.
-> Averaged over environments, delayed splitting raised grain yield by **0.46 t ha⁻¹** (from 4.18 to 4.64
+> **Results and Conclusions.** Averaged over environments, delayed splitting raised grain yield by **0.46 t ha⁻¹** (from 4.18 to 4.64
 > t ha⁻¹; SED 0.11) and grain protein by **0.7 percentage points**, but the response was **strongly
 > environment-dependent**: it added **0.9–1.2 t ha⁻¹** in the three wettest site-years and was
 > **near zero (and once −0.2 t ha⁻¹)** below ~340 mm in-season rainfall, where late N arrived after the
 > canopy had set grain number. The benefit tracked **post-anthesis water availability**, not site
-> identity, and one slow-senescing cultivar captured most of the upside. We conclude that delayed N
+> identity, and one slow-senescing cultivar captured most of the upside. **Significance.** We conclude that delayed N
 > splitting is a **conditional**, water-mediated tool — worth deploying where stored soil water or spring
 > rainfall supports grain filling, and avoided in drier environments — and that recommendations should be
 > indexed to expected post-anthesis water rather than issued as a blanket practice. *(≈ purpose →

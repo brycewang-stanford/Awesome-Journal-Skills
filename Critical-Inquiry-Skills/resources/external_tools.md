@@ -51,7 +51,8 @@ policy in [`official-source-map.md`](official-source-map.md).
 
 ## 3. Writing, footnotes & references
 - **Footnotes follow The Chicago Manual of Style, 17th ed.** (as stated by CI), numbered consecutively;
-  **no separate works-cited list** — full bibliographical information lives in the notes.
+  **no separate works-cited list** — full bibliographical information lives in the notes. CI's own
+  book examples give city and year without the publisher, and "p." before the page number.
 - Reference managers: **Zotero**, **EndNote**, or BibTeX/BibLaTeX with a **Chicago notes** style;
   keep one consistent style and let notes carry complete citations.
 - Typesetting: most CI essays are prepared in **Microsoft Word** (the required submission format);
@@ -71,12 +72,13 @@ policy in [`official-source-map.md`](official-source-map.md).
 | Submission portal | **Editorial Manager** (`editorialmanager.com/ci/`) — confirm current URL |
 | Publisher | **University of Chicago Press** (journal founded 1974) |
 | Review model | **Peer-reviewed**; reviewed by the **editors-in-chief in consultation with the editorial team** |
-| Formats | Article **≤ 9,500 words** (incl. discursive notes + all bibliographical info) · Critical Response **≤ 3,000** · Review **≤ 500** |
+| Formats | Article **≤ 9,500 words** (incl. discursive notes + all bibliographical info) · Critical Response **≤ 3,000** (to CI articles) · Review **≤ 500** (single, current monograph) |
 | File format | **Microsoft Word**; images as **separate 300 ppi JPEG/TIFF** |
 | Citations | **Chicago Manual of Style, 17th ed.** footnotes; **no works-cited list** |
 | Submission fee | No separate submission fee listed in the checked CI submissions instructions; optional **Gold open access** fee **$2,500** |
 | Multiple submission | **Not accepted** — no simultaneous submission elsewhere |
 | Permissions | **Author secures image permissions** before publication |
+| Generative AI | Contributions **composed or enhanced using generative AI are not accepted**; necessary research uses must be disclosed and documented at submission |
 
 ## 6. Cautions
 1. **Verify volatile specifics** (editors and term, caps, OA terms, image-permission wording,

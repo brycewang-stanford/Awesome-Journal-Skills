@@ -15,15 +15,15 @@ description: Use when assembling the data, code, and experimental-materials depo
 
 ## JEBO's reproducibility posture
 
-JEBO follows the **Elsevier Research Data** policy: data and code sharing is **strongly encouraged** (via Mendeley Data or a linked repository) but **not currently a hard pre-acceptance gate** the way the AEA Data Editor or the Econometric Society's pre-acceptance check are (检索于 2026-06；以官网为准). In practice, for an experimental journal, referees increasingly *expect* the full materials, and a credible deposit strengthens acceptance. Treat the package as part of the contribution, not an afterthought.
+JEBO applies Elsevier's **Option C** research-data instructions: authors are **required** to deposit research data in a relevant repository (Mendeley Data is one route) and cite and link it, or to state during submission why it cannot be shared (核对于 2026-12-27；以官网为准). The Guide text read describes no code-verification step like that of the AEA Data Editor. For an experimental journal, referees increasingly *expect* the full materials, and a credible deposit strengthens acceptance. Treat the package as part of the contribution, not an afterthought.
 
-The distinctive JEBO requirement is **experimental reproducibility**: a reader must be able to *re-run your experiment*, not just your regressions. That means the instructions, the screen-by-screen protocol, and the experiment software are first-class deposit items.
+The distinctive JEBO requirement is **experimental reproducibility**: a reader must be able to *re-run your experiment*, not just your regressions. That means the instructions, the screen-by-screen protocol, and the experiment software are first-class deposit items. The February 2024 Guide makes part of this a **submission requirement**: detailed instructions in the original language **and** English, with screenshots (or record sheets), in a single file separate from the manuscript; papers without it are returned without editorial evaluation. The current wording was not readable (待核实); treat it as in force.
 
 ## What the package must contain
 
 | Item | Detail JEBO referees look for |
 |------|-------------------------------|
-| Experiment instructions | full participant-facing text (translated to English if run in another language), including comprehension questions |
+| Experiment instructions | full participant-facing text in the original language **and** in English, including comprehension questions |
 | Experiment software | z-Tree `.ztt` / oTree app code, or the platform code, runnable with setup notes |
 | Screenshots / protocol | session protocol, screen flow, randomization procedure, payment scheme |
 | Raw data | subject-level raw output (anonymized), with a codebook |
@@ -45,7 +45,7 @@ Write the Elsevier "Data availability" statement to match reality: a Mendeley Da
 
 ## Checklist
 
-- [ ] Experiment instructions (English) + comprehension questions included
+- [ ] Experiment instructions (original language + English, screenshots or record sheets) + comprehension questions included, as one separate file for submission
 - [ ] z-Tree/oTree or platform code included and runnable, with setup notes
 - [ ] Session protocol, screen flow, randomization, and payment scheme documented
 - [ ] Raw subject-level data (anonymized) + codebook

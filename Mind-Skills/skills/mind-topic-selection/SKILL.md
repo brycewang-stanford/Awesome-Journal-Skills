@@ -7,15 +7,15 @@ description: Use when deciding whether a philosophy project fits Mind and which 
 
 Mind publishes across **all of philosophy** and takes **quality as the sole criterion** — no area, no
 style, no school is excluded. So the bar is not "this topic is fashionable"; it is **"there is a sharp,
-significant thesis here, and I can defend it soundly within ~8,000 words."** Use this skill to
+significant thesis here, and I can defend it soundly at a length the point deserves."** Use this skill to
 pressure-test fit before you invest.
 
 ## When to trigger
 
 - Choosing among possible projects or framings for a Mind submission
 - A colleague said the idea is "interesting but not yet a paper" or "just a survey"
-- Deciding between a full **article** and a shorter **discussion** of one paper
-- Considering a **book review** or **critical notice** rather than an article
+- Deciding between a full **article** and a shorter **discussion** of work published in Mind
+- Considering a **book review** or **critical notice** (both commissioned only)
 
 ## The Mind fit test
 
@@ -28,8 +28,9 @@ A strong Mind paper usually clears all four:
 3. **Defensible by argument alone.** The case rests on **reasons, distinctions, and examples**, not on
    data. You can see the valid argument and you can answer the strongest objection (see
    `mind-objections-and-replies`).
-4. **Answerable in scope.** Sharp enough to settle convincingly in **~8,000 words** — one clean thesis
-   beats three half-defended ones.
+4. **Answerable in scope.** Sharp enough to settle convincingly in **about 8,000 words** — no longer a
+   formal limit, but Mind still weighs length against the point made. One clean thesis beats three
+   half-defended ones.
 
 ## Area framing (Mind welcomes the whole field)
 
@@ -44,10 +45,12 @@ A strong Mind paper usually clears all four:
 
 ## Content-type choice
 
-- **Article** — a free-standing original argument, **~8,000 words**.
-- **Discussion** — a focused reply to one specific published paper; shorter and sharply targeted.
-- **Book review** — an evaluative summary of a recent book.
-- **Critical notice** — a longer engagement with a book that develops your **own** ideas in response.
+- **Article** — a free-standing original argument; no formal limit, but beyond **~8,000 words** the
+  length must earn itself.
+- **Discussion** — a short discussion of work previously published **in Mind** (not elsewhere); **4,000
+  words** is the guide.
+- **Book review** (≤ 4,000 words) and **critical notice** (≤ 6,000 words, developing your **own** ideas
+  in response to a book) — **commissioned only**; uninvited ones will not be read.
 
 ## Worked micro-example: from topic to Mind-ready thesis
 
@@ -67,15 +70,17 @@ to send carries a real opportunity cost:
 - Send the paper whose **strongest objection you can already answer** — quality is the sole criterion,
   so a fashionable question buys nothing here.
 - If two projects are close, prefer the thesis that clears the fit test **without hedging**.
-- When the point is a targeted refutation of one recent paper, a **discussion** may be the better use
-  of the slot — confirm on the live General Instructions page how the annual limit treats discussions
-  (需复核).
+- When the point is a targeted refutation of one paper **published in Mind**, a **discussion** may be the
+  better vehicle. The rule says "article"; whether a discussion uses the slot is not stated, so ask the
+  editorial office.
+- A rejected paper cannot come back: **uninvited resubmissions will not be read**.
 
 ## Anti-patterns
 
 - A literature survey with no thesis of your own (Mind wants a claim, not a map)
 - "No one has discussed X" as the whole contribution (mere gap-filling)
-- A thesis too sprawling to defend in ~8,000 words
+- A thesis too sprawling to defend at article length
+- Sending Mind a discussion of a paper that appeared in another journal
 - A technical result with no philosophical payoff a generalist reader can see
 
 ## Output format
@@ -84,7 +89,7 @@ to send carries a real opportunity cost:
 【Thesis】one sentence a competent peer could deny
 【Significance】which debate it moves, and how
 【Defense】the shape of the argument (no data — reasons/distinctions/examples)
-【Type】Article / Discussion / Book review / Critical notice
+【Type】Article / Discussion (of work in Mind) / commissioned review or critical notice
 【Fit verdict】strong / needs sharpening / off-fit (why)
 【Next】mind-literature-positioning
 ```

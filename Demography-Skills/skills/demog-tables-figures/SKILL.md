@@ -1,13 +1,13 @@
 ---
 name: demog-tables-figures
-description: Use when building tables and figures for a Demography (PAA / Duke University Press) manuscript so exhibits are self-contained, accessible, and within the journal's limits (Research Articles up to ~8 tables and figures; Research Notes up to 4). Covers distinctive demographic graphics — population pyramids, Lexis surfaces, survival curves, age schedules. Designs exhibits; it does not run the analysis.
+description: Use when building tables and figures for a Demography (PAA / Duke University Press) manuscript so exhibits are self-contained, accessible, and within the journal's limits (Research Articles up to 8 tables and figures combined; Research Notes up to 4). Covers distinctive demographic graphics — population pyramids, Lexis surfaces, survival curves, age schedules. Designs exhibits; it does not run the analysis.
 ---
 
 # Tables & Figures (demog-tables-figures)
 
 Exhibits are where an expert demographer checks whether the result is real — and where demographic
-data communicates best. Demography also **limits exhibit counts**: Research Articles allow roughly
-**8 tables and figures**, Research Notes **4** (confirm current limits on the official page). Every
+data communicates best. Demography also **limits exhibit counts**: Research Articles allow no more
+than **8 tables and figures combined**, Research Notes and Commentaries **4**. Every
 exhibit must earn its place.
 
 ## When to trigger
@@ -24,8 +24,10 @@ exhibit must earn its place.
 2. **Use the right demographic graphic for the quantity.** Don't default to a bar chart when the data
    call for an age schedule or a Lexis surface (see below).
 3. **Show uncertainty.** Confidence bands on rates, life-expectancy contributions, hazard/survival
-   curves, and decomposition components — not bare lines or point estimates.
-4. **Accessible.** Colorblind-safe palettes; legible in grayscale; no chartjunk, no 3D. Reviewers and
+   curves, and decomposition components — not bare lines or point estimates. The Editors strongly
+   encourage confidence intervals (square brackets) or standard errors (parentheses) with continuous
+   p values, and **discourage the asterisk system**.
+4. **Accessible.** Demography now asks for **alt text for every figure**. Colorblind-safe palettes; legible in grayscale; no chartjunk, no 3D. Reviewers and
    readers must parse it quickly.
 5. **Main text vs. appendix.** Keep the few exhibits that carry the argument in the article; move full
    life tables, sensitivity grids, and supplementary detail to the **online appendix**. This also

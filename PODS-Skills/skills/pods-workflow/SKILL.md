@@ -1,48 +1,50 @@
 ---
 name: pods-workflow
-description: Use when planning an ACM PODS project timeline across its multiple submission cycles per year, from venue fit through the EasyChair abstract-then-paper deadlines, the 48-hour rebuttal, the accept/reject/revision decision and shepherded revision round, PACMMOD-track publication, the arXiv full version, and presentation — with backward-planning offsets for a theory paper and honest handling of cycle choice.
+description: Use when planning an ACM PODS project timeline across its multiple submission cycles per year, from venue fit through the EasyChair abstract-then-paper deadlines, the four-day rebuttal phase, the initial notification and two-week revision, PACMMOD-track publication, the arXiv full version, and presentation — with backward-planning offsets for a theory paper and honest handling of cycle choice.
 ---
 
 # PODS Workflow
 
 Use this as the project-management skill for a PODS submission. Replace every date with the current
 official timetable and work backwards from the **abstract** deadline, which precedes the full-paper
-deadline by about a week in each cycle. PODS runs **multiple submission cycles per year** and every
-paper may hit a **revision** round with a shepherd, so plan for a two-round-per-cycle process, not a
-single accept/reject.
+deadline by about a week in each cycle. PODS runs **two submission cycles per year**, and each cycle
+has a revision submission between the initial and final notifications, so plan for a possible second
+pass, not a single accept/reject.
 
 PODS is a symposium whose papers are journal articles in the **PACMMOD PODS track**: it has **no
-standing editor-in-chief** and no APC in the systems sense. Rotating leadership is the per-edition
-PODS PC Chair (PODS 2026: Ke Yi, HKUST, verified 2026-07-09) appointed with ACM SIGMOD and SIGACT;
-the cost model is registration and at least one author presents. Chairs rotate yearly — re-check the
+standing editor-in-chief**. Rotating leadership is the per-edition PODS Program Chair (2026: Ke Yi;
+2027: Dan Olteanu; 2028: Sara Cohen, verified 2026-12-27). PACMMOD is open access: the PODS call
+states no charge, but authors outside ACM Open should ask about ACM's article processing charge. Chairs rotate yearly — re-check the
 organization page rather than carrying a name forward.
 
 ## Choosing a cycle
 
-PODS's multi-cycle calendar is a planning lever, not just a constraint. As of 2026-07-09, PODS 2026
-(Bengaluru) has already met, so the live target is **PODS 2027** (Huntington Beach): Cycle 1 closed
-30 May 2026, and **Cycle 2 (abstract+COI 10 Oct 2026, paper 17 Oct 2026) is the next live deadline**.
+PODS's two-cycle calendar is a planning lever, not just a constraint. As of 2026-12-27 both PODS 2027
+cycles are closed (Cycle 2 took papers until 10 Dec 2026), so the live target is **PODS 2028** (Seoul,
+June 17-23, 2028): **Cycle 1 abstract May 26, 2027, paper June 2, 2027**; Cycle 2 abstract Dec 1, paper
+Dec 8, 2027.
 
 - **Submit when the proof is complete, not when the cycle is nearest.** A rushed, gap-filled proof
-  draws a reject that burns the cycle; PODS's next cycle is only a season away, so the cost of waiting
-  one cycle is far smaller than at a once-a-year venue.
-- **A reject cannot be immediately re-submitted.** Recent SIGMOD/PODS policy bars resubmitting
-  rejected research-track work for roughly a year of cycles — so a premature submission can cost more
-  than one cycle. Verify the exact wording before relying on the next cycle as a safety net.
+  draws a reject that burns the edition; PODS's next cycle is about six months away, so the cost of
+  waiting one cycle is far smaller than at a once-a-year venue.
+- **A Cycle 1 reject cannot go to Cycle 2** of PODS 2028 unless the notification explicitly invites it,
+  so a premature submission costs the whole edition, not one cycle.
+- **Count submissions across co-authors.** PODS 2028 allows each author at most 3 papers per cycle and
+  5 per edition; the excess is rejected without review.
 
 ## Milestones
 
 - **Venue fit:** confirm PODS over SIGMOD/VLDB/ICDE and over ICDT (`pods-topic-selection`).
 - **Result lock:** fix the model, the theorem statements, and complete every proof; the appendix is
   incorporated at submission, so proofs cannot be deferred to a later "full version."
-- **Abstract + COI:** register the real title, abstract, authors, and declared conflicts of interest
-  by the earlier abstract deadline of the chosen cycle.
+- **Abstract:** register the real title, abstract, and authors by the earlier abstract deadline of the
+  chosen cycle, and have the conflict-of-interest list ready for submission.
 - **Submission:** upload the anonymized `acmsmall` PDF (body + references + appendix) on EasyChair by
   the full-paper deadline.
-- **Rebuttal:** use the ~48-hour window to correct factual misreadings only.
-- **Decision:** accept / reject / **revision** (minor or major).
-- **Revision (if invited):** implement the revision items within the given window; a shepherd judges
-  whether the revision is satisfactory.
+- **Rebuttal:** use the four-day phase (Jul 26-29, 2027 for Cycle 1) to correct factual misreadings.
+- **Initial notification:** Aug 11, 2027 for Cycle 1.
+- **Revision (if invited):** implement the requested items; the revised paper is due two weeks later
+  (Aug 25), and the final notification follows a week after that (Sep 1).
 - **Acceptance:** prepare the PACMMOD camera-ready, post the **full version on arXiv**, register, and
   present at PODS.
 
@@ -70,8 +72,8 @@ never to a previous cycle's calendar.
   double-anonymity (a named system, an acknowledgement).
 - **Skipping the colleague read** forfeits the one chance to hear "your Lemma 4 is circular" from a
   friend instead of a reviewer.
-- **Treating a revision as automatic** and under-budgeting the revision window turns a winnable
-  minor revision into a reject when the shepherd is unsatisfied.
+- **Treating a revision as automatic** and under-budgeting its two weeks turns a winnable revision
+  into a reject at the final notification.
 
 ## Coordination notes
 

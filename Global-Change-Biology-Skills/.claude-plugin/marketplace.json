@@ -15,7 +15,7 @@
       "name": "gcb-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve-skill bundle covering the Global Change Biology (GCB) manuscript lifecycle — from global-change significance and study design through mechanism-first exhibits, open-data archiving, submission via ScholarOne, and revision.",
+      "description": "Twelve-skill bundle covering the Global Change Biology (GCB) manuscript lifecycle — from global-change significance and study design through mechanism-first exhibits, open-data archiving, submission via Research Exchange, and revision.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

@@ -14,7 +14,7 @@ description: Use when assembling the data and code package for a The Journal of 
 
 ## Why this matters at JLE
 
-JLE's stated policy is to publish empirical/simulation/experimental papers **only if the data are clearly and precisely documented and readily available to any researcher for replication**, and authors of accepted papers must provide the **data, programs, and other computation details sufficient to permit replication, prior to publication** (检索于 2026-06；以官网为准; verify on journals.uchicago.edu/journals/jle/data-policy). This is a **pre-publication** requirement, not an acceptance-day formality. JLE does not run the AEA-style openICPSR pipeline; the obligation is documentation and availability — so build a package any researcher could re-run, and treat it as a gate, not a chore. Law-and-economics data raise distinctive access issues (court records, sealed cases, regulatory filings, proprietary market data) that you must plan for explicitly.
+JLE's stated policy is to publish empirical/simulation/experimental papers **only if the data are clearly and precisely documented and readily available to any researcher for replication**, and authors of accepted papers must provide the **data, programs, and other computation details sufficient to permit replication, prior to publication** (检索于 2026-12-27；以官网为准; verify on journals.uchicago.edu/journals/jle/data-policy). This is a **pre-publication** requirement, not an acceptance-day formality. JLE does not run the AEA-style openICPSR pipeline; it says it does not review or test the code itself, and posts the materials on its own website; the obligation is documentation and availability — so build a package any researcher could re-run, and treat it as a gate, not a chore. Law-and-economics data raise distinctive access issues (court records, sealed cases, regulatory filings, proprietary market data) that you must plan for explicitly.
 
 ## What the package must contain
 
@@ -32,7 +32,8 @@ JLE's stated policy is to publish empirical/simulation/experimental papers **onl
 - Sealed court records, individual case files, and proprietary market data often **cannot be redistributed.** Deposit all code regardless, and document the exact access procedure (court/agency/vendor, application steps, cost, approximate wait, any data-use agreement).
 - Provide a **synthetic or public extract** so the code runs and a verifier can check the logic where the real data cannot be shared.
 - For **hand-coded legal variables** (a damages-cap index, a liability-standard classification), deposit the coding protocol, the source documents list, and inter-coder reliability so the measurement is reproducible.
-- Flag any restricted-data or exemption situation **early in the process**, not at the pre-publication check.
+- Flag any restricted-data or exemption situation **in the cover letter at submission**: the policy asks for it then, not at the pre-publication check. With an approved exemption you still owe the programs and a Readme saying how others can obtain the data.
+- For **experiments**, the original instructions go in full in an appendix at the time of submission.
 
 ## Reproducibility hygiene (build as you go)
 

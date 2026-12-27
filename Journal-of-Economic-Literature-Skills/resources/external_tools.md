@@ -61,15 +61,18 @@ meta-analysis with its assumptions:
 - Follow the AEA/JEL **Style Guide** for references and formatting; AEA house style
   is applied at acceptance. Keep references published, archival, or author-provided.
 
-## 6. Process & portal (verify on the official AEA JEL pages — 检索于 2026-06)
+## 6. Process & portal (verify on the official AEA JEL pages — 检索于 2026-12-27)
 | Item | Note |
 |------|------|
 | Submission portal | AEA **ScholarOne Manuscripts** |
 | Intake route | **Proposal** (~10 pp excl. references: contents + reader interest + main references) **or** full paper; pre-proposal email to editor welcomed |
 | Disclosure | Separate **"Disclosure Statement"** PDF per (co)author; incomplete without it |
 | Data & code | AEA Data and Code Availability Policy applies to any original quantitative content |
-| JEL codes | Assigned per the EconLit list; on the title page with keywords |
-| Fee / editor / anonymity / length | **待核实 / volatile** — re-confirm on the AEA JEL pages |
+| JEL codes | Chosen from the EconLit list in case the portal asks (its form could not be read); the style guide does not ask for them in the manuscript |
+| Abstract | At most 150 words; 100 for review articles |
+| Front matter | No title page; byline at the top of page one |
+| Editor | David H. Romer; Associate Editor Marcella Alsan (volatile) |
+| Fee / anonymity / full-article length | Not stated on the AEA JEL pages |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editor, fee, anonymity, length, style rules) on the

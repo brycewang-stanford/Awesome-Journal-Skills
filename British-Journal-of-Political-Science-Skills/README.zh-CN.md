@@ -22,7 +22,7 @@
 设计按其自身方法论标准被辩护，采用**双盲**评审准备，并在录用时向 **Harvard Dataverse 上的 BJPolS Dataverse**
 提交**复制数据包**。
 
-**官方依据核验于 2026-06**（检索于 2026-06；以官网为准）——每条事实的来源 URL 及对未核实条目的 `待核实` 标记
+**官方依据重新核验于 2026-12-27**——每条事实的来源 URL 及仍未核实的条目
 见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ---
@@ -38,19 +38,19 @@ BJPS 的约束不同于美国旗舰刊、比较政治专刊或方法刊：
 | 方法            | 定量、定性、形式化、实验、诠释——各按其自身标准评判               | 不要把单一模板强加于所有论文                          |
 | 出版方 / 所有方 | **剑桥大学出版社**（与英国学术院相关联）                          | 通过期刊在线系统投稿，而非美国系统                    |
 | 评审模式        | **双盲**，通常 ≥ 2 名审稿人                                       | 匿名化稿件；移除资助致谢与自引                        |
-| 费用            | 未列明投稿费；**Comments 不收文章处理费（APC）**                  | 不要预算投稿费；任何 OA APC 请核实                    |
-| 篇幅            | 研究论文 **约 10,000 词**；Letters **约 4,000**；摘要 **≤ 150**（待核实） | 提前选定正确的稿件类型                          |
+| 费用            | 未列投稿费；**全金色开放获取**——研究论文/Letters 的 APC 为 £2,610 / US $3,655，Comments 免收 | 先确认 APC 是否由机构协议或减免覆盖 |
+| 篇幅            | 研究论文 **4,000–10,000 词**；Letters **≤ 4,000**；摘要 **≤ 150** 词，另附 5–7 个关键词 | 提前选定正确的稿件类型                          |
 | 格式            | **剑桥社内格式——哈佛作者-年份制**                                | 非 Chicago/APSA；接受 MS Word 或 LaTeX               |
 | 透明度          | **DA-RT 签署方**；录用时向 **BJPolS Dataverse** 提交数据与代码    | 边做边搭建复制包                                      |
 | 特色类型        | 研究论文 + Letters（短文）+ Comments                              | Letter 是完整的短论文，而非删减版长文                |
 
 易变细节（编辑及任期、确切字数上限、费用/APC、门户 URL、政策措辞）会变动——未直接核实的条目在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标为 **待核实**。**请以官网为准。**
+[`resources/official-source-map.md`](resources/official-source-map.md) 中单独标出。**请以官网为准。**
 
 ### 三种发表类型
 
-- **研究论文（Research Articles）** —— 学科主要研究形式，**约 10,000 词**（待核实）。
-- **Letters** —— 聚焦、完整的短篇贡献，**约 4,000 词**（待核实）。
+- **研究论文（Research Articles）** —— 学科主要研究形式，一般 **4,000–10,000 词**。
+- **Letters** —— 聚焦、完整的短篇贡献，**不超过 4,000 词**。
 - **Comments** —— 针对某篇已发表 BJPS 论文的批评、更正或再评估（不收 APC）。
 
 ---
@@ -138,7 +138,7 @@ bjps-rebuttal
 - [`resources/external_tools.md`](resources/external_tools.md) —— 政治学数据源（V-Dem / CSES / ESS / WVS / COW / ACLED / Manifesto Project / KOF）+ R / Stata / Python 与定性/CAQDAS 工具
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) —— BJPS 风格引言的改写前后对照（虚构示例）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) —— 按子领域 × 方法整理的、经核实的真实 BJPS 论文，附姊妹刊防误标清单
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的剑桥 / BJPS 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的剑桥 / BJPS 官方 URL，未核实项单独列出
 
 ---
 
@@ -150,7 +150,7 @@ bjps-rebuttal
 | **APSR** | APSA / 剑桥大学出版社 | 美国全学科旗舰；双匿名；APSA 格式；APSR Dataverse——美国综合性姊妹刊 |
 | **AJPS** | 中西部政治学会 / Wiley | 美国综合性旗舰，经验/定量声誉强；非剑桥社 |
 | **比较政治研究（CPS）** | SAGE | 比较政治**专刊**，非全学科综合刊 |
-| **World Politics** | 剑桥大学出版社 / 普林斯顿 | 比较政治 + 国际关系专刊，看重理论；范围窄于 BJPS 的全学科定位 |
+| **World Politics** | 约翰斯·霍普金斯大学出版社 / 普林斯顿 | 比较政治 + 国际关系专刊，看重理论；范围窄于 BJPS 的全学科定位 |
 
 切勿在这些刊物间误标名篇——见 [`resources/exemplars/library.md`](resources/exemplars/library.md) 中的排除清单。
 
@@ -160,7 +160,7 @@ bjps-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或审稿人的口味
-- 不断言易变元数据（现任编辑及任期、确切字数上限、费用/APC、门户、政策措辞）——请以官网为准；未核实项标 待核实
+- 不断言易变元数据（现任编辑及任期、确切字数上限、费用/APC、门户、政策措辞）——请以官网为准；未核实项单独列出
 - 不替你判断你的问题是否具有广泛学科意义——这是研究者自己的判断
 
 ---

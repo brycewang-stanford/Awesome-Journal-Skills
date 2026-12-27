@@ -15,10 +15,10 @@ description: Use when preparing the data/code or qualitative-transparency materi
 
 ## WD's transparency posture
 
-WD follows **Elsevier's research-data policy**: authors are asked to state data availability and are encouraged to share data and code, with deposit in a recognized repository as best practice (检索于 2026-06；以官网为准). WD is not a journal with a mandatory pre-acceptance reproducibility audit on the model of the AEA or the Econometric Society — but the expectation of transparency is real and rising, and referees increasingly ask for it. Two features make WD distinctive:
+WD **requires replication materials**, not just a data statement (检索于 2026-12-27；以官网为准). Authors of **revised** papers with empirical analyses, simulations, or experimental work must submit the data, code, and computational details needed for replication with the revision, and these are **published with accepted articles**. If data are proprietary or the requirement cannot be met, **notify the editors at initial submission**: they decide whether the paper can be reviewed, and exceptions are not considered later. Data availability must also be stated at submission. The Guide does not describe an AEA-style reproducibility audit. Two features make WD distinctive:
 
-1. **Double-anonymized review** creates a real tension: a data-availability statement, a repository link, or an acknowledgments line can reveal author identity. Prepare a **review-safe version** (anonymized statement: "data and code will be deposited in a public repository upon acceptance"; no identifying URLs, no self-citation that unmasks) and a **camera-ready version** with the live deposit. Keep these separate so the wrong one is never uploaded.
-2. **Ethical and access constraints are the norm, not the exception** in development research. Restricted survey data, geocoded conflict data, and human-subjects protections often bar open posting. WD accepts this — what it does not accept is silence. State *why* data cannot be shared and *how* a reader could obtain or reconstruct access.
+1. **Double-anonymized review** creates a real tension: a data-availability statement, a repository link, or an acknowledgments line can reveal author identity. Prepare a **review-safe version** (anonymized statement: "data and code will be supplied with the revision and published with the article"; no identifying URLs, no self-citation that unmasks) and a **camera-ready version** with the live deposit. "Upon acceptance" is too late for WD: the materials are due with the revised paper. Keep these separate so the wrong one is never uploaded.
+2. **Ethical and access constraints are the norm, not the exception** in development research. Restricted survey data, geocoded conflict data, and human-subjects protections often bar open posting. WD can accept this if you raise it at initial submission — what it does not accept is silence. State *why* data cannot be shared and *how* a reader could obtain or reconstruct access.
 
 ## Quantitative package
 
@@ -42,6 +42,8 @@ Document **both** strands and, critically, the **integration procedure** — how
 
 ## Checklist
 
+- [ ] Editors told at **initial submission** if any data cannot be provided
+- [ ] Data, code, and computational details ready to upload with the first revision
 - [ ] Data-availability statement is accurate (open / restricted / proprietary) with a route to access where closed
 - [ ] Quant code runs end-to-end from inputs to all exhibits; README lists software + versions
 - [ ] Human-subjects data de-identified; no precise locations of vulnerable groups

@@ -12,12 +12,10 @@ HotCRP submission for one of FAST's **two annual deadlines**; navigating USENIX 
 **author response**, shepherding, and the **one-shot revision**; and delivering the free
 open-access camera-ready plus a USENIX-badged artifact.
 
-Official basis checked on **2026-07-09**: the FAST '26 and FAST '27 Calls for Papers and Important
-Dates, the FAST double-blind guidance, the FAST '27 Call for Artifacts, the USENIX Test-of-Time and
-Best-Paper pages, and the FAST HotCRP sites. Direct fetches of `usenix.org` and `dl.acm.org`
-returned 403 in the verification environment, so official pages were read via search-engine
-renderings of the exact URLs and cross-checked against dblp (`conf/fast`), the ACM Digital Library
-mirror of the USENIX proceedings, and the FAST HotCRP instances; the full trail, including
+Official basis re-checked on **2026-12-27**: the FAST '27 Call for Papers, Call for Artifacts and
+final-paper instructions, the FAST '28 *preliminary* Call for Papers, the FAST '26 double-blind
+guidance, the USENIX authorship policy, and the USENIX Test-of-Time and Best-Paper pages, all read
+directly on `usenix.org`; the full trail, including
 everything still marked 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -28,7 +26,7 @@ everything still marked 待核实, is in
 
 ## What makes FAST different from its siblings
 
-These venue mechanics, verified for the 2026/2027 cycles, drive most of the advice in the skills —
+These venue mechanics, verified for FAST '27 and '28, drive most of the advice in the skills —
 and most of the mistakes made by authors arriving from an OS/systems venue, a database venue, or an
 architecture venue:
 
@@ -36,20 +34,23 @@ architecture venue:
   contribution has to land in *storage* terms — a file-system, device, key-value, cache, or
   reliability lesson — not a general systems result that merely touches disk. A brilliant scheduler
   or network paper is respected and then routed to OSDI/ATC/NSDI.
-- **Two submission deadlines a year.** FAST runs a **Spring** and a **Fall** deadline (FAST '27:
-  17 Mar 2026 and 15 Sep 2026, AoE). Missing one is not a lost year — the other on-ramp is months
-  away — which reshapes calendar strategy versus a single-annual-deadline conference.
+- **Two submission deadlines a year.** FAST runs a **Spring** and a **Fall** deadline (FAST '28:
+  16 Mar 2027 and 7 Sep 2027, AoE). Missing one is not a lost year — the other on-ramp is months
+  away — but a paper *rejected* in the Spring cannot be resubmitted to the same edition's Fall.
 - **USENIX double-blind, not "heavy" ACM anonymity.** Anonymize the PDF and references and write
-  about your own prior work in the third person; there is an **author-response** period before
-  notification. This is the USENIX model, distinct from a conference with camera-ready-only
+  about your own prior work in the third person; there is an optional **author response**
+  (hard limit 1000 words) before notification. This is the USENIX model, distinct from a conference with camera-ready-only
   anonymity or a journal R&R letter.
-- **A one-shot revision, not an open-ended R&R.** Beyond accept/reject, FAST issues
-  **accept-with-shepherding** and **one-shot revision**. A one-shot revision's instructions can
+- **A one-shot revision, not an open-ended R&R.** Accepted papers are all shepherded; between
+  accept and reject sits the **one-shot revision** (Spring papers only in FAST '28). A one-shot revision's instructions can
   require *specific new experiments*; the revised paper is resubmitted at the next deadline and can
   then only be accepted or rejected. Budget it like a second full deadline.
 - **USENIX proceedings, free and open, no APC.** Papers are published open access by USENIX with no
   article-processing charge; the USENIX two-column template and a **12-page (long) / 6-page (short)
   limit excluding references** define the budget — not an ACM `acmart` or IEEE 10+2 box.
+- **New for FAST '28: an author cap and an AI rule.** At most 4 submissions per author, author list
+  frozen at submission, and no paper or entire section written by generative AI (grammar and clarity
+  help is encouraged).
 - **USENIX artifact badges, three of them.** Post-acceptance, an AEC awards **Artifacts Available /
   Artifacts Functional / Results Reproduced**, shown on the first page — the USENIX three-badge
   scheme, not the ACM four-badge one.
@@ -69,17 +70,17 @@ architecture venue:
 | [`fast-experiments`](skills/fast-experiments/SKILL.md) | The storage-evaluation core: real devices and firmware, standard traces and workloads, write amplification, tail latency, endurance/wear, crash-consistency testing, aging, and fair baselines. |
 | [`fast-reproducibility`](skills/fast-reproducibility/SKILL.md) | Build the storage-reproducibility story: pin device models, firmware, and trace provenance; state what a reader needs to rebuild results on hardware that ages and varies part-to-part. |
 | [`fast-supplementary`](skills/fast-supplementary/SKILL.md) | Split content between the reviewed pages and the artifact by decision-criticality, using the references-excluded page budget and USENIX double-blind rules. |
-| [`fast-submission`](skills/fast-submission/SKILL.md) | Final HotCRP audit: pick the Spring/Fall deadline, register the abstract, meet the USENIX template and 12/6-page limit, sweep double-blind leaks, place the artifact-availability story, and triage desk risk. |
+| [`fast-submission`](skills/fast-submission/SKILL.md) | Final HotCRP audit: pick the Spring/Fall deadline, check the author cap and AI rule, meet the USENIX template and 12/6-page limit, sweep double-blind leaks, place the artifact-availability story, and triage desk risk. |
 | [`fast-review-process`](skills/fast-review-process/SKILL.md) | Model the pipeline — double-blind PC review, outside referees, the author response, shepherding, and the one-shot revision — and where author leverage exists. |
 | [`fast-author-response`](skills/fast-author-response/SKILL.md) | Write both turns: the short pre-notification rebuttal and the one-shot-revision change ledger that maps every required change (including new experiments) to a concrete result. |
 | [`fast-artifact-evaluation`](skills/fast-artifact-evaluation/SKILL.md) | Convert the accepted paper's package into USENIX badges (Available / Functional / Reproduced), handling storage artifacts that need specific hardware, large traces, or long endurance runs. |
-| [`fast-camera-ready`](skills/fast-camera-ready/SKILL.md) | De-anonymize, apply the larger camera-ready budget and USENIX template, permanentize trace/code availability, add the artifact appendix and badges, and meet the final-files deadline. |
+| [`fast-camera-ready`](skills/fast-camera-ready/SKILL.md) | De-anonymize, meet the final page limit and USENIX template, permanentize trace/code availability, add the artifact appendix and badges, and meet the final-files deadline. |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten sources with URLs and access dates; verified 2026/2027 facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sources with URLs and access dates; verified FAST '26-'28 facts; machine-readable rules; the explicit 待核实 list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified FAST papers across five storage-contribution shapes — Test-of-Time and Best-Paper honorees — with self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional key-value-on-SSD study's abstract and introduction rebuilt to the FAST arc, before → after. |
@@ -135,23 +136,25 @@ FAST-Skills/
 3. **While writing** — `fast-writing-style` for the body against the worked example,
    `fast-supplementary` for the body/artifact split, `fast-related-work` for delta-first
    positioning.
-4. **Deadline weeks** — pick Spring or Fall, register the abstract early, then `fast-submission`
+4. **Deadline weeks** — pick Spring or Fall, open the HotCRP entry early, then `fast-submission`
    end to end on the final PDF.
 5. **After submission** — `fast-review-process` to calibrate, `fast-author-response` for the
    rebuttal and any one-shot revision, then `fast-artifact-evaluation` and `fast-camera-ready` — or
    the routing table in `fast-topic-selection` if the decision goes the other way.
 
-## 2026/2027-cycle anchor facts (historical snapshot, not permanent rules)
+## FAST '26-'28 anchor facts (historical snapshot, not permanent rules)
 
 - FAST '26 is the **24th** edition: Santa Clara, CA (Hyatt Regency Santa Clara), **February 24-26,
   2026**. It ran two deadlines (Spring 18 Mar 2025, Fall 16 Sep 2025) and introduced one-shot
   revisions.
-- FAST '27 is the **25th** edition: Santa Clara, CA, **February 23-25, 2027**; two deadlines —
-  **Spring 17 Mar 2026** and **Fall 15 Sep 2026** (AoE). Submission limit **12 pages (long) / 6
-  pages (short) excluding references**. As of 2026-07-09 the live actionable target is the **Fall
-  deadline, 15 Sep 2026**.
+- FAST '27 is the **25th** edition: Hyatt Regency Lake Washington, **Renton, WA**, **February 23-25,
+  2027**; both rounds (17 Mar and 15 Sep 2026) are decided, and Fall final files are due 26 Jan 2027.
+- FAST '28 is the **26th** edition: Grand Hyatt Seattle, Seattle, WA, **February 28-March 1, 2028**;
+  two deadlines — **Spring 16 Mar 2027** and **Fall 7 Sep 2027** (AoE). Submission limit **12 pages
+  (long) / 6 pages (short) excluding references**. As of 2026-12-27 the live target is the **Spring
+  deadline, 16 Mar 2027**.
 - Publication: **USENIX open access**, free, no APC. Review: **double-blind** with an author
-  response. Decisions: Accept / Accept-with-shepherding / **One-shot Revision** / Reject.
+  response. Decisions: Accept (shepherded) / **One-shot Revision** / Reject.
   Template: **USENIX two-column**. Artifacts: **Available / Functional / Reproduced**.
 
 ## Fact discipline
@@ -159,13 +162,12 @@ FAST-Skills/
 This pack separates three classes of statement, and the skills are written to keep them
 distinguishable:
 
-1. **Verified 2026/2027 facts** — carry dates/limits and trace to a numbered source in the source
+1. **Verified FAST '26-'28 facts** — carry dates/limits and trace to a numbered source in the source
    map (e.g., the two deadlines, the 12/6-page limit, the one-shot-revision rule, the three USENIX
    badges).
-2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., exact hotel
-   and any organizing-committee roster beyond what the CFP names).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., FAST '27 Program Co-Chair
-   and AEC rosters, the AEC anonymity model, any AI-use disclosure policy, the exact venue city).
+2. **Reported facts** — read only via secondary renderings and labeled as such.
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the FAST '28 PC and AEC
+   rosters, its Call for Artifacts, and its final-paper page limit).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

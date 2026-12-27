@@ -17,7 +17,7 @@ description: Use when an Economic Policy (EP) manuscript's exhibits are too tech
 
 EP is read by economists **and** policymakers, and presented to two discussants. The main-text exhibits must be legible to the policy reader; the regression machinery belongs in the appendix. The governing principle: **lead with figures that show the policy effect, demote dense tables to the appendix.** A good EP figure answers the policy question by itself — an event-study plot of the reform's effect over time, a map of treated regions, a bar of the welfare/cost decomposition — with a caption a non-specialist can read standalone.
 
-Note on house style: EP applies its template and copyediting at the commissioning/production stage, and authors receive style guidance on commissioning (检索于 2026-06；以官网为准). All figures should carry **alternative text (alt text)** for accessibility (检索于 2026-06；以官网为准). Confirm exact figure-format and table-style rules in the live author guidelines.
+Note on house style: EP applies its template and copyediting at the commissioning/production stage, and authors receive style guidance on commissioning (检索于 2026-12-27；以官网为准). Alt text is **required** for every figure in the main article: put it in the main manuscript file, directly under the figure legend, preceded by "Alt text:" (检索于 2026-12-27；以官网为准). Confirm exact figure-format and table-style rules in the live author guidelines.
 
 ## Main-text vs. appendix split
 
@@ -57,7 +57,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - [ ] Confidence intervals visible; headline message not asterisk-dependent
 - [ ] Policy object (reform date / threshold / counterfactual) marked on relevant figures
 - [ ] Dense regression tables and diagnostics moved to the appendix
-- [ ] Each figure has a standalone, non-technical caption (and alt text per accessibility policy — 待核实 on exact spec)
+- [ ] Each figure has a standalone, non-technical caption (and an "Alt text:" line directly under the figure legend)
 - [ ] One message per exhibit; no two-point figures
 
 ## Anti-patterns
@@ -78,6 +78,6 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 【Baseline + policy object】annotated on figure? Y/N
 【Precision】CI shown (not asterisk-driven)? Y/N
 【Main-text vs appendix】what moved to appendix
-【Accessibility】alt text / format per guidelines (待核实 exact spec)
+【Accessibility】"Alt text:" line under every figure legend? Y/N
 【Next skill】ecopol-writing-style
 ```

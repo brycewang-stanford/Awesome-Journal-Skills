@@ -1,105 +1,148 @@
 # Journal of Economic Perspectives (JEP) Official Source Map
 
 Primary and authoritative sources behind every JEP-specific fact injected into
-this skill pack. **Access date for all entries: 2026-06.** JEP is published by the
-**American Economic Association (AEA)**, founded 1987, and is **open access**
-(freely available at no charge). Re-verify volatile items (editor roster,
-submission address, exact front-matter/disclosure rules) before relying on them —
-AEA pages change. Items not directly confirmed from a primary fetch are marked
-**需复核 (to be verified)**.
+this skill pack. JEP is published by the **American Economic Association (AEA)**, first
+published 1987, and is free to read. **All pages below re-verified 2026-12-27**, opened
+directly and read in full on www.aeaweb.org, except where an entry says otherwise
+(previous pass: 2026-06-22). Re-check volatile items (editors, address, policy wording)
+before relying on them. Items the official pages do not settle are marked **需复核**.
 
-## Official AEA / JEP pages (publisher / editorial authority)
+## Official AEA / JEP pages
 
-- **https://www.aeaweb.org/journals/jep** — JEP journal home. Verifies: JEP is the
-  AEA's accessible journal that "aims to bridge the gap between the general
-  interest business and financial press and standard academic journals"; issues
-  are **publicly accessible at no charge** (open access, courtesy of the AEA);
-  **four issues per year**; founded **1987**; recurring features include
-  **symposia** and **"Recommendations for Further Reading."** Accessed 2026-06.
-- **https://www.aeaweb.org/journals/jep/submissions** — JEP Guidelines for
-  Proposals. Verifies: articles are **primarily solicited by the editorial team**;
-  authors should send a **2–5 page article proposal** (preferred over a finished
-  manuscript); historically **~10–15%** of published articles originate as
-  unsolicited proposals; articles should be **readable by 90 percent or more of
-  the AEA membership** and aimed at economists not specialized in the author's
-  field; the journal is "scholarly without relying too heavily on mathematical
-  notation," explaining ideas through **economic intuition**; **proposals and
-  papers are sent as Word or PDF email attachments to jep@aeapubs.org**. Accessed
-  2026-06.
-- **https://www.aeaweb.org/journals/jep/editors** — JEP Editors. Verifies (检索于
-  2026-06；editor roster re-verified 2026-06-22；以官网为准): **Editor — Heidi
-  Williams (Dartmouth College)**; **Coeditors — Jeffrey Kling (Washington, DC) and
-  Jonathan Parker (MIT)**; **Managing Editor — Timothy Taylor (Macalester College)**;
-  **Assistant Managing Editor — Bradley Waldraff (AEA)**. Editor + coeditor names
-  re-confirmed via web search of the AEA JEP editors page 2026-06-22. Accessed
-  2026-06.
-- **https://www.aeaweb.org/journals/jep/issues** — JEP issue archive. Verifies the
-  recurring **symposium / article** format and the published-topic pattern.
-  Accessed 2026-06.
-- **https://www.aeaweb.org/journals/jep/recommendations-for-further-reading** —
-  the standing "Recommendations for Further Reading" feature page. Verifies the
-  feature exists as a recurring JEP element. Accessed 2026-06.
+- **https://www.aeaweb.org/journals/jep** — journal home. JEP "aims to bridge the gap
+  between the general interest business and financial press and standard academic journals
+  of economics"; **four issues per year**, **publicly accessible at no charge**; first
+  published **1987**. ISSN 0895-3309 (print), 1944-7965 (online). The author menu links
+  only the proposal guidelines: there is no JEP style guide or accepted-article page.
+- **https://www.aeaweb.org/journals/jep/submissions** — Guidelines for Proposals.
+  - Articles are **primarily solicited by the editorial team**, but the editors look at
+    all unsolicited material. About **10–15 percent** of articles originate as
+    unsolicited proposals. With few exceptions, authors have a **PhD in economics** or a
+    closely related field.
+  - Send a **2–5 page article proposal** (the page also says almost all articles begin as
+    a "two- or three-page proposal"). A full paper is also considered, by the same
+    route, but "no one should write an unsolicited manuscript intended for the pages of
+    JEP".
+  - Send papers and proposals as **Word or PDF email attachments to jep@aeapubs.org**.
+    Readers may also email topic, symposium, and author suggestions.
+  - **What JEP wants:** articles that can be read by **90 percent or more of the AEA
+    membership**; "scholarly without relying too heavily on mathematical notation". A
+    derivation is sometimes appropriate, but usually belongs in another publication or an
+    appendix. "In every case, articles should **argue for the author's point of view**,
+    explain how recent theoretical or empirical work has affected that view, and lay out
+    the points of departure from other views." JEP's stock in trade is "**original,
+    opinionated perspectives** on economic topics that are grounded in frontier
+    scholarship".
+  - **What JEP does not publish:** book reviews or **literature reviews**; highly
+    mathematical papers; research-intensive papers on narrow topics; papers inaccessible
+    to the general membership.
+  - **Process:** editors comment on promising proposals; once the shape is agreed (it may
+    take several rounds) authors get **several months** to submit a first draft by an
+    agreed date; the draft receives detailed comments from the editors and a full set of
+    suggested edits from the **Managing Editor**; more rounds may follow. Weak proposals
+    receive only a brief reply.
+- **https://www.aeaweb.org/journals/jep/editorial-policy** — Editorial Policy.
+  - **Disclosure:** all authors must provide disclosure statements, even with nothing to
+    disclose, including whether IRB approval was obtained and, if not, why. A brief
+    summary goes in the acknowledgement footnote of the published paper, and the full
+    statement is posted online.
+  - **AI:** AI software **may not be listed as an author**. If it was used in preparing
+    the manuscript, "including drafting or editing text, this **must be briefly
+    described during the submission process**". Authors are solely accountable for AI
+    output and must thoroughly fact-check it.
+  - Data must be legally acquired; field experiments must be registered in the AEA RCT
+    Registry before submission; data and code are provided **prior to acceptance**.
+- **https://www.aeaweb.org/journals/jep/editors** — Editors. **Editor: Heidi Williams
+  (Dartmouth)**. **Coeditors: Jeffrey Kling (Washington, DC) and Jonathan Parker
+  (MIT)**. **Managing Editor: Timothy Taylor (Macalester)**. **Assistant Managing Editor:
+  Emma Bender (AEA)**. The full lists of associate editors, advisory board, and past
+  editors are on the same page.
+- **https://www.aeaweb.org/journals/jep/recommendations-for-further-reading** — the
+  standing feature by Timothy Taylor; newest installment Fall 2026.
+- **https://www.aeaweb.org/journals/jep/issues** — issue archive (not re-read in this
+  pass). The home page read on 2026-12-27 shows a symposium on the economics of higher
+  education in the current issue and a "Browse Symposia" link.
 
-## AEA-wide policies (shared across AEA journals, applied to JEP)
+## AEA-wide policies
 
-- **https://www.aeaweb.org/journals/policies** — AEA journal policies hub
-  (disclosure, ethics, data/code, AI). Accessed 2026-06.
-- **https://www.aeaweb.org/journals/policies/disclosure-policy** — AEA Disclosure
-  Policy. Verifies: authors must identify each interested party from whom they
-  received financial support **summing to at least US$10,000** over the past three
-  years (consulting, retainers, grants, etc.); relevant officer/director/board
-  positions disclosed; every article states its **sources of financial support
-  (or states there were none)**. Accessed 2026-06.
-- **AEA Data and Code Availability Policy / AEA Data and Code Repository** (linked
-  from the AEA journal policies hub) — Verifies: authors of conditionally accepted
-  papers containing empirical, simulation, or experimental work must provide data,
-  code, and documentation sufficient for replication, deposited in a trusted
-  repository (e.g., the AEA Data and Code Repository). For JEP — a largely
-  non-empirical synthesis venue — this applies to whatever original empirical
-  content a piece contains; **需复核** for the exact JEP-specific application.
-  Accessed 2026-06.
-- **AEA AI policy** (AEA author/editorial policies) — Verifies: **AI cannot be
-  listed as an author.** Accessed 2026-06; **需复核** for the precise JEP-specific
-  wording.
+- **https://www.aeaweb.org/journals/policies/disclosure-policy** — each author names every
+  interested party that gave financial support **summing to at least US$10,000** in the
+  past three years, plus relevant officer or board positions; close relatives and
+  partners are covered; every article states its funding or says there was none. Each
+  author prepares a separate PDF titled "Disclosure Statement".
+- **https://www.aeaweb.org/journals/data/data-code-policy** — Data and Code Availability
+  Policy, **February 2026 version**: data and code in a trusted repository **prior to
+  acceptance** for empirical, simulation, or experimental content; constraints on sharing
+  data must be noted at submission.
+- **https://www.aeaweb.org/journals/policies** — policies hub.
+- **https://www.aeaweb.org/news/member-announcements/2024-jan-16** — AEA announcement, January 2024.
+  The AEA introduced a page charge of $15 per typeset page for published articles and said it
+  "will not include articles in the" JEL, JEP, or AEA Papers and Proceedings. So **no page
+  charge applies to JEP** as of that announcement; it says nothing on a JEP submission fee.
 
-## Identifiers
+## Facts used in the skills — quick index
 
-- **Print ISSN 0895-3309; Online ISSN 1944-7965** (AEA/JEP pages; corroborated by
-  the root-repository journal entry). Accessed 2026-06.
+| Fact | Source page |
+|------|-------------|
+| Free to read; four issues a year; since 1987; ISSNs | journal home |
+| Primarily solicited; 2–5 page proposal; 10–15 percent unsolicited | submissions |
+| Readable by 90 percent of AEA members; intuition over notation | submissions |
+| Argue a point of view; no literature reviews | submissions |
+| Word/PDF by email to jep@aeapubs.org | submissions |
+| Disclosure per author; AI use described at submission; AI cannot be an author | editorial-policy |
+| Williams; Kling, Parker; Taylor; Bender | editors |
+| Interested party ≥ US$10,000 over three years | disclosure-policy |
+| Data and code prior to acceptance | data-code-policy |
 
-## Facts used in the skills — quick index (every load-bearing fact)
+## Corrections made on 2026-12-27
 
-| Fact | Source (above) |
-|------|----------------|
-| Open access / freely available; AEA; founded 1987; four issues/yr | jep journal home |
-| Recurring symposia + "Recommendations for Further Reading" | jep journal home ; recommendations page |
-| Primarily solicited; send a 2–5 page proposal; ~10–15% unsolicited | jep/submissions |
-| Readable by ≥90% of AEA membership; intuition over notation | jep/submissions |
-| Submit Word/PDF by email to jep@aeapubs.org | jep/submissions |
-| Editor Heidi Williams; coeditors Kling, Parker; managing editor Timothy Taylor | jep/editors |
-| Disclosure: interested-party ≥ US$10,000 / 3 yrs; funding sources stated | AEA disclosure policy |
-| Data & code at conditional acceptance (AEA repository) for empirical content | AEA data/code policy |
-| AI cannot be an author | AEA AI policy |
-| Print ISSN 0895-3309 / Online ISSN 1944-7965 | jep pages |
+- Content brief: "balanced synthesis, not advocacy" -> JEP asks articles to **argue for the
+  author's point of view** while setting out other views, and says it does **not publish
+  literature reviews**.
+- AI: only "cannot be an author" -> also **any AI use, editing included, must be described
+  at submission**.
+- Data and code: "at conditional acceptance" -> **prior to acceptance**.
+- Assistant Managing Editor: Bradley Waldraff -> **Emma Bender**.
+- House style: "AEA house style applied by the copyeditor" was stated as fact; no JEP page
+  says so -> marked unverified.
+- Proposal length keeps the page's own range, 2–5 pages.
 
-## Correction vs. the build fact seed
+## Not stated by the official pages (read in full 2026-12-27)
 
-- The fact seed suggested a **2–3 page** proposal; the official submissions page
-  states a **2–5 page** proposal. This pack uses **2–5 pages**.
-- The seed left the editor roster to be re-confirmed; the official editors page
-  gives **Heidi Williams** (Editor) and **Timothy Taylor** (Managing Editor) as of
-  2026-06. This pack names them with the 检索于 2026-06 marker.
+- **Submission fee.** Silence, not a statement that there is none. (Page charges are a separate
+  matter: the AEA announcement above exempts JEP.)
+- **Abstract length, JEL codes, keywords, article length, reference style, template.** No
+  JEP style page exists; the editors settle these with invited authors.
+- **Blinding.** The process described is editor-led, with no mention of referees.
 
 ## Unverified items (需复核)
 
-- **Exact abstract / JEL-code / keyword requirements for JEP** — the submissions
-  page emphasizes proposals and accessibility but did not, on this fetch, state a
-  numeric abstract limit or mandate JEL codes verbatim; AEA front-matter norms are
-  assumed but the JEP-specific specifics are **需复核**. Confirm on the live
-  submissions/preparation pages before relying on a number.
-- **Any submission or page fee** — JEP is open access and freely read; whether any
-  author-side fee applies is **not asserted** here. **需复核**.
-- **Precise JEP application of the AEA data-and-code and AI policies** — these are
-  AEA-wide; their exact JEP wording/scope is **需复核**.
-- **Full associate-editor roster as of 2026-06** — only the lead editors,
-  coeditors, and managing editor were captured; the complete board is **需复核**.
+- Whether copyeditors convert accepted articles to AEA house style (likely, not stated).
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "Journal of Economic Perspectives",
+  "verified": "2026-12-27",
+  "rules": {
+    "separate_upload_statements": {"value": ["disclosure_statement"], "source": "https://www.aeaweb.org/journals/jep/editorial-policy", "note": "one per author, also when there is nothing to disclose; covers funding, interested parties, and IRB status"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.aeaweb.org/journals/jep/editorial-policy", "note": "if AI software was used in preparing the manuscript, including drafting or editing text, describe it briefly during submission"},
+    "portal": {"value": "email to jep@aeapubs.org; the JEP pages name no online submission system", "source": "https://www.aeaweb.org/journals/jep/submissions", "note": "send a 2-5 page proposal first, not a finished manuscript"},
+    "file_format": {"value": "Word or PDF email attachment", "source": "https://www.aeaweb.org/journals/jep/submissions"},
+    "data_code_policy": {"value": "data and code in a trusted repository prior to acceptance for any empirical, simulation, or experimental content", "source": "https://www.aeaweb.org/journals/data/data-code-policy"},
+    "llm_policy": {"value": "AI cannot be an author; any use in preparing the manuscript, including editing, is briefly described at submission; authors must fact-check AI output", "source": "https://www.aeaweb.org/journals/jep/editorial-policy"},
+    "review_mode": {"value": null, "note": "the JEP pages read on 2026-12-27 describe an editor-led process and do not mention referees or blinding"},
+    "submission_fee": {"value": null, "note": "not mentioned on the JEP author pages read in full on 2026-12-27; silence, not a statement that it is free"},
+    "apc": {"value": "no page charge: the AEA charge of $15 per typeset page excludes JEP", "source": "https://www.aeaweb.org/news/member-announcements/2024-jan-16", "note": "from the January 2024 AEA announcement; later changes were not searched for, so re-check"},
+    "main_text_words_max": {"value": null, "note": "no article length is stated on the JEP pages; the 2-5 page figure is for the proposal"},
+    "abstract_words_max": {"value": null, "note": "not stated on the JEP pages read on 2026-12-27; JEP has no public style guide"},
+    "jel_codes_required": {"value": null, "note": "not stated on the JEP pages read on 2026-12-27"},
+    "keywords_required": {"value": null, "note": "not stated on the JEP pages read on 2026-12-27"},
+    "reference_style": {"value": null, "note": "not stated on the JEP pages read on 2026-12-27; JEP has no public style guide"}
+  }
+}
+```

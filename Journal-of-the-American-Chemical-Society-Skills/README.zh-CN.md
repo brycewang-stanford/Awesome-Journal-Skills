@@ -13,7 +13,7 @@
 
 面向 **《美国化学会志》（Journal of the American Chemical Society, JACS）** 投稿的 Agent Skill 工具栈。JACS 是美国化学会（ACS）出版的综合性顶级化学期刊，覆盖有机、无机、有机金属、催化、材料、物理、分析与生物化学。
 
-本仓库刻意**不通用**——它不是泛化的"科研写作助手"，而是面向 JACS 的方法论沉淀，覆盖**领域契合度、化学进展的提炼、合成与完整表征的严谨性**（NMR / HRMS / IR/UV-vis / 元素分析或 HPLC / 单晶 X 射线与 CCDC 存档 / 催化对照实验与机理）、**ACS 风格的反应式与图、支持信息（SI）、ACS 写作规范、Article 与 Communication 的篇幅取舍、投稿信、Paragon Plus 投稿、审稿策略与修回**。
+本仓库刻意**不通用**——它不是泛化的"科研写作助手"，而是面向 JACS 的方法论沉淀，覆盖**领域契合度、化学进展的提炼、合成与完整表征的严谨性**（NMR / HRMS / IR/UV-vis / 元素分析或 HPLC / 单晶 X 射线与 CCDC 存档 / 催化对照实验与机理）、**ACS 风格的反应式与图、支持信息（SI）、ACS 写作规范、Article 与 Communication 的篇幅取舍、投稿信、ACS Publishing Center 投稿、审稿策略与修回**。
 
 > 本工具栈描述的是**长期稳定的规范**，而非易变细节。当前主编、文章类型、字数/图数限制、费用与政策，请始终以 ACS 官方 JACS 作者页面为准。
 
@@ -33,7 +33,7 @@ JACS 的约束维度与物理快报、数学期刊、临床期刊**显著不同*
 | 机理 | 须由对照/动力学/同位素标记支撑 | 只画循环而无探针实验="臆测" |
 | 支持信息 | 完整实验步骤、全部数据、谱图复印件、CIF | "数据备索"不可接受 |
 | 文章类型 | **Article** 与 **Communication** | 选错类型会招致"不匹配"的批评 |
-| 投稿 | **ACS Paragon Plus**；须提供 TOC 图 | 格式/文件规则是机械性关卡 |
+| 投稿 | **ACS Publishing Center**（需 ACS ID）；须提供 TOC 图 | 格式/文件规则是机械性关卡 |
 | 风格 | ACS 数字引用；化合物编号加粗 | 非 ACS 格式显得不专业 |
 
 通用的"科研写作"Skill 包不会处理这些约束。
@@ -112,7 +112,7 @@ jacs-revision
 | `jacs-writing-style` | ACS 写作规范、命名法、单位与措辞克制 |
 | `jacs-length-management` | Article 与 Communication 取舍；按 ACS 规范精简 |
 | `jacs-cover-letter` | 面向编辑的"进展+契合"陈述 |
-| `jacs-submission` | ACS Paragon Plus 投稿前 preflight + 稿件模板 |
+| `jacs-submission` | ACS Publishing Center 投稿前 preflight + 稿件模板 |
 | `jacs-referee-strategy` | 推荐/排除审稿人 + 预先化解常见质疑 |
 | `jacs-revision` | 审稿意见分类处理 + 逐条回复 |
 

@@ -62,7 +62,8 @@ evidence is end-to-end reproducible by anyone.
   MovieLens/Amazon review dumps, KuaiRec-style log releases) - verify current
   licensing before citing a release plan.
 - **WSDM Cup datasets**: the conference's own annual challenge (the 2027 site
-  already carries a WSDM Cup call) periodically produces real industrial
+  runs two: community-notes writing agents and agentic search over instruction
+  trajectories) periodically produces real industrial
   datasets; using one signals community alignment. Check the specific cup's
   redistribution terms.
 - Graph/social benchmarks (SNAP collections and successors) for the network
@@ -72,8 +73,8 @@ Anything here can go stale or change license - re-verify at packaging time.
 
 ## Model and prompt artifacts
 
-Foundation-model-era WSDM papers ("Search with Foundation Models" is in-scope
-per the 2026 CFP) add artifact surfaces older guidance misses:
+Foundation-model-era WSDM papers ("Foundation Models and Agentic Systems" is a
+scope area of the 2027 CFP) add artifact surfaces older guidance misses:
 
 - Pin model identity precisely: provider, model string, version/date, and
   decoding parameters; an unpinned API model makes results unreproducible by

@@ -13,7 +13,7 @@ This demonstrates the **CA Major-Article introduction bar** from `curranthro-wri
 `curranthro-topic-selection`, and `curranthro-theory-building`: **by the end of the introduction the
 reader knows the question, the argument, the evidence, the author's position in the field, why it matters
 to anthropology *broadly*, and why it is a claim worth debating** — because under the **CA✩ Treatment**
-this paper will be published *with* signed Comments and the author's Reply. The arc is **question →
+(the with-commentaries route) this paper will be published *with* signed Comments and the author's Reply. The arc is **question →
 all-fields significance → ethnographic setting & access (with positionality) → the grounded finding and
 its mechanism → the portable, commentary-worthy concept → brief roadmap.**
 

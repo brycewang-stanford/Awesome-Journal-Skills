@@ -47,7 +47,7 @@ claim needs a guarantee, not only a benchmark score.
 ## Validation floor for analytic results
 
 ```text
-[Proof]       full derivation (appendix within the reviewed pages); every case and assumption stated
+[Proof]       full derivation (appendix, outside the 20 pages; key idea in the body); every case and assumption stated
 [Simulation]  seeded, steady-state-aware; overlay the analytic prediction; report CIs and #runs
 [Agreement]   quantify the gap between analysis and simulation; explain any discrepancy
 [Robustness]  stress an assumption (heavy tails, estimation error) and bound the degradation

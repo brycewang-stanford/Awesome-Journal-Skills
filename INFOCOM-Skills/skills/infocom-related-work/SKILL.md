@@ -1,6 +1,6 @@
 ---
 name: infocom-related-work
-description: Use when positioning an IEEE INFOCOM submission against the networking literature across INFOCOM, SIGCOMM, NSDI, MobiCom, ICNP, and the journals (IEEE/ACM ToN, IEEE JSAC/TMC), writing delta-first contrast rather than a citation catalog, keeping self-citations double-blind on EDAS, and handling concurrent, preprint, and prior-version overlap.
+description: Use when positioning an IEEE INFOCOM submission against the networking literature across INFOCOM, SIGCOMM, NSDI, MobiCom, ICNP, and the journals (IEEE ToN, formerly IEEE/ACM; IEEE JSAC/TMC), writing delta-first contrast rather than a citation catalog, keeping self-citations double-blind on EDAS, and handling concurrent, preprint, and prior-version overlap.
 ---
 
 # INFOCOM Related Work
@@ -32,8 +32,8 @@ dual-submission, double-blind, and prior-publication rules before advising autho
 | Broad networking flagship | INFOCOM, IEEE ICC/GLOBECOM | Whether the nearest broad networking technique/study is compared or distinguished |
 | Systems networking | ACM SIGCOMM, USENIX NSDI | Whether the built-system predecessor and its deployment claims are engaged |
 | Wireless/mobile | ACM MobiCom/MobiSys, IEEE ICNP | Whether wireless/protocol predecessors are credited |
-| Theory & optimization | ACM SIGMETRICS, IEEE/ACM ToN theory papers | Whether the modeling/optimization lineage is cited to its origin |
-| Networking journals | IEEE/ACM ToN, IEEE JSAC, IEEE TMC | Whether deeper journal-length treatments of the topic are engaged |
+| Theory & optimization | ACM SIGMETRICS, IEEE ToN (formerly IEEE/ACM) theory papers | Whether the modeling/optimization lineage is cited to its origin |
+| Networking journals | IEEE ToN (formerly IEEE/ACM), IEEE JSAC, IEEE TMC | Whether deeper journal-length treatments of the topic are engaged |
 
 A bibliography that cites only your own subarea tells a reviewer the delta may be smaller than
 claimed; one that reaches the sibling flagships and the journals signals command of the field.

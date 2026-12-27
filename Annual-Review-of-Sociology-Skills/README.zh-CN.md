@@ -11,18 +11,19 @@
 
 面向 **《社会学年评》（Annual Review of Sociology, ARSoc）** **特邀综述文章** 的十二个智能体技能。ARSoc 由非营利机构 Annual Reviews 出版（创刊于 1975 年），其编辑委员会**约稿/委托**权威综述，系统梳理社会学各分支领域（分层、文化、组织、社会网络、种族/族裔、性别、人口学、政治与经济社会学等），面向全学科的社会学读者。由于 ARSoc 不发表原创实证发现，本技能包以**综述写作工艺**取代识别策略与复制包工艺：判断某一文献是否够"年评体量"、约稿/委托的投稿路径、系统而全面的文献覆盖、用分析骨架取代"带注释的参考书目"、对各理论流派与方法的公允处理、"谁发现了什么"的图表、权威而易读并以研究议程收尾的文风，以及覆盖说明（coverage account）的透明度。
 
-**官方依据核对于 2026-06**（投稿前请复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核对于 2026-12-27**（投稿前请复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为何需要独立技能包？
 
 | ARSoc 约束 | 带来的要求 |
 |------------|------------|
-| 投稿机制 | 编辑委员会**约稿**选题/作者；**不接受未经约稿的完整稿件**——你呈递的是*选题*，而非成稿 |
+| 投稿机制 | 编辑委员会**约稿**选题/作者；**不接受未经约稿的完整稿件**——你通过邮件提交的是简短的综述*提案*（Annual Reviews 接受本刊提案），而非成稿 |
 | 成果形态 | **特邀综述**，综合他人成果——没有自己的识别策略，也没有自己的复制包 |
 | 读者 | 面向**本分支领域之外的社会学家**，而不仅是专家 |
 | 骨架 | 贡献在于**分析框架**，而非带注释的参考书目 |
 | 平衡 | 对各理论**流派与方法**（量化、质性、计算、理论）公允；不自我推销 |
 | 同门边界 | 区别于 **ASR / AJS**（原创实证）、**Sociological Theory**（理论建构）及姊妹刊 **Annual Review of Psychology / Economics** |
+| 限额 | 摘要最多 **150 词**，关键词 **至多 6 个**；全文篇幅与参考文献上限由邀请信和制作编辑逐篇规定；**不收作者费用** |
 | 来源纪律 | 编辑、限额、格式、开放获取状态须有出处或标注 待核实 |
 
 ## 快速开始
@@ -83,6 +84,7 @@ arsoc-transparency-and-reproducibility → arsoc-editor-strategy → arsoc-submi
 - https://www.annualreviews.org/content/journals/soc
 - https://www.annualreviews.org/page/authors/general-information
 - https://www.annualreviews.org/page/authors/editorial-policies
+- https://www.annualreviews.org/page/authors/author-instructions/unsolicited-authors
 
 ## 许可证
 

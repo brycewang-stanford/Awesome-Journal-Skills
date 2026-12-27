@@ -32,10 +32,10 @@ evidence, and why it matters *to comparative politics* — not just to one count
 
 ## House formatting (verify current SAGE guidelines)
 
-| Item | CPS norm (检索于 2026-06；以官网为准) |
+| Item | CPS norm (checked 2026-12-27) |
 |------|------|
 | Length | Articles **max 11,000 words**; references, tables, figures **excluded** from the count |
-| Abstract | **Unstructured, ~150 words**, between title and body |
+| Abstract | **Unstructured, 150 words**, between title and body; at least 2 keywords after it |
 | References | **APA-style author-date** (SAGE house) — every in-text cite has a list entry and vice versa |
 | Manuscript | Double-spaced, 1" margins, 12-pt (Times New Roman preferred) |
 | Anonymity | Remove identifying info from the main file; put it on a separate title page |
@@ -56,7 +56,7 @@ evidence, and why it matters *to comparative politics* — not just to one count
 - [ ] Contribution stated early and framed to travel to other regions
 - [ ] Reads for a comparativist outside the paper's region; jargon defined or removed
 - [ ] Within the 11,000-word limit (references/tables/figures excluded)
-- [ ] Unstructured ~150-word abstract present
+- [ ] Unstructured 150-word abstract and at least 2 keywords present
 - [ ] APA-style author-date references; in-text and list agree exactly
 - [ ] Identifying info removed from the main file (anonymized for review)
 
@@ -74,7 +74,7 @@ evidence, and why it matters *to comparative politics* — not just to one count
 【Intro arc】puzzle → stake → identification problem → design → finding+mechanism → portable contribution → roadmap
 【Travels?】contribution framed for a comparativist of another region [Y/N]
 【Length】words / 11,000 (refs/tables/figures excluded)
-【Abstract】unstructured, ~150 words [Y/N]
+【Abstract】unstructured, 150 words, ≥2 keywords [Y/N]
 【References】APA author-date, in-text=list [Y/N]
 【Anonymized】identifying info off the main file [Y/N]
 【Next】cps-transparency-and-data

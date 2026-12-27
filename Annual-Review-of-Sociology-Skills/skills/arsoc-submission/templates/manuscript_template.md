@@ -1,15 +1,15 @@
 # [Review Title: an animating question about the subfield, not a bare topic label]
 
 > Lightweight scaffold for an **Annual Review of Sociology** invited review. ARSoc reviews are
-> commissioned; this is a drafting aid, not a submission portal. Annual Reviews applies its own
-> house format and reference style at production — keep reference data complete and accurate; do
-> not over-format. Confirm all limits on the author pages (检索于 2026-06；以官网为准).
+> commissioned; this is a drafting aid, not a submission portal. Annual Reviews asks for
+> references in its unnumbered name-and-year style and copyedits at production. Confirm all limits on
+> the author pages (检索于 2026-12-27；以官网为准).
 
 **Authors:** [names + complete affiliations]
-**Keywords:** [5–8 terms]
+**Keywords:** [up to 6]
 
 ## Abstract
-[Review-style, ~150–250 words (限额待核实): the subfield and why it matters discipline-wide;
+[Review-style, 150 words maximum: the subfield and why it matters discipline-wide;
 why a synthesis is needed now; the organizing idea/spine; the headline state-of-knowledge
 takeaway; the forward research agenda. Not "we find a coefficient of…".]
 
@@ -33,13 +33,13 @@ reconciled by credibility and what-is-studied, the author's labelled read where 
 yet know, what data/evidence would resolve it, which methods or theoretical moves are ripe.]
 
 ## Disclosure Statement
-[Conflict-of-interest / potential-bias statement per Annual Reviews policy; funding sources.]
+[Conflict-of-interest / potential-bias statement; Annual Reviews collects a signed form from each author after acceptance.]
 
 ## Acknowledgments
-[Optional.]
+[Funding that is not a conflict; contributors who are not authors, with their consent; any use of generative AI (required if AI was used).]
 
 ## Literature Cited
-[Complete, accurate references; house style applied at production.]
+[Complete, accurate references in Annual Reviews' unnumbered name-and-year style.]
 
 ---
 

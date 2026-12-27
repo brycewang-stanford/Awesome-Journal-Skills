@@ -11,7 +11,7 @@ description: Use when designing or stress-testing the experiments for a Journal 
 - A reviewer questions whether your manipulation moves the construct it claims to
 - Mediation rests on a single measured mediator and you need stronger process evidence
 - Sample sizes were chosen by convention, not by an a priori power analysis
-- You are deciding whether to pre-register, or whether to take the Registered Report route (待核实)
+- You are deciding whether to pre-register, and what to lock in the plan
 
 ## JCP's design bar: causal isolation of a psychological process
 
@@ -44,9 +44,10 @@ Vary the operationalization across studies (different manipulations of the same 
 
 ## Pre-registration and transparency as design choices
 
-- **Pre-register** confirmatory studies (OSF/AsPredicted): hypotheses, design, sample size, analysis plan, exclusions. JCP encourages preregistration with an analysis plan (检索于 2026-06；以官网为准); report deviations transparently.
+- **Pre-register** confirmatory studies (OSF/AsPredicted): hypotheses, design, sample size, analysis plan, exclusions. The JCP guidelines say authors *may choose* to preregister with an analysis plan; report deviations transparently.
 - Plan the **open data + materials** deposit and the code from the start (see jcp-submission), not at acceptance.
-- Consider a **Registered Report** for a strong confirmatory theory test where the result should publish regardless of direction (待核实 whether JCP currently offers this format).
+- JCP's author guidelines list four manuscript types and **no Registered Report**; do not plan on results-blind acceptance.
+- Draft the required **Methodological Details Appendix** (full measures, scenarios, stimuli, procedure) while the study is being built.
 
 ## Execution bridge (StatsPAI / Stata MCP)
 

@@ -11,24 +11,31 @@ description: Use as the final preflight before submitting to Molecular Cell — 
 - You want a single gate confirming every other molcell-* skill's output landed.
 - A revision is going back and you need to confirm nothing regressed.
 
+## First submission versus revision
+
+Molecular Cell's **initial submission has no fixed format**. It needs a manuscript with title, author details, abstract, and enough experimental detail; a cover letter; and the **completed declaration of interests form**. Highlights, eTOC blurb, Graphical Abstract, the full STAR Methods layout, and the reference style below are revision and final-submission requirements. Preparing them early is optional.
+
+A **presubmission inquiry** (title, abstract, and why the work is significant) can be e-mailed to the journal; the stated reply time is 2–5 business days.
+
 ## Master preflight checklist
 
 ### Mechanism & narrative
 - [ ] Clears the deep-mechanism bar (`molcell-fit` rung ≥ 3; orthogonal validation; physiological relevance).
 - [ ] Single-mechanism arc (question → mechanism → physiological consequence); no technique catalog.
 - [ ] Separation-of-function / point-mutant evidence ties the mechanism to the phenotype.
-- [ ] Title is declarative, names the molecular actor + molecular action.
+- [ ] Title is declarative, names the molecular actor + molecular action; ≤145 characters incl. spaces in the final files; no "new" or "novel" as a priority claim.
 
 ### Length & structure
-- [ ] Main text ~7,000 words incl. main figure legends (or ~4,000 for a Short Article); confirm live cap.
-- [ ] Display items within ~7; extras in Supplemental Information.
-- [ ] Results have molecular-claim subheadings; Discussion interpretive (model + excluded alternative), not a recap.
+- [ ] Main text ≤7,000 words incl. main figure legends (Short Article ≤4,000).
+- [ ] Display items ≤7 (Short Article ≤4); extras in Supplemental Information.
+- [ ] Results have molecular-claim subheadings; Discussion interpretive (model + excluded alternative), not a recap, with a **Limitations of the Study** subsection (required in the final files).
 
-### Front-matter artifacts
-- [ ] **Highlights**: 3–4 bullets, each ≤ 85 characters incl. spaces.
-- [ ] **eTOC / In Brief blurb**: ~50 words, third person, accessible language.
-- [ ] **Graphical Abstract**: single panel, clear flow, minimal text, RGB, correct size.
-- [ ] **Summary**: single paragraph (~150 words), mechanism named, ≥1 quantified result, no citations.
+### Front-matter artifacts (revision / final submission)
+- [ ] **Highlights**: three or four, each ≤ 85 characters incl. spaces.
+- [ ] **eTOC / In Brief blurb**: ≤50 words, third person, accessible language.
+- [ ] **Graphical Abstract**: single panel, clear flow, minimal text, 1200 × 1200 pixels at 300 dpi, no generative-AI imagery.
+- [ ] **Summary**: single paragraph (≤150 words), mechanism named, ≥1 quantified result, no citations.
+- [ ] **Keywords**: up to 10, after the Summary.
 
 ### Figures & display items
 - [ ] Sized to 85 / 114 / 174 mm; min font ~6–7 pt; RGB.
@@ -39,12 +46,12 @@ description: Use as the final preflight before submitting to Molecular Cell — 
 
 ### STAR Methods
 - [ ] **Key Resources Table** complete (antibodies w/ Cat#+RRID; plasmids/oligos/purified proteins; deposited data w/ accession; software w/ version).
-- [ ] **Resource Availability**: Lead Contact / Materials Availability / Data and Code Availability.
+- [ ] **Resource Availability** (main-text section after the Discussion, not in STAR Methods): Lead Contact / Materials Availability / Data and Code Availability.
 - [ ] Experimental Model and Subject Details incl. ethics (IRB/IACUC, consent, authentication, mycoplasma).
 - [ ] Method Details reproducible (purification/reconstitution/pipelines); **Quantification and Statistical Analysis** consolidated.
 
 ### Data & code
-- [ ] Data deposited (GEO/PDB+EMDB/PRIDE); accession numbers/DOIs in hand; mirrored into KRT "Deposited Data."
+- [ ] Data deposited (GEO/PDB+EMDB/PRIDE); accession numbers/DOIs in hand (required before acceptance); mirrored into KRT "Deposited Data."
 - [ ] Structures deposited with maps/structure factors; code public + archived (Zenodo/Mendeley DOI).
 - [ ] Data and Code Availability statement complete (data / code / additional).
 
@@ -54,20 +61,22 @@ description: Use as the final preflight before submitting to Molecular Cell — 
 - [ ] Every superscript resolves to one entry; no uncited entries; single merged list incl. STAR Methods.
 
 ### Required files & metadata
-- [ ] Main text (Summary, Intro, Results, Discussion, STAR Methods, legends, references).
+- [ ] Main text (Summary, Intro, Results, Discussion, Resource Availability, acknowledgments and declarations, legends, STAR Methods, references).
 - [ ] Figures at required resolution + legends; Graphical Abstract file.
 - [ ] Highlights and eTOC blurb files/fields.
 - [ ] Supplemental Information (figures/tables/videos + captions).
 - [ ] Cover letter (mechanistic-advance forward).
 - [ ] Authors, affiliations, ORCIDs, corresponding author, **Lead Contact**.
-- [ ] CRediT author contributions; competing interests; funding.
-- [ ] Suggested / opposed reviewers (if used).
+- [ ] **Declaration of interests form** completed (required at first submission).
+- [ ] Author Contributions section (required for primary research; CRediT encouraged); declaration of interests; funding in the Acknowledgments.
+- [ ] **Declaration of generative AI** if AI tools were used in preparing the manuscript (grammar, spelling, and reference tools exempt); AI used in the research itself goes in STAR Methods.
+- [ ] Suggested reviewers (if used); at most three reviewer exclusions.
 
 ## Final integrity sweep
 - [ ] No over-interpretation beyond the evidence (re-read Summary + Discussion + structure claims).
 - [ ] Every figure's n, replicate type, error bar, and test defined and consistent with QSA.
 - [ ] All accession numbers/DOIs live and correct; structure map-model fit matches the deposited entry.
-- [ ] Single-blind by default — do not anonymize unless double-blind requested. Confirm on the portal.
+- [ ] Single-anonymous review — do not anonymize; Molecular Cell is not among the Cell Press journals listed as offering a double-anonymous option.
 
 ## What the desk editor is deciding
 
@@ -80,8 +89,10 @@ Do not open the cover letter with "Please find enclosed our manuscript." Open wi
 When a revised manuscript goes back, run the checklist again but add: every promised experiment from the response letter is now *in* the paper or explicitly justified as out of scope; every referee-driven change is reflected in both text and figures (a common regression is updating a panel but not its legend or the QSA block); the response letter and the manuscript agree on every number; no new mechanistic claim crept in without new evidence; and any re-processed structure/genomics matches the deposited entry. Version figures so an old panel cannot ship by accident.
 
 ## Metadata traps specific to Cell Press
-- The **Lead Contact** is a distinct required role from the corresponding author and must match the Resource Availability statement exactly.
-- Molecular Cell uses **single-blind** review by default; do not strip author identity unless double-blind was explicitly requested — confirm the current option on the portal.
+- There is exactly one **Lead Contact**, who must also be a corresponding author, and the name must match the Resource Availability statement exactly.
+- Molecular Cell uses **single-anonymous** review; do not strip author identity.
+- Preprints: only the **original submitted version** may be posted; Cell Press does not support posting later versions, including the accepted one.
+- Color figures carry charges under the subscription route (USD 1,000 for the first, USD 275 for each additional); they are waived with open access.
 - CRediT contributions, competing-interests, and funding statements must be structured fields, not only prose.
 - Accession numbers and the Zenodo/Mendeley code DOI must appear identically in the KRT "Deposited Data" rows, the Data and Code Availability statement, and any Editorial Manager metadata field.
 
@@ -123,10 +134,9 @@ it lists as *not checked* still needs the manual items below.
 
 ## Anti-patterns
 
-- **Do not** upload before accession numbers/DOIs (and deposited structures) exist.
+- **Do not** let a paper reach acceptance without deposited data, structures, and code; deposition is a condition of acceptance.
 - **Do not** ship Highlights over 85 characters or an eTOC blurb in the first person.
-- **Do not** submit a free-text Methods section instead of STAR Methods.
-- **Do not** leave author–date citations unconverted — Molecular Cell is numbered.
+- **Do not** return a revision with a free-text Methods section instead of STAR Methods, or with author–date citations — Molecular Cell is numbered.
 - **Do not** rely on memory; run the checklist top to bottom.
 
 > Confirm all caps and required files against the current Molecular Cell information-for-authors page before upload.

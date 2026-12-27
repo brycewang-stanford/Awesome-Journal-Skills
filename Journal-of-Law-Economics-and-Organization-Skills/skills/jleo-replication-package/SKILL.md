@@ -15,7 +15,14 @@ description: Use when assembling the data and code replication package for a Jou
 
 ## Reproducibility for institutional data
 
-JLEO is an OUP economics journal; OUP and COPE expect transparency, and the field increasingly expects a working replication package even where OUP does not run a dedicated data-editor check (verify the current JLEO data-and-code policy on the official OUP page — 待核实). The distinctive challenge at JLEO is that the data are often **institutional artifacts** — court dockets, procurement contracts, committee assignments, constitutional provisions — that require careful, documented construction from primary sources. Build the package so a stranger reproduces every number.
+JLEO has its own data policy, and it is a **condition of publication**, not an encouragement:
+
+- **Current wording** (检索于 2026-12-27, search rendering of the OUP submission page；以官网为准): for articles with original quantitative analysis, authors must promise to make their **datasets, program files and log files accessible on the Internet within 3 years of publication** and email the journal a URL, unless an exemption for proprietary data is requested and granted on good cause.
+- **A second data passage on the same page** (full text in a May 2023 archive; the rule also appears in search renderings of the current page, 2026-12-27) is stricter: authors of accepted papers with empirical, simulation or experimental work must provide data, programs and computational details **prior to publication**, with a **PDF ReadMe** listing every file and how to replicate. The two passages do not agree on timing — plan for the stricter one and ask the editorial office.
+- **Tell the editor at submission** if data are proprietary or confidential. You will still be asked to post everything that can be posted and to explain how others can obtain the rest.
+- **Experimental papers** submit the full original instructions as an appendix **at first submission**, and summarize the design, subject eligibility, programs and raw data in the manuscript.
+
+The distinctive challenge at JLEO is that the data are often **institutional artifacts** — court dockets, procurement contracts, committee assignments, constitutional provisions — that require careful, documented construction from primary sources. Build the package so a stranger reproduces every number.
 
 ### Build the package
 1. **One-command build.** A master script runs raw → cleaned → analysis → every exhibit in order, with a fixed random seed where any randomness enters.
@@ -23,7 +30,7 @@ JLEO is an OUP economics journal; OUP and COPE expect transparency, and the fiel
 3. **State data provenance and access.** For each source: origin (court system, regulator, commercial provider), access date, license/terms, and whether others can obtain it. Confidential firm or court data: state the access procedure and provide the code plus a synthetic or restricted-use path.
 4. **Map exhibits to scripts.** A table lists, for each table/figure in the paper, the script and line that produces it.
 5. **Pin the environment.** Software versions, packages, and (for proprietary software) the exact commands; note OS if results are sensitive.
-6. **Data Availability Statement.** A clear DAS naming which data are public, which are restricted, and how to request access, consistent with OUP/COPE expectations.
+6. **Data Availability Statement.** A clear DAS naming which data are public, which are restricted, and how to request access, consistent with OUP/COPE expectations. (JLEO's page asks for a replication ReadMe and access information; it does not itself prescribe a DAS format.)
 
 ## Checklist
 
@@ -39,6 +46,7 @@ JLEO is an OUP economics journal; OUP and COPE expect transparency, and the fiel
 
 - A zip of scripts with no master file and no order — the reviewer cannot tell what to run
 - Hand-coded institutional indices with no coding protocol, so the key variable cannot be reconstructed
+- Assuming the package is optional because OUP runs no data-editor check — JLEO makes release a condition of publication
 - "Data available on request" with no procedure, for institutional data others genuinely cannot get
 - Hard-coded absolute paths and unpinned package versions that break on another machine
 - Treating the package as an afterthought for institutional data that took months to build by hand
@@ -52,7 +60,7 @@ A paper builds a governance-form variable by reading 3,000 procurement contracts
 - *"How did you classify governance form? I cannot reproduce the key variable."* → Ship the coding manual, source-document samples, and inter-coder reliability — not just the final dataset.
 - *"Your court/contract data are confidential; how can this be replicated?"* → State the exact access procedure and provide a code-only path plus a synthetic dataset that runs the full pipeline.
 - *"Which script produces Table 4?"* → Include the exhibit→script map and a one-command master build with seeds fixed.
-- *"What is the data-and-code policy here?"* → Confirm the current JLEO/OUP policy live (待核实) and draft a Data Availability Statement consistent with COPE expectations.
+- *"What is the data-and-code policy here?"* → Condition of publication: datasets, programs and log files public within 3 years of publication, or pre-publication under the page's stricter passage; exemptions only on good cause, requested at submission. Re-read the live page before you commit.
 
 ## Output format
 

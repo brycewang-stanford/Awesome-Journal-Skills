@@ -1,14 +1,14 @@
 ---
 name: pods-reproducibility
-description: Use when strengthening the verifiability of an ACM PODS paper — a complete claim-to-proof map, self-contained proofs in the at-submission appendix (no external appendices), correctly stated assumptions, honest scope and open cases, the full-version-on-arXiv norm, and consistency between what the paper claims and what the proofs actually establish.
+description: Use when strengthening the verifiability of an ACM PODS paper — a complete claim-to-proof map, self-contained proofs in the at-submission appendix, correctly stated assumptions, honest scope and open cases, the full-version-on-arXiv norm, and consistency between what the paper claims and what the proofs actually establish.
 ---
 
 # PODS Reproducibility
 
 Use this before submission and again before camera-ready. For a theory venue, "reproducibility" means
 **verifiability**: a competent reader can follow every proof and confirm every stated theorem. PODS
-makes this concrete by requiring the proof **appendix to be incorporated at submission** — there are
-**no online/external appendices** — so the reviewers can check the mathematics now, not on trust.
+makes this concrete: the **appendix is incorporated at submission**, so the reviewers can check the
+mathematics now, not on trust (they read it at their discretion).
 
 ## Claim-to-proof map
 
@@ -61,8 +61,8 @@ a systems venue — as *not provided*. The appendix exists so nothing decision-c
 
 PODS is an extended-abstract venue: the community norm is to post a **full version on arXiv** (with all
 proofs and any extended development) and, at camera-ready, DOI-link it to the PACMMOD paper. At
-submission the arXiv version must not break double-anonymity; keep it anonymized or withhold the link
-until acceptance. The at-submission appendix, not the arXiv link, is what the reviewers must be able to
+submission you may already have the draft on arXiv — the PODS call allows it — but the submission must
+not link to it. The at-submission appendix, not the arXiv link, is what the reviewers must be able to
 verify.
 
 ## Vignette: a dichotomy paper
@@ -89,5 +89,5 @@ at-submission appendix, with a consistent arXiv full version prepared for later.
 [Assumption gaps] <any conditional bound unlabeled? any circular dependency?>
 [Scope honesty] <open cases stated? overclaim in the abstract? yes/no>
 [Paper fixes] <proofs to complete or pointers to add before submission>
-[Full-version plan] <arXiv version prepared, anonymized now, DOI-linked at camera-ready>
+[Full-version plan] <arXiv version prepared, not linked from the submission, DOI-linked at camera-ready>
 ```

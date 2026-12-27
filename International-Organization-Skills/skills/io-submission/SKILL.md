@@ -1,6 +1,6 @@
 ---
 name: io-submission
-description: Use when running the final pre-submission preflight for International Organization (IO) via Editorial Manager — article-type selection, double-blind preparation (third-person self-citation), word caps, separate abstract/word-count/acknowledgments, short author-date footnotes, supplementary material (~20 pages), ORCID, and the Data Availability Statement. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for International Organization (IO) via Editorial Manager — article-type selection, double-blind preparation (third-person self-citation), word caps, separate abstract/word-count/acknowledgments, proofs and survey instruments due at first submission, supplementary material (~20 pages), ORCID, and the Data Availability Statement. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (io-submission)
@@ -18,26 +18,45 @@ self-references. Verify volatile specifics on the official page before relying o
 ## Process facts (verify volatile items on the official page)
 
 - **Owner / publisher:** **IO Foundation** / **Cambridge University Press**.
-- **Portal:** **Editorial Manager** (confirm the current URL).
+- **Portal:** **Editorial Manager** (`https://www.editorialmanager.com/io`; confirmed 2026-12-27).
+  **All co-authors need accounts** in the IO system before submission.
+- **Office breaks:** manuscripts submitted after 18 December 2026 are processed from 4 January 2027; the
+  next announced break is 15–26 March 2027.
 - **Review model:** **double-blind** — anonymize the manuscript; provide a separate title page.
 - **Article types:** Research Article (**≤ 14,000 words**), Research Note (**≤ 8,000**), Essay
   (**≤ 10,000**). Word limits **include tables, figures, and notes**; **exclude the bibliography**.
-- **Abstract / word count / acknowledgments:** submitted **separately** from the manuscript (abstract
-  word cap not numerically confirmed — 待核实).
+- **Abstract / word count / acknowledgments:** submitted **separately** from the manuscript, with no
+  identifying information in the abstract. IO states **no numeric abstract cap** (checked 2026-12-27).
 - **Self-citation:** after the title page, **omit identity-revealing self-references**; cite your own
   work in the **third person**.
-- **Footnotes / style:** accepted manuscripts use **short author-date footnotes**; consistent style.
-- **Supplementary material:** **should rarely exceed twenty pages**, especially at initial submission.
+- **Footnotes / style:** any generally accepted citation style is fine at submission; **accepted**
+  manuscripts must convert to **short author-date footnotes**. Figures and tables go in the main file.
+- **Supplementary material:** **should rarely exceed twenty pages**, especially at initial submission;
+  editors accept longer files when needed for a full survey instrument, protocol, or formal proof.
+- **Required at first submission where applicable:** **complete proofs** for formal models; all relevant
+  **survey instruments and experimental protocols**. You will also be asked for a pre-analysis-plan link
+  (preregistration is strongly encouraged) and must answer research-ethics questions.
+- **Declarations:** the submission page asks for **competing-interests** and **funding** declarations under
+  their own headings at the back of the manuscript. Cambridge's linked anonymising guide keeps funding and
+  disclosures out of the reviewer file, so put identifying wording on the title page; ask
+  `managingeditor@iojournal.org` if unsure.
+- **AI use:** declare AI that generated text or images (translation included) or analysed data — tool,
+  version, dates, how used; drafting help must also be noted in the **cover letter**. Basic
+  spelling/language checks are exempt; AI cannot be an author.
+- **Originality:** IO does not evaluate revised versions of papers it has already considered, nor papers
+  with half or more of their material published or under review elsewhere. Preprints are allowed.
 - **ORCID:** required for the **corresponding author**.
 - **Data:** **none at initial submission**; requested at **conditional acceptance**; verified by IO
-  staff before final acceptance; **Data Availability Statement** before the reference list.
-- **Fee:** no submission fee (verified 2026-06-22). Hybrid Cambridge journal; post-acceptance Gold OA is optional — Cambridge 2026 standard APC **£2,610 / US $3,655** plus tax, often covered by institutional agreements or waivers (re-verify the current rate before submission).
+  staff before final acceptance; **Data Availability Statement** (quantitative articles) before the
+  reference list.
+- **Fee:** no submission fee listed (fees page re-read 2026-12-27). Hybrid Cambridge journal; post-acceptance Gold OA is optional — Cambridge 2026 standard APC **£2,610 / US $3,655** plus tax, often covered by institutional agreements or waivers (re-verify the current rate before submission).
 
 ## Preflight checklist
 
 ### Article type & length
 - [ ] Type chosen and its word cap met (Article ≤ 14,000 / Note ≤ 8,000 / Essay ≤ 10,000)
-- [ ] Word count **includes tables/figures/notes; excludes bibliography** — recomputed on that basis
+- [ ] Word count **includes tables/figures/notes; excludes bibliography and supplement** — recomputed on
+      that basis (IO counts PDFs with the Monterey Language Institute tool)
 - [ ] Abstract, word count, and acknowledgments prepared as **separate** items
 
 ### Anonymity (double-blind)
@@ -48,15 +67,18 @@ self-references. Verify volatile specifics on the official page before relying o
 - [ ] Separate (non-anonymous) title page prepared as a distinct file
 
 ### Format & metadata
-- [ ] Short author-date footnotes; consistent citation style
-- [ ] Corresponding-author **ORCID** ready
-- [ ] **Data Availability Statement** placed before the reference list
+- [ ] One generally accepted citation style, complete reference list (IO footnote style comes at acceptance)
+- [ ] Corresponding-author **ORCID** ready; every co-author registered in Editorial Manager
+- [ ] **Data Availability Statement** placed before the reference list (quantitative papers)
+- [ ] Competing-interests, funding, and any AI-use declarations written without breaking anonymity
 - [ ] Supplementary material within the ~20-page norm; figures/tables self-contained (see `io-tables-figures`)
 
 ### Compliance & verification-readiness
 - [ ] Ethics / IRB / human-subjects compliance where applicable
 - [ ] Original work; preprint status checked against Cambridge preprint policy
-- [ ] Reproducibility package + formal-proof appendix **staged** so IO staff can verify after conditional acceptance (see `io-transparency-and-data-policy`)
+- [ ] **Formal model? Complete proofs included now** — IO requires them at initial submission
+- [ ] **Survey/experiment? Full instruments and protocols included now**; pre-analysis-plan link ready
+- [ ] Reproducibility package **staged** so IO staff can verify after conditional acceptance (see `io-transparency-and-data-policy`)
 
 ## Avoidable-rejection triage (catch these before upload)
 
@@ -120,8 +142,9 @@ it lists as *not checked* still needs the manual items below.
 【Anonymized】third-person self-cites + metadata clean? [Y/N]
 【Abstract/word-count/acknowledgments separate】[Y/N]
 【Word count basis】incl. tables/figures/notes, excl. bibliography? [Y/N]
-【Footnotes + ORCID + DAS】[Y/N]
-【Repro + proofs staged for verification】[Y/N]
+【ORCID + co-author accounts + declarations + DAS】[Y/N]
+【Proofs / survey instruments / protocols included now】[Y/N/NA]
+【Repro package staged for verification】[Y/N]
 【Next】await decision → io-rebuttal on R&R
 ```
 
