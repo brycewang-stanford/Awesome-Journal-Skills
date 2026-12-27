@@ -47,8 +47,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **Publication model.** Technical papers are published as a **special summer issue of *ACM Transactions on Graphics* (TOG)**; the meeting is **ACM**-run and held in **North America**, with a Journal (TOG) track plus a Conference track.
-- **vs SIGGRAPH Asia.** The Asian counterpart runs late in the year across rotating Asian host cities at the same bar — choose by **region and submission window**, never prestige.
+- **Publication model.** Accepted papers appear either as Journal Papers in a **special summer issue of *ACM Transactions on Graphics* (TOG)** or as Conference Papers in the SIGGRAPH Conference Proceedings; the meeting is **ACM**-run and held in **North America**. Since SIGGRAPH 2027 there is **one submission track**: authors no longer choose Journal-only or dual-track, and the committee decides the outcome.
+- **vs SIGGRAPH Asia.** The Asian counterpart runs late in the year across rotating Asia-Pacific host cities at the same bar — choose by **region and submission window**, never prestige.
 - **Scope.** Rendering, geometry processing, animation, physical simulation, imaging, and graphics systems.
 
 ## SIGGRAPH-specific routing detail
@@ -59,7 +59,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use current vision baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
+- Use current graphics baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
 - Keep the anonymous submission self-contained; external material should follow the current-cycle policy exactly.
 - For generated or foundation-model outputs, show robustness, data provenance, and evaluation beyond cherry-picked visuals.
 - For SIGGRAPH, the evidence must support the venue-specific signature: a graphics paper with a clear technical advance plus visual, mathematical, or system evidence.
@@ -75,9 +75,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.siggraph.org/
+- Official call: https://s2027.siggraph.org/program/technical-papers/ (read 2026-12-27). SIGGRAPH 2027 is in Anaheim, California, August 8-12, 2027.
+- **Dates (22:00 UTC):** submission form and final author list January 21, 2027; paper January 28; uploads, conflicts, and every co-author's commitment to review January 29. A missing conflict entry or review commitment is a desk-reject condition.
+- **Length:** no page limit. Only submissions of **at most nine pages** excluding references (figures and tables count, no appendices in the main document) can also be accepted as a Conference Paper. This replaces the 2026 rule of 7 pages plus two figures-only pages.
+- **Review and format:** double-blind, four full reviews, 1,000-word plain-text rebuttal (March 8-15, 2027); `acmtog` double-column, `acmart` 2.21 or higher; generative-AI use that creates new content must be disclosed. ACM Open covers the APC for participating institutions; otherwise the 2027 rate is $500 (ACM/SIG member) or $750 (non-member).
+- For the full workflow install `siggraph-skills`; its source map (verified 2026-11-24) predates this call and records the 2026 rules, so use the call above for length, track, and template version.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: Linklings, reached from the Technical Papers page.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -99,7 +103,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses SIGGRAPH's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses SIGGRAPH's bar, compare against `acm-siggraph-asia` / `eurographics` / `acm-siggraph-symposium-on-interactive-3d-graphics-and-games` / `acm-siggraph-eurographics-symposium-on-computer-animation` (or `computer-vision-and-pattern-recognition` when recognition benchmarks carry the claim). Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

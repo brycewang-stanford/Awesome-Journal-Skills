@@ -94,10 +94,11 @@ publication examples.
   CCS is ACM security breadth, USENIX Security often rewards systems artifacts
   and measurement, and NDSS emphasizes network/distributed-system security. The
   threat model and artifact shape should choose the target.
-- ESORICS vs PETS vs ACSAC: ESORICS is broad European security research; PETS
-  needs privacy-enhancing technology as the core; ACSAC needs applied security
-  relevance. Do not route a privacy paper to ESORICS until PETS has been
-  considered.
+- ESORICS vs PETS vs ACSAC: ESORICS takes broad computer-security research
+  (privacy, systems, cryptography, applications) from any region; the venue is
+  European, the topic need not be. PETS needs privacy-enhancing technology as
+  the core; ACSAC needs applied security relevance. Do not route a privacy
+  paper to ESORICS until PETS has been considered.
 
 ## SE / PL / Theory
 

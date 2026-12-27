@@ -66,8 +66,8 @@ Authors on the Elsevier site.
 ## Structure & house style
 
 - Standard research-article structure (introduction, materials/methods, results,
-  discussion); Biomaterials publishes full-length archival articles — re-check current
-  article types and length on the live guide.
+  discussion). Article types are Original Research, Review, and Leading Opinion Paper;
+  the last is only by invitation from the Editor-in-Chief.
 - The introduction motivates the biomedical problem and the materials-design rationale
   together; the discussion is where the structure–property–bioresponse mechanism is
   argued explicitly.
@@ -84,12 +84,20 @@ Authors on the Elsevier site.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite
   the current Biomaterials Guide for Authors page you checked.
-- Search the live site for "Biomaterials guide for authors" and follow the current
-  Elsevier/Editorial Manager version.
+- Official author guidelines: https://www.sciencedirect.com/journal/biomaterials/publish/guide-for-authors
+  (publisher refused automated reads on 2026-12-27; facts below come from the search
+  rendering of that page, 2026-12-27 and the archive snapshot of 2024-03-28).
+- Verified essentials (confirm on the live page before relying on a number):
+  - Current rendering: abstract up to 250 words; graphical abstract required (it was
+    optional in the 2024 snapshot); highlights optional but encouraged.
+  - Current rendering: single-anonymized review, typically at least two reviewers.
+  - Snapshot only: the editorial screen looks at scope, originality, and significance; no
+    pre-submission evaluations are offered.
+  - Snapshot only: data statement required if the data cannot be shared.
+  - No word limit for Original Research was found in either source.
 - Re-check article types, length/figure expectations, and the data-availability policy.
 - Confirm ethics approval and animal-use (e.g., ARRIVE) reporting and any biosafety
   requirements for in-vitro/in-vivo work.
-- Confirm graphical-abstract and highlights requirements if applicable.
 - Re-check competing-interests, funding, author-contribution (CRediT), and AI-use
   disclosure requirements.
 - If the live official instructions conflict with this skill, the official instructions

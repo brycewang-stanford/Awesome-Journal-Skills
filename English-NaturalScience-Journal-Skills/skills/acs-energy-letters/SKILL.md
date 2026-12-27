@@ -32,24 +32,28 @@ ACS Energy Letters is an American Chemical Society journal dedicated to short-fo
 - Frontier efficiency or capacity claims require certification or independent cross-check and reproducibility statistics across multiple devices/cells.
 - Device and electrochemical testing must follow field-appropriate protocols: stated areas, loadings, current densities, cycling windows, and meaningful stability durations.
 - Mechanistic or operando evidence is expected when the claim is about why a system behaves as reported, not only that it performs.
-- Supporting Information must contain full methods and the additional data needed to trust the concise main-text claims; raw data should be reproducible.
+- The main-text methods section and Supporting Information together must contain full methods and the additional data needed to trust the concise main-text claims; raw data should be reproducible.
 
 ## Structure & house style
 
-- ACS Energy Letters enforces strict length limits for Letters — word counts and figure/display limits are lower than full-length journals; re-check current limits on the live site.
+- Letters are limited to 2,500 words or the equivalent, with 3–4 figures and 1–2 schemes; the main text runs without "Introduction" or "Results" headers.
 - The main text is dense and result-driven from the first paragraph; background is minimal, and the advance and its significance are stated immediately.
 - Figures must be efficient: each carries a single key result, with performance plots enabling direct comparison to literature benchmarks.
-- All methods, characterization, additional analyses, and supplementary figures belong in the Supporting Information; the Letter must stand alone scientifically.
-- Article types include Letters, Perspectives, Reviews, and Energy Express/Focus pieces — confirm current types and their limits on the live site.
+- An Experimental and/or Computational Methods section, with its own header, closes the main text; extended characterization, analyses, and figures belong in the Supporting Information. The Letter must stand alone scientifically.
+- Authors can submit Letters and Energy Express articles (breakthrough preliminary findings) directly. Perspectives, Reviews, Focus Reviews, Viewpoints, and Energy Focus pieces are by invitation only, though Perspective proposals can be emailed to the editorial office.
 - Claims of record or "high" performance must be explicitly benchmarked against the state of the art.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "ACS Energy Letters author guidelines" and follow the current ACS version.
-- Re-check the strict word and figure/display limits for Letters and other article types; confirm Supporting Information conventions.
+- Official author guidelines: https://researcher-resources.acs.org/publish/author_guidelines?coden=aelccp (read 2026-12-27; page dated 2026-12-18).
+- Verified essentials, as of that date:
+  - Letter: 2,500 words or the equivalent; abstract under 150 words. Energy Express: about 1,000 words, at most two graphics and 15 references, a 1–2 sentence abstract, and a cover-letter case for rapid publication.
+  - Titles avoid words such as "First", "Novel", "Facile", and "Highly Efficient"; a TOC graphic (2 in. high × 3 in. wide) is required.
+  - The cover letter lists every author's full name and position and explains significance; the corresponding author must be a senior author, not a student.
+  - Preprints are allowed but must be disclosed in the cover letter, and the journal recommends checking with the editorial office before posting. AI use for text or images disclosed in the Acknowledgments (fuller detail in Methods for substantial use).
 - Re-check data-availability, device-testing, and efficiency-certification requirements for the relevant energy area.
-- Re-check competing-interests, funding, and AI-use disclosure requirements; confirm ACS preprint and ChemRxiv posting policy.
+- Re-check competing-interests and funding disclosure requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -58,7 +62,7 @@ ACS Energy Letters is an American Chemical Society journal dedicated to short-fo
 - [ ] The result fits within the Letter word and figure limits without cutting the rigor needed to trust it.
 - [ ] Key metrics are reported with conditions, uncertainty, and comparison to the best literature.
 - [ ] Frontier claims have certification/independent cross-check and reproducibility statistics across multiple cells/devices.
-- [ ] Full methods and supporting data are in the Supporting Information; the Letter stands alone scientifically.
+- [ ] A methods section closes the main text, extended methods and data are in the Supporting Information, and the Letter stands alone scientifically.
 - [ ] The paper is positioned against recent ACS Energy Letters / Joule / EES work on this question.
 
 ## Common desk-reject triggers

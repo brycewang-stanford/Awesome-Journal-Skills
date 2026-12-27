@@ -1,6 +1,6 @@
 ---
 name: aejmic-literature-positioning
-description: Use when the contribution of an American Economic Journal: Microeconomics (AEJ: Micro) manuscript is fuzzy or oversold relative to the closest existing results. Stakes the theorem-relative delta against the nearest theory; it does not build the model (see aejmic-theory-model) or frame the prose (see aejmic-writing-style).
+description: "Use when the contribution of an American Economic Journal: Microeconomics (AEJ: Micro) manuscript is fuzzy or oversold relative to the closest existing results. Stakes the theorem-relative delta against the nearest theory; it does not build the model (see aejmic-theory-model) or frame the prose (see aejmic-writing-style)."
 ---
 
 # Literature Positioning (aejmic-literature-positioning)

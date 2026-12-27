@@ -72,9 +72,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conf.researchr.org/series/icsme
+- Official call: https://conf.researchr.org/track/icsme-2027/icsme-2027-papers (depth-pack source map, verified 2026-11-23; re-read 2026-12-27); series page: https://conf.researchr.org/series/icsme
+- Verified essentials for ICSME 2027 (Toronto, September 7-11, 2027), as of 2026-12-27:
+  - Abstract due February 19 and paper February 26, 2027 (AoE); early decisions April 26, author response April 27-30, final notification May 25.
+  - 10 pages including figures and appendices, plus up to 2 pages for references only, IEEEtran conference format; full papers only.
+  - Double-anonymous review; the title must differ from any arXiv preprint.
+  - Sharing data and replication packages is the default and not sharing must be justified (https://conf.researchr.org/attending/icsme-2027/open-science-policy); AI-generated content is disclosed under IEEE rules.
+- For the full workflow install `icsme-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: EasyChair for ICSME 2027 (the link was still "TBD" on 2026-12-27). Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -96,7 +102,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ICSME's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `acm-sigplan-conference-on-programming-language-design-and-implementation`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ICSME's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `ieee-international-conference-on-software-analysis-evolution-and-reengineering` / `mining-software-repositories`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

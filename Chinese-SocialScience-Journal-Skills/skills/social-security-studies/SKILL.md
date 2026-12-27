@@ -1,19 +1,19 @@
 ---
 name: social-security-studies
-description: Use when targeting 《社会保障评论》(Social Security Studies) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's fit, framing, method, house-style, official-submission-check, and desk-reject heuristics.
+description: Use when targeting 《社会保障评论》(Chinese Social Security Review — 中国社会保障学会会刊, 双月刊) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's fit, framing, method, house-style, official-submission-check, and desk-reject heuristics.
 ---
 
 # 《社会保障评论》投稿（social-security-studies）
 
 ## 期刊定位
 
-社会保障专业刊，适合养老、医保、社保基金、社会救助和共同富裕研究。
+**中国社会保障学会**会刊（民政部主管），2017 年创刊，2022 年起由季刊改为**双月刊**，CSSCI 来源期刊（CN 10-1472/C，ISSN 2096-3211）。社会保障专业刊，讲求理论性和思想性，也刊登有真问题意识的定量论文，适合养老、医保、社保基金、社会救助和共同富裕研究。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
 ## 触发时机
 
-- 用户明确说目标期刊是《社会保障评论》或 Social Security Studies
+- 用户明确说目标期刊是《社会保障评论》或 Chinese Social Security Review
 - 稿件主题接近本刊，但不确定问题意识、方法强度和读者对象是否匹配
 - 需要把一篇通用中文经管稿改写成《社会保障评论》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
@@ -45,14 +45,20 @@ description: Use when targeting 《社会保障评论》(Social Security Studies
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 核对调查/行政数据授权、伦理、隐私和投稿格式
+- 官方投稿指南：https://sbpl.cbpt.cnki.net/portal/journal/portal/client/news/sbpl_0a96be87-490b-49ff-90aa-bee7b5d1b2cc （2026-12-27 读取）；投稿平台：https://sbpl.cbpt.cnki.net/portal 。不要沿用二手代投网站格式
+- 截至该日已核实：
+  - **原则上不接收非独立署名的稿件**（合著稿建议先与编辑部沟通）
+  - 25000 字以内为宜；中文摘要 300 字以内；中、英文关键词各 3—5 个；作者信息放第一页，摘要和关键词另起第二页
+  - 同行专家匿名评审、四审制；3 个月未收到刊用通知可自行处理
+  - 每页重新编号的脚注（著录执行 GB/T 7714—2025）；不收版面费，付稿酬
+- 核对调查/行政数据授权、伦理与隐私
 - 确认政策文件、保险口径和样本权重
-- 检索“《社会保障评论》 投稿须知 / 征稿简则 / 作者指南”，以最新页面为准；不要沿用二手代投网站格式
-- 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
+- 投稿指南未提数据/程序要求；基金项目须依次注明来源、名称和编号
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检
 
+- [ ] 稿件为独立署名（本刊原则上不接收非独立署名稿件）
 - [ ] 一句话说明为什么这篇稿件属于《社会保障评论》的核心读者范围
 - [ ] 引言前 3 段已经出现本刊关心的问题层级、理论/机制和主要证据
 - [ ] 文献综述至少对话 2-3 篇本刊或同层级中文期刊近年同主题文章

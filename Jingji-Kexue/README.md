@@ -13,8 +13,8 @@
 | **ISSN** | 1002-5839 · CN 11-1564/F |
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
-| **官网** | [econ.pku.edu.cn](https://econ.pku.edu.cn/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [econ.pku.edu.cn](https://econ.pku.edu.cn/kxyj/xzkw/index.htm) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`economic-science`](../Chinese-SocialScience-Journal-Skills/skills/economic-science/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

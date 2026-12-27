@@ -13,8 +13,9 @@
 | **ISSN** | 1003-1952 · CN 11-5057/F |
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
-| **官网** | [guanlipl.cn](http://www.guanlipl.cn/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [123.57.61.11/jweb_glpl](http://123.57.61.11/jweb_glpl/CN/1003-1952/home.shtml)（网址为 IP 地址，由主办单位中国科学院大学的[学术期刊页](https://www.ucas.ac.cn/kxyj/xsqk/index.htm)直接链出，建议从该页进入；2026-12-27 核验） |
+| **谨防误投** | `guanlipl.cn` 未见主办单位链接或确认，勿在该站投稿或付款；有疑问可致电编辑部 010-82680674（2026-12-27 核验） |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`management-review`](../Chinese-SocialScience-Journal-Skills/skills/management-review/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

@@ -39,10 +39,10 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in programming
   languages flagship and the author can say why PLDI reviewers are the primary audience, not
   merely a convenient deadline.
-- Closest roster neighbors to compare before final routing: `european-conference-on-information-
-  retrieval` (ECIR), `text-retrieval-conference` (TREC), `acm-sigplan-symposium-on-principles-
+- Closest roster neighbors to compare before final routing: `acm-sigplan-symposium-on-principles-
   of-programming-languages` (POPL), `acm-sigplan-conference-on-object-oriented-programming-
-  systems-languages-and-applications` (OOPSLA). Break ties by contribution type, evidence
+  systems-languages-and-applications` (OOPSLA), `acm-sigplan-international-conference-on-
+  functional-programming` (ICFP). Break ties by contribution type, evidence
   shape, reviewer community, and the current official CFP from conf.researchr.org.
 
 ## PLDI-specific routing detail
@@ -53,25 +53,31 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use task-appropriate baselines, multiple datasets or languages when the claim is broad, and error analysis that explains model behavior.
-- For LLM work, control for data leakage, prompt sensitivity, evaluation contamination, and human-evaluation reliability.
-- For resources, document annotation, licensing, demographics, quality control, and intended use.
+- Match evidence to the claim: precise definitions and complete proofs for formal results; real programs, benchmarks and suitable baselines for implementations and tools.
+- State the assumptions a proof or analysis depends on, including the axioms used in mechanized proofs, and its soundness boundaries.
+- For empirical claims, check the paper against the SIGPLAN Empirical Evaluation Guidelines (https://www.sigplan.org/Resources/EmpiricalEvaluation/).
 - For PLDI, the evidence must support the venue-specific signature: a PL paper with formal or implementation insight plus robust evaluation.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- State the language phenomenon, task, or system behavior before the model name.
-- Connect examples to measured errors; reviewers dislike anecdotal examples presented as evidence.
+- State the programming-language problem in terms of its program, proof, compiler, or runtime consequence before naming the system or calculus.
+- Use a small but nontrivial running example, then scale to the general theorem or to realistic programs.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conf.researchr.org/series/pldi
+- Official call: https://pldi27.sigplan.org/track/pldi-2027-papers (depth-pack source map, verified 2026-12-27); series home: https://conf.researchr.org/series/pldi
+- Verified essentials, as of 2026-12-27:
+  - PLDI 2027 (Atlanta, June 5-11, 2027) is the latest published call; its deadline, November 12, 2026, has passed and no PLDI 2028 call exists. Papers appear in the journal PACMPL.
+  - At most 20 pages of text in single-column `acmsmall`, counting any AI Use section but not the Data-Availability Statement, references or supplementary appendices.
+  - Double-blind, two reviewing rounds with author response and conditional acceptance. One senior author registers as reserve reviewer, with exemptions.
+  - A Data-Availability Statement before the references; an "AI Use" section if AI helped create code, proofs, data or tests. Mechanized proofs that are a main contribution should be supplied at submission; proofs missing then may not be presented at author response.
+- For the full workflow install `pldi-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: HotCRP (pldi2027.hotcrp.com for 2027, closed); artifact evaluation is voluntary and follows acceptance. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -85,15 +91,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Evaluation that is only a prompt table or cherry-picked generation examples.
-- Missing dataset documentation, licensing, or annotation reliability.
-- Claims of general language understanding from narrow English-only benchmarks.
+- Toy examples with no evidence that the idea extends to realistic programs or a general formal result.
+- Key definitions, proofs, or benchmark details missing from the submission.
+- LLM applications with no programming-language insight.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving PLDI reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses PLDI's bar, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `european-chapter-of-the-association-for-computational-linguistics`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses PLDI's bar, compare against `acm-sigplan-symposium-on-principles-of-programming-languages` / `acm-sigplan-conference-on-object-oriented-programming-systems-languages-and-applications` / `acm-sigplan-international-conference-on-functional-programming` / `architectural-support-for-programming-languages-and-operating-systems`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

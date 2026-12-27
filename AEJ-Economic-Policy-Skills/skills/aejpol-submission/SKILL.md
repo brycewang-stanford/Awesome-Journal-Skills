@@ -1,6 +1,6 @@
 ---
 name: aejpol-submission
-description: Use when running the final pre-submission preflight for AEJ: Economic Policy via the AEA ScholarOne system — author-anonymized manuscript and title page, JEL codes, submission and publication fees, format, the Data and Code Availability Statement, and disclosure. Final checks; it does not draft content.
+description: "Use when running the final pre-submission preflight for AEJ: Economic Policy via the AEA ScholarOne system — author-anonymized manuscript and title page, JEL codes, submission and publication fees, format, the Data and Code Availability Statement, and disclosure. Final checks; it does not draft content."
 ---
 
 # Submission Preflight (aejpol-submission)

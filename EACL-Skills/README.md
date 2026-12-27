@@ -22,7 +22,7 @@ Member Portal announcements. At build time the verification gateway blocked
 direct fetches of `2027.eacl.org`, `aclrollingreview.org`, and `dblp.org`, so
 those pages were read through search-engine renderings of exact official URLs
 and cross-checked against the ACL Anthology and the ACL Member Portal; on
-2026-11-24 the EACL 2027 and ARR pages were re-read by direct fetch. The full
+2026-12-27 the EACL 2027 and ARR pages were re-read by direct fetch. The full
 source trail, access methods, and every item still marked 待核实 are in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -38,11 +38,14 @@ source trail, access methods, and every item still marked 待核实 are in
   was a gap before 2021, then editions in 2023, 2024, and 2026, and the next is
   2027. Never assume an annual EACL — confirm whether an edition exists before
   planning around it.
-- **One viable ARR cycle, no fallback.** Because EACL 2027 sits early in the
-  year, the organizers declared the **August 3, 2026 ARR cycle the only viable
-  cycle** for it. Unlike ACL (which drew from two cycles) there is no "slip to
-  the next cycle" safety net — miss it and the edition is gone. Timing is the
-  single highest-leverage decision in this pack.
+- **A last eligible ARR cycle, no later fallback.** EACL 2027 required papers to
+  enter ARR at latest by the **August 3, 2026 cycle**, so a new paper that
+  missed it lost the edition. Papers with reviews and a meta-review from an
+  **earlier** ARR cycle could still commit. Timing is the single
+  highest-leverage decision in this pack.
+- **Paper registration is a deadline of its own.** Main-conference papers for
+  EACL 2027 must be registered by **January 11, 2027 (AoE)** or they are removed
+  from the program and proceedings.
 - **The Limitations section is mandatory** and sits outside the 8-page (long)
   or 4-page (short) content budget, together with unlimited references and
   appendices. Its absence is a desk-reject trigger.
@@ -50,18 +53,20 @@ source trail, access methods, and every item still marked 待核实 are in
   submission and misleading answers are desk-rejection grounds; an honest
   Limitations section is explicitly protected, not penalized.
 - **Two archival tiers.** Findings of ACL: EACL is a real, Anthology-published
-  outcome decided at commitment time, notified simultaneously with the main
-  track.
-- **Open access, no fees.** Accepted papers land in the ACL Anthology under
-  CC BY 4.0 (post-2016 material) with no author charge; the cost model is
-  registration, and at least one author registers and presents.
+  outcome decided on committed papers together with the main track. The EACL
+  2027 call does not say whether consideration is automatic (待核实).
+- **Open access, but presenting costs money.** Accepted papers land in the ACL
+  Anthology under CC BY 4.0 (post-2016 material) with no publication charge. A
+  presented EACL 2027 paper needs a conference registration plus a paper
+  presentation fee (US$200 in person or US$100 virtual for 1-2 papers); a
+  Findings paper that is not presented is exempt.
 
 ## Skills
 
 - `eacl-submission` - audit an ARR upload aimed at EACL: content-page budgets,
   the mandatory Limitations section, Responsible NLP checklist, anonymization,
   preprint and resubmission declarations, dual-submission rules, and the
-  single-cycle timing trap.
+  last-eligible-cycle timing trap.
 - `eacl-author-response` - work the in-cycle rebuttal window: triage reviews,
   address the action editor, answer common NLP-reviewer objections, flag
   deficient reviews, and decide respond-now versus revise-for-a-later-venue.
@@ -88,12 +93,12 @@ source trail, access methods, and every item still marked 待核实 are in
 - `eacl-experiments` - design the evidence: tuned LLM baselines, multilingual
   breadth matched to claims, significance and variance floors, human-eval
   agreement, contamination controls, ablations, and error taxonomies.
-- `eacl-workflow` - run the single-cycle-and-commit calendar: cycle lock,
-  backward planning, the rebuttal window, the commitment decision, and
-  camera-ready through Anthology publication.
+- `eacl-workflow` - run the ARR-and-commit calendar: last eligible cycle,
+  backward planning, the rebuttal window, the commitment decision, paper
+  registration, and camera-ready through Anthology publication.
 - `eacl-topic-selection` - route between EACL, ACL, EMNLP, NAACL, AACL, TACL,
   Computational Linguistics, LREC-COLING, COLM, and ML venues; choose long
-  versus short; weigh the Findings scenario and the single-cycle constraint.
+  versus short; weigh the Findings scenario and the last-cycle constraint.
 
 ## Resources
 
@@ -110,7 +115,7 @@ source trail, access methods, and every item still marked 待核实 are in
 Typical sequence for a new project: `eacl-topic-selection` →
 `eacl-experiments` (design phase) → `eacl-writing-style` + the worked example →
 `eacl-related-work` → `eacl-reproducibility` + `eacl-artifact-evaluation` →
-`eacl-supplementary` → `eacl-submission` before the single ARR deadline →
+`eacl-supplementary` → `eacl-submission` before the last eligible ARR deadline →
 `eacl-author-response` in the rebuttal window → `eacl-review-process` +
 `eacl-workflow` at the commitment decision → `eacl-camera-ready` after
 acceptance.
@@ -118,20 +123,21 @@ acceptance.
 Install as a Claude Code plugin from this directory (marketplace manifest in
 `.claude-plugin/`), or load individual `skills/*/SKILL.md` files as needed.
 
-## Verified facts snapshot (access date 2026-07-09)
+## Verified facts snapshot (re-verified 2026-12-27)
 
 | Fact | Value | Source |
 | --- | --- | --- |
 | Next edition | EACL 2027, 20th Conference of the European Chapter | 2027.eacl.org |
-| Dates / place | March 9-14, 2027, Athens, Greece (hybrid) | 2027.eacl.org |
+| Dates / place | March 9-14, 2027, Athens, Greece (in-person and virtual presentation) | 2027.eacl.org |
 | Reviewing | ACL Rolling Review on OpenReview; EACL commits | EACL 2027 CFP + aclrollingreview.org |
-| Viable ARR cycle | August 3, 2026 only (no fallback) | EACL 2027 CFP + @eaclmeeting date-correction |
-| Commitment deadline | October 11, 2026 | EACL 2027 CFP |
-| Notification / camera-ready | November 12 / November 26, 2026 | EACL 2027 CFP |
+| Eligible ARR cycles | August 3, 2026 at latest; earlier cycles with full reviews could commit | EACL 2027 CFP |
+| Commitment deadline | October 11, 2026 (AoE; past) | EACL 2027 CFP |
+| Notification / camera-ready | November 12 / November 26, 2026 (past) | EACL 2027 CFP |
+| Paper registration | main conference January 11, 2027; workshops February 8, 2027 (AoE) | EACL 2027 registration page |
 | Page budgets | long 8, short 4; +1 at camera-ready; refs/appendices unlimited | ARR CFP + EACL 2027 CFP |
 | Mandatory section | Limitations (uncounted; desk reject if absent) | ARR CFP |
 | Checklist | Responsible NLP checklist | aclrollingreview.org/responsibleNLPresearch |
-| Anonymity | anonymized submissions; no anonymity period since 2024-01-12 | ARR anonymity policy |
+| Anonymity | anonymized submissions; no anonymity period in ARR from February 15, 2024 | ARR CFP |
 | Acceptance tiers | main conference; Findings of ACL: EACL (archival) | ACL Anthology |
 | Proceedings | ACL Anthology, open access, CC BY 4.0 (post-2016) | aclanthology.org |
 | Prior edition | EACL 2026, 19th, Rabat, Morocco, March 24-29, 2026 | aclanthology.org/2026.eacl-long |
@@ -142,10 +148,18 @@ Install as a Claude Code plugin from this directory (marketplace manifest in
 verified 2027 state plus stable ARR mechanics; every deadline-sensitive fact
 must be re-checked against the live ARR and EACL pages, which win conflicts.
 
-**Why the fixation on one cycle?** Because EACL 2027 accepts only the August
-2026 ARR cycle, the usual *ACL "just resubmit next cycle" fallback does not
-exist for this edition. The pack treats the single cycle as a hard, unrepeatable
-gate rather than one of several attempts.
+**Why the fixation on one cycle?** Because August 2026 was the last ARR cycle
+EACL 2027 accepted, the usual *ACL "just resubmit next cycle" fallback did not
+exist for a new paper. The pack treats the last eligible cycle as a hard,
+unrepeatable gate. Papers with complete reviews from an earlier ARR cycle had a
+second route: committing directly.
+
+**My EACL paper was rejected. What now?** The ARR venue table (checked
+2026-12-27) lists ACL 2027 as the only upcoming venue still open to a new ARR
+submission: January 4, 2027, commitment March 15, 2027 (both AoE). ACL 2027 also
+accepts commitments of papers fully reviewed in an earlier ARR cycle. ARR's rules changed in
+October 2026 (service contributor, submission caps, ORCID); see
+`eacl-submission`.
 
 **Does the pack cover ACL, EMNLP, or NAACL?** The ARR machinery is shared
 across the *ACL family, so much pipeline reasoning transfers, but the
@@ -166,7 +180,7 @@ yourself; the source map lists exactly which facts these are.
 - EACL cadence and calendar slot move between editions; never project the 2027
   timing forward. Reopen the target edition's site and aclrollingreview.org/dates
   before any deadline-sensitive advice.
-- EACL 2027 facts here (dates, the single viable cycle, commitment window) are
+- EACL 2027 facts here (dates, eligible cycles, commitment window, registration fees) are
   current-cycle anchors, not standing rules; the official pages win any conflict.
 - Checklist wording, preprint incentives, page policies, review forms, and
   Findings presentation options are all cycle-volatile.

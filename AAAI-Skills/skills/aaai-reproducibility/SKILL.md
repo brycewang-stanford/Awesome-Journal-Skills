@@ -1,6 +1,6 @@
 ---
 name: aaai-reproducibility
-description: Use when strengthening an AAAI paper's reproducibility checklist (placed after references), experimental traceability, seed and hyperparameter reporting, compute and cost disclosure, dataset access and licensing, code/data ZIP readiness, and the claim-to-evidence map that Phase-1 reviewers use to judge rigor across AAAI's broad AI scope.
+description: Use when strengthening an AAAI paper's reproducibility checklist (uploaded separately from the paper PDF in AAAI-27), experimental traceability, seed and hyperparameter reporting, compute and cost disclosure, dataset access and licensing, code/data ZIP readiness, and the claim-to-evidence map that Phase-1 reviewers use to judge rigor across AAAI's broad AI scope.
 ---
 
 # AAAI Reproducibility
@@ -34,7 +34,7 @@ submitted, and that material promised "after acceptance or publication" is not e
 
 ## Checklist-to-evidence consistency grid
 
-AAAI places the reproducibility checklist after the references, and reviewers cross-check each "yes"
+AAAI-27 makes the separately uploaded checklist available to reviewers, who can cross-check each "yes"
 against the paper and supplement. A "yes" with no backing artifact reads worse than an honest "no",
 because it signals the checklist was filled in carelessly.
 

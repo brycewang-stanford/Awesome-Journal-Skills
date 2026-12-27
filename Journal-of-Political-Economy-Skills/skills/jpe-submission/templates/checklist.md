@@ -31,7 +31,7 @@ structure of a Journal of Political Economy submission via Editorial Manager.
 - [ ] Acknowledgments and funding in the title-page footnote
 
 ## 5. Fee & policy
-- [ ] Submission fee confirmed on the official page ($250 nonsubscriber / $125 individual subscriber; waiver for 3+ JPE referee reports in the prior 12 months)
+- [ ] Submission fee confirmed on the official page ($250 nonsubscriber / $125 individual subscriber through December 31, 2026; $500 / $375 from January 1, 2027; waiver for 3+ JPE referee reports in the prior 12 months)
 - [ ] Payment method ready (decisions are not released until the fee is paid or waived; non-refundable)
 - [ ] Data and code availability policy reviewed (JPE data policy, DCAS; JPE Data Editor)
 - [ ] Replication package staged for the accepted-paper stage

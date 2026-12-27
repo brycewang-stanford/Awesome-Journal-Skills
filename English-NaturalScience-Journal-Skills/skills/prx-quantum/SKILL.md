@@ -33,11 +33,11 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Experimental demonstrations must report relevant quantum figures of merit: gate fidelities, coherence times, error rates, entanglement fidelity — benchmarked rigorously against the current state of the art.
 - Algorithmic and theoretical results must demonstrate clear advantage, tight bounds, or new conceptual insights; asymptotic claims must identify the resource model and assumptions explicitly.
 - Quantum error correction and fault-tolerance results should specify the noise model and threshold conditions; claims of practical advantage must engage honestly with overhead costs.
-- Data, code, and software availability are increasingly expected; re-check current APS and PRX Quantum policies for quantum circuit definitions and numerical data deposition.
+- A Data Availability Statement is required in every published article; re-check current APS policies for sharing circuit definitions, code, and numerical data.
 
 ## Structure & house style
 
-- PRX Quantum publishes full articles (no strict PRL-style length limit); manuscripts should be as long as the physics requires and no longer.
+- PRX Quantum publishes Research Articles (no length limit) plus Perspectives, Tutorials, and Roadmaps, which are generally invited but can be proposed to the editors; manuscripts should be as long as the physics requires and no longer.
 - The introduction must be accessible to quantum information scientists and quantum technologists from different platform backgrounds; avoid platform-specific jargon in the opening.
 - Abstract: single-paragraph, accessible to the quantum information community broadly (not only one subfield like trapped ions or superconductors); state the result and its significance plainly.
 - Supplemental Material or appendices carry extended proofs, additional experimental data, and circuit diagrams; main text should be self-contained for the key results.
@@ -47,10 +47,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "PRX Quantum author guidelines" and follow the current APS version.
-- Re-check current APC, APS institutional open-access agreements, and waiver eligibility; open-access is non-optional.
-- Re-check article-type options, abstract format, and any structured abstract or significance-statement requirements.
-- Re-check APS data availability and code-sharing policies for quantum circuits, simulation code, and experimental datasets.
+- Official author guidelines: https://journals.aps.org/prxquantum/authors (read 2026-12-27; acceptance criteria at https://journals.aps.org/prxquantum/about).
+- Verified essentials, as of that date:
+  - Research Article: no length limit. Perspective: 7,500 words. Tutorial: 37,500 words (the APS length guide calls these two limits guidelines; consult the editors if needed: https://journals.aps.org/authors/length-guide). Roadmap: no limit. Comment or Reply: 3,500 words. The page states no abstract word limit.
+  - A nontechnical popular summary of about 150 words is required before publication.
+  - At least one criterion must be met at an exceptional level: advance, connection, capabilities, or insight.
+  - Single-anonymized review. Data Availability Statement required in every published article (entered at submission); substantive AI use disclosed in the paper. A PDF suffices for review; REVTeX is preferred, Word accepted.
+  - Gold open access (CC BY): 2026 APC USD 3,590, due once accepted, with waivers for lower-income countries; questions about waiver eligibility must reach APS no later than submission (https://journals.aps.org/authors/apcs).
+- Re-check institutional open-access agreements and APS code-sharing policies for circuits and simulation code.
 - Confirm the cover letter articulates the significance of the result to the broad PRX Quantum community, not only the platform-specific community.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -59,7 +63,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The result advances quantum information science or quantum technology at a level that will be recognized as important across platform communities.
 - [ ] The introduction and abstract are accessible to quantum information scientists working on platforms other than the one used in the paper.
 - [ ] All quantum figures of merit are reported and benchmarked against current state of the art.
-- [ ] Open-access APC or institutional agreement is confirmed before submission.
+- [ ] The open-access APC, an institutional agreement, or a waiver is lined up for payment on acceptance.
 - [ ] Claims of quantum advantage or speedup engage explicitly with the resource model, overhead, and assumptions.
 
 ## Common desk-reject triggers
@@ -68,7 +72,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Experimental papers that do not benchmark against current state of the art in the relevant figure of merit.
 - Theoretical results that are mathematically complete but do not identify a concrete physical implication or experimental consequence.
 - Platform-specific engineering papers (e.g., cryogenic packaging or control electronics improvements) without a quantum-physics advance.
-- Missing open-access APC arrangements at the time of submission.
 
 ## Re-routing decision
 
@@ -82,6 +85,6 @@ If the quantum result is correct but not at PRX Quantum's significance level, Ph
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the result advance quantum information science/technology above the archival Physical Review bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <open-access/APC / data/code policy / abstract / benchmarking / cover letter>
+[Official items to re-check] <open-access/APC / data/code policy / popular summary / benchmarking / cover letter>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

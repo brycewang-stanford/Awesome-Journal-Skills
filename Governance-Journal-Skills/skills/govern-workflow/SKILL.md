@@ -1,6 +1,6 @@
 ---
 name: govern-workflow
-description: Use when starting or navigating any Governance: An International Journal of Policy, Administration, and Institutions manuscript and you need the entry point that routes to the right govern- sub-skill based on lifecycle stage and the comparative/institutional fit of the paper. It dispatches; it does not draft content.
+description: "Use when starting or navigating any Governance: An International Journal of Policy, Administration, and Institutions manuscript and you need the entry point that routes to the right govern- sub-skill based on lifecycle stage and the comparative/institutional fit of the paper. It dispatches; it does not draft content."
 ---
 
 # Governance Workflow Router (govern-workflow)

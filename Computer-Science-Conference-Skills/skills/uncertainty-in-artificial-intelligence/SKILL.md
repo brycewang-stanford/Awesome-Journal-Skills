@@ -69,9 +69,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.auai.org/
+- Official submission instructions: https://www.auai.org/uai2027/submission_instructions (UAI 2027, Toronto, August 16-20, 2027; rules verified 2026-12-27 in the UAI depth pack's source map).
+- Verified for UAI 2027:
+  - Submissions open January 25 and close **February 26, 2027** (AoE), supplement included; no separate abstract deadline is posted.
+  - Main part at most 8 pages in the UAI LaTeX template; unlimited references and appendices in the same PDF. Overlength or off-format papers are desk-rejected. Double-blind.
+  - New in 2027: a **mandatory AI-use statement** immediately before the references, outside the page limit, even when no AI was used.
+  - New in 2027: each submission nominates a qualified author as reviewer or area chair (an exemption is possible if no author qualifies), and no author may appear on more than 10 papers.
+- For the full workflow install `uai-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: UAI 2027 uses OpenReview; authors can take part in the discussion April 23-30, 2027. Proceedings appear in PMLR.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat BMVC as a computer vision venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: vision, pattern recognition, learning, and visual computing with BMVA community focus.
-- Distinctive fingerprint for reviewer calibration: vision, pattern, recognition, learning, visual, computing, bmva, community, focus, venue-specific, contribution, bmvc2026.
-- Official anchor domain: bmvc2026.bmva.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: vision, pattern, recognition, learning, visual, computing, bmva, community, focus, venue-specific, contribution, bmvc.
+- Official anchor domain: bmvc2027.bmva.org for the next edition (each edition has its own `bmvcYYYY.bmva.org` site). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,7 +43,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   of-computer-vision` (WACV), `asian-conference-on-computer-vision` (ACCV), `international-
   conference-on-3d-vision` (3DV), `ieee-international-symposium-on-biomedical-imaging` (ISBI).
   Break ties by contribution type, evidence shape, reviewer community, and the current
-  official CFP from bmvc2026.bmva.org.
+  official CFP from bmvc2027.bmva.org.
 
 ## What distinguishes this venue from its closest siblings
 
@@ -75,9 +75,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://bmvc2026.bmva.org/
+- Official pages: next edition https://bmvc2027.bmva.org/ (38th BMVC, Bath, September 13-16, 2027; all paper dates still "TBC"); latest published rules https://bmvc2026.bmva.org/calls/call-for-papers/ and https://bmvc2026.bmva.org/authors/author-guidelines/ (all read 2026-12-27).
+- Verified essentials for BMVC 2026 (Lancaster, November 23-26, 2026; abstract due May 22, paper and supplement May 29, 2026):
+  - Length: 14 pages in the BMVC template including figures and tables, references excluded.
+  - Review: double-blind on OpenReview, at least three reviewers, with a rebuttal period; authors commit to reviewing a proportional number of papers.
+  - Dual submission: no work with 20 percent or more overlap under review elsewhere; arXiv preprints are not prior publication.
+  - At least one author registers and attends; BMVA publishes the proceedings and authors keep copyright.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: OpenReview in 2026; re-check for 2027.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

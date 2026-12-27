@@ -105,6 +105,13 @@ noisy, print both numbers and make the trade-off the story — condition-depende
 behavior is a *finding* in a field about acoustic variability, and hiding it is
 the reviewer-trust equivalent of a failed significance test.
 
+## What the 2027 author guidelines ask for
+
+Interspeech 2027 publishes advisory guidelines (missing one is "not necessarily grounds for
+rejection"): stated claims and limitations, a measure of significance or confidence intervals,
+parameter counts, computing infrastructure and average runtime, hyperparameter ranges and selection
+criteria, final results on held-out data, split details, and a reason for using non-public data.
+
 ## Pre-submission experiment audit
 
 ```text
@@ -131,4 +138,4 @@ the reviewer-trust equivalent of a failed significance test.
 
 Metric conventions are community law rather than CFP text and move slowly, but
 challenge editions and recipe baselines roll every year — re-anchor at design
-time (sources logged in `resources/official-source-map.md`, re-verified 2026-11-24).
+time (sources logged in `resources/official-source-map.md`, re-verified 2026-12-27).

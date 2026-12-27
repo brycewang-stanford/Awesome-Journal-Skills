@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: data mining algorithms, pattern discovery, graph mining, anomaly detection, and applied analytics.
 - Distinctive fingerprint for reviewer calibration: data, mining, algorithms, pattern, discovery, graph, anomaly, detection, applied, analytics, venue-specific, contribution.
-- Official anchor domain: www.computer.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: icdm2026.neu.edu.cn for the 2026 edition (the host site changes every year; www.computer.org holds the proceedings). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -46,7 +46,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - **Sponsorship.** **IEEE**-sponsored data-mining flagship; distinguish from **SDM** (**SIAM**-sponsored) and **KDD** (**ACM**).
 - **Routing.** Topic scope across ICDM/SDM/KDD overlaps heavily; route by **community, cycle, and paper format** rather than prestige.
-- **Center of gravity.** Algorithmic data-mining contributions with strong empirical evaluation; applied/industrial tracks fit KDD's applied-data-science lane.
+- **Center of gravity.** Algorithmic data-mining contributions with strong empirical evaluation; since 2026 ICDM also has its own Applied Track, so compare it with KDD's applied-data-science lane.
 
 ## ICDM-specific routing detail
 
@@ -72,7 +72,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.computer.org/csdl/proceedings/icdm
+- Official call: http://icdm2026.neu.edu.cn/CallforResearchTrack/list.htm (depth-pack source map, verified 2026-11-24; re-read 2026-12-27); proceedings: https://www.computer.org/csdl/proceedings/icdm
+- Verified essentials for ICDM 2026 (Shenyang, November 12-15, 2026, now held), as of 2026-11-24; no official ICDM 2027 call was found:
+  - At most 10 pages in IEEE two-column format, references and appendices included; longer papers are rejected without review.
+  - The Research Track is triple-blind; the Applied Track, new in 2026, is single-blind. A paper goes to one track only.
+  - A reproducibility checklist is required at submission. The calls describe no rebuttal.
+  - Do not post or publicize the paper on preprint servers during review; a preprint posted before submission may stay.
+- For the full workflow install `icdm-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
@@ -96,7 +102,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ICDM's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ICDM's bar, compare against `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` / `siam-international-conference-on-data-mining` / `acm-international-conference-on-information-and-knowledge-management` / `acm-international-conference-on-web-search-and-data-mining`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

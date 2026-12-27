@@ -1,20 +1,20 @@
 ---
 name: journal-of-high-energy-physics
-description: Use when targeting Journal of High Energy Physics (JHEP) or deciding whether a high-energy physics manuscript fits this author-formatted, open-access SISSA/Springer venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Journal of High Energy Physics (JHEP) or deciding whether a high-energy physics manuscript fits this open-access, SCOAP3-funded SISSA/Springer venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Journal of High Energy Physics (journal-of-high-energy-physics)
 
 ## Journal positioning
 
-JHEP is published by SISSA (Scuola Internazionale Superiore di Studi Avanzati) in partnership with Springer, fully open access, and is one of the highest-volume primary venues for the high-energy physics community. Its defining character is fast, author-formatted publication of technically complete work across the full HEP spectrum: formal/string theory, quantum field theory, particle phenomenology, collider and experimental HEP, and aspects of cosmology and gravity that connect to fundamental interactions. JHEP rewards correctness, completeness, and technical depth over headline novelty — it is the working journal where a community deposits the full derivation, not a glamour venue that demands broad impact. There is no length limit; long, detailed papers with full appendices are normal and expected. Readership is specialist theorists and phenomenologists who read on arXiv and value reproducible calculations. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JHEP/SISSA site.
+JHEP is owned by SISSA (Scuola Internazionale Superiore di Studi Avanzati), which runs peer review and production, and is published by Springer. It is fully open access, funded by SCOAP3 since 2014, and is one of the highest-volume primary venues for the high-energy physics community. Its defining character is fast publication of technically complete work across the full HEP spectrum: formal/string theory, quantum field theory, particle phenomenology, collider and experimental HEP, and aspects of cosmology and gravity that connect to fundamental interactions. JHEP rewards correctness, completeness, and technical depth over headline novelty — it is the working journal where a community deposits the full derivation, not a glamour venue that demands broad impact. The author pages set no page limit, so long papers with full appendices are normal, but length must be appropriate to the content and editors may recommend shortening. Readership is specialist theorists and phenomenologists who read on arXiv and value reproducible calculations. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JHEP/SISSA site.
 
 ## When to trigger
 
 - The author names JHEP as the target venue for a complete HEP theory, phenomenology, or experimental-interpretation paper.
 - A manuscript is a full, technically detailed calculation (amplitudes, effective field theory, holography, SUSY/string constructions, BSM phenomenology) and the author is choosing between JHEP, Physical Review D, and Physical Review Letters.
 - A paper is too long and detailed for a Letter and is aimed at the specialist HEP community rather than a broad-physics audience.
-- The author needs JHEP's author-formatting (JHEP LaTeX class), open-access, and arXiv-first conventions, plus desk-reject criteria, before submission.
+- The author needs JHEP's LaTeX (`jheppub` package), open-access, and arXiv-first conventions, plus desk-reject criteria, before submission.
 
 ## Scope & topic fit
 
@@ -32,24 +32,29 @@ JHEP is published by SISSA (Scuola Internazionale Superiore di Studi Avanzati) i
 - Phenomenology must use current data and realistic constraints (e.g., latest LHC limits, relic-density and direct-detection bounds), with explicit treatment of uncertainties and assumptions.
 - Numerical and Monte Carlo results must specify tools, versions, settings, and statistical treatment so they can be reproduced.
 - New formal results should be checked against established limits, dualities, or independent methods where possible.
-- arXiv posting is standard practice; the submitted version should match the arXiv version, and data/code underlying numerical results should be available on request or deposited.
+- An arXiv identifier is required to submit; the submitted version should match the arXiv version. Data files and code should sit in a suitable repository, ideally with a DOI, and be cited in the article.
 
 ## Structure & house style
 
-- JHEP uses its own JHEP LaTeX document class; manuscripts are author-formatted and the accepted version is published largely as the author typesets it.
-- There is no length limit — completeness is preferred over compression; long technical appendices are normal and welcome.
+- JHEP prefers LaTeX prepared with its Overleaf template or the `jheppub` package; other styles are accepted but slow production. Accepted papers are typeset in JHEP style by the journal and returned to the author as proofs.
+- No page limit is stated; long technical appendices are normal, but the journal strongly encourages conciseness and weighs scientific interest against length.
 - Standard structure is flexible (Introduction, technical sections, Conclusions, Appendices); section organization follows the logic of the calculation rather than a fixed template.
 - Equations, conventions, and notation must be defined explicitly and used consistently; this is a major referee focus.
-- References follow the JHEP/SPIRES-INSPIRE conventions; use INSPIRE-HEP citation keys and complete bibliographic data.
-- Abstracts are unstructured and should state the setup, the technical result, and its consequence for the field concisely.
+- References are numbered in order of citation, in square brackets, with one work per item and complete data (title, journal, arXiv number); INSPIRE-HEP exports are a convenient source.
+- Abstracts are unstructured, must fit on the first page, should avoid formulae and references, and should state the setup, the technical result, and its consequence for the field concisely.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "JHEP author guidelines" / "JHEP submission" and follow the current SISSA/Springer version.
-- Re-check the JHEP LaTeX class requirement and current author-formatting rules; confirm figure, table, and appendix conventions.
-- Re-check the open-access / article-processing-charge terms and any waiver or membership arrangements that apply.
-- Re-check data-availability, code-availability, and competing-interests requirements; confirm arXiv/preprint policy and INSPIRE citation conventions.
+- Official author guidelines: https://jhep.sissa.it/jhep/help/JHEP/JHEP_author.jsp and https://jhep.sissa.it/jhep/help/helpLoader.jsp?pgType=about (read 2026-12-27); the Springer page https://link.springer.com/journal/13130 was seen only as a search rendering.
+- Verified essentials, as of that date:
+  - Submit through the SISSA site with an arXiv identifier and keywords from the JHEP keyword list, which are used to assign the editor and cannot be changed later (one keyword for experimental papers, two to four for theory and phenomenology). You also select a data- and code-availability statement in the submission form. Springer describes the review as single-blind.
+  - No numeric page or abstract word limit is stated (see house style above).
+  - AI-assisted technology used in preparing the manuscript must be declared in detail, in the methods or acknowledgments.
+  - Open access is funded by SCOAP3; the pages read mention no author charge. Revisions are due within 90 days (major) or 30 days (minor), and a reply to the referee report is mandatory.
+- Machine-learning papers must centre on a physics problem; code papers must make a clear physics point.
+- Have an ORCID iD ready: it is required at the proof stage of accepted papers.
+- Re-check competing-interests wording on the Springer page, which could not be read.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -57,7 +62,7 @@ JHEP is published by SISSA (Scuola Internazionale Superiore di Studi Avanzati) i
 - [ ] One sentence — the technical result of this paper and where it sits in the HEP literature.
 - [ ] The calculation/analysis is complete and reproducible from the main text plus appendices; conventions are fixed.
 - [ ] Phenomenology uses current experimental constraints with explicit uncertainty treatment, or formal results are checked against known limits.
-- [ ] The manuscript is typeset in the JHEP LaTeX class with INSPIRE-style references.
+- [ ] The manuscript uses the JHEP template or `jheppub` package, with numbered, complete references.
 - [ ] The arXiv version matches the submission; underlying numerical data/code is available.
 - [ ] The paper is positioned against recent JHEP / Phys. Rev. D work on the same problem.
 
@@ -84,6 +89,6 @@ JHEP is published by SISSA (Scuola Internazionale Superiore di Studi Avanzati) i
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is the calculation/analysis complete, technically correct, and reproducible, with current constraints or limit checks?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <JHEP LaTeX class / open-access charge / data-code availability / arXiv & INSPIRE conventions>
+[Official items to re-check] <arXiv identifier / JHEP keywords / template / data-code citation / AI-use declaration>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

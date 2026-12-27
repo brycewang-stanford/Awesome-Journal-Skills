@@ -12,9 +12,9 @@
 | **创刊** | 1989 |
 | **ISSN** | 1003-5656 · CN 51-1312/F |
 | **周期** | 月刊 |
-| **收录/地位** | CSSCI · 北大中文核心 |
+| **收录/地位** | CSSCI（2023–2024） · 北大中文核心（2023 年版） |
 | **官网** | [jjxj.swufe.edu.cn](https://jjxj.swufe.edu.cn/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`economist-cn`](../Chinese-SocialScience-Journal-Skills/skills/economist-cn/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

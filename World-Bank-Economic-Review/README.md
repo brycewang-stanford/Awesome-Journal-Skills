@@ -11,9 +11,9 @@
 | **Publisher** | Oxford University Press (for the World Bank) |
 | **Founded** | 1986 |
 | **ISSN** | 0258-6770 (print) · 1564-698X (online) |
-| **Frequency** | 3 issues/year |
+| **Frequency** | Quarterly |
 | **Official** | [academic.oup.com](https://academic.oup.com/wber) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`world-bank-economic-review`](../English-SocialScience-Journal-Skills/skills/world-bank-economic-review/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

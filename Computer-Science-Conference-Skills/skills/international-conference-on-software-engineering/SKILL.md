@@ -62,9 +62,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conf.researchr.org/series/icse
+- Official call: https://conf.researchr.org/track/icse-2028/icse-2028-papers (facts below from the `icse-skills` source map, verified 2026-11-24; the call and its dates re-read 2026-12-27). Series page: https://conf.researchr.org/series/icse
+- **ICSE 2028:** 50th edition, Waikoloa, Hawaii, main conference May 3-5, 2028. Single submission cycle: mandatory abstract June 23, 2027, paper June 30, 2027 (AoE), as the call read on 2026-12-27. The `icse-skills` map still records June 24 and July 1; use the live call. ICSE 2027 has closed; the two-cycle calendar of 2025-2026 no longer applies.
+- **Length and format:** 10 pages of main text including figures, tables, and appendices, plus 2 pages of references only; ACM `sigconf` with `review,anonymous`. ICSE 2027 used the IEEE template, so check the template every year.
+- **Review:** double-anonymous; five criteria (novelty, rigor, relevance, verifiability and transparency, presentation); Accept / Major Revision / Reject; papers whose initial reviews are all negative are rejected before the response phase. Each submission must nominate one qualified potential reviewer.
+- **Required conduct:** share artifacts or explain in the paper why not; disclose AI-generated content in the Acknowledgements; fabricated references are desk-rejected.
+- For the full workflow install `icse-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: HotCRP; the ICSE 2028 call still said the site "will be available soon" on 2026-12-27.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

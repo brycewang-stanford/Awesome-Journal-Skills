@@ -1,6 +1,6 @@
 ---
 name: aeri-literature-positioning
-description: Use when positioning the contribution of an American Economic Review: Insights (AER: Insights) short-format manuscript against the closest published work in one or two tight paragraphs. Stakes the gap concisely; it does not write the full literature review (there is no room for one).
+description: "Use when positioning the contribution of an American Economic Review: Insights (AER: Insights) short-format manuscript against the closest published work in one or two tight paragraphs. Stakes the gap concisely; it does not write the full literature review (there is no room for one)."
 ---
 
 # Literature Positioning — Compressed (aeri-literature-positioning)

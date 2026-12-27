@@ -15,7 +15,7 @@
       "name": "ieee-sp-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve IEEE S&P-specific skills for security/privacy conference submission strategy, grounded in the official S&P 2027 Call for Papers, cycle deadline pages, the S&P 2026 artifact-evaluation pages, and the IEEE TC on Security and Privacy site.",
+      "description": "Twelve IEEE S&P-specific skills for security/privacy conference submission strategy, grounded in the official S&P 2027 Call for Papers, cycle deadline pages, the S&P 2027 artifact-evaluation page, and the IEEE TC on Security and Privacy site.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

@@ -1,7 +1,7 @@
 # Awesome Journal Skills (AJS)
 
 <p align="center">
-  <img src="assets/banner-zh.png" alt="Awesome Journal Skills (AJS)：4202 个 Agent Skill、303 个 Pack、747 个期刊与会议 venue" width="100%">
+  <img src="assets/banner-zh.png" alt="Awesome Journal Skills (AJS)：4202 个 Agent Skill、303 个 Pack、758 个期刊与会议 venue" width="100%">
 </p>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -92,7 +92,7 @@
     <a href="#-skill-pack-一览">📚 Skill Pack 一览</a> ·
     <a href="#-如何使用">⚡ 如何使用</a> ·
     <a href="showcase/README.md">🧪 自动实证 Showcase（真实运行证据）</a> ·
-    <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue 索引（747 个 venue，机读表）</a> ·
+    <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue 索引（758 个 venue，机读表）</a> ·
     <a href="#-路线图">🗺 路线图</a> ·
     <a href="README.en.md">🌐 English</a>
   </sub>
@@ -379,7 +379,7 @@
 用 rt-journal-match：这是我的摘要，该投哪几本、按什么顺序投？
 ```
 
-它会先给稿子画像，再从 **747 本刊/会**的索引里排出 reach / match / safe 三档，并提前写好改投阶梯。
+它会先给稿子画像，再从 **758 本刊/会**的索引里排出 reach / match / safe 三档，并提前写好改投阶梯。
 
 选刊的检索环节不是自说自话，而是**一条可以自己跑的命令**：
 
@@ -388,11 +388,11 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
         --discipline economics/labor --lane empirical --top 15
 ```
 
-评测打的就是这条命令走的同一段代码——1738 篇论文的 gold set 切成调参一半、报数一半，**只给标题**这种最苛刻的问法，留出集 recall@10 = 65.7%；贴上摘要（作者真正会做的事）是 71.9%，给对学科是 77.7%（[`eval/RESULTS.md`](shared-resources/journal-selection/eval/RESULTS.md)）。每本刊/会有**两套词表**：一套来自这个仓库自己写的流程散文，一套来自它实际发表过的文章标题——后者是 2026-08 新增的，只它一项就把标题检索从 46.3% 抬到 65.7%，并把「真实 venue 在任何深度都检索不到」的比例从 15% 压到 3.8%。检索只负责**给出该读哪几本**，投不投仍要打开每本刊自己的 pack 和 source-map 来判断。
+评测打的就是这条命令走的同一段代码——1738 篇论文的 gold set 切成调参一半、报数一半，**只给标题**这种最苛刻的问法，留出集 recall@10 = 65.4%；贴上摘要（作者真正会做的事）是 73.3%，给对学科是 77.7%（[`eval/RESULTS.md`](shared-resources/journal-selection/eval/RESULTS.md)）。每本刊/会有**两套词表**：一套来自这个仓库自己写的流程散文，一套来自它实际发表过的文章标题——后者是 2026-08 新增的，只它一项就把标题检索从 45.3% 抬到 65.4%，并把「真实 venue 在任何深度都检索不到」的比例从 15% 压到 3.8%。检索只负责**给出该读哪几本**，投不投仍要打开每本刊自己的 pack 和 source-map 来判断。
 
 定了阶梯还可以算账：`rt-ladder-ev` 把「先冲顶刊再降级」和「直接从第二档起投」换算成月数与最终发出去的概率——真正吃掉一年的是**顺序**，不是某一本刊。
 
-> **只想找某一本刊？**[**CATALOG.md**](CATALOG.md) 按学科列出全部 747 本刊/会，每本都标注了要安装的插件名（机器可读版：[`catalog.json`](catalog.json)）。
+> **只想找某一本刊？**[**CATALOG.md**](CATALOG.md) 按学科列出全部 758 本刊/会，每本都标注了要安装的插件名（机器可读版：[`catalog.json`](catalog.json)）。
 
 ### 🧭 目录
 
@@ -450,7 +450,7 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
 |  |  |  |  |
 |---|---|---|---|
 | [Kuaiji-Yu-Jingji-Yanjiu/](Kuaiji-Yu-Jingji-Yanjiu/)<br><sub>《会计与经济研究》</sub> | [Kuaiji-Yanjiu/](Kuaiji-Yanjiu/)<br><sub>《会计研究》</sub> | [Yatai-Jingji/](Yatai-Jingji/)<br><sub>《亚太经济》</sub> | [Shenji-Yu-Jingji-Yanjiu/](Shenji-Yu-Jingji-Yanjiu/)<br><sub>《审计与经济研究》</sub> |
-| [Shenji-Yanjiu/](Shenji-Yanjiu/)<br><sub>《审计研究》</sub> | [Zhongguo-Kexueyuan-Yuankan/](Zhongguo-Kexueyuan-Yuankan/)<br><sub>《中国科学院院刊》</sub> | [Jingji-Guanli/](Jingji-Guanli/)<br><sub>《经济管理》</sub> | [Kuaiji-Pinglun/](Kuaiji-Pinglun/)<br><sub>《会计评论》</sub> |
+| [Shenji-Yanjiu/](Shenji-Yanjiu/)<br><sub>《审计研究》</sub> | [Zhongguo-Kexueyuan-Yuankan/](Zhongguo-Kexueyuan-Yuankan/)<br><sub>《中国科学院院刊》</sub> | [Jingji-Guanli/](Jingji-Guanli/)<br><sub>《经济管理》</sub> | [Kuaiji-Pinglun/](Kuaiji-Pinglun/)<br><sub>《中国会计评论》</sub> |
 | [Jingjixue-Jikan/](Jingjixue-Jikan/)<br><sub>《经济学（季刊）》</sub> | [Zhongguo-Jingji-Wenti/](Zhongguo-Jingji-Wenti/)<br><sub>《中国经济问题》</sub> | [Zhongguo-Gongye-Jingji/](Zhongguo-Gongye-Jingji/)<br><sub>《中国工业经济》</sub> | [Gonggong-Guanli-Pinglun/](Gonggong-Guanli-Pinglun/)<br><sub>《公共管理评论》</sub> |
 | [Zhongguo-Nongcun-Jingji/](Zhongguo-Nongcun-Jingji/)<br><sub>《中国农村经济》</sub> | [Zhongguo-Nongcun-Guancha/](Zhongguo-Nongcun-Guancha/)<br><sub>《中国农村观察》</sub> | [Zhongguo-Ruan-Kexue/](Zhongguo-Ruan-Kexue/)<br><sub>《中国软科学》</sub> | [Guanli-Xuebao/](Guanli-Xuebao/)<br><sub>《管理学报》</sub> |
 | [Zhongguo-Guanli-Kexue/](Zhongguo-Guanli-Kexue/)<br><sub>《中国管理科学》</sub> | [Zhongguo-Xingzheng-Guanli/](Zhongguo-Xingzheng-Guanli/)<br><sub>《中国行政管理》</sub> | [Jinrong-Pinglun/](Jinrong-Pinglun/)<br><sub>《金融评论》</sub> | [Jingji-Shehui-Tizhi-Bijiao/](Jingji-Shehui-Tizhi-Bijiao/)<br><sub>《经济社会体制比较》</sub> |
@@ -791,7 +791,7 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
   <a href="Chinese-SocialScience-Journal-Skills/skills/accounting-and-economics-research/"><img src="assets/covers/accounting-and-economics-research.png" alt="《会计与经济研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/auditing-and-economics-research/"><img src="assets/covers/auditing-and-economics-research.png" alt="《审计与经济研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/auditing-research/"><img src="assets/covers/auditing-research.png" alt="《审计研究》" width="100"></a>
-  <a href="Chinese-SocialScience-Journal-Skills/skills/china-accounting-review/"><img src="assets/covers/china-accounting-review.png" alt="《会计评论》" width="100"></a>
+  <a href="Chinese-SocialScience-Journal-Skills/skills/china-accounting-review/"><img src="assets/covers/china-accounting-review.png" alt="《中国会计评论》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/tax-research/"><img src="assets/covers/tax-research.png" alt="《税务研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/journal-of-quantitative-technological-economics/"><img src="assets/covers/journal-of-quantitative-technological-economics.png" alt="《数量经济技术经济研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/bulletin-of-chinese-academy-of-sciences/"><img src="assets/covers/bulletin-of-chinese-academy-of-sciences.png" alt="《中国科学院院刊》" width="100"></a>
@@ -1623,7 +1623,7 @@ cd awesome-journal-skills
 | 双重机器学习 (DML) | [教育回报的 DML 估计](showcase/dml-returns-to-schooling/README.md) | 0.074（灵活控制基准） |
 
 **投稿前打磨也有证据层**（2026-11-23）：
-- [植入缺陷基准](showcase/presubmission-benchmark/RESULTS.md)：在 6 个 venue 家族中，确定性预检抓到 45/47 处机械缺陷，干净对照零误报；审稿模拟以"主要意见"抓到 23/24 处实质缺陷，预检的 2 处已知盲区也全部补上。
+- [植入缺陷基准](showcase/presubmission-benchmark/RESULTS.md)：在 6 个 venue 家族中，确定性预检抓到 45/47 处机械缺陷，6 篇合成对照稿零误报（另在 12 篇未见过的真实预印本上测试，45 条 FAIL 中 3 条为误报）；审稿模拟以"主要意见"抓到 23/24 处实质缺陷，预检的 2 处已知盲区也全部补上。
 - [真实预印本全流程](showcase/presubmission-real-preprint/README.md)：对 arXiv:2611.21070 按 AER: Insights 跑完整流程，并把这次运行暴露的预检问题逐条修复。
 
 ---
@@ -1726,7 +1726,7 @@ cp -R awesome-journal-skills/Economic-Research-Journal-Skills/skills/er-* ~/.cla
 
 希望优先把某本升级为深度包，请提 issue 或 PR 补充。
 
-数据来源：[RePEc / IDEAS 经济学聚合排名](https://ideas.repec.org/top/top.journals.all.html)、[FT50](https://guides.lib.purdue.edu/ft50) + [UTD24](https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals) + [ABS AJG 2024](https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024)、[CSSCI 2023–2024 来源期刊目录](https://rwskc.zust.edu.cn/__local/C/2D/AB/B2AE8C5DC9C1A75618611EE3F00_2F8A1CF6_3DC4D.pdf) + [FMS 高质量期刊 2025 版](https://www.fms-journal.net/news/2720)。
+数据来源：[RePEc / IDEAS 经济学聚合排名](https://ideas.repec.org/top/top.journals.all.html)、[FT50](https://libguides.mcmaster.ca/ft-top50)（2026 年 4 月修订版） + [UTD24](https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals) + [ABS AJG 2024](https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024)、[CSSCI 2023–2024 来源期刊目录](https://rwskc.zust.edu.cn/__local/C/2D/AB/B2AE8C5DC9C1A75618611EE3F00_2F8A1CF6_3DC4D.pdf) + [FMS 高质量期刊 2025 版](https://www.fms-journal.net/news/2720)。
 
 ### 收录期刊 —— 均已以广度合集形态落地
 
@@ -2146,7 +2146,7 @@ cp -R awesome-journal-skills/Economic-Research-Journal-Skills/skills/er-* ~/.cla
 #### 会计 / 审计 / 其他经管交叉 (20)
 
 1. 《会计研究》
-2. 《会计评论》
+2. 《中国会计评论》
 3. 《审计研究》
 4. 《审计与经济研究》
 5. 《会计与经济研究》

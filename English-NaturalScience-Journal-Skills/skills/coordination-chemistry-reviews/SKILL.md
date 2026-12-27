@@ -38,7 +38,7 @@ Coordination Chemistry Reviews (CCR) is an Elsevier journal devoted to authorita
 
 - CCR reviews are comprehensive and structured around the logic of the theme; re-check current length, figure, and reference expectations on the live Elsevier site.
 - A clear narrative arc is expected: framing and scope, organized survey of the evidence, critical assessment, and outlook with open questions.
-- Figures are often original syntheses — schemes, structures, and comparison plots — that organize the field; reproduced figures require permissions per Elsevier policy.
+- Figures should mostly be original syntheses — schemes, structures, and comparison plots — that organize the field (the guide, in its 2024 version, asks for at least 70% new artwork); reproduced figures require permission.
 - Reference lists are extensive and current; the review is expected to be an authoritative entry point to the coordination-chemistry literature on its theme.
 - Schemes and structures must be chemically precise, with correct coordination geometries, oxidation states, and stereochemistry.
 - The abstract and introduction must define the scope and explain why the theme merits a critical review now.
@@ -46,9 +46,14 @@ Coordination Chemistry Reviews (CCR) is an Elsevier journal devoted to authorita
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Coordination Chemistry Reviews guide for authors" and follow the current Elsevier version.
-- Confirm the review-article expectations and whether a proposal or pre-submission inquiry to the editors is advised for the topic and scope.
-- Re-check current length, figure, and reference expectations, and figure-permission/reproduction requirements (RightsLink).
+- Official author guidelines: https://www.sciencedirect.com/journal/coordination-chemistry-reviews/publish/guide-for-authors (ScienceDirect refuses automated reads; read 2026-12-27 as an archive snapshot of 2024-01-07 and a search rendering of the current page).
+- Verified essentials (the artwork rule comes from the 2024 snapshot only, so re-check it):
+  - Reviews may be invited or unsolicited; the snapshot does not ask for a proposal first. Other types listed are plenary contributions from selected conferences, letters to the editor, and book reviews.
+  - Single-anonymized review, typically by at least two reviewers after an editor's screen.
+  - At least 70% of the artwork should be newly created; if not, justify it in the cover letter.
+  - Abstract up to 250 words, keywords (up to 6 in the 2024 snapshot; a search rendering of the current guide says 1 to 7), and mandatory Highlights (3-5 bullets, 85 characters each). A graphical abstract is encouraged but optional.
+  - Generative-AI use in writing must be declared in a section before the References, and the current guide (search rendering) does not allow generative AI to create or alter images. No length limit was found. The open access fee was listed at USD 5,450 (search rendering of the journal's Insights page); confirm it.
+- Re-check figure-permission requirements for anything reproduced.
 - Re-check competing-interests, funding, author-contributions (CRediT), data/declaration, and AI-use disclosure requirements per Elsevier policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -67,7 +72,7 @@ Coordination Chemistry Reviews (CCR) is an Elsevier journal devoted to authorita
 - An unfocused or overly broad survey lacking a coherent coordination-chemistry thesis, or a topic already covered by a recent CCR review.
 - A literature catalogue that lists work without critical weighing, synthesis, or outlook.
 - A review where coordination chemistry is peripheral rather than the organizing principle.
-- Inaccurate attribution, faithfully mis-represented structures/mechanisms, or missing figure permissions.
+- Inaccurate attribution, misrepresented structures or mechanisms, or missing figure permissions.
 
 ## Re-routing decision
 

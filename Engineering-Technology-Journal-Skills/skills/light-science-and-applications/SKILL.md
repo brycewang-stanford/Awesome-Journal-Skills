@@ -1,6 +1,6 @@
 ---
 name: light-science-and-applications
-description: Use when targeting Light: Science & Applications or deciding whether a photonics manuscript fits this venue. Encodes the journal's fit, the Nature-Portfolio significance bar, optical-measurement rigor, open-access house style, the Light-vs-Optica-vs-review routing, official-submission re-check, and desk-reject heuristics.
+description: "Use when targeting Light: Science & Applications or deciding whether a photonics manuscript fits this venue. Encodes the journal's fit, the Nature-Portfolio significance bar, optical-measurement rigor, open-access house style, the Light-vs-Optica-vs-review routing, official-submission re-check, and desk-reject heuristics."
 ---
 
 # Light: Science & Applications (light-science-and-applications)
@@ -23,7 +23,7 @@ Science & Applications submission guidelines on the Nature Portfolio site.
 
 - The author names Light: Science & Applications for a photonics result and wants a
   fit/framing and significance check.
-- A strong photonics result must be re-framed from an OSA-community/specialty
+- A strong photonics result must be re-framed from an Optica-community/specialty
   perspective into Nature-style significance and broad-readership framing.
 - The author is choosing between Light, `optica`, and `laser-and-photonics-reviews`,
   or between Light and `nature-photonics` / `nature-communications`.
@@ -62,9 +62,8 @@ Science & Applications submission guidelines on the Nature Portfolio site.
 
 ## Structure & house style
 
-- Nature-Portfolio article structure with a significance-forward abstract and
-  introduction; re-check the current article types and length/format on the live
-  guide.
+- Articles run Introduction, Results, Discussion, Materials and methods, with a
+  significance-forward abstract and introduction; there is no Letter type in the guide.
 - The introduction must establish the broad-significance gap and the conceptual stakes
   before the technical development, in accessible language.
 - Main display items are load-bearing and curated: quantitative figures with controls,
@@ -79,10 +78,23 @@ Science & Applications submission guidelines on the Nature Portfolio site.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Nature-Portfolio anchors,
   then cite the current Light: Science & Applications guidelines page you checked.
-- Search the live site for "Light Science Applications submission guidelines" and
-  follow the current Nature-Portfolio submission system.
-- Re-check article types, length/format expectations, and the abstract/significance
-  requirements.
+- Official author guidelines: <https://www.nature.com/documents/lsa-gta.pdf> and
+  <https://www.nature.com/lsa/open-access> (nature.com was unavailable to automated reading;
+  the guide, revised 2023-10-31, was read 2026-12-27 as the archive snapshot of 2025-05-03, and
+  the charge comes from a 2026-12-27 search rendering).
+- Verified essentials, as of those dates:
+  - Article: about 6,000 words excluding abstract, references, figures, and tables; up to 50
+    references; unstructured abstract up to 250 words. Review Article: 6,000 words, 100
+    references. Perspective: 2,000 words, 20 references. Word limits are guidance only.
+  - Single-blind review. A cover letter with set statements, author contributions, a
+    conflict-of-interest statement, and (for original research) a data availability
+    statement are required.
+  - Fully open access under CC BY; the APC is set at the acceptance date. The search rendering
+    showed GBP 2,890 / USD 4,290 / EUR 3,190 for articles and reviews; a second check could
+    not open the fee page, so confirm the amount there.
+- Re-check article types, length/format expectations, and the abstract requirements; the
+  guide asks for no separate significance statement, so make that case in the abstract,
+  introduction, and cover letter.
 - Confirm the data-availability statement, code-availability, and any reporting-summary
   requirements of Nature Portfolio.
 - Re-check the open-access article-processing charge, licensing, ORCID,
@@ -111,7 +123,7 @@ Science & Applications submission guidelines on the Nature Portfolio site.
 
 ## Re-routing decision
 
-- High-impact concise photonics framed for the OSA community → `optica`.
+- High-impact concise photonics framed for the Optica (formerly OSA) community → `optica`.
 - Authoritative review or review-leaning original photonics → `laser-and-photonics-reviews`.
 - Complete but narrower photonics result → Optics Express / Optics Letters / Photonics Research (Optica Publishing Group specialty titles).
 - Broadest cross-disciplinary significance → `nature-photonics` or `nature-communications` / `science-advances`.

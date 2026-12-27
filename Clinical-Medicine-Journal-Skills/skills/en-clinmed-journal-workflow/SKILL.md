@@ -36,7 +36,7 @@ only — not clinical, diagnostic, or regulatory advice.
 |---|---|
 | General internal-medicine trial / comparative effectiveness | `jama-internal-medicine` |
 | Oncology clinical trial / practice-changing | `jama-oncology` / `annals-of-oncology` |
-| Authoritative oncology review | `nature-reviews-clinical-oncology` |
+| Authoritative narrative oncology review or comment (mostly invited; propose by synopsis) | `nature-reviews-clinical-oncology` |
 | Cardiology specialty study | `jama-cardiology` |
 | Neurology clinical study | `jama-neurology` |
 | Neuroscience-to-clinical brain disorders, mechanism + clinical | `brain` |
@@ -63,11 +63,24 @@ only — not clinical, diagnostic, or regulatory advice.
 | Confusable targets | Decision rule |
 |---|---|
 | A JAMA Network specialty title vs the general big-four (NEJM/JAMA/Lancet/BMJ in the natural-science bundle) | A practice-changing, broadly significant trial may belong at the general venue; a strong specialty-relevant result routes to the JAMA Network / Lancet specialty title. |
-| `jama-oncology` vs `annals-of-oncology` | Route by audience and society fit (JAMA Network vs ESMO) and re-check current scopes; both take high-quality oncology clinical research. |
+| `jama-oncology` vs `annals-of-oncology` | Route by audience and society fit (JAMA Network vs ESMO) and re-check current scopes; both take high-quality oncology clinical research. Annals does not consider single-biomarker studies, or phase I reports without translational components unless response rates are exceptional. |
 | `journal-of-the-american-society-of-nephrology` vs `kidney-international` | Both are top nephrology venues (ASN vs ISN); route by society fit and emphasis and re-check current scopes. |
 | `journal-of-hepatology` vs `hepatology` | EASL vs AASLD flagships; route by society fit and audience and re-check current scopes. |
 | `the-lancet-psychiatry` vs `jama-psychiatry` | Both are top psychiatry venues; route by family fit (Lancet vs JAMA Network) and the framing/audience. |
-| Specialty journal vs `the-lancet-public-health` | A population-health/policy intervention routes to public health; a disease-specific clinical result routes to the specialty journal. |
+| Specialty journal vs `the-lancet-public-health` | A population-health/policy intervention routes to public health; a disease-specific clinical result routes to the specialty journal. The Lancet Public Health is fully open access, with a charge on acceptance; the other Lancet titles here are hybrid. |
+
+## Gates that can change the ranking
+
+From the journal profiles, as checked on 2026-12-27 (most from archive snapshots). Open the
+profile for the source, then confirm on the live page.
+
+| Gate | Journals |
+|---|---|
+| Old author pages are out of date | `american-journal-of-respiratory-and-critical-care-medicine` (Oxford University Press since 2026, not atsjournals.org), `hepatology` (Wolters Kluwer since January 2023, not Wiley), `anesthesiology` (Wolters Kluwer, not pubs.asahq.org), `journal-of-the-american-society-of-nephrology` (Wolters Kluwer platform) |
+| Proposal or inquiry needed first | `nature-reviews-clinical-oncology` (synopsis), `anesthesiology` (meta-analyses, reviews, Special Articles), `brain` (Reviews and Updates) |
+| Meta-analyses not considered | `brain`, `nature-reviews-clinical-oncology` |
+| Case reports not considered | `american-journal-of-obstetrics-and-gynecology`, `anesthesiology`, `arthritis-and-rheumatology` (stand-alone), `journal-of-clinical-endocrinology-and-metabolism` |
+| Publication or page charges without choosing open access | `american-journal-of-respiratory-and-critical-care-medicine`, `journal-of-clinical-endocrinology-and-metabolism`, `journal-of-the-american-society-of-nephrology`, `kidney-international`; possibly `arthritis-and-rheumatology` (unconfirmed) |
 
 ## Decision rules
 
@@ -81,8 +94,10 @@ only — not clinical, diagnostic, or regulatory advice.
 - **Specialty fit beats prestige.** A strong nephrology or rheumatology result is often
   better served by the society specialty flagship than by a general journal that will
   desk-reject for limited general interest.
-- **Review vs primary.** Nature Reviews Clinical Oncology and similar are largely
-  invited/commissioned — propose, do not submit unsolicited primary data.
+- **Review vs primary.** Nature Reviews Clinical Oncology invites most of its articles but
+  considers synopsis proposals for Review-type and Comment-type articles. Send the synopsis,
+  not a full manuscript. It does not publish original research, case studies, systematic
+  reviews, or meta-analyses; route those to a primary-research venue.
 - **Ethics, consent, and disclosures** (IRB approval, informed consent, ICMJE COI and
   authorship, data sharing) are gating items at every clinical venue.
 - Always enter the single-journal skill's official-submission checklist before

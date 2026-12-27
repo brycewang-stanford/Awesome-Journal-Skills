@@ -1,6 +1,6 @@
 ---
 name: jwe-heterogeneity
-description: Use when a 《世界经济》 (The Journal of World Economy) manuscript's heterogeneity is thin (e.g. only east/central/west) — slicing instead by internationally-meaningful margins: exposure intensity, firm trade type, destination / partner country, and trade margins. Use after the main effect and channel are established.
+description: "Use when a 《世界经济》 (The Journal of World Economy) manuscript's heterogeneity is thin (e.g. only east/central/west) — slicing instead by internationally-meaningful margins: exposure intensity, firm trade type, destination / partner country, and trade margins. Use after the main effect and channel are established."
 ---
 
 # 异质性分析（jwe-heterogeneity）

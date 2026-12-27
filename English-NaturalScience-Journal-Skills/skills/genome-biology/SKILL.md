@@ -7,7 +7,7 @@ description: Use when targeting Genome Biology or deciding whether a genomics or
 
 ## Journal positioning
 
-Genome Biology, published by BioMed Central (Springer Nature), is a leading open-access journal at the intersection of genomics, computational biology, and quantitative biological methods. It specializes in studies that combine large-scale genomic or epigenomic data with new computational tools, statistical frameworks, or biological insights, and is notable for its software- and benchmark-friendly editorial policy. The readership spans computational biologists, functional genomicists, bioinformaticians, and experimental biologists who use large-scale sequencing approaches. Papers are judged on whether they deliver both a methodological or analytical advance and meaningful biological insight; pure software papers are also publishable when rigorously benchmarked. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on genomebiology.biomedcentral.com.
+Genome Biology, published by BioMed Central (Springer Nature), is a leading open-access journal at the intersection of genomics, computational biology, and quantitative biological methods. It specializes in studies that combine large-scale genomic or epigenomic data with new computational tools, statistical frameworks, or biological insights, and is notable for its software- and benchmark-friendly editorial policy. The readership spans computational biologists, functional genomicists, bioinformaticians, and experimental biologists who use large-scale sequencing approaches. Papers are judged on whether they deliver both a methodological or analytical advance and meaningful biological insight; pure software papers are also publishable when rigorously benchmarked. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on Springer Nature Link, where BMC journals including Genome Biology have moved (link.springer.com/journal/13059; formerly genomebiology.biomedcentral.com).
 
 ## When to trigger
 
@@ -35,7 +35,7 @@ Genome Biology, published by BioMed Central (Springer Nature), is a leading open
 
 ## Structure & house style
 
-- Standard IMRAD for research articles; Methods articles, Software articles, and Database articles have distinct format expectations — verify current article-type definitions.
+- Research, Method, and Software articles each have their own format page — verify current article-type definitions; Research articles take a structured abstract (Background / Results / Conclusions).
 - Software articles are a recognized article type with specific requirements: the code must be open-source, documented, installable, and the paper must describe usage and benchmarking clearly.
 - Data availability statements must include specific accession numbers for all deposited datasets; "available upon request" is not acceptable.
 - Code availability statements must include a direct link to a public repository (GitHub/Zenodo) with the version used for publication.
@@ -44,12 +44,17 @@ Genome Biology, published by BioMed Central (Springer Nature), is a leading open
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Genome Biology submission guidelines" and follow the current BioMed Central version.
-- Re-check article-type options (Research, Method, Software, Database, Comment, Review) and their respective scope and format requirements.
+- Official author guidelines: https://link.springer.com/journal/13059/submission-guidelines (live page returned 503 on 2026-12-27; read as the archive snapshot of 2025-11-30, with the Research and Brief report pages as archive snapshots of the old BMC site, 2025-10-31 and 2025-11-22).
+- Verified essentials, as of those dates:
+  - Single-anonymous peer review (reviewers see author names).
+  - Research article: structured abstract of at most 250 words. Brief report: unstructured abstract of at most 100 words, about 1,000–1,500 words of text, at most 2 figures or tables.
+  - "Availability of data and materials" section required; for software it lists the project home page, archived version with DOI (e.g. Zenodo), operating system, language, and license.
+  - Fully open access; APC in the 2025-11-30 snapshot was £3,690 / $5,490 / €4,490 (Short or Brief report £2,775 / $4,130 / €3,370), and discretionary waivers must be requested at submission. Re-check the current amount.
+- Re-check article-type options (Research, Method, Software, Database, Brief report, Short report, Review, Correspondence, Matters Arising) and their respective scope and format requirements.
 - Confirm data deposition: all sequencing data to GEO/SRA/ENA with accession numbers; processed data and tables as supplementary.
 - Verify code/software deposition: open-source license, GitHub repository, Zenodo DOI for the version of record.
 - Check reporting standards: MINSEQE for sequencing experiments, MIAME for microarray data, or relevant community standards.
-- Confirm open-access licensing (CC-BY default), article processing charge or waiver eligibility, competing-interests and AI-use disclosure.
+- Confirm open-access licensing (CC BY or CC BY-NC-ND), article processing charge or waiver eligibility, competing-interests and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

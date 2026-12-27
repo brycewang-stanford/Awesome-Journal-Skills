@@ -1,6 +1,6 @@
 ---
 name: auditing-research
-description: Use when targeting 《审计研究》(Auditing Research — 审计署主管、中国审计学会主办、匿名审稿、不收版面费的审计权威核心双月刊) or deciding whether a Chinese auditing manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《审计研究》(Auditing Research — 审计署主管、中国审计学会主办、匿名审稿的审计权威核心双月刊) or deciding whether a Chinese auditing manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《审计研究》投稿（auditing-research）
@@ -18,14 +18,15 @@ description: Use when targeting 《审计研究》(Auditing Research — 审计�
 - 需要把一篇通用中文经管稿改写成《审计研究》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27；以官网最新《投稿须知》为准）
 
-- **主管/主办**：审计署主管、中国审计学会主办；审计学术**双月刊**，全国管理类核心期刊。
-- **审稿/费用**：实行**匿名审稿**；**不收版面费**。审稿周期约 **1–3 个月**（经验值，以编辑部实际为准）。
+- **主管/主办**：审计署主管、中国审计学会主办；审计学术**双月刊**，全国管理类核心期刊；CN 11-1024/F，ISSN 1002-4239。
+- **审稿/费用**：实行**匿名审稿**，上传正文（含英文摘要）须隐去作者信息；**4 个月**未刊用也未收到通知可另投。投稿须知未写明是否收取版面费，**待核实**。
 - **摘要**：**300 字以内**，应含与正文等量信息，按**目的、方法、结果、结论**顺序书写。
 - **关键词**：**中英文各 3–5 个**。
 - **行文结构**：按中文题目、摘要与关键词、正文、参考文献，再英文题目、摘要与关键词的顺序排布。
-- **参考文献**：凡引文一律列入“参考文献”，按正文引用先后用右上标 [1][2][3]… 标示（顺序编码）。
+- **参考文献**：参考文献必须是文中引用的文章，按**著者—出版年制**编排（GB/T 7714-2015）；以近 5 年文献为主，论著 20 条左右、综述 30 条左右；内部资料不列入。
+- **AI 使用**：禁止用 AI 生成核心观点、主体架构、原始数据和主要内容；如用 AI 辅助写作，须在文末说明工具名称、版本、开发者与使用环节，并在正文用**红色字体**标明 AI 生成内容。
 - **投稿方式**：**投稿系统已启用，不再受理纸质邮寄稿件**；以官网采编系统为准。
 
 ## 选题偏好
@@ -49,14 +50,16 @@ description: Use when targeting 《审计研究》(Auditing Research — 审计�
 ## 路由防误投
 
 - 本刊快速定位属于“会计审计”通道；只有当稿件的核心贡献满足“会计确认、审计监督、披露、内控或资本市场会计问题必须是核心贡献”时，才把 《审计研究》 作为首选。
-- 相近 profile 先比较：`asia-pacific-economic-review`（《亚太经济》） / `auditing-and-economics-research`（《审计与经济研究》） / `bulletin-of-chinese-academy-of-sciences`（《中国科学院院刊》） / `business-management-journal`（《经济管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`auditing-and-economics-research`（《审计与经济研究》） / `accounting-research`（《会计研究》） / `china-accounting-review`（《中国会计评论》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是企业财务数据或控制变量，转向金融、产业或综合经管刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
-- 检索“《审计研究》 投稿须知 / 征稿简则 / 作者指南”，以官网采编系统最新页面为准；不要沿用二手代投网站格式。
-- 核对：摘要 300 字以内（目的/方法/结果/结论）、中英文关键词 3–5 个、顺序编码参考文献、匿名要求、中英文要素齐全、版权协议、不收版面费声明。
+- 官方投稿须知：<https://sjyz.cbpt.cnki.net/EditorCN/PromptPageInfo.aspx?c=1&t=v>（2026-12-27 直读）；投稿系统 <https://sjyz.cbpt.cnki.net/>，不受理纸质邮寄稿件。
+- 截至该日已核实：匿名审稿；摘要 300 字以内、中英文关键词 3–5 个；参考文献著者—出版年制。须知未规定全文篇幅。
+- 须随稿声明：意识形态要求、保密要求、专投本刊、无学术不端；使用 AI 辅助写作的另须披露。
+- 核对：摘要 300 字以内（目的/方法/结果/结论）、中英文关键词 3–5 个、著者—出版年制参考文献、匿名要求、中英文要素齐全、AI 使用说明、著作许可使用协议、是否收取版面费（须知未写明）。
 - 再次确认在线投稿入口与最新格式（上面数值可能随官网更新而变化）。
 - 若本 skill 与最新官方要求冲突，以官方要求为准。
 
@@ -65,7 +68,7 @@ description: Use when targeting 《审计研究》(Auditing Research — 审计�
 - [ ] 一句话说明为什么这篇稿件属于《审计研究》的核心读者范围
 - [ ] 引言前 3 段已经出现本刊关心的问题层级、理论/机制和主要证据
 - [ ] 摘要 300 字以内（目的/方法/结果/结论）、中英文关键词各 3–5 个
-- [ ] 参考文献按顺序编码上标；审计度量已交代构造，制度背景准确
+- [ ] 参考文献按著者—出版年制；AI 辅助写作已披露并红字标明；审计度量已交代构造，制度背景准确
 - [ ] 政策/管理启示从本文证据推出，而不是泛泛口号
 
 ## 高频拒稿雷区

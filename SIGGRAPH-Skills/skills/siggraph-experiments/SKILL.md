@@ -32,6 +32,8 @@ In graphics, the head-to-head comparison against the **strongest** prior method 
   yourself or the baseline an advantage, disclose it.
 - **Show the comparison both ways** — a metric table *and* a visual side-by-side (still + video);
   numbers and pixels persuade different reviewers.
+- **Know the boundary (SIGGRAPH 2027).** Reviewers may require comparisons only to peer-reviewed work
+  with public code or data, published by the 14 December 2026 cut-off; everything inside that boundary is fair game.
 - **Include the cases where you lose.** Bounding your method's regime is credibility, not weakness.
 
 ## Metrics, honestly
@@ -70,6 +72,9 @@ When the claim is about perceived quality or usability:
   the part you claim, not an incidental engineering detail.
 - For learning-based methods, ablate architecture, loss terms, and data; run a **contamination
   check** so test scenes are not in training.
+- Reviewers who recommend rejection must say whether insufficient validation or comparisons is the main
+  reason. For a paper of at most 9 pages that opens a Conference acceptance; for a longer one it is
+  simply a rejection.
 - Key ablation rows go in the body; the full grid goes to the supplemental (see
   `siggraph-supplementary`).
 

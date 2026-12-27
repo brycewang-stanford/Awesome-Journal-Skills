@@ -29,7 +29,7 @@ more WER numbers reads as a dodge.
 
 ## The 4-page constraint shapes the rebuttal
 
-Unlike venues with appendices, everything reviewable was on those four pages — so
+Unlike venues with unlimited appendices, everything reviewable was on those four pages — so
 "see appendix" is never available. Your levers are:
 
 - **Locate**: most objections at Interspeech are density casualties; the answer is in
@@ -46,7 +46,7 @@ assume tables of new results are unwelcome and offer them as camera-ready additi
 ## Anonymity does not pause
 
 The response is part of the double-anonymous record, whatever the cycle's preprint
-rule (2025 had an anonymity period; 2026 did not). No identity hints, no links to demo pages created after submission
+rule (2025 had an anonymity period; 2026 and 2027 do not). No identity hints, no links to demo pages created after submission
 under identifiable accounts, no "as our group showed at Interspeech 2024."
 
 ## Reply skeleton
@@ -71,7 +71,7 @@ Four to six lines each. The meta-reviewer will compress you anyway — pre-compr
 2. **Days 2–3**: draft the evidence answers first — they decide acceptance at a
    venue where "not convincing" is the modal reject phrase.
 3. **Day 4**: cross-reviewer consistency pass; contradictory replies to two
-   reviewers are visible to the area chair in the review system (CMT in 2025–2026).
+   reviewers are visible to the area chair in the review system (CMT, 2025–2027).
 4. **Day 5**: cut a third; verify the character/word cap; submit early. A review portal under
    deadline load is not where you want to be at 23:58 AoE.
 
@@ -125,6 +125,6 @@ for the triage lanes.
 [Verify first] cap / new-results policy / who reads it — from the live portal form
 ```
 
-The window dates above were read directly on the official 2026 and 2027 calls on
-2026-11-24 (`resources/official-source-map.md`); the 2027 length cap and form are
+The window dates above were read directly on the official 2027 call on 2026-12-27 and the
+2026 call on 2026-11-24 (`resources/official-source-map.md`); the 2027 length cap and form are
 still 待核实, and the official author pages control.

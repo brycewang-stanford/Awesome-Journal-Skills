@@ -36,15 +36,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the financial problem, the mathematical contribution, and the relation to prior theory, with the main theorem(s) previewed early.
 - Notation, assumptions, and definitions are precise; proofs are rigorous and may be deferred to an appendix.
-- Mathematical Finance uses an abstract suited to a mathematical audience; results are stated as numbered theorems/propositions with proofs.
+- The abstract runs 100-200 words and suits a mathematical audience; results are stated as numbered theorems/propositions with proofs.
 - Any empirical or numerical illustration supports the theory rather than carrying the contribution.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Mathematical Finance author guidelines" and follow the current Wiley version.
-- Re-check formatting (LaTeX class, theorem environments, reference style), abstract and MSC/JEL classification, and anonymization expectations.
-- Re-check any code/data or supplementary-material requirements for numerical results.
+- Official author guidelines: https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html (the live page refuses automated reads; read 2026-11-24 through a search rendering, as recorded in the depth pack's source map).
+- Verified essentials, as of that date:
+  - Single-blind review, after a screen by the Editor-in-Chief; the manuscript need not be anonymized.
+  - Abstract of 100-200 words, structured or unstructured, written so that suitable referees can be matched; up to seven keywords.
+  - References follow APA, 6th edition (keywords and reference style read 2026-12-27 in a search rendering and an archive snapshot of 2024-10-08).
+  - Every accepted paper publishes a Data Availability Statement; purely theoretical papers use the no-new-data wording.
+  - Submit through Wiley Research Exchange, with LaTeX uploaded as "Main Document - LaTeX .tex File" together with a PDF version. Open access is optional and paid.
+- For the full workflow install `mathfin-skills`.
+- Not verified: length limit and MSC/JEL codes; supply classification codes where the form asks for them.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -77,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is there a rigorous, financially relevant mathematical contribution with proofs?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / LaTeX / classification / supplementary material>
+[Official items to re-check] <submission system / LaTeX / abstract length / classification / data statement>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

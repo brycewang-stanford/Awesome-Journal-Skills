@@ -30,8 +30,8 @@ This repository is opinionated. It is **not** a generic Chinese-economics writin
 | Institutional background     | Usually a dedicated section on policy timeline         | International-audience framing alone reads as "incomplete"   |
 | Mechanism / Heterogeneity    | Near-mandatory for empirical papers                    | Empirical papers without mechanism tests rarely accepted     |
 | Policy implications          | Mandatory closing section, actionable                  | Pure-academic contributions need explicit policy hooks       |
-| Length                       | ~15–25k Chinese characters incl. exhibits              | Substantially longer than AER; full structure expected       |
-| Abstract                     | ≤300 Chinese characters, 3–5 keywords (official)       | "What we do + what we find" first, then significance         |
+| Length                       | At least 15,000 characters; published articles generally ≤25,000 (official) | Substantially longer than AER; full structure expected       |
+| Abstract                     | 400–500 Chinese characters per the journal's own site (its CNKI platform says ≤300; confirm first), 3–5 keywords | "What we do + what we find" first, then significance         |
 
 Generic "scientific writing" or "economics writing" skill packs do not address these constraints.
 

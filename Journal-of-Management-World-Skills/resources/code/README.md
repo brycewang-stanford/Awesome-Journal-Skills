@@ -45,7 +45,7 @@ project/
 |------|------|
 | `python/clean_panel.py` | 大规模微观面板清洗（pandas），输出 analysis.dta |
 | `python/dml_doubleml.py` | DoubleML PLR，多学习器稳健性对比 |
-| `python/event_study_plot.py` | 发表级事件研究 / 平行趋势图（matplotlib，≥300 dpi） |
+| `python/event_study_plot.py` | 发表级事件研究 / 平行趋势图（matplotlib，黑白、600 dpi） |
 
 ## 现代估计量与命令速查
 

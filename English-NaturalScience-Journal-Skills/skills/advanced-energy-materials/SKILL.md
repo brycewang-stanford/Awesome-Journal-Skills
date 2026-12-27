@@ -36,7 +36,7 @@ Advanced Energy Materials is a Wiley journal in the Advanced family, dedicated t
 
 ## Structure & house style
 
-- Advanced Energy Materials uses the Advanced-family format; Full Papers, Communications, and Reviews are typical article types — re-check current types and limits on the live site.
+- Advanced Energy Materials uses the Advanced-family format. Article types are Research Articles, Reviews, and Perspectives, plus Comments on published papers; Communications and Full Papers, named in older guides, are no longer listed.
 - The introduction is concise and frames the energy challenge and the specific materials gap; the readership is expert, so background is minimal and the advance is stated early.
 - Figures must be efficient and quantitative: each carries a key structure-property or performance result; performance plots should enable direct comparison to literature benchmarks.
 - A comprehensive Supporting Information carries full synthesis, characterization, device fabrication, and additional electrochemical/stability data.
@@ -46,10 +46,15 @@ Advanced Energy Materials is a Wiley journal in the Advanced family, dedicated t
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Advanced Energy Materials author guidelines" and follow the current Wiley version.
-- Re-check current article types, word/figure limits, and abstract format; confirm Experimental Section and Supporting Information conventions.
-- Re-check data-availability and characterization-reporting requirements; confirm device-testing and efficiency-certification expectations.
-- Re-check competing-interests, funding, and AI-use disclosure requirements; confirm preprint policy (ChemRxiv/arXiv posting compatibility).
+- Official author guidelines: https://advanced.onlinelibrary.wiley.com/hub/journal/16146840/author-guidelines (Wiley refuses automated reads; checked 2026-12-27 through search renderings of the live page and an archive snapshot of 2024-09-16).
+- Verified essentials (length, abstract, and keywords from both sources; the rest from the 2024 snapshot, so confirm live):
+  - Research Article: typically 3,000–8,000 words in its entirety with 3–8 display items, any length allowed if the content justifies it; abstract up to 200 words; 3–7 keywords.
+  - Single-anonymous review; data availability statement required; ORCID iD needed; conflict of interest declared even when there is none.
+  - Free-format first submission; TOC entry of 50–60 words plus an image; a "Statistical Analysis" sub-section closes the Experimental Section.
+  - Data Reporting Checklists exist for selected fields; upload the one that fits.
+- Open access is optional (Wiley OnlineOpen); the current charge was not verified, so check https://advanced.onlinelibrary.wiley.com/hub/journal/16146840/2528_onlineopen.html.
+- Re-check characterization-reporting requirements; confirm device-testing and efficiency-certification expectations.
+- Re-check funding and AI-use disclosure requirements; confirm preprint policy (ChemRxiv/arXiv posting compatibility).
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

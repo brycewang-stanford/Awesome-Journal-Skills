@@ -80,8 +80,17 @@ re-check the live IEEE TAP author guidance and submission system.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center
   anchors, then cite the current TAP-specific page you checked.
-- Search the live site for "IEEE Transactions on Antennas and Propagation information
-  for authors" and follow the current ScholarOne/IEEE version.
+- Official author guidelines: https://ieeeaps.org/ieee-tap/for-authors/information-for-authors
+  and https://ieeeaps.org/ieee-tap/for-authors/how-to-prepare-your-submission (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Single-anonymous review; submission through the IEEE Author Portal (ScholarOne logins do not work there).
+  - Papers up to 16 two-column pages; Communications normally up to 4 pages and at most 6 including
+    references; abstract about 150 words. Review Papers need an approved proposal first.
+  - Overlength charge of $200 per page beyond 8 printed pages (Papers) or 4 (Communications), with a
+    possible exemption for one page of references
+    (https://ieeeaps.org/ieee-tap/for-authors/after-your-paper-has-been-accepted).
+  - The portal asks for the problem, the novelty, and at least three key references by other authors.
+    A rejected paper may be resubmitted once, subject to Editorial Board approval.
 - Re-check article types (Paper vs. Communication), page/length limits and overlength
   policy, and the IEEE double-column template.
 - Confirm expectations on measurement data, simulation reproducibility, and any
@@ -111,7 +120,7 @@ re-check the live IEEE TAP author guidance and submission system.
 ## Re-routing decision
 
 - Communications-system or link-level contribution as the core → an IEEE communications venue.
-- Microwave circuits, filters, or active RF front-ends as the core → `ieee-transactions-on-microwave-theory-and-techniques`.
+- Microwave circuits, filters, or active RF front-ends as the core → IEEE Transactions on Microwave Theory and Techniques (no profile in this bundle).
 - Optical/photonic metasurface or device physics as the core → `optica`.
 - Signal processing (beamforming, DOA, array processing) as the core → `ieee-transactions-on-signal-processing`.
 - Materials-science advance of the metamaterial itself → a materials venue.

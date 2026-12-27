@@ -1,17 +1,22 @@
 ---
 name: sigcomm-camera-ready
-description: Use when preparing an accepted ACM SIGCOMM paper for the TAPS proceedings — clearing shepherd sign-off in HotCRP, uploading the final PDF plus source under acmart, de-anonymizing author and deployment identity, keeping the 12-page body under ACM two-column reflow, appendix-necessity approval, and releasing the public artifact by the badge deadline.
+description: Use when preparing the final version of an accepted ACM SIGCOMM paper — clearing shepherd approval, checking whether SIGCOMM 2027's PACMNET final format and deadline have been published (the page still shows the 2026 TAPS proceedings rules), de-anonymizing author and deployment identity, appendix-necessity approval, reflow after a class change, and releasing the public artifact by the badge deadline.
 ---
 
 # SIGCOMM Camera Ready
 
-Use this after acceptance. Reopen the current camera-ready instructions, the ACM TAPS
-requirements, and your shepherd's HotCRP thread before finalizing. The 2026 cycle set the
-camera-ready deadline at **July 3, 2026, 23:59 UTC**, with the final version approved by the
-shepherd via a HotCRP comment; as of 2026-11-24 the SIGCOMM 2027 camera-ready page still
-carries that 2026 text, so the 2027 deadline is 待核实. Fixed 2027 anchors: the official
-publication date is **July 18th, 2027**, and every accepted conference paper must also supply a
-**video** and an in-person presenter for a small-scale discussion session.
+Use this after acceptance. Reopen the current camera-ready instructions, ACM's production
+requirements, and your shepherd's HotCRP thread before finalizing.
+
+**What is and is not known for SIGCOMM 2027 (checked 2026-12-27).** Accepted papers appear in
+**PACMNET**, every acceptance is conditional on the shepherd's approval, and the official
+publication date is **July 18th, 2027** for papers accepted after a minor revision. The 2027
+camera-ready page, however, **still carries the SIGCOMM 2026 text**: a July 3, 2026, 23:59 UTC
+deadline, TAPS, and a `\documentclass[sigconf,9pt]{acmart}` proceedings format. That page predates
+the move to PACMNET, so the 2027 deadline, page budget, class options and production route are all
+待核实; wait for the updated page or the publication chairs. Authors who accept the invitation to
+present must also supply a **video** and an in-person presenter for a small-scale discussion
+session.
 
 ## Clear the shepherd first
 
@@ -37,18 +42,19 @@ At SIGCOMM the shepherd gates the final version. Before you polish anything:
 Test every restored link from a logged-out browser, and confirm the artifact archive is the
 one the paper actually points to.
 
-## ACM two-column reflow
+## Reflow after the class change
 
-Switching `acmart` from the review to the final mode changes spacing, and adding the author
+Moving `acmart` from the submission options (`sigplan,review` in 2027) to whatever final format
+the 2027 instructions name — possibly a different PACMNET layout — changes spacing, and adding the author
 block, acknowledgments, and funding lines consumes room the anonymous draft did not use.
 Recheck every page break, figure placement, and wide table after the flip; multi-panel
 measurement plots and full-width topology figures are the usual overflow culprits. Keep
 section, theorem-if-any, and equation numbering stable so the review record stays traceable
 to the final text.
 
-## The TAPS pipeline
+## The TAPS pipeline (SIGCOMM 2026 rule — 2027 route not yet published)
 
-SIGCOMM finals go through the ACM Publishing System, which regenerates the PDF from your
+SIGCOMM 2026 finals went through the ACM Publishing System, which regenerates the PDF from your
 source, so local-only PDF tweaks will not survive:
 
 ```text
@@ -78,7 +84,7 @@ venue prizes.
 ```text
 [Camera-ready status] Ready / Needs fixes / Blocked
 [Shepherd] concerns mapped, appendix necessity, HotCRP approval — status
-[Final package] TAPS PDF + source / acmart / rights / fonts / references
+[Final package] 2027 instructions found yes-no / PDF + source / acmart options / rights / fonts / references
 [De-anonymization] authors / funding / deployment names / artifact links
 [Artifact] public archive + DOI + AEC submission — status
 [Remaining owner] <person -> task>

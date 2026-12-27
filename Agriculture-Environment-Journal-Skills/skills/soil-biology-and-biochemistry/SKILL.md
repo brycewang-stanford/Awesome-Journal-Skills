@@ -71,8 +71,20 @@ submitting, re-check the live SBB author guidance.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the official source anchors, then
   cite the current Soil Biology & Biochemistry page you checked.
-- Search the live site for "Soil Biology & Biochemistry guide for authors" and follow the
-  current Elsevier version.
+- Official author guidelines:
+  https://www.sciencedirect.com/journal/soil-biology-and-biochemistry/publish/guide-for-authors
+  (read 2026-12-27 as the archive snapshot of 2024-01-20, the newest readable copy; the publisher
+  refuses automated reads, so treat every limit below as dated and confirm on the live page).
+- Verified essentials, as of that snapshot unless noted:
+  - Types: Regular papers, Short communications (at most 1,200 words excluding references and
+    legends, abstract at most 10% of length), Review articles, Perspectives. No word limit for
+    Regular papers was found in the snapshot.
+  - Highlights mandatory, 3-5 bullets of up to 85 characters; graphical abstract optional. The
+    snapshot gives no abstract word limit for Regular papers; check whether the live guide does.
+  - Single-anonymized review; numbered lines and double spacing; sequence accession numbers under
+    a separate "Accession numbers" heading at the end of Materials and Methods.
+  - Journal page, archive snapshot of 2026-10-17: editors do not accept pre-submission enquiries;
+    open-access APC USD 5,490 excluding taxes, no publication fee on the subscription route.
 - Re-check article types, structure, word/figure expectations, and abstract format.
 - Confirm sequence-data deposition/accession requirements and the data-availability policy.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure, and

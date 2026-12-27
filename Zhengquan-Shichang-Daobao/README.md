@@ -3,18 +3,18 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/securities-market-herald/"><img src="../assets/covers/securities-market-herald.png" alt="《证券市场导报》封面" width="150" align="right"></a>
 
-> 全国首家证券研究类专业期刊，探索证券市场规律。
+> 聚焦证券与资本市场理论和实践的学术月刊。
 
 | 期刊概览 | |
 |---|---|
 | **学科** | 金融学（证券市场） |
-| **主办/出版** | 中国证券监督管理委员会主管 · 深圳证券交易所综合研究所主办 |
+| **主办/出版** | 中国证券监督管理委员会主管 · 深圳证券交易所主办 · 深圳证券交易所研究所承办 |
 | **创刊** | 1991 |
 | **ISSN** | 1005-1589 · CN 44-1343/F |
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 · AMI |
-| **官网** | [szse.cn](https://www.szse.cn/aboutus/research/secuities/guide/index.html) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [zqscdb.szse.cn](https://zqscdb.szse.cn/) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`securities-market-herald`](../Chinese-SocialScience-Journal-Skills/skills/securities-market-herald/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

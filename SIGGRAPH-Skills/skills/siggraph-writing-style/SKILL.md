@@ -1,6 +1,6 @@
 ---
 name: siggraph-writing-style
-description: Use when structuring or revising a SIGGRAPH / TOG technical paper, covering the teaser figure, a results-first first page, the graphics contribution framing (technique + quality/performance), comparison-driven evaluation, honest limitations, and the acmart 7-page discipline for the conference track.
+description: Use when structuring or revising a SIGGRAPH / TOG technical paper, covering the teaser figure, a results-first first page, the graphics contribution framing (technique + quality/performance), comparison-driven evaluation, honest limitations, and length discipline in acmart, including the 9-page Conference eligibility line (SIGGRAPH 2027).
 ---
 
 # SIGGRAPH Writing Style
@@ -8,7 +8,7 @@ description: Use when structuring or revising a SIGGRAPH / TOG technical paper, 
 A SIGGRAPH paper earns acceptance by making a **graphics contribution** legible on the first page
 and **showing** its results, not merely describing them. The reader is a domain expert who will
 form an opinion from your **teaser figure and results video** before finishing the abstract. This
-skill builds the SIGGRAPH first-page arc and the body discipline the `acmart` budget enforces.
+skill builds the SIGGRAPH first-page arc and the body discipline the page rule rewards.
 Anchor format facts to `resources/official-source-map.md`.
 
 ## The SIGGRAPH first-page arc
@@ -35,7 +35,7 @@ Spend disproportionate effort here:
 - If the contribution is temporal, the teaser points at the video ("see supplemental video") — but
   the still must still stand alone.
 
-## Body structure (conference/dual-track: <= 7 pages)
+## Body structure (<= 9 pages keeps the Conference outcome open)
 
 A workable graphics-paper skeleton:
 
@@ -45,18 +45,21 @@ A workable graphics-paper skeleton:
 3. **Method** — the technique, with the math and algorithm a reader needs to reimplement; push
    long derivations to the supplemental appendix.
 4. **Results** — comparisons, ablations, timings, and quality metrics (see `siggraph-experiments`),
-   each figure earning its space against the page budget.
+   each figure earning its space.
 5. **Limitations** — honest failure cases, shown not hidden; this *builds* credibility here.
 6. **Conclusion** — one paragraph; no over-signposting.
 
-## Page-budget discipline (acmart)
+## Length discipline (SIGGRAPH 2027, checked 2026-12-27)
 
-- The conference-track body is **<= 7 pages excluding references and up to two figures-only pages**.
-  Every figure competes with text for that space — cut a figure that does not change a reader's
-  belief.
-- Move derivations, parameter tables, and network architecture details to the supplemental
-  appendix. The body carries the argument and the decisive results; the supplemental carries depth.
-- Do not shrink fonts or edit the `acmart` class to recover space — that is a mechanical reject.
+- There is **no page limit**, but length is judged: repetitive papers read as too long, thin ones as too
+  short. Typical length is 8-12 pages without references.
+- **At most 9 pages excluding references** keeps acceptance as a Conference Paper possible. Figures and
+  tables count, so every figure competes with text — cut one that does not change a reader's belief, and
+  place figures where they support the text instead of grouping them at the end.
+- Main results and the method must be in the paper; it has to stand without the supplemental.
+- Move derivations, parameter tables, and network architecture details to the supplemental; **no
+  appendix is allowed in the main document**. The body carries the argument and the decisive results; the supplemental carries depth.
+- Do not shrink fonts or edit the `acmart` class to recover space — that is a desk reject.
   Recover space by cutting, not by tampering.
 
 ## Voice and honesty
@@ -75,7 +78,7 @@ A workable graphics-paper skeleton:
 - A method paper with no comparison to the obvious prior work — the fastest path to reject.
 - A teaser that only works on the easy input.
 - Prose that describes results the figures/video do not actually show.
-- Over-length body recovered by font/margin tampering.
+- Squeezing under 9 pages by font/margin tampering, or by cutting the comparison that decides the paper.
 - Limitations reduced to a boilerplate sentence, or omitted entirely.
 
 ## Output format
@@ -84,7 +87,7 @@ A workable graphics-paper skeleton:
 [First page] graphics problem + inadequacy + technique + teaser + payoff all present? yes/no
 [Teaser] shows best result on a recognizable case, ideally vs baseline? yes/no
 [Contribution] method + measurable quality/performance gain stated? yes/no
-[Body budget] conference-track <=7 pages, derivations moved to appendix? yes/no
+[Length] <=9 pages excl. references (Conference outcome open) or deliberately longer? derivations in supplemental? yes/no
 [Honesty] comparisons quantified + limitations shown (not hidden)? yes/no
 [Revision queue] <ordered>
 ```

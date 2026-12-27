@@ -1,6 +1,6 @@
 ---
 name: govern-topic-selection
-description: Use when deciding whether a project fits Governance: An International Journal of Policy, Administration, and Institutions and how to frame it. The test is comparative/institutional significance for how the state governs — not single-country administrative novelty. Helps frame the question; it does not collect data.
+description: "Use when deciding whether a project fits Governance: An International Journal of Policy, Administration, and Institutions and how to frame it. The test is comparative/institutional significance for how the state governs — not single-country administrative novelty. Helps frame the question; it does not collect data."
 ---
 
 # Topic Selection & Fit (govern-topic-selection)

@@ -11,9 +11,9 @@
 | **Publisher** | Elsevier |
 | **Founded** | 1993 |
 | **ISSN** | 0927-5398 (print) · 1879-1727 (online) |
-| **Frequency** | Bimonthly |
+| **Frequency** | 5 issues/year |
 | **Official** | [sciencedirect.com](https://www.sciencedirect.com/journal/journal-of-empirical-finance) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-empirical-finance`](../English-SocialScience-Journal-Skills/skills/journal-of-empirical-finance/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

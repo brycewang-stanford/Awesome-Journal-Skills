@@ -36,14 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the policy question, the identification, the mechanism, the headline magnitude, and the welfare/policy implication, and says why it matters for public economics.
 - Make the contribution explicit against the closest public-finance work; tie the empirical estimate to a welfare or optimal-policy framework where relevant.
-- The journal uses an unstructured abstract and JEL codes; an online appendix carries robustness, derivations, and data construction.
+- The abstract is capped at 250 words; an online appendix carries robustness, derivations, and data construction.
 - Exhibits report economic magnitudes, elasticities, and welfare-relevant quantities; the central result should be legible from one table or figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Public Economics guide for authors / submission guidelines" and follow the current Elsevier version, not a third-party broker's copy.
-- Re-check formatting, abstract/JEL codes, reference style, the online-appendix policy, and the data & code / replication availability requirements.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors (facts below from the JPubE depth pack's source map, verified 2026-11-24, with fee and review mode looked up again on 2026-12-27; ScienceDirect refuses automated reads, so the guide was read only through search renderings).
+- Verified essentials, as of those dates:
+  - Single-anonymized review; suitable papers typically go to at least two reviewers. Submission through Editorial Manager (editorialmanager.com/jpube).
+  - Abstract of at most 250 words; highlights (3-5 bullets of at most 85 characters each) in a separate file; a generative-AI declaration before the references if AI was used.
+  - A Short Paper track takes up to 6,000 words and five exhibits. No JEL-code rule was found.
+  - A non-refundable submission fee applies, with a student discount. The amount is not settled: the latest renderings of the guide show USD 250, earlier readings USD 165. Check the live fee screen.
+- For the full workflow install `jpube-skills`.
+- Re-check the submission fee, formatting, any JEL-code requirement, reference style, the online-appendix policy, and the data & code / replication availability requirements.
 - Re-check the current code-and-replication-package expectation and any structured-submission or pre-registration routes on the editorial system.
 - If the live official instructions conflict with this skill, the official instructions win.
 

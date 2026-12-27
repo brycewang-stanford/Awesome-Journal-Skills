@@ -10,15 +10,16 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Organization Studies (OS)**. The pack is tuned to organization theory, institutional theory, critical management, qualitative research, and process studies; it keeps the manuscript distinct from Administrative Science Quarterly, Organization Science, Journal of Management Studies, and Academy of Management Review and emphasizes organization-theory argument with careful positioning, reflexivity, and evidence-theory fit.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-06**; article types and FT50 status read 2026-12-27 (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
 | OS constraint | What it forces |
 |-------------------------|----------------|
+| Article type | Research articles must be empirical: since June 2025 OS does not accept conceptual, theoretical or review articles without empirical data (they go to *Organization Theory*); essays, Perspectives and Agora pieces are arranged with the editors first |
 | Scope | The main claim must speak to organization theory, institutional theory, critical management, qualitative research, and process studies |
 | Sibling boundary | The paper must explain why it belongs here rather than Administrative Science Quarterly, Organization Science, Journal of Management Studies, and Academy of Management Review |
-| Evidence standard | Designs, models, reviews, or qualitative evidence must match organization-theory argument with careful positioning, reflexivity, and evidence-theory fit |
+| Evidence standard | Qualitative, quantitative or mixed-methods evidence must match organization-theory argument with careful positioning, reflexivity, and evidence-theory fit |
 | Source discipline | Current process facts are cited or marked 待核实 |
 
 ## Quick Start

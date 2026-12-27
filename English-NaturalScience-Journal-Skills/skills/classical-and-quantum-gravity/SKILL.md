@@ -27,7 +27,8 @@ Classical and Quantum Gravity is an IOP Publishing journal dedicated to all aspe
 
 ## Method & evidence bar
 
-- The contribution must be a complete, self-contained study with full derivations, assumptions stated, and results documented; preliminary or letter-only sketches misfit.
+- A Research Paper must be a complete, self-contained study with full derivations, assumptions stated, and results documented; brief but substantial results have their own Letter and Note formats.
+- Exact solutions: the journal's stated policy is that a new exact solution is not publishable for its own sake. Show an interesting physical application, unusual geometrical properties, or an important mathematical point, and convincing evidence that it is new. A new solution technique must be applied successfully.
 - Analytical and mathematical-relativity work must be rigorous, with proofs or derivations verifiable from the paper and its appendices.
 - Numerical relativity and GW-analysis results require documented methods (formulation, resolution/convergence, gauge, sampling), convergence tests, and quantified uncertainties.
 - Modified-gravity and cosmology claims must be consistent with established theoretical and observational constraints, with limits and regimes of validity stated.
@@ -36,8 +37,8 @@ Classical and Quantum Gravity is an IOP Publishing journal dedicated to all aspe
 
 ## Structure & house style
 
-- CQG uses standard IOP article types (Papers, Letters, Topical Reviews); Papers are the primary complete-study format and length follows completeness.
-- Use the IOP LaTeX class with structured sections and consistent relativistic notation (signature, index, and unit conventions stated explicitly).
+- Article types are Research Papers, Letters, Notes, Comments (with Replies), Topical Reviews (normally commissioned by the Editorial Board), and Roadmaps (specially commissioned). Papers are the primary complete-study format.
+- Any readable format is accepted; the IOP LaTeX and Word templates are optional. Use structured sections and consistent relativistic notation (signature, index, and unit conventions stated explicitly).
 - The abstract states the gravitational problem, method, and principal result; broad-impact rhetoric is not required.
 - Equations and tensor conventions must be unambiguous; figures (waveforms, convergence plots, spacetime diagrams) must be quantitative and labeled.
 - Appendices and supplementary material carry lengthy derivations, convergence studies, and additional numerical results.
@@ -46,10 +47,15 @@ Classical and Quantum Gravity is an IOP Publishing journal dedicated to all aspe
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Classical and Quantum Gravity author guidelines" and follow the current IOP version.
-- Re-check article-type definitions (Paper, Letter, Topical Review) and current length, figure, and notation conventions.
+- Official author guidelines: https://publishingsupport.iopscience.iop.org/journals/classical-and-quantum-gravity/ and the scope, article-type, review, and fee page at https://publishingsupport.iopscience.iop.org/journals/classical-and-quantum-gravity/about-classical-quantum-gravity/ (both read 2026-12-27).
+- Verified essentials, as of that date:
+  - Peer review is single- or double-anonymous at the author's choice; anonymise the manuscript if you choose the latter.
+  - First submission is one PDF (figures and tables embedded, at least 12 point type) plus any supplementary data. The abstract should not normally exceed 300 words. No journal-specific article length limit is stated on these pages.
+  - The article must include a summary placing the findings in the wider context of gravitational physics. Conflicts of interest and funding must be disclosed.
+  - Hybrid: subscription publication is free of charge. Open access costs GBP 2,655 / EUR 3,050 / USD 3,665, excluding VAT.
+- Re-check figure and notation conventions.
 - Re-check data-availability and code-availability requirements; confirm supplementary-material formatting and deposition expectations.
-- Re-check competing-interests, funding, and AI-use disclosure requirements; confirm preprint policy (arXiv posting is standard and compatible).
+- Re-check competing-interests, funding, and AI-use disclosure requirements; IOP considers articles already posted as a preprint, provided you have not transferred copyright or granted an exclusive licence.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -63,7 +69,8 @@ Classical and Quantum Gravity is an IOP Publishing journal dedicated to all aspe
 
 ## Common desk-reject triggers
 
-- A preliminary or letter-length sketch lacking the completeness CQG Papers expect.
+- A preliminary sketch submitted as a Paper, or a Letter that does not report a substantial advance.
+- A new exact solution offered for its own sake, with no physical, geometrical, or mathematical point.
 - A numerical-relativity or GW-analysis result without convergence tests or quantified uncertainties.
 - A modified-gravity proposal inconsistent with established constraints or with regimes of validity unstated.
 - A re-derivation of a known result presented as a new advance without genuine novelty.

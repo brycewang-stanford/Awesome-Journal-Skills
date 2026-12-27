@@ -7,7 +7,7 @@ description: Use when targeting Nature Methods or deciding whether a methods/too
 
 ## Journal positioning
 
-Nature Methods is the Nature Portfolio's dedicated venue for new methods, approaches, and technologies in the life sciences and related disciplines, with the distinguishing requirement that a published method must be generalizable — applicable by other researchers to their own biological questions — and thoroughly benchmarked against alternatives. The journal's editorial culture is highly skeptical of incremental improvements; what wins is a genuinely new capability or a step-change in performance that enables previously impossible or impractical experiments. The readership is broadly all life scientists who need to understand and adopt new tools, making technical clarity and honest benchmarking as important as scientific novelty.
+Nature Methods is the Nature Portfolio's dedicated venue for new methods, approaches, and technologies in the life sciences and related disciplines, with the distinguishing requirement that a published method must be generalizable — applicable by other researchers to their own biological questions — and thoroughly benchmarked against alternatives. The journal's editorial culture is highly skeptical of incremental improvements; what wins is a genuinely new capability or a significant improvement to an established technique that opens new experiments. The readership is broadly all life scientists who need to understand and adopt new tools, making technical clarity and honest benchmarking as important as scientific novelty.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Nature Portfolio site or submission system.
 
@@ -38,6 +38,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
+- Original research appears as Articles, Brief Communications, Resources, Analyses (performance comparisons of established methods), and Registered Reports (pre-registered comparisons; not for method development).
 - Nature Portfolio format: unstructured abstract; main text followed by Methods section; Extended Data figures (up to current limit) for additional benchmarking; Supplementary Information for large datasets, code, and extended protocols.
 - Nature reporting summary required; methods-specific checklists (e.g., ARRIVE for animal-based validation, human-subjects for clinical data) where applicable.
 - The introduction must establish the biological problem the method solves and why existing approaches are insufficient; avoid leading with engineering specifications.
@@ -48,13 +49,18 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search "Nature Methods author information" on the Nature Portfolio site and follow the current version.
-- Re-check article types (Article, Brief Communication, Analysis), length and figure limits, and Extended Data policy.
+- Official author guidelines: https://www.nature.com/nmeth/submission-guidelines (hub) and https://www.nature.com/nmeth/content (content types). nature.com returned HTTP 503 on 2026-12-27, so the content-types page was read that day as an archive snapshot of 2026-03-14.
+- Verified essentials, as of that snapshot:
+  - Article, Resource, and Analysis: main text 3,000 words, up to 5,000 at the editor's discretion (excluding abstract, Methods, references, and legends); unreferenced abstract up to 150 words; up to 6 display items; about 50 references.
+  - Brief Communication: 1,200 words, up to 1,600 at the editor's discretion (including abstract, references, and legends); abstract up to 70 words; 2 display items; about 20 references.
+  - Hybrid journal: subscription route or gold open access. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850. A separate 2027 list exists but could not be opened, so check https://www.nature.com/nmeth/submission-guidelines/publishing-options for the current figure. Reviews and other non-primary types are subscription-only.
+  - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22; https://www.nature.com/nature-portfolio/editorial-policies/ai, snapshot 2026-12-03): every original-research paper needs a data availability statement, and a code availability statement if custom code is central; a Reporting Summary is required; AI use beyond light language polishing or formatting help must be disclosed (extensive copy editing or writing support counts).
+- Re-check the Extended Data limit, which the content-types page does not give.
 - Confirm Nature reporting summary requirements and any field-specific checklists.
 - Re-check code/software deposition and documentation standards (README, installation, example data).
 - Verify data availability: raw benchmarking data, test datasets, and protocol deposition requirements.
 - Re-check competing-interests (particularly tool-commercialization disclosures), funding, and AI-use disclosure requirements.
-- Confirm preprint policy and open-access/APC options.
+- Confirm preprint policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

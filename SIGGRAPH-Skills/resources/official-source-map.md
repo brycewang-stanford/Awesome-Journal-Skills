@@ -1,195 +1,231 @@
 # Official Source Map - ACM SIGGRAPH Technical Papers
 
-Access date: 2026-07-09 (first build). Submission rules, review model, deadlines, chairs and
-next-edition status **re-verified 2026-11-24** against the live `s2026.siggraph.org`,
-`s2027.siggraph.org` and `asia.siggraph.org` pages, which were fetched directly this time
-(`curl`, HTTP 200). `dl.acm.org` still answers HTTP 403 to automated fetches and
-`www.siggraph.org/preparing-your-content/author-instructions/` answers HTTP 307 (bot check), so
-sources 5-7 keep their 2026-07-09 search-engine reading; the facts they carried that matter for
-submission (acmart ≥ 2.16, TOG issue placement) are restated on the 2026 call itself.
+Access date: 2026-07-09 (first build); second pass 2026-11-24. The SIGGRAPH 2027 call, FAQ, anonymity
+policy, reviewer instructions, committee and general-information pages were
+**re-verified 2026-12-27** against the live `s2027.siggraph.org` site (direct `curl`, HTTP 200, read in
+full). The pack now describes **SIGGRAPH 2027**; SIGGRAPH 2026 and SIGGRAPH Asia 2026 facts are kept
+below and labelled with their edition.
 
-**Edition status, checked 2026-11-24.** The latest edition with a complete, published Technical
-Papers call is **SIGGRAPH 2026** (53rd conference, Los Angeles, 19-23 July 2026 — already met);
-its sister call **SIGGRAPH Asia 2026** (Kuala Lumpur, KLCC, 1-4 December 2026) uses the same
-rules and meets next week, with its submission window long closed. The next submission target
-is **SIGGRAPH 2027** — **Anaheim Convention Center, 8-12 August 2027** (exhibition 10-12 August).
-Its Technical Papers page already lists deadlines of **21 January 2027** (submission form &
-conflicts), **28 January 2027** (paper) and **29 January 2027** (upload), all 22:00 UTC, and names
-**Tamy Boubekeur** (Adobe Research) as Technical Papers Chair, but its body still reads
-"Submission details coming soon" and the 2027 home page still shows those three deadlines as
-"To Be Announced". So the full SIGGRAPH 2027 call (page limits, review model, AI wording) is
-**not yet published**; the rules below and the block at the end are the SIGGRAPH 2026 call's,
-labelled as such. **SIGGRAPH Asia 2027** is announced for **Tokyo International Forum, 30
-November - 3 December 2027** (Conference Chair Takahito Tejima); no Technical Papers call yet.
+**Edition status, checked 2026-12-27.** The full **SIGGRAPH 2027 Technical Papers call is published**
+(it was still "Submission details coming soon" on 2026-11-24). SIGGRAPH 2027 meets at the **Anaheim
+Convention Center, 8-12 August 2027**. All deadlines are **22:00 UTC/GMT**:
 
-This map records the official and cross-check sources for the SIGGRAPH-specific facts used in
-this pack. SIGGRAPH is the ACM SIGGRAPH annual conference; its **Technical Papers** program is
-**journal-integrated** — accepted research is published as a special issue of **ACM Transactions
-on Graphics (TOG)** (the SIGGRAPH North America issue and, for the sister conference, the
-SIGGRAPH Asia issue). Calendar, page budget, and review mechanics are re-decided per edition and
-run on **two cycles a year** (SIGGRAPH North America, deadline ~January; SIGGRAPH Asia, deadline
-~May). Reopen the current-cycle technical-papers call, the submissions FAQ, the TOG author
-guidelines, and the reviewer-instructions page before giving submission-ready advice.
+| SIGGRAPH 2027 step | Date (22:00 UTC) |
+|---|---|
+| Submission form (title, abstract, topic areas, complete co-author list) | Thursday 21 January 2027 |
+| Paper (PDF or MD5 checksum, representative image, all supplemental) | Thursday 28 January 2027 |
+| Upload of files matching MD5 checksums; every co-author's conflicts, expertise keywords **and review commitment** | Friday 29 January 2027 |
+| Reviews available / rebuttal opens | 8 March 2027 |
+| Rebuttal due | 15 March 2027 |
+| Decisions | 5 April 2027 |
+| Deferral request | 19 April 2027 (answers by 30 April 2027) |
+| Revised paper | 4 May 2027 |
+| Final version | 11 May 2027 |
+| Papers Fast Forward video | 18 June 2027 |
+| Official publication | 23 July 2027 |
+
+**Main changes in 2027, in the call's own list:** one submission track with two possible acceptances
+(Journal or Conference); a consolidated desk-rejection policy; a mandatory author commitment to
+review; a prior-work cut-off of 14 December 2026. The Conference limit also moved from 7 pages plus
+two figures-only pages (2026) to **9 pages with figures and tables counted**, and the minimum `acmart`
+version from 2.16 to **2.21**.
+
+**SIGGRAPH Asia 2027** is announced for the **Tokyo International Forum, 30 November - 3 December
+2027** (Conference Chair Takahito Tejima); its Technical Papers call is not out (the 2027 call address
+returned HTTP 404 on 2026-12-27). Until it is, the last published SIGGRAPH Asia rules are the
+**SIGGRAPH Asia 2026** ones, labelled as such below. Do not assume SIGGRAPH Asia 2027 copies the
+SIGGRAPH 2027 single-track, 9-page rule.
+
+This map records the official and cross-check sources for the SIGGRAPH-specific facts used in this
+pack. SIGGRAPH's **Technical Papers** program is **journal-integrated**: papers accepted as Journal
+Papers appear in an issue of **ACM Transactions on Graphics (TOG)**, papers accepted as Conference
+Papers in the SIGGRAPH Conference Proceedings. Calendar, page rule and review mechanics are re-decided
+per edition, on two cycles a year (SIGGRAPH, deadline ~January; SIGGRAPH Asia, deadline ~May).
 
 ## Access method note
 
-On 2026-07-09, direct fetches of `s2026.siggraph.org`, `asia.siggraph.org`, and `dl.acm.org` were
-blocked (CONNECT returned HTTP 403 / 405 from the build-sandbox proxy), so that pass read the
-official pages through **WebSearch renderings of the exact official URLs** cross-checked across
-≥2 independent surfaces. On **2026-11-24** the `siggraph.org` conference sites (sources 1-4, 11-16)
-were fetched directly and read in full; `dl.acm.org` (sources 5-6) still returns HTTP 403 and the
-ACM SIGGRAPH author-instructions page (source 7) a 307 bot check, so those rows remain on the
-earlier search-rendering reading. Facts that could not be pinned to a primary rendering are
-labeled **待核实**. NEVER carry a previous cycle's dates or budget forward without reopening the
-live call.
+`s2027.siggraph.org`, `s2026.siggraph.org` and `asia.siggraph.org` answer direct fetches. On
+2026-12-27 `www.siggraph.org/preparing-your-content/author-instructions/` answered HTTP 307 (bot
+check), `dl.acm.org`, `www.acm.org` and `libraries.acm.org` HTTP 403, and `ssl.linklings.net` disallows
+crawlers in robots.txt; none was retried or worked around. Rows 5-7 therefore keep their 2026-07-09
+search-engine reading, and row 17 is a search-engine rendering. The Linklings sample forms (Stages 1
+and 2) were not read: open them yourself before filling the form.
 
 ## Primary official sources
 
 | # | Source URL | What it verifies | Access date |
 |---|---|---|---|
-| 1 | https://s2026.siggraph.org/program/technical-papers/ | SIGGRAPH 2026 Technical Papers call: two integrated tracks (Journal = ACM TOG; Conference = SIGGRAPH Conference Proceedings); dual-track papers ≤ 7 pages excluding references and at most 2 figures-only pages, Journal-only no maximum; review "double-blind", four full reviews; `\documentclass[acmtog,anonymous,review]{acmart}`, acmart ≥ 2.16, Adobe PDF only; supplemental > 500 MB not guaranteed to be viewed; companion video ≤ 5 minutes; generative-AI disclosure; rebuttal ≤ 1,000 words plain text; ACM Open APC USD 250 (ACM/SIG member) / 350 (non-member) for 2026; Chair Mirela Ben-Chen, Assistant Chair Justin Solomon; timeline 15 / 22 / 23 Jan 2026 | 2026-11-24 |
-| 2 | https://s2026.siggraph.org/technical-papers-submissions-faq/ | SIGGRAPH 2026 Technical Papers FAQ: MD5-checksum option, Linklings portal, deadlines 22:00 UTC/GMT | 2026-11-24 |
-| 3 | https://s2026.siggraph.org/technical-papers-reviewer-instructions-ethics/ | SIGGRAPH 2026 single 6-point score scale (Strong Reject ... Strong Accept) used for Journal and dual-track papers; committee assigns the track for dual-track papers | 2026-11-24 |
-| 4 | https://asia.siggraph.org/2026/submissions/technical-papers/ | SIGGRAPH Asia 2026: KLCC, Kuala Lumpur, 1-4 Dec 2026; submission form 5 May 2026, paper 12 May 2026, upload 13 May 2026 (23:59 AoE); same two tracks, 7-page dual-track cap, double-blind four reviews; Chair Ravi Ramamoorthi, Assistant Chair Huamin Wang; in-person presentation | 2026-11-24 |
-| 5 | https://dl.acm.org/journal/tog | ACM Transactions on Graphics journal home; SIGGRAPH/SIGGRAPH Asia proceedings appear as TOG issues (SIGGRAPH 2026 = Vol. 45, Issue 4, also stated in source 1's timeline) | 2026-07-09 (HTTP 403 on 2026-11-24) |
-| 6 | https://dl.acm.org/journal/tog/author-guidelines | ACM TOG author guidelines; rolling direct-to-TOG submissions via ScholarOne outside the conference cycle; acmart preparation | 2026-07-09 (HTTP 403 on 2026-11-24) |
-| 7 | https://www.siggraph.org/preparing-your-content/author-instructions/ | ACM SIGGRAPH author instructions: acmart class (require v2.16 or higher), representative image, supplemental materials | 2026-07-09 (HTTP 307 on 2026-11-24) |
-| 8 | https://www.replicabilitystamp.org/ | Graphics Replicability Stamp Initiative (GRSI), since 2016; volunteers verify code replicates a paper's results; Software Heritage archiving since 2023 | 2026-07-09 (reachable 2026-11-24) |
-| 9 | https://replicability.graphics/ | Code Replicability in Computer Graphics (CRCG); since July 2020 checks whether SIGGRAPH papers' results are replicable | 2026-07-09 (reachable 2026-11-24) |
-| 10 | https://blog.siggraph.org/2025/06/siggraph-2025-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/ | SIGGRAPH Technical Papers Awards: Best Papers, Honorable Mentions, Test-of-Time; SIGGRAPH 2025 submission/acceptance figures | 2026-07-09 |
-| 11 | https://s2026.siggraph.org/anonymity-policy/ | SIGGRAPH Technical Papers Anonymity Policy ("doubly anonymous review"): review period starts two weeks before the deadline (8 Jan 2026 for SIGGRAPH 2026); arXiv/tech-report preprints allowed if they do not say "under review at SIGGRAPH" or use the ACM TOG/conference format; anonymous code repos allowed; direct anonymity breaks lead to desk rejection | 2026-11-24 |
-| 12 | https://s2027.siggraph.org/program/technical-papers/ | SIGGRAPH 2027 Technical Papers page: deadlines 21 Jan 2027 (submission form & conflicts), 28 Jan 2027 (paper), 29 Jan 2027 (upload), 22:00 UTC; "Submission details coming soon" | 2026-11-24 |
-| 13 | https://s2027.siggraph.org/general-conference-information/ | SIGGRAPH 2027: Anaheim Convention Center; conference 8-12 Aug 2027, exhibition 10-12 Aug 2027 | 2026-11-24 |
-| 14 | https://s2027.siggraph.org/siggraph-2027-committee/ | SIGGRAPH 2027 Technical Papers Chair: Tamy Boubekeur (Adobe Research) | 2026-11-24 |
-| 15 | https://s2027.siggraph.org/submissions-faq/ | SIGGRAPH 2027 general submissions FAQ: Technical Papers are prepared anonymously (other programs single blind); Linklings portal; MD5 checksum mechanism; representative image ≥ 1,500 x 1,000 px, landscape | 2026-11-24 |
-| 16 | https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/ | SIGGRAPH Asia 2027: Tokyo International Forum, 30 Nov - 3 Dec 2027; Conference Chair Takahito Tejima | 2026-11-24 |
+| 1 | https://s2027.siggraph.org/program/technical-papers/ | **SIGGRAPH 2027 Technical Papers call**: single track, two acceptance types, no page limit on submission, 9-page Conference eligibility, acmart 2.21 or higher, dates, submission policy, desk-reject conditions, review process, camera-ready, APC, deferrals; Chair Tamy Boubekeur, Assistant Chair Etienne Vouga | 2026-12-27 |
+| 2 | https://s2027.siggraph.org/technical-papers-submissions-faq/ | SIGGRAPH 2027 Technical Papers FAQ: appendix rule, MD5 mechanism, three 500 MB supplemental files, representative image, rebuttal examples, review obligation (N papers, up to N reviews) | 2026-12-27 |
+| 3 | https://s2027.siggraph.org/technical-papers-reviewer-instructions-ethics/ | SIGGRAPH 2027 reviewer instructions: six-point scale judged against the Journal standard, no LLM-written reviews, reviews due 5 March 2027 | 2026-12-27 |
+| 4 | https://s2027.siggraph.org/anonymity-policy/ | SIGGRAPH 2027 anonymity policy: review period starts 14 January 2027; what is and is not a violation | 2026-12-27 |
+| 5 | https://dl.acm.org/journal/tog | ACM Transactions on Graphics home; SIGGRAPH and SIGGRAPH Asia Journal papers appear as TOG issues | 2026-07-09 (HTTP 403 on 2026-11-24) |
+| 6 | https://dl.acm.org/journal/tog/author-guidelines | ACM TOG author guidelines; rolling direct-to-TOG submission via ScholarOne | 2026-07-09 (HTTP 403 on 2026-12-27) |
+| 7 | https://www.siggraph.org/preparing-your-content/author-instructions/ | ACM SIGGRAPH author instructions (the "publication guidelines" the call points to for template and citation format) | 2026-07-09 (HTTP 307 on 2026-12-27) |
+| 8 | https://www.replicabilitystamp.org/ | Graphics Replicability Stamp Initiative (GRSI), since 2016; volunteers verify code replicates a paper's results; Software Heritage archiving since 2023 | 2026-07-09 |
+| 9 | https://replicability.graphics/ | Code Replicability in Computer Graphics (CRCG); since July 2020 checks whether SIGGRAPH papers' results are replicable | 2026-07-09 |
+| 10 | https://blog.siggraph.org/2025/06/siggraph-2025-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/ | SIGGRAPH Technical Papers awards; SIGGRAPH 2025 submission/acceptance figures | 2026-07-09 |
+| 11 | https://s2027.siggraph.org/technical-papers-committee/ | SIGGRAPH 2027 Technical Papers Committee: chair, assistant chair, sorting team, members | 2026-12-27 |
+| 12 | https://s2027.siggraph.org/general-conference-information/ | SIGGRAPH 2027 venue: Anaheim Convention Center | 2026-12-27 |
+| 13 | https://s2027.siggraph.org/siggraph-2027-committee/ | SIGGRAPH 2027 conference committee: Technical Papers Chair Tamy Boubekeur (Adobe Research) | 2026-12-27 |
+| 14 | https://s2027.siggraph.org/submissions-faq/ | SIGGRAPH 2027 general submissions FAQ: Technical Papers are the anonymous program; image guidelines; no Technical Paper + Talk double submission | 2026-12-27 |
+| 15 | https://asia.siggraph.org/2026/submissions/technical-papers/ | SIGGRAPH Asia 2026 call (last published SIGGRAPH Asia rules): KLCC, Kuala Lumpur, 1-4 Dec 2026; two tracks, 7-page dual-track cap | 2026-11-24 |
+| 16 | https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/ | SIGGRAPH Asia 2027 announcement: Tokyo International Forum, 30 Nov - 3 Dec 2027 | 2026-12-27 |
+| 17 | https://libraries.acm.org/acmopen/apc-list-pricing | ACM APC list pricing: journal articles processed after 1 January 2027 return to list price (USD 1,300 member / 1,800 non-member); 2027 subsidy only for conference proceedings and Proceedings of the ACM | 2026-12-27 (search rendering; direct fetch HTTP 403) |
+| 18 | https://s2026.siggraph.org/program/technical-papers/ | SIGGRAPH 2026 call (historical): dual-track model, 7-page cap, acmart 2.16, APC USD 250 / 350 | 2026-11-24 |
+| 19 | https://s2026.siggraph.org/anonymity-policy/ | SIGGRAPH 2026 anonymity policy (historical) | 2026-11-24 |
 
-## Verified facts used in skills (SIGGRAPH 2026 call, re-read 2026-11-24)
+## Verified facts used in skills (SIGGRAPH 2027 call, read 2026-12-27)
 
-- **SIGGRAPH 2026 is the 53rd ACM SIGGRAPH annual conference**, held at the **Los Angeles
-  Convention Center, 19-23 July 2026** (source 1). It has met; its Technical Papers were published
-  on 3 July 2026 as **TOG Volume 45, Issue 4** (source 1 timeline).
-- **SIGGRAPH 2026 Technical Papers calendar (all 22:00 UTC/GMT):** submission-form deadline
-  **15 January 2026** (title, abstract, topic areas, complete co-author list; authors locked after
-  this; no new submissions after it); **paper deadline 22 January 2026** (paper PDF or MD5 checksum,
-  representative image, supplemental materials); **upload and conflicts deadline 23 January 2026**
-  (files matching MD5 checksums; every co-author's conflicts and expertise keywords — a paper with
-  no conflicts entered is automatically rejected). Reviews released **5 March 2026**, rebuttals due
-  **12 March 2026**, decisions **30 March 2026**, revised paper **29 April 2026**, final version
-  **6 May 2026** (source 1).
-- **Review is double-blind.** "The SIGGRAPH review process is double-blind": committee members and
-  external reviewers do not know the authors, and authors do not know the reviewers. Every paper
-  gets **four full reviews** (secondary + three or more tertiary reviewers), with a primary
-  moderating. Submissions are anonymized with `\documentclass[acmtog,anonymous,review]{acmart}`
-  plus `\acmSubmissionID{paper ID}`; acknowledgements are omitted until acceptance; video narration
-  should not use a recognisable author voice; PDF metadata must be clean. Own published work is
-  cited in the third person; overlapping work under review elsewhere is cited anonymously and
-  uploaded as anonymous supplemental; a public arXiv version of the same paper is **not** cited
-  but listed in the form's hidden "Prepublication" field (sources 1, 11).
-- **Anonymity policy (source 11):** from two weeks before the deadline until the decision, do not
-  list the submission or its preprint on personal/project pages, publicise it through PR, talks or
-  social media, or create identifying public code repos. Posting to arXiv or a tech report **is
-  allowed**, provided it does not say it is under review at SIGGRAPH, does not carry the submission
-  ID, and does not use the ACM TOG/conference format. Direct anonymity breaks in the paper,
-  supplemental or code link are desk-rejected.
-- **The rebuttal is ≤ 1,000 words of plain text** — self-contained, no URLs to additional material,
-  addressing factual errors and specific reviewer questions, not new results; it must preserve
-  anonymity (source 1).
-- **Two integrated tracks:** *Journal* (ACM Transactions on Graphics) and *Conference* (SIGGRAPH
-  Conference Proceedings in the ACM DL). Submissions are either **dual-track** or **Journal only**.
-  All submissions are reviewed on **one single scale** — Strong Reject, Reject, Borderline Reject,
-  Borderline Accept, Accept, Strong Accept. The committee assigns the track for dual-track papers,
-  being less demanding about formal completeness and validation when accepting to the
-  **Conference** track (sources 1, 3).
-- **Conditional acceptance + second stage:** the full Technical Papers Committee finalizes
-  conditional acceptance or rejection; conditionally accepted papers undergo a **second reviewing
-  process** in which a committee member (the shepherd) verifies the final version (source 1).
-- **Format and length:** ACM double-column format via the **acmtog** template of the **acmart**
-  class, **version 2.16 or higher required**; all pages numbered and carrying the paper ID; TAPS-
-  approved LaTeX packages only; **Adobe PDF is the only allowed paper format**. **Journal-only**
-  submissions have **no maximum or minimum length** (typical 8-12 pages without references).
-  **Dual-track** submissions must be **no longer than 7 pages excluding references and
-  figures-only pages**, with **at most two figures-only pages** (figures and captions only, no
-  tables) after the references; references are unlimited; appendices go only in supplemental.
-  Conference-track camera-ready may reach **10 pages plus references** after folding in the
-  figures-only pages (plus one page for author list/acknowledgements) (source 1).
-- **Supplemental materials** are optional, anonymized, and uploaded in two parts — (A) material
-  committed to the ACM DL and (B) review-only material (e.g., anonymized overlapping papers and an
-  anonymous cover letter). Videos MP4, images JPG/PNG; a companion video is **five minutes or
-  less**; more than **500 MB** of supplemental is not guaranteed to be viewed. Code/data are
-  preferred inside the supplemental; an external repo link is allowed only if fully anonymized with
-  a verifiable pre-deadline timestamp (source 1). Every submission includes a **representative
-  image** (source 15).
-- **Generative AI / LLMs:** the ACM Policy on Authorship applies; authors must **disclose any use
-  of generative AI tools that generate new content** (beyond grammar correction) and are
-  responsible for inaccuracies; papers citing non-existent material are rejected, possibly without
-  review (source 1).
-- **Submission system is Linklings** (`ssl.linklings.net/conferences/siggraph/`; SIGGRAPH Asia
-  uses `.../siggraphasia`) (sources 1, 2, 4).
-- **Open access and APCs:** ACM moved to full open access on 1 January 2026. Corresponding authors
-  at ACM Open institutions pay nothing; others pay an APC, which for 2026 conferences is subsidised
-  to **USD 250 for ACM/SIG members and USD 350 for non-members** (source 1). The 2027 rate is not yet
-  posted.
-- **Chairs:** SIGGRAPH 2026 Technical Papers Chair **Mirela Ben-Chen**, Assistant Chair **Justin
-  Solomon** (source 1); SIGGRAPH Asia 2026 Chair **Ravi Ramamoorthi**, Assistant Chair **Huamin
-  Wang** (source 4); SIGGRAPH 2027 Technical Papers Chair **Tamy Boubekeur** (source 14).
-- **SIGGRAPH Asia 2026** is held at **KLCC, Kuala Lumpur, Malaysia, 1-4 December 2026**; its
-  Technical Papers used submission form **5 May 2026**, paper **12 May 2026**, upload **13 May
-  2026** (23:59 AoE; all closed), the same two tracks and 7-page dual-track cap, and requires at
-  least one author to present in person (source 4).
-- **SIGGRAPH 2027** (Anaheim, 8-12 August 2027): Technical Papers deadlines posted as **21 / 28 /
-  29 January 2027**, 22:00 UTC; full call pending (sources 12-14).
-- **Direct-to-TOG submissions are rolling** through ScholarOne, outside the conference cycle but
-  less common; revised or extended versions of conference/workshop papers go to TOG directly
-  rather than to SIGGRAPH (sources 1, 6).
-- **Reproducibility culture:** the **Graphics Replicability Stamp Initiative (GRSI,
-  replicabilitystamp.org, since 2016)** awards a stamp when volunteers verify submitted code
-  replicates a paper's results, archiving accepted code via **Software Heritage** (since 2023); the
-  related **Code Replicability in Computer Graphics (CRCG, replicability.graphics)** has checked
-  SIGGRAPH papers' replicability since July 2020 (sources 8, 9). These are **community-run stamps**,
-  not the ACM Artifact Review and Badging scheme used at SIGSOFT/systems venues.
-- **Awards:** Best Papers, Honorable Mentions, and a Test-of-Time award are given each year
-  (source 10).
+- **One track, two acceptances.** "Authors do not choose a track at submission time, and there is no
+  page limit." Every submission is considered for acceptance as a **Journal Paper** (TOG). Only a
+  submission of **at most 9 pages excluding references** can instead be accepted as a **Conference
+  Paper** (SIGGRAPH 2027 Conference Proceedings) (source 1).
+- **What counts toward the 9 pages.** Figures and tables in the main document count; references are
+  unlimited; **appendices are not allowed in the main document** and go in the supplemental. The 2026
+  figures-only pages are gone. Longer submissions are reviewed the same way but only for the Journal;
+  typical length is 8-12 pages without references. Reviewers may not ask authors to cut a paper to 9
+  pages to make it eligible (sources 1-3).
+- **How a Conference acceptance happens.** Only after the rebuttal, and only if (a) the preliminary
+  recommendation is "rejected" or "tabled", (b) most reviewers recommending rejection named
+  insufficient validation or comparisons as the primary reason, and (c) the submission is at most 9
+  pages. Authors cannot ask for it; the committee decides (source 1).
+- **English Review Service (optional).** For the best chance of being reviewed, a *completed* Technical
+  Papers submission should be in the system by **5 January 2027**; no turnaround is guaranteed
+  (https://s2027.siggraph.org/english-review-service-for-submissions/, read 2026-12-27; source 2).
+- **Submission form, 21 January 2027.** Title, abstract, topic areas, complete co-author list. After it
+  no submission can be created and the author list cannot be edited (source 1).
+- **Paper deadline, 28 January 2027.** Paper PDF (or MD5 checksum, which becomes compulsory at some
+  point that day), representative image, all supplemental files or their checksums (sources 1, 2).
+- **Upload and conflicts deadline, 29 January 2027.** Only files matching the registered checksums. By
+  this time **every** co-author must have entered conflicts and expertise keywords **and confirmed on
+  Linklings ("Linklings - My submissions"), for each submission, the commitment to review**; a missing
+  field means rejection, "no exception" (sources 1, 2).
+- **Review obligation.** An author on N submissions may be asked for up to N tertiary reviews. Declining,
+  not finishing, or handing in low-quality reviews gets **all** that author's submissions
+  desk-rejected; no reply within five business days can count as declining. Conflicts, and Technical
+  Papers Committee members, are exempt (source 2).
+- **Format.** ACM double column, `acmtog` template "without any alteration", required citation style,
+  `\documentclass[acmtog,anonymous,review]{acmart}`, `\acmSubmissionID{paper ID}`, **acmart 2.21 or
+  higher** ("earlier versions ... will not produce a valid submission"), TAPS-accepted packages only;
+  LuaLaTeX with TeX Live 2025 or newer recommended; pages numbered and carrying the paper ID; Adobe PDF
+  only, fonts embedded. Non-conforming papers "will be desk rejected" (sources 1, 2).
+- **Double-blind, four full reviews** (secondary plus three or more tertiary; the primary moderates and
+  writes no full review). Acknowledgements out, PDF metadata clean, no recognisable narrator; own
+  published work in the third person; overlapping work under review elsewhere cited anonymously and
+  supplied; a public prepublication of the same work is **not** cited but listed in the form's hidden
+  "Prepublication" field (source 1).
+- **Anonymity policy.** From **14 January 2027** (two weeks before the paper deadline) until the
+  decision: no listing on personal or project pages, no PR, no publicising talks, no social media, no
+  identifying repositories. arXiv is allowed before or after the deadline if it does not say the paper
+  is under review at SIGGRAPH, carry the submission ID, or use the ACM TOG/conference format. A direct
+  anonymity break in paper, supplemental or linked code is desk-rejected (source 4).
+- **Prior work.** Papers published after **14 December 2026** are generally not held against a
+  submission for missing comparisons; comparison to methods without public code or data cannot be
+  required; recent prepublications need not be compared but must be cited if they inspired the work
+  (source 1). The reviewer instructions still say 31 October 2026 (source 3), so the two pages disagree;
+  the call, which is the author-facing rule, lists 14 December 2026 among its main changes.
+- **Desk-reject conditions (one list).** Off topic or clearly below standard; double submission;
+  plagiarism; non-existent citations or obvious factual errors; any anonymity break, including metadata
+  and linked material changed after the deadline; altered format; a PDF that contacts the authors; any
+  prompt injection; a co-author without the review commitment or conflicts by 29 January 2027, 22:00
+  UTC; lobbying a committee member or reviewer; an author who does not complete review duty (source 1).
+- **Generative AI.** ACM Policy on Authorship: disclose generative-AI use that creates new content
+  (beyond grammar correction). Hidden text or prompts aimed at reviewers mean rejection without review
+  and further sanctions (source 1). Reviewers may not use an LLM to write reviews (source 3).
+- **Supplemental, all optional except the image:** a video of **five minutes or less** (up to 500 MB);
+  code and data (one zip, up to 500 MB); extra details, ablations, comparisons, related papers (one zip
+  or PDF, up to 500 MB). Everything is published in the ACM DL on acceptance unless labelled **"For
+  review only"** in the file or a README. Missing code/data is not penalised. A link is allowed only to
+  a fully anonymized repository with a verifiable pre-deadline timestamp. Main results and method must be
+  in the paper itself (sources 1, 2).
+- **Representative image:** required; JPEG, landscape, at least 1,500 x 1,000 px, 3 x 2 crop (sources 2,
+  14).
+- **Rebuttal:** 8-15 March 2027 (due 22:00 UTC), at most **1,000 words** of plain text, no images, video
+  or URLs, anonymous. New results only if they answer a reviewer's specific question about the submitted
+  technique (sources 1, 2).
+- **Scale:** Strong Reject, Reject, Borderline Reject, Borderline Accept, Accept, Strong Accept, judged
+  against the Journal standard; reviewers recommending rejection also say whether insufficient
+  validation or comparisons is the main reason (sources 1, 3).
+- **Outcomes:** conditionally accepted Journal Paper, conditionally accepted Conference Paper (required
+  changes must fit in 9 pages), or rejected. A second stage checks the final version. "Referral to TOG"
+  does not exist (sources 1, 2). Acceptance has stayed around 20-30%, without a quota (source 1).
+- **Camera-ready:** Conference Papers at most **10 pages plus references** (the 9 pages plus one only
+  for authors, affiliations, copyright and acknowledgements), delivered through TAPS; Journal Papers may
+  change length only with the referee's approval (more than one page is unlikely) and go to the
+  Publication Chair. ORCIDs are required for journal authors. Promised code or data must be public
+  before publication; the FAQ says by 1 July 2027 (sources 1, 2).
+- **Presentation:** one author in person in Anaheim, plus Papers Fast Forward on 8 August 2027. Authors
+  with verifiable barriers may ask by 19 April 2027 to defer to SIGGRAPH Asia 2027 (source 1).
+- **Publication:** 23 July 2027; Journal Papers in **TOG Volume 46, Issue 4** (source 1; the FAQ prints
+  "Volume 47", inconsistent with Volume 45 in 2026).
+- **APC:** none when the corresponding author is at an ACM Open institution and uses that e-mail.
+  Otherwise the call gives subsidised 2027 rates of **USD 500 (ACM/SIG member) / 750 (non-member)**
+  for 2027 conferences (source 1). ACM's list-pricing page limits the 2027 subsidy to conference
+  proceedings and Proceedings of the ACM, and returns journal articles processed after 1 January 2027 to
+  list price, USD 1,300 / 1,800 (source 17). A Journal (TOG) paper may therefore cost the higher amount;
+  which rate applies is **待核实** - ask before budgeting.
+- **Portal:** Linklings, `ssl.linklings.net/conferences/siggraph/`; questions to
+  `papersadmin@siggraph.org`, not to the chair (sources 1, 2).
+- **Double submission inside SIGGRAPH:** the same work cannot go to Technical Papers and Talks at once;
+  rejected papers may be submitted as Posters (sources 2, 14).
+- **People:** Technical Papers Chair **Tamy Boubekeur** (Adobe Research), Assistant Chair **Etienne
+  Vouga**; a committee of about 130 (sources 1, 11, 13).
+- **Direct-to-TOG** submission is rolling, via ScholarOne; revised or extended versions of conference or
+  workshop papers go to TOG, not SIGGRAPH (sources 1, 6).
+- **Reproducibility culture:** the **Graphics Replicability Stamp (GRSI, since 2016)** and **Code
+  Replicability in Computer Graphics (CRCG, since July 2020)** are community-run, post-acceptance
+  checks, not the ACM Artifact Review and Badging scheme (sources 8, 9).
+
+## SIGGRAPH Asia 2026 rules (last published SIGGRAPH Asia call, read 2026-11-24)
+
+KLCC, Kuala Lumpur, 1-4 December 2026. Submission form 5 May 2026, paper 12 May 2026, upload 13 May 2026
+(23:59 AoE; all closed). Authors chose **dual-track** (Journal or Conference) or **Journal-only**;
+dual-track papers were capped at **7 pages excluding references and up to two figures-only pages**;
+double-blind, four reviews; Chair Ravi Ramamoorthi, Assistant Chair Huamin Wang; in-person presentation
+(source 15). These are the rules to plan with for a ~May 2027 deadline only until the 2027 call appears.
+
+## SIGGRAPH 2026 facts (historical, read 2026-11-24)
+
+- 53rd conference, Los Angeles Convention Center, 19-23 July 2026. Form 15 January, paper 22 January,
+  upload and conflicts 23 January 2026 (22:00 UTC); reviews 5 March, rebuttals 12 March, decisions 30
+  March 2026; published 3 July 2026 as **TOG Volume 45, Issue 4** (source 18).
+- Dual-track or Journal-only choice at submission; dual-track cap 7 pages excluding references and at
+  most two figures-only pages; acmart 2.16 or higher; APC USD 250 (ACM/SIG member) / 350 (non-member);
+  embargo from 8 January 2026 (sources 18, 19). **None of these applies to SIGGRAPH 2027.**
+- Chair Mirela Ben-Chen, Assistant Chair Justin Solomon (source 18).
 
 ## Reported facts (secondary renderings; labeled as such)
 
-- **SIGGRAPH 2026 received more than 1,120 Technical Papers submissions** (ACM SIGGRAPH press
-  release / blog rendering); the exact accept count for 2026 is **待核实**. The 2026 call itself
-  says only that the acceptance rate "has remained stable in the range of ~20-30%" with no quota.
-- **SIGGRAPH 2025** received **more than 970** submissions and accepted **132 Journal + 174
-  Conference = 306** papers (~31.5%) (source 10 rendering). Treat as a prior-cycle reference point,
-  not a quota — SIGGRAPH sets no fixed acceptance target.
+- **SIGGRAPH 2026 received more than 1,120 Technical Papers submissions** (ACM SIGGRAPH press release /
+  blog rendering); the exact accept count is **待核实**.
+- **SIGGRAPH 2025** received **more than 970** submissions and accepted **132 Journal + 174 Conference =
+  306** papers (~31.5%) (source 10 rendering). A prior-cycle reference point, not a quota.
 
 ## The journal-integrated model (honest reading)
 
-SIGGRAPH's defining trait among CS venues is that its Technical Papers **are** ACM TOG journal
-articles: acceptance yields a TOG DOI and issue placement, not merely conference proceedings. The
-single-round review nonetheless resembles a conference — one deadline, external referees, a short
-**rebuttal**, then a **Technical Papers Committee meeting** — but folds in a journal-grade
-**conditional-accept / second-stage revision** so the published article meets TOG's standard. The
-**dual-track** choice (Journal vs Conference publication) is decided by the committee at accept
-time, and a "Conference-track" accept is a genuine, lighter-validation path for earlier-stage
-work, published in the SIGGRAPH Conference Proceedings rather than the TOG issue. Verify per cycle
-whether both tracks are offered and how the track boundary is drawn.
+A Journal acceptance is an ACM TOG article with a TOG DOI and issue; a Conference acceptance is a paper
+in the SIGGRAPH Conference Proceedings. The single-round review resembles a conference (one deadline,
+external referees, a short rebuttal, a committee meeting) but folds in a journal-grade
+conditional-accept second stage. From 2027 the paper is judged once, against the Journal standard, and
+the Conference acceptance is a fallback for short papers whose new ideas outrun their validation.
 
 ## No editor-in-chief role in the conference; rotating committee
 
-The SIGGRAPH Technical Papers process is run by a per-edition **Technical Papers Chair**, an
-Assistant Chair, an Advisory Board and a **Technical Papers Committee** of about 100 people (with
-external tertiary reviewers), not a standing journal editor-in-chief — even though the output is a
-journal. ACM TOG itself has an Editor-in-Chief for the rolling direct-submission stream; do not
-conflate the two paths. At least one author presents in person (2026 introduced a deferral option
-for verifiable travel barriers).
+The process is run by a per-edition **Technical Papers Chair**, an Assistant Chair, an Advisory Board
+and the **Technical Papers Committee**, not by a standing journal editor-in-chief. ACM TOG has its own
+Editor-in-Chief for the rolling direct-submission stream; do not conflate the two paths.
 
-## Still cycle-volatile (verify every year)
+## Still open or cycle-volatile
 
-- Both cycles' exact dates and UTC/AoE cutoffs (SIGGRAPH uses 22:00 UTC; SIGGRAPH Asia 2026 used
-  23:59 AoE). SIGGRAPH 2027 deadlines are posted but its full call is not (checked 2026-11-24).
-- The page budget and which acmart revision is required (2026: acmart ≥ 2.16; dual-track ≤ 7 pages).
-- Rebuttal length/format (2026: ≤ 1,000 words, plain text) and the score scale wording.
-- Dual-track vs Journal-only options and the conditional-accept / second-stage mechanics.
-- The anonymity-policy embargo window (2026: from two weeks before the deadline).
-- The APC level after the 2026 subsidy.
+- **SIGGRAPH Asia 2027** Technical Papers call: dates, page rule and track model not published (checked
+  2026-12-27).
+- Whether the subsidised APC covers SIGGRAPH 2027 Journal (TOG) papers (**待核实**).
+- Prior-work cut-off: the call says 14 December 2026, reviewer instructions 31 October 2026.
+- The call's deadline widget labels 21 January 2027 "Submissions Form & Conflicts" while the call text
+  and FAQ put conflicts at 29 January 2027; enter them by 21 January to be safe.
+- Linklings sample-form fields, and the current siggraph.org author instructions (not readable by
+  automated fetch).
 - Exact SIGGRAPH 2026 acceptance count (**待核实**).
 
 ## Machine-readable submission rules
@@ -200,24 +236,24 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 ```json
 {
   "schema": "ajs-preflight-rules/1",
-  "venue": "SIGGRAPH Technical Papers (SIGGRAPH 2026 call)",
-  "verified": "2026-11-24",
+  "venue": "SIGGRAPH Technical Papers (SIGGRAPH 2027)",
+  "verified": "2026-12-27",
   "rules": {
-    "main_text_pages_max": {"value": 7, "source": "https://s2026.siggraph.org/program/technical-papers/", "note": "SIGGRAPH 2026 call (same in SIGGRAPH Asia 2026): applies to dual-track submissions only, excluding references and up to two figures-only pages; Journal-only submissions have no maximum; SIGGRAPH 2027 full call not yet published as of 2026-11-24"},
-    "page_limit_includes_references": {"value": false, "source": "https://s2026.siggraph.org/program/technical-papers/"},
-    "review_mode": {"value": "double-blind", "source": "https://s2026.siggraph.org/program/technical-papers/", "note": "SIGGRAPH 2026 call; four full reviews per paper"},
-    "anonymized_supplement_required": {"value": true, "source": "https://s2026.siggraph.org/program/technical-papers/"},
-    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://s2026.siggraph.org/program/technical-papers/", "note": "disclose generative-AI use that generates new content (beyond grammar correction), per the ACM Policy on Authorship"},
-    "cover_letter": {"value": "optional", "source": "https://s2026.siggraph.org/program/technical-papers/", "note": "anonymous cover letter in review-only supplemental (part B) for overlapping work or resubmission with reviewer continuity"},
-    "template": {"value": "ACM acmart class v2.16 or higher, acmtog double-column: \\documentclass[acmtog,anonymous,review]{acmart} with \\acmSubmissionID; pages numbered with paper ID", "source": "https://s2026.siggraph.org/program/technical-papers/"},
-    "file_format": {"value": "paper as Adobe PDF only; videos MP4, images JPG/PNG recommended; supplemental over 500 MB not guaranteed to be viewed", "source": "https://s2026.siggraph.org/program/technical-papers/"},
-    "portal": {"value": "Linklings (ssl.linklings.net/conferences/siggraph/)", "source": "https://s2026.siggraph.org/program/technical-papers/"},
-    "supplement_policy": {"value": "optional anonymized supplemental in two parts (A: published in ACM DL; B: review-only); companion video five minutes or less; appendices only as supplemental; representative image required", "source": "https://s2026.siggraph.org/program/technical-papers/"},
-    "preprint_policy": {"value": "arXiv/tech-report preprints allowed but must not mention SIGGRAPH review, the submission ID, or use ACM TOG/conference format; not cited in the paper but listed in the hidden Prepublication field; no publicity from two weeks before the deadline until decision", "source": "https://s2026.siggraph.org/anonymity-policy/"},
-    "llm_policy": {"value": "ACM Policy on Authorship: disclose generative-AI use beyond grammar correction; citations of non-existent material lead to rejection, possibly without review", "source": "https://s2026.siggraph.org/program/technical-papers/"},
-    "data_code_policy": {"value": "code and data encouraged as anonymized supplemental; external repo link only if fully anonymized with a verifiable pre-deadline timestamp; community GRSI replicability stamp is separate and voluntary", "source": "https://s2026.siggraph.org/program/technical-papers/"},
-    "apc": {"value": "ACM Open: none for ACM Open institutions; otherwise USD 250 (ACM/SIG member) / 350 (non-member) subsidised rate for 2026 conferences", "source": "https://s2026.siggraph.org/program/technical-papers/", "note": "2027 APC not yet posted"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-11-24 (a separate 50-word website summary is requested only after acceptance)"}
+    "main_text_pages_max": {"value": 9, "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "applies only to eligibility for acceptance as a Conference Paper (figures and tables count, references do not); SIGGRAPH 2027 sets no page limit on submissions, and longer papers are considered for the Journal. SIGGRAPH Asia 2026 (last published Asia call): 7 pages dual-track; SIGGRAPH Asia 2027 not published yet"},
+    "page_limit_includes_references": {"value": false, "source": "https://s2027.siggraph.org/program/technical-papers/"},
+    "review_mode": {"value": "double-blind", "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "SIGGRAPH 2027; four full reviews per paper"},
+    "anonymized_supplement_required": {"value": true, "source": "https://s2027.siggraph.org/program/technical-papers/"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "disclose generative-AI use that generates new content (beyond grammar correction), per the ACM Policy on Authorship"},
+    "cover_letter": {"value": "optional", "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "anonymous cover letter in the supplemental, labelled 'For review only', for overlapping work under review elsewhere; expected when resubmitting with reviewer continuity"},
+    "template": {"value": "ACM acmart class v2.21 or higher, acmtog double-column, unaltered: \\documentclass[acmtog,anonymous,review]{acmart} with \\acmSubmissionID; pages numbered with paper ID", "source": "https://s2027.siggraph.org/program/technical-papers/"},
+    "file_format": {"value": "paper as Adobe PDF only, fonts embedded; representative image JPEG, landscape; videos MP4, still images JPG/PNG encouraged; each of the three supplemental files up to 500 MB", "source": "https://s2027.siggraph.org/technical-papers-submissions-faq/"},
+    "portal": {"value": "Linklings (ssl.linklings.net/conferences/siggraph/)", "source": "https://s2027.siggraph.org/program/technical-papers/"},
+    "supplement_policy": {"value": "optional anonymized supplemental, published in the ACM DL unless labelled 'For review only'; companion video five minutes or less; no appendices in the main document; representative image required", "source": "https://s2027.siggraph.org/program/technical-papers/"},
+    "preprint_policy": {"value": "arXiv/tech-report preprints allowed but must not mention SIGGRAPH review, the submission ID, or use ACM TOG/conference format; not cited in the paper but listed in the hidden Prepublication field; no publicity from 14 January 2027 until the decision", "source": "https://s2027.siggraph.org/anonymity-policy/"},
+    "llm_policy": {"value": "ACM Policy on Authorship: disclose generative-AI use beyond grammar correction; citations of non-existent material and hidden prompts or text aimed at reviewers lead to rejection", "source": "https://s2027.siggraph.org/program/technical-papers/"},
+    "data_code_policy": {"value": "code and data encouraged as anonymized supplemental, absence not penalised; external repo link only if fully anonymized with a verifiable pre-deadline timestamp; community GRSI replicability stamp is separate and voluntary", "source": "https://s2027.siggraph.org/technical-papers-submissions-faq/"},
+    "apc": {"value": "none for a corresponding author at an ACM Open institution; otherwise USD 500 (ACM/SIG member) / 750 (non-member), the subsidised rate stated for 2027 conferences", "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "ACM's list-pricing page returns journal articles to list price (USD 1,300 / 1,800) in 2027; whether Journal (TOG) papers get the subsidised rate is unconfirmed"},
+    "abstract_words_max": {"value": null, "note": "not stated on the SIGGRAPH 2027 pages read 2026-12-27 (a separate 50-word website summary is requested only after acceptance)"}
   }
 }
 ```

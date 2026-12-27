@@ -36,13 +36,18 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the problem, the methodological contribution, and the application early, and explains the statistical and economic relevance.
 - Position against the relevant statistics/econometrics literature; relate properties and performance to existing methods explicitly.
-- Uses an unstructured abstract; a supplement carries proofs, derivations, simulations, and replication materials.
+- A supplement carries proofs, derivations, simulations, and replication materials; the abstract format was not verified.
 - Exhibits report estimates/forecasts with proper inference and honest benchmark comparisons; simulation evidence supports method claims.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Business and Economic Statistics submission guidelines / instructions for authors" and follow the current ASA/Taylor & Francis version.
+- Official author guidelines: https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ubes20 (could not be read: Taylor & Francis blocks automated reads and no archive copy was found; pack map verified 2026-11-24).
+- Verified essentials, as of that date:
+  - Not verified: length and abstract limits, review mode, submission system, and fees. Read them on the live page before giving any of them to an author.
+  - ASA-wide policy, read directly on a page written around 2018: data and code that demonstrate the final results are strongly encouraged as supplementary material, and a data availability statement is encouraged. Editors may set their own policy, and the JBES one was not found (https://www.amstat.org/publications/q-and-as/asa-journal-policies-on-data-sharing-and-reproducibility).
+  - Open access is optional (hybrid, Open Select); the charge was not verified.
+- For the full workflow install `jbes-skills`.
 - Re-check formatting, abstract requirements, anonymization, and supplement/code standards on the submission system.
 - Re-check the current data and code / reproducibility policy and supplementary-materials requirements.
 - If the live official instructions conflict with this skill, the official instructions win.

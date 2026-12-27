@@ -9,9 +9,11 @@ Use this as the router for the ICML depth pack. It chooses the next skill and ke
 evidence, artifact, and public-record risks visible.
 
 ICML is a conference, not a journal: it has no standing editor-in-chief and no article-processing
-charge. The rotating leadership is the per-edition General Chair and Program Chairs (2027 General
-Chair: Marina Meila; Program Chairs: Mairal, Wilson, Su, Huang, Paquette, verified 2026-11-23), and the cost
-model is registration fees, not APCs — PMLR proceedings are open-access with no author fee.
+charge, but ICML 2027 introduces a submission fee of US$20 per paper. The rotating leadership is the
+per-edition General Chair and Program Chairs (2027 General
+Chair: Marina Meila; Program Chairs: Mairal, Wilson, Su, Huang, Paquette, verified 2026-12-27). PMLR
+proceedings are open-access with no author fee; the costs to plan for are the submission fee and
+registration.
 Conference organizers rotate yearly, so re-check the current CFP and committees page rather than
 carrying a name forward.
 
@@ -40,10 +42,13 @@ carrying a name forward.
 
 ICML runs an abstract deadline before the full-paper deadline, and the 2027 cycle freezes the author
 list at the abstract stage (abstract January 14, full paper January 22, 2027 AoE). Treat the cadence
-as: abstract and author list locked, then full PDF and supplement, then a first-stage AC screen
-(rejections by February 23, 2027), then reviews, then the rebuttal and follow-up rounds, then
+as: abstract and author list locked, then full PDF and supplement, then the US$20
+submission fee (January 28, 2027 AoE; unpaid papers without a waiver are desk rejected), then a
+first-stage AC screen
+(rejections by February 23, 2027), then reviews (February 24 - March 16),
+then the rebuttal and follow-up rounds (April 7-13, tentative), then
 decisions (May 3, 2027), then camera-ready and the PMLR-bound proceedings. The dates above are
-ICML 2027's as of 2026-11-23; reopen the current year's CFP and Dates page because they move
+ICML 2027's as of 2026-12-27, all AoE; reopen the current year's CFP and Dates page because they move
 annually.
 
 ## Stage-to-risk router
@@ -53,7 +58,8 @@ annually.
 | Fit | Wrong track (main vs Position Papers) | `icml-topic-selection` |
 | Drafting | Claim outruns evidence in 8 pages | `icml-writing-style`, `icml-experiments` |
 | Pre-submission | Anonymity or page-limit desk reject | `icml-submission` |
-| Response | One-round rebuttal misallocated | `icml-author-response` |
+| After upload | Submission fee missed by January 28, 2027 AoE | `icml-submission` |
+| Response | Character-capped rebuttal misallocated | `icml-author-response` |
 | Accepted | Public-record exposure on OpenReview | `icml-camera-ready` |
 
 ## Worked routing pass

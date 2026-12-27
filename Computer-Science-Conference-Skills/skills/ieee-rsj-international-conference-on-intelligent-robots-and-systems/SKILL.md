@@ -74,9 +74,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros
+- Newest official call: https://2026.ieee-iros.org/contribute/call-for-papers/ (read 2026-12-27); series page: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros
+- Verified for IROS 2026 only (Pittsburgh, September 27 - October 1, 2026, now past):
+  - Up to 8 US-letter pages including references and appendices. This replaced the old 6+2 model; extra pages cannot be bought.
+  - Double-anonymous; no rebuttal phase in the regular review described by the call. AI-generated content is disclosed in the acknowledgments.
+  - One optional 1-minute video, up to 10 MB. No combined RA-L + IROS submission option in 2026.
+- IROS 2027 is set for Florence, September 27 - October 1, 2027 (https://2027.ieee-iros.org/), but no call, deadline or page rule was on that site as of 2026-12-27.
+- For the full workflow install `iros-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: PaperPlaza (`ras.papercept.net`) for IROS 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

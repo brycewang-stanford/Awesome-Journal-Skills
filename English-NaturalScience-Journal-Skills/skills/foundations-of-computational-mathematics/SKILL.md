@@ -1,13 +1,13 @@
 ---
 name: foundations-of-computational-mathematics
-description: Use when targeting Foundations of Computational Mathematics (FoCM) or deciding whether a manuscript at the mathematics–computation interface fits this Springer journal. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Foundations of Computational Mathematics (FoCM) or deciding whether a manuscript at the mathematics–computation interface fits this journal of the FoCM Society (published by EMS Press from January 2027, previously Springer). Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Foundations of Computational Mathematics (foundations-of-computational-mathematics)
 
 ## Journal positioning
 
-Foundations of Computational Mathematics, published by Springer for the Society for the Foundations of Computational Mathematics, is a leading venue for the theory at the interface of mathematics and computation. Its defining character is rigorous mathematical foundations for computation: numerical analysis, approximation and complexity theory, optimization, computational geometry and topology, information-based complexity, and the analysis of algorithms — always with theorems and proofs at the core rather than empirical performance. The journal rewards work that establishes the mathematical basis of computational methods: convergence and error analysis, complexity bounds, stability, and structural theory, addressed to researchers who treat computation as a mathematical subject. It is selective and emphasizes depth and lasting foundational value. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines or the editorial board's judgment. Before submitting, re-check the live author instructions on the FoCM / Springer site.
+Foundations of Computational Mathematics is owned by the Society for the Foundations of Computational Mathematics; it moves from Springer to EMS Press with publication starting January 2027, and new submissions go to EMS Press. It is a leading venue for the theory at the interface of mathematics and computation. Its defining character is rigorous mathematical foundations for computation: numerical analysis, approximation and complexity theory, optimization, computational geometry and topology, information-based complexity, and the analysis of algorithms — always with theorems and proofs at the core rather than empirical performance. The journal rewards work that establishes the mathematical basis of computational methods: convergence and error analysis, complexity bounds, stability, and structural theory, addressed to researchers who treat computation as a mathematical subject. It is selective and emphasizes depth and lasting foundational value. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines or the editorial board's judgment. Before submitting, re-check the live author instructions on the EMS Press FoCM site.
 
 ## When to trigger
 
@@ -41,14 +41,18 @@ Foundations of Computational Mathematics, published by Springer for the Society 
 - Exposition must be rigorous and clear: precise definitions, explicit constants and assumptions, and proofs organized so an expert can verify each step.
 - Long arguments may be modularized into lemmas and propositions; technical estimates or auxiliary computations may go to appendices.
 - Illustrative numerical experiments, if included, must be clearly subordinate to the theory and described reproducibly.
-- LaTeX is expected; bibliographic and formatting conventions follow the journal's current style.
+- Submit a PDF; well-structured LaTeX in the EMS Press journal template is required only after acceptance.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Foundations of Computational Mathematics submission guidelines" and follow the current Springer version.
-- Re-check the submission procedure, file-format and LaTeX requirements, and editor-handling conventions.
-- Re-check MSC classification requirements and the journal's expectations on exposition, length, and the role of any numerical experiments.
+- Official submission page: https://ems.press/journals/focm/submit (read 2026-12-27). Do not use the older Springer submission route for new papers.
+- Verified essentials, as of that date:
+  - Submit a PDF through the EMS Press online form with 2020 MSC codes, keywords, and a short cover letter explaining, for non-experts, the relevance of the computational problem and the foundational contribution. You may name the editor closest to the subject.
+  - Single-blind peer review.
+  - No author fees or APCs: under the Launch to Open model, the 2027 issues are published open access (CC BY 4.0) only if subscriptions reach the cost target, which was still being raised on that date. Check the status at https://ems.press/open-access/launch-to-open/focm if a funder requires open access.
+  - Read the EMS Press AI policy linked from that page. No abstract or page limit is stated there.
+- Re-check the journal's expectations on exposition, length, and the role of any numerical experiments.
 - Re-check authorship, competing-interests, and AI-use disclosure requirements; confirm arXiv/preprint posting policy and documentation expectations for computer-assisted proofs.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -8,13 +8,13 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 管理科学与工程 |
-| **主办/出版** | 中国科学院主管 · 中国优选法统筹法与经济数学研究会等主办 |
+| **主办/出版** | 中国科学院主管 · 中国优选法统筹法与经济数学研究会、中国科学院科技战略咨询研究院主办 |
 | **创刊** | 1984 |
 | **ISSN** | 1003-207X · CN 11-2835/G3 |
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 · CSCD |
 | **官网** | [zgglkx.com](https://www.zgglkx.com/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`chinese-journal-of-management-science`](../Chinese-SocialScience-Journal-Skills/skills/chinese-journal-of-management-science/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

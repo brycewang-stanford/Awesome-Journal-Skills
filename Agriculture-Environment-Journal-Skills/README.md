@@ -39,8 +39,10 @@ This is the agriculture-and-environment sibling of [`English-NaturalScience-Jour
 
 ## Design rules (shared with the sibling bundles)
 
-- **No volatile facts.** No impact factors, acceptance rates, ISSNs, exact limits,
-  APC amounts, or editor names.
+- **Volatile facts are dated and linked.** Word limits, figure limits, and APC amounts
+  appear only with an official source and the date read (or the archive-snapshot date).
+  Confirm every number on the live page before submitting.
+- **No rankings data.** No impact factors, acceptance rates, or editor names.
 - **No fabricated citations.** Literatures are referred to generically.
 - **Stable conventions only.** Durable structural facts (the Nature significance-statement
   system, AGU/AMS/GSA/ASLO society affiliations, the data-journal nature of ESSD, and

@@ -1,6 +1,6 @@
 ---
 name: rss-related-work
-description: Use when positioning an RSS (Robotics: Science and Systems) submission within the literature — covering the robotics-conference lanes (RSS/ICRA/IROS/CoRL) plus journals and ML venues, handling fast-moving arXiv concurrency in robot learning, keeping self-references double-blind, and turning related work into claim-sharpening contrasts.
+description: "Use when positioning an RSS (Robotics: Science and Systems) submission within the literature — covering the robotics-conference lanes (RSS/ICRA/IROS/CoRL) plus journals and ML venues, handling fast-moving arXiv concurrency in robot learning, keeping self-references double-blind, and turning related work into claim-sharpening contrasts."
 ---
 
 # RSS Related Work

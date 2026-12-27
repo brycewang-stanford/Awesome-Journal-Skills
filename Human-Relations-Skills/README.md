@@ -12,6 +12,8 @@ Twelve agent skills for manuscripts targeted at **Human Relations (Human Relatio
 
 **Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
+**FT50:** no longer on the list; the Financial Times removed Human Relations in its April 2026 revision ([USC Libraries](https://libguides.usc.edu/blogs/marshall/financial-times-50), [McMaster University Library](https://libguides.mcmaster.ca/ft-top50); read 2026-12-27).
+
 ## Why a separate stack?
 
 | Human Relations constraint | What it forces |

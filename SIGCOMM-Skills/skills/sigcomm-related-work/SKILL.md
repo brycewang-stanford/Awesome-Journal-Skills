@@ -43,7 +43,8 @@ pattern that benchmark strength alone does not repair.
 ```text
 Before citing "X appeared at SIGCOMM YYYY":
   1. Find it on dblp.org/db/conf/sigcomm/  -> confirm the edition and page range
-  2. Confirm ACM DL lists it in the SIGCOMM conference proceedings, not CCR editorial
+  2. Confirm ACM DL lists it in the SIGCOMM conference proceedings (from SIGCOMM 2027, the
+     PACMNET SIGCOMM issue), not CCR editorial
   3. Rule out the sibling: Hedera is NSDI, RED is ToN, BBR is CACM
   4. If unresolved -> mark 待核实 and do not assert the venue
 ```

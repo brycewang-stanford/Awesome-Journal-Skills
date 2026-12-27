@@ -1,6 +1,6 @@
 ---
 name: jeg-tables-figures
-description: Use when preparing Journal of Economic Growth exhibits: growth-regression tables, convergence plots, transition paths, calibration moments, historical-data maps, robustness tables, and appendix diagnostics.
+description: "Use when preparing Journal of Economic Growth exhibits: growth-regression tables, convergence plots, transition paths, calibration moments, historical-data maps, robustness tables, and appendix diagnostics."
 ---
 
 # Tables & Figures (jeg-tables-figures)

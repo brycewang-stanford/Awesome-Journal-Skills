@@ -36,17 +36,23 @@ Physical Review Applied is the American Physical Society's journal for applied p
 
 ## Structure & house style
 
-- PRApplied uses the standard Physical Review article format with Regular Articles; length follows completeness, and a clear application motivation is expected in the framing.
-- Use REVTeX with structured sections; the Introduction should state the physical principle and the targeted application together.
+- PRApplied publishes Regular Articles (no length limit), Letters for accelerated publication of important results, Review Articles, and invited Perspectives (proposals welcome); a clear application motivation is expected in the framing.
+- LaTeX (REVTeX templates) is preferred and Word is accepted; a PDF is enough for peer review. The Introduction should state the physical principle and the targeted application together.
 - The abstract states the mechanism, the demonstrated capability, and the quantitative performance result.
 - Figures must be quantitative: device schematics, characterized performance curves with uncertainties, and benchmarking comparisons.
-- Supplemental Material carries fabrication details, extended characterization, calibration procedures, and supporting derivations.
+- PRApplied generally prefers Appendices to standalone Supplemental Material for fabrication details, calibration procedures, and derivations; the paper must stand on its own without the supplement.
+- Avoid "new", "novel", and "the first": the journal asks authors not to make novelty or priority claims. Published references must include titles.
 - Cite both the fundamental-physics and the application/device literature precisely so the bridge the paper builds is explicit.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Physical Review Applied author guidelines" and follow the current APS version.
+- Official author guidelines: https://journals.aps.org/prapplied/authors (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Regular Articles: no length limit. Letters: 4,500 words. Review Articles: 30,000 words. Comments and Replies: 3,500 words.
+  - Articles and Letters should come with a 100-word justification of why the paper suits PRApplied, alongside the cover letter.
+  - Single-anonymized review; a Data Availability Statement is required in every published article; substantive AI use must be disclosed in the paper.
+  - Hybrid journal: 2026 APC of USD 2,910 for the open-access option (https://journals.aps.org/authors/apcs; check the 2027 rate).
 - Re-check article-type definitions and current length and figure conventions, and the journal's application-relevance expectations.
 - Re-check data-availability and code-availability requirements; confirm Supplemental Material formatting and deposition expectations.
 - Re-check competing-interests, funding, and AI-use disclosure requirements; confirm preprint policy (arXiv posting is standard and compatible).

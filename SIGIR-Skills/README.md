@@ -8,13 +8,13 @@ generic ML-conference advice:
 
 1. **A multi-track submission system, not one CFP.** SIGIR 2027 fields Full, Short,
    Resource, Reproducibility and Replicability, Demonstration, Perspectives,
-   SIRIP/industry, tutorial, workshop and Doctoral Colloquium tracks, each with its own
-   call (and in the Resource and Demonstration cases, a *single-anonymous* review
-   regime). Routing a contribution to the right track is a
+   SIRIP/industry, Low Resource Environments, tutorial, workshop and Doctoral Colloquium
+   tracks, each with its own call (and in the Resource, Demonstration and Industry cases, a
+   *single-anonymous* review regime). Routing a contribution to the right track is a
    first-class decision.
-2. **No appendix escape hatch.** Full papers get 9 pages (short-paper budget for 2027
-   still TBA; 4 pages in 2026), with only references excluded — appendices count inside the budget, so overflow lives
-   in the cited repository or dies.
+2. **No appendix escape hatch.** Full papers get 9 pages and short papers 4 (SIGIR 2027), with
+   only references and the required generative-AI disclosure excluded — appendices count inside
+   the budget, so overflow lives in the cited repository or dies.
 3. **TREC-lineage evaluation culture.** Reviewers audit collection choice, baseline
    tuning symmetry, metric-cutoff discipline, and paired significance testing before
    they weigh novelty; "significantly" is a reserved word.
@@ -22,10 +22,10 @@ generic ML-conference advice:
    Library (SIGIR 2025 volume: DOI 10.1145/3726302), with CCS concepts and metadata
    that outlive the conference.
 
-Official basis **re-verified 2026-11-24** against the live SIGIR 2027 site (50th
-edition, July 19-24, 2027, San Jose, California, USA): the home page, track overview,
-the Full Paper, Resource, Reproducibility and Replicability, Perspectives and
-Demonstration calls, and the organizing committee; the SIGIR 2026 (Melbourne) pages
+Official basis **re-verified 2026-12-27** against the live SIGIR 2027 site (50th
+edition, July 19-24, 2027, San Jose, California, USA): the home page, Important Dates,
+every track call (Short Papers, Industry and Low Resource Environments are new since
+November), the policies page, the satellite policy, and the chairs pages; the SIGIR 2026 (Melbourne) pages
 checked 2026-07-08 are kept as history. The exact source list — including the
 access-method note and every fact left 待核实 — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
@@ -34,22 +34,22 @@ access-method note and every fact left 待核实 — is in
 
 | Fact | SIGIR 2027 value | Volatility |
 |---|---|---|
-| Edition | 50th International ACM SIGIR Conference, July 19-24, 2027, San Jose, California, USA (in person; Tianjin satellite for visa cases) | Per edition |
+| Edition | 50th International ACM SIGIR Conference, July 19-24, 2027, San Jose, California, USA (in person; Tianjin satellite for people who cannot travel to the US) | Per edition |
 | Full papers | ≤ 9 pages excluding references; appendices inside the budget; double-anonymous; CCS concepts + keywords required for review; +1 page at camera-ready | Per cycle |
 | Full-paper dates | Abstract Jan 14 → paper Jan 21 → notification Apr 5 → camera-ready + author registration Apr 30, 2027 (AoE) | Per cycle |
-| Short papers | Call TBA (2026: ≤ 4 pages excluding references) | Per cycle |
+| Short papers | ≤ 4 pages excluding references (5 at camera-ready); double-anonymous; abstract Jan 30 → paper Feb 4 → notification Apr 19 → camera-ready May 14, 2027 (author registration Apr 30; AoE) | Per cycle |
+| Industry (SIRIP) | Papers ≤ 10 pages, presentations 2-4, panels 1-2 (refs excluded); **single-anonymous**; paper abstract Jan 14 → everything Jan 21 → notification Apr 5, 2027 | Per cycle |
 | Resource track | ≤ 6 pages + refs; **single-anonymous**; EasyChair; abstract Feb 4 → paper Feb 11 → notify Apr 5, 2027; no rebuttal | Per cycle |
 | Reproducibility and Replicability | Renamed track; ≤ 9 pages + refs; double-anonymous; same dates as Resource | Per cycle |
-| Template | ACM `sigconf` (`anonymous=true` for full papers) / Word Interim | Per cycle |
-| Reviewing duty | One author per submission agrees to review (a different author per submission) | Per cycle |
-| Platform | OpenReview for full papers; EasyChair for Resource, R&R and Perspectives | Per cycle |
-| Policy | ACM authorship + AI policies; author list frozen at abstract; concurrent submission (incl. other SIGIR tracks) banned; anonymous code links; Chair for Integrity and Robustness | Per cycle |
+| Template | ACM `sigconf` (`anonymous=true` for full and short papers) / Word Interim | Per cycle |
+| Reviewing duty | Full papers nominate one qualified author (5 reviews); the same person at most twice; no nominee → possible lottery | Per cycle |
+| Platform | OpenReview for full and short papers; EasyChair for the other tracks | Per cycle |
+| Policy | arXiv preprints allowed; generative-AI use disclosed in its own section, outside the page limit; author list frozen at abstract; concurrent submission (incl. other SIGIR tracks) banned; anonymous code links; Chair for Integrity and Robustness | Per cycle |
 | Chairs | General: Yi Zhang, Yi Fang, Chenyan Xiong; Program: Mounia Lalmas, Qiaozhu Mei, Mark Sanderson | Per edition |
 | Publication | ACM Digital Library via e-rights + TAPS | Per year |
 
-The short-paper and SIRIP/industry calls, the SIGIR 2027 preprint/anonymity policy,
-any rebuttal phase for full papers, and fees were not yet published on 2026-11-24 and
-are flagged 待核实 in the source map rather than asserted.
+Any rebuttal phase for full or short papers, the APC amount and registration fees were not
+stated on 2026-12-27 and are flagged 待核实 in the source map rather than asserted.
 
 ## Skills
 
@@ -148,11 +148,10 @@ output block so results compose.
 - The pack advises on strategy, structure, and evidence for SIGIR submissions. It is
   not the CFP: where anything here conflicts with the current track pages, the
   official pages win, always.
-- Facts are dated 2026-11-24 (SIGIR 2027) and phrased as cycle anchors. SIGIR
+- Facts are dated 2026-12-27 (SIGIR 2027) and phrased as cycle anchors. SIGIR
   restructured its own track lineup between 2025 and 2026 (Resource & Reproducibility
   split) and renamed the latter for 2027 — assume it can again.
-- Facts marked 待核实 (deadlines, rebuttal mechanics, fees, chairs, camera-ready
-  allowances) must be verified live before being stated to an author as fact.
+- Facts marked 待核实 (rebuttal mechanics, fees, some camera-ready allowances) must be verified live before being stated to an author as fact.
 - No text here should be pasted into a paper; the worked example is fictional by
   design and the exemplar library records positioning patterns, not reusable prose.
 

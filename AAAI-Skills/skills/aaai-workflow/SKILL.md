@@ -22,11 +22,13 @@ organizers page rather than carrying a name or contact forward.
 - Venue fit: choose Main Track, AI for Social Impact, AI Alignment, or another AAAI program.
 - Evidence lock: freeze contribution, baselines, ablations, checklist answers, and supplement.
 - Abstract deadline: submit real metadata, title, abstract, authors, subject areas, and conflicts.
-- Paper deadline: upload anonymous PDF, reproducibility checklist, supplement, and OpenReview fields.
+- Paper deadline: upload anonymous PDF, reproducibility checklist, and OpenReview fields.
+- Supplement deadline: upload the supplementary files (three days after the paper in AAAI-27).
 - Phase 1 risk check: ensure the paper can be understood quickly and does not look checklist-thin.
 - Review release: identify whether the paper is in Phase 2 and triage reviews, including AI review
   if present.
 - Rebuttal: draft a compact, no-URL, no-new-results response using only submitted evidence.
+- AI-use record: note which AI tools were used and for what, so the manuscript can document their role.
 - Decision: archive reviews, rebuttal, decision, and final submitted version.
 - Acceptance: submit source files, copyright, camera-ready PDF, registration, presentation plan, and
   public artifacts.
@@ -47,7 +49,8 @@ timeline is unforgiving. Anchor each gate to the prior one and to the official d
 | Gate | Depends on | Slip consequence |
 | --- | --- | --- |
 | Abstract deadline | title, authors, conflicts locked | cannot submit the paper |
-| Paper deadline | anonymous PDF, checklist, supplement | summary reject or no entry |
+| Paper deadline | anonymous PDF, checklist | summary reject or no entry |
+| Supplement deadline | anonymous, uncorrupted PDF/ZIP files | reviewers never see the extra evidence |
 | Phase-1 cut | clarity and checklist done early | no feedback, paper dies |
 | Feedback round | submitted evidence only | wasted on new-results bans |
 | Camera-ready | acceptance, copyright, registration | dropped from proceedings |

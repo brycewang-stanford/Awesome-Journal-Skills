@@ -1,7 +1,6 @@
 ---
 name: etp-topic-selection
-description: Use when deciding whether a question is entrepreneurship-central enough for an Entrepreneurship Theory and Practice (ETP) manuscript, and whether ETP (vs.
-JBV/SEJ/AMJ) is the right home. Locks the question; it does not build the theory (etp-theory-development) or run analysis (etp-data-analysis).
+description: Use when deciding whether a question is entrepreneurship-central enough for an Entrepreneurship Theory and Practice (ETP) manuscript, and whether ETP (vs. JBV/SEJ/AMJ) is the right home. Locks the question; it does not build the theory (etp-theory-development) or run analysis (etp-data-analysis).
 ---
 
 # Topic Selection (etp-topic-selection)

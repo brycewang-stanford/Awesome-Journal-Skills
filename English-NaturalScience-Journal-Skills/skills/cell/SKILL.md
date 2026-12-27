@@ -31,27 +31,33 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The complete mechanistic story is the non-negotiable standard: Cell does not publish descriptive "-omics" surveys; every association must be mechanistically validated.
 - Deep validation is required: in vitro and in vivo data where relevant; multiple orthogonal approaches confirming the key mechanistic step; loss-of-function and gain-of-function; rescue experiments.
-- STAR Methods (Structured, Transparent, Accessible Reporting) is mandatory: all methods, reagent lists (key resources table), and data/code availability must be provided in the standardized STAR Methods format at the time of initial submission.
+- STAR Methods (Structured, Transparent, Accessible Reporting) is the Cell Press methods format: methods, reagent lists (key resources table), and data/code availability must reach it before publication. Initial submission is format-free, provided the experimental detail is enough to interpret the results.
 - Statistics: the paper must specify statistical tests, n values, and whether data represent technical or biological replicates; effect sizes and confidence intervals should be reported.
 - Data deposition: raw data, processed datasets (sequencing, proteomics, structural coordinates), and code must be deposited in appropriate repositories with accession numbers provided before acceptance.
 - For human-participant work: ethics, consent, and relevant reporting guidelines apply.
 
 ## Structure & house style
 
-- Cell publishes Articles (standard long-form) and shorter Resource papers (re-check current types); the format for a standard mechanistic paper is the full Article.
-- STAR Methods is a standalone, structured section appended after the main references: it contains all experimental details organized under defined subheadings, plus a Key Resources Table listing all reagents, tools, and software with identifiers (RRID or equivalent).
+- Cell publishes Research articles, Resource and Theory papers (same allowance as Research articles), and Short articles for focused, provocative findings.
+- STAR Methods is a standalone, structured section of the main document (after the figure legends): it contains all experimental details organized under defined subheadings, plus a Key Resources Table listing all reagents, tools, and software with identifiers (RRID or equivalent).
 - The main text (Introduction, Results, Discussion) is narrative-focused; figure panels drive the mechanistic argument step by step.
 - Figures are elaborate and multi-panel; the expectation is that each figure tests or validates a distinct mechanistic point; "one figure = one mechanistic claim" is the underlying logic.
-- Graphical abstracts and eTOC blurbs are required or strongly expected (re-check current requirements); these communicate the advance visually and succinctly.
+- A graphical abstract, Highlights, and an eTOC blurb are required at final submission, not at first submission; these communicate the advance visually and succinctly.
 - Supplemental information carries secondary validations, extended datasets, and additional controls — but the main-text figures must establish the full mechanistic case without requiring the reader to consult the supplement for core evidence.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Cell author instructions" or "Cell Press information for authors" and follow the current version.
-- Re-check article types, word and figure limits, and abstract format (structured vs. unstructured — re-check current requirements).
+- Official author guidelines: https://www.cell.com/cell/information-for-authors (these pages refuse automated reads; submission facts verified 2026-11-23 in the depth pack's source map, and article-type limits read 2026-12-27, all through search rendering). Final-file checklist, read directly 2026-12-27: https://www.cell.com/pb-assets/journals/EM/MasterFFCs/CELLFFC.pdf
+- Verified essentials, as of those dates:
+  - First submission needs no specific format: title, authors, summary, and enough experimental detail; files 20 MB in total.
+  - Research, Resource, and Theory: under 7,000 words (main figure legends included; STAR Methods and references excluded) and up to 7 figures and tables. Short article: up to 4,000 words and 4 display items.
+  - Final submission: Summary of one paragraph up to 150 words; title up to 85 characters; a "Limitations of the Study" subsection in the Discussion; 3–4 Highlights (85 characters each); an eTOC blurb of at most 50 words; a declaration of interests; a declaration if generative AI was used in writing; and a graphical abstract; general-purpose generative AI may not be used to make the graphical abstract.
+  - Optional open access USD 11,400 excluding taxes (https://www.cell.com/open-access, search rendering 2026-12-27).
+  - Not verified: Cell's own review-anonymity model.
+- For the full workflow install `cell-skills`.
 - Re-check STAR Methods requirements: Key Resources Table format, subheading structure, and method-detail expectations.
-- Re-check graphical abstract and eTOC blurb requirements, format, and resolution specs.
+- Re-check graphical abstract format and resolution specs.
 - Re-check data/code/materials deposition requirements (GEO, SRA, PDB, Zenodo, GitHub) and accession-number submission timeline.
 - Re-check ethics/consent for human or vertebrate-animal work; re-check reporting guidelines.
 - Re-check competing-interests, funding, and AI-use disclosure policies.
@@ -60,20 +66,19 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Pre-submission self-check
 
 - [ ] One sentence articulating the conceptual leap: what does the field now understand about cell or molecular biology that it did not before this paper?
-- [ ] STAR Methods is complete, including the Key Resources Table with all reagents, antibodies, software, and datasets identified.
+- [ ] STAR Methods is complete or well advanced, including the Key Resources Table with all reagents, antibodies, software, and datasets identified.
 - [ ] Every major mechanistic claim has multiple orthogonal validations; no claim rests on a single assay.
-- [ ] Data are deposited (or deposition confirmed) and accession numbers are in the manuscript; code is publicly available.
-- [ ] Graphical abstract is drafted and meets current Cell Press format requirements.
+- [ ] Data and code deposition is planned or done, so accession numbers can be supplied before acceptance.
+- [ ] The advance can be drawn as a single-panel graphical abstract (needed at final submission).
 - [ ] The discussion situates the mechanistic advance against the current leading models in the field — not just against older literature.
 
 ## Common desk-reject triggers
 
 - A descriptive -omics study without mechanistic validation: cataloguing gene-expression changes or binding events without testing what they mean mechanistically.
-- STAR Methods is absent, incomplete, or formatted incorrectly — Cell editors check this at intake.
+- Methods too thin for editors and reviewers to interpret the experiments (format itself is not checked at first submission).
 - The advance is incremental within a known pathway without reframing or resolving a significant mechanistic controversy.
 - The central mechanism is validated only biochemically in cells, when the field expectation includes in vivo models for the specific biology being claimed.
 - The paper would fit `molecular-cell` (more structural/biochemical depth, tighter scope) or `nature-cell-biology` (cell biology, less molecular) but is submitted to Cell without justification for the broader significance.
-- Missing graphical abstract or eTOC blurb at submission.
 
 ## Re-routing decision
 

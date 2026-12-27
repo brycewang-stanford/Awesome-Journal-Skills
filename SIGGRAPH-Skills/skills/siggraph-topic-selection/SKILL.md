@@ -1,6 +1,6 @@
 ---
 name: siggraph-topic-selection
-description: Use before committing a project to SIGGRAPH / SIGGRAPH Asia / TOG, to decide whether the contribution is graphics-shaped and which venue and track fit, routing among SIGGRAPH, SIGGRAPH Asia, direct-to-TOG, and siblings (CVPR/ICCV, CHI/UIST, Eurographics/EGSR/SGP/SCA/HPG/I3D), and whether to aim dual-track or Journal-only.
+description: Use before committing a project to SIGGRAPH / SIGGRAPH Asia / TOG, to decide whether the contribution is graphics-shaped and which venue and track fit, routing among SIGGRAPH, SIGGRAPH Asia, direct-to-TOG, and siblings (CVPR/ICCV, CHI/UIST, Eurographics/EGSR/SGP/SCA/HPG/I3D), and whether to keep the paper short enough (9 pages, SIGGRAPH 2027) for a Conference acceptance.
 ---
 
 # SIGGRAPH Topic Selection
@@ -36,7 +36,7 @@ graphics audience can *see*. Apply three tests:
 | Recognition/reconstruction where the *model* is the point | CVPR / ICCV / ECCV | A vision contribution, not a graphics one |
 | Interaction/UI/hardware where usability is the point | CHI / UIST | An HCI contribution |
 | A mature, comprehensive result with no conference talk needed | **Direct-to-TOG (rolling)** | Journal-only, off-cycle |
-| Early-stage but promising graphics idea | SIGGRAPH **Conference track** (dual-track) or Technical Communications | Lighter validation bar |
+| Early-stage but promising graphics idea | SIGGRAPH at **<= 9 pages** (a Conference Paper acceptance stays possible) or, at SIGGRAPH Asia, Technical Communications | Thin validation is the usual reason such papers miss the Journal |
 
 The neural-rendering / generative-3D overlap with CVPR is the most common routing decision: if the
 lesson survives swapping the network (a graphics capability), aim SIGGRAPH; if the network *is* the
@@ -45,7 +45,7 @@ contribution and the graphics is a testbed, aim a vision venue.
 ## Choose the cycle
 
 - **SIGGRAPH (North America), ~January deadline, summer conference** vs **SIGGRAPH Asia, ~May
-  deadline, December conference.** Same TOG journal outcome, same review model — pick by which
+  deadline, December conference.** Same TOG journal outcome — pick by which
   deadline your results can *finish* to the journal bar, and by conference travel.
 - A near-miss at one cycle is naturally revised for the next; do not rush an unfinished paper into
   the nearer deadline.
@@ -53,15 +53,18 @@ contribution and the graphics is a testbed, aim a vision venue.
   conference talk; most authors still go through the conference cycle for the presentation and
   visibility.
 
-## Choose the track
+## Choose the length, not the track (SIGGRAPH 2027)
 
-- **Dual-track** (default): eligible for Journal (TOG) or Conference publication; keeps the
-  lighter-validation Conference outcome available for riskier/earlier-stage work. The committee
-  assigns the final track — you cannot appeal it (see `siggraph-review-process`).
-- **Journal-only:** choose when a Conference-track publication would not serve a mature, complete
-  result. This forgoes the lighter-validation safety net.
-- You do not choose *between* journal and conference reviewers — there is one review on one scale;
-  the track is decided at accept time.
+- SIGGRAPH 2027 has a **single track**: every paper is judged as a Journal (TOG) paper (call re-verified
+  2026-12-27).
+- **At most 9 pages excluding references** (figures and tables count): the committee may still accept
+  the paper as a Conference Paper if thin validation is its main weakness. Suits riskier, earlier-stage
+  ideas.
+- **Longer:** Journal or reject. Suits a mature result whose validation needs the space.
+- **SIGGRAPH Asia** last published the older model (2026: choose dual-track, 7 pages, or Journal-only);
+  its 2027 call is not out. Check it before planning a May submission.
+- Budget the review duty: each author may owe up to one review per submission, and failing it
+  desk-rejects all their papers.
 
 ## Honest self-check before committing
 
@@ -77,7 +80,7 @@ contribution and the graphics is a testbed, aim a vision venue.
 [Graphics-shaped?] visual-result / capability-axis / method-vs-application tests: pass/fail
 [Venue] SIGGRAPH / SIGGRAPH Asia / TOG-direct / sibling (name it) + why
 [Cycle] which deadline the results can credibly finish to
-[Track] dual-track / journal-only + rationale
+[Length] <=9 pages (Conference outcome open) / longer (Journal only) + rationale
 [Readiness] results video + strongest-baseline comparison in hand or schedulable? yes/no
 [Route decision] <one line + next skill to invoke>
 ```

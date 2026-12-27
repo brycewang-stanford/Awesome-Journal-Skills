@@ -1,6 +1,6 @@
 ---
 name: financial-regulation-research
-description: Use when targeting 《金融监管研究》(Financial Regulation Research — 原中国银监会 2012 年创办、不收任何费用的金融监管专业学术月刊) or deciding whether a Chinese finance manuscript fits this regulation-focused venue. Encodes the journal's regulatory fit, framing, abstract/keyword/GB-citation house style, fee-free policy, online-system submission re-check, and desk-reject heuristics.
+description: Use when targeting 《金融监管研究》(Financial Regulation Research — 原中国银监会 2012 年创办、不收任何费用的金融监管专业学术月刊) or deciding whether a Chinese finance manuscript fits this regulation-focused venue. Encodes the journal's regulatory fit, framing, length/similarity/anonymity requirements, review stages, fee-free policy, online-system submission re-check, and desk-reject heuristics.
 ---
 
 # 《金融监管研究》投稿（financial-regulation-research）
@@ -18,15 +18,15 @@ description: Use when targeting 《金融监管研究》(Financial Regulation Re
 - 需要把一篇通用中文经管稿改写成《金融监管研究》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27；篇幅、查重、匿名、流程、费用依官网《投稿须知》2022-07-01 版）
 
 - **创办**：原中国银监会**2012 年**创办；金融监管专业学术月刊。
 - **费用**：**不办增刊/副刊，不收审稿费、版面费或任何其他费用**。
-- **篇幅与标题**：稿件**字数 1.5 万字左右为宜**（重大研究价值者不设篇幅上限）；中文文题**一般 20 字以内**。
-- **摘要/关键词**：摘要 **150–200 字**；关键词 **3–5 个**。
-- **参考文献**：文中用序号标出、文尾按序排列；采用 GB 单字母文献类型标识（专著[M]、期刊[J]、论文集[C]、报纸[N]、学位论文[D]、报告[R]、标准[S]、专利[P] 等）。
-- **审稿周期**：初审约 **2 个月**、外审约 **1–2 个月**、复审约 **1 个月**——以编辑部最新说明为准。
-- **投稿方式**：通过**在线采编系统**注册投稿。
+- **篇幅与标题**：稿件**字数 1.5 万字左右为宜**（重大研究价值者不设篇幅上限），重复率 **10% 以下**；中文文题一般 20 字以内（本次未核实）。
+- **摘要/关键词**：须有中英文标题、摘要、关键词；此前记录的摘要 150–200 字、关键词 3–5 个**未找到官方依据，待核实**（官网《稿件格式规范》下载需输入验证码，本次未读取）。
+- **参考文献**（本次未核实，见官网“下载中心”《稿件格式规范》）：文中用序号标出、文尾按序排列；采用 GB 单字母文献类型标识（专著[M]、期刊[J]、论文集[C]、报纸[N]、学位论文[D]、报告[R]、标准[S]、专利[P] 等）。
+- **审稿周期**：初审约 **2 个月**、外审（两位及以上专家）约 **1–2 个月**、复审约 **1 个月**，之后终审；3 个月未获处理通知可邮件询问。
+- **投稿方式**：通过**在线采编系统**（http://jrjg.cbpt.cnki.net ）注册投稿；有特殊原因可投编辑部邮箱 cbrcfrr@126.com，勿发编辑私人邮箱。
 
 ## 选题偏好
 
@@ -57,16 +57,20 @@ description: Use when targeting 《金融监管研究》(Financial Regulation Re
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
 - 核对投稿须知中的字数、摘要关键词、图表格式和匿名作者信息
 - 确认金融监管文件、市场规则和样本期间准确
-- 检索“《金融监管研究》 投稿须知 / 征稿简则 / 作者指南”，以官方在线采编系统最新页面为准；不要沿用二手代投网站格式
-- 核对：文题 20 字内、字数约 1.5 万、摘要 150–200 字、关键词 3–5、GB 序号制参考文献、不收任何费用声明
+- 官方投稿须知：https://jrjg.cbpt.cnki.net/EditorB2N/PromptPageInfo.aspx?c=1&t=v （落款 2022-07-01；2026-12-27 读取）。
+- 截至该日已核实：
+  - 1.5 万字左右；重复率 10% 以下；中英文标题、摘要、关键词齐备。
+  - 严格匿名审稿：文稿不得含作者信息，作者和项目信息作为附件单独上传。
+  - 不收审稿费、版面费或任何费用；不开录用通知，原则上不给定发表时间。
+- 摘要与关键词数量、文题字数、参考文献体例须下载官网《稿件格式规范》核对，本次未核实；不要沿用二手代投网站格式
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检
 
 - [ ] 一句话说明为什么这篇稿件属于《金融监管研究》的核心读者范围（须有明确监管/审慎落点）
 - [ ] 引言前 3 段已经出现本刊关心的问题层级、理论/机制和主要证据
-- [ ] 文题 20 字内、字数约 1.5 万、摘要 150–200 字、关键词 3–5 个
-- [ ] 参考文献按序号制+GB 文献类型标识著录；监管制度背景、监管文件与政策时点写准
+- [ ] 字数约 1.5 万、重复率 10% 以下；文题、摘要、关键词已按官网《稿件格式规范》核对
+- [ ] 参考文献体例已按官网《稿件格式规范》核对；监管制度背景、监管文件与政策时点写准
 - [ ] 政策/监管启示从本文证据推出，而不是泛泛口号
 
 ## 高频拒稿雷区

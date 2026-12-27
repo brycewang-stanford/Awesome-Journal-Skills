@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat Pacific Graphics as a focused Asia-Pacific visual computing venue. A good submission foregrounds graphics technique, comparative visuals, and regional/international visual-computing relevance, not only broad multimedia or HCI claims.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: graphics, visualization, geometric computing, rendering, animation, and Asia-Pacific visual computing.
-- Distinctive fingerprint for reviewer calibration: graphics, visualization, geometric, computing, rendering, animation, asia-pacific, visual, venue-specific, contribution, pg2026, nccu.
-- Official anchor domain: pg2026.nccu.edu.tw. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: graphics, visualization, geometric, computing, rendering, animation, asia-pacific, visual, venue-specific, contribution.
+- Official anchor: the per-edition site (https://pacificgraphics2026.github.io/ for 2026). The previously listed pg2026.nccu.edu.tw is not the 2026 site. Quote annual rules only after opening the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,13 +43,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   `eurographics` (Eurographics), `acm-siggraph-symposium-on-interactive-3d-graphics-and-games`
   (I3D), `international-conference-on-advanced-visual-interfaces` (AVI). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
-  pg2026.nccu.edu.tw.
+  the edition site.
 
 ## What distinguishes this venue from its closest siblings
 
-- **What Pacific Graphics is.** The **Pacific Conference on Computer Graphics and Applications** — the **Asia-Pacific** graphics venue; archival papers in **Computer Graphics Forum (CGF)**.
-- **vs Eurographics.** Eurographics is the **European** CGF conference; same journal pipeline, different region and cycle.
-- **vs SIGGRAPH Asia.** SIGGRAPH Asia publishes in ACM TOG and is larger; PG is the CGF-track Asia-Pacific venue.
+- **What Pacific Graphics is.** The **Pacific Conference on Computer Graphics and Applications** — the annual flagship of the **Asia Graphics Association**. It has two tracks: **Journal Papers** in a special issue of **Computer Graphics Forum (CGF)**, and **Conference Papers** in the PG proceedings in the Eurographics digital library.
+- **vs Eurographics.** Eurographics is the **European** CGF conference; PG's journal track also appears in CGF, with a different region and cycle.
+- **vs SIGGRAPH Asia.** SIGGRAPH Asia publishes in ACM TOG and is larger; PG's journal track goes to CGF instead.
 
 ## Pacific Graphics-specific routing detail
 
@@ -59,7 +59,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use current vision baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
+- Use current graphics baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
 - Keep the anonymous submission self-contained; external material should follow the current-cycle policy exactly.
 - For generated or foundation-model outputs, show robustness, data provenance, and evaluation beyond cherry-picked visuals.
 - For Pacific Graphics, the evidence must support the venue-specific signature: a visual computing paper with specialist novelty and clear comparative demonstrations.
@@ -75,9 +75,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://pg2026.nccu.edu.tw/
+- Official call: https://pacificgraphics2026.github.io/cfp.html (read 2026-12-27). It covers PG 2026, the 34th edition (Singapore, October 6-9, 2026), which has met; no 2027 call was found.
+- **Length, 2026 baseline:** recommended, not capped: 10-12 pages for Journal Papers; 7-8 pages for Conference Papers, not counting bibliography and figure-only pages.
+- **Tracks:** authors chose Journal only or both tracks; one deadline, committee, and review process served both.
+- **Review:** doubly anonymous on the Eurographics SRM system, with a rebuttal period. The abstract was due June 1 and the paper June 8, 2026; title, abstract, and author list were fixed at the abstract deadline.
+- **Licensing:** Conference Papers used the Eurographics CC BY license; Journal Paper authors signed a separate agreement with Wiley.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: PG 2026 used the Eurographics SRM system.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -99,7 +103,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses Pacific Graphics's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses Pacific Graphics's bar, compare against `eurographics` / `acm-siggraph-asia` / `acm-siggraph-symposium-on-interactive-3d-graphics-and-games` / `acm-siggraph-eurographics-symposium-on-computer-animation` (or `computer-vision-and-pattern-recognition` when recognition benchmarks carry the claim). Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

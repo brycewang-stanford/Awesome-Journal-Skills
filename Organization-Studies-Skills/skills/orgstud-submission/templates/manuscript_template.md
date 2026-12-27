@@ -1,30 +1,32 @@
 # Organization Studies Manuscript Skeleton
 
+For an empirical research article, the only kind of research article OS has accepted since June 2025.
+
 ## Title
 
 A concise title naming the mechanism or contribution.
 
 ## Abstract
 
-State the question, design or review frame, key finding, and implication. Re-check any journal-specific word limit.
+State the question, research design, key finding, and implication. Re-check any journal-specific word limit.
 
 ## 1. Introduction
 
 - Problem for the OS audience.
-- Main result or synthesis.
+- Main result and the theoretical move it supports.
 - Contribution relative to Administrative Science Quarterly, Organization Science, Journal of Management Studies, and Academy of Management Review.
 
 ## 2. Background and Framework
 
 Use the terms that matter: institutional process, qualitative depth, organization theory, critical reflexivity, process temporality.
 
-## 3. Evidence / Model / Review Design
+## 3. Data and Research Design
 
-Document data, assumptions, review protocol, or qualitative coding.
+Document data sources, sampling, assumptions, and qualitative coding or measurement.
 
-## 4. Results or Synthesis
+## 4. Findings
 
-Report estimates, mechanisms, conceptual framework, or evidence map.
+Report the data structure, process model, mechanisms, or estimates.
 
 ## 5. Robustness / Alternative Explanations
 

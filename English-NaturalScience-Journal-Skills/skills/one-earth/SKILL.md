@@ -34,24 +34,29 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Quantitative work should include uncertainty characterization and sensitivity to key assumptions; scenario-based modelling must define scenario logic transparently.
 - Empirical evidence from interventions or policy evaluations must address counterfactuals, confounders, or effect heterogeneity appropriately.
 - Data availability and transparent methods are expected; Cell Press standards require accessible datasets and reproducible analytical workflows where feasible.
-- Reviews must be systematic or clearly scoped; narrative reviews lacking evidence mapping may be desk-rejected.
+- Reviews need a clear scope and may not contain unpublished primary data (reanalysis of existing data is allowed); most are commissioned.
 
 ## Structure & house style
 
 - Cell Press style: bold, solutions-oriented framing from the title onward; a strong "big picture" statement in the opening paragraph that connects the specific finding to a global sustainability challenge.
-- Cell Press summary blurb ("eTOC blurb") and highlights (bullet-point key findings) are part of the submission package; check current requirements.
-- STAR Methods (Structured, Transparent, Accessible Reporting) or equivalent methods section is required for primary research; re-check current One Earth specifics for method reporting.
+- An eTOC blurb, Highlights, a "Science for Society" statement, and a graphical abstract are part of the final file package, not the initial submission.
+- One Earth asks for a section headed "Methods" in the main text of primary research, not the STAR Methods format used by Cell Press life-science titles; further detail can go to Supplemental Methods.
 - Figure design should carry the story: conceptual frameworks, integrated system diagrams, and scenario pathway figures are characteristic; each figure should be interpretable independently.
 - Reviews and Perspectives carry additional structural requirements; consult current author instructions for format and word-count distinctions.
-- Main text is expected to be concise; supplementary material carries full methods, sensitivity analyses, and ancillary data.
+- Main text is expected to be concise; supplementary material carries further methods detail, sensitivity analyses, and ancillary data.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live Cell Press site for "One Earth author information" and follow the current version.
-- Re-check article type (Article, Review, Perspective, Correspondence), length limits, and abstract format.
-- Prepare Cell Press summary blurb, highlights, and graphical abstract per current instructions.
-- Confirm STAR Methods or equivalent structured methods reporting.
+- Official author guidelines: https://www.cell.com/one-earth/information-for-authors (cell.com refuses automated reads of this page; read 2026-12-27 as an archive snapshot of 2025-08-10, plus a search rendering of https://www.cell.com/one-earth/information-for-authors/article-types).
+- Verified essentials (final-file items from the Final File Requirements PDF, URL time stamp 2026-09-22, https://www.cell.com/pb-assets/journals/EM/MasterFFCs/ONEEARFFC-1790092541483.pdf, read directly 2026-12-27):
+  - Research article: typically about 5,000 words excluding methods and references (search rendering); no more than 7 figures and/or tables; Summary of one paragraph, 150 words or fewer.
+  - Final files: Science for Society statement (300 words at most), 3-4 Highlights (85 characters each), eTOC blurb (80 words at most in the PDF; a search rendering of the web page says 50), graphical abstract.
+  - Required: Resource Availability section, Author Contributions, Declaration of Interests, and a generative-AI declaration if AI was used in writing. Double-anonymous review is offered as an option.
+  - Open-access charge listed at USD 9,170, discounted to USD 6,878 for submissions before 2026-12-31 (search rendering of https://www.cell.com/open-access); re-check after that date.
+- Re-check article type (Research article, Resource, Review, Perspective, Commentary, Letter, and others), length limits, and abstract format.
+- Prepare the eTOC blurb, Highlights, Science for Society statement, and graphical abstract for the final files.
+- Confirm that the main text has a "Methods" section with the key methods.
 - Complete data and code availability statements; deposit data where required.
 - Check Cell Press competing-interest, author-contribution, and AI-use disclosure requirements.
 - Confirm open-access options and licensing.
@@ -70,9 +75,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Descriptive environmental study that identifies a problem without proposing or evaluating solutions or pathways.
 - Disciplinary silo: a paper that is excellent within one field (ecology, economics, engineering) but makes no cross-disciplinary connection.
-- Missing Cell Press submission artifacts (highlights, eTOC blurb, graphical abstract) — check current requirements.
 - Incremental empirical advance framed as transformative without evidence of broader impact.
-- Narrative review without systematic evidence synthesis or clear scoping rationale.
+- Unsolicited review without a clear scoping rationale, or without the structured synopsis the journal asks for first (search rendering of the article-types page).
 
 ## Re-routing decision
 
@@ -86,6 +90,6 @@ Papers with strong natural-science integration but less solutions emphasis may f
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the interdisciplinary integration and solutions framing clear the One Earth bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type / length / highlights / STAR Methods / data-code / disclosures / graphical abstract>
+[Official items to re-check] <article type / length / highlights / Methods section / data-code / disclosures / graphical abstract>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

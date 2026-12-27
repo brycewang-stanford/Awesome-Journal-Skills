@@ -42,9 +42,16 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Administrative Science Quarterly submission guidelines / information for authors" and follow the current version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style, and any data-transparency expectations.
-- Re-check current open-science, data-availability, and AI-use disclosure policies.
+- Official author guidelines: https://journals.sagepub.com/author-instructions/asq (the live page refuses automated reads; read 2026-11-23 in Sage's own hosted copy, as recorded in the depth pack's source map).
+- Verified essentials, as of that date:
+  - Blind review through ScholarOne; Word or PDF at submission. ASQ does not reconsider papers it has rejected.
+  - No firm page limit, but 35 to 45 double-spaced pages of text (12-point) is suggested, plus references, tables, figures, and appendices; very long papers are sent back for cuts. Abstract at most 200 words.
+  - A plan for sharing information about data and methods is required at submission and must be carried out before acceptance.
+  - References in APA style since January 2025.
+- Not verified: whether there is a submission fee. The guideline text read says nothing about fees; confirm in ScholarOne.
+- For the full workflow install `asq-skills`.
+- Re-check the length guidance, anonymization, and the Data and Methods Transparency policy.
+- Re-check the AI-use guidance; authors are fully responsible for AI-assisted content, including citations.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -66,7 +73,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Theory-driven org empirics that are strong but not at ASQ's craft/selectivity bar → `academy-of-management-journal` or `organization-science`.
 - European process / institutional / discourse / critical organization theory → `organization-studies`; interdisciplinary social science of work → `human-relations`.
-- Pure conceptual theory, no data → `academy-of-management-review`; integrative review → `academy-of-management-annals`.
+- Pure conceptual theory, no data → `academy-of-management-review` (ASQ considers theory-only papers but says they succeed less often); integrative review → `academy-of-management-annals`.
 - Strategy/firm-performance focus → `strategic-management-journal`; broad management empirics → `journal-of-management-en` or `journal-of-management-studies`; entrepreneurship → `journal-of-business-venturing`.
 
 ## Output format

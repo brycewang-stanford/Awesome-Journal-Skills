@@ -5,12 +5,12 @@ description: Use when an ICCV paper is accepted and the final version, releases,
 
 # ICCV Camera-Ready
 
-Acceptance at ICCV opens an unusually long runway: decisions landed in late June
-2025 and the conference ran October 19–23 in Honolulu, leaving roughly four months
-between verdict and podium. The camera-ready deadline sits inside that window
-(the exact 2025 date was not fetchable at verification time — 待核实; it is
-communicated in the acceptance email and on the conference site). Use the runway
-deliberately: most camera-ready damage happens in the first rushed week, and most
+For **ICCV 2027**, final decisions arrive **June 9**, the camera-ready is due **July 9,
+2027 (both AoE)**, and the conference runs October 3–7 in Hong Kong (Dates page, checked
+2026-12-27). That is one month for the final PDF, then almost three more before the podium.
+CVF releases accepted papers **two weeks before the conference**; an author considering a
+patent should treat that release, or their own earlier posting, as the public disclosure
+date. Use the runway deliberately: most camera-ready damage happens in the first rushed week, and most
 release-promise damage in the last.
 
 ## The publication pair
@@ -34,7 +34,7 @@ Work through these in order, then rebuild and re-read the whole paper:
 1. Author block, affiliations, and emails restored in the final class mode of the
    author kit.
 2. Acknowledgements written for real: grants, compute providers, colleagues —
-   everything the double-blind rules banned in March.
+   everything the double-blind rules banned at submission.
 3. Self-citations un-contorted where third-person phrasing now misleads.
 4. The availability statement upgraded from "code will be made publicly
    available" (the anonymity-era phrasing ICCV 2025 prescribed) to actual URLs —
@@ -53,8 +53,8 @@ pdftotext camera_ready.pdf - | grep -nE '\?\?|Anonymous|under review' | head   #
 
 ## Numbers that changed since review
 
-Four months is long enough for bug fixes and longer training runs to move your
-tables. The integrity rule: reviewed numbers may improve in the final version
+The months between submission and camera-ready are long enough for bug fixes and longer
+training runs to move your tables. The integrity rule: reviewed numbers may improve in the final version
 only with a footnote saying what changed and why. Silent upgrades between the
 version reviewers scored and the version the world reads are how post-publication
 integrity threads start — at a venue whose proceedings are permanently public on
@@ -70,19 +70,19 @@ The media embargo ends at acceptance, so the communications sequence inverts:
   in the repo README; ICCV papers routinely bleed citations across arXiv/ICCV
   duplicate entries for years.
 - Point the project page and repo at the CVF open-access URL when it appears
-  around conference time.
+  (two weeks before the conference, per the ICCV 2027 call).
 - Any press or lab publicity can now cite an *accepted* paper — coordinate it
   with the conference week when attention peaks.
 
 ## October in another country
 
-ICCV's venues rotate internationally (Honolulu 2025; Hong Kong announced for
-October 2027), which makes presentation logistics part of camera-ready season,
+ICCV's venues rotate internationally (Honolulu 2025; Hong Kong, October 3–7,
+2027), which makes presentation logistics part of camera-ready season,
 not conference week:
 
-- Registration: confirm the current cycle's rules on paper registration and
-  in-person presentation — these were not verifiable for 2025 (待核实) and vary
-  across CVF venues; the acceptance email is authoritative.
+- Registration: ICCV 2025 authors agreed that at least one author of an accepted paper
+  would register and present it at the conference. The 2027 rule, registration type and
+  deadline are not published yet (待核实); the acceptance email is authoritative.
 - Visas: start the moment the decision arrives; some consulate queues are longer
   than the June-to-October gap (planning ledger in `iccv-workflow`).
 - Tier deliverables: an oral needs a timed talk plus poster; a Highlight poster
@@ -102,9 +102,9 @@ long since published (fix per `iccv-related-work`); author-order or affiliation
 mismatches between the PDF, OpenReview, and the publisher form — the mismatch
 propagates into IEEE Xplore metadata and is painful to correct after indexing.
 
-## Reverify for the current cycle (all 待核实 for 2027)
+## Reverify for the current cycle (all 待核实 for 2027 except the July 9 deadline)
 
-- Camera-ready deadline, page allowance for the final version, and whether an
+- Page allowance for the final version, and whether an
   extra page is granted for acknowledgements.
 - IEEE copyright form mechanics and PDF validation requirements.
 - Registration-per-paper and presentation-mode rules.

@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat Discovery Science as a discovery science venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: automated discovery, data-driven scientific inference, explainable patterns, and knowledge discovery workflows.
-- Distinctive fingerprint for reviewer calibration: automated, discovery, data-driven, scientific, inference, explainable, patterns, knowledge, workflows, venue-specific, contribution, ds2026, inesc-id.
-- Official anchor domain: ds2026.inesc-id.pt. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: automated, discovery, data-driven, scientific, inference, explainable, patterns, knowledge, workflows, venue-specific, contribution, ds2026.
+- Official anchor domain: discovery-science.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,8 +43,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What Discovery Science is.** The conference on **algorithmic discovery of knowledge** — often co-located with ALT (Algorithmic Learning Theory).
-- **vs ECML-PKDD / KDD.** Those are the large ML+data-mining venues; Discovery Science is a smaller, discovery-and-learning-theory-flavored venue.
+- **What Discovery Science is.** The conference on **algorithmic discovery of knowledge** — co-located with ALT (Algorithmic Learning Theory) in earlier years, for example 2017; the 2026 edition was co-located with AI4Sci 2026 instead.
+- **vs ECML-PKDD / KDD.** Those are the large ML+data-mining venues; Discovery Science is a smaller venue centered on methods for discovering scientific knowledge.
 - **vs ISWC / K-CAP.** Those center semantic-web/knowledge capture; route algorithmic-discovery work here.
 
 ## Method & evidence bar
@@ -65,9 +65,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://ds2026.inesc-id.pt/
+- Official call, newest edition: https://discovery-science.org/main-research-track/ (Discovery Science 2026, the 29th, Mainz, Germany, October 5-9, 2026; read 2026-12-27). That edition has met and no 2027 call was found.
+- Verified for the Discovery Science 2026 main track, a baseline only:
+  - 15 pages in Springer LNCS format, including title page, figures, references, and appendices; submissions not in LNCS format are rejected without review.
+  - Single-blind: authors include names and affiliations. Preprints are allowed.
+  - Proceedings in Springer LNCS, with a follow-up special issue of the Machine Learning journal; late-breaking abstracts (2 pages plus references) are not in the proceedings.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: Discovery Science 2026 used Microsoft CMT; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

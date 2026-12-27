@@ -1,13 +1,13 @@
 ---
 name: china-public-administration-review
-description: Use when targeting 《公共管理评论》(China Public Administration Review — 教育部主管、清华大学主办的公共管理学术季刊, 2004 年创刊, 匿名评审) or deciding whether a Chinese public-administration/governance manuscript fits this journal. Encodes the journal's fit, framing, abstract/keyword house style, anonymous-review rules, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《公共管理评论》(China Public Administration Review — 教育部主管、清华大学主办的公共管理学术季刊, 2019 年 12 月创刊、前身为 2004 年创办的同名集刊, 双向匿名评审) or deciding whether a Chinese public-administration/governance manuscript fits this journal. Encodes the journal's fit, framing, abstract/keyword house style, anonymous-review rules, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《公共管理评论》投稿（china-public-administration-review）
 
 ## 期刊定位
 
-《公共管理评论》由**教育部主管、清华大学主办**，**2004 年**创刊，是公共管理领域的学术**季刊**（CSSCI 来源）。设原创论文、实践视野、主题述评、当季英文佳作评介、评论往来等栏目，覆盖公共治理理论、政策过程、行政改革、基层治理、社会组织与公共价值、数字政府、城市治理与应急管理等。偏好理论对话清楚、机制扎实、有方法规范的研究，兼收规范实证、案例比较与高质量述评。
+《公共管理评论》由**教育部主管、清华大学主办**，**2019 年 12 月**创刊（前身为 2004 年创办的同名 CSSCI 来源集刊），是公共管理领域的学术**季刊**。设原创论文、实践视野、主题述评、当季外文佳作评介、当季中文佳作评介（英文）、评论往来等栏目，覆盖公共治理理论、政策过程、行政改革、基层治理、社会组织与公共价值、数字政府、城市治理与应急管理等。偏好理论对话清楚、机制扎实、有方法规范的研究，兼收规范实证、案例比较与高质量述评。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -18,13 +18,15 @@ description: Use when targeting 《公共管理评论》(China Public Administra
 - 需要把一篇通用中文公共管理稿改写成《公共管理评论》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27；以官网最新《投稿须知》为准）
 
-- **主管/主办**：教育部主管，清华大学主办；2004 创刊；公共管理学术季刊（CSSCI 来源）。
-- **审稿**：采用**匿名评审制度**——正文仅列标题、全文和参考文献，隐去一切与作者相关的信息。
-- **字数（分栏目）**：原创论文约 **15000 字**；实践视野约 5000–10000 字；主题述评约 12000 字；当季英文佳作评介约 12000 字；评论往来 2000 字以内（以官网最新栏目要求为准）。
-- **摘要/关键词**：中文摘要**250 字以内**，关键词 **5–7 个**；并实行**英文长摘要（Summary）**制度。
-- **投稿/官网**：依托清华大学公共管理学院（sppm.tsinghua.edu.cn）发布的《公共管理评论》投稿须知与采编系统。
+- **主管/主办**：教育部主管，清华大学主办；2019 年 12 月创刊，每年四期；前身为 2004 年创办的同名 CSSCI 来源集刊（现刊自身的收录情况请查当期 CSSCI 目录）。
+- **审稿**：依据“**双向匿名，学术回避**”原则——正文含标题、中文摘要、关键词、全文和参考文献，不得出现作者个人信息与基金信息。一审原则上不超过 **6 周**，之后可邮件查询。
+- **字数（分栏目）**：原创论文约 **15000 字**；实践视野约 5000–10000 字；主题述评约 12000 字；当季外文佳作评介（特约）约 12000 字；当季中文佳作评介（特约，英文撰写）约 5000 words；评论往来 2000 字以内。
+- **摘要/关键词**：中文摘要**250 字以内**，关键词 **5–7 个**；并实行**英文长摘要（Summary，35–40 行）**制度，英文关键词不超过 5 个；2024 年版投稿指南注明长摘要投稿时可暂不提供。
+- **投稿文件**：四个单独文件——稿件信息、稿件正文、稿件英文信息、审稿人推荐信息（至少推荐 3 人，须遵守回避原则）。
+- **参考文献**：GB/T 7714-2015 的**著者—出版年制**。
+- **投稿/官网**：知网采编系统 gogl.cbpt.cnki.net；编辑部邮箱 review@mail.tsinghua.edu.cn。
 
 ## 选题偏好
 
@@ -47,14 +49,15 @@ description: Use when targeting 《公共管理评论》(China Public Administra
 ## 路由防误投
 
 - 本刊快速定位属于“公共管理与社会政策”通道；只有当稿件的核心贡献满足“政府治理、公共服务、行政改革、社会保障或数字政府机制必须是主线”时，才把 《公共管理评论》 作为首选。
-- 相近 profile 先比较：`china-economic-studies`（《中国经济问题》） / `china-industrial-economics`（《中国工业经济》） / `china-rural-economy`（《中国农村经济》） / `china-rural-survey`（《中国农村观察》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`journal-of-public-management`（《公共管理学报》） / `chinese-public-administration`（《中国行政管理》） / `governance-studies`（《治理研究》） / `public-administration-and-policy-review`（《公共管理与政策评论》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是经济政策效果，转向财政、产业或综合经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 检索"《公共管理评论》 投稿须知 / 征稿简则 / 作者指南"，以清华大学公共管理学院（sppm.tsinghua.edu.cn）最新页面为准；不要沿用二手代投网站格式。
-- 核对：所投栏目字数、正文匿名（隐去作者信息）、中文摘要 250 字以内、关键词 5–7 个、英文长摘要（Summary）、作者信息页、基金信息单列、参考文献格式、数据/补充材料、版权协议。
+- 官方投稿须知：<https://gogl.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v>；投稿指南（2024-02-19 发布）：<https://gogl.cbpt.cnki.net/portal/journal/portal/client/news/gogl_0a96be87-490b-49ff-90aa-bee7b5d1b2cc>（均为 2026-12-27 直读）；主管、主办与刊期见期刊主页 <https://gogl.cbpt.cnki.net/portal>。须知所列学院旧主页 sppm.tsinghua.edu.cn/xycbw/ggglpl/ 当日返回 404。
+- 截至该日已核实：双向匿名评审；原创论文约 15000 字；中文摘要 250 字以内、关键词 5–7 个；四文件投稿；一审不超过 6 周。两页均未提及收费。
+- 核对：所投栏目字数、正文匿名（隐去作者信息）、中文摘要 250 字以内、关键词 5–7 个、英文长摘要（Summary）、稿件信息文件、审稿人推荐信息、基金信息单列、参考文献格式、数据/补充材料、版权协议。
 - 再次确认匿名评审流程与采编系统入口（上面数值可能随官网更新而变化）。
 - 若本 skill 与最新官方要求冲突，以官方要求为准。
 

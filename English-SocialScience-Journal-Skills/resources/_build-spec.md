@@ -57,6 +57,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Search the live site for "<Full Journal Name> submission guidelines / author instructions / information for authors" and follow the current version, not a third-party broker's copy.
+- Official author guidelines: <official URL> (<how it was read> <YYYY-MM-DD>).
+- Verified essentials, as of that date: <exact limits, review mode, fee; only what that page states. Name what could not be verified.>
 - Re-check <venue-specific items: anonymization/double-blind, word/figure limits, abstract/JEL or keyword codes, reference style, data & code availability policy, pre-registration / registered-report options, ethics/disclosure, submission fees>.
 - <1–2 more venue-specific official items.>
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -111,19 +113,27 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Factual discipline (hard rules — do not break)
 
-- **Do NOT invent volatile facts.** No impact factors, acceptance rates, ISSNs,
-  exact word counts, submission fees, editor names, or "ranked #N" claims unless
-  they are stable and widely known. When tempted, defer to the official-check
-  section ("re-check current word limit") instead of stating a number.
+- **Do NOT invent volatile facts.** No impact factors, acceptance rates, ISSNs, or
+  "ranked #N" claims. Name an editor only when a change of editor affects the
+  author, and then with a date and a source.
+- **Exact limits and fees are allowed when dated and linked.** State a word limit,
+  page limit, abstract limit, or submission fee only if the profile gives the date
+  it was read and a link to the official journal, publisher, or society page that
+  states it. Put it in the official-submission checklist. If the page was read as
+  an archive snapshot or through a search rendering, say so. Never take a figure
+  from memory or an aggregator; if no official page could be read, write that it is
+  not verified and tell the author to re-check.
 - **Stable, well-known facts are fine:** discipline, that AER/QJE/JPE/Econometrica/
   REStud are the econ "top-5"; that JF/JFE/RFS are the finance "top-3"; that
   AMJ/AMR/ASQ/SMJ/OrgSci/AMA are management's elite; FT50 / UTD24 / ABS 4* set
-  membership when widely documented; STAR-Methods-style or significance-statement
+  membership when widely documented (use the April 2026 FT50 revision, summarized in
+  `source-basis.md`); STAR-Methods-style or significance-statement
   artifacts where they are a permanent venue feature.
 - **No fabricated citations.** Do not cite specific articles by title/author/year.
   Refer to literatures and paradigms generically ("the staggered-DiD literature").
 - **Defer, don't guess.** Anything that changes year to year goes in the
-  official-submission checklist as "re-check," never asserted as current fact.
+  official-submission checklist: either as a dated, linked figure under the rule
+  above, or as "re-check". Never assert it as an undated current fact.
 
 ## Slug / naming
 

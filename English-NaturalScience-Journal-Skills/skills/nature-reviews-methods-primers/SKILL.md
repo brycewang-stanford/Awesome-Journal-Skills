@@ -37,7 +37,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- Primers follow a consistent editor-led structure (e.g., Introduction, Experimentation/How the method works, Results, Applications, Reproducibility and data deposition, Limitations and optimizations, Outlook) — re-check the current section template and length on the live site.
+- Primers follow a fixed, mandatory set of top-level headings in this order: Introduction, Experimentation, Results, Applications, Reproducibility and data deposition, Limitations and optimizations, Outlook. The title is the name of the method, with optional context on its application.
 - Display items are integral and pedagogical: schematic figures of the workflow, decision trees, comparison tables of variants, and worked-example illustrations.
 - Writing is tutorial in tone but authoritative: it instructs and warns, foregrounding best practice and common failure modes.
 - A dedicated reproducibility/data-deposition section is expected, pointing readers to relevant standards and repositories for the method.
@@ -46,11 +46,16 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Reviews Methods Primers" author/proposal guidelines and follow the current Springer Nature version; confirm whether to submit a pre-proposal/abstract before a full Primer.
+- Official author guidelines: https://www.nature.com/nrmp/for-authors, with https://www.nature.com/nrmp/for-authors/preparing-your-submission (types, proposals, publishing model) and https://www.nature.com/nrmp/content. nature.com returned HTTP 503 on 2026-12-27, so the pages below were read that day as archive snapshots.
+- Verified essentials (content types, snapshot 2026-06-20; preparing-your-submission, snapshot 2025-09-26):
+  - Primer: about 8,500 words, typically 7–9 display items, up to 200 references; each is published with a PrimeView illustrated summary.
+  - Format guide (https://www.nature.com/documents/natrev-articleformatguide-methodsprimer.pdf, snapshot 2025-08-10): unstructured abstract, ideally 200 words maximum; at least one display item per section; the seven headings above are mandatory.
+  - Route: most Primers are commissioned; send a proposal, not a full draft, through the online submission system, as a synopsis with a 200-word abstract, a brief description of the main sections, key references, and the author list with affiliations.
+  - Fees: subscription route only, with no immediate gold open access option and no publication fee.
 - Confirm the current Primer section template, length, and display-item expectations.
 - Confirm the reproducibility/data-deposition section requirements and which community standards and repositories to reference for the method.
 - Re-check competing-interests and funding disclosure (important given the advisory nature), authorship/contribution norms, and AI-use disclosure.
-- Confirm current open-access/APC arrangements under Springer Nature.
+- If your funder requires immediate open access, raise it with the editor early: the journal offers no gold open access route.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

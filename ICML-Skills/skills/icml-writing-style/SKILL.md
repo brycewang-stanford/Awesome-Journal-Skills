@@ -23,7 +23,7 @@ reproducibility.
 - Put critical evidence in the main body, not only in appendices or supplement.
 - Use claims that can be mapped to soundness, originality, significance, and clarity.
 - Name assumptions and constraints early.
-- Keep the impact statement factual and proportionate.
+- Keep the impact statement factual and proportionate (ICML 2027 exempts position papers from it).
 - Avoid prompt-injection text, identity hints, and non-anonymous repository references.
 - Write with the knowledge that original submissions and rebuttal may become public if accepted.
 

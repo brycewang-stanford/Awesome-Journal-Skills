@@ -36,15 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the question, the contribution, the approach, and the headline result early, and says explicitly why a non-specialist should care.
 - Make the marginal contribution non-overlapping and explicit against the current general-interest frontier; separate the method/identification advance from the empirical finding.
-- The journal uses an unstructured abstract and JEL codes; an online appendix carries robustness and secondary results.
+- The guidelines set no abstract format or JEL requirement; an online appendix carries robustness and secondary results, but nothing essential to understanding the article.
 - Exhibits are publication-clean and self-contained; the headline result should be legible from one table or figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of the European Economic Association submission guidelines / author instructions" and follow the current EEA / Oxford University Press version, not a third-party broker's copy.
-- Re-check formatting, abstract/JEL codes, reference style, anonymization expectations, the online-appendix policy, and the data & code availability requirements.
-- Re-check the current replication/data-deposit expectation and any EEA-membership or submission routes on the editorial system.
+- Official author guidelines: https://academic.oup.com/jeea/pages/Author_Guidelines; submission and fee pages: https://eeassoc.org/submit-your-paper and https://eeassoc.org/jeea-submission-fee (all read 2026-11-23, as recorded in the depth pack's source map).
+- Verified essentials, as of that date:
+  - Single-blind review: reviewers know who the authors are.
+  - The submitter must be an EEA member. Submission fee EUR 100, non-refundable even on desk rejection, waived when all authors are based in low- or middle-income countries.
+  - Upload a disclosure statement or select "nothing to disclose"; disclose AI use beyond spelling and grammar; contribution statement for five or more coauthors.
+  - The JEEA Data Editor checks the replication package before formal acceptance; data exemptions must be requested at first submission.
+- For the full workflow install `jeea-skills`.
+- The guidelines state no page, word or abstract limit and no JEL or keyword requirement; follow the prompts in the submission form.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the identification / theory clear JEEA's general-interest bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / JEL / anonymization / online appendix / replication>
+[Official items to re-check] <EEA membership and fee / disclosure statement / AI disclosure / online appendix / replication>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

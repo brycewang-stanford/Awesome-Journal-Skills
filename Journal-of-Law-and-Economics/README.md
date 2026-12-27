@@ -8,13 +8,13 @@
 | At a glance | |
 |---|---|
 | **Field** | Law and economics |
-| **Publisher** | University of Chicago Press (for the University of Chicago Law School) |
+| **Publisher** | University of Chicago Press (sponsored by the University of Chicago Booth School of Business and Law School) |
 | **Founded** | 1958 |
 | **ISSN** | 0022-2186 (print) · 1537-5285 (online) |
 | **Frequency** | Quarterly |
 | **Standing** | SSCI |
 | **Official** | [journals.uchicago.edu](https://www.journals.uchicago.edu/journals/jle/about) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-law-and-economics`](../English-SocialScience-Journal-Skills/skills/journal-of-law-and-economics/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

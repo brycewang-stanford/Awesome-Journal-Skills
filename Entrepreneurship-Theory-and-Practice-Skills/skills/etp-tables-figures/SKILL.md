@@ -1,7 +1,6 @@
 ---
 name: etp-tables-figures
-description: Use when building the exhibits for an Entrepreneurship Theory and Practice (ETP) manuscript — results tables, the theoretical/mechanism model figure, and (for qualitative work) the Gioia data structure, in APA style.
-Builds exhibits; it does not run the analysis (etp-data-analysis) or write the prose (etp-writing-style).
+description: Use when building the exhibits for an Entrepreneurship Theory and Practice (ETP) manuscript — results tables, the theoretical/mechanism model figure, and (for qualitative work) the Gioia data structure, in APA style. Builds exhibits; it does not run the analysis (etp-data-analysis) or write the prose (etp-writing-style).
 ---
 
 # Tables & Figures (etp-tables-figures)

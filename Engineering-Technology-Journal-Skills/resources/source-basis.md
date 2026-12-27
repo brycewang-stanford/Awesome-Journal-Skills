@@ -6,7 +6,8 @@ sibling `English-NaturalScience-Journal-Skills` bundle deliberately leaves thin.
 It is a positioning and re-framing aid, **not** a static substitute for any
 journal's live author instructions.
 
-For per-journal starting queries, use `official-source-map.md` in this directory.
+For each journal's official page, and how it was read, use `official-source-map.md` in
+this directory.
 
 ## What this bundle covers (and why these venues)
 
@@ -35,9 +36,9 @@ For per-journal starting queries, use `official-source-map.md` in this directory
   Materials Science, Transportation Research Part B: Methodological, and Cement and
   Concrete Research.
 
-## Stable, public facts used for fit (no volatile numbers)
+## Stable, public facts used for fit
 
-Only durable structural conventions are used to inform fit — e.g. the IEEE
+Only durable structural conventions are used to inform the fit advice — e.g. the IEEE
 double-column Transactions format and the regular-paper / letter / brief / survey
 article-type structure; the IFAC affiliation of Automatica; the Optica Publishing
 Group, Nature Portfolio, Wiley, Elsevier, and Cambridge imprints; the
@@ -47,13 +48,23 @@ Science; the methodological (vs. applied) focus of Transportation Research Part 
 and the data/code-availability and reproducibility expectations now standard in
 engineering venues.
 
+## Volatile facts: stated only with a source and a date
+
+Profiles do state word, page, abstract, and figure limits, fees, and similar rules, on
+these conditions:
+
+- The fact comes from an official source, linked in the profile's official-submission
+  checklist with the date it was read or the date of the archive copy.
+- If the live page could not be opened, the profile says what was used instead (an
+  archive copy or a search rendering). That is the case for more than half of the
+  profiles, so treat those numbers as leads to confirm, not as current rules.
+- If a rule or an amount was not found, the profile says so or asks for a re-check.
+  Silence is not proof that no rule exists.
+
 ## What each profile deliberately does NOT assert
 
-To stay correct over time, every profile **omits volatile facts** and defers them
-to the official-submission checklist instead of stating a number:
-
-- No impact factors, CiteScores, acceptance rates, or "ranked #N" claims.
-- No ISSNs, exact word/page/figure limits, APC amounts, or editor names.
+- No impact factors, CiteScores, numerical acceptance rates, or "ranked #N" claims.
+- No ISSNs or editor names.
 - No fabricated citations (literatures are referred to generically).
 
 ## Operational rule for every journal skill
@@ -61,9 +72,9 @@ to the official-submission checklist instead of stating a number:
 1. Before submitting, search the **live official site or submission system** for
    "<journal name> author instructions / information for authors" and follow the
    current version.
-2. Trust the publisher's own domain or submission system (IEEE Author Center /
-   ScholarOne, Elsevier Editorial Manager, Optica Prism, the Nature/Wiley/Cambridge
-   systems) over any third-party or aggregator copy.
+2. Trust the publisher's own domain or submission system (IEEE Author Portal,
+   ScholarOne, PaperPlaza or PaperCept depending on the IEEE title, Elsevier Editorial
+   Manager, Optica Prism, the Nature/Wiley/Cambridge systems) over any third-party or aggregator copy.
 3. Re-check article-type and length limits, abstract format, figure/display limits,
    the applicable reporting/reproducibility expectations, data / code / materials
    availability and deposition, ethics/consent (for biomedical or human-subjects

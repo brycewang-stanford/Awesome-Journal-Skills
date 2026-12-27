@@ -24,8 +24,9 @@ Program Chairs — the 2027 shape below is a snapshot, not a constitution.
 | Notification | 2 Jun [5 Jun] | yes |
 | Camera-ready | 9 Jun [19 Jun] | yes |
 
-Desk rejection happens before any of this for format violations, papers entirely
-developed or written by AI, and non-existing references (2027 call).
+Desk rejection happens before any of this for not using the 2027 LaTeX template, a missing
+"Generative AI Use Disclosure" section, other format violations, papers entirely developed or
+written by AI, non-existing references, and exceeding the first-author cap (2027 author pages).
 
 The **area** is the unit of everything: your reviewers, your meta-reviewer, and
 your competition for slots all come from the scientific area you selected at
@@ -76,9 +77,10 @@ the conference. Award papers are useful exemplars of the venue's taste — see
 ## Confidentiality and conduct
 
 Reviews, scores, and portal discussion are confidential; quoting them publicly
-violates community norms. Reviewer duty flows the other way too — Interspeech
-recruits heavily from the author pool, and reviewing a few papers well is how the
-4-page machine stays alive.
+violates community norms. Reviewer duty flows the other way too, and in
+2027 it is a condition: if any co-author meets ISCA's reviewer criteria, at least one must accept
+and complete the reviews requested in their invitation, or the paper is rejected. Agree on
+that co-author before you submit; the authors must name them at camera-ready.
 
 ## Reading your reviews: a 20-minute protocol
 
@@ -95,15 +97,15 @@ recruits heavily from the author pool, and reviewing a few papers well is how th
 
 ## Calibrating expectations by phase
 
-- **March–April (silence)**: normal. Reviewer assignment and writing are
+- **March to mid-April (silence)**: normal. Reviewer assignment and writing are
   underway; there is nothing to check and nobody to email.
-- **Late April (reviews/rebuttal, if run)**: the one author-input point of the
+- **Mid-April (reviews/rebuttal, 13–20 April in 2027)**: the one author-input point of the
   spring. Missing a one-week window because nobody watched the portal is a wholly
   preventable failure — name the watcher at submission time.
 - **May (silence again)**: meta-review and TPC consolidation; score changes here
   are invisible to you.
 - **Early June**: decision. The same-week triage meeting matters because the
-  camera-ready window is two weeks and registration pricing tiers are ticking.
+  camera-ready window is one week in 2027 (2–9 June) and registration pricing tiers are ticking.
 
 ## Scale, honestly stated
 
@@ -125,5 +127,5 @@ February version of the paper is the paper.
 [If rejected] revise-for-next-cycle / Long Paper / journal / reroute + rationale
 ```
 
-The 2027 and 2026 anchors were read directly on the official calls on 2026-11-24;
+The 2027 anchors were read directly on the official pages on 2026-12-27 (2026 on 2026-11-24);
 see `resources/official-source-map.md` for the trail.

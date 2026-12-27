@@ -24,7 +24,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - New theorems of substantial interest, new mathematical structures or invariants, and new methods with potential to influence work beyond the immediate problem.
 - Results that bridge sub-fields or import techniques from one area into another are well suited to a generalist venue.
 - Strong, complete advances that are significant but perhaps more specialized than the very top general journals require.
-- Survey or purely expository work is generally not the focus; contributions must be primary research with new, fully proved results.
+- The journal is primarily for original research with new, fully proved results; it states that it occasionally publishes particularly well-written expository surveys.
 
 ## Method & evidence bar
 
@@ -32,24 +32,30 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Significance is judged on interest and substance to a broad mathematical readership, not on citation counts or problem fame alone.
 - Novelty matters: new technique or genuinely new results are expected; routine extensions of known arguments are unlikely to clear the bar.
 - Exposition must let expert referees verify correctness: precise statements, complete proofs, and clear separation of new from standard material.
-- MSC (Mathematics Subject Classification) codes must be assigned correctly to signal scope and assist referee assignment.
+- MSC (Mathematics Subject Classification) codes, where the submission system asks for them, should signal scope accurately and assist referee assignment.
 - arXiv posting is standard practice; most submissions appear on arXiv before or contemporaneously with submission.
 
 ## Structure & house style
 
 - No imposed structural template beyond mathematical convention: introduction (context, precise statement of results, proof strategy), preliminaries, core proof sections, optional appendices.
 - The introduction should state main results precisely, explain significance to a broad mathematical audience, and outline key ideas — generalist referees and a broad editorial board read it first.
-- LaTeX is standard; Elsevier formatting conventions apply — re-check the current style requirements and reference style on the submission site.
+- LaTeX is standard (Elsevier recommends its `elsarticle` class); a new submission has no strict formatting or reference-style requirements, and the journal style is applied after acceptance.
 - References must be complete and correctly formatted; preprint citations should carry stable arXiv identifiers.
-- Length is set by mathematical necessity; there is no fixed page limit, but unnecessary length attracts scrutiny — concise, complete arguments are valued.
+- Length is set by mathematical necessity; the guide text read states no page limit, but unnecessary length attracts scrutiny — concise, complete arguments are valued.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Check the current Advances in Mathematics submission instructions on the Elsevier site and re-verify the submission system and procedure.
-- Assign MSC primary and secondary classification codes.
+- Official guide for authors: https://www.sciencedirect.com/journal/advances-in-mathematics/publish/guide-for-authors (live page refuses automated reads; checked 2026-12-27 through search renderings of the live page and an archive snapshot of 2024-03-12).
+- Verified essentials (review model, abstract, keywords, AI declaration, and free-access rule from the live page; the rest from the 2024 snapshot, so confirm live):
+  - Single-anonymized review, with at least one expert reviewer typical after the editor's initial assessment.
+  - Abstract up to 250 words and 1–7 keywords on the live page (the 2024 snapshot said at most 6 keywords and no abstract limit); highlights are optional.
+  - Competing-interests statement required even when there is nothing to declare; AI use in preparing the manuscript declared in a section before the references.
+  - The 2024 snapshot sends new submissions through EditFlow; confirm the system from the journal page. Preprints are allowed at any time.
+  - Hybrid access: articles become free to read 48 months after publication; optional open access carries a charge, shown as USD 4,170 before tax in a search rendering of the journal's open-access page and USD 4,090 on its Insights page, so confirm before budgeting.
+- Prepare MSC primary and secondary codes; the guide text read does not mention them, so check the submission form.
 - Post to arXiv (or confirm prior posting) with the identifier ready for correspondence.
-- Prepare a cover letter stating the main result, its significance to a broad readership, and suggested/excluded referees with conflicts noted.
+- Prepare referee suggestions with contact details, as the guide's checklist asks, and a short cover letter on the main result and its significance if the submission form takes one.
 - Confirm all co-authors have approved the submission and re-check current open-access/APC options under Elsevier.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -72,7 +78,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-Result of exceptional, field-reshaping significance → `annals-of-mathematics`. Top-tier general-interest advance just above the Advances bar → `inventiones-mathematicae` or `journal-of-the-american-mathematical-society`. Deep analysis / PDE / applied-analysis with substantial theorem content → `communications-on-pure-and-applied-mathematics`. Narrowly specialized result → a field-specific journal (Duke Mathematical Journal for broad-but-deep work, or area-specific society journals).
+Result of exceptional, field-reshaping significance → `annals-of-mathematics`. Top-tier general-interest advance just above the Advances bar → `inventiones-mathematicae` or `journal-of-the-american-mathematical-society`. Deep analysis / PDE / applied-analysis with substantial theorem content → `communications-on-pure-and-applied-mathematics`. Narrowly specialized result → a field-specific journal (`duke-mathematical-journal` for broad-but-deep work, or area-specific society journals).
 
 ## Output format
 

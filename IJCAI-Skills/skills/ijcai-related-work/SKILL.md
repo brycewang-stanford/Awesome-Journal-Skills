@@ -15,7 +15,7 @@ submission-process page because resubmission and dual-submission rules are polic
 - If the paper was rejected by another peer-reviewed conference in the last 12 months,
   check whether the current cycle requires a disclosure package. IJCAI-ECAI 2026 required the
   anonymized rejected version and reviews; the IJCAI 2027 CFP and submission-process page do
-  not mention it (unverified, re-check when the submission site opens).
+  not ask for it (re-checked 2026-12-27; check the fields on the ChairingTool form).
 - Cite author preprints and prior work in third person. A non-anonymous arXiv version may be
   allowed, but the IJCAI submission itself must remain anonymous.
 - Do not submit a paper that is under review, accepted, or published at another formal

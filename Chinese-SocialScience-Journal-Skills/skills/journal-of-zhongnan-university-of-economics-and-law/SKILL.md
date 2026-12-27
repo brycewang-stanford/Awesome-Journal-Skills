@@ -1,6 +1,6 @@
 ---
 name: journal-of-zhongnan-university-of-economics-and-law
-description: Use when targeting 《中南财经政法大学学报》(Journal of Zhongnan University of Economics and Law — 中南财经政法大学主办的财经政法综合双月刊, 1958 创刊, CSSCI 来源, 文稿以6000字为宜、中英文摘要200–300字) or deciding whether a Chinese econ/management/law-econ manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《中南财经政法大学学报》(Journal of Zhongnan University of Economics and Law — 中南财经政法大学主办的财经政法综合双月刊, 1958 创刊, CSSCI 来源, 双向匿名审稿、文稿以不超过15000字为宜、中英文摘要200–300字) or deciding whether a Chinese econ/management/law-econ manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《中南财经政法大学学报》投稿（journal-of-zhongnan-university-of-economics-and-law）
@@ -18,14 +18,17 @@ description: Use when targeting 《中南财经政法大学学报》(Journal of 
 - 需要把一篇通用中文经管稿改写成《中南财经政法大学学报》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，据官网投稿须知的检索呈现；以官网最新《投稿须知》为准）
 
 - **主办**：中南财经政法大学；财经政法综合双月刊，1958 创刊；CSSCI 来源期刊。
-- **篇幅**：文稿**以 6000 字为宜，一般不超过 10000 字**（以官网最新为准）。
-- **摘要**：须附 **200–300 字**的中、英文内容摘要，具独立性与自含性，是文章主要观点的浓缩。
+- **篇幅**：文稿**以不超过 15000 字为宜**。
+- **审稿**：**双向匿名审稿**，正文不得出现作者信息，作者单位与简介另页排版。
+- **摘要**：须附 **200–300 字**的中、英文内容摘要，具独立性与自含性，是文章主要观点的浓缩；关键词 **3–8 个**，附英文关键词。
 - **题名**：中文题名一般**不超过 20 个汉字**（可加副标题），并须有英文题名；作者单位含全称、省市、邮编及对应英文。
-- **采用导向**：原创性作品与国家级课题研究成果优先；稿件交编辑部登记，勿交编辑个人。
-- 收录：全国中文核心、社科类核心、CSSCI。费用/匿名以官网最新声明为准（待核实）。
+- **采用导向**：原创性作品与国家级课题研究成果优先（此条本次未复核）；只通过官网“远程稿件处理系统”投稿，编辑部邮箱不再接收稿件，勿投编辑个人。
+- **费用**：不收取任何名目的费用，刊发后支付稿酬。
+- **注释与参考文献**：注释置于正文之后、参考文献之前；参考文献按正文出现先后排序。
+- 收录：全国中文核心、社科类核心、CSSCI。
 
 ## 选题偏好
 
@@ -56,7 +59,8 @@ description: Use when targeting 《中南财经政法大学学报》(Journal of 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
 - 核对官网稿约、匿名/非匿名、基金脚注、摘要关键词和参考文献格式
 - 确认是否接受网络首发和数据库收录声明
-- 检索“《中南财经政法大学学报》 投稿须知 / 征稿简则 / 作者指南”，以最新页面为准；不要沿用二手代投网站格式
+- 官方投稿须知：http://xuebao.zuel.edu.cn/4058/list.htm （该站拦截自动读取；2026-12-27 仅读到搜索引擎对该官方页面的呈现，投稿前请在浏览器中打开原页复核）。
+- 截至该日的呈现内容：双向匿名审稿；不超过 15000 字为宜；中英文摘要各 200–300 字、关键词 3–8 个；不收任何费用；远程稿件处理系统是唯一投稿平台
 - 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 

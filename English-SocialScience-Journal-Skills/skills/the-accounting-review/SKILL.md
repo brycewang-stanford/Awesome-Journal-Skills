@@ -36,15 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The front end states the accounting question, the institutional/theoretical motivation, and the contribution to the literature explicitly.
 - A strong TAR paper grounds hypotheses or the model in theory and closes by stating how accounting understanding changes.
-- TAR expects an online appendix/supplementary materials for variable definitions, robustness, and technical detail, and takes data/code transparency seriously.
+- Variable definitions, robustness, and technical detail placed in appendices count toward the 55-page limit, so plan them inside it; TAR offers an online appendix only when the editor asks for one, typically late in review. Computer code and data-description disclosures are collected at conditional acceptance.
 - Writing is precise and institutionally informed; the contribution is framed for a broad accounting audience.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "The Accounting Review submission guidelines / editorial policy" and follow the current AAA version.
-- Re-check submission fee/membership requirements, formatting, abstract conventions, anonymization, reference style, and the supplementary-materials requirement.
-- Re-check current data and code availability / replication policies and ethics/disclosure requirements.
+- Official author guidelines: https://aaahq.org/Research/Journals/The-Accounting-Review/Guide-for-Authors, with the [Editorial Policy](https://aaahq.org/Research/Journals/The-Accounting-Review/Editorial-Policy) and the [AAA Manuscript Preparation Guide](https://aaahq.org/Research/Journals/Manuscript-Preparation-Guide) (all three pages read 2026-12-27).
+- Verified essentials, as of that date:
+  - Senior-editor screen, then double-blind review by an editor and at least two reviewers; submit through Editorial Manager with the title page as a separate file.
+  - At most 55 pages for initial submissions and revisions, including references, figures, tables, and appendices; abstract at most 150 words. Keywords and JEL codes are needed only on the final title page after acceptance.
+  - Required: AI-use statement between the abstract and the introduction (whether or not AI was used), a conflict-of-interest form for every author, and, for human-subjects work, evidence of IRB approval/exemption (or of local compliance for non-US studies by non-US authors) plus the research instrument. The Guide for Authors asks for every author's ORCID; the Editorial Policy requires only the submitting author's. For papers conditionally accepted from 2026-07-01, all computer code and a Data Description Disclosures list.
+  - Fee: USD 285 for AAA members, USD 680 for non-members; half is refunded on a desk rejection. Each author is limited to eight first-round submissions per rolling 24 months; papers that receive a first-round revise-and-resubmit do not count.
+- For the full workflow install `tar-skills`.
+- Re-check the fee, the AI statement, and the data/code rules on the live pages just before submitting.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -53,7 +58,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is stated as identification / theory / mechanism / measurement, not as a significant coefficient.
 - [ ] The design (archival/experimental/analytical) clears current standards for its method.
 - [ ] The introduction positions the paper against recent TAR / top-accounting work.
-- [ ] Variable definitions, robustness, supplementary materials, and transparency disclosures match the current TAR guide.
+- [ ] Variable definitions, robustness, page count, and transparency disclosures match the current TAR guide.
 
 ## Common desk-reject triggers
 
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the design clear TAR's broad rigor bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / fee-membership / supplementary materials / data-code / disclosure>
+[Official items to re-check] <submission system / fee-membership / 55-page limit / AI statement / data-code / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -15,7 +15,7 @@
       "name": "colt-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve COLT-specific skills for learning-theory conference strategy, grounded in the COLT 2027 Call for Papers (re-verified 2026-11-23), learningtheory.org conference pages, and PMLR proceedings volumes.",
+      "description": "Twelve COLT-specific skills for learning-theory conference strategy, grounded in the COLT 2027 Call for Papers (re-verified 2026-12-27), learningtheory.org conference pages, and PMLR proceedings volumes.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

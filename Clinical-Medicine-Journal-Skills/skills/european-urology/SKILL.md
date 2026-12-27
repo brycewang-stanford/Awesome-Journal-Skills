@@ -36,7 +36,7 @@ European Urology is the flagship journal of the European Association of Urology 
 
 ## Structure & house style
 
-- EAU/Elsevier format with a structured abstract and, where required, a concise "take-home message" / patient-summary element; re-check current article types and limits on the live guide.
+- EAU/Elsevier format with a structured abstract, a plain-English patient summary, and a "take-home message" of up to 40 words; re-check current article types and limits on the live guide.
 - The introduction frames a focused urology question and its clinical importance; the discussion states the practice or guideline implication plainly and aligns with current EAU guideline terminology.
 - Tables/figures follow journal statistical-reporting standards; a CONSORT/STROBE/PRISMA flow diagram and standardized complication tables are expected where applicable.
 - Supplements carry the protocol, full statistical methods, surgical-technique detail, and additional analyses.
@@ -44,7 +44,12 @@ European Urology is the flagship journal of the European Association of Urology 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and EAU anchors, then cite the current European Urology page you checked.
-- Search the live site for "European Urology guide for authors" and follow the current EAU/Elsevier version.
+- Official author guidelines: https://www.sciencedirect.com/journal/european-urology/publish/guide-for-authors (live page refused automated reading on 2026-12-27; read in an archive snapshot of 2026-03-22).
+- Verified essentials, as of that snapshot:
+  - Original article: 2,500 words of text plus a structured abstract of up to 250 words (Background and Objective; Methods; Key Findings and Limitations; Conclusions and Clinical Implications), 40 references, 5 tables/figures.
+  - A plain-English patient summary closes the abstract, and a take-home message of up to 40 words is a separate file at revision.
+  - Reviewers see author names; decision letters, anonymized reviews, and rebuttals are published with the article.
+  - Trials, and secondary analyses of them, must be registered before submission; randomized trials need the CONSORT checklist, flow diagram, and proof of protocol. A data sharing statement is required.
 - Re-check article types, word/reference/figure limits, structured-abstract and take-home-message format, and statistical-reporting requirements.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/STARD), data-sharing statement, protocol/SAP submission, and standardized complication reporting for surgical studies.
 - Re-check IRB/ethics and consent, ICMJE authorship and conflict-of-interest disclosure, funding, and AI-use disclosure.

@@ -69,9 +69,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://mlsys.org/
+- Official call: https://mlsys.org/2027/calls/papers (MLSys 2027; submissions closed October 30, 2026). Rules below come from the source map of the MLSys depth pack, verified 2026-12-27, which read the call in an archive snapshot of 2026-11-27. No MLSys 2028 call exists yet.
+- Verified essentials, MLSys 2027 (Bellevue, June 21-25, 2027), as of that date:
+  - Submission through OpenReview, double-blind; two-column MLSys style (not a USENIX, ACM or IEEE kit), up to 10 pages excluding references; appendices are uploaded separately and reviewers need not read them.
+  - A paper already public on arXiv must use a different system name and title in the submission. An AI Usage Disclosure section after the references is mandatory and outside the page limit.
+  - Research and Industrial tracks; for the Industrial track the first author and most authors must be from industry. A per-author quota applies (submissions over it are desk-rejected), at least one author per paper must sign up for reciprocal reviewing, and AI tools screen submissions and write one unscored review; artifact evaluation is voluntary and follows acceptance.
+- For the full workflow install `mlsys-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

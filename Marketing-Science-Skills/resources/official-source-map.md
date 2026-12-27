@@ -29,6 +29,28 @@ responsible for facts and references; hallucinated references can by themselves 
 rejection), now recorded. Manchanda remains Editor-in-Chief on the February 2026 board
 snapshot (term to December 31, 2027).
 
+Practice Paper rules were read separately on 2026-12-27, from the Internet Archive snapshot of
+2026-08-01 (https://web.archive.org/web/20260801023453/https://pubsonline.informs.org/page/mksc/submission-guidelines-practice-prize),
+together with search rendering of the same official URL. **Correction found on 2026-12-27:** the
+pack said Practice Papers and Science-to-Practice are single-blind. The Practice Paper page
+(marked "Updated in April 2025") says nothing about blinding, the February 2026 guidelines
+snapshot describes double-anonymous review with no exception while listing Practice Paper among
+the manuscript types, and the Science-to-Practice page (snapshot of 2022-10-23) says nothing
+about blinding either. The single-blind statement has been removed throughout.
+
+**Conflicting older text (found by a second check on 2026-12-27):** searches limited to
+pubsonline.informs.org still surface a sentence saying the journal "uses a single-blind process
+for peer review", with authors' identities known to editors and reviewers. The search rendering
+places it on an older copy of the ethics text, at or near
+https://pubsonline.informs.org/page/mksc/science-to-practice-submission-guidelines; that page
+returns HTTP 403 and has no readable archive copy, so its date and exact location are not
+confirmed. It speaks of the journal as a whole, not of Practice Papers, and it is contradicted by
+the February 2026 guidelines snapshot, by the current ethics page
+(https://pubsonline.informs.org/page/mksc/guidelines-for-ethical-behavior-in-publishing, search
+rendering: double-anonymous) and by INFORMS' move of all its journals to double-anonymous review
+from January 1, 2025 (https://pubsonline.informs.org/do/10.1287/orms.2024.04.06/full/, search
+rendering). This pack therefore follows double-anonymous review.
+
 ## Source table
 
 | # | URL | What it verifies | Accessed |
@@ -45,7 +67,7 @@ snapshot (term to December 31, 2027).
 | 10 | https://pubsonline.informs.org/authorportal/open-option | INFORMS Open Option (gold OA): one-time US$3,000 publication fee; does not affect peer review; invoiced after acceptance, due before publication; standard subscription publication carries no APC | 2026-06-01 |
 | 11 | https://pubsonline.informs.org/authorportal/latex-style-files | INFORMS LaTeX style files and INFORMS Style Guide / Style-Instructions.pdf for author formatting and reference style | 2026-06-01 |
 | 12 | https://pubsonline.informs.org/page/mksc/editorial-board | Editorial board page: Editor-in-Chief, Senior Editors, Editors, Editorial Board, Advisory Board (Senior Editor / Associate Editor structure rather than fixed departmental Area Editors) | 2026-06-01 |
-| 13 | https://pubsonline.informs.org/page/mksc/submission-guidelines-practice-prize | Practice Paper Publication Process: Practice Papers require a 500–1,000 word Impact Statement and use a single-blind process; distinct from regular research articles | 2026-06-01 |
+| 13 | https://pubsonline.informs.org/page/mksc/submission-guidelines-practice-prize | Practice Paper Publication Process (updated April 2025): maximum 25 double-spaced pages including references, tables, graphs, and appendices (online appendices excluded); 500–1,000 word Impact Statement, given to the review team; review criteria; independent of the Practice Prize competition. Does not mention blinding | 2026-12-27 (archive snapshot 2026-08-01) |
 | 14 | https://pubsonline.informs.org/page/mksc/submission-guidelines-database | Database Submissions track for papers built around a novel dataset | 2026-06-01 |
 
 ## VERIFIED facts injected into the skills (with source #)
@@ -55,7 +77,7 @@ snapshot (term to December 31, 2027).
 - **Dominant methodology:** mathematical/quantitative modeling — the journal "focuses primarily on articles that answer important research questions in marketing using mathematical modeling," with structural econometric and analytical (game-theoretic) modeling as the genres most associated with it; econometric/statistical estimation, ML tools, surveys, and experiments are welcome when rigorously tied to formal models. (#3)
 - **Editor-in-Chief:** Puneet Manchanda (University of Michigan, Ross School of Business); term Jan 1, 2025 – Dec 31, 2027, renewable through Dec 31, 2030; succeeded Olivier Toubia. Re-verified current 2026-06-22 (INFORMS ORMS-Today appointment notice + Manchanda CV/Michigan Ross page). (#2)
 - **Editorial structure:** Editor-in-Chief oversees Senior Editors who handle assigned papers with Associate Editors — a Senior-Editor/Associate-Editor routing model rather than Management Science's standing departmental Area-Editor structure. (#12)
-- **Review model:** double-anonymous (double-blind) for regular submissions, per INFORMS' organization-wide double-anonymous mandate; authors must blind the manuscript (remove names, institutions, acknowledgments). A single-blind process applies to Practice Paper / Science-to-Practice tracks. (#4, #13)
+- **Review model:** double-anonymous (double-blind), per INFORMS' organization-wide double-anonymous mandate; authors must blind the manuscript (remove names, institutions, acknowledgments). The guidelines state no exception for any track. The Practice Paper page does not mention blinding (read 2026-12-27), so the pack makes no single-blind claim. (#4, #13)
 - **Submission system:** ScholarOne Manuscripts at mc.manuscriptcentral.com/mksc. (#5)
 - **Abstract & keywords:** abstract "not more than 200 words" (the format paragraph says "approximately 100-200 words"), text-only, on the first page; 3–6 keywords beneath the abstract describing theoretical and methodological orientation. (#4)
 - **Formatting:** INFORMS author style; author-year in-text citations, e.g., (Norman 1977) or Norman (1977); alphabetical reference list in INFORMS style; double-spaced, single column, 11- or 12-pt font, one-inch margins; prepared in MS Word or LaTeX (INFORMS LaTeX style files + Style-Instructions.pdf on the Author Portal); uploaded as Word or PDF. (#4, #11)
@@ -66,7 +88,8 @@ snapshot (term to December 31, 2027).
 - **Replication policy:** Marketing Science Replication and Disclosure Policy — on acceptance, authors submit data and estimation code sufficient for a peer to reproduce the essential content; for licensed data (Census, Compustat, CRSP) provide access instructions and linking code. Field-leading policy that seeded similar policies across INFORMS journals. (#6, #7)
 - **Fees:** no mandatory submission or publication fee for standard subscription publication; optional INFORMS Open Option (gold OA) is a one-time US$3,000 fee charged only after acceptance and before publication; choosing it does not affect peer review. (#10)
 - **Cover letter & self-overlap:** cover letter is visible to the Editor/AE but not reviewers; authors may suggest 2 preferred Associate Editors and 3 preferred reviewers; if the submission builds on the authors' own published or under-review work, they must cite it and state how the contribution goes beyond it. (#4)
-- **Specialized tracks:** Database papers (built around a novel dataset); Practice Papers / Practice Prize (500–1,000-word Impact Statement, single-blind); Science-to-Practice submissions — reflecting INFORMS' analytics/practice orientation. (#13, #14)
+- **Specialized tracks:** Database papers (built around a novel dataset); Practice Papers. A Practice Paper has a maximum of **25** double-spaced pages including references, tables, graphs, and appendices (online appendices excluded) and an Impact Statement of 500–1,000 words, which reviewers receive; an endorsement letter from the industry or government partner strengthens it, and when one is supplied the impact summary is also uploaded as a separate supplementary file. Reviewers ask for sound (not necessarily new) methodology, verified or quantified impact, an account of the organizational engagement, lessons learned, and transportability. The Senior Editor makes the final decision. (#13, #14)
+- **Not review tracks:** the Gary L. Lilien ISMS-MSI-EMAC Practice Prize is a separate, biennial competition; a paper may go to the Practice Paper track, the competition, or both, in any order, with independent outcomes (#13). The Science-to-Practice Initiative (https://pubsonline.informs.org/page/mksc/science-to-practice, archive snapshot 2022-10-23) collects teaching presentations of published articles, screened by a committee for clarity and design.
 
 ## Items flagged 需复核 (to be verified) or approximate (confirm via sources above)
 
@@ -76,6 +99,7 @@ snapshot (term to December 31, 2027).
 - *Resolved 2026-11-23:* the regular-article length norm (40 double-spaced pages, all-in; see VERIFIED) and the 200-word abstract wording ("not more than 200 words"; "approximately 100-200 words") — both read in the 2026-02-10 archive snapshot of #4 and the abstract wording also in search rendering today.
 - **Mandatory "contribution statement":** still 需复核, but the 2026-02-10 guidelines snapshot lists no such requirement in the cover-letter or submission steps, so do not tell authors it is mandatory.
 - **Live-page wording after February 2026:** the guidelines could not be rendered live on 2026-11-23 (Cloudflare); the 40-page and 3–6 keyword figures come from the February 2026 snapshot.
+- **Practice Paper blinding:** 需复核. An older INFORMS page still carries journal-wide single-blind wording (see the conflict note above), and no official page read on 2026-12-27 states whether this track departs from the journal's double-anonymous process, or how to treat an Impact Statement or endorsement letter that names the authors or partner. Tell authors to anonymize the manuscript and ask the editorial office about the statement.
 - **General caution:** several official INFORMS pages render via client-side rendering/Cloudflare; recommend a final human spot-check against the live pages for the most current wording.
 
 ## Machine-readable submission rules
@@ -89,7 +113,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
   "verified": "2026-11-23",
   "rules": {
     "abstract_words_max": {"value": 200, "source": "https://pubsonline.informs.org/page/mksc/submission-guidelines", "note": "'approximately 100-200 words' / 'not more than 200 words'; text-only, no math notation"},
-    "review_mode": {"value": "double-blind", "source": "https://pubsonline.informs.org/page/mksc/submission-guidelines", "note": "INFORMS wording: double-anonymous; Practice Papers are single-blind"},
+    "review_mode": {"value": "double-blind", "source": "https://pubsonline.informs.org/page/mksc/submission-guidelines", "note": "INFORMS wording: double-anonymous; no exception stated for any track (the Practice Paper page does not mention blinding). Practice Papers: maximum 25 double-spaced pages plus a 500-1,000 word Impact Statement"},
     "file_format": {"value": "double-spaced, one column, 11- or 12-point font, one-inch margins; Word or LaTeX uploaded as Word or PDF", "source": "https://pubsonline.informs.org/page/mksc/submission-guidelines"},
     "data_code_policy": {"value": "Replication and Disclosure Policy: data and estimation code submitted upon acceptance; NDA noted at submission, then disguised or simulated data plus code", "source": "https://pubsonline.informs.org/page/mksc/submission-guidelines"}
   }

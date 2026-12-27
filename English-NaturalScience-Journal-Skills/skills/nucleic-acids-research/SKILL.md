@@ -7,7 +7,7 @@ description: Use when targeting Nucleic Acids Research (NAR) or deciding whether
 
 ## Journal positioning
 
-Nucleic Acids Research is an Oxford University Press open-access journal covering the full breadth of nucleic-acid biology — DNA, RNA, and their interactions with proteins, small molecules, and cellular machinery — from biochemistry and structural biology through genomics and computational analysis. NAR is structurally unique in publishing two recurring special issues per year: the Database Issue (January), which catalogues new and significantly updated bioinformatics databases, and the Web Server Issue (July), covering freely available web-based tools for nucleic-acid and sequence analysis. These special issues operate under separate editorial criteria from the main research track. The readership spans molecular biologists, structural biochemists, genomicists, and bioinformaticians who share the common currency of nucleic-acid science. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the NAR Oxford Academic site.
+Nucleic Acids Research is an Oxford University Press open-access journal covering the full breadth of nucleic-acid biology — DNA, RNA, and their interactions with proteins, small molecules, and cellular machinery — from biochemistry and structural biology through genomics and computational analysis. NAR is structurally unique in publishing two recurring special issues per year: the Database Issue (the first issue each year), which describes new and significantly updated databases and is by invitation after a pre-submission inquiry, and the Web Server Issue (July), covering freely available web-based tools and open only to authors whose proposal has been approved. These special issues operate under separate editorial criteria from the main research track. The readership spans molecular biologists, structural biochemists, genomicists, and bioinformaticians who share the common currency of nucleic-acid science. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the NAR Oxford Academic site.
 
 ## When to trigger
 
@@ -31,14 +31,15 @@ Nucleic Acids Research is an Oxford University Press open-access journal coverin
 - Research articles must present a conceptual advance in nucleic-acid biology, not merely a new dataset or protocol without mechanistic or analytical insight.
 - Biochemical and structural studies require standard validation: reproducibility across biological replicates, appropriate controls, deposition in public databases (GenBank, PDB, EMDB, GEO, SRA as appropriate).
 - Computational methods must be benchmarked against existing tools on representative datasets; code and any required databases must be publicly available.
-- Database Issue submissions: the database must be publicly accessible at a stable URL, updated to a recent release, and described with sufficient technical detail for independent re-use; content coverage and growth should be documented.
-- Web Server Issue submissions: the tool must be freely accessible without registration requirements (or with minimal registration), maintained, and benchmarked or validated on real biological data.
+- Database Issue submissions: the database must be freely accessible on the web with no login or registration (the only exemption is legally protected individual human data), kept at the same URL for at least 5 years, and described with sufficient technical detail for independent re-use; content coverage and growth should be documented.
+- Web Server Issue submissions: the tool must not require login, registration, or an email address, and guest logins are not approved (exception: servers handling sensitive human data); it must be maintained for at least five years and benchmarked or validated on real biological data.
 - Reproducibility and open-data standards are integral to NAR's open-access ethos.
 
 ## Structure & house style
 
-- Standard research Article is the primary format; shorter Breakthrough Articles exist for exceptional advances — re-check current article-type definitions on the live site.
-- Abstracts are unstructured; the opening sentences should state the biological question and the main finding, not background.
+- The author guidelines list five paper types: standard research articles, Methods articles, Critical Reviews and Perspectives, Database articles, and Web Server articles. Breakthrough Articles appear as a site collection, not as a submission type in that list.
+- Materials and Methods come before Results in all submission types, with essential procedures in the main text rather than the supplement.
+- Text abstracts are a single paragraph, and a graphical abstract is required at initial submission; the opening sentences should state the biological question and the main finding, not background.
 - Database and Web Server papers follow the special-issue template: motivation for the resource, technical implementation, example use cases, and comparison to related resources; availability and update frequency must be stated.
 - Figures for computational tools should include performance benchmarks with real data, alongside illustrative examples.
 - Supplementary data and code availability are expected; for computational tools, a GitHub repository or equivalent is standard practice.
@@ -47,8 +48,13 @@ Nucleic Acids Research is an Oxford University Press open-access journal coverin
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nucleic Acids Research instructions to authors" and follow the current OUP version.
-- Re-check submission deadlines for the Database Issue and Web Server Issue — they have fixed annual submission windows distinct from the rolling research-article track.
+- Official author guidelines: https://academic.oup.com/nar/pages/author-guidelines (OUP refuses automated reads; read 2026-12-27 as an archive snapshot of 2026-05-20).
+- Verified essentials, as of the snapshot date:
+  - Single-anonymized review; abstract of one paragraph, at most 200 words, without URLs except in Database and Web Server papers, where the URL is required.
+  - Data must be accessible at submission through a Data Availability statement; AI use is disclosed in the cover letter and in the Methods or Acknowledgements; name at least six suggested reviewers.
+  - Fully open access with an open-access charge and no page or colour charges; the current amount and any word limit for research articles were not verified.
+- Database Issue (https://academic.oup.com/nar/pages/Ms_Prep_Database, archive snapshot of 2025-11-17): inquiry to the Executive Editor by July 1; manuscripts from June 1, due August 15 for new databases and September 15 for updates; updates normally only after 18 months (ask the Executive Editor about anything sooner). Re-check the dates for the current cycle.
+- Web Server Issue (https://academic.oup.com/nar/pages/Submission_Webserver, archive snapshot of 2026-12-06): since November 2026 proposals (one page at most) are accepted at any time; an approved manuscript is due 2 months after the approval email. Unapproved manuscripts are not reviewed, and updates of applications published within the last 2 years are not considered. Stand-alone command-line or graphical applications are also eligible if a container version is provided.
 - Re-check article-type definitions, length and figure limits, abstract format, and open-access licence options (CC-BY is standard).
 - Re-check data deposition requirements: sequence data (GenBank/SRA), structure data (PDB/EMDB), gene-expression data (GEO/ArrayExpress), etc., as appropriate.
 - For Database/Web Server papers: confirm that the resource URL, availability statement, and update-frequency statements meet current editorial requirements.
@@ -58,7 +64,7 @@ Nucleic Acids Research is an Oxford University Press open-access journal coverin
 ## Pre-submission self-check
 
 - [ ] One sentence stating the nucleic-acid biology insight, the database's scope and value, or the tool's capability that is novel relative to existing resources.
-- [ ] The submission track (regular research, Database Issue, or Web Server Issue) matches the manuscript type and the issue's submission window.
+- [ ] The submission track (regular research, Database Issue, or Web Server Issue) matches the manuscript type, and any required Database Issue invitation or Web Server Issue proposal approval is in hand.
 - [ ] For research articles: the mechanistic or analytical advance is clear and not reducible to "we generated a large dataset."
 - [ ] For Database/Web Server: the resource is publicly accessible at a stable URL; benchmarking or example use cases are included.
 - [ ] All data are deposited in appropriate public archives; accession numbers are included in the manuscript.
@@ -67,7 +73,7 @@ Nucleic Acids Research is an Oxford University Press open-access journal coverin
 ## Common desk-reject triggers
 
 - A research article that is more protein-centered than nucleic-acid-centered without a clear RNA/DNA mechanistic hook.
-- A database or tool paper submitted outside the special-issue window, or describing a resource that is not publicly accessible.
+- A Database or Web Server Issue paper submitted without the required invitation or proposal approval, or describing a resource that is not publicly accessible without login.
 - A computational study that lacks benchmarking against existing methods and does not make code or data available.
 - A study that is essentially a large-dataset repository paper without biological insight or analytical advance.
 - Insufficient novelty for the regular research track: incremental biochemical characterization of a nucleic-acid system without conceptual advance.

@@ -8,7 +8,7 @@ description: Use when targeting Annals of Oncology (ESMO) or deciding whether a 
 ## Journal positioning
 
 Annals of Oncology is the flagship journal of the European Society for Medical Oncology
-(ESMO), publishing clinical and translational oncology — practice-changing therapeutic
+(ESMO), and is also the journal of the Japanese Society of Medical Oncology (JSMO), publishing clinical and translational oncology — practice-changing therapeutic
 trials, biomarker and translational studies tied to clinical questions, and ESMO
 clinical practice guidelines and consensus. It favors **rigorous, clinically
 consequential oncology research with direct implications for the systemic treatment of
@@ -81,8 +81,18 @@ Before submitting, re-check the live Annals of Oncology author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and ESMO
   anchors, then cite the current Annals of Oncology page you checked.
-- Search the live site for "Annals of Oncology guide for authors" and follow the current
-  version.
+- Official author guidelines: https://www.annalsofoncology.org/content/authorinfo (live page
+  refused automated reading on 2026-12-27; read in an archive snapshot of 2025-07-30, whose text
+  is dated 21 November 2023).
+- Verified essentials, as of that snapshot:
+  - Original articles: generally up to 4,500 words excluding abstract and references, with each table or figure
+    counted as 150 words (6 in total recommended); structured abstract of up to 300 words
+    (Background, Patients and methods, Results, Conclusion(s)); 3-5 highlights of up to 125 characters.
+  - Not considered: single-biomarker studies, phase I reports without translational components
+    (save exceptional response rates), and single-arm phase II combinations that include
+    established drugs without additional translational research.
+  - Real-world data studies need the ESMO-GROW checklist and a flowchart; randomized trials are
+    judged against CONSORT. No page charges. Pre-submission queries are welcome through Editorial Manager.
 - Re-check article types, structured-abstract format, and word/reference/figure limits.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/REMARK),
   protocol/SAP, biomarker-analysis prespecification, and data-sharing statement.
@@ -103,11 +113,11 @@ Before submitting, re-check the live Annals of Oncology author instructions.
 ## Common desk-reject triggers
 
 - Single-arm early-phase or retrospective series with limited generalizability and no clear development path.
-- Purely preclinical or mechanistic work with no clinical bridge or translational endpoint.
+- Purely preclinical or mechanistic work whose clinical potential is not clear (the guide accepts wholly preclinical cancer research where it is).
 - Surrogate endpoints presented as definitive without justification or validation.
 - Missing trial registration, protocol, complete safety data, or the required reporting checklist.
 - Underpowered or single-center observational analyses with overstated causal/efficacy claims.
-- Unsolicited guideline-style reviews not aligned with ESMO process, or narrow scope without practice relevance.
+- Unsolicited reviews (considered but rarely accepted), consensus documents from ad hoc expert panels, or narrow scope without practice relevance.
 
 ## Re-routing decision
 

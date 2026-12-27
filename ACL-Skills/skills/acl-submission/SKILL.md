@@ -15,18 +15,27 @@ before trusting any number below.
 
 - Confirm which ARR cycles feed your target ACL edition. ACL 2027 (Kyoto,
   August 17-22, 2027) accepts packages from the ARR January 2027 cycle
-  (submission January 4, 2027) or any earlier cycle; ACL 2026 drew on the
-  October 2025 and January 2026 cycles. Committing requires a complete review
+  (submission January 4, 2027) or an earlier cycle, but ARR says a package expires
+  6 months after its meta-review, so in practice August 2026, October 2026 or January
+  2027; ACL 2026 drew on the October 2025 and January 2026 cycles. Committing requires a complete review
   package, so the last eligible cycle is earlier than the conference date suggests.
 - The ARR deadline is the hard one. Commitment is a separate, later form with its
-  own deadline (TBA for ACL 2027 as of 2026-11-23; March 14, 2026 for ACL 2026) —
-  see `acl-workflow` for the calendar.
+  own deadline (**March 15, 2027 AoE for ACL 2027**, verified 2026-12-27; it was
+  March 14, 2026 for ACL 2026) — see `acl-workflow` for the calendar.
 - From the October 2026 cycle, review is guaranteed only if the submission names a
   qualified **service contributor** (max 2 submissions each), who must register
   within 48 hours after the deadline; otherwise the paper enters a lottery and is
-  desk rejected if not drawn. Per cycle an author may be on at most 20 submissions
+  desk rejected if not drawn. From the January 2027 cycle a contributor with fewer
+  than 2 qualifying ACL Anthology papers can serve only in the tracks that their
+  other qualifying papers match, so check the pairing on
+  aclrollingreview.org/qualifications. Per cycle an author may be on at most 20 submissions
   (5 as first or joint-first author), and every co-author needs a full OpenReview
-  profile with ORCID within 1 week of the deadline.
+  profile with ORCID within 1 week after the deadline (the submitting author needs one
+  by the deadline itself).
+- The ACL 2027 call also lists a reviewer-registration deadline "for ALL authors" on
+  January 6, 2027, while ARR's author guidelines say registration is no longer
+  compulsory for all authors. Have every author check the OpenReview console and
+  complete any form shown there by January 6.
 - All ARR deadlines run 11:59 pm UTC-12 (anywhere on Earth).
 
 ## Format gate
@@ -38,13 +47,17 @@ before trusting any number below.
   condition under the ARR CFP — this is the most common self-inflicted rejection.
 - Use the official ACL LaTeX/Word style files unmodified; margin, font, or
   spacing tampering is treated as a length violation.
-- Appendices go after references in the same PDF; reviewers are not obliged to
-  read them, so the 8 or 4 content pages must carry the whole argument.
+- Keep the abstract to 200 words (ACLPUB formatting guidelines) and the paper on A4.
+- Appendices go after references in the same PDF, in the two-column format (single
+  column only for math-heavy sections; ARR lists this as a common desk reject).
+  Reviewers are not obliged to read them, so the 8 or 4 content pages must carry the whole argument.
 
 ## Anonymity gate
 
 - The submission itself must be fully anonymized: no names, affiliations,
-  acknowledgements, or self-revealing "we previously showed" citations.
+  thanks to people or grants, or self-revealing "we previously showed" citations.
+- The one permitted use of an Acknowledgements section in the review version is a
+  disclosure of generative-AI use; with none to disclose, leave the section out.
 - Since January 2024 there is **no anonymity period**: you may post a
   non-anonymous preprint at any time. But you must declare preprint status at
   submission, and choosing "no non-anonymous preprint" earns award eligibility
@@ -57,7 +70,7 @@ before trusting any number below.
 
 | Form item | What ARR checks | Failure mode |
 |---|---|---|
-| Responsible NLP checklist | Completed, consistent with the PDF | Misleading answers → desk reject |
+| Responsible NLP checklist | Separate form in the author console, due within 48 h after the deadline; consistent with the PDF | Misleading answers → desk reject |
 | Resubmission link | Prior ARR submission ID + change summary | Unacknowledged resubmission → desk reject |
 | Preprint declaration | Matches what is actually on arXiv | Broken "no preprint" pledge → desk reject |
 | Dual submission | Not under review anywhere archival | Violation → reject at ARR or venue |
@@ -73,10 +86,13 @@ in an earlier cycle:
 1. Link the previous submission ID in the form — omitting it is desk-rejectable.
 2. Attach a summary of changes plus a point-by-point response to every weakness
    named in the old reviews.
-3. If the previous meta-review scored 1, a resubmission within six months
-   without wholesale revision can be desk rejected; cosmetic edits waste a cycle.
+3. Check the previous meta-review score: 1.5 bars the next cycle, and 1 bars
+   resubmission for good (ARR CFP and author checklist, verified 2026-12-27).
 4. Decide whether to request the same reviewers — continuity helps when the
    revision genuinely answers them.
+5. Do not withdraw the old submission: ARR says to resubmit without withdrawing, and a
+   withdrawn version makes its earlier versions unusable until restored.
+6. Name a service contributor again; resubmissions are not exempt.
 
 ## Final-72-hours sequence for an NLP paper
 
@@ -90,7 +106,9 @@ in an earlier cycle:
    git history, and license headers.
 5. Verify title/abstract on OpenReview match the PDF, and the preprint
    declaration matches arXiv reality.
-6. Submit hours early; ARR deadlines are AoE but OpenReview outages are not an
+6. Finish the author list and main PDF by the deadline itself: only metadata and
+   the checklist get the 48-hour grace period.
+7. Submit hours early; ARR deadlines are AoE but OpenReview outages are not an
    accepted excuse.
 
 ## Cycle-choice quick checks
@@ -98,9 +116,10 @@ in an earlier cycle:
 - Is the target conference actually accepting commitments from this cycle?
   Each edition names its eligible cycles; a mismatch strands the reviews.
 - Does the team have bandwidth during this cycle's author-response window,
-  roughly five weeks after the deadline?
-- Would waiting one cycle allow the missing experiment that reviews will
-  otherwise demand? A weak first cycle costs more than it saves, because the
+  roughly six weeks after the deadline (February 14-18, 2027 for the January
+  2027 cycle)?
+- Would waiting one cycle allow the missing experiment that reviews will otherwise
+  demand? (Waiting past January 4, 2027 means giving up ACL 2027; no later cycle feeds it.) A weak first cycle costs more than it saves, because the
   package follows the paper.
 - Is any co-author's other submission in the same cycle a conflict for
   reviewer assignment? Register conflicts and profiles before deadline week.

@@ -41,8 +41,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   merely a convenient deadline.
 - Closest roster neighbors to compare before final routing: `mining-software-repositories`
   (MSR), `ieee-international-conference-on-software-analysis-evolution-and-reengineering`
-  (SANER), `acm-sigplan-international-conference-on-functional-programming` (ICFP),
-  `international-conference-on-computer-aided-verification` (CAV). Break ties by contribution
+  (SANER), `international-conference-on-software-engineering` (ICSE),
+  `acm-international-conference-on-the-foundations-of-software-engineering` (FSE). Break ties by contribution
   type, evidence shape, reviewer community, and the current official CFP from
   conf.researchr.org.
 
@@ -70,9 +70,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conf.researchr.org/series/esem
+- Newest published call: https://conf.researchr.org/track/eseiw-2026/eseiw-2026-esem---technical-track (read 2026-12-27). Series page: https://conf.researchr.org/series/eseiw (ESEM is part of the Empirical Software Engineering International Week).
+- **Edition status:** ESEM 2026 (20th, Munich) has met; abstracts were due May 11 and papers May 18, 2026. ESEM 2027 falls in ESEIW week, Turin, October 4-8, 2027, with no call posted on 2026-12-27. The bullets below are **2026** technical-track rules.
+- **Publisher change:** from 2026 the proceedings appear open access in Dagstuhl LIPIcs, no longer with ACM or IEEE. Do not use an ACM or IEEE template from an older call.
+- **Length:** 17 pages of main content plus up to 3 pages for the Data Availability statement, references, and acknowledgements (20 in total).
+- **Review and required parts:** double-anonymous; structured abstract (Background, Aims, Method, Results, Conclusions); a "Data Availability" section right after the Conclusion, whose absence can mean desk rejection.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: HotCRP in 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -94,7 +98,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ESEM's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `acm-sigplan-conference-on-programming-language-design-and-implementation`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ESEM's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `mining-software-repositories` / `ieee-international-conference-on-software-analysis-evolution-and-reengineering`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

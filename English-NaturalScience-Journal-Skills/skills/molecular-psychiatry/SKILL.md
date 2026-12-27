@@ -7,7 +7,7 @@ description: Use when targeting Molecular Psychiatry (Mol Psychiatry) or decidin
 
 ## Journal positioning
 
-Molecular Psychiatry, published by Springer Nature, is a leading journal in biological psychiatry and translational neuroscience, focusing on the molecular, genetic, cellular, and circuit mechanisms underlying psychiatric disorders and their interface with clinical phenomena. It occupies the space between basic neuroscience journals and clinical psychiatry journals, demanding both mechanistic depth and clear translational or clinical relevance. The readership spans psychiatric genetics researchers, translational neuroscientists, clinical researchers, and psychiatrists interested in biological mechanisms, so a paper must articulate both the mechanism and its disease relevance. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on nature.com/mp.
+Molecular Psychiatry, published by Springer Nature, is a leading journal in biological psychiatry and translational neuroscience, focusing on the molecular, genetic, cellular, and circuit mechanisms underlying psychiatric disorders and their interface with clinical phenomena. It occupies the space between basic neuroscience journals and clinical psychiatry journals: its stated emphasis is the interface of preclinical and clinical research, and it also seeks high-quality clinical studies (observational research, biomarker work, clinical trials) that translate biological insight into patient care. The readership spans psychiatric genetics researchers, translational neuroscientists, clinical researchers, and psychiatrists interested in biological mechanisms, so a paper must articulate both the mechanism and its disease relevance. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on nature.com/mp.
 
 ## When to trigger
 
@@ -27,7 +27,7 @@ Molecular Psychiatry, published by Springer Nature, is a leading journal in biol
 
 ## Method & evidence bar
 
-- Dual-level evidence is the expectation: mechanistic biological data combined with human/clinical relevance. Either element alone is insufficient for the top tier.
+- Dual-level evidence is the strongest case: mechanistic biological data combined with human/clinical relevance. The official scope also admits fundamental mechanistic work and clinical studies on their own, provided the biology of psychiatric illness stays central.
 - Psychiatric genetics papers: GWAS or sequencing studies should include functional characterization or downstream mechanistic analyses; association-only papers without mechanistic insight are better suited to specialist genetics journals.
 - Animal model studies must include validated face, construct, or predictive validity for the psychiatric phenotype modelled; behavioural claims must include appropriate blinding and controls.
 - Human studies (neuroimaging, clinical cohorts) require appropriate sample sizes, statistical power, and correction for multiple comparisons; replication in an independent cohort strongly preferred.
@@ -35,17 +35,23 @@ Molecular Psychiatry, published by Springer Nature, is a leading journal in biol
 
 ## Structure & house style
 
-- Standard IMRAD structure with unstructured abstract; Molecular Psychiatry follows Springer Nature format with a structured Methods and, for longer papers, supplementary information.
+- Standard IMRAD structure with a single-paragraph unstructured abstract (Systematic Reviews use a structured one); extra material goes in supplementary information, but the article must be complete without it.
 - The introduction must foreground the psychiatric disease context first, then the biological gap — the framing is translational, not basic-science-first.
-- Significance statement for press/editorial highlights may be requested; the abstract should be accessible to a clinician-scientist without deep molecular biology background.
-- Data availability statement and code availability statement are required; raw data and analysis code should be deposited in appropriate repositories.
-- Review articles and perspectives are published — check the current policy on whether reviews are fully invited or whether unsolicited reviews are considered.
+- The guidelines list no significance statement and no keywords, so important search terms belong in the title or abstract; the abstract should be accessible to a clinician-scientist without deep molecular biology background.
+- The journal's data policy strongly encourages making the underlying datasets available in repositories, the paper, or supporting files; restrictions must be disclosed in the Methods. Sequence and structure papers need a public accession number. Prepare data and code availability statements and check the live policy.
+- Review Articles are listed as considered, with no invitation requirement; Expert Reviews are by invitation (editorial board members may submit without one). Systematic Reviews and Perspectives are separate types.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Molecular Psychiatry submission guidelines" and follow the current Springer Nature version.
-- Re-check article-type options: original research articles, meta-analyses, reviews, perspectives, letters — confirm scope and length conventions for each.
+- Official author guidelines: https://www.nature.com/mp/authors-and-referees/preparation-of-articles (nature.com returned an error to automated reads; read 2026-12-27 as an archive snapshot of 2026-04-29).
+- Verified essentials, as of that snapshot:
+  - Article: up to 5,000 words excluding abstract and references (introduction up to 1,500), 6 tables/figures, 100 references. Immediate Communication: 4,000 words, same caps.
+  - Review Article and Systematic Review: up to 6,000 words, 6 tables/figures, 250 references; a PRISMA checklist and flow diagram are requested for systematic reviews. Correspondence: 1,000 words (1,200 without an image), 1 table/figure, 15 references. There is no "Letter" type.
+  - Abstract 150-250 words; title up to 150 characters, and it should not state a conclusion. Figures must show individual data points, though box plots are preferred for large samples (typically over 100).
+  - The cover letter must state that the work is original and not under consideration elsewhere.
+  - Open access is optional: GBP 3,790 / USD 5,690 / EUR 4,590 plus tax, with a subscription route that carries no such charge (https://www.nature.com/mp/open-access, archive snapshot of 2026-03-12). An undated author guide PDF also mentions a per-page charge on the subscription route; ask the journal whether it still applies.
+  - Reviewer names are withheld from authors; the pages read do not say whether author identities can be hidden from reviewers.
 - Complete the relevant reporting checklists: ARRIVE for animal experiments, CONSORT for trials, STROBE for observational studies; attach the checklist at submission.
 - Confirm data and code availability: genomics data to dbGaP or EGA or equivalent; imaging data to relevant repositories; deposition accession numbers required.
 - Verify ethics approvals: IACUC for animals, IRB/ethics board for human subjects, informed consent confirmation for patient-sample studies.
@@ -71,7 +77,7 @@ Molecular Psychiatry, published by Springer Nature, is a leading journal in biol
 ## Re-routing decision
 
 - Basic neuroscience mechanism without strong psychiatric disease tie → `nature-neuroscience` or `neuron`.
-- Clinical psychiatric trial or meta-analysis → JAMA Psychiatry, The Lancet Psychiatry, or `nejm` for landmark trial.
+- Clinical psychiatric trial or meta-analysis with little biological insight → JAMA Psychiatry, The Lancet Psychiatry, or `nejm` for landmark trial.
 - Human behaviour and cognition across clinical/non-clinical spectrum → `nature-human-behaviour`.
 - Psychiatric genetics (association primary) → `nature-genetics` or Biological Psychiatry.
 

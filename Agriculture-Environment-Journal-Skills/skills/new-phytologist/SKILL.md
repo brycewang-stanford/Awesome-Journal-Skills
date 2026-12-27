@@ -40,6 +40,9 @@ author guidance.
 - Plant–environment interactions spanning soil, climate, and biotic context where the plant
   is central to the process.
 - Evolutionary ecology, functional and trait-based approaches that integrate across levels.
+- Plant bioengineering, gene editing, and synthetic biology, which have their own section
+  (Transformative Plant Biotechnology); the others are Physiology & Development, Environment,
+  Interaction, and Evolution.
 - Methods and conceptual syntheses that advance integrative plant science.
 
 ## Method & evidence bar
@@ -57,8 +60,10 @@ author guidance.
 
 ## Structure & house style
 
-- New Phytologist publishes research articles, rapid reports, and commissioned reviews/
-  viewpoints (Tansley reviews/insights); re-check current article types on the live guide.
+- New Phytologist publishes Full papers, Priority reports (fast-track), Modelling/Theory and
+  Methods papers, Research reviews, and Forum pieces (Letters, Viewpoints, Correspondence,
+  Community resources). Commentaries, Tansley reviews, and Tansley insights are commissioned
+  (suggestions are welcome); Viewpoints are open to authors, with a presubmission enquiry encouraged.
 - The introduction must frame the conceptual question and the integrative gap, not catalogue
   a study system.
 - Figures should make the cross-scale or mechanistic-to-functional argument visible;
@@ -71,9 +76,21 @@ author guidance.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the official source anchors, then
   cite the current New Phytologist page you checked.
-- Search the live site for "New Phytologist author guidelines" and follow the current
-  New Phytologist Foundation/Wiley version.
-- Re-check article types (research vs. rapid report vs. review/viewpoint), word and figure
+- Official author guidelines:
+  https://nph.onlinelibrary.wiley.com/hub/journal/14698137/about/author-guidelines (read
+  2026-12-27 as the archive snapshot of 2025-04-18; Wiley refuses automated reads, so confirm
+  on the live page).
+- Verified essentials, as of that snapshot:
+  - Full papers: usually 6,500-7,500 words with 6-8 display items; longer needs justification
+    in the cover letter. Priority reports: at most 4,500 words and six display items.
+  - Summary: at most 200 words, as four bullet points (rationale, methods, key results, main
+    conclusion), no citations; 5-8 key words.
+  - Single-anonymised review, typically two or three reviewers; free-format first submission.
+  - Data availability, Competing interests, and Author contributions sections; AI tool use
+    described in the paper (spelling, grammar, and general editing tools are exempt).
+  - Transgenic studies: at least 10 independent lines generated for preliminary characterisation,
+    with data presented from two or more showing a common, stable phenotype.
+- Re-check article types (Full paper vs. Priority report vs. review/Viewpoint), word and figure
   expectations, and abstract format.
 - Confirm data, code, and sequence/accession deposition requirements and FAIR expectations.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure, and

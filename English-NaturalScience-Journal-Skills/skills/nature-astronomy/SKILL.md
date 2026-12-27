@@ -7,7 +7,7 @@ description: Use when targeting Nature Astronomy (Nat Astron) or deciding whethe
 
 ## Journal positioning
 
-Nature Astronomy is a Springer Nature journal covering the full breadth of astronomy, astrophysics, and planetary science, publishing results whose conceptual significance extends well beyond a single sub-field. The readership spans the entire astronomical community plus interested physical scientists, so results must be framed for an audience that is expert but may not be specialists in the narrow technique or object class. The journal competes with Nature, Science, and Cell for papers that define or redirect a field; incremental advances or purely archival catalogues do not belong here.
+Nature Astronomy is a Springer Nature journal covering the full breadth of astronomy, astrophysics, and planetary science, publishing results whose conceptual significance extends well beyond a single sub-field. The readership spans the entire astronomical community plus interested physical scientists, so results must be framed for an audience that is expert but may not be specialists in the narrow technique or object class. The journal competes with Nature and Science for papers that define or redirect a field; incremental advances or purely archival catalogues do not belong here.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer Nature submission portal.
 
@@ -36,19 +36,22 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- Nature Astronomy publishes Articles and Letters (check current article-type definitions on the live site); framing must match the chosen type.
+- Original research appears as Articles or Analyses (existing data re-examined, or new data from a comparative study); Letters are not listed as a content type. Framing must match the chosen type.
 - The first paragraph must hook the broad community: state the open question, why it matters to astronomy, and what this result delivers — before any technical detail.
 - A structured Methods section (often placed after the main text) carries the technical and statistical details, keeping the narrative uncluttered.
 - Extended Data figures (numbered separately) bear the validation and supplementary evidence; the main figures tell the story.
-- A Nature-family reporting summary and data/code availability statement are required; re-check the current checklist.
-- Abstract is unstructured and must be self-contained for a broad science readership; avoid jargon in the first sentence.
+- A data availability statement is required. Nature Portfolio reporting summaries apply to the life, behavioural and social, and ecological, evolutionary and environmental sciences, plus solar-cell and lasing claims, so most astronomy papers do not need one.
+- Abstract is unstructured, unreferenced, and must be self-contained for a broad science readership; avoid jargon in the first sentence.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Astronomy author instructions" and follow the current Springer Nature version.
-- Re-check article type (Article vs. Letter vs. Comment/Brief Communication), length limits for main text and abstract, and figure count.
-- Confirm Extended Data figure policy, reporting summary, and data/code availability requirements.
+- Official author guidelines: https://www.nature.com/natastron/submission-guidelines, with content types at https://www.nature.com/natastron/content (nature.com returned an error to automated reads; read 2026-12-27 as archive snapshots: content types of 2026-11-09, guidelines hub of 2025-09-06).
+- Verified essentials, as of those snapshots:
+  - Article: main text up to 3,000 words (excluding abstract, Methods, references, and captions), abstract up to 200 words, up to 6 display items and 10 Extended Data items, about 50 main-text references plus 50 for Methods.
+  - Analysis: same limits, with 4 to 6 topical sections ending in "Conclusions". Instrument (Mission Control) and simulation (Access Code) columns are single-page, normally commissioned pieces.
+  - Reviews, Perspectives, and other non-primary types cannot be published open access. Double-anonymized review is offered as an option. The open access price was not verified.
+- Confirm data/code availability requirements and whether any Nature Portfolio reporting form applies.
 - Verify competing-interests disclosure, author-contribution statement, AI-use policy, and preprint/embargo policy.
 - Re-check the current open-access options and licensing requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -59,7 +62,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is framed as a physical insight or discovery, not as a dataset or a pipeline.
 - [ ] The first paragraph of the main text positions the result against the current state of the field without assuming sub-field expertise.
 - [ ] Methods, systematics, and statistical treatment are in the Methods section or Extended Data, not cluttering the narrative.
-- [ ] Reporting summary, data/code availability, and author contributions are complete and match current policy.
+- [ ] Data/code availability statement and author contributions are complete and match current policy.
 
 ## Common desk-reject triggers
 
@@ -83,6 +86,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the result constitute a conceptual advance with adequate statistical and systematic treatment?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type / length / Extended Data / reporting summary / data-code / disclosure>
+[Official items to re-check] <article type / length / Extended Data / data-code / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

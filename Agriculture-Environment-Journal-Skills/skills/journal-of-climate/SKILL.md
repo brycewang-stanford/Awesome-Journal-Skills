@@ -74,8 +74,23 @@ submitting, re-check the live Journal of Climate / AMS author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the AMS anchors, then cite the
   current Journal of Climate page you checked.
-- Search the live site for "Journal of Climate author guidelines" and follow the current
-  AMS version.
+- Official author guidelines: https://www.ametsoc.org/ams/publications/journals/journal-of-climate/
+  (scope and article types; archive snapshot of 2026-12-11) and
+  https://www.ametsoc.org/ams/publications/author-information/formatting-and-manuscript-components/
+  (archive snapshot of 2026-03-02, as are AMS's submission, peer-review, and page-charge pages), all read
+  2026-12-27 because the live AMS site refuses automated reads.
+- Verified essentials, as of those snapshots:
+  - Review: single anonymous (AMS-wide); at least two reviewers; reviewers may choose to disclose their names.
+  - Articles: up to 7,500 words of body text, acknowledgments, and appendixes; going over needs a written
+    justification and the Chief Editor's approval. Reviews require a proposal first. Comments are due
+    within 2 years of the original article.
+  - Abstract at most 250 words; significance statement optional, at most 120 words.
+  - Required: an availability statement for data and software in its own section; funding and conflicts of
+    interest in the Acknowledgments; coauthor verification by email. Submit through Editorial Manager.
+  - Fees: USD 120 per typeset page, plus USD 1,300 if you choose open access; Comments and Replies are
+    free. Submit the cost worksheet or request a waiver at initial submission. Check first whether your
+    institution has an AMS Read-and-Publish agreement, which removes author fees.
+    (https://www.ametsoc.org/ams/publications/author-information/page-charges-waivers-and-fees/)
 - Re-check article types, abstract/format expectations, and length/figure expectations.
 - Confirm the AMS data-availability and code/software policy: identify datasets, model
   output, and reanalyses with sources and persistent identifiers where possible.

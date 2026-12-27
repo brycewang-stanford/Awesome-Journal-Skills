@@ -1,6 +1,6 @@
 ---
 name: hpca-camera-ready
-description: Use when preparing an HPCA camera-ready: inverting every blinding action, applying the IEEE template and rights forms, restoring acknowledgments and the AI-use disclosure, integrating reproducibility badges and DOIs, and preparing the winter-slot talk.
+description: "Use when preparing an HPCA camera-ready: inverting every blinding action, applying the IEEE template and rights forms, restoring acknowledgments and the AI-use disclosure, integrating reproducibility badges and DOIs, and preparing the winter-slot talk."
 ---
 
 # HPCA Camera-Ready

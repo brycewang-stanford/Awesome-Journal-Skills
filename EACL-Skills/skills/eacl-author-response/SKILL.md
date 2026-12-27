@@ -1,6 +1,6 @@
 ---
 name: eacl-author-response
-description: Use when drafting an EACL author response during the ACL Rolling Review rebuttal window, covering how to triage reviewer points, address the action editor who writes the meta-review, answer NLP objection patterns, run in-window experiments, flag deficient reviews, and decide respond-now versus revise-for-a-later-venue given EACL's single cycle.
+description: Use when drafting an EACL author response during the ACL Rolling Review rebuttal window, covering how to triage reviewer points, address the action editor who writes the meta-review, answer NLP objection patterns, run in-window experiments, flag deficient reviews, and decide respond-now versus revise-for-a-later-venue when no later ARR cycle feeds the edition.
 ---
 
 # EACL Author Response
@@ -21,8 +21,8 @@ reviewers finalised their reviews — so the first response must stand on its ow
 - Separate **blocking objections** (a claim reviewers think is unsupported, a missing baseline,
   a reproducibility gap) from **preference comments** (a different framing, an extra dataset a
   reviewer would like). Spend the word budget on the blocking set.
-- EACL's **single cycle** raises the stakes of this window: for an edition like EACL 2027 there
-  is no next cycle to defer to, so a fixable objection should be fixed *now* if the experiment
+- A paper in the **last eligible cycle** raises the stakes of this window: for EACL 2027 no ARR
+  cycle after August 2026 counted, so there was no next cycle to defer to and a fixable objection should be fixed *now* if the experiment
   fits the window.
 
 ## Objection-to-move table

@@ -62,29 +62,36 @@ guide.
 
 ## Structure & house style
 
-- Long-form scholarly article with a sustained argument; re-check current word limits
-  and article types (articles, shorter formats) on the live guide.
-- Chicago notes-and-bibliography style with full footnotes; archival and visual
+- Long-form scholarly article with a sustained argument; articles run up to 16,000 words
+  including endnotes; reviews are commissioned only.
+- Chicago (18th ed.) endnotes, not footnotes, and no bibliography; archival and visual
   citations follow the journal's form.
 - Double-blind review: anonymize the manuscript (remove self-identifying citations and
   acknowledgements) per current policy.
-- Image rights are central: secure reproduction permissions for every illustration and
-  budget for fees and embargoes well before acceptance.
-- Figures must meet the journal's specifications (resolution, format, captions, credit
-  lines); a separate illustration list and permissions documentation are typically
-  required.
-- Foreign-language sources are quoted and translated per policy; prose is accessible to
-  art historians outside the subfield.
+- Image rights are central: the author clears and pays for reproduction rights, though CAA
+  encourages relying on fair use where it applies; have every image in hand at submission.
+- At submission, images go in one Word file (up to 10 MB) with a separate captions file;
+  high-resolution files and copies of permissions follow on acceptance.
+- Foreign-language quotations are translated into English in text and notes, unless that loses
+  their significance; prose is accessible to art historians outside the subfield.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the CAA anchors, then cite the
   current Art Bulletin page you checked.
-- Search the live site for "The Art Bulletin submission guidelines" and follow the
-  current CAA version.
-- Re-check article types and word limits, the Chicago citation/footnote form, and the
-  abstract requirement.
+- Official author guidelines: https://www.collegeart.org/publications/art-bulletin/submissions
+  (read 2026-12-27, with https://www.collegeart.org/publications/preparation for accepted papers).
+- Verified essentials, as of that date:
+  - Up to 16,000 words including endnotes, no bibliography; abstract of at most 100 words;
+    biographical statement of at most 50 words.
+  - At most 20 images, each image file counting as one figure; multi-image figures are not accepted.
+  - Double-blind review; Word files only, sent by email to the.art.bulletin@collegeart.org, with the
+    author's name only on the cover sheet.
+  - Authors pay reproduction fees; an APC applies only if open access is chosen (per the
+    depth pack's source map; amount not verified).
+- For the full workflow install `artbull-skills`.
+- Re-check word limits, the Chicago endnote form, and the abstract limit.
 - Confirm anonymization requirements for double-blind review.
 - Re-check image-reproduction permissions, figure specifications, the illustration
   list, and any subvention/illustration-cost policy.
@@ -99,8 +106,8 @@ guide.
 - [ ] Close visual/material analysis carries the argument rather than illustrating a thesis settled elsewhere.
 - [ ] Primary sources and documents are read critically and support the claims, including their limits.
 - [ ] The manuscript is anonymized for double-blind review per current policy.
-- [ ] Chicago footnotes/citations and any required abstract follow the current style guide.
-- [ ] Reproduction permissions are secured and figures meet specifications, with translations handled.
+- [ ] Chicago endnotes (no bibliography) and the abstract follow the current CAA style guide.
+- [ ] Images are in hand within the 20-image cap, permissions are planned and budgeted, and translations are handled.
 
 ## Common desk-reject triggers
 
@@ -108,7 +115,7 @@ guide.
 - An attribution or connoisseurial claim presented without a larger interpretive stake (better placed elsewhere).
 - Thin or uncritical use of visual evidence and primary documents, or claims out of proportion to the objects.
 - No explicit positioning in the art-historical literature beyond the immediate case.
-- Missing or unsecured image permissions, or figures below specification.
+- Images missing from the submission, or more than the image cap allows.
 - Wrong venue: a piece pitched to one period/area community a specialist journal would serve better.
 
 ## Re-routing decision

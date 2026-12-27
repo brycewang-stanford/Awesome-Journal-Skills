@@ -63,28 +63,39 @@ information on the Optica Publishing Group site.
 ## Structure & house style
 
 - Optica publishes concise high-impact research; the article is short by design, so the
-  abstract and opening must state the advance and its breadth immediately — re-check
-  current article types and length expectations on the live guide.
+  abstract and opening must state the advance and its breadth immediately. Types are
+  letters, research articles, and (usually invited) mini-reviews.
 - The introduction frames the broad-interest gap and why the result matters across
   optics, not only to the immediate sub-community.
 - Figures are load-bearing and few: each main-text figure should carry an essential
   piece of the central advance, with quantitative axes, error bars, and clear controls.
 - Supplementary material holds extended derivations, fabrication detail, and additional
   characterization; the main text must stand alone for the headline claim.
-- A short, accessible summary of significance helps a broad optics readership grasp the
-  contribution.
+- The significance case goes in the required 250-word cover letter; the abstract should
+  close on the implications of the result for a general reader.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Optica Publishing Group
   anchors, then cite the current Optica author-information page you checked.
-- Search the live site for "Optica journal author guidelines" and follow the current
-  Optica Publishing Group submission system.
+- Official author guidelines: <https://opg.optica.org/content/journal/about/item/optica/>
+  and the style guide <https://opg.optica.org/content/author/portal/item/style-optica-styleguide/>
+  (both read 2026-12-27).
+- Verified essentials, as of that date:
+  - Letters 4 pages (over-length letters must be cut before acceptance), research articles
+    6-8 pages, mini-reviews 8-12 pages. Mini-reviews are usually invited; suggest a topic to
+    the Editor-in-Chief first. Abstract about 100 words.
+  - A 250-word cover letter is required for letters and research articles, addressing
+    conceptual novelty and anticipated major impact.
+  - Two editorial board members generally screen the paper before at least two external
+    reviews; declined papers may be offered transfer to a sister journal.
+  - Optica is a fully open-access, online-only monthly. The publication charge was not
+    verified; check the publisher's fee page.
 - Re-check article types and the concise length/figure limits, and the abstract
   requirements specific to the high-impact format.
 - Confirm the data-availability policy and any code/data deposition expectations.
-- Re-check open-access options, ORCID, competing-interests, funding, author-contribution,
+- Re-check the article-processing charge and license, ORCID, competing-interests, funding, author-contribution,
   and AI-use disclosure requirements.
 - If the live official instructions conflict with this skill, the official instructions
   win.
@@ -111,7 +122,7 @@ information on the Optica Publishing Group site.
 
 - Complete, rigorous, but narrower optics result → Optics Express / Optics Letters / Photonics Research (Optica Publishing Group specialty titles).
 - High-impact photonics with Nature-style significance framing → `light-science-and-applications`.
-- Authoritative review or review-leaning original photonics → `laser-and-photonics-reviews`.
+- Authoritative long-form review (Optica itself runs only short, usually invited mini-reviews) or review-leaning original photonics → `laser-and-photonics-reviews`.
 - Broadest-significance photonics for a general-science audience → `nature-photonics` or `nature-communications` / `science-advances`.
 - Photonic device whose advance is materials-driven → `nature-materials` / `advanced-materials`.
 

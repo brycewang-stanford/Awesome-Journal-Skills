@@ -10,11 +10,11 @@
 | **学科** | 会计学、经济学 |
 | **主办/出版** | 上海市教育委员会主管 · 上海立信会计金融学院主办 |
 | **创刊** | 1987 |
-| **ISSN** | 1009-6701 · CN 31-1944/F |
+| **ISSN** | 2096-9554 · CN 31-2074/F |
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI |
-| **官网** | [kjyjjyj.cn](http://www.kjyjjyj.cn/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [aer.lixin.edu.cn](https://aer.lixin.edu.cn/) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`accounting-and-economics-research`](../Chinese-SocialScience-Journal-Skills/skills/accounting-and-economics-research/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

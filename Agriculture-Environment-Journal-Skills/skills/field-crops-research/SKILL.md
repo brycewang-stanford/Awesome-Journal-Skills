@@ -57,7 +57,7 @@ Research author guidance.
 
 ## Structure & house style
 
-- Standard IMRaD; the introduction must state the agronomic problem and the across-environment
+- Standard IMRaD with a four-heading structured abstract; the introduction must state the agronomic problem and the across-environment
   question, not just describe a local trial.
 - Materials and methods must fully document environments (soil, climate), design, replication,
   and management so the study is reproducible.
@@ -71,8 +71,20 @@ Research author guidance.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the official source anchors, then
   cite the current Field Crops Research page you checked.
-- Search the live site for "Field Crops Research guide for authors" and follow the current
-  Elsevier version.
+- Official author guidelines: https://www.sciencedirect.com/journal/field-crops-research/publish/guide-for-authors
+  (taken from the depth pack's source map, verified 2026-12-27 mainly through search renderings).
+- Verified essentials, as of that date:
+  - Review: single anonymized, normally at least two reviewers.
+  - Field experiments must be repeated in at least two seasons or locations. Out of scope: studies done
+    only in greenhouses, pots, or other controlled environments; natural grasslands; horticultural, woody
+    perennial, or non-cultivated species; and one-year studies in one location or environment
+    (https://shop.elsevier.com/journals/field-crops-research/0378-4290, read 2026-12-27).
+  - Abstract up to 400 words, structured as Context and Objective; Methods; Results and Conclusions;
+    Significance. 1-7 keywords; 3-5 highlights of at most 85 characters. No length limit for Original
+    Research Papers surfaced; Short Communications are capped at 6 printed pages.
+  - Data availability must be stated at submission; the declarations tool is always completed.
+    Optional open-access APC USD 3,950 excluding tax; the subscription route has no publication fee.
+- For the full workflow install `fcr-skills`.
 - Re-check article types, structure, word/figure expectations, and abstract format.
 - Confirm the data-availability/repository policy and reporting of environmental and
   management metadata.

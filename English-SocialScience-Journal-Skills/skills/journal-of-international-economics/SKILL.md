@@ -36,14 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the international question, the model or identification, the mechanism, and the quantitative headline, and says why it matters for trade or open-economy macro.
 - Make the contribution explicit against the closest quantitative-trade or international-macro work; connect the model to the empirical or counterfactual design.
-- The journal uses an unstructured abstract and JEL codes; an online appendix carries derivations, additional counterfactuals, and robustness.
+- The journal caps the abstract at 150 words and asks for 1-7 keywords; the official pages read do not state a JEL-code requirement. An online appendix carries derivations, additional counterfactuals, and robustness.
 - Exhibits report magnitudes, gravity estimates, impulse responses, or counterfactual effects; the central mechanism should be legible from a key figure or table.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of International Economics guide for authors / submission guidelines" and follow the current Elsevier version, not a third-party broker's copy.
-- Re-check formatting, abstract/JEL codes, reference style, the online-appendix policy, and the data & code / replication availability requirements.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-international-economics/publish/guide-for-authors (verified 2026-11-24 in the depth pack; the live page refuses automated reads, so it was read by search rendering).
+- Verified essentials, as of 2026-11-24:
+  - Single-anonymized review, typically with at least two reviewers.
+  - Abstract of at most 150 words; 1-7 keywords; highlights encouraged. No limit is stated for regular papers; Short Papers are at most 6,000 words and 5 exhibits, with a separate word-count PDF.
+  - Fee USD 190, nonrefundable; USD 95 when all authors are PhD students.
+  - Results must be replicable, with programs and data available at the JIE repository. A Previously-Reviewed Papers route takes papers from the top-5 journals (AER, JPE, Econometrica, QJE, REStud) with the decision letter and all reports.
+- For the full workflow install `jie-skills`.
+- Re-check the online-appendix policy and the competing-interest, AI-use, and data-statement wording, which were not read.
 - Re-check the current code-and-replication-package expectation and any structured-submission requirements on the editorial system.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -77,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the quantitative model / identification clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / JEL / online appendix / replication package / formatting>
+[Official items to re-check] <submission system / fee / online appendix / replication package / formatting>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

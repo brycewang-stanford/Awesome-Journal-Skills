@@ -30,7 +30,7 @@ Marketing Science imposes constraints that differ materially from behavior-first
 | Dominant genres         | Structural econometrics; analytical / game-theoretic models        | Even empirical/behavioral work must connect to a formal model  |
 | Identification          | Demand/supply structure, equilibrium, instruments, exclusion logic | "Reduced-form correlation, no model" reads as off-venue        |
 | Analysis                | GMM/MLE/SMM estimation, counterfactuals, comparative statics       | A regression table without a model or policy experiment is thin |
-| Review                  | **Double-anonymous**; strict author-blinding for regular submissions | Single-blind habits from economics outlets do not apply      |
+| Review                  | **Double-anonymous**; strict author-blinding | Single-blind habits from economics outlets do not apply      |
 | Transparency            | Mandatory **data + estimation code** deposit on acceptance         | Plan replication-ready code from day one                       |
 | Format                  | INFORMS style; author-year cites; LaTeX/Word; ~40 double-spaced pages | Regular ~40 pages all-in; Frontiers is a strict 6,000-word cap |
 | Process                 | ScholarOne; Senior-Editor / Associate-Editor routing; multi-round R&R | First-round accepts are essentially unheard of              |
@@ -141,8 +141,8 @@ If your contribution is a consumer-psychology experiment with no formal model, J
 - **Modeling core with methodological pluralism** — empirical or behavioral contributions must connect to or advance a mathematical/quantitative model; structural and analytical work dominate.
 - **Frontiers in Marketing Science** — a shorter, Science-like, faster-review track capped strictly at **6,000 words** (everything included), rewarding a major contribution on one primary dimension.
 - **Mandatory replication deposit** — data and estimation code on acceptance, under the journal's field-leading Replication and Disclosure Policy.
-- **Double-anonymous review** with strict author-blinding for regular submissions; single-blind only for Practice/Science-to-Practice tracks.
-- **Specialized tracks** — Database papers, Practice Papers/Practice Prize (with a 500–1,000-word Impact Statement), and Science-to-Practice — reflecting the INFORMS analytics/practice orientation.
+- **Double-anonymous review** with strict author-blinding; the official guidelines state no single-blind track (the Practice Paper page does not mention blinding).
+- **Specialized tracks** — Database papers, and Practice Papers (at most 25 double-spaced pages, with a 500–1,000-word Impact Statement) — reflecting the INFORMS analytics/practice orientation.
 
 ---
 

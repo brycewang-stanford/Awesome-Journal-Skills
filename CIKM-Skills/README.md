@@ -21,7 +21,7 @@ recycled SIGIR or KDD advice:
    non-anonymized version (silent arXiv copies — or ones sharing the submission's title
    and abstract — risk desk rejection), and a mandatory
    **GenAI Usage Disclosure section** in the PDF covering research, code, data, and
-   writing — with automated compliance checks reserved.
+   writing.
 4. **The fall slot in the information family's calendar.** May abstract/paper gates,
    August 7 notification, August 23 camera-ready (and author-registration) deadline,
    November conference — which makes CIKM the natural next stop for work maturing
@@ -34,8 +34,8 @@ domain), its five per-track calls, important-dates and submission-policies pages
 ACM DL proceedings record for CIKM '25 (DOI 10.1145/3746252), dblp's CIKM index, and
 the SIGIR/SIGWEB sponsorship pages. Several official domains were reachable only
 through search renderings on 2026-07-08 (gateway-blocked direct fetches); on
-**2026-11-24** the CIKM 2026 dates, track calls, policies and chairs pages were
-**re-verified by direct fetch**, correcting the camera-ready date, the Applied track's
+**2026-11-24** and **2026-12-27** the CIKM 2026 dates, track calls, policies and chairs pages were
+**re-verified by direct fetch**, the November pass correcting the camera-ready date, the Applied track's
 deadlines and the per-track review mode; the access-method note,
 the full source list, and every fact left 待核实 are in
 [`resources/official-source-map.md`](resources/official-source-map.md).
@@ -58,10 +58,12 @@ the full source list, and every fact left 待核实 are in
 | Attendance | In person, at least one author registered by Aug 23; proxy only in exceptional cases; no pre-recorded talks | Per cycle |
 | Publication | ACM Digital Library via e-rights + TAPS; Open Access since 2026 (APC unless ACM Open, 2026 subsidy USD 250/350) | Per year |
 
-As of 2026-11-24 CIKM 2026 (Rome) has met. CIKM 2027 is announced for **Sydney,
-Australia** on the CIKM series page, but no dates, site or call were published; the
-pack's rules stay on the 2026 edition as a labelled prior. Camera-ready page
-allowances, fee amounts, and 2027 specifics remain 待核实 rather than asserted.
+**CIKM 2027 (checked 2026-12-27): announced, no call yet.** It will be in **Sydney,
+Australia**. The conference dates conflict: the organiser's holding page
+([cikm2027.org](https://cikm2027.org/), "Full website coming soon") says 1-5 November 2027,
+the ACM SIGWEB calendar says 25-29 October 2027. No submission deadline, track list, page
+limit or platform is published, so the pack's rules stay on the 2026 edition as a labelled
+prior. Camera-ready page allowances, fee amounts, and 2027 specifics remain 待核实 rather than asserted.
 
 ## Skills
 
@@ -134,7 +136,7 @@ Typical entry points by situation:
 | You are... | Start with | Then |
 |---|---|---|
 | Deciding where a boundary paper goes | `cikm-topic-selection` | `cikm-workflow` for the calendar math |
-| Holding a CIKM 2026 submission (live cycle) | `cikm-workflow` Mode A | `cikm-camera-ready` prep + `cikm-author-response` ledger |
+| Holding a paper under review (no cycle is open as of 2026-12-27) | `cikm-workflow` Mode A | `cikm-camera-ready` prep + `cikm-author-response` ledger |
 | Drafting for the next edition | `cikm-writing-style` + worked example | `cikm-experiments`, `cikm-related-work` |
 | One week from a deadline | `cikm-submission` | `cikm-supplementary` for the split decisions |
 | Building a resource or demo | `cikm-artifact-evaluation` | `cikm-submission` for that track's budget card |

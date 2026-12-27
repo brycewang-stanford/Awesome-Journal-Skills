@@ -1,6 +1,6 @@
 ---
 name: emnlp-camera-ready
-description: Use when converting an accepted EMNLP paper — Main or Findings — into its ACL Anthology camera-ready form: de-anonymization, integrating response-phase commitments, Limitations and checklist-appendix handling, Anthology metadata hygiene, artifact link restoration, and presentation and registration logistics.
+description: "Use when converting an accepted EMNLP paper — Main or Findings — into its ACL Anthology camera-ready form: de-anonymization, integrating response-phase commitments, Limitations and checklist-appendix handling, Anthology metadata hygiene, artifact link restoration, and presentation and registration logistics."
 ---
 
 # EMNLP Camera Ready

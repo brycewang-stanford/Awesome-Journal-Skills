@@ -8,8 +8,8 @@ description: Use when targeting Environmental Health Perspectives or deciding wh
 ## Journal positioning
 
 Environmental Health Perspectives (EHP) is a peer-reviewed environmental-health journal
-published with support from the U.S. National Institute of Environmental Health Sciences
-(NIEHS), connecting environmental exposures to human health with strong public-health and
+now published by ACS Publications and open to submissions there; older advice that points to the
+NIEHS site is out of date. EHP connects environmental exposures to human health with strong public-health and
 policy relevance. Its defining expectation is **public-health significance backed by rigorous
 epidemiology or toxicology**: a study whose findings inform protection of human health and
 sit within a public-health and regulatory context. Relative to Environment International's
@@ -61,8 +61,9 @@ the live EHP submission guidance.
 ## Structure & house style
 
 - Standard research-article format with strong framing of the public-health question and
-  decision relevance; the journal also publishes reviews and commentaries — re-check current
-  article types and length on the live guide.
+  decision relevance; the journal also publishes four review formats (systematic, scoping,
+  evidence map, state-of-the-science), commentaries, forum articles and short letters. It does
+  not publish other narrative reviews, and a Forum article needs an accepted proposal first.
 - The introduction must establish the public-health and policy context and the specific
   health question, not only the environmental novelty.
 - Figures and tables should be quantitative and interpretation-focused (effect estimates with
@@ -75,11 +76,22 @@ the live EHP submission guidance.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the official-source anchors, then cite
   the current EHP page you checked.
-- Search the live site for "Environmental Health Perspectives instructions for authors" and follow the current version.
+- Official author guidelines: <https://researcher-resources.acs.org/publish/author_guidelines?coden=evhpaz>
+  (read 2026-12-27; page last updated 2026-12-18). Submission is through the ACS Publishing Center.
+- Verified essentials, as of that date:
+  - Suggested lengths, excluding abstract, references, tables and captions: Articles under 7,000 words,
+    Commentaries under 5,000, Reviews 5,000-10,000, Letters to the Editor (formerly Research Letters) at
+    most 800 words with 2 tables or figures, 10 references and 10 authors.
+  - Single-anonymized review. A cover letter with a rationale for publication in EHP is required.
+  - Supporting data must be deposited in a public repository, with a statement saying where. ARRIVE is
+    mandatory for animal studies and STROBE is recommended for observational studies; AI use is disclosed.
+  - Open access. ACS automatically waives the publishing charge for articles submitted by December 31, 2027,
+    if accepted after peer review (<https://acsopenscience.org/researchers/oa-pricing/>, read 2026-12-27). A
+    search rendering of an older ACS press release gave 2026, so confirm before submitting.
 - Re-check article types, length, abstract format, and any structured-abstract or summary requirements.
 - Confirm epidemiology/toxicology reporting-guideline expectations and ethics/consent and animal-care statements.
 - Re-check the data-, code-, and reproducibility-availability policy and any deposition requirements.
-- Re-check competing-interests, funding (including any disclosure norms relevant to a publicly supported journal), author-contribution, and AI-use disclosure, and open-access terms.
+- Re-check competing-interests, funding, author-contribution, and AI-use disclosure, and open-access terms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

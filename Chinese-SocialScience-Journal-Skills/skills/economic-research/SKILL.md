@@ -45,9 +45,14 @@ description: Use when targeting 《经济研究》(Economic Research Journal) or
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 确认是否应转入 `Economic-Research-Journal-Skills/skills/er-workflow`
-- 核对最新投稿须知、匿名要求、摘要/JEL、参考文献与附件
-- 检索“《经济研究》 投稿须知 / 征稿简则 / 作者指南”，以最新页面为准；不要沿用二手代投网站格式
+- 确认是否应转入 `Economic-Research-Journal-Skills/skills/er-workflow`；完整写作与投稿流程请安装 `economic-research-skills`
+- 官方投稿注意事项：https://erj.ajcass.com/#/detail?id=157467&channelId=11782 （落款 2024年11月；2026-12-27 复读，与专用 pack 来源表一致）；参考文献体例：https://erj.ajcass.com/#/detail?id=158632&channelId=12816 。
+- 截至该日已核实：
+  - 只在 https://erj.ajcass.com 投稿，稿件须为 DOC/DOCX；正文、附录和文件属性均须匿名，作者信息置于独立页，否则可直接退稿。
+  - 中文内容提要一般约 300 字；英文梗概约 4400 字符（含空格）并附中文参照；关键词个数未规定，官方范本不含 JEL 分类号（范本为图片，依据专用 pack 2026-11-23 的核验）。
+  - 署名作者不超过 5 位，须且仅须一位通讯作者；参考文献用著者—出版年制；拟发表后才提交附录、数据和代码。
+  - 官网未写正文字数上限，也未见收费或免费声明，这两项未核实。
+- 不要沿用二手代投网站格式
 - 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 

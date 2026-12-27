@@ -62,8 +62,9 @@ information and submission system.
 
 ## Structure & house style
 
-- IEEE format; TWC publishes full **Papers** — match scope to the format and re-check
-  current article types and limits on the live guide.
+- IEEE format; TWC publishes full **Transactions Papers**, plus very short Comments or
+  Corrections on papers it has published, which cannot carry original contributions.
+  Re-check current article types and limits on the live guide.
 - The wireless system and channel model are stated precisely early; the technique, its
   analysis, and the simulation evaluation form the core.
 - The introduction positions against prior wireless techniques and articulates the
@@ -76,8 +77,16 @@ information and submission system.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center anchors,
   then cite the current Transactions on Wireless Communications page you checked.
-- Search the live site for "IEEE Transactions on Wireless Communications information
-  for authors" and follow the current submission-system version.
+- Official author guidelines:
+  https://www.comsoc.org/publications/journals/ieee-twc/policies-guidelines (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Single-anonymous review; submission through the IEEE Author Portal; revisions are due within eight weeks.
+  - At most 13 double-column pages (10-point) including references and appendices, 16 when revised.
+    Abstract of 75 to 200 words. Mandatory US$220 for each printed page beyond ten.
+  - A manuscript already rejected by two journals is not eligible; an author may submit at most 36 new
+    manuscripts per calendar year.
+  - Out of scope unless the wireless channel (fading, interference) plays a prominent role; pure AWGN
+    coding or information theory is named as an example.
 - Re-check article types and length/overlength policy, the IEEE template, and any
   overlap/dual-submission policy with TCOM and JSAC.
 - Confirm reproducibility/simulation-code expectations for wireless performance claims.

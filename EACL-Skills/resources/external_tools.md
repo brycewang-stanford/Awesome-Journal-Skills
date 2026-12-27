@@ -1,6 +1,6 @@
 # External Tools - EACL
 
-Access date: 2026-07-09
+Access date: 2026-07-09; re-verified 2026-12-27.
 
 Use these surfaces after reopening the current EACL edition's call for papers
 and the live ARR pages. EACL routes through ACL Rolling Review, and both the ARR
@@ -10,9 +10,13 @@ schedule.
 ## Official workflow surfaces
 
 - EACL 2027 site and CFP: https://2027.eacl.org/ and https://2027.eacl.org/calls/papers/
+- EACL 2027 registration (paper registration due January 11, 2027 AoE): https://2027.eacl.org/registration/
+- EACL 2027 Paper Integrity Policy: https://2027.eacl.org/calls/paper-integrity-policy/
 - EACL chapter home: https://eacl.org/
 - ACL Rolling Review CFP: http://aclrollingreview.org/cfp
 - ARR cycle dates: https://aclrollingreview.org/dates
+- ARR author guidelines: https://aclrollingreview.org/authors
+- ACL 2027 call (next open venue for a rejected EACL paper): https://2027.aclweb.org/calls/main/
 - Responsible NLP checklist: https://aclrollingreview.org/responsibleNLPresearch
 - OpenReview (ARR is where submission and commitment happen): https://openreview.net/
 - ACL Anthology (proceedings, EACL and Findings volumes): https://aclanthology.org/
@@ -29,18 +33,21 @@ schedule.
 - **During review:** track the assigned reviews and the action editor's steer;
   prepare a focused rebuttal; do not add unsupported new claims or links that
   break anonymity.
-- **At commitment:** confirm EACL is accepting commitments from this cycle,
+- **At commitment:** confirm which cycles EACL accepts commitments from (EACL 2027: August 2026
+  or earlier),
   attach the meta-review package, and remember the author list is frozen (order
   may change, membership may not).
 - **After acceptance:** de-anonymize, spend the extra content page, disclose AI
   assistance per the checklist, finalize ACL Anthology metadata (title casing,
-  author affiliations, license), register at least one author, and plan the
-  public artifact release.
+  author affiliations, license), register the paper and pay its presentation fee
+  by the paper-registration deadline (EACL 2027 main conference: January 11, 2027
+  AoE; unregistered papers are removed), and plan the public artifact release.
 
 ## Do not infer
 
-- Do not carry EACL 2027's dates, single-cycle constraint, or commitment window
+- Do not carry EACL 2027's dates, last-eligible-cycle rule, fees, or commitment window
   to another edition — EACL cadence changes.
+- Do not assume Findings consideration is automatic; the EACL 2027 call does not say.
 - Do not assume a fallback ARR cycle exists for a given EACL edition; confirm the
   eligible cycle(s) on that edition's CFP.
 - Do not assume page limits, checklist wording, Findings mechanics, or

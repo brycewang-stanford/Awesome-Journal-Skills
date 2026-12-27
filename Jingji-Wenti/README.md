@@ -8,13 +8,13 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 经济学 |
-| **主办/出版** | 山西省社会科学院主办 |
+| **主办/出版** | 山西省社会科学院主管、主办 |
 | **创刊** | 1979 |
 | **ISSN** | 1004-972X · CN 14-1058/F |
 | **周期** | 月刊 |
-| **收录/地位** | CSSCI · 北大中文核心 · AMI |
-| **数据库来源** | [万方期刊页](https://c.wanfangdata.com.cn/magazine/jjwt/) |
-| **核验日期** | 2026-06-17 |
+| **收录/地位** | CSSCI · 北大中文核心 · AMI 核心期刊（2018 年版） |
+| **官网** | [sass.sx.cn](https://www.sass.sx.cn/cbkw/jjwt/art/2020/art_da3fc67a9f1242f59ca36ac49611cfec.html) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`economic-problems`](../Chinese-SocialScience-Journal-Skills/skills/economic-problems/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

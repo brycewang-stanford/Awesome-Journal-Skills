@@ -6,10 +6,11 @@ description: Use when drafting an ICSE author response or executing a Major Revi
 # ICSE Author Response
 
 ICSE gives authors two distinct speaking turns, and they demand different
-documents. The **author response** (three days, September 24–26, 2027 in the
-ICSE 2028 cycle, checked 2026-11-24) answers reviews before first decisions;
-the **Major Revision response letter** (revision due November 18, 2027; final
-decision December 19) accompanies a changed paper re-read by the same
+documents. The **author response** (posted as "3 days", September 28 –
+October 1, 2027 AoE in the ICSE 2028 cycle, checked 2026-12-27; the posted range
+spans four calendar dates, so aim to finish by September 30 until HotCRP confirms the exact closing time) answers reviews before first decisions;
+the **Major Revision response letter** (revision due November 19, 2027; final
+decision December 20) accompanies a changed paper re-read by the same
 reviewers. In 2028, papers whose initial reviews are all negative are rejected
 before the response window, so getting a response turn already means at least
 one reviewer is positive. Do not write the
@@ -46,7 +47,7 @@ answers a rigor objection with a relevance argument reads as evasion.
 
 Response mechanics for the current cycle (length cap, structured forms, whether
 revised PDFs are allowed) were not published at check time beyond the
-three-day window — 待核实 on the
+posted window — 待核实 on the
 HotCRP site when the window opens. Draft to fit the tightest historical norm:
 short, numbered, no new-contribution smuggling.
 
@@ -54,8 +55,8 @@ short, numbered, no new-contribution smuggling.
 
 A Major Revision at ICSE is an itemized contract. The meta-review or reviews
 enumerate required changes; December's decision largely reduces to whether each
-item is verifiably addressed. The four-week window (Oct 21 notification →
-Nov 18 revision in the 2028 cycle) sets the feasibility bar for what you
+item is verifiably addressed. The four-week window (Oct 22 notification →
+Nov 19 revision in the 2028 cycle) sets the feasibility bar for what you
 promise. The call requires three files: the revised paper (one extra page
 allowed), the revised paper with changes marked in a different colour (e.g.
 latexdiff), and an "Author Response" document answering each comment.
@@ -132,6 +133,6 @@ push back on real errors respectfully (silence reads as agreement).
 ```text
 [Turn] author response / major revision
 [Ledger] N reviewer points -> addressed / declined-with-reason / needs decision
-[Feasibility] promised work vs days remaining to Nov 18
+[Feasibility] promised work vs days remaining to Nov 19
 [Risk items] points where the December decision could still go against you
 ```

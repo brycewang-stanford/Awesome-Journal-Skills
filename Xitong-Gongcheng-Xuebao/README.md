@@ -11,7 +11,7 @@
 | **ISSN** | 1000-5781 · CN 12-1141/O1 |
 | **周期** | 双月刊 |
 | **官网** | [jse.tju.edu.cn](https://jse.tju.edu.cn/) |
-| **核验日期** | 2026-07-30 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`jse-tju-workflow`](../Journal-of-Systems-Engineering-Skills/skills/jse-tju-workflow/)：** 按系统工程研究主线与稿件阶段路由完整投稿生命周期。
 

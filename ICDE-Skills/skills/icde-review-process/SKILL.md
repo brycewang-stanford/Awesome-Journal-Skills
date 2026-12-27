@@ -1,6 +1,6 @@
 ---
 name: icde-review-process
-description: Use when explaining or planning around IEEE ICDE peer review: the two-round-per-edition structure, area-chair-coordinated assignment with at least three reviewers, the rebuttal and binary Accept/Reject of ICDE 2027 (Revise & Resubmit in ICDE 2026), single-blind dynamics, how a builder-heavy committee reads a systems paper, and how outcomes feed IEEE Xplore.
+description: "Use when explaining or planning around IEEE ICDE peer review: the two-round-per-edition structure, area-chair-coordinated assignment with at least three reviewers, the rebuttal and binary Accept/Reject of ICDE 2027 (Revise & Resubmit in ICDE 2026), single-blind dynamics, how a builder-heavy committee reads a systems paper, and how outcomes feed IEEE Xplore."
 ---
 
 # ICDE Review Process

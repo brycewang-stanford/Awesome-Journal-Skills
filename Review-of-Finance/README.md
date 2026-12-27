@@ -9,7 +9,7 @@
 |---|---|
 | **Field** | Finance |
 | **Publisher** | Oxford University Press for the European Finance Association |
-| **Founded** | 2003 |
+| **Founded** | 1997 (first issue, as *European Finance Review*; published as *Review of Finance* since 2004) |
 | **ISSN** | 1572-3097 (print) · 1875-824X (online) |
 | **Frequency** | Bimonthly |
 | **Standing** | SSCI · FT50 |

@@ -1,7 +1,6 @@
 ---
 name: etp-rebuttal
-description: Use when drafting the response to an Entrepreneurship Theory and Practice (ETP) R&R — building a point-by-point response letter that honors the developmental, double-anonymized review and re-secures the theory-and-practice contribution.
-Drafts the response; it does not run the submission preflight (etp-submission) or re-read the decision (etp-review-process).
+description: Use when drafting the response to an Entrepreneurship Theory and Practice (ETP) R&R — building a point-by-point response letter that honors the developmental, double-anonymized review and re-secures the theory-and-practice contribution. Drafts the response; it does not run the submission preflight (etp-submission) or re-read the decision (etp-review-process).
 ---
 
 # Rebuttal Strategy (etp-rebuttal)

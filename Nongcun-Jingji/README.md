@@ -8,13 +8,14 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 农业经济学 |
-| **主办/出版** | 四川省社会科学院主办 |
+| **主办/出版** | 四川省社会科学院主管主办 |
 | **创刊** | 1983 |
 | **ISSN** | 1003-7470 · CN 51-1029/F |
-| **周期** | 月刊 |
+| **周期** | 双月刊（2025 年起；此前为月刊） |
 | **收录/地位** | CSSCI · 北大中文核心 · AMI |
-| **官网** | [ncjj.alljournal.cn](http://ncjj.alljournal.cn/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [ncjj.publish.founderss.cn](https://ncjj.publish.founderss.cn/homeNav?lang=zh)（四川省社会科学院官网的《农村经济》栏目跳转至此；2026-12-27 核验） |
+| **投稿系统** | [ncjj.alljournal.cn](http://ncjj.alljournal.cn/)（官网《投稿指南》（2024-05-07 发布）与[主办单位 2018 年公告](http://www.sass.cn/921107/46660.aspx)指定的唯一投稿渠道；该站目录停在 2018 年，投稿前可致电编辑部 028-87013295 确认；2026-12-27 核验） |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`rural-economy`](../Chinese-SocialScience-Journal-Skills/skills/rural-economy/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

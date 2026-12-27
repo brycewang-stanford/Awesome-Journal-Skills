@@ -9,15 +9,15 @@ description: Use when targeting The Journal of Roman Studies (JRS) or deciding w
 
 The Journal of Roman Studies, published by Cambridge University Press for the Society for
 the Promotion of Roman Studies, is the leading journal for the study of the Roman world —
-its history, archaeology, epigraphy, numismatics, literature, art, and material culture
-from the early Republic through Late Antiquity. Its defining expectation is an **argument
-built directly on primary evidence** — texts, inscriptions, coins, excavated material, or
-documents — that advances understanding of Roman society, institutions, culture, or its
-sources, with significance legible across the field of Roman studies rather than to one
-narrow specialism. A descriptive catalogue with no argument, or a thesis floating above its
-evidence, is a poor fit. This skill is a **fit / venue-selection / re-framing** aid. It
-does not replace the journal's current submission guidelines. Before submitting, re-check
-the live Journal of Roman Studies author instructions.
+its history, archaeology, epigraphy, numismatics, literature, art, and material culture from
+the earliest times to about A.D. 700. It appears in one annual volume. Its defining
+expectation is an **argument built directly on primary evidence** — texts, inscriptions,
+coins, excavated material, or documents — that advances understanding of Roman society,
+institutions, culture, or its sources, with significance legible across the field of Roman
+studies rather than to one narrow specialism. A descriptive catalogue with no argument, or a
+thesis floating above its evidence, is a poor fit. This skill is a **fit / venue-selection /
+re-framing** aid. It does not replace the journal's current submission guidelines. Before
+submitting, re-check the live Journal of Roman Studies author instructions.
 
 ## When to trigger
 
@@ -46,18 +46,23 @@ the live Journal of Roman Studies author instructions.
 
 ## Structure & house style
 
-- Scholarly article (or shorter contribution) advancing an evidence-based argument; re-check current categories and length expectations on the live guide.
+- Research paper advancing an evidence-based argument, up to 15,000 words with notes and no minimum; review articles and reviews are commissioned.
 - Latin and Greek are quoted in the original with translations per policy; inscriptions and documents are presented per epigraphic conventions.
-- Citation, ancient-source abbreviations, and references follow the journal's classics/ancient-history conventions — re-check the current guide.
+- Modern works are cited author-date in the footnotes (Millar 1977: 181–3), with an alphabetical bibliography at the end; ancient sources follow the Oxford Classical Dictionary (4th edn) abbreviations.
 - Footnotes carry sources, apparatus, and scholarly qualification.
-- Double-blind/anonymous review: anonymize the manuscript (self-citations and acknowledgements) per current policy.
+- Anonymous review: send two Word versions, one with author details for the Editor and one redacted (acknowledgements, self-citations, and file properties).
 - Figures, plates, maps, and site illustrations require permissions and meet the journal's specifications — often integral to the argument.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the CUP / Society for the Promotion of Roman Studies anchors, then cite the current JRS page you checked.
-- Search the live site for "Journal of Roman Studies submission guidelines" and follow the current version.
-- Re-check submission categories, length expectations, and the abstract requirement.
+- Official author guidelines: https://www.cambridge.org/core/journals/journal-of-roman-studies/information/author-instructions/preparing-your-materials (read 2026-12-27, with the contributor-notes PDF it links to).
+- Verified essentials, as of that date:
+  - Research papers up to 15,000 words including notes; longer only exceptionally and after discussion with the Editor. Abstract of at most 150 words and around six keywords.
+  - Submit by email to the Editor. Papers that pass initial review go to at least two referees, without indication of authorship; a verdict takes about four to five months.
+  - Normally no more than one submission per author in twelve months. Papers mainly on the archaeology of Roman Britain go first to Britannia.
+  - A competing-interests declaration is required, and any generative AI use must be declared, including AI translation of sources.
+- Re-check the length and abstract limits.
 - Confirm the classics/ancient-history citation style, source abbreviations, and epigraphic/Latin-Greek quotation and translation conventions.
 - Confirm anonymization for anonymous review.
 - Re-check figure/plate/map permissions and specifications, and prior-presentation/preprint and AI-use disclosure policies.
@@ -85,8 +90,9 @@ the live Journal of Roman Studies author instructions.
 
 - Greek or Latin textual criticism or close literary-philological interpretation → `the-classical-quarterly`.
 - Argument whose center of gravity is general historical method or a non-Roman period → `the-american-historical-review`.
-- Reception of Rome in later literature with a broad literary stake → `pmla` or `comparative-literature`.
+- Reception of Rome whose stake is mainly in the later literature → `pmla` or `comparative-literature` (JRS itself does welcome reception work that adds to the understanding of the Roman world).
 - Interdisciplinary theory of the image or material culture beyond Roman studies → `october` or `critical-inquiry`.
+- Archaeology of Roman Britain → Britannia first, as JRS itself asks.
 - Highly specialized epigraphy, numismatics, or single-site archaeology → a dedicated specialist journal.
 
 ## Output format

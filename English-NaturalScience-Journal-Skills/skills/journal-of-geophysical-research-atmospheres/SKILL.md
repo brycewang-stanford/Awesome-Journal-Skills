@@ -1,6 +1,6 @@
 ---
 name: journal-of-geophysical-research-atmospheres
-description: Use when targeting Journal of Geophysical Research: Atmospheres (JGR-Atmospheres) or deciding whether a full-length atmospheric-science manuscript fits this AGU venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: "Use when targeting Journal of Geophysical Research: Atmospheres (JGR-Atmospheres) or deciding whether a full-length atmospheric-science manuscript fits this AGU venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics."
 ---
 
 # Journal of Geophysical Research: Atmospheres (journal-of-geophysical-research-atmospheres)
@@ -31,7 +31,7 @@ Journal of Geophysical Research: Atmospheres is the American Geophysical Union (
 - Model studies require evaluation against measurements and a clear account of sensitivity to key parameters and assumptions; observation studies require error characterization and representativeness discussion.
 - Claims must be supported at the level of mechanism or budget, not correlation alone; statistical significance and physical interpretation must both be addressed.
 - Instrument and retrieval papers must document calibration, validation, and uncertainty propagation.
-- Data and code must be deposited in an AGU-compliant FAIR repository (e.g., Zenodo, PANGAEA, or a domain archive) with persistent identifiers; AGU enforces data availability at acceptance.
+- Data and code must be deposited in an AGU-compliant FAIR repository (e.g., Zenodo, PANGAEA, or a domain archive) with persistent identifiers; AGU requires the underlying data and software to be available at the time of peer review, and in a preserving repository by publication.
 - Reanalysis or satellite-product use must justify suitability and document version and processing level.
 
 ## Structure & house style
@@ -46,9 +46,15 @@ Journal of Geophysical Research: Atmospheres is the American Geophysical Union (
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "JGR Atmospheres author guidelines" and follow the current AGU/Wiley version.
-- Re-check article-type definitions, length expectations, and the Plain Language Summary requirement.
-- Re-check AGU's Open Research / data-and-software availability policy; confirm accepted FAIR repositories and the at-acceptance enforcement.
+- Official author guidelines: https://jgr-atmospheres-submit.agu.org/cgi-bin/main.plex?form_type=display_auth_instructions (read 2026-12-27); fees and length at https://www.agu.org/publications/authors/journals/publication-fees (archive snapshot of 2026-12-18); text rules at https://www.agu.org/publications/authors/journals/text-graphics-requirements (archive snapshot of 2026-12-02).
+- Verified essentials, as of that date:
+  - Length is counted in publication units (words/500 + figures + tables). No hard cap was found, but above 25 units (30 for reviews) an excess fee applies. The count leaves out the Plain Language Summary, table text, Open Research section, references, and supporting information.
+  - Fees: USD 1,000 base fee plus USD 125 per excess unit on the subscription route, or USD 4,190 open-access charge with those fees waived; AGU states that accepted papers are published regardless of ability to pay.
+  - Abstract: a single paragraph under 250 words. Plain Language Summary: required, at most 200 words. Key Points: up to three, 140 characters each.
+  - Data and software must be available at peer review, with an availability statement. An "Inclusion in Global Research" statement is encouraged, and editors may ask for it, for work in low-resourced locations that relied on local collaborators.
+  - Use of AI tools in writing, images, or data work is disclosed in the methods or a similar section, naming the tool and how it was used; AI tools cannot be authors.
+  - Not verified: review model and the list of paper types.
+- Pick a preserving repository early and draft the Open Research section before submission, not at acceptance.
 - Re-check competing-interests, funding, authorship (CRediT), and AI-use disclosure requirements; confirm preprint policy (ESSOAr/preprint posting is generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
 

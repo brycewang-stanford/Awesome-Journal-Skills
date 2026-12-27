@@ -39,8 +39,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- PRB publishes both Letters (short, urgent results in condensed-matter or materials physics requiring rapid communication within the community) and full Articles; the author chooses based on the nature of the result.
-- Introductions in PRB are written for the condensed-matter and materials physics community and may assume subfield familiarity; cross-subfield framing is not required.
+- PRB publishes Regular Articles and Letters (important results accessible in a short format, handled with priority), plus Perspectives, Comments, and Replies; the author chooses based on the nature of the result.
+- PRB asks for manuscripts written for a general readership, understandable to a broad spectrum of researchers, with unfamiliar terminology only where needed; this concerns readability, not a broad-importance test.
 - Supplemental Material carries extended derivations, additional datasets, and computational details; the main text should present the key results and physics.
 - Figures must clearly present spectra, band structures, phase diagrams, or transport data with complete axis labeling, units, and error bars; community standards for condensed-matter data presentation are well established.
 - Reference coverage within the condensed-matter literature must be thorough; PRB reviewers will flag missing seminal or closely related work.
@@ -48,7 +48,11 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Physical Review B author guidelines" and follow the current APS version.
+- Official author guidelines: https://journals.aps.org/prb/authors (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Regular Articles and Perspectives: no length limit. Letters: 4,500 words, with the need for the format justified in the submission letter. Comments and Replies: 3,500 words.
+  - Single-anonymized review; a Data Availability Statement is required in every published article; substantive AI use must be disclosed in the paper. Published references must include titles.
+  - Hybrid journal: 2026 APC of USD 2,910 for the open-access option (https://journals.aps.org/authors/apcs; check the 2027 rate). Colour is free online; colour in print costs USD 1,090 for the first figure and USD 595 for each further one.
 - Confirm article type (Letter vs. Article) and any format differences between the two.
 - Re-check APS data and code availability requirements; computational condensed-matter papers increasingly require code and input files.
 - Re-check the preprint policy; arXiv posting is the norm for this community (cond-mat, supr-con, mtrl-sci sections) and APS generally supports it.
@@ -59,13 +63,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - [ ] The result is a substantive, rigorous contribution to condensed matter or materials physics — correct, complete, and clearly situated in the existing PRB literature.
 - [ ] All computational parameters (functional, convergence, k-mesh, U values) or experimental conditions (sample synthesis, measurement geometry, temperature range) are fully stated.
-- [ ] The article type (Letter vs. Article) is appropriate; PRB Letters require urgency and a result deserving rapid community attention.
+- [ ] The article type (Letter vs. Article) is appropriate; a Letter must report an important result in a short format, and the submission letter must justify that choice.
 - [ ] Supplemental Material and any code/data deposition are prepared.
 - [ ] arXiv posting is coordinated with co-authors.
 
 ## Common desk-reject triggers
 
-- A condensed-matter result submitted to PRB as a Letter that lacks the urgency or compactness for Letter format; editors redirect to Article or request resubmission.
+- A condensed-matter result submitted to PRB as a Letter that lacks the importance or compactness for Letter format; editors redirect to Article or request resubmission.
 - Computational papers where key DFT parameters (functional, U, k-points) are omitted or where convergence is not demonstrated.
 - Experimental papers claiming a new phase or topological property without the spectroscopic, thermodynamic, or transport evidence required to support the claim in the condensed-matter community.
 - Results that are purely phenomenological curve-fitting without microscopic model or mechanism.

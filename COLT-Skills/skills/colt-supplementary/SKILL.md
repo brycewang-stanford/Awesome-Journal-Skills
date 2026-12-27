@@ -6,8 +6,8 @@ description: Use when structuring the appendix of a COLT (Conference on Learning
 # COLT Supplementary
 
 COLT's "supplementary material" is the appendix of the same PDF: the COLT 2027 CFP (checked
-2026-11-23) caps the main body at 12 PMLR-formatted pages excluding references and
-special sections such as an Ethics or AI statement, and puts
+2026-12-27) caps the main body at 12 PMLR-formatted pages excluding references and
+special sections such as Ethics and AI statements, and puts
 **no page limit on references and appendices**, with the entire manuscript
 submitted as a single file. There is no separate upload, no later supplement deadline,
 and no distinction between "appendix" and "supplement" — which changes how you should

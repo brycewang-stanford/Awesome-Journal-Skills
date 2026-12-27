@@ -11,10 +11,10 @@
 | **Publisher** | Wiley (for the Association for Supply Chain Management) |
 | **Founded** | 1980 |
 | **ISSN** | 0272-6963 (print) · 1873-1317 (online) |
-| **Frequency** | Bimonthly |
+| **Frequency** | 8 issues/year |
 | **Standing** | FT50 · UTD24 |
 | **Official** | [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/journal/18731317) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-operations-management`](../English-SocialScience-Journal-Skills/skills/journal-of-operations-management/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

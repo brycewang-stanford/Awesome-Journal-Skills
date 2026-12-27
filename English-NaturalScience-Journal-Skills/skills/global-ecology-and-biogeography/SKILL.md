@@ -46,8 +46,13 @@ Global Ecology and Biogeography is a Wiley journal and a leading venue for macro
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Global Ecology and Biogeography author guidelines" and follow the current Wiley version.
-- Re-check article types (Research Paper, Macroecological Methods, Research Review, etc.) and their word, abstract, and figure limits; confirm the current structured-abstract format.
+- Official author guidelines: https://onlinelibrary.wiley.com/page/journal/14668238/homepage/forauthors.html (Wiley refuses automated reads; read 2026-12-27 as the archive snapshot of 2023-06-03, which is over three years old, so re-check every limit).
+- Verified essentials, as of that snapshot:
+  - Double-anonymous peer review: supply a separate title page and an anonymized main text. The data accessibility statement sits in the anonymized file, so check it for identifying details.
+  - Research Article: about 5,000 words of main text, 50 references, and 6–8 figures and tables (roughly ten printed pages). Structured abstract of at most 300 words: Aim, Location, Time period, Major taxa studied, Methods, Results, Main conclusions. Method papers use Aim / Innovation / Main conclusions.
+  - Cover letter with a paragraph (under 250 words) on why the paper interests the journal's readers; data accessibility statement and a short biosketch required; 6–10 keywords.
+  - Hybrid journal: open access is optional, for a fee; the amount was not confirmed, so check Wiley's current list.
+- Re-check article types (Research Article, Perspective, Meta-analysis, Research Review, Method, Data Article, Correspondence) and their word, abstract, and figure limits; confirm the current structured-abstract format.
 - Re-check data-availability and code-availability requirements; confirm accepted repositories and expectations for archiving broad-scale spatial datasets.
 - Re-check competing-interests, funding, and AI-use disclosure requirements; confirm preprint policy (bioRxiv/EcoEvoRxiv posting is generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -67,12 +72,12 @@ Global Ecology and Biogeography is a Wiley journal and a leading venue for macro
 - A broad-scale analysis that ignores spatial autocorrelation or draws conclusions from uncorrected, biased occurrence data.
 - A purely descriptive distribution map or species list without a macroecological or biogeographic process-level advance.
 - A single-species or single-region species-distribution model presented without large-scale theoretical contribution.
-- A paper that exceeds limits or omits the structured abstract, data-availability statement, or required spatial-methods detail.
+- A paper that exceeds limits, is not anonymized, or omits the structured abstract, data-availability statement, or required spatial-methods detail.
 
 ## Re-routing decision
 
 - Shorter, more conceptual ecological advance with brevity at a premium: `ecology-letters`.
-- Narrower biogeographic scope, regional patterns, or historical biogeography of particular taxa/regions: Journal of Biogeography (`journal-of-biogeography`).
+- Narrower biogeographic scope, regional patterns, or historical biogeography of particular taxa/regions: Journal of Biogeography.
 - Macroecological or spatial-ecology study with a strong methods/analytical focus at intermediate scope: Ecography.
 - Broad original research or research-backed review at higher impact across ecology and evolution: `nature-ecology-and-evolution`.
 

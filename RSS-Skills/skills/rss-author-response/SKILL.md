@@ -1,6 +1,6 @@
 ---
 name: rss-author-response
-description: Use when drafting the RSS (Robotics: Science and Systems) invited rebuttal — in RSS 2027 the response to the Stage 1 Metareview that the Area Chair turns into the Extension Charter — including triage, length budgeting, anonymity, and what to do when no rebuttal invitation arrives.
+description: "Use when drafting the RSS (Robotics: Science and Systems) invited rebuttal — in RSS 2027 the response to the Stage 1 Metareview that the Area Chair turns into the Extension Charter — including triage, length budgeting, anonymity, and what to do when no rebuttal invitation arrives."
 ---
 
 # RSS Author Response

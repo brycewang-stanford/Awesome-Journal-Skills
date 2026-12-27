@@ -31,7 +31,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - The molecular mechanism must be resolved, not inferred: biochemical reconstitution, single-molecule experiments, high-resolution structural data, or quantitative kinetic measurements are expected for the central mechanistic claims.
-- STAR Methods is mandatory: all experimental details, reagent lists with identifiers (Key Resources Table), and data/code availability in the standardized Cell Press STAR Methods format.
+- STAR Methods is the required format from revision onward (first submissions have no fixed format but need enough experimental detail to review): all experimental details, reagent lists with identifiers (Key Resources Table), and data/code availability in the standardized Cell Press STAR Methods format.
 - For structural studies: coordinate and map deposition (PDB, EMDB) with accession numbers before acceptance.
 - For sequencing or omics data: deposition in GEO, SRA, or equivalent; accession numbers before acceptance.
 - In vivo or cell-based validation is expected alongside in vitro reconstitution: Mol Cell papers characteristically combine biochemistry (telling you how) with cell-based or genetic experiments (telling you that it matters).
@@ -39,18 +39,22 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- Molecular Cell publishes Articles and shorter Reports (re-check current article types and length limits); the standard mechanistic paper is an Article.
-- STAR Methods is appended after main references, with defined subheadings and the Key Resources Table; it must be complete at initial submission.
+- Molecular Cell publishes Articles and Short Articles (there is no "Report" type), Resource and Technology Articles, and Reviews, Perspectives, Previews, and Letters; the standard mechanistic paper is an Article.
+- STAR Methods follows the figure legends and tables, with defined subheadings and the Key Resources Table; the format is required at revision, not at initial submission. Resource Availability is a separate main-text section after the Discussion.
 - The main text builds the mechanistic argument figure by figure; each figure advances the mechanism by one logic step, and the final figure typically provides the integrative model.
 - A model figure (schematic of the proposed mechanism) is nearly universal at Mol Cell and is expected at the conclusion of the main figures.
-- Graphical abstracts and eTOC blurbs are required or strongly expected — re-check current Cell Press requirements.
+- The graphical abstract, Highlights, and eTOC blurb are final-submission items, not first-submission ones.
 - Supplemental information carries extended biochemical characterization, additional genetic backgrounds, and secondary validations but should not be required to understand the central mechanistic argument.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Molecular Cell author instructions" and follow the current Cell Press version.
-- Re-check article types, word and figure limits per type, and abstract format.
+- Official author guidelines: https://www.cell.com/molecular-cell/information-for-authors (taken from the Molecular Cell depth pack's source map, verified 2026-12-27; cell.com refuses automated reads, so that map relies on search renderings, archive snapshots, and the official Final File Requirements PDF).
+- Verified essentials, as of that date:
+  - Article: up to 7,000 words and 7 display items. Short Article: up to 4,000 words and 4 display items. Both counts cover the whole main document, title page and main figure legends included, and exclude only STAR Methods, supplemental item legends, and references. Summary up to 150 words.
+  - First submission: no fixed format, but a cover letter and a completed declaration of interests form. Single-anonymous review.
+  - Hybrid: open access costs USD 10,400. The subscription route has no publication fee but charges for color figures (USD 1,000 for the first, USD 275 for each further one).
+- For the full workflow install `molcell-skills`.
 - Re-check STAR Methods requirements: Key Resources Table format, subheading conventions, and reagent-identifier requirements (RRIDs).
 - Re-check structural data deposition (PDB, EMDB), sequencing data deposition (GEO, SRA), and accession-number requirements.
 - Re-check graphical abstract requirements, competing-interests disclosure, funding statement, and AI-use disclosure policy.
@@ -60,7 +64,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Pre-submission self-check
 
 - [ ] The mechanistic conclusion is stated in one sentence — not as a correlation or phenotype, but as a specific molecular event: "Protein X remodels complex Y by inserting helix Z into interface W."
-- [ ] STAR Methods is fully drafted with all reagents, constructs, antibodies, and software listed in the Key Resources Table with identifiers.
+- [ ] Methods are detailed enough to review, and the STAR Methods draft (needed at revision) covers all reagents, constructs, antibodies, and software in the Key Resources Table with identifiers.
 - [ ] In vitro reconstitution and cell-based validation (or structural and genetic data) both support the central mechanistic claim.
 - [ ] A mechanistic model figure (schematic) is drafted and ready as the final or penultimate main figure.
 - [ ] Structural coordinates or sequencing data accession numbers are confirmed or in process.
@@ -69,11 +73,10 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Common desk-reject triggers
 
 - The paper characterizes a molecular phenotype (e.g., a protein affects transcription) without identifying the molecular mechanism (how, step by step, at molecular resolution).
-- STAR Methods is absent or incomplete — Mol Cell editors check this at intake, as for all Cell Press journals.
+- Methods too thin for editors to judge the evidence (the STAR Methods layout itself is only enforced at revision).
 - Structure-only paper with no functional or mechanistic payoff: elegant cryo-EM without biochemical or genetic validation of the mechanistic inference belongs in a structural-biology journal.
 - The scope is Cell-level broad (whole-organism, disease model, clinical relevance is the main contribution) rather than Mol Cell-level deep — that paper belongs in `cell` or a disease-focused journal.
 - The paper is a solid mechanistic advance but falls short of resolving the core mechanistic controversy; reviewers expect definitive, not suggestive.
-- Missing graphical abstract or eTOC blurb at submission.
 
 ## Re-routing decision
 

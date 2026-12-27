@@ -12,9 +12,9 @@ artifacts, and the conference itself.
 
 Official basis first checked on **2026-07-08** (the Interspeech 2026 Sydney site,
 read via search-engine renderings because the gateway blocked direct fetches) and
-**re-verified and moved to Interspeech 2027 on 2026-11-24** by direct fetch of the
-Interspeech 2027 (São Paulo) home page, Call for Papers, committees and theme pages,
-plus the Interspeech 2026 call, author instructions and submission policy; the ISCA
+moved to Interspeech 2027 on 2026-11-24, and **re-verified on 2026-12-27** by direct
+fetch of the Interspeech 2027 (São Paulo) calls, author instructions, policy and paper
+kit, which were published in between; the Interspeech 2026 call and policy, the ISCA
 Archive and ISCA's upcoming-conference and awards pages complete the basis. The
 complete trail, including every item still
 marked 待核实, is in
@@ -25,28 +25,36 @@ marked 待核实, is in
 These mechanics drive the advice in the skills — and the mistakes made by authors
 arriving from NLP or big-ML venues:
 
-- **Four pages, no appendix.** A regular Interspeech 2027 paper is 4 content pages
-  plus 2 pages for references and acknowledgments *only* (2026 also allowed the
-  AI-use disclosure there; 2025 allowed just one extra page). There is no reviewed
-  supplement; whatever decides acceptance must live on the four pages. The **Long
+- **Four pages, no appendix room.** A regular Interspeech 2027 paper is 4 content pages
+  plus 2 pages for the generative-AI use disclosure, references and acknowledgments
+  *only* (2025 allowed just one extra page). An appendix counts inside the four pages,
+  and reviewers need not open the supplementary ZIP; whatever decides acceptance must
+  live on the four pages. The **Long
   Paper track** (introduced 2026) continues in 2027: 8 pages + 2, targeted acceptance
   below 30%, and the same work cannot go to both tracks.
 - **The paper-update window.** Uniquely among the majors, Interspeech lets authors
   revise the PDF for about a week after the deadline (9 Feb → 16 Feb in 2027; 25 Feb →
-  4 Mar in 2026) while metadata stays frozen — a sanctioned proofread pass, not an
-  extension.
+  4 Mar in 2026) — a sanctioned proofread pass, not an extension. The 2027 author list
+  is frozen at the deadline; the full 2027 update scope is not published (待核实).
+- **New hard gates in 2027.** The LaTeX kit is mandatory (Word is withdrawn), a
+  "Generative AI Use Disclosure" section is mandatory even when no AI was used, a .bib
+  file is uploaded with the PDF, and a co-author who meets ISCA's criteria must review.
 - **Hard caps on volume and AI.** Interspeech 2027 allows at most two papers per
-  author as first author, and desk-rejects papers entirely developed or written by AI
+  author as first author (Main and Industry tracks together; exceeding it rejects them
+  all), and desk-rejects papers entirely developed or written by AI
   and papers citing non-existing references.
 - **Reviewers listen.** Audio sample pages are consumed as evidence for synthesis,
   conversion, and enhancement papers — and are also the most common anonymity leak.
-- **Double-anonymous, but no preprint embargo (2026).** The 2025 anonymity period
-  (no non-anonymized posting from one month before the deadline until decisions) was
-  dropped in 2026: preprints were allowed as long as the submission itself revealed
-  nothing. The 2027 preprint rule is not yet published — reopen the submission policy.
-- **Open-access proceedings, no author fee.** Every paper enters the ISCA Archive
-  (isca-archive.org) with a `10.21437` DOI; the cost model is registration — at least
-  one author must register for the paper to appear, and present it in person.
+- **Double-anonymous, but no preprint embargo.** The 2025 anonymity period (no
+  non-anonymized posting from one month before the deadline until decisions) was dropped
+  in 2026 and is absent from the 2027 policy too: preprints are allowed, with a note that
+  the paper was submitted to Interspeech, as long as the submission itself reveals nothing.
+- **A new Industry Track (2027).** Same dates and 4 + 2 pages, at least one
+  industry-affiliated author, no double submission with the main track.
+- **Open-access proceedings, paid for through registration.** Every paper enters the ISCA Archive
+  (isca-archive.org) with a `10.21437` DOI; the 2027 pages mention no publication
+  charge, but a co-author with a full registration (a student rate does not count) must cover each paper,
+  at most four per registration, and an author must present it in person.
 - **A mixed jury.** Phoneticians and engineers review in adjacent areas; papers
   must survive both the "where is the significance test?" reader and the "where is
   the error analysis?" reader.
@@ -56,14 +64,14 @@ arriving from NLP or big-ML venues:
 | Skill | What it does |
 | --- | --- |
 | [`interspeech-topic-selection`](skills/interspeech-topic-selection/SKILL.md) | Apply the modality test (does the claim survive transcript-only?) and route between Interspeech, ICASSP, ASRU/SLT, Odyssey, SSW, ACL-family, and speech journals. |
-| [`interspeech-workflow`](skills/interspeech-workflow/SKILL.md) | Run the annual clock — winter deadline, update window, spring rebuttal, June verdict, registration coupling, September conference — with owners per phase. |
+| [`interspeech-workflow`](skills/interspeech-workflow/SKILL.md) | Run the annual clock — winter deadline, update window, spring rebuttal, June verdict, registration coupling, late-August conference — with owners per phase. |
 | [`interspeech-writing-style`](skills/interspeech-writing-style/SKILL.md) | Achieve the one-pass property in 4 pages: numeric abstracts, diff-based method description, protocol one-liners, and the honest compression order. |
 | [`interspeech-related-work`](skills/interspeech-related-work/SKILL.md) | Cover the five lanes (ISCA Archive lineage, IEEE siblings, challenge canon, ML/NLP crossover, corpus papers) and dodge the venue-misattribution traps. |
 | [`interspeech-experiments`](skills/interspeech-experiments/SKILL.md) | Match metrics to task law (WER, MOS/CMOS, EER/minDCF, PESQ/STOI), anchor baselines to public recipes, and test significance over the right randomness. |
 | [`interspeech-reproducibility`](skills/interspeech-reproducibility/SKILL.md) | Pin the five decay channels: corpus versions, text normalization, trial lists, subjective protocols, and seeds — and ship the scoring ruler, not just the model. |
-| [`interspeech-supplementary`](skills/interspeech-supplementary/SKILL.md) | Manage the three shelves — 4 pages, references page, optional accompaniment — and curate audio sample pages reviewers actually open. |
+| [`interspeech-supplementary`](skills/interspeech-supplementary/SKILL.md) | Manage the three shelves — 4 pages, the two extra pages, optional accompaniment — and curate audio sample pages reviewers actually open. |
 | [`interspeech-artifact-evaluation`](skills/interspeech-artifact-evaluation/SKILL.md) | Package audio demos, recipes, and checkpoints: anonymous during review, permanent after, with corpus-license chains and speaker-consent hygiene. |
-| [`interspeech-submission`](skills/interspeech-submission/SKILL.md) | Final submission audit (CMT in 2025–2026; 2027 portal pending): 4 + 2 format and PDF checker, first-author cap, anonymity sweep including demo pages, area and metadata strategy, and the update-window plan. |
+| [`interspeech-submission`](skills/interspeech-submission/SKILL.md) | Final submission audit (CMT): 4 + 2 format, 2027 LaTeX kit, .bib file, AI-use disclosure section, first-author cap, reviewing duty, anonymity sweep including demo pages, area and metadata strategy, and the update-window plan. |
 | [`interspeech-review-process`](skills/interspeech-review-process/SKILL.md) | Model the area-based pipeline, what the young rebuttal can move, oral/poster allocation, awards, and how to decode a decision letter. |
 | [`interspeech-author-response`](skills/interspeech-author-response/SKILL.md) | Answer a mixed science/engineering review set from the 4-page record, in dialect, within the cap, for the meta-reviewer. |
 | [`interspeech-camera-ready`](skills/interspeech-camera-ready/SKILL.md) | Convert acceptance into a correct ISCA Archive entry: de-anonymization order, registration coupling, DOI metadata, and presentation with audio fallbacks. |
@@ -72,7 +80,7 @@ arriving from NLP or big-ML venues:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Thirteen sources with URLs and access dates; the verified Interspeech 2027 fact base; the 2026 history; the 待核实 list; the access-method note; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Twenty-two sources with URLs and access dates; the verified Interspeech 2027 fact base; the 2026 history; the 待核实 list; the access-method note; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes and a conflict rule. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five ISCA-Archive-verified exemplars (Conformer, SpecAugment, ECAPA-TDNN, Tacotron, SUPERB) with DOIs, self-checks, and a misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional streaming-ASR first page rewritten from NLP-flavored draft into the Interspeech one-pass shape. |
@@ -96,7 +104,7 @@ Typical invocations:
 - "Is this speech-LLM paper Interspeech or EMNLP?" → `interspeech-topic-selection`
 - "Get my draft down to four pages without losing the claim" → `interspeech-writing-style`
 - "Audit the demo page before I submit" → `interspeech-artifact-evaluation`
-- "We got accepted — what happens before Sydney?" → `interspeech-camera-ready`
+- "We got accepted — what happens before São Paulo?" → `interspeech-camera-ready`
 
 ## Pack structure
 
@@ -127,12 +135,17 @@ INTERSPEECH-Skills/
 - 2027 pipeline: portal opens **19 Jan 2027** · paper deadline **9 Feb** · paper-update
   close **16 Feb** · rebuttal **13–20 Apr** · notification **2 Jun** · camera-ready
   **9 Jun 2027**.
-- Format: regular papers 4 content pages + 2 pages for references/acknowledgments;
-  Long Papers 8 + 2 (targeted acceptance below 30%); double-blind; English; in-person
-  presentation; at most two first-author papers per author; AI-written papers and
-  non-existing references desk-rejected. Paper kit and portal "available soon"
-  (待核实; CMT in 2025 and 2026).
-- Proceedings: ISCA Archive, open access, DOI prefix 10.21437, no author fee.
+- Time zone: the main call states none (待核实); the Industry Track (same dates) says 23:59
+  AoE. Show & Tell closes **9 Mar 2027** (AoE).
+- Format: regular papers 4 content pages (appendices included) + 2 pages for the AI-use
+  disclosure, references and acknowledgments; Long Papers 8 + 2 (targeted acceptance below
+  30%); abstract at most 1,000 characters; double-blind; English; in-person presentation.
+- Hard gates: 2027 LaTeX kit only; mandatory "Generative AI Use Disclosure" section; .bib
+  upload; at most two first-author papers per author; author list frozen at the deadline;
+  reviewing duty; AI-written papers and non-existing references desk-rejected.
+- Portal: Microsoft CMT, link "coming soon" on 2026-12-27. Supplementary ZIP at most 100 MB,
+  for review only.
+- Proceedings: ISCA Archive, open access, DOI prefix 10.21437; no publication charge mentioned on the 2027 pages.
 - History — Interspeech 2026: Sydney, 27 September – 1 October 2026, theme
   "Speaking Together"; portal 17 Jan · deadline 25 Feb · update 4 Mar · rebuttal
   24 Apr – 1 May · notification 5 Jun · camera-ready 19 Jun 2026; 4 + up to 2 pages;
@@ -144,12 +157,12 @@ INTERSPEECH-Skills/
 Three statement classes are kept distinguishable throughout the pack:
 
 1. **Verified Interspeech 2027 facts** — traceable to a numbered source in the
-   source map (the 9 Feb deadline, the 13–20 Apr rebuttal, the 4 + 2 format).
+   source map (the 9 Feb deadline, the 13–20 Apr rebuttal, the 4 + 2 format, the LaTeX-only rule).
 2. **Reported facts** — found only in secondary renderings and labeled as such
-   (none currently load-bearing after the 2026-11-24 direct re-read).
+   (none currently load-bearing after the 2026-12-27 direct re-read).
 3. **待核实 items** — unresolved at check time and phrased as questions, never as
-   facts (the 2027 paper kit and portal, abstract length, preprint rule, attachment
-   caps, review-form wording).
+   facts (the main-track time zone, the CMT link and form, the update-window scope,
+   rebuttal mechanics, registration tiers, review-form wording).
 
 If a skill states class-2/3 material as class 1, treat it as a bug and repair it
 against the live official pages.
@@ -160,7 +173,7 @@ against the live official pages.
   rotating local committees and Technical Program Chairs; nothing carries to San
   Antonio 2028 automatically — not the tracks, not the rebuttal, not the portal.
 - The first maintenance task each cycle is to re-open the primary URLs directly
-  (both conference sites answered direct fetches on 2026-11-24) and refresh
+  (the 2027 conference site answered direct fetches on 2026-12-27) and refresh
   [`resources/official-source-map.md`](resources/official-source-map.md).
 - New exemplars must be verified against the ISCA Archive per the recipe at the
   end of [`resources/exemplars/library.md`](resources/exemplars/library.md) —

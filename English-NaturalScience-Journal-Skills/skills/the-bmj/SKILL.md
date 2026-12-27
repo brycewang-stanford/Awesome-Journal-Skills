@@ -29,33 +29,37 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Randomised trials must be registered, CONSORT-compliant, and include a patient or public-involvement statement describing how patients contributed to design, conduct, or dissemination.
-- Systematic reviews require PRISMA adherence and PROSPERO registration; GRADE evidence profiling is expected; the review must add genuine synthesis beyond what existing reviews provide.
+- Trials must be registered prospectively, before the first participant is recruited (otherwise The BMJ will not consider them), CONSORT-compliant, and include a patient or public-involvement statement describing how patients contributed to design, conduct, or dissemination.
+- Systematic reviews require the PRISMA checklist and flowchart; give the registration number if the review was registered (e.g. PROSPERO), and GRADE is the preferred system where the paper rates evidence quality; the review must add genuine synthesis beyond what existing reviews provide.
 - Observational studies must follow STROBE; methods to address confounding (propensity score, instrumental variable, negative control, E-value) should be used and reported explicitly.
-- Open data is a strong editorial value: individual participant data sharing is encouraged for trials; data-availability statements must specify what is shared, where deposited, and under what conditions.
+- Open data is a requirement for trials: for clinical trials submitted since 1 May 2024, the anonymised individual participant data behind the results must be available at publication. All other research needs a data sharing statement, and sharing on reasonable request is acceptable there. Analysis code must be submitted with every research paper.
 - Statistical reporting standard: absolute effects, confidence intervals, NNT/NNH for trials; no sole reliance on p-values; adherence to the current CONSORT extension for the specific trial type (cluster, crossover, factorial, etc.).
 - Competing-interests disclosure and sponsor independence are scrutinised carefully; industry-funded studies must demonstrate statistical independence and full data access for authors.
 
 ## Structure & house style
 
-- The BMJ uses a structured abstract (objective, design, setting, participants, main outcome measures, results, conclusions); a "What is already known on this topic / What this study adds" box is required and must be genuinely specific.
-- The introduction is concise and anchored in the clinical or public-health problem; state the objective in the final sentence of the introduction.
-- The BMJ's Research article format runs shorter than some competitors; prioritise clarity over completeness and move secondary analyses to supplementary material.
-- Patient and public involvement must be reported in a dedicated section; describe who was involved, how, and what changed as a result.
-- Plain-language summary or lay abstract is expected and given editorial weight.
+- The BMJ uses a structured abstract (objectives, design, setting, participants, interventions where relevant, main outcome measures, results, conclusions, trial registration); a "What is already known on this topic / What this study adds" box is required and must be genuinely specific.
+- The introduction is concise (no more than three paragraphs) and anchored in the clinical or public-health problem; state the objective in the final sentence of the introduction.
+- There is no fixed word limit for Research articles, but authors must be concise and declare the main-text word count; the discussion should fit within a page and a half. Move secondary analyses to supplementary material.
+- Patient and public involvement must be reported in a dedicated subsection of the methods; describe who was involved, how, and what changed as a result, or state that nobody was involved.
+- Accepted papers must say how results were or will be disseminated to participants and patient communities. The research guidance read does not ask for a plain-language summary.
 - Figures should carry their own explanatory legends; data visualisation is valued; tables should not replicate figure content.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "The BMJ instructions for authors" and follow the current BMJ Publishing Group version.
-- Re-check article type and current word and abstract limits; confirm the "What is already known / What this study adds" box requirements.
+- Official author guidelines: https://www.bmj.com/about-bmj/resources-authors/article-types (read 2026-12-27).
+- Verified essentials for Research, as of that date:
+  - No fixed word limit; structured abstract of 250-300 words, up to 400 for a CONSORT or PRISMA style abstract; summary box with "What is already known on this topic" and "What this study adds".
+  - Fully open peer review: reviewers' names are disclosed to authors (https://www.bmj.com/about-bmj/resources-reviewers, read 2026-12-27).
+  - Required: data sharing statement, analysis code, transparency declaration by the guarantor, results disaggregated by sex and gender (or an explanation), and the protocol and statistical analysis plan for clinical trials. Tobacco-funded research is not considered.
+  - Research is open access, CC BY-NC by default and CC BY where the funder requires it. For papers submitted from 1 June 2026 the fee is GBP 6,260 / EUR 7,490 / USD 8,330, due on acceptance; waivers are exceptional and by direct request (https://www.bmj.com/about-bmj/resources-authors/forms-policies-and-checklists/copyright-open-access-and-permission-reuse, read 2026-12-27).
 - Confirm trial or review registration number and ethics approval reference are stated in the methods.
 - Submit the appropriate reporting-guideline checklist (CONSORT/PRISMA/STROBE/TRIPOD/STARD) as required.
 - Re-check data-sharing statement requirements and any repository deposition expectations.
 - Re-check the patient and public involvement reporting requirements in the current author instructions.
 - Confirm competing-interests declaration (all authors and patient contributors), funding and sponsor-independence statement, author contributions (ICMJE), and AI-use disclosure.
-- Re-check open-access/APC, licensing (BMJ has specific OA routes), and preprint policy.
+- Disclose any preprint on submission (preprints are allowed), and re-check the current APC.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -69,9 +73,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- No patient and public involvement statement, or a boilerplate statement that does not describe actual involvement.
+- A boilerplate patient and public involvement statement that does not describe actual involvement. (No involvement is acceptable if stated; if the statement is missing, editors will ask for it.)
 - CONSORT or PRISMA checklist missing; trial registration absent or registration number not cited in the methods.
-- Data-sharing statement absent or vague—stating "data available on reasonable request" without details increasingly fails the bar.
+- Data-sharing statement absent, or a clinical trial offering data only "on reasonable request" when the data must be available at publication.
 - Industry-sponsored study where authors lacked independent access to the full dataset or where statistical analysis was conducted solely by the sponsor.
 - "What this study adds" box that is generic and does not distinguish the study's specific contribution.
 - Observational study presented as causal without addressing confounding with appropriate methods or transparency.

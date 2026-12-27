@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat INLG as a language generation venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: natural language generation, evaluation, controllability, data-to-text, dialogue, and LLM generation.
-- Distinctive fingerprint for reviewer calibration: natural, language, generation, evaluation, controllability, data-to-text, dialogue, venue-specific, contribution, inlgmeeting, github.
-- Official anchor domain: inlgmeeting.github.io. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: natural, language, generation, evaluation, controllability, data-to-text, dialogue, venue-specific, contribution, inlgmeeting.
+- Official anchor domain: inlgmeeting.org (one subdomain per year, such as 2026.inlgmeeting.org). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,8 +43,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   association-for-computational-linguistics` (NAACL), `european-chapter-of-the-association-
   for-computational-linguistics` (EACL), `sigdial-conference-on-discourse-and-dialogue`
   (SIGDIAL), `joint-international-conference-on-computational-linguistics-language-resources-
-  and-evaluation` (LREC-COLING). Break ties by contribution type, evidence shape, reviewer
-  community, and the current official CFP from inlgmeeting.github.io.
+  and-evaluation` (LREC-COLING; LREC ran on its own in 2026). Break ties by contribution
+  type, evidence shape, reviewer community, and the current official CFP from inlgmeeting.org.
 
 ## What distinguishes this venue from its closest siblings
 
@@ -76,9 +76,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://inlgmeeting.github.io/
+- Newest published call: https://2026.inlgmeeting.org/calls.html (read 2026-12-27). The older `inlgmeeting.github.io` address still shows INLG 2022; use the per-year `inlgmeeting.org` site.
+- **Edition status:** INLG 2026 (19th, Utrecht, October 17-21, 2026) has met; direct submissions closed July 18, 2026. No INLG 2027 call was found on 2026-12-27, so the bullets below are **2026** rules.
+- **Length:** long papers 8 pages, short papers 4, plus unlimited ethics, supplementary-material statement, and references (one extra content page if accepted); demo papers 2 pages including references. ACL style files.
+- **Review:** double-blind. Papers with experimental results should carry a data availability statement. Dual submission to another conference was allowed if declared on the form.
+- **Tracks:** archival (ACL Anthology) and non-archival (work in progress as an abstract of at most 300 words, or papers published elsewhere).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: ARR/START/ACL Rolling Review or the current ACL-family submission portal, plus ACLPUB formatting when applicable.
+- Confirm the portal: OpenReview in 2026, by direct submission or by committing a paper already reviewed in ACL Rolling Review.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

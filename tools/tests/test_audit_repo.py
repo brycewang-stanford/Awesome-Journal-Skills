@@ -110,6 +110,28 @@ class TestHeroAssets(unittest.TestCase):
         self.assertEqual(errors, [])
 
 
+class TestUnroutedProfiles(unittest.TestCase):
+    def test_a_longer_slug_does_not_count_as_naming_a_shorter_one(self):
+        text = "| Materials | `nature-materials`, `chem` |"
+        self.assertEqual(
+            audit_repo.unrouted_profiles(text, ["chem", "nature", "nature-materials"]), ["nature"])
+
+
+class TestUnsafeYamlScalar(unittest.TestCase):
+    def test_values_a_strict_yaml_reader_rejects_or_truncates(self):
+        for bad in ("Use when judging KDD papers: per-review rebuttal", "Use when the title ends in:",
+                    "Use when ranking #1 and #2 venues", "[draft] use when", "- use when", "`x` use when",
+                    '"Use when" quoting starts and stops', "'It's here'"):
+            with self.subTest(bad=bad):
+                self.assertTrue(audit_repo.unsafe_yaml_scalar(bad))
+
+    def test_safe_values(self):
+        for ok in ("Use when targeting QJE at https://example.org/a:b or C#", "用于《经济研究》：选题与定位",
+                   '"Use when judging: a \\"hard\\" case #1"', "'It''s fine: really'", "Use when it's -5%, a:b"):
+            with self.subTest(ok=ok):
+                self.assertEqual(audit_repo.unsafe_yaml_scalar(ok), "")
+
+
 class TestOwnRepoUrls(unittest.TestCase):
     """Issue #21: install lines must not name repositories that were never created."""
 

@@ -12,6 +12,8 @@ Twelve agent skills for manuscripts targeted at **Academy of Management Annals (
 
 **Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
+**FT50:** on the list since the Financial Times revised it in April 2026 ([USC Libraries](https://libguides.usc.edu/blogs/marshall/financial-times-50), [McMaster University Library](https://libguides.mcmaster.ca/ft-top50); read 2026-12-27).
+
 ## Why a separate stack?
 
 | Annals constraint | What it forces |

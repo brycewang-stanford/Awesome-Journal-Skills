@@ -23,6 +23,8 @@ demanding statistics (effect sizes + confidence intervals, sample-size justifica
 disclosure), and the journal's **post-2024 open-science regime** — required open data and materials
 plus a graded **Research Transparency Statement**.
 
+**FT50:** on the list since the Financial Times revised it in April 2026 ([USC Libraries](https://libguides.usc.edu/blogs/marshall/financial-times-50), [McMaster University Library](https://libguides.mcmaster.ca/ft-top50); read 2026-12-27).
+
 ---
 
 ## What Is Psychological Science, and Why a Dedicated Stack?

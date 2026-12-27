@@ -7,7 +7,9 @@ description: Use when targeting Organization Studies (OS) or deciding whether a 
 
 ## Journal positioning
 
-Organization Studies (OS) is the flagship journal of the European Group for Organizational Studies (EGOS), published by SAGE, and the leading home for European organization theory. Its intellectual center is theoretical sophistication and qualitative depth: process theorizing, institutional theory, organizational discourse and sensemaking, practice perspectives, and critical approaches to organizations. OS rewards conceptual ambition and craft over technique; it is not an outlet for variance-model hypothesis testing or applied managerial prescriptions. The audience is organization theorists, many in the European tradition, so a paper must offer a genuine theoretical contribution to how we understand organizing.
+Organization Studies (OS) is the flagship journal of the European Group for Organizational Studies (EGOS), published by SAGE, and the leading home for European organization theory. Its intellectual center is theoretical sophistication and qualitative depth: process theorizing, institutional theory, organizational discourse and sensemaking, practice perspectives, and critical approaches to organizations. OS rewards conceptual ambition and craft over technique. Its scope statement welcomes qualitative, quantitative and mixed methods, but regressions without a real organization-theory contribution, or applied managerial prescriptions, are a poor fit. Since June 2025 it no longer takes conceptual or review papers without empirical data. The audience is organization theorists, many in the European tradition, so a paper must offer a genuine theoretical contribution to how we understand organizing.
+
+**FT50 status.** Organization Studies left the Financial Times FT50 list in the April 2026 revision (per the [USC](https://libguides.usc.edu/blogs/marshall/financial-times-50) and [McMaster](https://libguides.mcmaster.ca/ft-top50) library guides, read 2026-12-27). If your school counts FT50 papers, check which version of the list it uses.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the EGOS / Organization Studies / SAGE site and the submission system.
 
@@ -23,7 +25,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Process and practice theorizing; institutional theory and institutional work; organizational identity, sensemaking, and discourse.
 - Critical management and organization studies; power, control, and the politics of organizing.
 - Qualitative, ethnographic, historical, and interpretive research with theoretical ambition.
-- Conceptual papers that develop or reorient organization theory in the European tradition.
+- Theory-building that develops or reorients organization theory in the European tradition, drawing on empirical data; papers with no data belong at Organization Theory.
 
 ## Method & evidence bar
 
@@ -42,9 +44,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Organization Studies submission guidelines / SAGE author guidelines" and follow the current version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style, and any essay/conceptual article-type rules.
-- Re-check current open-science, data-transparency (as appropriate for qualitative work), and AI-use disclosure policies.
+- Official author guidelines: https://journals.sagepub.com/author-instructions/OSS (the live page refuses automated reads; length, review and format rules checked 2026-11-24 through a search rendering, as recorded in the depth pack's source map; the empirical-only rule read the same way on 2026-12-27).
+- Verified essentials, as of those dates:
+  - Since June 2025 research articles must draw on empirical data; conceptual, theoretical or review papers without data are directed to the sister journal Organization Theory.
+  - Research articles: at most 13,000 words including references and appendices; unstructured abstract of at most 300 words; at least 5-7 keywords, four from the journal's ScholarOne list.
+  - Double-anonymized review; a separate title page carries the ethics, consent, conflict-of-interest, funding and data-availability statements.
+  - APA 7th edition references, without exceptions, since 14 August 2025.
+- For the full workflow install `organization-studies-skills`.
+- The author page still lists short formats arranged with the Editors-in-Chief first: "X and Organization Studies" essays (at most 7,500 words including references) and Agora opinion pieces (search rendering, 2026-12-27). The EGOS scope page (https://www.egos.org/organization_studies/aims_and_scope) still shows the older wording that accepts conceptual articles; follow the SAGE page.
+- Not verified: the open-access charge and the current AI-use policy. Special-issue calls can set their own rules.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -57,7 +65,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- A variance-model, hypotheses-and-regressions study with no process/interpretive theorizing.
+- A purely conceptual, theoretical, or review paper with no empirical data (not accepted since June 2025).
+- A variance-model, hypotheses-and-regressions study with no real organization-theory contribution.
 - An applied or managerial-prescription paper with no theoretical contribution.
 - Rich data with thin or generic theory; or critical claims that are polemical rather than scholarly.
 - A US-style empirical paper that ignores the European organization-theory conversation.
@@ -66,7 +75,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - US-style theory-driven hypothesis testing → `academy-of-management-journal`; sociology-of-organizations craft at top selectivity → `administrative-science-quarterly`.
 - Multidisciplinary org theory including computational/quantitative → `organization-science`; theory-development with pluralistic methods → `journal-of-management-studies`.
-- Pure conceptual theory → `academy-of-management-review`; integrative review → `academy-of-management-annals`.
+- Pure conceptual theory → Organization Theory (the EGOS/SAGE sister journal, no profile in this bundle) or `academy-of-management-review`; integrative review → `academy-of-management-annals`.
 - Interdisciplinary critical/qualitative social science of work → `human-relations`; broad management empirics → `journal-of-management-en`; strategy → `strategic-management-journal`; entrepreneurship → `entrepreneurship-theory-and-practice`.
 
 ## Output format
@@ -77,6 +86,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is the org-theory contribution + qualitative craft at OS's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / length / references / article type / AI disclosure>
+[Official items to re-check] <submission system / length / APA 7 / empirical-only rule / title-page statements>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

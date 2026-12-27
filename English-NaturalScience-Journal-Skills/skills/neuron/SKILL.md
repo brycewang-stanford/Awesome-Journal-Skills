@@ -40,16 +40,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - STAR Methods mandatory; key resources table covering antibodies, mouse lines, viral constructs, software/analysis code.
 - Declarative title stating the circuit, cell type, mechanism, or computation discovered; avoid descriptive or question titles.
-- Structured abstract with highlights/in-brief box per Cell Press standard.
+- Summary: one unstructured paragraph of 150 words or fewer; Highlights and an eTOC blurb are supplied with the final files.
 - Main figures should be organized as a conceptual progression: establish the behavioral or physiological phenomenon, identify the circuit/cellular basis, perturb causally, explain mechanistically.
-- Graphical abstract standard; source data for all quantitative panels required.
+- A graphical abstract is optional.
 - The introduction grounds the study in the neuroscience conceptual question — not a disease burden statistic — and closes with an explicit statement of what the paper establishes.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search "Neuron author information" on the Cell Press site and follow the current version.
-- Re-check article types (Article, Short Article, Brief Communication, Resource, Review), length and figure limits, and supplemental policy.
+- Official author guidelines: https://www.cell.com/neuron/information-for-authors (cell.com refuses automated reads of this page; read 2026-12-27 as an archive snapshot of 2025-08-05, plus a search rendering of https://www.cell.com/neuron/information-for-authors/article-types).
+- Verified essentials (from the Final File Requirements PDF, URL time stamp 2026-09-22, https://www.cell.com/pb-assets/journals/EM/MasterFFCs/NEURONFFC-1790092541750.pdf, read directly 2026-12-27):
+  - Article: no more than 7,000 words and 8 figures and/or tables. Report: 4,000 words and 4. STAR Methods, references, and supplemental video and Excel table legends are excluded from the count.
+  - Required sections: Resource Availability (Lead Contact, Materials Availability, Data and Code Availability), Author Contributions, Declaration of Interests, STAR Methods with a Key Resources Table; a generative-AI declaration if AI was used in writing.
+  - Final files add 3-4 Highlights (85 characters each) and an eTOC blurb (50 words or fewer). Do not use "new" or "novel" as priority claims.
+  - Search renderings of official pages: NeuroResource follows the 7,000-word / 8-item limit; the open-access charge was listed at USD 10,400. The review-anonymity model was not verified.
+- Re-check article types (Article, Report, and NeuroResource for primary work; Perspective, Primer, NeuroView, and others), length and figure limits, and supplemental policy.
 - Confirm STAR Methods and key resources table requirements.
 - Re-check animal ethics (IACUC/equivalent) and human-subjects (IRB/equivalent) approval and consent documentation.
 - Verify electrophysiology and imaging raw-data deposition requirements (e.g., DANDI Archive, OSF, institutional repositories).
@@ -72,13 +77,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Circuit study that identifies a correlation between neural activity and behavior but lacks causal intervention.
 - Exclusively molecular/cellular study in a neuronal context with no connection to circuit function, animal behavior, or disease mechanism.
 - Clinical neuroscience or neuroimaging study without a mechanistic neural circuit or cellular anchor.
-- Methods or tool paper where the advance is the technology rather than the neuroscience insight — better suited to `nature-methods` or `nature-neuroscience` technical advances.
+- Methods or tool paper submitted as a regular Article when the advance is the technology rather than the neuroscience insight — use Neuron's NeuroResource format (technology, methods, and resources) or consider `nature-methods`.
 
 ## Re-routing decision
 
 - Equally strong mechanism but narrower subfield scope → `nature-neuroscience` (slightly more tolerant of single-level excellence within systems or cellular neuroscience).
 - Paradigm-shifting advance spanning neuroscience and a broader biological question → `cell` or `science`.
-- Technically excellent circuits or imaging method as the primary advance → `nature-methods`.
+- Technically excellent circuits or imaging method as the primary advance → Neuron's own NeuroResource format, or `nature-methods`.
 - Solid mechanistic study below Neuron's significance bar → `elife`, `plos-biology`, Journal of Neuroscience, or Current Biology (`current-biology`).
 
 ## Output format

@@ -39,8 +39,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in systems
   flagship and the author can say why SOSP reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-conference-on-recommender-
-  systems` (RecSys), `acm-symposium-on-user-interface-software-and-technology` (UIST),
+- Closest roster neighbors to compare before final routing: `eurosys` (EuroSys),
+  `architectural-support-for-programming-languages-and-operating-systems` (ASPLOS),
   `usenix-symposium-on-operating-systems-design-and-implementation` (OSDI), `usenix-symposium-
   on-networked-systems-design-and-implementation` (NSDI). Break ties by contribution type,
   evidence shape, reviewer community, and the current official CFP from sigops.org.
@@ -69,9 +69,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://sigops.org/s/conferences/sosp/
+- Official call: https://sigops.org/s/conferences/sosp/2026/cfp.html (depth-pack source map, verified 2026-12-27); series home: https://sigops.org/s/conferences/sosp/
+- Verified essentials, as of 2026-12-27:
+  - SOSP 2026 (Prague) is the latest published call and has met. SIGOPS lists Vancouver as the SOSP 2027 site (https://www.sigops.org/newsletter-issue/3952/), but no 2027 call, dates or rules were posted. SOSP has been annual since 2024.
+  - SOSP 2026 rules: at most 12 pages of technical content, references not counted; `\documentclass[sigplan,10pt]{acmart}` recommended.
+  - SOSP 2026 review was double-blind; the author response corrects factual errors and answers reviewer questions, ideally in under 500 words, with no new experiments.
+  - SOSP 2026 had an abstract registration deadline (March 26 AoE) before the paper deadline (April 1 AoE).
+- For the full workflow install `sosp-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Review workflow and portal: HotCRP in 2026; optional post-acceptance artifact evaluation through https://sysartifacts.github.io/. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

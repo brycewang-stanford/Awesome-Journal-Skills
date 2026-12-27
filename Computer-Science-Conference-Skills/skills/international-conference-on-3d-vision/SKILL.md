@@ -69,9 +69,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://3dvconf.github.io/
+- Official author guidelines: https://3dvconf.github.io/2027/author-guidelines/ and dates: https://3dvconf.github.io/2027/dates/ (read 2026-12-27)
+- Verified for 3DV 2027 only (14th edition, Thessaloniki, April 6-9, 2027):
+  - The paper deadline has passed (August 28, 2026). The Nectar Track, which includes a session for strong papers already accepted at other top venues, is open until February 15, 2027 (https://3dvconf.github.io/2027/call-for-nectar-track).
+  - Up to 8 pages including figures and tables, plus pages of references only; abstract at most 4,000 characters. Over-length, off-template or non-anonymous papers are rejected without review.
+  - Double-blind with three reviews. Rebuttal is by invitation only: reviewers and area chairs may ask for a short response.
+  - Code goes in the supplementary zip; links to anonymous GitHub repositories or project pages are not allowed. Each submission names an author who will review.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Portal: OpenReview for 3DV 2027; submissions and reviews stay private. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

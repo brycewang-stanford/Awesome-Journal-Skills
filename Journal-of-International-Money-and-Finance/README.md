@@ -11,9 +11,9 @@
 | **Publisher** | Elsevier |
 | **Founded** | 1982 |
 | **ISSN** | 0261-5606 (print) · 1873-0639 (online) |
-| **Frequency** | Bimonthly |
+| **Frequency** | 10 issues/year |
 | **Official** | [sciencedirect.com](https://www.sciencedirect.com/journal/journal-of-international-money-and-finance) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-international-money-and-finance`](../English-SocialScience-Journal-Skills/skills/journal-of-international-money-and-finance/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

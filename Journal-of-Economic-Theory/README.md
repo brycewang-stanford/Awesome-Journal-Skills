@@ -11,9 +11,9 @@
 | **Publisher** | Elsevier |
 | **Founded** | 1969 |
 | **ISSN** | 0022-0531 (print) · 1095-7235 (online) |
-| **Frequency** | Bimonthly |
+| **Frequency** | 8 issues/year |
 | **Official** | [sciencedirect.com](https://www.sciencedirect.com/journal/journal-of-economic-theory) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-economic-theory`](../English-SocialScience-Journal-Skills/skills/journal-of-economic-theory/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

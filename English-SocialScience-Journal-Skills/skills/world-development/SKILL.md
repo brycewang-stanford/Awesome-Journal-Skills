@@ -40,15 +40,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The introduction should frame a development problem, its policy stakes, and the specific gap the paper fills for a multidisciplinary audience.
 - State the contribution in substantive development terms and connect findings to policy or practice without overclaiming causality.
 - Engage literatures beyond economics where relevant; signpost the disciplinary lens clearly.
-- Abstracts and keywords are used for an interdisciplinary readership; check current structured-abstract and keyword conventions.
+- Write a concise, factual abstract with keywords and highlights for an interdisciplinary readership (limits below).
 - Online appendices carry secondary material; figures and tables should be legible to non-specialists.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "World Development submission guidelines / guide for authors" and follow the current Elsevier version, not a third-party copy.
-- Re-check word/figure limits, abstract and keyword format, reference style, declaration of interests, and any structured-abstract requirement.
-- Re-check the current research-data and code availability policy, ethics/IRB and informed-consent expectations for human-subjects fieldwork.
+- Official author guidelines: https://www.sciencedirect.com/journal/world-development/publish/guide-for-authors (verified 2026-12-27 in the `World-Development-Skills` source map; the live page refuses automated reads, so it was read through search renderings and archive snapshots).
+- Verified essentials, as of that date:
+  - Double-anonymized review: upload the title page and the anonymized manuscript as separate files in Editorial Manager.
+  - Regular papers run 4,500 to about 10,000 words, excluding abstract, references, endnotes, figures, and tables; Development Reviews run 10,000 to 15,000, with a 500-word abstract for Associate Editor review. Regular-paper abstract at most 250 words, with 3-6 keywords. Highlights: 3-5, each at most 125 characters not counting spaces (from the February 2024 archived guide and a 2026-06-28 reading; not confirmed in the current guide, so check it).
+  - State data availability at submission, and declare any AI use in preparing the manuscript in a section before the reference list (basic grammar, spelling, and reference checkers are exempt). Revised empirical, simulation, and experimental papers must supply data and code; raise proprietary-data limits with the editors at first submission.
+  - Optional open access: USD 4,910 before tax (home page as archived 2026-10-17). No submission fee is mentioned in the pages read.
+- For the full workflow install `world-development-skills`.
+- Re-check the ethics/IRB and informed-consent requirements for human-subjects fieldwork, which were not verified here.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -71,7 +76,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Strong development economics with sharp identification → `journal-of-development-economics` or `world-bank-economic-review`; broader top-5 general interest → `american-economic-review`.
 - Open-economy macro / crises / capital flows in developing countries → `imf-economic-review` or `journal-of-international-economics`.
-- Public-policy-facing applied economics → `journal-of-public-economics` or `economic-policy`.
+- Public-policy-facing applied economics → `journal-of-public-economics` or `aej-economic-policy`; `economic-policy` takes commissioned papers only.
 - Spatial / regional / agglomeration framing → `journal-of-economic-geography`.
 
 ## Output format

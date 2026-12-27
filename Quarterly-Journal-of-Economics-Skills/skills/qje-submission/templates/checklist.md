@@ -58,7 +58,7 @@ submission URL, current anonymization rules) on the official journal page.
 ## 8. Submission system & files
 
 - [ ] Submitting through Editorial Express (confirm current URL)
-- [ ] Confirmed no submission fee is due (none stated on the official pages)
+- [ ] Submission fee checked on the official Instructions to Authors: none stated before January 2027; from January 2027, $200 standard, $100 if all authors are at institutions in middle- or low-income countries, free if all are in low-income countries; nonrefundable, and paid on a separate site before editors consider the paper
 - [ ] Manuscript PDF + separate online appendix + concise cover letter staged
 - [ ] First page gives title, contributor names, corresponding author's address/email, and total word count (QJE does not ask for anonymization); funding/acknowledgments in the first footnote
 - [ ] Suggested / excluded referees prepared (expert, fair, conflict-free)

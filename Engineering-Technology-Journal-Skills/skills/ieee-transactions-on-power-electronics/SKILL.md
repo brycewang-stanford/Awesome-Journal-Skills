@@ -61,8 +61,8 @@ IEEE Transactions on Power Electronics author information and submission system.
 
 ## Structure & house style
 
-- IEEE format; TPEL publishes full **Papers** and shorter **Letters** — match scope to
-  the article type and re-check current definitions and limits on the live guide.
+- IEEE format; TPEL publishes full **Papers** and shorter **Letters**, and welcomes
+  review, tutorial and survey articles — match scope to the article type and re-check current definitions and limits on the live guide.
 - The introduction motivates the conversion problem and positions against prior
   topologies/control; the analysis derives the operating principle before the
   experiment validates it.
@@ -76,8 +76,16 @@ IEEE Transactions on Power Electronics author information and submission system.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center anchors,
   then cite the current Transactions on Power Electronics page you checked.
-- Search the live site for "IEEE Transactions on Power Electronics information for
-  authors" and follow the current submission-system version.
+- Official author guidelines:
+  https://www.ieee-pels.org/publications/transactions-on-power-electronics/ (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Single-blind review; submission through the IEEE Author Portal. Every submission needs a primary
+    e-mail address tied to an institution or IEEE, or it is not reviewed.
+  - Regular papers up to 10 pages, then $200 per extra page; Letters must be 4 pages.
+  - Experimental results from a full-hardware setup are generally required; relying on
+    hardware-in-the-loop alone has to be justified explicitly.
+  - Papers without demonstrated power-electronics content (device physics, magnetic materials, machine
+    theory, single-application work) may be summarily rejected.
 - Re-check article types (Paper vs. Letter), length/overlength policy, and the IEEE
   template.
 - Confirm expectations for experimental validation, measured-data reporting, and any
@@ -121,7 +129,7 @@ IEEE Transactions on Power Electronics author information and submission system.
 [Conversion advance] <the topology/control idea and the metric it improves>
 [Hardware validation] <prototype + measured results present? benchmarked?>
 [Top risk] <the single most likely reason for rejection>
-[Article type] Paper / Letter
+[Article type] Paper / Letter / Review
 [Official items to re-check] <article type / length / experimental-validation / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

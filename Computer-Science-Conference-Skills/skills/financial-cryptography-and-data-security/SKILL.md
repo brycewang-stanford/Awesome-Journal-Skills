@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat FC as a financial security venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: financial cryptography, blockchain, digital assets, payment systems, economics, and security.
-- Distinctive fingerprint for reviewer calibration: financial, cryptography, blockchain, digital, assets, payment, economics, security, venue-specific, contribution, fc26, ifca.
-- Official anchor domain: fc26.ifca.ai. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: financial, cryptography, blockchain, digital, assets, payment, economics, security, venue-specific, contribution, fc27, ifca.
+- Official anchor domain: fc27.ifca.ai (each edition has its own subdomain). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -71,9 +71,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://fc26.ifca.ai/
+- Official call: https://fc27.ifca.ai/cfp.html (FC 2027, read 2026-12-27).
+- Verified essentials, FC 2027 (31st edition, Barbados, 8-12 February 2027), as of that date:
+  - The paper deadline has passed (24 September 2026, notification 12 November). No FC 2028 call was found; the co-located workshops have their own calls.
+  - Springer LNCS format, three paper types: regular (15 pages plus references and appendices), short (8 pages plus references, no appendices, title starting "Short Paper:"), and systematization of knowledge (20 pages plus references and appendices, title starting "SoK:").
+  - Submissions must be anonymous, and failure to anonymize is grounds for desk rejection; public preprints (ePrint, arXiv) are allowed.
+  - Each accepted paper needs at least one registration at the general or academic rate and an IFCA copyright form; open access is optional for an extra publisher fee. For 2027, posters were chosen only by referral from the main track.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current security-conference CFP, ethics/disclosure policy, artifact policy, and submission system.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses FC's bar, compare against `ieee-symposium-on-security-and-privacy` / `usenix-security-symposium` / `acm-conference-on-computer-and-communications-security` / `network-and-distributed-system-security-symposium`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses FC's bar, compare against `acm-asia-conference-on-computer-and-communications-security` / `european-symposium-on-research-in-computer-security` / `privacy-enhancing-technologies-symposium` / `annual-computer-security-applications-conference`; the four security flagships are a step up, not a fallback. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

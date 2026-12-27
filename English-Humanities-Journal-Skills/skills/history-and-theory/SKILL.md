@@ -1,24 +1,24 @@
 ---
 name: history-and-theory
-description: Use when targeting History and Theory or deciding whether a philosophy-of-history, historiography, or historical-method manuscript fits this venue. Encodes the journal's meta-level theoretical bar, its historiographical and conceptual expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting History and Theory or deciding whether a philosophy-of-history, historiography, or historical-method manuscript fits this venue. Encodes the journal's meta-level theoretical bar, its historiographical and conceptual expectations, house style and submission norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # History and Theory (history-and-theory)
 
 ## Journal positioning
 
-History and Theory, published for Wesleyan University (Wiley), is the leading venue for
-the philosophy of history, historical theory, historiography, and the epistemology and
-method of history. It is a **meta-level** journal: its object is not the past itself but
-historical thinking — how historians explain, narrate, periodize, represent, and justify
-claims about the past, and what concepts and methods underwrite that practice. Its
-defining expectation is an original **theoretical or methodological argument** that
-advances debate about historical knowledge, engaging the relevant theoretical literature
-with philosophical care. A straightforward archival case study with no theoretical or
-methodological stake is a misfit here, however accomplished as empirical history. This
-skill is a **fit / venue-selection / re-framing** aid. It does not replace the journal's
-current submission guidelines. Before submitting, re-check the live History and Theory
-author instructions and style guide.
+History and Theory, published at Wesleyan University by Wiley, is the leading venue for the
+philosophy of history, historical theory, historiography, and the epistemology and method of
+history. It is a **meta-level** journal: its object is not the past itself but historical
+thinking — how historians explain, narrate, periodize, represent, and justify claims about
+the past, and what concepts and methods underwrite that practice. Its defining expectation
+is an original **theoretical or methodological argument** that advances debate about
+historical knowledge, engaging the relevant theoretical literature with philosophical care.
+A straightforward archival case study with no theoretical or methodological stake is a
+misfit here, however accomplished as empirical history. This skill is a **fit /
+venue-selection / re-framing** aid. It does not replace the journal's current submission
+guidelines. Before submitting, re-check the live History and Theory author instructions and
+style guide.
 
 ## When to trigger
 
@@ -61,12 +61,13 @@ author instructions and style guide.
 
 ## Structure & house style
 
-- Long-form scholarly article sustaining a theoretical argument; defer exact word limits
-  and article types (articles, review essays where offered) to the live guide.
-- Chicago notes-and-bibliography style with full footnotes; footnotes carry qualification
-  and secondary dialectic.
-- Double-blind review: anonymize the manuscript — self-identifying citations and
-  acknowledgements — per current policy.
+- Long-form scholarly article sustaining a theoretical argument; there is no formal word limit,
+  but successful articles generally run 8,000-10,000 words including notes.
+- The journal's own style guide governs, with the Chicago Manual of Style (18th ed.) for points
+  it does not cover; notes carry qualification and secondary dialectic.
+- Do not anonymize by default: the instructions ask for the title and all authors' names and
+  contact information at the start of the manuscript. The journal's author pages do not state the
+  review model; ask the editorial office if you need anonymous review.
 - Prose is precise and economical; technical or philosophical apparatus is used only where
   it earns its keep, and non-English theory is quoted and translated per policy.
 - Any historical illustrations or figures, where used, follow the journal's permissions
@@ -77,11 +78,14 @@ author instructions and style guide.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Wesleyan / Wiley anchors, then
   cite the current History and Theory page you checked.
-- Search the live site for "History and Theory submission guidelines" and follow the
-  current version.
-- Re-check article types (articles, review essays), word limits, the Chicago footnote
-  form, and the abstract requirement.
-- Confirm anonymization requirements for double-blind review.
+- Official author guidelines: https://www.historyandtheory.org/articles (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Submit a Word document or PDF by email to the editorial office, with the cover letter in the
+    body of the email; figures and tables sit in the manuscript near their discussion.
+  - Include a 200- to 300-word abstract and 6-8 keywords.
+  - Review essays (4,000-6,000 words) are typically not considered unsolicited; prospective
+    reviewers send a CV (https://www.historyandtheory.org/reviewessays).
+- Re-check length guidance, the downloadable style guide, and the abstract requirement.
 - Re-check the translation policy for non-English theoretical sources and any image
   permissions.
 - Re-check competing-interest, funding (if applicable), prior-presentation/preprint, and
@@ -96,7 +100,7 @@ author instructions and style guide.
 - [ ] The theoretical debate the piece enters and how it advances it are named explicitly.
 - [ ] Any historical examples do argumentative work and do not substitute for the argument.
 - [ ] Engagement with the theoretical literature is current, fair, and non-padding.
-- [ ] The manuscript is anonymized and follows Chicago footnotes and any abstract requirement.
+- [ ] The manuscript carries author names/contacts as instructed, follows the journal style guide, and has its abstract and keywords.
 
 ## Common desk-reject triggers
 
@@ -123,6 +127,6 @@ author instructions and style guide.
 [Argument] <the theoretical/methodological thesis in one line>
 [Sources/historiography] <does the conceptual rigor + positioning clear the meta-level bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <word limit / Chicago style / anonymization / translation / preprint policy>
+[Official items to re-check] <length / journal style guide / review model / translation / preprint policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

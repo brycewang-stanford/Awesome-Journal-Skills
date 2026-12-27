@@ -36,15 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the question, the contribution, the approach, and the headline result, and explains why a general economics reader should care.
 - Make the contribution explicit against the relevant literature; "first to study X in context Y" is not enough on its own.
-- The journal uses an abstract and JEL codes; an online appendix carries robustness, derivations, and secondary results.
+- JEL codes are entered in Editorial Express; appendices carrying robustness, derivations, and secondary results go in the same single PDF as the main text at submission (say whether each is meant for online or print; accepted appendices are published online by default).
 - Exhibits are clean and self-contained; the central result should be legible from one table or figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "The Economic Journal submission guidelines / author instructions" and follow the current Royal Economic Society / Oxford University Press version, not a third-party broker's copy.
-- Re-check formatting, abstract/JEL codes, reference style, anonymization expectations, the online-appendix policy, and the data & code availability requirements.
-- Re-check the current replication/data-deposit expectation and any RES-membership or submission routes on the editorial system.
+- Official author guidelines: https://academic.oup.com/ej/pages/general_instructions, with the [RES submission-fee policy](https://res.org.uk/submission-fee-policy/) and the [EJ Data Editor site](https://ejdataeditor.github.io/before.html) (all read 2026-12-27).
+- Verified essentials, as of that date:
+  - Single-blind review, so do not anonymize; an editor screens first, then usually two independent reviewers. Submit one PDF, appendices included but cover letter separate, through Editorial Express.
+  - No length limit is stated for full papers; the short-paper route is under 6,000 words with 5 exhibits. The 100-word abstract cap comes from the guide for accepted authors, not the submission instructions.
+  - Acknowledge research funding, and declare conflicts of interest or state that there are none. Human- or animal-subject research needs the IRB approval date and number in the acknowledgments. Empirical, experimental, and numerical papers pass reproducibility checks before acceptance; request data exemptions at first submission.
+  - Fee per new submission, before 20% VAT: GBP 248 for non-members, GBP 113 for RES Tier B-D members and Fellows, GBP 50 for student, Tier A, and unemployed members. No refund on desk rejection; resubmissions are free.
+- For the full workflow install `economic-journal-skills`.
+- Re-check fees and the data policy on the live pages just before submitting.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the identification / theory clear EJ's general-interest bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / JEL / anonymization / online appendix / replication>
+[Official items to re-check] <submission system / fee / JEL / single PDF with appendices / replication>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

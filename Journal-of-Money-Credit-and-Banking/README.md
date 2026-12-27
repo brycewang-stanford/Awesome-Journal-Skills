@@ -8,12 +8,12 @@
 | At a glance | |
 |---|---|
 | **Field** | Economics (money & banking) |
-| **Publisher** | Wiley (for the Ohio State University Department of Economics) |
+| **Publisher** | Wiley (for The Ohio State University) |
 | **Founded** | 1969 |
 | **ISSN** | 0022-2879 (print) · 1538-4616 (online) |
-| **Frequency** | 7 issues/year |
+| **Frequency** | 7 issues/year per Ohio State; the 2026 volume has 8 numbered issues |
 | **Official** | [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/journal/15384616) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-money-credit-and-banking`](../English-SocialScience-Journal-Skills/skills/journal-of-money-credit-and-banking/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

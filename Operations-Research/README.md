@@ -9,12 +9,12 @@
 |---|---|
 | **Field** | Operations Research |
 | **Publisher** | INFORMS (Institute for Operations Research and the Management Sciences) |
-| **Founded** | 1952 |
+| **Founded** | 1952 (as *Journal of the Operations Research Society of America*) |
 | **ISSN** | 0030-364X (print) · 1526-5463 (online) |
 | **Frequency** | Bimonthly |
 | **Standing** | SSCI · FT50 · UTD24 · ABS 4★ |
 | **Official** | [pubsonline.informs.org](https://pubsonline.informs.org/journal/opre) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`operations-research`](../English-SocialScience-Journal-Skills/skills/operations-research/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

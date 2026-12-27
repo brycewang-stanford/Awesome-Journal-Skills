@@ -9,7 +9,7 @@ an SE reviewer's audit, packaging the double-anonymous HotCRP submission with
 its open-science obligations, navigating the Accept / Major Revision / Reject
 decision model, and delivering the camera-ready plus ACM-badged artifact.
 
-Official basis first checked on 2026-07-08 and **re-verified 2026-11-24**
+Official basis first checked on 2026-07-08 and **re-verified 2026-12-27**
 against the live pages: the ICSE 2028 Research Track call, Q&A and organizing
 committee, the ICSE 2027 research-track, NIER, Journal-first, artifact-
 evaluation and open-science pages, the ICSE 2026 conference records, and the
@@ -25,11 +25,13 @@ in the skills — and most of the mistakes made by authors arriving from ML
 conferences or from SE journals:
 
 - **One cycle, one chance.** ICSE 2028 runs a single submission cycle
-  (mandatory abstract June 24, paper July 1, 2027, AoE), as ICSE 2027 did —
-  after the two-cycle 2025/2026 model. Missing the deadline costs a year.
-- **Major Revision is a real decision.** First decisions (October 21, 2027)
+  (mandatory abstract June 23, paper June 30, 2027, AoE), as ICSE 2027 did —
+  after the two-cycle 2025/2026 model. Missing the deadline costs a year. These
+  dates replace this pack's 2026-11-24 reading (June 24 / July 1), so reopen the
+  call before relying on them.
+- **Major Revision is a real decision.** First decisions (October 22, 2027)
   are Accept, Major Revision, or Reject; MR papers revise in about four weeks
-  (due November 18) for a terminal December 19 decision. In ICSE 2026, most
+  (due November 19) for a terminal December 20 decision. In ICSE 2026, most
   accepted papers — 189 of 321 — arrived through Major Revision.
 - **Early rejection and reciprocal reviewing (new in 2028).** Papers whose
   initial reviews are all negative are rejected before the response phase;
@@ -59,7 +61,7 @@ conferences or from SE journals:
 | Skill | What it does |
 | --- | --- |
 | [`icse-topic-selection`](skills/icse-topic-selection/SKILL.md) | Apply the two-question fit test and route between the research track, NIER/SEIP/SEIS/Demos, FSE/ASE/ISSTA/MSR/ICSME, and the journal-first path. |
-| [`icse-workflow`](skills/icse-workflow/SKILL.md) | Run the single-cycle year backward from July 1, 2027, through September response, October decisions, the November sprint, and May 2028 in Hawaii. |
+| [`icse-workflow`](skills/icse-workflow/SKILL.md) | Run the single-cycle year backward from June 30, 2027, through the September 28 – October 1 response, October decisions, the November sprint, and May 2028 in Hawaii. |
 | [`icse-writing-style`](skills/icse-writing-style/SKILL.md) | Build the empirical-SE paper skeleton: RQ contracts, practitioner-grounded motivation, a threats section that isn't boilerplate, ten-page compression. |
 | [`icse-related-work`](skills/icse-related-work/SKILL.md) | Sweep the five literature lanes across ACM DL/IEEE Xplore/dblp, write delta-first positioning, and keep self-citations double-anonymous. |
 | [`icse-experiments`](skills/icse-experiments/SKILL.md) | Match evidence to claim shape: real subjects, fair baselines, SE-standard statistics and effect sizes, qualitative rigor, contamination-aware LLM ablations. |
@@ -132,7 +134,7 @@ ICSE-Skills/
 3. **While writing** — `icse-writing-style` for the body against the worked
    example, `icse-supplementary` for the body/package split,
    `icse-related-work` for positioning.
-4. **Deadline weeks** — abstract registered before June 24, then
+4. **Deadline weeks** — abstract registered before June 23, then
    `icse-submission` end to end on the final PDF and package.
 5. **After submission** — `icse-review-process` to calibrate expectations,
    `icse-author-response` for September and any November sprint, then
@@ -144,12 +146,12 @@ ICSE-Skills/
 - ICSE 2028 is the **50th** edition: Hilton Waikoloa Village, Hawaii, **April
   29 – May 7, 2028** (main conference May 3–5). General Chair Rick Kazman;
   Program Co-Chairs Yuanfang Cai and Lars Grunske.
-- Research track: single cycle; abstract (mandatory) June 24, 2027; paper
-  July 1, 2027; both 23:59:59 AoE; HotCRP site "available soon" (待核实).
-- Pipeline: author response September 24–26, 2027 · notification October 21,
-  2027 · Major Revision due November 18, 2027 · camera-ready (direct accepts)
-  November 25, 2027 · final MR decision December 19, 2027 · MR camera-ready
-  January 26, 2028.
+- Research track: single cycle; abstract (mandatory) June 23, 2027; paper
+  June 30, 2027; both 23:59:59 AoE; HotCRP site "available soon" (待核实).
+- Pipeline: author response September 28 – October 1, 2027 (posted as
+  "3 days") · notification October 22, 2027 · Major Revision due November 19, 2027 · camera-ready (direct accepts)
+  November 25, 2027 · final MR decision December 20, 2027 · MR camera-ready
+  January 28, 2028.
 - Format: ACM Primary Article Template (`sigconf,review,anonymous`) · main
   text ≤ 10 pages including figures/tables/appendices · +2 reference-only
   pages · camera-ready gets one extra main-text page.
@@ -168,7 +170,7 @@ keep them distinguishable:
 
 1. **Verified 2028-cycle facts** — carry dates/budgets and trace to a
    numbered source in the source map (e.g., the 10+2 page model, the
-   July 1, 2027 deadline, the five criteria definitions).
+   June 30, 2027 deadline, the five criteria definitions).
 2. **Reported facts** — read only via secondary renderings and labeled as
    such (e.g., the ICSE 2026 acceptance statistics, pending confirmation
    against the proceedings front matter).
@@ -185,7 +187,7 @@ voice, treat it as a bug and fix it against the live official pages.
   its structure per edition — including the number of submission cycles
   (changed between 2026 and 2027) and the template (ACM → IEEE → ACM across
   2026–2028) — so verify both before anything else each year.
-- Items unverifiable on 2026-11-24 are marked 待核实 in the source map —
+- Items unverifiable on 2026-12-27 are marked 待核实 in the source map —
   notably the 2028 HotCRP URL, the 2028 Open Science policy page,
   reciprocal-reviewer eligibility, the 2028 NIER/journal-first/artifact
   calls, author-response format, and registration rules. Do not state these

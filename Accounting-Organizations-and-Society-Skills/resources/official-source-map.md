@@ -20,6 +20,7 @@ reference style, data policy, Editors-in-Chief and APC. How each page was read:
   and is older than the current text: it had no abstract word cap and a maximum of 6 keywords.
 - **Journal home page (#1):** Internet Archive snapshot of **2026-10-17**.
 - **Editorial Manager (#3):** opened directly.
+- **Elsevier shop page (#9) and Crossref (#10):** fetched directly, for the issue model.
 - Rows #4 to #8 were **not** re-read on this date and keep their 2026-07-16 check date.
 
 **Changes found on 2026-12-27.** (1) Editors-in-Chief: the home page lists **Andrea Mennicken**
@@ -40,6 +41,8 @@ an abstract limit (**250** words) and a keyword range (**1 to 7**). (3) The APC 
 | 6 | https://en.wikipedia.org/wiki/Anthony_Hopwood | Founder: Anthony Hopwood launched AOS in 1976 (idea developed at Manchester, published with Pergamon Press) and edited it until 2009 | 2026-07-16 |
 | 7 | https://eaa-online.org/arc/events/call-for-papers-anniversary-conference-50-years-of-accounting-organizations-and-society/ | 50th-anniversary conference: dedicated "Conference submission" article type in the journal's Editorial Manager; submission deadline 28 February 2026 | 2026-07-16 |
 | 8 | https://www.journals.elsevier.com/accounting-organizations-and-society/news/changes-in-the-editorialteam | Elsevier news page: editorial-team changes (masthead evolves; re-verify before relying on any named editor) | 2026-07-16 |
+| 9 | https://shop.elsevier.com/journals/accounting-organizations-and-society/0361-3682 | Elsevier subscription page: "Annual issues: 2 volumes, 2 issues"; ISSN 0361-3682; impact factor 4.5 and 5-year impact factor 5.7 (metric year not stated) | 2026-12-27 (direct) |
+| 10 | https://api.crossref.org/journals/0361-3682/works | Crossref registry (publisher-deposited metadata): volume numbers and cover dates since 2023 | 2026-12-27 (direct) |
 
 ## VERIFIED facts injected into the skills (with source #)
 
@@ -58,14 +61,14 @@ an abstract limit (**250** words) and a keyword range (**1 to 7**). (3) The APC 
 - **Preprints:** sharing a preprint does not count as prior publication; authors can opt to have the manuscript posted on SSRN during submission. (#2)
 - **Length:** no fixed word or page cap was found in the accessible Guide for Authors excerpts; long interpretive papers are an established feature of the journal. Treat length as norm-governed and **re-check the current guide** before advising a number. (#2)
 - **Open access:** hybrid journal — subscription publication is free of author charges; optional gold OA has a list APC of **USD 3,460** excluding taxes on the journal home page (snapshot of 2026-10-17); "actual APCs may differ based on individual author circumstances". One search rendering of the journal's Insights page showed USD 3,840 instead, so confirm in the submission system before electing OA. (#1, #4)
+- **Issue model:** **two volumes a year**, one issue each, with June and December cover dates since 2024 (vol. 112 June 2024 … vol. 116 June 2026, vol. 117 December 2026). Until 2023 the journal published more often (eight volumes, 104 to 111, that year). Articles are assigned to a volume ahead of its cover date: vol. 118, dated June 2027, already held articles on 2026-12-27. (#9, #10)
 - **Special tracks:** the journal runs conference/special-issue submission types inside Editorial Manager; the 50-years-of-AOS anniversary conference used a dedicated "Conference submission" option with a 28 February 2026 deadline. (#7)
 
 ## Items flagged approximate or re-check (verify via sources above)
 
-- **Impact metrics** (2024 JIF ≈ 4.7 per third-party aggregators; FT50 membership; ABDC A*) are prestige context from non-official aggregators — treat every number as **approximate** and re-check against Clarivate/official lists before quoting.
+- **Impact metrics:** the Elsevier shop page (#9) showed an impact factor of 4.5 on 2026-12-27, without naming the year. The other figures (2024 JIF ≈ 4.7 per third-party aggregators; FT50 membership; ABDC A*) are prestige context from non-official aggregators — treat every number as **approximate** and re-check against Clarivate/official lists before quoting.
 - **Submission fee:** no submission fee is mentioned in the Guide text surfaced on 2026-12-27 or in the 2024 archive copy, but there is no explicit "no fee" sentence either — **re-check** in Editorial Manager at submission. Do not generalize from the publisher: other Elsevier accounting journals charge one.
 - **Article types currently open** (research article, review essay, commentary, special-issue tracks): the EM article-type menu is the authority — **re-check** at submission.
-- **Issue model:** bibliographic sources describe roughly bimonthly volumes; Elsevier increasingly publishes continuously — **re-check** if issue timing matters.
 - **Reference-list punctuation** beyond "APA, 7th edition" is governed by the current Guide for Authors — reconcile the final list there.
 - **Editorial-board composition below the EiC level** was not enumerated here — consult the ScienceDirect editorial-board page (#1) directly.
 

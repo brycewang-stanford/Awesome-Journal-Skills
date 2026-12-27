@@ -10,8 +10,8 @@
 This demonstrates the **ECAI first-page arc**: **a well-posed AI problem → why current methods are
 inadequate → contribution (a mechanism, and where possible a guarantee) → evidence proportional to
 the claim (theory and/or a fair empirical comparison) → what it means for AI** — all compressed
-because ECAI reviews a **7-page body** (references are the only overflow: 1 page in a standalone
-ECAI, 2 pages in the joint IJCAI-ECAI 2026). ECAI spans symbolic and applied AI, so the arc
+because ECAI reviews a **7-page body** (ECAI 2027 adds up to 2 pages for references and
+an optional ethics statement). ECAI spans symbolic and applied AI, so the arc
 rewards a contribution that a **general** AI audience recognizes as foundational, not a
 narrow benchmark tweak.
 
@@ -132,5 +132,4 @@ Mapped to the skill checklists:
 
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified ECAI/PAIS
 > papers** across contribution shapes, and [`../official-source-map.md`](../official-source-map.md)
-> for ECAI-specific submission policy and the FAIA-vs-IJCAI-proceedings regime that governs the
-> current cycle.
+> for ECAI-specific submission policy in the current cycle (ECAI 2027).

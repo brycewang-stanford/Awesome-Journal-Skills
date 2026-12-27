@@ -36,15 +36,19 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the question, the data, the design, the headline result, and the practical or managerial implication early.
 - Position the contribution against recent FM and field work; make the relevance explicit without over-claiming relative to top-3 papers.
-- FM uses an unstructured abstract and JEL codes; an online appendix carries supplementary results.
+- Abstract, keyword and JEL conventions were not verified (see the checklist); an online appendix can carry supplementary results.
 - Exhibits report economic magnitudes (not only t-stats); the central result should be readable from one table.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Financial Management submission guidelines" and follow the current FMA/Wiley version.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and the disclosure policy (data sources, conflicts, prior circulation).
-- Re-check the current data/code and online-appendix requirements.
+- Official author pages: https://www.fma.org/financial-management-submissions and https://www.fma.org/financial-management-editorial-philosophy (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Submission fee: USD 250 (FMA members), USD 350 (professional non-members) or USD 290 (PhD non-members); non-member fees include one year of membership. On desk rejection all but USD 100 is refunded.
+  - Pay through the FMA form first; the manuscript is then uploaded in Wiley ScholarOne.
+  - After acceptance, authors are encouraged, not required, to deposit programs and data in the Financial Management Dataverse. AI use follows Wiley's guidelines.
+- Not verified: review model and anonymization, length, abstract, keyword and JEL rules. The FMA pages do not state them and Wiley's author page (https://onlinelibrary.wiley.com/page/journal/1755053x/homepage/forauthors.html) refused automated reads; check it before submitting.
+- For the full workflow install `financial-management-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

@@ -39,7 +39,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The Lancet Oncology uses a structured abstract (background, methods, findings, interpretation) followed by a funding statement; the Interpretation sentence must state the clinical implication directly.
-- An "Added value of this study" summary panel (what is already known, what this study adds) is required; it must be specific to this trial's contribution—generic claims are rejected.
+- A "Research in context" panel (evidence before this study, added value of this study, implications of all the available evidence) is required for research papers across the Lancet family; it must be specific to this trial's contribution—generic claims are rejected.
 - Opening paragraphs should establish the unmet clinical need and the current standard of care that this study addresses or surpasses.
 - Kaplan-Meier figures are standard; ensure they include patients-at-risk tables; colour-blind-accessible palettes are expected.
 - Statistical reporting must include absolute differences in survival rates at landmark timepoints in addition to hazard ratios; minimise sole reliance on relative-effect measures.
@@ -48,8 +48,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "The Lancet Oncology information for authors" and follow the current Elsevier/Lancet version.
-- Re-check article type, current word/abstract/figure limits, and the "Added value" panel format.
+- Official author guidelines: https://www.thelancet.com/lanonc/information-for-authors (the former PDF now only points here; the page refuses automated reads, so the limits below come from search renderings of the journal's August 2026 guide, seen 2026-12-27, and match an archive copy of the June 2025 PDF).
+- Essentials, to confirm on the live page:
+  - Articles: up to 3,500 words of main text (4,500 for randomised controlled trials) with 30 references.
+  - Five-paragraph summary (Background, Methods, Findings, Interpretation, Funding) not exceeding 300 words.
+  - A data sharing statement at the end of the manuscript, and a "Research in context" panel for primary research Articles.
+  - From the archived June 2025 PDF only: single-anonymised review by at least three reviewers after in-house assessment; papers judged eligible for fast-track are reviewed within 3-5 days; hybrid journal, with open access offered for research Articles whose funders require it. The charge was not verified.
+- Re-check article type, figure limits, and the "Research in context" panel format.
 - Confirm trial registration number, ethics approval reference, independent data-safety monitoring board statement (phase III), and informed consent are documented.
 - Submit CONSORT checklist (or PRISMA for reviews) as a supplementary file with page-number citations.
 - Re-check data-sharing statement: what IPD or summary data will be shared, when, via which platform, and under what access conditions.
@@ -61,7 +66,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - [ ] One sentence stating which current standard-of-care this study supersedes or complements, and for which patient population.
 - [ ] The CONSORT flow diagram is prepared; patients at risk are shown in survival curves; hazard ratios and landmark survival rates are both reported.
-- [ ] The "Added value" panel is specific: what existing evidence was incomplete and what this study conclusively establishes.
+- [ ] The "Research in context" panel is specific: what existing evidence was incomplete and what this study conclusively establishes.
 - [ ] Biomarker or subgroup analyses are clearly labelled as pre-specified or exploratory.
 - [ ] Trial registration, ethics, and data-sharing statement are complete.
 - [ ] All competing interests (especially industry support) are fully declared with clear statement of sponsor role in design, analysis, and publication.
@@ -72,7 +77,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - CONSORT flow diagram missing; primary endpoint differs from the registered endpoint without transparent amendment explanation.
 - Survival analyses without patients-at-risk tables or with immature follow-up that prevents meaningful interpretation.
 - Competing-interests disclosure that is incomplete or where the sponsor conducted the primary statistical analysis with no independent verification.
-- "Added value" panel that is generic or repeats the abstract rather than specifying what this study adds relative to existing evidence.
+- "Research in context" panel that is generic or repeats the abstract rather than specifying what this study adds relative to existing evidence.
 - Biomarker or translational paper without a clinical trial anchor—purely preclinical or discovery studies belong in disease-biology journals.
 
 ## Re-routing decision
@@ -91,6 +96,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does registration / CONSORT / primary endpoint / practice-change scope clear the Lancet Oncology bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type/length / structured abstract / Added-value panel / CONSORT checklist / survival figures / data sharing / ethics / disclosure>
+[Official items to re-check] <article type/length / structured abstract / Research in context panel / CONSORT checklist / survival figures / data sharing / ethics / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

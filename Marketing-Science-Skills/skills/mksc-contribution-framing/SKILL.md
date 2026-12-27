@@ -20,7 +20,7 @@ Marketing Science contributions fall on identifiable dimensions. State which one
 - **Modeling** — a new or sharper model that captures a marketing mechanism prior models missed.
 - **Methodological** — a new estimator, identification strategy, or computational method others can reuse.
 - **Data** — a novel dataset enabling questions that were previously infeasible (the Database track).
-- **Practice** — a deployed solution with measurable impact (Practice Paper / Practice Prize, with a 500–1,000-word Impact Statement, single-blind).
+- **Practice** — a deployed solution with measurable impact (Practice Paper: at most 25 double-spaced pages plus a 500–1,000-word Impact Statement; the method must be sound but need not be new).
 
 Most regular papers lead on **substantive** or **modeling** and use methodology as support. **Frontiers** papers must make a major contribution on **one** primary dimension while meeting (relaxed) thresholds on the others — "different, but equal."
 

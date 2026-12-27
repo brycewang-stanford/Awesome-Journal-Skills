@@ -7,7 +7,7 @@ description: Use when targeting Journal of Environmental Economics and Managemen
 
 ## Journal positioning
 
-JEEM is the field flagship for environmental and resource economics, associated with the Association of Environmental and Resource Economists (the AERE). It publishes the most consequential work on valuation, externalities, climate and energy policy, and regulation, judged on whether the question and method advance the field. The readership is environmental and resource economists, so a paper must combine a substantive environmental question with credible identification, valuation, or structural modeling.
+JEEM is an Elsevier journal and a long-standing leading field outlet for environmental and resource economics. It is no longer affiliated with the Association of Environmental and Resource Economists (AERE): the society announced that the tie would end after the May 2014 issue, and its journals are now JAERE and REEP. JEEM publishes the most consequential work on valuation, externalities, climate and energy policy, and regulation, judged on whether the question and method advance the field. The readership is environmental and resource economists, so a paper must combine a substantive environmental question with credible identification, valuation, or structural modeling.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Elsevier site and the editorial submission system.
 
@@ -24,6 +24,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Externalities and pollution: emissions, abatement, environmental health, and damages.
 - Climate and energy economics: climate policy, energy demand and markets, technology adoption.
 - Environmental regulation and policy instruments: taxes, permits, standards, and their evaluation; natural-resource and fisheries/forestry economics.
+- Not published: book reviews, literature reviews, and policy briefs. Replications, and established methods applied to new cases, are rarely published.
 
 ## Method & evidence bar
 
@@ -42,8 +43,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Environmental Economics and Management guide for authors / submission guidelines" and follow the current Elsevier version.
-- Re-check formatting, abstract/JEL requirements, anonymization, and figure/table standards on the submission system.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/publish/guide-for-authors (verified 2026-12-27 in the JEEM depth pack's source map, from the archive snapshot of 2026-03-25; ScienceDirect blocks automated reads).
+- Verified essentials, as of that snapshot:
+  - Double-anonymized review: the title page and the anonymized manuscript are separate files.
+  - Non-refundable US$100 fee for unsolicited manuscripts (US$50 for full-time students), kept on desk rejection.
+  - Abstract at most 250 words; 1-7 keywords; up to 6 JEL codes. No word limit for regular papers; notes and short papers at most 6,000 words and 5 tables and figures combined.
+  - Research data: deposit and link, or state why not. CRediT roles and a competing-interests form are required; generative-AI use is declared before the references.
+- For the full workflow install `jeem-skills`.
+- Re-check the fee, formatting, abstract/JEL requirements, anonymization, and figure/table standards on the submission system.
 - Re-check the current data and code availability / replication policy and, for stated-preference work, survey-instrument and ethics requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 

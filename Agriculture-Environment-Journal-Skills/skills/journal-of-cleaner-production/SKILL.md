@@ -62,22 +62,36 @@ current author guidelines. Before submitting, re-check the live JCLP submission 
 
 ## Structure & house style
 
-- Standard research-article format; the journal also publishes reviews and shorter formats —
-  re-check current article types and length on the live guide.
+- Standard research-article format; the journal also publishes technical notes, and review articles
+  by commission only — re-check current article types and length on the live guide.
 - The introduction must state the cleaner-production/sustainability gap and the generalizable
   contribution, not merely that a case is interesting.
 - Methods must make the assessment reproducible — for LCA, report boundaries, functional unit,
   inventory, and impact method; for empirical work, report data and analysis fully.
 - Figures and tables should be decision-relevant (impact contributions, scenario comparisons,
   sensitivity ranges), with detailed inventories and assumptions in SI.
-- Graphical abstract and highlights are expected; re-check current specifications on the live guide.
+- Highlights are required and a graphical abstract is encouraged; re-check current specifications on the live guide.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite the
   current Journal of Cleaner Production page you checked.
-- Search the live site for "Journal of Cleaner Production guide for authors" and follow the current Elsevier version.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-cleaner-production/publish/guide-for-authors (read 2026-12-27 through
+  search renderings of the page, because ScienceDirect refuses automated reads). A second check the same day
+  confirmed the companion journals and the APC but could not reopen the guide, so confirm the
+  guide's limits below on the live page.
+- Verified essentials, as of that date:
+  - Review: single anonymized, normally at least two reviewers after an editor screen.
+  - Original articles: 6,000-8,000 words including tables, illustrations, and references; technical notes
+    about 3,000 words. Every contribution is capped at 50 references.
+  - Review articles are commissioned by the Editors-in-Chief; unsolicited reviews are not considered.
+  - Abstract at most 250 words; highlights (3-5 bullets, 85 characters each) required as a separate file;
+    a graphical abstract is encouraged, not required. AI use must be declared.
+  - Fees: hybrid; optional open-access APC USD 4,580 excluding tax (Elsevier price list dated 2026-12-02).
+- Good but niche papers may be redirected to Elsevier's gold open-access "Cleaner" companion journals
+  (https://shop.elsevier.com/journals/journal-of-cleaner-production/0959-6526, read 2026-12-27); check
+  their fees before accepting a transfer.
 - Re-check article types, length, abstract, and graphical-abstract/highlights requirements.
 - Confirm LCA/assessment reporting expectations (goal/scope, boundaries, functional unit, inventory, impact method).
 - Re-check data-availability, inventory/data-table deposition, and supplementary-data policy.

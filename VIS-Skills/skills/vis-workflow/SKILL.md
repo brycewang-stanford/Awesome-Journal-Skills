@@ -12,8 +12,8 @@ full-paper deadline and locks your author list. VIS publishes in **IEEE TVCG**, 
 
 VIS is a conference whose full papers are journal articles: the **conference** has no standing
 editor-in-chief, and the rotating analogue is the per-edition VIS Executive Committee, Overall Paper
-Chairs, and the six areas' Area Paper Chairs (VIS 2026 OPCs: Melanie Tory, Tobias Isenberg, Alex
-Endert; the full APC roster is on the 2026 conference-committee page — re-check it for VIS 2027). The cost model is conference registration; at least one author presents.
+Chairs, and the six areas' Area Paper Chairs (VIS 2027 OPCs: Alex Endert, Tobias Isenberg,
+Joshua A. Levine; the APC roster is on the 2027 conference-committee page). The cost model is conference registration; at least one author presents.
 
 ## Milestones
 
@@ -21,18 +21,20 @@ Endert; the full APC roster is on the 2026 conference-committee page — re-chec
   (`vis-topic-selection`).
 - **Evidence lock:** freeze the contribution type, the design rationale, the study/benchmark design,
   and the supplemental video plan.
-- **Abstract:** submit real title, abstract, **final author list**, primary area, and keywords by
-  the abstract deadline (VIS 2026: 21 March 2026).
-- **Full paper:** upload the PDF (VIS 2026: 31 March 2026); title/abstract/PDF then freeze.
-- **Supplemental:** finish and anonymize the video, code, and data in the one-week window (VIS 2026:
-  7 April 2026).
+- **Abstract:** submit real title, abstract, **final author list**, primary area, and reviewer
+  expertise descriptors by the abstract deadline (VIS 2027: 21 March 2027, 23:59 AoE).
+- **Full paper:** upload the PDF (VIS 2027: 31 March 2027, 23:59 AoE) with DOIs on every reference
+  that has one and a Supplemental Materials Index on the two extra pages.
+- **Supplemental:** finish and anonymize the video, code, data, and the generative-AI disclosure in
+  the one-week window (VIS 2027: 7 April 2027, 23:59 AoE).
 - **First-round reviews:** triage each comment by criterion (novelty, impact, evidence, methodology,
   encoding rationale, reproducibility).
-- **Conditional accept (if issued):** execute a revision plus a summary-of-changes, re-read by the
-  same reviewers against the required changes.
+- **Conditional accept (if issued; VIS 2027 notifies 6 June, revision due 1 July, final decision
+  15 July 2027):** execute a revision plus a summary-of-changes, checked by the
+  primary reviewer against the required changes (secondary consulted if in doubt).
 - **Decision:** archive reviews, response, and every submitted version.
-- **Acceptance:** prepare the TVCG camera-ready, complete Open Practices disclosures, pursue the
-  Graphics Replicability Stamp on its own track, register, and present.
+- **Acceptance:** prepare the TVCG camera-ready (VIS 2027: 8 August 2027, 23:59 AoE), complete Open Practices disclosures, pursue the
+  Graphics Replicability Stamp on its own track, register, and present (Chicago, 7-12 November 2027).
 
 ## Backward plan from the paper deadline
 
@@ -52,7 +54,9 @@ previous cycle's calendar.
 
 ## The annual-cycle reality
 
-VIS runs a single annual full-paper cycle. Two planning consequences:
+VIS runs a single annual full-paper cycle. The later short-paper track (4+1 pages, IEEE Xplore
+proceedings rather than TVCG) has a *preliminary* VIS 2027 deadline of 30 April 2027, 23:59 AoE. Two
+planning consequences:
 
 - **A conditional accept has a hard second-round window.** Under-budgeting the revision turns a
   winnable R&R into a reject; treat the required changes as a scored deadline, not a formality.

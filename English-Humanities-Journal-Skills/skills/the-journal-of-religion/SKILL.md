@@ -49,8 +49,8 @@ re-check the live Journal of Religion author instructions.
 
 ## Structure & house style
 
-- Scholarly article with a sustained argument; defer exact length expectations and article types to the live guide.
-- Chicago notes-and-bibliography style with full footnotes; re-check the current form on the live guide.
+- Scholarly article with a sustained argument; approximately 8,000-12,000 words including footnotes.
+- Footnotes per the most recent Chicago Manual of Style; do not include a bibliography or reference list.
 - Foreign-language and original-language sources are quoted and translated per the journal's policy; transliteration follows accepted conventions.
 - Double-blind review: anonymize the manuscript (remove self-identifying citations and acknowledgements) per current policy.
 - Prose is argument-driven and legible to scholars of religion outside the sub-field; technical and confessional vocabulary is explained where it bears weight.
@@ -58,9 +58,14 @@ re-check the live Journal of Religion author instructions.
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the University of Chicago Press anchors, then cite the current Journal of Religion page you checked.
-- Search the live site for "The Journal of Religion submission guidelines" and follow the current version.
-- Re-check article types, length expectations, and the abstract requirement.
-- Confirm Chicago notes-and-bibliography form and anonymization for double-blind review.
+- Official author guidelines: https://www.journals.uchicago.edu/journals/jr/instruct (live page not read; the press site refused automated reading on 2026-12-27; read as the archive snapshot of 2025-07-02, so re-check).
+- Verified essentials, as of that snapshot:
+  - Articles of approximately 8,000-12,000 words including footnotes, in English; abstract of at most 250 words; review articles of 2,000-3,000 words.
+  - Double-blind peer review: fully anonymize the manuscript and put author details in a separate cover letter. Submit through Editorial Manager, preferably as .docx.
+  - No submission fee; optional gold open access costs USD 2,500.
+  - The aims there stress historical, anthropological, sociological, and textual work and the concept of religion; unlike an older version of the journal's page (2023 snapshot), they do not name theology, ethics, or philosophy of religion. For a constructive paper, check recent issues first.
+- Re-check article types, length, and the abstract limit.
+- Confirm the Chicago footnote form (no bibliography) and anonymization for double-blind review.
 - Re-check original-language quotation/transliteration and translation policy for non-English sources.
 - Re-check prior-presentation/preprint, competing-interest, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -71,7 +76,7 @@ re-check the live Journal of Religion author instructions.
 - [ ] Primary texts and sources are commanded directly, in the original languages where the argument depends on them.
 - [ ] Engagement with the relevant theological, philosophical, or historical scholarship is current and fair.
 - [ ] The method and its assumptions are made explicit, with claims proportionate to the evidence.
-- [ ] The manuscript is anonymized and follows Chicago notes-and-bibliography style.
+- [ ] The manuscript is anonymized and uses Chicago footnotes with no bibliography.
 - [ ] Original-language quotations, transliterations, and translations follow the journal's policy.
 
 ## Common desk-reject triggers

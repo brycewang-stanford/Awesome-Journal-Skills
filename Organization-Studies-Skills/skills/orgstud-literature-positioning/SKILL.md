@@ -32,7 +32,7 @@ State which one (or which *bridge* between two) you advance, with its key works.
 
 ## Differentiate from sibling outlets in the framing
 
-The same phenomenon is studied differently across venues; your framing must signal OS, not a sibling. Against **ASQ**, foreground process/critical/European theorizing over the US variance template. Against **Organization Science**, foreground interpretive/sociological theory over modeling and multi-paradigm breadth. Against **JMS**, foreground a sharper single theoretical conversation over pluralist breadth. Against **AMR**, show your *empirical* material does theoretical work (AMR is theory-only). The reviewer should never think "this belongs at a different journal."
+The same phenomenon is studied differently across venues; your framing must signal OS, not a sibling. Against **ASQ**, foreground process/critical/European theorizing over the US variance template. Against **Organization Science**, foreground interpretive/sociological theory over modeling and multi-paradigm breadth. Against **JMS**, foreground a sharper single theoretical conversation over pluralist breadth. Against **AMR**, show your *empirical* material does theoretical work (AMR is theory-only, and so is OS's sister journal **Organization Theory**, where OS has sent papers without empirical data since June 2025). The reviewer should never think "this belongs at a different journal."
 
 ## Checklist
 

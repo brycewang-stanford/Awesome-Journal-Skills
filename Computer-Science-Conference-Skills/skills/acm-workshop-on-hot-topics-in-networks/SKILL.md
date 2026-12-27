@@ -7,7 +7,7 @@ description: Use when targeting ACM Workshop on Hot Topics in Networks (HotNets)
 
 ## Conference positioning
 
-ACM Workshop on Hot Topics in Networks (HotNets) is a top computer-science conference venue for early-stage networking ideas, provocative systems/network directions, and concise position papers. It rewards a networking idea paper with a crisp thesis and credible early evidence rather than full-system maturity. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ACM Workshop on Hot Topics in Networks (HotNets) is an ACM SIGCOMM workshop, not a full conference, for early-stage networking ideas, provocative systems/network directions, and concise position papers. It rewards a networking idea paper with a crisp thesis and credible early evidence rather than full-system maturity. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -53,25 +53,30 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Build the artifact or prototype far enough that the core design can be measured under realistic workloads.
-- Use appropriate baselines, sensitivity analyses, and workload characterization; systems reviewers look for hidden bottlenecks.
+- Give enough grounding (analysis, measurement, or a small prototype) for reviewers to engage with the idea; a full system is not expected.
+- State which assumption, abstraction, or research question the paper reconsiders, and how it differs from existing lines of work.
 - Separate engineering effort from research contribution: name the abstraction, mechanism, or tradeoff.
 - For HotNets, the evidence must support the venue-specific signature: a networking idea paper with a crisp thesis and credible early evidence rather than full-system maturity.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- Start from a systems pain point and show why existing abstractions fail.
-- Use evaluation sections that answer research questions, not a tour of every benchmark run.
+- Put the thesis, its significance, and why it opens new work in the abstract and introduction; the 2026 first review round was based primarily on them.
+- Use any early evidence to test the riskiest assumption, not to imitate a conference evaluation.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conferences.sigcomm.org/hotnets/
+- Official call for papers: https://conferences.sigcomm.org/hotnets/2026/cfp.html (read 2026-12-27). HotNets 2026, the 25th workshop, met in Salt Lake City, November 16-17, 2026; the `/hotnets/2027/` directory was still empty that day. Use the edition page: the series page https://conferences.sigcomm.org/hotnets/ stops at 2009.
+- Verified essentials for HotNets 2026:
+  - Length: at most 6 pages excluding references, two-column ACM format at 10 pt (`[sigconf, 10pt, anonymous, nonacm]{acmart}`); no appendices; references list every author; over-length or off-format papers are rejected.
+  - Two categories, chosen in HotCRP: technical papers and, new for 2026, perspective papers.
+  - Review: author-anonymous; the first round was based mainly on the abstract and introduction. The call "strongly discourages" conference papers in miniature and does not require full implementations or exhaustive evaluations.
+  - One author of each accepted paper must attend in person; authors outside ACM Open institutions paid a subsidised 2026 APC of $250 (ACM/SIG member) or $350 (non-member).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the review workflow and portal: HotCRP, one site per edition (hotnets26.hotcrp.com in 2026).
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -85,15 +90,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Toy implementation or microbenchmark-only evidence for a systems claim.
-- No comparison to mature systems or no explanation of deployment constraints.
-- Performance gains with unclear workload representativeness.
+- A conference paper in miniature: incremental, already mature work compressed to workshop length.
+- No debatable thesis, or no account of what the idea changes in existing lines of work.
+- Bold claims with too little technical grounding to assess soundness.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving HotNets reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses HotNets's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses HotNets's bar because it is already a mature system, compare against `acm-sigcomm` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-conext`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

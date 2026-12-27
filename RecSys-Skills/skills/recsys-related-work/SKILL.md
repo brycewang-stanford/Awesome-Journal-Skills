@@ -52,7 +52,13 @@ a session-level objective where the prior RecSys work was static.
 - Independently concurrent arXiv work: cite neutrally, state the technical difference, avoid
   priority claims reviewers cannot verify.
 - Your own prior version: verify its archival status against the current CFP and phrase the
-  citation so double-blind review survives.
+  citation so double-blind review survives. Under the 2027 call, overlapping **non-anonymous** work
+  posted before the abstract deadline (April 1, 2027) must be disclosed in EasyChair and the
+  submission needs a sufficiently different title and abstract; posting or updating a
+  preprint during review is allowed (the 2026 call barred non-anonymous versions then).
+- Text reuse or simultaneous submission in doubt: the 2027 call asks authors to contact the Program
+  Chairs at least one week before the paper deadline.
+- Check that every reference exists: hallucinated references are a named desk-reject ground in 2027.
 - When unsure whether a venue is archival, declare the overlap on the submission form rather than
   gambling on a chair's interpretation.
 

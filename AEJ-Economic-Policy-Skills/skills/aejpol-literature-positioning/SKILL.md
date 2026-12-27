@@ -1,6 +1,6 @@
 ---
 name: aejpol-literature-positioning
-description: Use when placing the contribution against the policy-evaluation literature and sharpening it as a policy answer for an AEJ: Economic Policy manuscript. Stakes the contribution and the policy-relevant "so what"; it does not write the full introduction or design the identification.
+description: "Use when placing the contribution against the policy-evaluation literature and sharpening it as a policy answer for an AEJ: Economic Policy manuscript. Stakes the contribution and the policy-relevant \"so what\"; it does not write the full introduction or design the identification."
 ---
 
 # Literature Positioning & Contribution Framing (aejpol-literature-positioning)

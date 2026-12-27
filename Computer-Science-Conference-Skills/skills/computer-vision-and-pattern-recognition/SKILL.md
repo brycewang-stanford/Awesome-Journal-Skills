@@ -62,9 +62,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://cvpr.thecvf.com/
+- Official author guidelines: https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines and call https://cvpr.thecvf.com/Conferences/2027/CallForPapers (CVPR 2027, Seattle, June 20-24, 2027). Source: the `cvpr-skills` depth pack's official source map, verified 2026-11-24.
+- Verified essentials, as of that date:
+  - The 2027 submission window has closed (registration November 10, papers November 16, supplement November 23, 2026). Reviews are released January 25, rebuttals run to February 1, and decisions are due February 25, 2027.
+  - Length: 8 pages including figures and tables; extra pages only for cited references and the LLM Usage Statement.
+  - Required: a section titled "LLM Usage Statement" before the references, even when no LLM was used; a paper without it is desk-rejected.
+  - Review: double-blind on OpenReview with an optional one-page rebuttal PDF; at most 25 submissions per author, and at most one with no eligible reciprocal reviewer among its authors.
+- For the full workflow install `cvpr-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current CVF/ECCV/CMT/OpenReview author kit and anonymity policy.
+- Confirm the review workflow and portal: OpenReview (`thecvf.com/CVPR/2027/Conference`) with the CVPR 2027 author kit.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

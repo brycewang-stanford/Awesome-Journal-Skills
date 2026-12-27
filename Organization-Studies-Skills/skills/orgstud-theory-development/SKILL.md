@@ -16,6 +16,8 @@ description: Use when building the theoretical engine for an Organization Studie
 
 This is the load-bearing skill in the pack. At OS the **theory itself is the contribution** — more so than the dataset or the estimator. The journal's European, sociologically-rooted tradition means process and interpretive theorizing are fully legitimate as the *main* claim (a different default from variance-template journals). Your job is to produce a **generative theoretical move** readers elsewhere can pick up and use.
 
+The move must rest on **empirical data**: since June 2025 OS does not accept research articles that develop theory without it, and sends them to *Organization Theory* (`orgstud-topic-selection`, Gate 0).
+
 State the **mechanism / process logic**, not just constructs:
 
 - Name the **actors** and what they are *doing* (sensemaking, justifying, translating, resisting, categorizing, accounting, coordinating).
@@ -33,7 +35,7 @@ A test: can a reader *predict a non-obvious implication* — or *re-see a famili
 | **Reconceptualization** | An existing construct (e.g., legitimacy, identity, routine) redefined so that a puzzle dissolves or a new range of cases comes into view |
 | **Extending a tradition** | A precise statement of what institutional/practice/sensemaking theory missed, and the specific amendment your evidence forces |
 | **Critical/reflexive** | A theoretical account of how power, ideology, or taken-for-grantedness operates — critique that *theorizes*, not critique that only denounces |
-| **Theoretical synthesis / essay** | Two conversations bridged into a usable new lens, with the move stated crisply enough to cite |
+| **Theoretical synthesis** | Two conversations bridged into a usable new lens that *your data* call for and test, with the move stated crisply enough to cite. Without data this is not an OS research article; only an "X and Organization Studies" essay agreed with the Editors-in-Chief can carry it |
 
 ## For inductive / grounded work
 
@@ -51,6 +53,7 @@ OS expects live engagement with social theory, used precisely. If you invoke ins
 
 - [ ] A named generative mechanism (actors + structure + logic), not just constructs/themes
 - [ ] For process work: sequence, phases, and transition logic specified (not a static X→Y)
+- [ ] The theory is developed from or against empirical data, not free-standing
 - [ ] Boundary conditions / scope stated (where it holds, weakens, reverses)
 - [ ] The move yields a non-obvious implication *or* lets readers re-see a familiar phenomenon
 - [ ] Borrowed social theory used with its real machinery, precisely, not as ornament

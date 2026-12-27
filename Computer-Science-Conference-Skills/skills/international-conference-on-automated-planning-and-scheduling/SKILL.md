@@ -39,8 +39,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in planning and
   scheduling and the author can say why ICAPS reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `international-semantic-web-
-  conference` (ISWC), `international-conference-on-knowledge-capture` (K-CAP), `international-
+- Closest roster neighbors to compare before final routing: `international-conference-on-
+  principles-and-practice-of-constraint-programming` (CP), `integration-of-constraint-
+  programming-artificial-intelligence-and-operations-research` (CPAIOR), `international-
   conference-on-principles-of-knowledge-representation-and-reasoning` (KR), `international-
   conference-on-autonomous-agents-and-multiagent-systems` (AAMAS). Break ties by contribution
   type, evidence shape, reviewer community, and the current official CFP from icaps-
@@ -70,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://icaps-conference.org/
+- Official call, newest edition: https://icaps27.icaps-conference.org/calls/cfp/ (ICAPS 2027, the 37th, Columbia, South Carolina, June 27 - July 2, 2027; read 2026-12-27). Its paper deadline (December 14, 2026) has passed; for later editions start from https://icaps-conference.org/.
+- Verified for ICAPS 2027 only:
+  - Long papers 8 pages, short papers 4 pages, plus pages for references; AAAI-27 author kit but ICAPS page limits; over-length papers are rejected without review.
+  - Double-blind, one review round with an author response (February 19-23, 2027); notification March 19, 2027.
+  - Reinforcement learning or other sequential decision making with no planning or search component is out of scope; a separate "Planning Under a Different Name" track takes work rooted in neighboring AI communities.
+  - Reciprocal reviewing (at least one qualified author on the PC/SPC, or a self-nomination by the abstract deadline), at most 10 submissions per author, and in-person presentation.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: ICAPS 2027 uses EasyChair; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

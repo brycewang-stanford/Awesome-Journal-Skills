@@ -30,21 +30,27 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The economic argument is the filter: a result without a coherent economic mechanism or model behind it is a poor fit, however clean the regression.
 - Theory must deliver general, interpretable results — not a narrow parameterized extension — with assumptions stated and economically motivated.
 - Empirical identification is held to top-5 standards (modern DiD, valid IV, credible RDD), but interpretation must connect to the underlying economics.
-- Structural estimation should identify economically meaningful parameters and confront the data seriously; data and code transparency follows the AEA-style availability and verification norms.
+- Structural estimation should identify economically meaningful parameters and confront the data seriously; data and code follow JPE's own Data and Code Policy (it endorses the DCAS standard), with checks by the JPE Data Editor.
 
 ## Structure & house style
 
 - The introduction states the economic question, the mechanism or model, the approach, and the headline result, and motivates why the economics is interesting and general.
 - Make the theoretical and empirical contributions distinct and mutually reinforcing; let the model discipline the interpretation of the evidence.
-- JPE uses an unstructured abstract and JEL codes; proofs, derivations, and secondary results belong in an appendix or online supplement.
+- Proofs, derivations, and secondary results belong in an appendix or online supplement.
 - Exhibits and propositions should be self-contained; the central result — theorem or estimate — should be legible on its own.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Political Economy submission guidelines" and the data and code availability policy, and follow the current UChicago Press / editorial versions.
-- Re-check the submission fee, formatting, abstract/JEL requirements, anonymization expectations, and figure/table standards on the submission system.
-- Re-check the current data/code deposit and verification workflow (replication package archive) — confirm it is enforced before acceptance.
+- Official author guidelines: https://www.journals.uchicago.edu/journals/jpe/instruct; data policy: https://jpedataeditor.github.io/policy (facts below from the JPE depth pack's source map, verified 2026-11-23; the instructions page refuses automated reads and was read through search renderings, the data policy live).
+- Verified essentials, as of that date:
+  - Single-blind review: the manuscript must begin with a title page giving all authors' names, e-mail addresses, and affiliations, so do not anonymize it. Submission is through Editorial Manager (editorialmanager.com/jpolec), PDF preferred.
+  - Submission fee of USD 250 (USD 125 for individual JPE subscribers). A notice on the instructions page says it rises to USD 500 (USD 375 for subscribers) as of January 1, 2027 (search rendering, 2026-12-27); check the live page for the amount due. The fee is non-refundable even on desk rejection; waived for authors who completed 3 or more JPE referee reports in the prior 12 months.
+  - Conditionally accepted papers must pass the JPE Data Editor's reproducibility checks and deposit data and code in the JPE Dataverse; exemptions are considered only if requested at first submission.
+  - Not found on the official pages read: abstract limit, length limit, JEL-code requirement, AI-use policy.
+- For the full workflow install `jpe-skills`.
+- Re-check the submission fee, formatting, abstract/JEL requirements, and figure/table standards on the submission system.
+- Re-check the current data/code deposit and verification workflow before submitting, especially if you need an exemption.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

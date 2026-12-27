@@ -3,17 +3,17 @@
 
 <a href="../English-SocialScience-Journal-Skills/skills/economic-policy/"><img src="../assets/covers/economic-policy.png" alt="Economic Policy cover" width="150" align="right"></a>
 
-> Presents new research on urgent economic policy topics including macroeconomic stability, trade, public finance, labour markets, and climate policy.
+> Publishes commissioned papers on economic policy, including macroeconomic stability, trade, public finance, labour markets, and climate policy. Relaunched in 2026 as *Economic Policy: Papers on European and Global Issues*; unsolicited submissions are not accepted.
 
 | At a glance | |
 |---|---|
 | **Field** | Economics (economic policy) |
 | **Publisher** | Oxford University Press (for CEPR, CESifo, and Sciences Po) |
 | **Founded** | 1985 |
-| **ISSN** | 0266-4658 (print) · 1468-0327 (online) |
-| **Frequency** | Quarterly |
+| **ISSN** | 1468-0327 (online) · 0266-4658 (print, until issue 124; online only since 2026) |
+| **Frequency** | Semiannual |
 | **Official** | [academic.oup.com](https://academic.oup.com/economicpolicy) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`economic-policy`](../English-SocialScience-Journal-Skills/skills/economic-policy/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

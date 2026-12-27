@@ -1,6 +1,6 @@
 ---
 name: cie-robustness
-description: Use when building or auditing the robustness section of a 《中国工业经济》 (China Industrial Economics) manuscript — the journal's signature "arms race." Drives an exhaustive checklist: alternative measures, dropping competing policies, PSM-DID, changing windows/samples, placebo, winsorizing, and explicitly ruling out alternative explanations. Doing this thoroughly is the norm, not the exception.
+description: "Use when building or auditing the robustness section of a 《中国工业经济》 (China Industrial Economics) manuscript — the journal's signature \"arms race.\" Drives an exhaustive checklist: alternative measures, dropping competing policies, PSM-DID, changing windows/samples, placebo, winsorizing, and explicitly ruling out alternative explanations. Doing this thoroughly is the norm, not the exception."
 ---
 
 # 稳健性"军备竞赛"（cie-robustness）

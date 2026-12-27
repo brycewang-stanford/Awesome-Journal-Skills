@@ -40,13 +40,19 @@ JACS Au is published by the American Chemical Society as the gold open-access co
 - The opening must state the problem and the advance clearly; the writing is dense and expert-facing across a broad chemical readership.
 - Main-text figures and schemes carry the key results, structures, and mechanisms; full experimental detail and characterization go in Supporting Information.
 - A complete Supporting Information file with experimental procedures, characterization data, and spectra is required; structures and conditions must be unambiguous.
-- As a gold open-access journal, an article publishing charge (APC) applies and a CC license is selected at acceptance; confirm current terms and any waivers.
+- As a gold open-access journal, an article publishing charge (APC) applies; the default license is CC BY-NC-ND, with an option to upgrade to CC BY (check this against any funder mandate); confirm current terms and any waivers.
 - The abstract and graphical abstract must convey the chemical advance and its significance succinctly.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "JACS Au author guidelines" / "ACS Publications" and follow the current ACS version.
+- Official author guidelines: https://researcher-resources.acs.org/publish/author_guidelines?coden=jaaucr (read 2026-12-27; PDF version dated 2026-12-18).
+- Verified essentials, as of that date:
+  - No word limit is stated for Articles (the norm is about 10 journal pages); abstract typically up to 300 words. Letters: at most 2,200 words for abstract, main text, and graphic captions, excluding references. Perspectives: at most 10,000 words, and unsolicited ones need an accepted proposal first.
+  - Titles and abstracts may not contain "New", "Novel", or "First"; a table-of-contents graphic is required.
+  - Cover letter required, with a paragraph on suitability and key advance and a link to any preprint; suggest at least six reviewers from at least three countries. Reviewer identities are confidential; the page does not say whether authors are hidden from reviewers.
+  - CIFs and structure factors go to the CCDC before submission; AI use for text or images is disclosed in the Acknowledgments.
+  - Gold open access with an APC (amount not on this page); default license CC BY-NC-ND, with an upgrade to CC BY.
 - Re-check current length, figure, and reference expectations, article types, and Supporting Information requirements.
 - Re-check open-access terms — APC, CC license options, and any institutional or funder agreements or waivers.
 - Re-check data-availability, crystallographic deposition (CCDC), code-availability, competing-interests, funding, and AI-use disclosure; confirm preprint policy (ChemRxiv posting is generally compatible).

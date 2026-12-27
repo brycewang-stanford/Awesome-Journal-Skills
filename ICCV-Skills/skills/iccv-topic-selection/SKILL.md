@@ -9,8 +9,9 @@ ICCV happens every other year. That single fact reorganizes the whole decision:
 choosing ICCV is not "which top vision venue" but "is this project ready for a
 deadline that will not come again for twenty-four months." In the 2025 cycle
 (Honolulu, the most recent completed edition, checked 2026-07-08), 11,239 valid
-submissions competed for 2,699 acceptances — 24%. The next intake is ICCV 2027
-(Hong Kong, October 2027, CFP not yet posted at check time).
+submissions competed for 2,699 acceptances — 24%. The next intake is ICCV 2027 (Hong Kong,
+October 3–7, 2027): enrollment closes **March 4** and papers are due **March 11, 2027, both
+AoE and both declared fixed** (call checked 2026-12-27).
 
 ## Decide the calendar before the venue
 
@@ -21,7 +22,7 @@ to ECCV. So the real question is never "ICCV or CVPR" in the abstract — it is:
 
 ```text
 When does your evidence mature?
-├── Strong by late winter of an ODD year  → ICCV (early-March deadline, 2025 anchor)
+├── Strong by late winter of an ODD year  → ICCV (ICCV 2027: March 11, 2027 AoE)
 ├── Strong by autumn of any year          → CVPR (November deadline)
 ├── Strong by late winter of an EVEN year → ECCV (spring deadline)
 ├── Strong but application-first          → WACV (CVF, applications-friendly)
@@ -57,7 +58,7 @@ answers mean route elsewhere or wait.
 | Does it survive current baselines? | Within reach of leaderboard SOTA with your actual compute | Wins only against pre-foundation-model baselines |
 | Is there a two-year half-life? | The capability will still matter at the *next* ICCV | A patch on a model family that will be obsolete by autumn |
 | Can reviewers falsify it? | Ablations isolate the mechanism; failure cases shown | One entangled system where nothing can be turned off |
-| Can the team pay the duty tax? | Coauthors can absorb reviewer assignments (every author reviews at ICCV — 2025 rule) | Nobody has review bandwidth in the post-deadline months |
+| Can the team pay the duty tax? | Coauthors can absorb reviewer assignments (ICCV 2027: all authors commit to serve when invited) | Nobody has review bandwidth in the post-deadline months |
 
 ## Contribution types and their ICCV posture
 
@@ -83,19 +84,21 @@ Write it down explicitly:
 
 ```text
 option-cost worksheet (fill before committing)
-  target:            ICCV 2027, CFP 待核实 — deadline unknown until posted
+  target:            ICCV 2027 — enroll by Mar 4, paper by Mar 11, 2027 (AoE, fixed)
   evidence gap:      <experiments missing today>
   gap closes by:     <month/year, honest>
   if later than ~Feb 2027:
-      plan A becomes CVPR 2027-cycle (Nov deadline) or ECCV 2028
+      plan A becomes the next CVPR intake (usually November) or ECCV 2028
+  dual submission:   nothing substantially similar under review elsewhere
+                     Mar 11 - Jun 9, 2027 (AoE)
   cost of waiting:   <who else is racing this idea; arXiv velocity in the area>
   cost of rushing:   burned cycle + overlapping reviewer pools remember drafts
 ```
 
 If the "gap closes by" line is within six weeks of the deadline, plan for the
-supplement and rebuttal to carry zero new evidence — ICCV's 2025 cycle put paper
-and supplementary material on the **same day** (a deliberate 2025 change), so
-there is no trailing week to finish experiments in.
+supplement and rebuttal to carry no decisive evidence. ICCV 2027 gives the supplement one
+extra week (March 18 AoE; in 2025 it was due with the paper), but the claims and main
+tables freeze with the paper on March 11.
 
 ## Odds, stated plainly
 
@@ -108,10 +111,12 @@ shorter retry loop.
 
 ## Cycle-check before advising
 
-- ICCV 2027 scope, topic areas, and CFP — none published at check time (待核实);
-  the 2025 CFP is the newest scope anchor.
-- Whether the every-author-reviews rule and the 25-submission-per-author cap
-  persist into 2027.
+- The ICCV 2027 topic list in the live call (now naming agentic AI, physical AI with world
+  models and VLA, generative-AI safety, AI for science and AI for education alongside the
+  classic areas).
+- The per-author submission limit: "may be restricted", details promised by February 1,
+  2027 (25 in 2025).
+- The ICCV 2027 Author Guidelines, not yet available on 2026-12-27.
 - Sibling deadlines for the routing decision (next CVPR and ECCV CFPs).
 
 ## Output format

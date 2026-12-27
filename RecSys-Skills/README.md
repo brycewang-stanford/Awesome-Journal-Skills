@@ -33,38 +33,48 @@ Generic conference advice misses what RecSys reviewers reward and punish:
 
 ## Official basis and access method
 
-Official basis checked on **2026-07-09**. Verified against the RecSys 2026 Call for Contributions,
-the `recsys.acm.org/recsys26` cycle pages, the RecSys Best Paper Award lineage, ACM Digital Library
+Official basis first checked on 2026-07-09 and **re-verified 2026-12-27**. Verified against the RecSys
+2027 Main Track call, the RecSys 2026 Call for Contributions (still the latest for the other
+tracks), the `recsys.acm.org` cycle pages, the RecSys Best Paper Award lineage, ACM Digital Library
 proceedings records, and dblp. See [`resources/official-source-map.md`](resources/official-source-map.md)
 for the exact source map with per-fact URLs and access dates.
 
-**Access-method note:** the build environment's network gateway returned HTTP 403 on direct
-fetches of `recsys.acm.org`, `recommender-systems.com`, and `dl.acm.org`. Every RecSys fact in this
-pack was therefore verified through web-search renderings of those exact official pages,
-cross-checked against ACM DL and dblp and the mailing-list Calls for Contributions that mirror the
-CFP verbatim. Reopen the primary URLs directly before relying on any specific deadline, page
-budget, or fee.
+**Access-method note:** the RecSys 2027 and 2026 home and call pages were read directly (HTTP 200) on
+2026-12-27. The award-lineage, ACM Digital Library and dblp facts date from 2026-07-09, when direct
+fetches returned HTTP 403 and web-search renderings of the same pages were used. Reopen the primary
+URLs directly before relying on any specific deadline, page budget, or fee.
 
-## Live cycle status (re-verified 2026-11-23)
+## Live cycle status (re-verified 2026-12-27)
 
-- **Next edition:** **RecSys 2027**, the **21st** ACM Conference on Recommender Systems, **Honolulu,
-  O‘ahu, Hawaii, August 23–27, 2027** (General Co-Chairs Christine Bauer, Joeran Beel, Bamshad
-  Mobasher). **No RecSys 2027 call is published yet** — deadlines, program chairs, tracks and page
-  budgets are unknown; note the conference is a month earlier than in 2026.
+- **Live call:** **RecSys 2027**, the **21st** ACM Conference on Recommender Systems, **Honolulu,
+  O‘ahu, Hawaii, August 23–27, 2027** (General Chairs Christine Bauer, Joeran Beel, Bamshad
+  Mobasher; Program Chairs Mounia Lalmas, Rodrygo Santos, Marko Tkalčič). The **Main Track call is
+  published**; calls for the other tracks are not.
+- **2027 Main Track deadlines (23:59 AoE):** submission opens March 1; **abstract April 1; paper
+  April 8**; author clarification May 13–20 (500 characters); notifications June 24; camera-ready
+  July 8; TAPS completion and video July 15, 2027.
+- **2027 rules to act on early:** the author list (names, order, affiliations) freezes at the **abstract
+  deadline**; each submission designates one qualified co-author as a potential reviewer; AI use in
+  the research goes in the **methods section** (writing assistance is exempt); preprints may be
+  posted or updated during review, but overlapping non-anonymous work posted before the abstract
+  deadline must be disclosed in EasyChair and needs a sufficiently different title and abstract; the Main Track takes long (8 pages) and short (4 pages)
+  papers only.
+- **2027 APC:** $500 ACM/SIG member / $750 non-member (subsidised) when the corresponding author's
+  institution is not in ACM Open.
 - RecSys 2026 was the **20th** edition, in **Minneapolis, Minnesota, USA**, September 28 -
   October 2, 2026 (Doctoral Symposium September 27; main sessions September 29 - October 1). Its
-  call is the latest one published and anchors the rules in this pack.
+  call is still the latest one for the Reproducibility, Resource, Industry, R&P Notes and Demo
+  tracks.
 - 2026 Main Track timetable (history): abstract April 14, paper April 21, rebuttal June 4-9
   (**500-character** factual-correction rebuttal), notifications July 9, camera-ready July 27
   (strict), recorded video within a week after camera-ready.
-- **APC:** under ACM's open-access model (from January 1, 2026), authors from institutions outside
-  ACM Open pay an APC for Main, Reproducibility and Industry papers — $250 ACM/SIG member / $350
-  non-member at the 2026 subsidised rate.
+- 2026 APC (history): $250 ACM/SIG member / $350 non-member for Main, Reproducibility and Industry
+  papers from institutions outside ACM Open.
 - **R&P Notes and Demos** ran to a July 15, 2026 deadline. RecSys 2026 **dropped the
   Late-Breaking Results (LBR) track** and added **Research & Practice (R&P) Notes**, presented as
   posters, plus a new **"Past, Present and Future" paper** type in the Main Track.
-- Forward planning: treat every 2026 fact as a historical anchor and re-verify against the RecSys
-  2027 call when it replaces the placeholder at `recsys.acm.org/recsys27/call/`.
+- Forward planning: treat every 2026 fact as a historical anchor, and watch
+  `recsys.acm.org/recsys27/call/` for the other 2027 tracks.
 
 ## Skills
 
@@ -87,12 +97,12 @@ budget, or fee.
 - `recsys-supplementary` - split a paper across the body, the appendix that counts inside the page
   budget, and the anonymous repository so evidence lands where reviewers use it.
 - `recsys-review-process` - reason about the mutually-anonymous model (three PC members plus a
-  Senior PC), the rebuttal phase, reviewer priorities, and ACM Digital Library publication.
-- `recsys-author-response` - draft the short rebuttal narrative, anchored to submitted evidence,
+  Senior PC), the clarification phase, reviewer priorities, and ACM Digital Library publication.
+- `recsys-author-response` - draft the 500-character clarification, anchored to submitted evidence,
   answering the recurring objections about tuning, leakage, and offline-online gaps.
 - `recsys-camera-ready` - prepare the ACM two-column camera-ready, rights form, metadata,
   de-anonymization, public artifact release, registration, and presentation.
-- `recsys-workflow` - manage the calendar from fit through abstract, paper, repository, rebuttal,
+- `recsys-workflow` - manage the calendar from fit through abstract, paper, repository, clarification,
   decision, camera-ready, and presentation, with per-track dates and backward offsets.
 
 ## Resources
@@ -120,10 +130,10 @@ budget, or fee.
 
 ## Maintenance notes
 
-- Reopen current-cycle official sources before any deadline-sensitive advice; the 2026 track lineup
-  already changed from 2025.
-- Treat every RecSys 2026 fact as a historical anchor, not a permanent rule.
+- Reopen current-cycle official sources before any deadline-sensitive advice; the track lineup
+  changed in 2026, and the 2027 Main Track dropped a paper type (other 2027 tracks are unannounced).
+- Keep edition labels on every fact: 2027 for the Main Track, 2026 for the tracks with no 2027 call.
 - Page budgets, the appendix-inside-budget rule, the reference allowance, track lineup, rebuttal
   window, camera-ready dates, registration, and presentation obligations can all change by cycle.
-- Every fact carries a URL and a 2026-07-09 access date, or is marked 待核实; keep that discipline
+- Every fact carries a URL and an access date, or is marked 待核实; keep that discipline
   when updating.

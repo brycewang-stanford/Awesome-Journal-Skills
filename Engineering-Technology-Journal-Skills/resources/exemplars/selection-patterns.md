@@ -21,7 +21,8 @@ They are not paper exemplars.
 ## Materials And Energy
 
 - Structural-materials venues (`acta-materialia`, `international-journal-of-plasticity`)
-  prioritize microstructure, deformation, and structure-property relationships.
+  prioritize microstructure, deformation, and structure-property relationships;
+  `acta-materialia` also takes functional behavior tied to processing and structure.
 - Functional-materials and device venues prioritize the working property and its
   application context.
 - Systems-energy journals (`applied-energy`) need integration and whole-system
@@ -30,7 +31,9 @@ They are not paper exemplars.
 
 ## Review And Reproducibility Discipline
 
-- Review and tutorial venues (`proceedings-of-the-ieee`, `progress-in-materials-science`)
-  are invited or scoped; confirm article type and invitation status first.
+- Review venues differ in how a paper gets in: `proceedings-of-the-ieee` takes regular
+  papers directly with a cover letter, `progress-in-materials-science` asks for a proposal
+  first, and `progress-in-aerospace-sciences` and
+  `progress-in-energy-and-combustion-science` are invitation-only.
 - Every empirical route requires baselines, ablations, released artifacts where
   feasible, and a reproducibility statement re-checked on the official venue page.

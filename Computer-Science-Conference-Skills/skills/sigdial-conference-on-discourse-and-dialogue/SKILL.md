@@ -5,6 +5,8 @@ description: Use when targeting SIGDIAL Conference on Discourse and Dialogue (SI
 
 # SIGDIAL Conference on Discourse and Dialogue (SIGDIAL)
 
+Formal name on the official call: Annual Meeting of the Special Interest Group on Discourse and Dialogue.
+
 ## Conference positioning
 
 SIGDIAL Conference on Discourse and Dialogue (SIGDIAL) is a top computer-science conference venue for dialogue, discourse, conversational agents, interaction, evaluation, and spoken/written communication. It rewards a dialogue paper with interaction-aware evaluation rather than isolated text-generation examples. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
@@ -48,27 +50,27 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What SIGdial is.** The SIGdial venue for **discourse and dialogue** (NLP) — dialogue systems, conversational modeling, discourse structure.
-- **Real neighbors.** ACL / EMNLP / NAACL (NLP family) and IEEE SLT (spoken dialogue) — not systems/storage venues.
+- **What SIGdial is.** The annual meeting of SIGdial, the special interest group of both **ACL** and **ISCA** for **discourse and dialogue** — dialogue systems, conversational modeling, discourse structure.
+- **Real neighbors.** ACL / EMNLP / NAACL (NLP family) and IEEE ASLI, formerly SLT (spoken dialogue) — not systems/storage venues.
 - **Routing.** Send conversational-AI/discourse work here; general NLP to the ACL family.
 
 ## SIGDIAL-specific routing detail
 
 - Prefer SIGDIAL when the contribution is dialogue state, turn-taking, discourse structure, spoken/written interaction, conversational evaluation, or user-facing agent behavior.
-- Route storage/file-system reliability and persistence work to FAST; route generic generation without interaction structure to INLG or ACL-family venues.
+- Route generic generation without interaction structure to INLG or ACL-family venues.
 - SIGDIAL evidence should evaluate conversation-level behavior, interaction breakdowns, dialogue policy, annotation reliability, and human or simulated-user protocol.
 
 ## Method & evidence bar
 
-- Build the artifact or prototype far enough that the core design can be measured under realistic workloads.
-- Use appropriate baselines, sensitivity analyses, and workload characterization; systems reviewers look for hidden bottlenecks.
-- Separate engineering effort from research contribution: name the abstraction, mechanism, or tradeoff.
+- Use task-appropriate baselines, multiple datasets or languages when the claim is broad, and error analysis that explains model behavior.
+- For LLM work, control for data leakage, prompt sensitivity, evaluation contamination, and human-evaluation reliability.
+- For corpora and annotation schemes, document annotation, licensing, quality control, and intended use.
 - For SIGDIAL, the evidence must support the venue-specific signature: a dialogue paper with interaction-aware evaluation rather than isolated text-generation examples.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- Start from a systems pain point and show why existing abstractions fail.
+- State the dialogue or discourse phenomenon, task, or system behavior before the model name.
 - Use evaluation sections that answer research questions, not a tour of every benchmark run.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
@@ -76,9 +78,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.sigdial.org/
+- Official call for papers, newest edition: https://2026.sigdial.org/calls/main_conference/ (SIGDIAL 2026, read 2026-12-27). Group home: https://www.sigdial.org/
+- Verified for SIGDIAL 2026 only (27th meeting, Atlanta, August 2-5, 2026, already held). sigdial.org showed only a 2025 call for proposals to host SIGDIAL 2027, with no call for papers, place, or dates:
+  - Long papers up to 8 pages and short papers up to 4, excluding references and appendices, plus one page in the final version; demo descriptions up to 4 pages including references. Two-column ACL format.
+  - Double-blind for long and short papers; demo descriptions are not anonymous. Optional limitations and ethics sections do not count toward the 8 pages.
+  - Work under review or published elsewhere was not accepted. Accepted papers had to be presented in person, apart from approved exceptions.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: ARR/START/ACL Rolling Review or the current ACL-family submission portal, plus ACLPUB formatting when applicable.
+- Confirm the review workflow and portal: SIGDIAL 2026 took direct submissions through Softconf/START, with a title-and-abstract deadline one week before the PDF, and also accepted commitments of papers already reviewed in ACL Rolling Review.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -92,15 +98,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Toy implementation or microbenchmark-only evidence for a systems claim.
-- No comparison to mature systems or no explanation of deployment constraints.
-- Performance gains with unclear workload representativeness.
+- Evaluation that is only a prompt table or cherry-picked dialogue examples.
+- Missing dataset documentation, licensing, or annotation reliability.
+- Interaction claims supported only by turn-level or text-similarity metrics.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving SIGDIAL reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses SIGDIAL's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses SIGDIAL's bar, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `international-natural-language-generation-conference` / `interspeech`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

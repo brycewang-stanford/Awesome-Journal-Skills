@@ -1,7 +1,7 @@
 # Awesome Journal Skills (AJS)
 
 <p align="center">
-  <img src="assets/banner-en.png" alt="Awesome Journal Skills (AJS): 4202 agent skills, 303 packs, and 747 journal and conference venues" width="100%">
+  <img src="assets/banner-en.png" alt="Awesome Journal Skills (AJS): 4202 agent skills, 303 packs, and 758 journal and conference venues" width="100%">
 </p>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -92,7 +92,7 @@ Click any discipline name to jump to its explanation. Representative subfields a
     <a href="#-the-skill-packs">📚 The Skill Packs</a> ·
     <a href="#-how-to-use">⚡ How to Use</a> ·
     <a href="showcase/README.md">🧪 Executed Empirical Showcase</a> ·
-    <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue Index (747 venues, machine-readable)</a> ·
+    <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue Index (758 venues, machine-readable)</a> ·
     <a href="#-roadmap">🗺 Roadmap</a> ·
     <a href="README.md">🌐 简体中文</a>
   </sub>
@@ -379,7 +379,7 @@ Use qje-workflow to assess how far my draft is from QJE's bar and what to do nex
 Use rt-journal-match: here is my abstract — which venues should I target, in what order?
 ```
 
-It profiles the paper, shortlists from an index of **747 venues** into reach / match / safe, and pre-writes the resubmission ladder.
+It profiles the paper, shortlists from an index of **758 venues** into reach / match / safe, and pre-writes the resubmission ladder.
 
 The shortlisting step is not an instruction to squint at a TSV — it is **a command you can run yourself**:
 
@@ -388,11 +388,11 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
         --discipline economics/labor --lane empirical --top 15
 ```
 
-The evaluation scores that same code path. On a 1,738-paper gold set split into a tuning half and a held-out half, a **bare title** — the most pessimistic way to ask — puts the true venue in the top 10 for **65.7%** of papers. Pasting the abstract, which is what an author actually does, gives **71.9%**, and supplying the discipline **77.7%** ([`eval/RESULTS.md`](shared-resources/journal-selection/eval/RESULTS.md)). Every venue carries **two vocabularies**: one from the prose this repository wrote about it, one from the titles of the articles it actually published. The second was added in August 2026 and moves the bare-title figure on its own from 46.3% to 65.7%, cutting the share of papers whose true venue is unreachable at any depth from 15% to 3.8%. Retrieval only says *which packs to read*; the recommendation still comes from opening each venue's own pack and source-map.
+The evaluation scores that same code path. On a 1,738-paper gold set split into a tuning half and a held-out half, a **bare title** — the most pessimistic way to ask — puts the true venue in the top 10 for **65.4%** of papers. Pasting the abstract, which is what an author actually does, gives **73.3%**, and supplying the discipline **77.7%** ([`eval/RESULTS.md`](shared-resources/journal-selection/eval/RESULTS.md)). Every venue carries **two vocabularies**: one from the prose this repository wrote about it, one from the titles of the articles it actually published. The second was added in August 2026 and moves the bare-title figure on its own from 45.3% to 65.4%, cutting the share of papers whose true venue is unreachable at any depth from 15% to 3.8%. Retrieval only says *which packs to read*; the recommendation still comes from opening each venue's own pack and source-map.
 
 Once there is a ladder, `rt-ladder-ev` prices it: "top journal first, then descend" versus "start one rung down" becomes a difference in expected months and in the probability of ever placing. The **sequence** is what costs a year, not any single venue.
 
-> **Looking for one specific journal?** [**CATALOG.md**](CATALOG.md) lists all 747 venues by discipline with the plugin name to install for each ([`catalog.json`](catalog.json) for tooling).
+> **Looking for one specific journal?** [**CATALOG.md**](CATALOG.md) lists all 758 venues by discipline with the plugin name to install for each ([`catalog.json`](catalog.json) for tooling).
 
 ### 🧭 Contents
 
@@ -450,7 +450,7 @@ For visual browsing at the repository root, there are 201 lightweight entry fold
 |  |  |  |  |
 |---|---|---|---|
 | [Kuaiji-Yu-Jingji-Yanjiu/](Kuaiji-Yu-Jingji-Yanjiu/)<br><sub>《会计与经济研究》</sub> | [Kuaiji-Yanjiu/](Kuaiji-Yanjiu/)<br><sub>《会计研究》</sub> | [Yatai-Jingji/](Yatai-Jingji/)<br><sub>《亚太经济》</sub> | [Shenji-Yu-Jingji-Yanjiu/](Shenji-Yu-Jingji-Yanjiu/)<br><sub>《审计与经济研究》</sub> |
-| [Shenji-Yanjiu/](Shenji-Yanjiu/)<br><sub>《审计研究》</sub> | [Zhongguo-Kexueyuan-Yuankan/](Zhongguo-Kexueyuan-Yuankan/)<br><sub>《中国科学院院刊》</sub> | [Jingji-Guanli/](Jingji-Guanli/)<br><sub>《经济管理》</sub> | [Kuaiji-Pinglun/](Kuaiji-Pinglun/)<br><sub>《会计评论》</sub> |
+| [Shenji-Yanjiu/](Shenji-Yanjiu/)<br><sub>《审计研究》</sub> | [Zhongguo-Kexueyuan-Yuankan/](Zhongguo-Kexueyuan-Yuankan/)<br><sub>《中国科学院院刊》</sub> | [Jingji-Guanli/](Jingji-Guanli/)<br><sub>《经济管理》</sub> | [Kuaiji-Pinglun/](Kuaiji-Pinglun/)<br><sub>《中国会计评论》</sub> |
 | [Jingjixue-Jikan/](Jingjixue-Jikan/)<br><sub>《经济学（季刊）》</sub> | [Zhongguo-Jingji-Wenti/](Zhongguo-Jingji-Wenti/)<br><sub>《中国经济问题》</sub> | [Zhongguo-Gongye-Jingji/](Zhongguo-Gongye-Jingji/)<br><sub>《中国工业经济》</sub> | [Gonggong-Guanli-Pinglun/](Gonggong-Guanli-Pinglun/)<br><sub>《公共管理评论》</sub> |
 | [Zhongguo-Nongcun-Jingji/](Zhongguo-Nongcun-Jingji/)<br><sub>《中国农村经济》</sub> | [Zhongguo-Nongcun-Guancha/](Zhongguo-Nongcun-Guancha/)<br><sub>《中国农村观察》</sub> | [Zhongguo-Ruan-Kexue/](Zhongguo-Ruan-Kexue/)<br><sub>《中国软科学》</sub> | [Guanli-Xuebao/](Guanli-Xuebao/)<br><sub>《管理学报》</sub> |
 | [Zhongguo-Guanli-Kexue/](Zhongguo-Guanli-Kexue/)<br><sub>《中国管理科学》</sub> | [Zhongguo-Xingzheng-Guanli/](Zhongguo-Xingzheng-Guanli/)<br><sub>《中国行政管理》</sub> | [Jinrong-Pinglun/](Jinrong-Pinglun/)<br><sub>《金融评论》</sub> | [Jingji-Shehui-Tizhi-Bijiao/](Jingji-Shehui-Tizhi-Bijiao/)<br><sub>《经济社会体制比较》</sub> |
@@ -791,7 +791,7 @@ Depth packs for the CCF-recommended **Chinese-language journals** (distinct from
   <a href="Chinese-SocialScience-Journal-Skills/skills/accounting-and-economics-research/"><img src="assets/covers/accounting-and-economics-research.png" alt="《会计与经济研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/auditing-and-economics-research/"><img src="assets/covers/auditing-and-economics-research.png" alt="《审计与经济研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/auditing-research/"><img src="assets/covers/auditing-research.png" alt="《审计研究》" width="100"></a>
-  <a href="Chinese-SocialScience-Journal-Skills/skills/china-accounting-review/"><img src="assets/covers/china-accounting-review.png" alt="《会计评论》" width="100"></a>
+  <a href="Chinese-SocialScience-Journal-Skills/skills/china-accounting-review/"><img src="assets/covers/china-accounting-review.png" alt="《中国会计评论》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/tax-research/"><img src="assets/covers/tax-research.png" alt="《税务研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/journal-of-quantitative-technological-economics/"><img src="assets/covers/journal-of-quantitative-technological-economics.png" alt="《数量经济技术经济研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/bulletin-of-chinese-academy-of-sciences/"><img src="assets/covers/bulletin-of-chinese-academy-of-sciences.png" alt="《中国科学院院刊》" width="100"></a>
@@ -1623,7 +1623,7 @@ The "automated empirical research" claim in this repository has a verifiable evi
 | Double machine learning (DML) | [DML returns to schooling](showcase/dml-returns-to-schooling/README.md) | 0.074 (flexible-controls benchmark) |
 
 **Pre-submission polishing has an evidence layer too** (2026-11-23):
-- [Seeded-defect benchmark](showcase/presubmission-benchmark/RESULTS.md): across six venue families, the deterministic preflight catches 45/47 mechanical defects with zero false alarms on clean controls. The referee panel keeps 23/24 planted substantive flaws as major concerns and catches both of preflight's known blind spots.
+- [Seeded-defect benchmark](showcase/presubmission-benchmark/RESULTS.md): across six venue families, the deterministic preflight catches 45/47 mechanical defects with zero false alarms on six synthetic clean controls (on 12 unseen real preprints, 3 of its 45 FAILs were false). The referee panel keeps 23/24 planted substantive flaws as major concerns and catches both of preflight's known blind spots.
 - [Real-preprint end-to-end run](showcase/presubmission-real-preprint/README.md): arXiv:2611.21070 run through the full pipeline against AER: Insights, with every preflight problem the run exposed fixed in this release.
 
 ---
@@ -1726,7 +1726,7 @@ The previous roadmap's prioritized depth-pack candidates, the first wave of huma
 
 Open an issue to upvote a venue for depth-pack treatment, or PR to add one.
 
-Sources: [RePEc / IDEAS aggregate ranking](https://ideas.repec.org/top/top.journals.all.html) (econ), [FT50](https://guides.lib.purdue.edu/ft50) + [UTD24](https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals) + [ABS AJG 2024](https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024) (business); [CSSCI 2023–2024 来源期刊目录](https://rwskc.zust.edu.cn/__local/C/2D/AB/B2AE8C5DC9C1A75618611EE3F00_2F8A1CF6_3DC4D.pdf) + [FMS 高质量期刊 2025 版](https://www.fms-journal.net/news/2720) (中文).
+Sources: [RePEc / IDEAS aggregate ranking](https://ideas.repec.org/top/top.journals.all.html) (econ), [FT50](https://libguides.mcmaster.ca/ft-top50) (April 2026 revision) + [UTD24](https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals) + [ABS AJG 2024](https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024) (business); [CSSCI 2023–2024 来源期刊目录](https://rwskc.zust.edu.cn/__local/C/2D/AB/B2AE8C5DC9C1A75618611EE3F00_2F8A1CF6_3DC4D.pdf) + [FMS 高质量期刊 2025 版](https://www.fms-journal.net/news/2720) (中文).
 
 ### Covered venues — all shipped as breadth profiles
 
@@ -2146,7 +2146,7 @@ Sources: [RePEc / IDEAS aggregate ranking](https://ideas.repec.org/top/top.journ
 #### 会计 / 审计 / 其他经管交叉 (20)
 
 1. 《会计研究》
-2. 《会计评论》
+2. 《中国会计评论》
 3. 《审计研究》
 4. 《审计与经济研究》
 5. 《会计与经济研究》

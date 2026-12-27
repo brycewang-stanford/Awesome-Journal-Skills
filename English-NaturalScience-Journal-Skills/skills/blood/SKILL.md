@@ -7,7 +7,7 @@ description: Use when targeting Blood (ASH) or deciding whether a hematology man
 
 ## Journal positioning
 
-Blood is the flagship journal of the American Society of Hematology and the highest-impact hematology-specific journal in the world. It spans the full hematology spectrum — from clonal hematopoiesis, bone marrow biology, and coagulation mechanism through to clinical trials in leukemia, lymphoma, myeloma, sickle cell disease, and hemostasis disorders — with an unusual capacity to publish both fundamental mechanistic biology and definitive clinical trial evidence within one journal. The unifying editorial requirement is that work must speak to the hematology field broadly: a pure molecular biology paper without disease relevance, or a clinical trial in a non-hematologic cancer, does not belong here. The readership is the entire ASH membership: hematologists, hematologic oncologists, transfusion medicine specialists, and hematology researchers.
+Blood is the flagship journal of the American Society of Hematology and a leading journal for the whole field. It spans the full hematology spectrum — from clonal hematopoiesis, bone marrow biology, and coagulation mechanism through to clinical trials in leukemia, lymphoma, myeloma, sickle cell disease, and hemostasis disorders — with an unusual capacity to publish both fundamental mechanistic biology and definitive clinical trial evidence within one journal. The unifying editorial requirement is that work must speak to the hematology field broadly: a pure molecular biology paper without disease relevance, or a clinical trial in a non-hematologic cancer, does not belong here. The readership is the entire ASH membership: hematologists, hematologic oncologists, transfusion medicine specialists, and hematology researchers.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ASH / Blood platform.
 
@@ -25,7 +25,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Coagulation and hemostasis mechanism: platelet biology, von Willebrand factor, thrombin, fibrinolysis — from molecular mechanism to clinical hemostasis implications.
 - Hematologic oncology translational science: leukemia/lymphoma driver mutations, drug resistance mechanisms, minimal residual disease biology, CAR-T/immune-effector cell biology.
 - Benign hematology and transfusion medicine with rigorous mechanistic or clinical trial evidence: red cell disorders, thalassemia, platelet disorders.
-- Systematic reviews and meta-analyses of hematology clinical trial evidence where the synthesis is at ASH guideline-informing scale.
+- Systematic reviews and meta-analyses of hematology clinical trial evidence (submitted as Regular Articles) where the synthesis is at ASH guideline-informing scale.
 
 ## Method & evidence bar
 
@@ -38,40 +38,44 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- Structured abstract for clinical trials and large clinical studies; unstructured abstract for mechanistic papers — confirm current format requirements.
+- Abstract format does not depend on whether the paper is clinical or mechanistic, but the official texts read disagree on length and subheadings (see the checklist below) — confirm before formatting.
 - The introduction should frame the hematologic disease context and clinical or mechanistic gap; Blood editors expect the significance to be stated in terms of hematology, not generic oncology.
-- Blood publishes both full-length Articles and Brief Reports; length norms differ — confirm current article-type specifications.
-- A standalone "Key Points" box (two or three bullet points) is a Blood-specific requirement for all original research articles; these must capture the novel finding and its clinical or mechanistic implication precisely.
+- Original research appears as Regular Articles, Brief Reports, and Letters to Blood; Reviews, How I Treat, Spotlights, and Perspectives need a presubmission inquiry if not invited.
+- "Key Points" (1 to 2 statements, each at most 140 characters including spaces) are required for Regular Articles and Brief Reports, not for Letters; these must capture the novel finding and its clinical or mechanistic implication precisely.
 - Figures should clearly display flow cytometry gating strategies, bone marrow histology with controls, or clinical Kaplan–Meier curves with clear patient-number tables.
 - Supplementary data: sensitivity analyses and secondary endpoints may go in a supplement, but primary results, patient flow, and core mechanistic data must be in the main manuscript.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Blood author instructions" on the ASH / Blood platform and follow the current version.
-- Re-check article-type classification (Article, Brief Report, Review, Correspondence) and confirm current length and figure limits.
+- Official author pages: https://ashpublications.org/blood/pages/Article_Types and https://ashpublications.org/blood/pages/manuscript-prep (the site refused automated reads; read 2026-12-27 from an archive snapshot of 2026-07-31 for article types and otherwise through search rendering of the official pages).
+- Verified essentials, as of those readings:
+  - Main text: Regular Article 4,000 words and 7 figures; Brief Report 1,500 words, 3 figures or tables, 25 references; Letter to Blood 1,200 words, 2 figures or tables, 25 references, abstract of 40 words.
+  - Abstract: the July 2026 snapshot says one paragraph without subheadings, 250 words for Regular Articles and 200 for Brief Reports; the search rendering of the same page says 300 words with Background, Methods, Results, and Conclusions. The sources conflict, so check the live page.
+  - A data sharing statement is required in the manuscript. A visual abstract is required at revision for Regular Articles and Brief Reports (optional for Letters). AI use in preparing the manuscript needs an "AI declaration" at submission; routine spelling, grammar, and reference tools are exempt (https://ashpublications.org/journals/pages/editorial_policies, search rendering).
+  - Review is single-anonymous (https://ashpublications.org/journals/pages/portfolio_peer_review, search rendering).
+  - Fees for Regular Articles and Brief Reports: USD 75 submission fee and USD 85 per printed page; optional open access (CC BY-NC-ND) USD 5,950 for a Regular Article, 2,975 for a Brief Report or Letter. Letters carry no submission fee or page charges (https://ashpublications.org/blood/pages/publication-fees, search rendering).
 - Confirm prospective trial registration (ClinicalTrials.gov or equivalent) and upload ethics/IRB/consent documentation; IACUC for animal studies.
 - Complete and upload the applicable reporting guideline checklist (CONSORT, STROBE, PRISMA, ARRIVE, or equivalent).
 - Verify ASH conflict-of-interest and disclosure requirements; confirm all financial relationships with pharmaceutical/biotech companies are disclosed.
-- Confirm "Key Points" box format and completeness — this is a mandatory submission element.
+- Confirm when the "Key Points" are due: the official manuscript-preparation text has said both "upon submission" and "at the revision stage".
 - Re-check sequencing data deposition requirements and accession number inclusion in the manuscript.
-- Confirm current AI-use disclosure policy and open-access/APC options.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
 
 - [ ] One sentence stating why this paper advances hematology — either a mechanistic understanding of a blood disorder or direct clinical practice evidence for hematologists.
-- [ ] The "Key Points" box is sharp, specific, and non-generic: two or three bullets that can stand alone to convey the paper's contribution.
+- [ ] The 1 to 2 "Key Points" are sharp, specific, and within 140 characters each; they can stand alone to convey the paper's contribution.
 - [ ] Human hematopoietic cells, patient samples, or PDX models constitute the primary evidence layer; the link from mouse/cell model to human biology is explicit.
 - [ ] Trial registration, reporting guideline checklist, ethics/consent, and ASH COI disclosures are complete.
 - [ ] Sequencing or multi-omics data are deposited in a public repository with accession number included.
-- [ ] Article type matches the scope: a major mechanistic advance belongs in an Article, not a Brief Report.
+- [ ] Article type matches the scope: a major mechanistic advance belongs in a Regular Article, not a Brief Report.
 
 ## Common desk-reject triggers
 
 - Mechanistic studies relying solely on cell lines or mouse models without human hematopoietic cell or patient-sample validation.
 - Clinical trials or studies in solid tumors or non-hematologic conditions without a specific hematologic biology or complication focus.
-- Missing or generic "Key Points" box — Blood editors treat this as a triage criterion.
+- Generic "Key Points" that do not say what is new for hematology.
 - Genomic or mutation studies that are purely descriptive catalogues without functional validation or clinical correlation.
 - Small retrospective hematology cohorts without pre-specified hypotheses or adequate confounding control.
 
@@ -80,7 +84,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - A hematologic oncology trial at the practice-changing, field-defining level of significance → `nejm`, `the-lancet`, or `jama` if the evidence truly warrants that tier.
 - A hematology translational paper with deep molecular cancer biology that fits an oncology-biology frame → `cancer-discovery` (AACR) or `cancer-cell`.
 - A hematopoiesis mechanism paper with broad stem-cell biology relevance beyond hematology → `journal-of-clinical-investigation` or `cell-stem-cell`.
-- A coagulation or platelet mechanistic study with vascular biology framing → `circulation` or `journal-of-thrombosis-and-haemostasis`.
+- A coagulation or platelet mechanistic study with vascular biology framing → `circulation` or Journal of Thrombosis and Haemostasis.
 
 ## Output format
 

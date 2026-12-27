@@ -7,14 +7,14 @@ description: Use when targeting Journal of Empirical Finance (JEF) or deciding w
 
 ## Journal positioning
 
-The Journal of Empirical Finance is an Elsevier journal specializing in empirical finance methods and applications: the econometrics of finance, asset pricing, volatility modeling, return predictability, and the careful empirical analysis of financial data. It sits in the strong field tier with a methods-aware identity, and is the natural home for papers where the empirical method or measurement is itself a contribution. The readership is empirical and financial-econometrics researchers.
+The Journal of Empirical Finance is an Elsevier journal that interprets empirical finance broadly: any type of empirical work in financial economics, financial econometrics, and theoretical work with clear empirical implications. It welcomes all fields of finance, including asset pricing, corporate finance, banking, international finance, microstructure, and behavioral finance. It sits in the strong field tier, says it is willing to take risks on innovative or controversial work, and is particularly interested in work by young scholars. The readership is empirical finance and financial-econometrics researchers.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Elsevier / JEF site and the editorial submission system.
 
 ## When to trigger
 
 - The author names JEF (or empirical-finance / financial-econometrics venues) as the target.
-- A paper's contribution is an empirical method, a measurement, or a careful empirical analysis of returns, volatility, or predictability.
+- A paper's contribution is an empirical method, a measurement, or a careful empirical analysis in any field of finance.
 - A general finance paper has a methods-of-empirical-finance core that should be framed as such.
 - The author needs JEF's desk-reject risks and a credible empirical-finance / top-finance alternative list.
 
@@ -23,7 +23,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Financial econometrics: estimation and testing for asset-pricing models, volatility, and dependence in financial data.
 - Empirical asset pricing, the cross-section and time series of returns, and return predictability.
 - Volatility modeling and forecasting (GARCH-family, realized/high-frequency measures, stochastic volatility) and risk measurement.
-- Applied empirical finance where method, measurement, or evaluation is the central contribution.
+- Empirical corporate finance, banking, international finance, microstructure, and behavioral finance.
+- Theoretical work with clear empirical implications, even without an empirical analysis.
 
 ## Method & evidence bar
 
@@ -36,14 +37,19 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the empirical question or method, the data, the evaluation strategy, and the headline result early.
 - Distinguish the contribution from the nearest empirical-finance work explicitly; "a new dataset for an old test" is rarely enough alone.
-- JEF uses an unstructured abstract and JEL codes; an online appendix carries robustness, derivations, and secondary results.
+- The abstract is factual and stands alone; an online appendix can carry robustness, derivations, and secondary results.
 - Exhibits report economic and statistical magnitudes; out-of-sample and robustness evidence are expected for predictability claims.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Empirical Finance guide for authors" and follow the current Elsevier version.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and the disclosure policy (data sources, conflicts, prior circulation).
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-empirical-finance/publish/guide-for-authors (read 2026-12-27 through search renderings of the page, because ScienceDirect blocks automated reads; aims and editorial policy read from the archive snapshot of the journal home dated 2026-10-20).
+- Verified essentials, as of that date:
+  - Double-anonymized review: the title page (author details, acknowledgements, interests) and the anonymized manuscript are separate files.
+  - Non-refundable US$175 fee on first submissions, kept on desk rejection; no fee for special-issue submissions.
+  - Abstract at most 250 words; 1-7 keywords; required highlights (separate file, 3-5 bullets of at most 85 characters). Generative-AI use is declared before the references.
+  - Not verified in the current guide: JEL codes (the January 2024 guide asked for up to 6), any length limit, and the research-data rule.
+- Re-check the submission fee, formatting, abstract/JEL, anonymization, and the competing-interests declaration.
 - Re-check the current data/code and online-appendix requirements and any replication expectations.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -60,7 +66,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - An in-sample predictability result with no out-of-sample or multiple-testing discipline.
 - A method paper with no analysis of the method's properties (theory or simulation).
 - Re-running a standard test on a new sample with no methodological or substantive advance.
-- A paper that is really general asset pricing (`journal-of-financial-economics`) or pure econometrics framed as empirical finance.
+- A topic or application too narrow to interest more than a small group of researchers (on the journal's own list of common reasons).
+- A better fit for accounting, computational or mathematical finance, operations, statistics, econometrics, or practitioner journals (also on that list).
 
 ## Re-routing decision
 

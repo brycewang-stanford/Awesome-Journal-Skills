@@ -1,7 +1,6 @@
 ---
 name: etp-submission
-description: Use when running the final pre-submission preflight for Entrepreneurship Theory and Practice (ETP) via ScholarOne Manuscripts — page/format limits, the double-anonymization scrub, APA references, article type, and required statements.
-Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for Entrepreneurship Theory and Practice (ETP) via ScholarOne Manuscripts — page/format limits, the double-anonymization scrub, APA references, article type, and required statements. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (etp-submission)

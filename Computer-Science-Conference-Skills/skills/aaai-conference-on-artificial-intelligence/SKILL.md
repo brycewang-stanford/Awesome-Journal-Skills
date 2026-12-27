@@ -47,7 +47,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What AAAI is.** The **AAAI**-sponsored broad AI flagship, North-America-centered, very large and topic-wide.
+- **What AAAI is.** The **AAAI**-sponsored broad AI flagship, very large and topic-wide. The location moves: AAAI-26 met in Singapore and AAAI-27 is in Montréal.
 - **vs IJCAI.** IJCAI (International Joint Conferences on AI) is the **global** generalist AI flagship; route by cycle and community, both are AI-wide.
 - **vs ECAI.** ECAI (EurAI) is the **European** generalist AI conference; reserve domain venues (NeurIPS/ICML/CVPR/ACL) for method-specific work.
 
@@ -75,9 +75,16 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://aaai.org/conference/aaai/
+- Official author instructions, newest edition: https://aaai.org/conference/aaai/aaai-27/submission-instructions/ (AAAI-27, Montréal, February 16-23, 2027; rules verified 2026-11-24 in the AAAI depth pack's source map). The AAAI-27 paper deadline (July 28, 2026) has passed and no AAAI-28 page is published yet.
+- Verified for the AAAI-27 Main Technical Track only:
+  - 7 pages of non-reference content inside a 9-page PDF; pages 8-9 are for references only; AAAI two-column style.
+  - Double-blind on OpenReview, in two phases; Phase 1 includes one non-decisional AI-generated review, and papers rejected in Phase 1 get no author response.
+  - Reproducibility checklist uploaded separately; supplementary files due three days after the paper, with no web links, not even anonymous repositories.
+  - At least one author must present in person; there is no remote option.
+  - Official AI-use wording conflicts, so check with the chairs. The [current policies page](https://aaai.org/conference/aaai/aaai-27/policies-aaai-27-authors/) (posted November 2026) and the Main Technical Track call let authors "judiciously use generative AI tools" with full responsibility for the content; an [earlier policies page](https://aaai.org/conference/aaai/aaai-27/policies-for-aaai-27-authors/) (July 2026), still online, prohibits LLM-generated text except as experimental material. Editing your own text is allowed under both.
+- For the full workflow install `aaai-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: AAAI-27 uses OpenReview; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -7,7 +7,7 @@ description: Use when targeting PMLA (Publications of the Modern Language Associ
 
 ## Journal positioning
 
-PMLA is the flagship general-interest journal of the Modern Language Association,
+PMLA is the flagship general-interest journal of the Modern Language Association, published by Cambridge University Press,
 publishing essays on literature and language across all periods, national traditions,
 and critical methods. Its defining expectation is an essay that **speaks past its own
 subfield to the whole community of literary and language scholars**: a fresh argument,
@@ -46,7 +46,8 @@ resources.
 
 ## Structure & house style
 
-- General-interest scholarly essay with a sustained argument; re-check current word limits and essay categories on the live guide.
+- General-interest scholarly essay with a sustained argument; special features (Theories and Methodologies, The Changing Profession) are clusters proposed by a
+  coordinator, not single-essay submissions.
 - MLA style throughout: in-text citation keyed to a works-cited list; content notes used sparingly for substantive qualification.
 - Double-blind review: anonymize the manuscript (remove self-identifying citations and acknowledgements) per current policy.
 - Quotations from non-English texts are given in the original with translations, per the journal's translation policy.
@@ -56,7 +57,17 @@ resources.
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the MLA anchors, then cite the current PMLA page you checked.
-- Search the live site for "PMLA submission guidelines" and follow the current MLA version.
+- Official author guidelines: https://www.mla.org/Publications/Journals/PMLA/Submitting-Manuscripts-to-PMLA
+  (facts below from this repository's PMLA source map, verified 2026-12-27).
+- Verified essentials, as of that date:
+  - Articles of 6,000-9,000 words, counting discursive notes but not works cited or translations. No
+    abstract is requested for regular articles.
+  - All authors must be MLA members; there are no publication fees.
+  - Anonymous review: cite your own work in the third person, and put name, address and title on a separate
+    cover sheet with a competing-interest declaration. AI use must be fully cited in the manuscript.
+  - Revised versions of manuscripts previously submitted to PMLA are not considered. The MLA may also refuse a
+    second submission while one is under review, or within a year of the previous one.
+- For the full workflow install `pmla-skills`.
 - Re-check essay categories, word limits, and the abstract requirement.
 - Confirm MLA citation/works-cited form and anonymization for double-blind review.
 - Re-check the translation/transliteration policy for non-English quotation and any image/long-quotation permissions.

@@ -1,6 +1,6 @@
 ---
 name: aejmic-referee-strategy
-description: Use when anticipating referee objections or calibrating review expectations for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript before submission. Pre-empts the objections theory referees raise and reads the editorial process; it does not draft the response letter (see aejmic-rebuttal).
+description: "Use when anticipating referee objections or calibrating review expectations for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript before submission. Pre-empts the objections theory referees raise and reads the editorial process; it does not draft the response letter (see aejmic-rebuttal)."
 ---
 
 # Referee Strategy (aejmic-referee-strategy)

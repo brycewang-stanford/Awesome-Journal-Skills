@@ -37,7 +37,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- PRD publishes both Letters (short, urgent results calling for rapid attention) and full Articles; article type should be chosen at submission based on the result's nature and urgency.
+- PRD publishes both Letters (important results accessible in a short format, handled with priority) and full Research Articles; article type should be chosen at submission based on the result's nature and importance.
 - No cross-subfield framing is required — PRD introductions are written for the relevant HEP/gravity/cosmology community and can assume specialist familiarity.
 - Supplemental Material or appendices carry extended calculations; full derivations that would interrupt the main narrative may be placed in appendices without truncation.
 - The manuscript length should match the depth of the work; PRD does not impose a brevity premium on full Articles.
@@ -46,7 +46,11 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Physical Review D author guidelines" and follow the current APS version.
+- Official author guidelines: https://journals.aps.org/prd/authors (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Research Articles: no length limit. Letters: 4,500 words, with the need for the format justified in the submission letter. Comments and Replies: 3,500 words.
+  - Single-anonymized review; a Data Availability Statement is required in every published article; substantive AI use must be disclosed in the paper.
+  - Open access: papers posted on arXiv under one of the four "hep" primary designations are made open access through SCOAP3 at no cost to authors (https://journals.aps.org/prd/about). Otherwise PRD is hybrid, with a 2026 APC of USD 2,910 for the open-access option (https://journals.aps.org/authors/apcs; check the 2027 rate).
 - Confirm article type (Letter vs. Article) and re-check length or format differences between the two.
 - Re-check APS data, code, and simulation-pipeline sharing requirements; HEP analysis code sharing expectations are evolving.
 - Re-check the preprint policy; arXiv is the norm for this community and APS generally permits simultaneous arXiv posting.
@@ -58,7 +62,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The result is a substantive advance within its subfield of HEP, gravity, or cosmology — correct, complete, and not superseded by arXiv preprints posted during review.
 - [ ] The derivation or analysis is self-contained or explicitly references where missing steps are given.
 - [ ] Systematic uncertainties and model-assumption boundaries are clearly stated.
-- [ ] The article type (Letter vs. Article) is appropriate for the result's nature and urgency.
+- [ ] The article type (Letter vs. Article) is appropriate for the result's nature and importance.
 - [ ] arXiv posting is coordinated with co-authors and collaboration rules if applicable.
 
 ## Common desk-reject triggers

@@ -8,13 +8,13 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 理论经济学 |
-| **主办/出版** | 广东省社会科学界联合会主管 · 广东省社会科学院、广东经济学会主办 |
+| **主办/出版** | 广东省社会科学院主管主办 |
 | **创刊** | 1983 |
 | **ISSN** | 1000-6249 · CN 44-1068/F |
 | **周期** | 月刊 |
-| **收录/地位** | CSSCI · 北大中文核心 |
+| **收录/地位** | CSSCI · 北大中文核心 · AMI扩展 |
 | **官网** | [www.nanfangjingji.cn](http://www.nanfangjingji.cn/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`south-china-journal-of-economics`](../Chinese-SocialScience-Journal-Skills/skills/south-china-journal-of-economics/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

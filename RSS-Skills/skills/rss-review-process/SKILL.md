@@ -1,6 +1,6 @@
 ---
 name: rss-review-process
-description: Use when explaining or strategizing around RSS (Robotics: Science and Systems) peer review — the double-blind OpenReview pipeline, the RSS 2027 two-stage shepherding design (Extended Abstract, invited rebuttal, Extension Charter, final paper), signed reviews for accepted papers, and what single-track selectivity does to reviewer expectations.
+description: "Use when explaining or strategizing around RSS (Robotics: Science and Systems) peer review — the double-blind OpenReview pipeline, the RSS 2027 two-stage shepherding design (Extended Abstract, invited rebuttal, Extension Charter, final paper), signed reviews for accepted papers, and what single-track selectivity does to reviewer expectations."
 ---
 
 # RSS Review Process

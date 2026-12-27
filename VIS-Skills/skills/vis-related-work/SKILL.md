@@ -22,6 +22,9 @@ advising authors.
   sibling work reads as unaware.
 - **Write delta-first.** Each closely related paper gets one sentence naming what it did and one
   naming what you do differently — not a summary. Position, don't catalog.
+- **Ship a clean bibliography.** VIS 2027 requires a hyperlinked DOI for every entry that has one
+  (arXiv preprints have them too) and may desk-reject a paper missing many. Authors also answer for any
+  AI-suggested citation, so open each paper you cite.
 - **Preserve double-blind (if opted in).** Cite your own prior work in the third person and never
   link reviewers to an identity-revealing preprint, repository, demo, or homepage.
 - **Declare overlap** with any prior short-paper, poster, or workshop version, or a concurrent

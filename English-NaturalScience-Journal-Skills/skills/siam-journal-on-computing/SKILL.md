@@ -30,8 +30,8 @@ SIAM Journal on Computing (SICOMP), published by the Society for Industrial and 
 - Results must be complete and fully proved: every theorem established rigorously, with precise model and assumptions, no gaps, and no reliance on empirical evidence in place of proof.
 - Theoretical significance is required: the contribution must advance the theory — a better algorithm with proved bounds, a new complexity separation or hardness result, a new technique — not an implementation or benchmark study.
 - Proofs must be referee-verifiable in full; the computational model, resource measures, and constants/asymptotics must be stated precisely, and lemmas proved or precisely cited.
-- The relationship to any conference version must be stated; the journal version is expected to contain full proofs and complete details omitted from the extended abstract.
-- arXiv/ECCC posting is standard and encouraged; there is no data/code-deposition norm, though any computer-assisted argument must be documented for independent checking. MSC/ACM classification should be assigned accurately.
+- The relationship to any conference version must be stated in the cover letter and in a first-page footnote; the journal version is expected to contain full proofs and complete details omitted from the extended abstract.
+- arXiv/ECCC posting is standard and encouraged; there is no data/code-deposition norm, though any computer-assisted argument must be documented for independent checking. Keywords and MSC codes are required and should be assigned accurately.
 - Prior and concurrent results must be credited precisely, with the improvement over known bounds stated exactly.
 
 ## Structure & house style
@@ -41,12 +41,17 @@ SIAM Journal on Computing (SICOMP), published by the Society for Industrial and 
 - Exposition must be rigorous and clear: the model and resource measures are defined precisely, asymptotics and constants are explicit, and proofs are organized so an expert can verify each step.
 - Long arguments may be modularized into lemmas and propositions; technical case analyses or auxiliary computations may go to appendices.
 - A clear statement of the contribution relative to any conference version belongs in the introduction.
-- LaTeX is expected; SIAM has specific style and macro conventions to follow.
+- Submit a PDF with figures inline; accepted papers must supply TeX files, and SIAM's standard macros are strongly encouraged from the start.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "SIAM Journal on Computing submission guidelines" and follow the current SIAM version.
+- Official author guidelines: https://epubs.siam.org/journal/sicomp/instructions-for-authors (the live site refuses automated reads; read 2026-12-27 from the archive snapshot of 2025-08-03).
+- Verified essentials, as of that snapshot:
+  - Abstract: one paragraph, up to 250 words, with formulas and references kept to a minimum; running title up to 50 characters; keywords and MSC codes required. No page limit appears on the page.
+  - Manuscript and cover letter both go in as PDFs. The editor-in-chief assigns an associate editor and can reject unsuitable papers without review; referee reports are anonymous.
+  - A paper already in conference proceedings may be submitted only in revised journal form, disclosed in the cover letter and a first-page footnote. A paper previously rejected by SICOMP is generally not reconsidered.
+  - Follow SIAM's AI rules (https://epubs.siam.org/artificial-intelligence, not read). Publication fees: not stated on the page read.
 - Re-check the submission procedure, SIAM LaTeX style/macros, and editor-handling conventions.
 - Re-check the policy on conference-version relationship and the expectation of full proofs in the journal version.
 - Re-check authorship, competing-interests, and AI-use disclosure requirements; confirm arXiv/ECCC preprint policy and documentation expectations for any computer-assisted argument.

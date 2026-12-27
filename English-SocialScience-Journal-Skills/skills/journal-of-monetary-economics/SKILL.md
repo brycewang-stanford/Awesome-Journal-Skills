@@ -36,14 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the macro question, the mechanism, the modeling/empirical strategy, and the quantitative headline, and says why it changes the macro conversation.
 - Make the marginal contribution explicit against the closest quantitative-macro papers; separate the theoretical mechanism from the quantitative result.
-- JME uses an unstructured abstract and JEL codes; an online appendix carries derivations, additional calibrations, and robustness.
+- Keep the abstract short (see the checklist). JME does not publish appendices: derivations, additional calibrations, and robustness go in supplementary files on ScienceDirect.
 - Exhibits emphasize quantitative magnitudes, impulse responses, and decompositions; the central mechanism should be legible from a key figure or table.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Monetary Economics guide for authors / submission guidelines" and follow the current Elsevier version, not a third-party broker's copy.
-- Re-check formatting, abstract/JEL codes, reference style, the online-appendix policy, and the data & code / replication availability requirements.
+- Official author guidelines: https://sites.google.com/view/journal-of-monetary-economics/for-authors (editors' own page) and the Elsevier guide, https://www.sciencedirect.com/journal/journal-of-monetary-economics/publish/guide-for-authors (facts below from the JME depth pack's source map, verified 2026-11-24; the editors' page read live, the Elsevier guide only through search renderings).
+- Verified essentials, as of that date:
+  - Single-anonymized review, so do not anonymize the manuscript; submission through Elsevier's Editorial Manager.
+  - USD 350 fee for new manuscripts (USD 200 for PhD students); half is refunded if the paper is returned after a brief editor review; no fee for revisions.
+  - No page limit at submission, but accepted papers may not exceed 40 pages of text, references, and footnotes and should have no more than 10 tables and figures combined.
+  - Abstract: the Elsevier guide allows 250 words and 1-7 keywords; an older JME style checklist (archive copy of 2022-02-17) asks for no more than 100 words, up to five keywords, and at least one JEL code. Meeting the stricter set satisfies both.
+- For the full workflow install `jme-skills`.
+- Re-check formatting, abstract/JEL codes, reference style, the supplementary-material policy, the AI and data statements, and the data & code / replication availability requirements.
 - Re-check the current code-and-replication-package expectation and any conference-linked or invited-issue submission routes on the editorial system.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -77,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the quantitative model / identification clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / JEL / online appendix / replication package / formatting>
+[Official items to re-check] <submission system / JEL / supplementary files / replication package / formatting>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -7,7 +7,7 @@ description: Use when targeting Journal of Clinical Oncology (JCO) or deciding w
 
 ## Journal positioning
 
-The Journal of Clinical Oncology is the official journal of the American Society of Clinical Oncology (ASCO) and the highest-impact dedicated oncology journal. It publishes definitive clinical research across all cancer types and all phases of oncology—from prevention and screening through treatment and survivorship—with a primary readership of clinical oncologists, oncology researchers, and clinical trialists worldwide. JCO sets the standard for clinical oncology trial reporting and is the destination for results that define or redefine ASCO clinical-practice guidelines. The competitive bar is high: incremental single-arm studies, retrospective analyses of modest size, or translational studies without clinical grounding are unlikely to succeed without exceptional novelty.
+The Journal of Clinical Oncology is the official journal of the American Society of Clinical Oncology (ASCO) and one of the leading clinical oncology journals. It publishes definitive clinical research across all cancer types and all phases of oncology—from prevention and screening through treatment and survivorship—with a primary readership of clinical oncologists, oncology researchers, and clinical trialists worldwide. JCO sets the standard for clinical oncology trial reporting and is the destination for results that define or redefine ASCO clinical-practice guidelines. The competitive bar is high: incremental single-arm studies, retrospective analyses of modest size, or translational studies without clinical grounding are unlikely to succeed without exceptional novelty.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ASCO/JCO site or submission system.
 
@@ -39,19 +39,26 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - JCO uses a structured abstract with the headings Purpose, Patients and Methods, Results, and Conclusion; this format is mandatory for all original reports.
-- The manuscript must include a "Clinical Relevance" statement or its equivalent—articulating specifically what the oncologist should do differently for patients as a result of this study.
+- Original Reports carry a **Context Summary** (Key Objective, Knowledge Generated, Relevance), under 100 words and requested at revision rather than at first submission; the journal editors supply the Relevance part. Know your answer to "what should the oncologist do differently?" before you submit anyway.
 - Survival curves must include the number of patients at risk at each time point; median follow-up must be reported.
 - Subgroup analyses must be identified as pre-specified or exploratory; forest plots should include interaction p-values.
 - Statistical reporting follows standard clinical trial conventions: hazard ratios with 95% CI, response rates with confidence intervals, absolute differences at landmark timepoints.
-- JCO publishes multiple article types including Original Reports, Brief Reports, Editorials, and JCO Oncology Practice articles; choose the type suited to study size and scope.
+- JCO article types include Original Reports, Clinical Trial Updates, Review Articles, Special Articles, Comments and Controversies, and Correspondence; JCO does not take case reports or case series (full list as in the 2023 snapshot cited below). Brief Reports are not on that list, and JCO Oncology Practice is a separate journal, not an article type.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Clinical Oncology author guidelines" and follow the current ASCO version.
+- Official author guidelines: https://ascopubs.org/authors/article-types and https://ascopubs.org/authors/manuscript-format (checked 2026-12-27 through search renderings of these pages; ascopubs.org refuses automated reads). Details marked † come from older JCO author pages, read in archive snapshots of 2022-07 and 2023-09, and may have changed.
+- Verified essentials, as of that date:
+  - Original Report: 3,000 words of body text, structured abstract of at most 275 words, 6 figures and tables combined. Clinical Trial Update: 1,200 words, unstructured abstract of at most 200 words, 3 figures and tables.
+  - First submissions are format-free (EZSubmit), **except for length**: do not exceed the word limit of the article type by more than 1,000 words. Revised papers must meet the limit. A cover letter, title page, abstract, and references must be present.
+  - † Randomized studies need a CONSORT flow diagram, which does not count toward the figure limit; randomized phase II and phase III trials need the protocol.
+  - Clinical trials of therapeutic or diagnostic interventions need a data-sharing statement, published as a supplement; the choice to share or not does not affect acceptance. AI tools used in writing are named in the Acknowledgments and AI used in the research in the Methods; grammar tools are exempt.
+  - † Submission fee for Original Reports: USD 75 on the 2022 page, and not refunded for a case report sent in as an Original Report; confirm the current amount.
+  - Not verified: review model and open-access charges.
 - Re-check article type, word limits for each type, and abstract heading requirements.
 - Confirm trial registration number and ethics approval reference are present; confirm data-safety monitoring board statement for phase III trials.
-- Submit CONSORT checklist (and CONSORT-PRO if reporting PROs) with page citations as a required file.
+- Prepare the CONSORT checklist (and CONSORT-PRO if reporting PROs) alongside the flow diagram; confirm on the live page whether the checklist itself must be uploaded.
 - Re-check data-sharing statement; ASCO journals encourage data availability; confirm what, where, when, and under what conditions.
 - Re-check competing-interests declaration (all authors), funding and sponsor-independence statement, ICMJE author-contribution statement, and AI-use disclosure.
 - Confirm PRISMA + GRADE if submitting a systematic review supporting guideline development.
@@ -71,7 +78,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Phase II single-arm study in a common tumour type without a breakthrough efficacy signal or rare-disease justification.
 - Primary endpoint switched from the registered endpoint without transparent protocol amendment explanation.
 - Survival curves lacking patients-at-risk tables or with follow-up too immature for the primary endpoint to be interpretable.
-- Abstract headings not matching the JCO required format; "Clinical Relevance" statement absent or vague.
+- An abstract or cover letter that leaves the consequence for clinical practice absent or vague (heading format alone is not screened at a format-free first submission).
 - Retrospective analysis of a commercially available dataset without pre-specified hypotheses or unique analytical value.
 - Competing-interests disclosure incomplete or inconsistent with prior public disclosure by authors at conferences.
 

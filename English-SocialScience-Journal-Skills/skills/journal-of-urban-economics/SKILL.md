@@ -36,15 +36,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the spatial question, the data or model, the identification/structure, and the headline result early, and says why the spatial dimension is essential.
 - Position against the relevant urban/regional literature; "first to study X in city/region Y" is not a contribution without an advance.
-- Uses an unstructured abstract and JEL codes; an online appendix carries robustness, spatial-inference detail, and modeling.
+- The abstract is at most 250 words; an online appendix carries robustness, spatial-inference detail, and modeling.
 - Exhibits report interpretable magnitudes and transparent identification (event studies, maps, first stages) and address spatial correlation.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Urban Economics guide for authors / submission guidelines" and follow the current Elsevier version.
-- Re-check formatting, abstract/JEL requirements, anonymization, and figure/table standards on the submission system.
-- Re-check the current data and code availability / replication policy and any geographic-data disclosure requirements.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-urban-economics/publish/guide-for-authors (the live page refuses automated reads; read 2026-12-27 through search renderings and archive snapshots, as recorded in the depth pack's source map).
+- Verified essentials, as of that date:
+  - Single-anonymized review: author names and affiliations must be on the title page or the manuscript is returned.
+  - Submission fee US$100 (US$50 for full-time students), nonrefundable, new submissions only.
+  - Abstract of at most 250 words; 1-7 keywords; competing-interests declaration, CRediT author contributions, and a generative-AI declaration if AI tools were used.
+  - Papers with empirical, simulation, or experimental work must post a replication folder (data, code, Read Me) in a major repository after acceptance and before publication; a proprietary-data exemption must be requested in the cover letter at first submission.
+  - Short papers can go to JUE Insight: at most 6,000 words (text and notes) and 5 exhibits, with up to 200 extra words for each exhibit below five.
+- For the full workflow install `jue-skills`.
+- Not verified: a length limit for full articles, highlights, and current JEL wording (the 2024 Guide asked for up to 6 codes).
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -76,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the identification / spatial model clear JUE's field bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / JEL / data-code policy / geographic data / exhibits>
+[Official items to re-check] <submission fee / author details on title page / data-code policy and exemptions / JEL / AI declaration>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

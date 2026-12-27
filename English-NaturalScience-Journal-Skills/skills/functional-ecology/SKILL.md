@@ -7,7 +7,7 @@ description: Use when targeting Functional Ecology (Funct Ecol) or deciding whet
 
 ## Journal positioning
 
-Functional Ecology is published by the British Ecological Society with Wiley and is the leading venue for mechanistic functional ecology — work that links the physiology, traits, life history, and performance of organisms to ecological and evolutionary processes. Its defining character is the functional mechanism: the journal asks how organisms work and how that function shapes their interactions, distributions, demography, and responses to the environment. It rewards ecophysiology, trait-based ecology, life-history and resource-allocation studies, behavioural and metabolic ecology, and physiological responses to global change — provided the work moves beyond description to explain function and connect it to ecology. It is not a venue for community-pattern or biogeographic studies lacking a functional mechanism, nor for physiology disconnected from ecological consequence. Readership spans physiological, trait-based, and evolutionary ecologists. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official guidelines. Before submitting, re-check the live author instructions on the Functional Ecology BES/Wiley site.
+Functional Ecology is published by the British Ecological Society with Wiley, has been fully open access since 2025 (submissions from July 2024 carry an article charge), and is the leading venue for mechanistic functional ecology — work that links the physiology, traits, life history, and performance of organisms to ecological and evolutionary processes. Its defining character is the functional mechanism: the journal asks how organisms work and how that function shapes their interactions, distributions, demography, and responses to the environment. It rewards ecophysiology, trait-based ecology, life-history and resource-allocation studies, behavioural and metabolic ecology, and physiological responses to global change — provided the work moves beyond description to explain function and connect it to ecology. It is not a venue for community-pattern or biogeographic studies lacking a functional mechanism, nor for physiology disconnected from ecological consequence. Readership spans physiological, trait-based, and evolutionary ecologists. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official guidelines. Before submitting, re-check the live author instructions on the Functional Ecology BES/Wiley site.
 
 ## When to trigger
 
@@ -36,7 +36,7 @@ Functional Ecology is published by the British Ecological Society with Wiley and
 
 ## Structure & house style
 
-- Functional Ecology publishes full-length research articles and selected shorter formats; re-check current article types, word limits, and figure allowances on the live site.
+- Functional Ecology publishes Research Articles, Reviews, Perspectives, Commentaries, and Forum pieces; re-check current definitions and allowances on the live site. Reviews should be pre-submitted as a short proposal to the Reviews Editor.
 - The Introduction must frame a functional/mechanistic question and hypotheses; Methods document measurement protocols and design in reproducible detail.
 - Results should connect functional measurements to ecological consequence; the Discussion must interpret mechanism, not only report trait values.
 - Figures should display functional relationships clearly — trait-performance curves, reaction norms, allometric scaling — each carrying a mechanistic inference.
@@ -46,8 +46,13 @@ Functional Ecology is published by the British Ecological Society with Wiley and
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Functional Ecology author guidelines" and follow the current BES/Wiley version.
-- Re-check current article types, word and figure limits, and any structured-abstract or summary requirements.
+- Official author guidelines: https://besjournals.onlinelibrary.wiley.com/hub/journal/13652435/author-guidelines (the page refuses automated reads; the items below come from search renderings of official BES/Wiley pages on 2026-12-27, not a direct read, so confirm each one live).
+- Essentials as rendered on that date:
+  - No hard word limit for most types, but Research Articles, Reviews, and Perspectives over 7,500 words (including tables, references, and legends) need a short justification in the cover letter; Reviews are generally about 7,500 words and Commentaries usually up to 4,000.
+  - Abstract at most 350 words, as numbered factual statements; at most eight keywords.
+  - Mandatory double-anonymous review: separate title page, and no identifying details in the manuscript or Supporting Information. Research Articles need a replication statement in Materials and Methods.
+  - Fully open access: Research Articles and Reviews carry an APC, Forum and Commentary articles do not. Official pages show different amounts, so check the current figure; BES waivers are requested before or at submission.
+- Re-check the current article types and figure limits.
 - Re-check the data- and code-availability policy: approved repositories, archiving expectations, and statement format.
 - Re-check competing-interests, funding, animal-ethics/welfare and collection permits, and AI-use disclosure requirements; confirm preprint policy (bioRxiv/EcoEvoRxiv generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.

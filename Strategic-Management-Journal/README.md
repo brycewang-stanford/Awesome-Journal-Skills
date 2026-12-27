@@ -11,7 +11,7 @@
 | **Publisher** | Wiley for the Strategic Management Society |
 | **Founded** | 1980 |
 | **ISSN** | 0143-2095 (print) · 1097-0266 (online) |
-| **Frequency** | Monthly |
+| **Frequency** | 13 issues/year (monthly plus one extra December issue) |
 | **Standing** | SSCI · FT50 · UTD24 · ABS 4★ |
 | **Official** | [sms.onlinelibrary.wiley.com](https://sms.onlinelibrary.wiley.com/journal/10970266) |
 | **Checked** | 2026-06-17 |

@@ -40,8 +40,9 @@ Transactions on Communications author information and submission system.
   and relay communication systems.
 - Optical and free-space optical communication; underwater and molecular
   communication; satellite and non-terrestrial links.
-- Communication networking and cross-layer design where the physical/link layer and
-  measurable system performance are central.
+- Communication networking and cross-layer design, which TCOM welcomes only when the
+  results rest on a realistic physical-layer model.
+- Quantum communications and quantum networks (listed in the journal's official scope).
 - Energy efficiency, latency, and reliability analysis of communication systems,
   including emerging waveforms and architectures.
 
@@ -76,8 +77,16 @@ Transactions on Communications author information and submission system.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center anchors,
   then cite the current Transactions on Communications page you checked.
-- Search the live site for "IEEE Transactions on Communications information for
-  authors" and follow the current submission-system version.
+- Official author guidelines:
+  https://www.comsoc.org/publications/journals/ieee-tcom/policies-and-guidelines (read 2026-12-27).
+- Verified essentials, as of that date:
+  - At most 13 double-column pages (10-point) including references, appendices and author details;
+    revisions at most 16. Abstract of 75 to 200 words and up to five keywords. No "Part I / Part II" papers.
+  - Mandatory charge of US$220 for each printed page beyond ten; submission through the IEEE Author Portal.
+  - A manuscript already rejected by two journals is not eligible, and an undisclosed earlier rejection
+    leads to rejection.
+  - Conference extensions need "substantial" differences (the old 30% rule is not policy); cite the
+    conference version. The page read does not state whether review is single- or double-anonymous.
 - Re-check article types and length/overlength policy, the IEEE template, and any
   overlap/dual-submission policy with sibling journals.
 - Confirm reproducibility/simulation-code expectations for performance claims.

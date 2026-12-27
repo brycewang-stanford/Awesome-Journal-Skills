@@ -1,6 +1,6 @@
 ---
 name: science-of-science-and-management-of-st
-description: Use when targeting 《科学学与科学技术管理》(Science of Science and Management of S&T — 天津市科技发展战略研究院主办、中国科学学与科技政策研究会会刊, 1980 年创刊) or deciding whether a Chinese science-of-science/S&T-management manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《科学学与科学技术管理》(Science of Science and Management of S&T — 天津市科学技术发展战略研究院主办、中国科学学与科技政策研究会会刊, 1980 年创刊) or deciding whether a Chinese science-of-science/S&T-management manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《科学学与科学技术管理》投稿（science-of-science-and-management-of-st）
@@ -18,15 +18,17 @@ description: Use when targeting 《科学学与科学技术管理》(Science of 
 - 需要把一篇通用中文科技管理稿改写成《科学学与科学技术管理》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，据官网 www.ssstm.org 页面的检索渲染，官网本身拒绝自动读取；以官网最新《投稿指南》为准）
 
-- **主管/主办**：天津市科学技术局主管；天津市科学技术发展战略研究院主办；中国科学学与科技政策研究会**会刊**；**1980 年**创刊，**月刊**。
+- **主管/主办**：天津市科学技术局主管；天津市科学技术发展战略研究院主办；中国科学学与科技政策研究会**会刊**；**1980 年**创刊，**月刊**；ISSN 1002-0241，CN 12-1117/G3。
 - **题目**：一般不超过 **20 字**，有副标题则控制在 **30 字**以内。
-- **摘要**：中文摘要约 **300 字**左右。
+- **摘要**：中文摘要以 **800–1000 字**为宜，第三人称撰写，不用“本文”“笔者”作主语；英文长摘要投稿时不需提供，录用后再补。
 - **关键词**：**不少于 3 个**。
-- **篇幅**：论文以 **15000–20000 字**为宜（偏长，重系统深入的研究）。
-- **官网/投稿系统**：ssstm.org（在线采编系统投稿）。
-- **审稿周期**：外审偏长，从初审到见刊可能数月（以编辑部最新通知为准）。
+- **篇幅**：正文以 **15000–20000 字**为宜（偏长，重系统深入的研究）。
+- **作者与文件**：作者**不超过 4 名**，投稿后作者及位序不得更改；分别上传“论文”与“论文信息”两个 Word 文件，论文中不出现作者姓名、单位和基金项目。
+- **参考文献**：引文著录制式（著者-出版年制或顺序编码制）未能二次核实，以官网投稿指南和近期刊出论文为准。
+- **官网/投稿系统**：www.ssstm.org（作者中心在线投稿）。
+- **未核实**：审稿周期、评审匿名方式、版面费，检索渲染中均未见说明；作者中心设有文章费用缴纳情况查询功能，是否收费及标准须向编辑部确认。
 - 上述数值与流程以官网最新《投稿须知》为准。
 
 ## 选题偏好
@@ -56,9 +58,9 @@ description: Use when targeting 《科学学与科学技术管理》(Science of 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
-- 检索“《科学学与科学技术管理》 投稿须知 / 征稿简则 / 作者指南”，以官网（ssstm.org）采编系统最新页面为准；不要沿用二手代投网站格式。
-- 核对：题目 20 字内、中文摘要约 300 字、关键词≥3、篇幅 15000–20000 字、参考文献格式、基金/作者信息、版权与收录授权。
-- 再次确认审稿周期与投稿系统入口（上面数值可能随官网更新而变化）。
+- 官方投稿指南：https://www.ssstm.org/CN/column/column6.shtml （2026-12-27 经官网页面的检索渲染读取，未能直读原页）；期刊介绍：https://www.ssstm.org/CN/column/column1.shtml 。不要沿用二手代投网站格式。
+- 截至该日已核实（检索渲染）：题名一般 20 字内（含副标题 30 字内）、中文摘要 800–1000 字、关键词≥3、正文 15000–20000 字、作者≤4 名、论文与论文信息分文件上传。
+- 投稿前在浏览器中打开原页逐项复核，并向编辑部确认审稿周期与费用。
 - 若本 skill 与最新官方要求冲突，以官方要求为准。
 
 ## 投稿前自检
@@ -66,7 +68,7 @@ description: Use when targeting 《科学学与科学技术管理》(Science of 
 - [ ] 一句话说明为什么这篇稿件属于《科学学与科学技术管理》的核心读者范围
 - [ ] 引言前 3 段已出现本刊关心的问题层级、理论/机制和主要证据
 - [ ] 文献综述至少对话 2-3 篇本刊或同层级中文期刊近年同主题文章
-- [ ] 题目≤20 字、中文摘要约 300 字、关键词≥3、篇幅与参考文献格式已按官方稿约复核
+- [ ] 题目≤20 字、中文摘要 800–1000 字、关键词≥3、作者≤4 名、篇幅与参考文献格式已按官方稿约复核
 - [ ] 政策/管理启示从本文证据推出，而不是泛泛口号
 
 ## 高频拒稿雷区

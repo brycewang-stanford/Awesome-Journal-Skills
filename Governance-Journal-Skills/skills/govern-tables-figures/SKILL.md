@@ -1,6 +1,6 @@
 ---
 name: govern-tables-figures
-description: Use when building tables and figures for a Governance: An International Journal of Policy, Administration, and Institutions manuscript so exhibits carry comparative/institutional arguments across countries and are self-contained, accessible, and grayscale-legible. Designs cross-national tables, regression tables, coefficient/event-study plots, and maps; it does not run the analysis.
+description: "Use when building tables and figures for a Governance: An International Journal of Policy, Administration, and Institutions manuscript so exhibits carry comparative/institutional arguments across countries and are self-contained, accessible, and grayscale-legible. Designs cross-national tables, regression tables, coefficient/event-study plots, and maps; it does not run the analysis."
 ---
 
 # Tables & Figures (govern-tables-figures)

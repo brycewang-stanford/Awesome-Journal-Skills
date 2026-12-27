@@ -37,21 +37,24 @@ ACS Nano is the American Chemical Society's flagship journal for nanoscience and
 ## Structure & house style
 
 - The introduction must establish the nanoscale significance: what physical/chemical phenomenon is being exploited, why the nanoscale is essential (not just convenient), and what conceptual gap this paper fills.
-- ACS Nano publishes Articles and Letters; Letters are shorter with tighter focus and higher immediacy; re-check current definitions on the live guide.
-- Abstract must be informative (results and conclusions, not just intent), fitting within the current word limit on the live guide.
+- Original research is published as Articles only; there is no short Letter format ("Letters to the Editor" are comments on papers published in ACS Nano). Reviews and Perspectives are generally by invitation or after an accepted proposal, and Nano Focus pieces are by invitation.
+- Abstract must be informative (results and conclusions, not just intent), within 250 words for Articles and Reviews. Neither title nor abstract may claim novelty ("First", "Novel").
 - Figures are the primary vehicle: include size-distribution histograms, control experiments, and performance benchmarks as main-text figures when they are load-bearing for the central claim.
-- Supporting Information carries extended characterization, full synthetic protocols, and additional control experiments — but the main-text figures must stand alone for the central narrative.
+- A detailed Methods section closes the main text; Supporting Information carries extended characterization, further protocol detail, and additional control experiments — but the main-text figures must stand alone for the central narrative.
 - TOC graphic is required and must represent the actual advance, not a stylized nanoparticle rendering.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "ACS Nano author guidelines" and follow the current ACS Publications version.
-- Re-check article-type options (Article vs. Letter vs. Review), word/page/figure limits, and abstract word limit.
-- Confirm data/code availability and any deposition requirements for crystallographic or sequence data.
+- Official author guidelines: https://researcher-resources.acs.org/publish/author_guidelines?coden=ancac3 (read 2026-12-27; page dated 2026-12-18).
+- Verified essentials, as of that date:
+  - Articles: abstract up to 250 words, unheaded introduction of at most 1,000 words, then Results and Discussion, Conclusions, and Methods; 5–7 keywords and a TOC graphic. No overall word limit is stated.
+  - Cover letter required: state why the paper suits ACS Nano, note any preprint and any earlier discussion with an editor, and suggest six to eight reviewers from outside the authors' institutions.
+  - Data sharing and a Data Availability Statement are encouraged (ACS policy Level 1); crystal structures go to the CCDC before submission, and macromolecular coordinates to the PDB or NDB.
+  - AI use for text or images disclosed in the Acknowledgments (fuller detail in Methods for substantial use).
 - Re-check TOC graphic specifications (dimensions, resolution, format).
 - Confirm reporting requirements for biological assays (cell viability standards, animal use/ethics) if applicable.
-- Re-check competing-interests, funding, author-contribution, and AI-use disclosure requirements.
+- Re-check competing-interests, funding, and author-contribution requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

@@ -8,16 +8,16 @@ description: Use when targeting The Classical Quarterly (CQ) or deciding whether
 ## Journal positioning
 
 The Classical Quarterly, published by Cambridge University Press for the Classical
-Association, is a leading journal for the language, literature, and thought of Greek and
-Roman antiquity, with particular strength in philology, textual criticism, and the close
-interpretation of classical texts. Its defining expectation is a **precise, philologically
-controlled argument** — a defended emendation or reading of a passage, a resolved crux, a
-sharpened interpretation of an author or genre — resting on command of the Greek or Latin
-and of the relevant manuscript and scholarly tradition. Loose appreciation untethered from
-the text, or an argument that mishandles the language or the apparatus, is a poor fit. This
-skill is a **fit / venue-selection / re-framing** aid. It does not replace the journal's
-current submission guidelines. Before submitting, re-check the live Classical Quarterly
-author instructions.
+Association, is a leading journal for the literature, language, philosophy, and history of
+ancient Greece and Rome, down to about the end of the sixth century A.D., with particular
+strength in philology, textual criticism, and the close interpretation of classical texts.
+Its defining expectation is a **precise, philologically controlled argument** — a defended
+emendation or reading of a passage, a resolved crux, a sharpened interpretation of an author
+or genre — resting on command of the Greek or Latin and of the relevant manuscript and
+scholarly tradition. Loose appreciation untethered from the text, or an argument that
+mishandles the language or the apparatus, is a poor fit. This skill is a **fit /
+venue-selection / re-framing** aid. It does not replace the journal's current submission
+guidelines. Before submitting, re-check the live Classical Quarterly author instructions.
 
 ## When to trigger
 
@@ -32,7 +32,7 @@ author instructions.
 - Close literary and linguistic interpretation of classical texts — diction, meter, syntax, allusion, and genre.
 - Greek and Latin literature across periods, including drama, epic, lyric, historiography, oratory, and prose.
 - Ancient philosophy, religion, and intellectual history treated through the texts.
-- History of the transmission and reception of classical texts, and the work of editing.
+- Ancient history, and the transmission and editing of classical texts. Not post-classical reception or pedagogy; the history of later scholarship only where it sheds new light on the ancient evidence.
 - Focused notes resolving a specific problem, alongside full-length articles.
 
 ## Method & evidence bar
@@ -46,18 +46,23 @@ author instructions.
 
 ## Structure & house style
 
-- Article or shorter note resolving a defined problem; re-check current length expectations and submission categories on the live guide.
-- Greek and Latin are quoted in the original (correct accentuation and orthography); translations supplied per the journal's policy.
-- Citation, abbreviations of ancient authors and works, and references follow the journal's classics conventions (e.g., standard abbreviations and reference style) — re-check the current guide.
+- Article or shorter note resolving a defined problem; 12,000 words is the maximum, and pieces under 1,000 words are welcome.
+- Greek and Latin are quoted in the original (correct accentuation and orthography); confirm the policy on translating quotations, which the instructions read did not settle.
+- Citation follows CQ's house style, based on New Hart's Rules with UK spelling: references go in footnotes, with no bibliography at the end. Full house style is required only after acceptance, but the font, 12-point, double-spacing, and footnote rules must be met before a paper goes to referees.
 - Footnotes carry apparatus, parallels, and scholarly qualification.
-- Double-blind/anonymous review: anonymize the manuscript (self-citations and acknowledgements) per current policy.
-- Any images or plates of manuscripts require permissions and meet the journal's specifications.
+- Anonymous refereeing: anonymize the manuscript (self-citations and acknowledgements) per current policy.
+- Any images or plates of manuscripts require permissions, which the author obtains and pays for and must complete before submitting.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the CUP / Classical Association anchors, then cite the current Classical Quarterly page you checked.
-- Search the live site for "Classical Quarterly submission guidelines" and follow the current version.
-- Re-check submission categories (article vs. shorter note), length expectations, and the abstract requirement.
+- Official author guidelines: https://www.cambridge.org/core/journals/classical-quarterly/information/author-instructions/preparing-your-materials (read 2026-12-27).
+- Verified essentials, as of that date:
+  - At most 12,000 words including footnotes and abstract; referees are asked whether length is proportional to significance, especially from about 9,000 words.
+  - Abstract of up to 250 words in the third person, plus six to eight keywords; the submission must be anonymized and double-spaced, with footnotes rather than endnotes.
+  - A competing-interests declaration on the title page, and a declaration of any generative AI use, including AI translation of sources.
+  - Refereeing is likely to take at least four months.
+- Re-check the length, abstract, and keyword limits.
 - Confirm the classics citation style, abbreviation conventions, and Greek/Latin quotation and translation policy.
 - Confirm anonymization for anonymous review.
 - Re-check manuscript/plate permissions, prior-presentation/preprint, and AI-use disclosure policies.
@@ -79,12 +84,12 @@ author instructions.
 - Errors in the original-language quotation, accentuation, or in cited parallels.
 - Interpretation out of proportion to what the passage and parallels support.
 - No engagement with the standard editions, commentaries, or current scholarship on the problem.
-- Wrong venue: a Roman-history, archaeology, or epigraphy argument better served elsewhere.
+- Wrong venue: a study focused mainly on post-classical reception or pedagogy, which CQ says it does not publish, or an archaeological argument better served elsewhere.
 
 ## Re-routing decision
 
-- Roman history, archaeology, epigraphy, or material culture → `the-journal-of-roman-studies`.
-- Argument whose center of gravity is ancient history rather than the text → `the-american-historical-review` (or a specialist ancient-history venue).
+- Roman archaeology, epigraphy, or material culture, or Roman history not centered on texts → `the-journal-of-roman-studies`.
+- Ancient history pitched to historians of all periods → `the-american-historical-review` (or a specialist ancient-history venue).
 - Literary-theoretical or interdisciplinary argument across periods → `critical-inquiry` or `comparative-literature`.
 - Theory or method of literary study as such → `new-literary-history`.
 - Reception of antiquity in later literature with a broad stake → `pmla` or `comparative-literature`.

@@ -1,7 +1,6 @@
 ---
 name: etp-contribution-framing
-description: Use when sharpening the headline claim of an Entrepreneurship Theory and Practice (ETP) manuscript into a contribution to entrepreneurship theory AND practice.
-Frames the "so what"; it does not build the mechanism (etp-theory-development) or position against the literature (etp-literature-positioning).
+description: Use when sharpening the headline claim of an Entrepreneurship Theory and Practice (ETP) manuscript into a contribution to entrepreneurship theory AND practice. Frames the "so what"; it does not build the mechanism (etp-theory-development) or position against the literature (etp-literature-positioning).
 ---
 
 # Contribution Framing (etp-contribution-framing)

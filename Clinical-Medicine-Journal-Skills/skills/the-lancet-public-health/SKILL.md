@@ -17,8 +17,10 @@ addressing inequalities or the social determinants of health. The defining misfi
 individual-level clinical study (a drug or device effect in patients) with no
 population, policy, or equity dimension — that belongs in a clinical journal. This skill
 is a **fit / venue-selection / re-framing** aid; it is not clinical or regulatory advice
-and does not replace the journal's current instructions for authors. Before submitting,
-re-check the live The Lancet Public Health author instructions.
+and does not replace the journal's current instructions for authors. It is a
+fully open access title (article processing charge on acceptance), unlike the hybrid Lancet
+specialty journals in this bundle. Before submitting, re-check the live The Lancet Public
+Health author instructions.
 
 ## When to trigger
 
@@ -80,8 +82,26 @@ re-check the live The Lancet Public Health author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and Lancet
   anchors, then cite the current The Lancet Public Health page you checked.
-- Search the live site for "The Lancet Public Health information for authors" and follow
-  the current version.
+- Official author guidelines:
+  https://www.thelancet.com/pb-assets/Lancet/authors/tlpubh-info-for-authors.pdf
+  (edition of August 2026; publisher PDF read 2026-12-27, because the HTML author pages
+  returned HTTP 403).
+- Verified essentials, as of that date:
+  - Articles: up to 3500 words (4500 for randomised trials; manuscript text only) with
+    30 references; semistructured summary up to 250 words in five paragraphs
+    (Background, Methods, Findings, Interpretation, Funding); a Research in context
+    panel without references.
+  - Reviews: up to 4500 words and 75 references. Studies of global health estimates should
+    follow GATHER. Single-anonymised review: in-house assessment, then at least two peer
+    reviewers and a statistician.
+  - Trials: CONSORT 2025, prospective registration, and a full protocol (with the
+    statistical analysis plan if there is one). Observational studies: STROBE, submitted
+    with their protocols. If AI tools helped prepare the manuscript (beyond basic
+    grammar or spelling checks), an AI declaration goes at the end of it.
+  - Submission is free, but this is a fully gold open access journal: an article
+    processing charge applies on acceptance to all full-length peer-reviewed article
+    types, with discounts and waivers. The amount is at
+    https://www.thelancet.com/open-access (not read).
 - Re-check article types, structured-summary and Research in context format, and
   word/reference/figure limits.
 - Confirm registration where applicable, the reporting checklist

@@ -8,9 +8,9 @@ description: Use when deciding whether a project belongs at SIGIR and in which o
 Two decisions, in order: (1) is this an information-retrieval contribution at all,
 and (2) which SIGIR track owns it. Both are cheaper to get right in October than to
 learn from reviews in March. SIGIR 2027's published lineup (sigir2027.org, checked
-2026-11-24) — Full, Short (call TBA), Resource, Reproducibility and Replicability,
-Demonstrations, Perspectives, and SIRIP/industry (call TBA) — makes the second decision
-genuinely multi-way.
+2026-12-27, all calls out) — Full, Short, Resource, Reproducibility and Replicability,
+Demonstrations, Perspectives, Industry (SIRIP) and Low Resource Environments — makes the second
+decision genuinely multi-way.
 
 ## Test 1: is retrieval the contribution or the plumbing?
 
@@ -33,13 +33,13 @@ natural related work includes SIGIR/TOIS/TREC lineage (see `sigir-related-work`)
 | Your strongest honest sentence starts with... | Track | SIGIR 2027 anchor |
 |---|---|---|
 | "We propose/analyze a method and show on N collections..." | Full papers | ≤9 pp excl. refs, double-anonymous; abstract Jan 14, paper Jan 21, 2027 |
-| "We report one focused finding..." | Short papers | 2027 call TBA (2026: ≤4 pp excl. refs) |
+| "We report one focused finding..." | Short papers | ≤4 pp excl. refs, double-anonymous; Jan 30 / Feb 4, 2027 |
 | "We built and share a corpus/toolkit/judgments..." | Resource | ≤6 pp + refs, **single-anonymous**; Feb 4 / Feb 11, 2027 |
 | "We reproduced (or failed to reproduce) published results..." | Reproducibility and Replicability | ≤9 pp + refs, double-anonymous; Feb 4 / Feb 11, 2027 |
 | "We argue the field should..." | Perspectives | ≤9 pp + refs, mandatory "Call for Action"; Jan 28 / Feb 4, 2027 |
 | "Here is a working system you can try..." | Demonstrations | ≤4 pp + refs, single-anonymous, video/live link; Feb 4 / Feb 11, 2027 |
-| "We deployed retrieval in production and learned..." | Industry (SIRIP) | 2027 call TBA |
-| "Search under compute/connectivity/language constraints..." | (Low Resource Environments ran in 2026; not in the 2027 overview) | Route to Full/Resource unless a 2027 call appears |
+| "We deployed retrieval in production and learned..." | Industry (SIRIP) | Papers ≤10 pp excl. refs (archival); talks/posters/demos 2-4 pp and panels 1-2 pp (non-archival); single-anonymous; Jan 14 (paper abstracts) / Jan 21, 2027 |
+| "Search under compute/connectivity/language constraints..." | Low Resource Environments | Presentation proposals ≤2 pp + refs, acknowledgments and ethics, not anonymized; Feb 4 / Feb 11, 2027 |
 
 Fork rules of thumb:
 
@@ -100,10 +100,10 @@ possible SIGIR pipeline — campaign participation year 1, analysis paper year 2
   unfinished ablation, the choice is not "which track" but "which *cycle*" — a
   rushed January submission burns the year anyway.
 
-One more timing lever: the staggered secondary-track calendar (Resource,
-Reproducibility and Replicability and Demonstrations run about three weeks behind full
-papers in 2027: February 4 abstracts vs January 14) sometimes lets a January full-paper miss
-become a same-year February resource or reproducibility submission — but only if
+One more timing lever: the staggered secondary-track calendar (in 2027, Short abstracts are due
+January 30 and Resource, Reproducibility and Replicability and Demonstration abstracts February
+4, against January 14 for full papers) sometimes lets a paper that was never submitted in January
+become a same-year short, resource or reproducibility submission — but only if
 the contribution genuinely re-frames, not as a costume change reviewers see through.
 
 ## Scope vocabulary check

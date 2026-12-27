@@ -1,6 +1,6 @@
 ---
 name: rss-topic-selection
-description: Use when judging whether a robotics project fits RSS (Robotics: Science and Systems), the single-track selective venue whose bar is a scientific claim about robotics, and when routing instead toward ICRA, IROS, CoRL, HRI, WAFR, T-RO, or IJRR based on claim type, evidence shape, and audience.
+description: "Use when judging whether a robotics project fits RSS (Robotics: Science and Systems), the single-track selective venue whose bar is a scientific claim about robotics, and when routing instead toward ICRA, IROS, CoRL, HRI, WAFR, T-RO, or IJRR based on claim type, evidence shape, and audience."
 ---
 
 # RSS Topic Selection

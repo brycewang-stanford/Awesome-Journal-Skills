@@ -1,17 +1,17 @@
 ---
 name: journal-of-ecology
-description: Use when targeting Journal of Ecology (J Ecol) or deciding whether a full-length plant-focused or broader ecology manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Journal of Ecology (J Ecol) or deciding whether a full-length plant-ecology manuscript fits this British Ecological Society venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Journal of Ecology (journal-of-ecology)
 
 ## Journal positioning
 
-Journal of Ecology is published by the British Ecological Society with Wiley and is a leading venue for full-length ecological research with a strong plant focus, while welcoming broader ecology that spans population, community, and ecosystem levels. Its defining character is depth and rigor without a brevity constraint: papers are expected to develop a question thoroughly, with adequate replication, careful design, and a substantive discussion. The journal rewards advances in plant population and community ecology, plant-soil interactions, ecosystem processes, demography, and the mechanisms underlying ecological pattern — work that is conceptually motivated and broadly relevant beyond a single site. Readership is the international ecology community, with particular strength in plant and ecosystem ecology. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official guidelines. Before submitting, re-check the live author instructions on the Journal of Ecology BES/Wiley site.
+Journal of Ecology is published by the British Ecological Society with Wiley and is a leading venue for full-length plant ecology (algae included) in terrestrial and aquatic systems, at population, community, and ecosystem levels. Plant ecology must be central: plant-animal and plant-microbe interactions are in scope, but purely non-plant systems are not. Its defining character is depth and rigor without a brevity constraint: papers are expected to develop a question thoroughly, with adequate replication, careful design, and a substantive discussion. The journal rewards advances in plant population and community ecology, plant-soil interactions, ecosystem processes, demography, and the mechanisms underlying ecological pattern — work that is conceptually motivated and broadly relevant beyond a single site. Readership is the international ecology community, with particular strength in plant and ecosystem ecology. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official guidelines. Before submitting, re-check the live author instructions on the Journal of Ecology BES/Wiley site.
 
 ## When to trigger
 
-- The author names Journal of Ecology as the target for a full-length plant-ecology or broader ecology study with thorough design and analysis.
+- The author names Journal of Ecology as the target for a full-length plant-ecology study with thorough design and analysis.
 - A plant population, community, or ecosystem study is choosing between Journal of Ecology, Ecology Letters, and Functional Ecology.
 - A study has solid empirical depth that exceeds a short-format venue's limits but needs a conceptually general framing to merit a high-impact full-length journal.
 - The author needs Journal of Ecology's scope boundaries, data-archiving conventions, and desk-reject criteria before submission.
@@ -22,7 +22,7 @@ Journal of Ecology is published by the British Ecological Society with Wiley and
 - Plant community ecology: assembly, coexistence, diversity, succession, competition, and the mechanisms structuring vegetation.
 - Plant-soil interactions: plant-soil feedbacks, mycorrhizal and microbial ecology, nutrient cycling as it shapes plant performance and community structure.
 - Ecosystem ecology: productivity, carbon and nutrient dynamics, and ecosystem responses to global change where plants are central.
-- Broader ecology spanning population to ecosystem levels — including non-plant systems — when the question and inference are of general ecological significance.
+- Plant-animal and plant-microbe interactions, aquatic plants and algae, when plant ecology stays central and the inference is of general ecological significance.
 - Long-term, experimental, and large-scale observational studies whose design supports robust, generalizable mechanistic conclusions.
 
 ## Method & evidence bar
@@ -36,7 +36,7 @@ Journal of Ecology is published by the British Ecological Society with Wiley and
 
 ## Structure & house style
 
-- Journal of Ecology publishes full-length articles (and selected other formats); re-check current article types, word limits, and figure allowances on the live site.
+- Article types: Research Article, Review, Mini-review, Forum (responses to material published in the journal), Biological Flora account (discuss with the Biological Flora Editor first), and commissioned Research Highlights. Reviews that report substantial empirical data are better sent as Research Articles.
 - Standard IMRaD structure is expected: an Introduction that motivates a general question and states hypotheses, thorough Methods, integrated Results, and a substantive Discussion.
 - The journal expects depth — adequate background, complete methods in the main text, and a discussion that engages the broader literature and mechanism.
 - Figures should communicate ecological patterns clearly; multi-panel figures are acceptable when each panel earns its place.
@@ -46,8 +46,12 @@ Journal of Ecology is published by the British Ecological Society with Wiley and
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Ecology author guidelines" and follow the current BES/Wiley version.
-- Re-check current article types, word and figure limits, and any structured-abstract or summary requirements.
+- Official author guidelines: https://besjournals.onlinelibrary.wiley.com/hub/journal/13652745/author-guidelines (archive snapshot of 2025-03-06, read 2026-12-27; the live page refuses automated reads; a search rendering of it on the same day repeats the abstract limits and article lengths).
+- Verified essentials, as of that snapshot:
+  - Double-anonymous review: a separate title page holds names, acknowledgements, author contributions, data availability, and conflict-of-interest statements; the main text, supporting information, and file names must not identify the authors.
+  - Research Article: typically 8,000 words, longer if the content justifies it; no journal formatting needed at first submission. Review: up to 8,000 words and 5 figures. Mini-review: 2,000-5,000 words.
+  - Abstract: at most 350 words, in numbered statements, with the last point headed "Synthesis". Review and Mini-review abstracts: at most 200 words.
+  - A data availability statement goes on the title page, and authors are encouraged to supply the data and an executable analysis document at submission; anything reviewers see must be anonymised. Whether data and code are now mandatory at submission was not confirmed: check the BES editorial policies. A statement on inclusion is asked for during submission. Cover letter optional. Open access is an optional paid route (amount not verified).
 - Re-check the data- and code-availability policy: approved repositories, archiving expectations, and statement format.
 - Re-check competing-interests, funding, ethics/permits (sampling, fieldwork), and AI-use disclosure requirements; confirm preprint policy (bioRxiv/EcoEvoRxiv generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -73,7 +77,8 @@ Journal of Ecology is published by the British Ecological Society with Wiley and
 
 - A concise, conceptually driven advance that fits a strict short format: Ecology Letters (`ecology-letters`).
 - A mechanistic study centered on organismal function, physiology, or traits linking function to ecology: Functional Ecology (`functional-ecology`).
-- A broad, high-profile eco-evolutionary advance: Nature Ecology & Evolution.
+- A study whose focal organisms are animals rather than plants: Journal of Animal Ecology (the BES sister title).
+- A broad, high-profile eco-evolutionary advance: Nature Ecology & Evolution (`nature-ecology-and-evolution`).
 - A macroecological or biogeographic pattern study at global scale: Global Ecology and Biogeography (`global-ecology-and-biogeography`).
 
 ## Output format

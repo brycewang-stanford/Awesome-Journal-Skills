@@ -7,8 +7,9 @@ description: Use when targeting Agronomy for Sustainable Development or deciding
 
 ## Journal positioning
 
-Agronomy for Sustainable Development (ASD), published by Springer, is an agronomy journal
-defined by an **explicit sustainability framing**: cropping and farming systems studied
+Agronomy for Sustainable Development (ASD) is a journal of INRAE that moves from Springer to
+Cambridge University Press for 2027. It is an agronomy journal defined by an **explicit
+sustainability framing**: cropping and farming systems studied
 because, and insofar as, they advance the sustainability of agriculture — environmental,
 economic, and social. It publishes field research alongside reviews and meta-analyses, but in
 every case the **sustainability contribution must be explicit and evidenced**, not asserted in
@@ -54,14 +55,14 @@ current author guidelines. Before submitting, re-check the live ASD author guida
   inclusion criteria, effect-size handling, heterogeneity, and bias assessment.
 - Statistics must match the design (mixed models for multi-environment data; appropriate
   meta-analytic models) with uncertainty reported.
-- Data and, for syntheses, the extracted dataset/code should be available per Springer policy;
+- Data and, for syntheses, the extracted dataset/code should be available per the journal's policy;
   agronomic and environmental metadata must be documented.
 
 ## Structure & house style
 
 - Standard structured article (research or review/meta-analysis); ASD favours a clearly stated
-  novel sustainability contribution highlighted up front; re-check current article types and
-  highlight/graphical-abstract conventions on the live guide.
+  novel sustainability contribution up front. The introduction must contain one landscape-format
+  color photo as Figure 1. Reviews use thematic sections, not IMRaD.
 - The introduction must state the sustainability problem and the specific, evidenced
   contribution — what dimension is improved and how it is measured.
 - Figures/tables should carry the sustainability argument (trade-off plots, effect-size
@@ -74,10 +75,26 @@ current author guidelines. Before submitting, re-check the live ASD author guida
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the official source anchors, then
   cite the current Agronomy for Sustainable Development page you checked.
-- Search the live site for "Agronomy for Sustainable Development submission guidelines" and
-  follow the current Springer version.
-- Re-check article types (research vs. review/meta-analysis), structure, highlights/graphical
-  abstract, and word/figure expectations.
+- Official author guidelines (Cambridge University Press, the publisher from 2027):
+  <https://www.cambridge.org/core/journals/agronomy-for-sustainable-development/information/author-instructions/preparing-your-materials>
+  (read 2026-12-27; the move is listed at
+  <https://www.cambridge.org/core/services/librarians/journals-publishing-updates>).
+  The Springer pages describe the outgoing arrangement. Submit through the Editorial Manager link on the
+  Cambridge journal page, not an old Springer-era address.
+- Verified essentials, as of 2026-12-27:
+  - Types: research articles (8,000 words; at most 10 figures plus tables, counting the Figure 1 photo, with
+    any excess justified in the cover letter), review articles (16,000 words) and meta-analyses. Reviews and
+    meta-analyses have no figure or table limit. Word counts exclude figures, tables and references.
+    Bibliometric reviews are not evaluated.
+  - Abstract under 300 words, in the prescribed order but without headings, abbreviations or references;
+    at most 10 keywords; UK English.
+  - Single-anonymous review with at least two external reviewers, after editorial pre-selection. The cover
+    letter must argue novelty (or the need for the review) and suggest four international reviewers; ORCID
+    is required for the corresponding author.
+  - A "Declarations" section covers contributions, data availability, interests, ethics and funding.
+    Hybrid journal: optional gold open access costs GBP 2,235 / USD 3,040 / EUR 2,500 plus tax.
+- Re-check article types (research vs. review/meta-analysis), structure, and word/figure
+  expectations.
 - Confirm the data-availability/repository policy and, for syntheses, protocol-reporting
   expectations.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure, and
@@ -120,6 +137,6 @@ current author guidelines. Before submitting, re-check the live ASD author guida
 [Sustainability contribution] <the measured dimension improved and the evidence + trade-offs>
 [Method/evidence] <does design or synthesis protocol clear ASD's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type / highlights / data + protocol policy / disclosures>
+[Official items to re-check] <article type / Figure 1 photo / data + protocol policy / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

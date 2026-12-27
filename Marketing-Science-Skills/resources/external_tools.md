@@ -81,10 +81,10 @@ accordingly and reconcile against the current INFORMS Style Guide.
 ## 4. Submission & Process
 
 - **Submission portal**: ScholarOne Manuscripts (mc.manuscriptcentral.com/mksc); verify the current link on the official Marketing Science pages.
-- **Blinding**: double-anonymous review for regular submissions — remove names, institutions, and acknowledgments; the cover letter is seen by the Editor/AE but not reviewers.
+- **Blinding**: double-anonymous review — remove names, institutions, and acknowledgments; the cover letter is seen by the Editor/AE but not reviewers.
 - **Preferred handlers**: you may suggest 2 preferred Associate Editors and 3 preferred reviewers.
 - **Self-overlap**: disclose and cite any of your own published/under-review work the submission builds on, and state how it goes beyond.
-- **Tracks**: Regular (Original Article), Frontiers in Marketing Science (≤ 6,000 words total), Database papers, Practice Papers/Practice Prize (500–1,000-word Impact Statement, single-blind), Science-to-Practice.
+- **Tracks**: Regular (Original Article), Frontiers in Marketing Science (≤ 6,000 words total), Database papers, Practice Papers (≤ 25 double-spaced pages plus a 500–1,000-word Impact Statement; their page does not mention blinding, so anonymize). The Practice Prize is a separate competition and Science-to-Practice a teaching-materials initiative.
 
 ## 5. Reproducibility & Transparency (Replication and Disclosure Policy)
 

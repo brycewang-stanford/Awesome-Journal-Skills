@@ -1,9 +1,9 @@
 # Build Spec — English-NaturalScience-Journal-Skills (per-journal profile skills)
 
 This file is the **single source of truth** for the format, voice, and factual
-discipline of every per-journal profile skill in this bundle. It mirrors the
-proven design of the sibling `English-SocialScience-Journal-Skills` bundle, but
-tuned for top English-language **natural-science, clinical/medical, physical, and
+discipline of every per-journal profile skill in this bundle. It uses the same
+section template as the sibling `English-SocialScience-Journal-Skills` bundle,
+with evidence bars, examples, and source notes of its own for top English-language **natural-science, clinical/medical, physical, and
 formal-science** venues (general science, life sciences, medicine, physics,
 chemistry, materials/energy, earth/environment, CS/AI, mathematics).
 
@@ -19,7 +19,7 @@ A profile is a **positioning / venue-selection / re-framing** tool. It is **not*
 a substitute for the journal's current official author instructions, and it must
 say so.
 
-The canonical 100-venue roster (slugs + editorial-DNA seeds) lives in
+The canonical 154-venue roster (slugs + editorial-DNA seeds) lives in
 `journal-roster.md`. Folder name == frontmatter `name`.
 
 ---
@@ -60,6 +60,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Official-submission checklist
 
+- Official author guidelines: <link to the official page> (read <date>; if it was not opened live, say so: archive snapshot of <date>, or search rendering).
+- <Optional: exact word/figure limits and fees that this rule set allows, each with its official link and date.>
 - Search the live site for "<Full Journal Name> author instructions / information for authors / submission guidelines" and follow the current version, not a third-party broker's copy.
 - Re-check <venue-specific items: article-type and length limits, abstract format, figure/display limits, reporting guideline + checklist, data/code/materials availability and deposition, registration/ethics/consent, competing-interests & funding disclosure, AI-use disclosure, preprint policy, open-access/APC and licensing>.
 - <1–2 more venue-specific official items.>
@@ -110,27 +112,36 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
    strict-length Letter judged on immediacy + breadth; NEJM/Lancet/JAMA want
    practice-changing, registered, reporting-guideline-compliant clinical evidence;
    eLife uses the Reviewed-Preprint (no accept/reject) model with public
-   assessments; Chemical Reviews / RMP / Accounts / Trends are largely invited
-   review venues; Nature Methods wants a generalizable, benchmarked new method;
-   Annals of Mathematics wants the most significant results with full proofs.
+   assessments; Chemical Reviews / Accounts / Trends are largely invited review
+   venues, while RMP is about half invited; Nature Methods wants a generalizable,
+   benchmarked new method; Annals of Mathematics wants the most significant results
+   with full proofs.
 3. **Length:** ~90–150 lines. Dense, scannable, no filler.
 
 ## Factual discipline (hard rules — do not break)
 
-- **Do NOT invent volatile facts.** No impact factors, acceptance rates, ISSNs,
-  exact word/figure limits, APC amounts, editor names, or "ranked #N" claims unless
-  they are stable and widely known. When tempted, defer to the official-check
-  section ("re-check current length/figure limit") instead of stating a number.
+- **Do NOT invent volatile facts.** No impact factors, acceptance rates, ISSNs, or
+  "ranked #N" claims. Name an editor only when it helps the author act on a change
+  at the journal, and then with a date and a source.
+- **Exact limits and fees are allowed when official, linked, and dated.** State a
+  word, figure, or abstract limit, an APC, or a submission fee only if it comes from
+  an official journal, publisher, or society source, and give the link and the date
+  it was read. If only an archive snapshot or a search rendering was read, say so
+  and give the snapshot date. Never take a figure from memory or an aggregator. If
+  no official source could be read, write "not verified" and tell the author to
+  re-check. `source-basis.md` states the same policy, and `official-source-map.md`
+  records how each journal's page was last read.
 - **Stable, well-known facts are fine:** discipline; publisher/society (APS, ACS,
   RSC, AAAS, NAS, Cell Press, Springer Nature, Wiley, AHA, ACC, ESC, ASCO, ASH,
   AGA, AMS, IEEE, OUP); permanent structural features (PRL length limit exists;
   Cell STAR Methods; Nature reporting summary / extended data; eLife
-  Reviewed-Preprint model; PNAS Direct Submission; CA/RMP/Chem Rev mostly invited;
+  Reviewed-Preprint model; PNAS Direct Submission; CA/Chem Rev mostly invited;
   CONSORT/registration expectations at major medical journals).
 - **No fabricated citations.** Do not cite specific articles by title/author/year.
   Refer to literatures and paradigms generically.
 - **Defer, don't guess.** Anything that changes year to year goes in the
-  official-submission checklist as "re-check," never asserted as current fact.
+  official-submission checklist, either as a linked, dated note under the rule above
+  or as "re-check". Never assert it as an undated current fact.
 
 ## Slug / naming
 

@@ -38,10 +38,15 @@ Put this in the paper (it fits in ~0.3 page and pre-empts three review objection
 - Seeds: how many, and whether tables show mean, sd, and a significance test on close results.
 - For any deployment or off-policy claim: the estimator, its assumption, and the logged
   propensities.
+- For any AI use that bears on the conclusions (experiment design, data generation or analysis, code,
+  model implementation, artifacts): a detailed description in the methods section — required by the
+  RecSys 2027 Main Track call (read 2026-12-27).
 
 ## The Reproducibility Track specifically
 
-A reproduction paper is first-class work here, not a lesser contribution.
+A reproduction paper is first-class work here, not a lesser contribution. The 2027 track call is not
+published as of 2026-12-27; the 2026 one allowed 8 pages plus up to 2 for references, anonymous
+(resource papers: 4 pages, not anonymous), and desk-rejected papers without the relevant artifacts.
 
 ```text
 [reproduction scope]  which prior papers, which claims, which datasets

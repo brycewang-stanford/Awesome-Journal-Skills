@@ -7,7 +7,7 @@ description: Use when targeting Annual Computer Security Applications Conference
 
 ## Conference positioning
 
-Annual Computer Security Applications Conference (ACSAC) is a top computer-science conference venue for applied computer security, assurance, usable security, systems, and operational defenses. It rewards an applied-security paper with deployable lessons and careful risk framing. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+Annual Computer Security Applications Conference (ACSAC), styled "IEEE ACSAC" on its official site, is a top computer-science conference venue for applied computer security, assurance, usable security, systems, and operational defenses. It rewards an applied-security paper with deployable lessons and careful risk framing. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -28,7 +28,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat ACSAC as a applied security venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
+- Reviewer lens: Treat ACSAC as an applied security venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: applied computer security, assurance, usable security, systems, and operational defenses.
 - Distinctive fingerprint for reviewer calibration: applied, security, assurance, usable, operational, defenses, venue-specific, contribution, acsac.
@@ -47,7 +47,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What ACSAC is.** The **Annual Computer Security Applications Conference** (ACSA) — **applied** and deployment-oriented security research.
+- **What ACSAC is.** The **IEEE Annual Computer Security Applications Conference** — **applied** and deployment-oriented security research. The 2026 site lists IEEE, the IEEE Computer Society and its security technical committee as sponsors, with Applied Computer Security Associates (ACSA) as a supporter.
 - **vs ESORICS.** ESORICS is the broad European research symposium (Springer LNCS); route applied/operational work here.
 - **vs PETS.** PETS is privacy-specific; ACSAC spans applied security broadly, below the IEEE S&P / USENIX Security / CCS / NDSS flagships.
 
@@ -75,9 +75,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.acsac.org/
+- Official call for papers: https://www.acsac.org/2026/submissions/papers/ (read 2026-12-27). ACSAC 2026 met in Los Angeles, December 7-11, 2026; ACSAC 43 is announced for Los Angeles, December 6-10, 2027, and its call was not yet posted.
+- Verified essentials for ACSAC 2026 (paper deadline May 26, 2026):
+  - Length: at most 11 double-column pages excluding references and appendices, appendices at most 5 pages, 16 pages in total; `\documentclass[conference,compsoc]{IEEEtran}`, US letter.
+  - Review: double-blind in two rounds with early rejection, then an author response; outcomes are accept, minor revision (shepherded), or reject.
+  - Required when applicable: an Ethical Considerations section, and an "LLM Usage Statement" at the end of the paper (outside the page limit); undisclosed LLM use is grounds for desk rejection.
+  - Accepted authors are expected to submit artifacts for evaluation; reproduction and replication papers carry the title prefix "R+R:".
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current security-conference CFP, ethics/disclosure policy, artifact policy, and submission system.
+- Confirm the review workflow and portal: the submission site linked from the current call, plus its ethics, LLM-use and artifact rules.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -30,7 +30,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - A genuine computational contribution: new or substantially improved algorithm/method with analysis (complexity, convergence, or bounds where applicable).
 - Rigorous, reproducible computational experiments: appropriate benchmarks, fair comparisons, statistical care, and enough detail to reproduce.
 - For ML-for-OR, the contribution must be methodological (not a leaderboard win) and connect to an OR/management problem.
-- Code and data sharing / reproducibility is increasingly expected; experimental design must support the claimed advance.
+- Software release is a condition of final acceptance when computational experiments are the main contribution (exceptions are possible); experimental design must support the claimed advance.
 
 ## Structure & house style
 
@@ -42,9 +42,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "INFORMS Journal on Computing submission guidelines / author instructions" and follow the current INFORMS version, including area scope.
+- Official author guidelines: https://pubsonline.informs.org/page/ijoc/submission-guidelines (verified 2026-12-27 from an archive snapshot of 2026-02-26; the live page blocks automated reads).
+- Verified essentials, as of that date:
+  - Review mode is unsettled: the guidelines say single-blind, but the journal's ethics page and the INFORMS peer-review page say double-anonymous from 2026-01-01 (both read only through search renderings). Prepare an anonymized main file and a separate title page, and follow what the live page or ScholarOne asks for.
+  - At most 25 pages including abstract, references, tables, and figures, 1.5-spaced, 12-point, plus up to 10 pages of appendices. Abstract: at most 300 words, no mathematical notation.
+  - A cover letter must explain the fit with IJOC and with the chosen area.
+  - When computational experiments are the main contribution, releasing the software with instructions to reproduce the results is a condition of final acceptance; exceptions are possible.
+- For the full workflow install `informs-journal-on-computing-skills`.
 - Re-check formatting, abstract length, anonymization/double-blind policy, and reference style.
-- Re-check the current code/data availability and reproducibility policy (badging if any) and electronic-companion rules.
+- Re-check the current code/data availability and reproducibility policy and electronic-companion rules.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

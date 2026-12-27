@@ -71,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://iscaconf.org/
+- Official call: https://iscaconf.org/isca2027/submit/callforpapers.php and https://iscaconf.org/isca2027/submit/guidelines.php (facts below from the `isca-skills` source map, verified 2026-12-27). Series page: https://iscaconf.org/
+- **Edition status:** ISCA 2027 (54th, Atlanta, June 5-9, 2027, with FCRC) closed to main-track papers on November 16, 2026; rebuttal/revision runs February 16 - March 8, 2027. No ISCA 2028 call is published, so the bullets below are **2027** rules.
+- **Length and format:** at most 11 pages excluding references, with any appendix inside the limit; ACM `sigconf` template (2026 used IEEE); every reference must list all authors.
+- **Review:** double-blind, with a desk check before review. A paper already posted as a preprint needs a different title and a declaration on the form; one rejected at another venue needs a change note. At most 8 main-track submissions per author, and each paper names a senior author as reserve reviewer unless exempt.
+- **Cost:** no submission fee is stated; without ACM Open coverage the 2027 APC is $500 (ACM/SIG member) or $750 (non-member).
+- For the full workflow install `isca-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the portal: HotCRP, with separate main and industry-track sites in 2027.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ISCA's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ISCA's bar, compare against `ieee-international-symposium-on-high-performance-computer-architecture` / `ieee-acm-international-symposium-on-microarchitecture` / `architectural-support-for-programming-languages-and-operating-systems` / `international-conference-for-high-performance-computing-networking-storage-and-analysis`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

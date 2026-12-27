@@ -78,7 +78,7 @@ related work (0.75), method (2), experimental setup (1.25), results + ablations
 budget at SIGIR, so this skeleton has no "we'll appendix it" release valve — the
 repository is the release valve (see `sigir-supplementary`).
 
-Short papers invert the proportions: setup and the single result table dominate;
+Short papers (4 pages plus references in SIGIR 2027) invert the proportions: setup and the single result table dominate;
 related work compresses to positioning sentences with dense citations.
 
 ## Sentence-level habits of accepted IR papers

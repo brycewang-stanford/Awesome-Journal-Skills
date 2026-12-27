@@ -16,7 +16,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names MobiSys / ACM MobiSys as the target venue.
 - A manuscript in mobile and embedded systems needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, author-identification (single-blind), artifact, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
@@ -51,7 +51,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Prefer MobiSys when the contribution is a built mobile, embedded, wearable, sensing, edge, or application system whose research value depends on real-device constraints, energy, latency, deployment, or user/context behavior.
 - Use MobiCom when the decisive novelty is wireless networking, spectrum/protocol design, mobility measurement, or network-layer performance rather than the mobile system as an artifact.
-- Compare with UbiComp for human/context-rich ubiquitous systems, SenSys/IPSN for sensing infrastructure, NSDI/SOSP/OSDI for broader systems abstractions, and CHI/IMWUT when user experience or longitudinal deployment is primary.
+- Compare with UbiComp for human/context-rich ubiquitous systems, SenSys (into which IPSN and IoTDI have merged) for sensing infrastructure, NSDI/SOSP/OSDI for broader systems abstractions, and CHI/IMWUT when user experience or longitudinal deployment is primary.
 
 ## Method & evidence bar
 
@@ -71,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.sigmobile.org/mobisys/
+- Official call: https://www.sigmobile.org/mobisys/2027/call_for_papers/ (read 2026-12-27). Series page: https://www.sigmobile.org/mobisys/
+- **Edition status:** MobiSys 2027 is the 25th edition (Ho Chi Minh City, June 21-25, 2027). Its only paper deadline, December 4, 2026, has passed; the rebuttal window is February 8-12, 2027.
+- **Review is single-blind since 2026:** submissions carry the authors' names, affiliations, and contact information. Do not anonymize on the strength of older calls. Papers past the first round get a rebuttal of at most 500 words.
+- **Length and format:** at most 12 pages of main content including figures and tables; appendix and references are outside the cap; `\documentclass[sigconf,10pt]{acmart}`; registration abstract of at least 100 words. LLM-generated text must be identified in the paper (editing or proofreading your own text is exempt), and human-subject work certifies ethics review at submission.
+- There is also an "Emerging Ideas" track (title starts with "[Emerging Ideas]"). ACM Open covers the APC for participating institutions; otherwise the 2027 rate is $500 (ACM/SIG member) or $750 (non-member).
+- For the full workflow install `mobisys-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the portal: HotCRP, one site per edition (`mobisys27.hotcrp.com` for 2027).
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -82,7 +87,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at MobiSys, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle mobile systems papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper satisfies the current official template, single-blind author block, ethics, artifact, and rebuttal requirements.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -90,12 +95,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Toy implementation or microbenchmark-only evidence for a systems claim.
 - No comparison to mature systems or no explanation of deployment constraints.
 - Performance gains with unclear workload representativeness.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- Formatting, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving MobiSys reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses MobiSys's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses MobiSys's bar, compare against `acm-mobicom` / `acm-international-joint-conference-on-pervasive-and-ubiquitous-computing` / `usenix-symposium-on-networked-systems-design-and-implementation` / `usenix-symposium-on-operating-systems-design-and-implementation`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

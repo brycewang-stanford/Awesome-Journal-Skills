@@ -36,18 +36,24 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- Science Advances publishes Research Articles and, re-check current article types, shorter formats if available. Research Articles are the main format.
-- The abstract is structured (check current required sub-headings — historically: one paragraph with statement of advance prominent). Re-check current abstract format requirements.
+- Submittable types are Research Articles (the main format, short or long), Research Resources (a validated technique, tool, or database), and Reviews (mostly solicited, unsolicited ones considered). Focus articles and editorials are commissioned.
+- The abstract is a single unstructured paragraph written for a general readership, plus a separate one-sentence teaser.
 - Supplementary Materials accompany the main paper; figures/tables therein are numbered separately.
 - The manuscript should open with a brief, accessible framing of the scientific problem and state the advance clearly in the introduction — AAAS readers span fields.
-- Unlike Science, there is no strict word minimum that forces brevity: papers can be complete, but padding is not rewarded.
+- The length ceiling is generous (see the checklist): papers can be complete, but padding is not rewarded.
 - A clear statement of significance — either in the abstract or cover letter — that articulates cross-disciplinary relevance is important for triage.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Science Advances author instructions" and follow the current AAAS version.
-- Re-check article types, abstract format, word and figure limits, and Supplementary Materials policy.
+- Official author guidelines: https://www.science.org/content/page/science-advances-information-authors (the live site refuses automated reads; read 2026-12-27 from the archive snapshot of 2026-07-09).
+- Verified essentials, as of that snapshot:
+  - Research Article: up to 15,000 words, 10 figures and tables combined, 80 references. Review: up to 10,000 words, 10 figures and tables, 150 references.
+  - Abstract up to 150 words in one paragraph, no citations; teaser up to 125 characters; the Discussion must include a paragraph on limitations.
+  - Initial submission has no required format; you must name five potential reviewers, and ORCID is required for first and corresponding authors. No presubmission inquiries.
+  - APC USD 5,450 for CC BY or CC BY-NC, in most cases waived for corresponding authors in Research4Life (Hinari A and B) countries (https://www.science.org/content/page/science-advances-licensing-and-charges, same snapshot date).
+- AI use, Science family policy (https://www.science.org/content/page/science-journals-editorial-policies, read 2026-12-27 from the archive snapshot of 2026-03-03): AI tools cannot be authors; declare use in the cover letter and in the methods or acknowledgments section; AI-generated images and other multimedia need explicit editor permission. That page links separate AI usage guidelines, not read; check them.
+- Re-check the limits above and the Supplementary Materials policy on the live page.
 - Re-check data/code/materials availability requirements and community repository expectations.
 - Re-check open-access licensing (Science Advances is fully OA — re-check Creative Commons license options and any APC waiver policies).
 - Re-check ethics/consent/registration requirements, competing-interests and funding disclosure, AI-use disclosure, and preprint policy.
@@ -65,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Common desk-reject triggers
 
 - The advance is solid but entirely within a narrow sub-specialty without any cross-disciplinary framing — better placed in the relevant specialty journal.
-- The paper is a technical methods note with no primary scientific discovery; even a strong new tool needs a biological or physical application demonstrating significance.
+- The paper is a technical methods note submitted as a Research Article; a validated tool, technique, or database without a new research insight belongs in the Research Resources type, and must still show how it enables important advances.
 - Supplementary Materials carry the most important evidence and the main text is incomplete as a standalone document.
 - Reporting is incomplete: missing effect sizes, sample sizes, or ethical approvals for human/animal work.
 - The paper's framing assumes AAAS-style cross-disciplinary appeal but the introduction is opaque to scientists outside one sub-specialty.
@@ -75,7 +81,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The result clears Nature/Science-level significance → `science` or `nature`.
 - Open-access multidisciplinary, Springer Nature brand preferred → `nature-communications`.
 - Broad multidisciplinary, NAS-published, prefers structured Methods in main text → `pnas`.
-- AAAS cell/molecular biology mechanistic advance with full validation → `cell` (if significance and depth warrant).
+- Cell/molecular biology mechanistic advance with full validation → `cell` (Cell Press, if significance and depth warrant).
 - Chinese-flagship multidisciplinary, open-access framing → `the-innovation` or `national-science-review`.
 
 ## Output format

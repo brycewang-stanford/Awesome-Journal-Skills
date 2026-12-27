@@ -43,7 +43,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What IEEE VR is.** The IEEE Conference on **Virtual Reality and 3D User Interfaces** — VR/AR, perception, interaction, and 3D UIs (papers in IEEE TVCG).
+- **What IEEE VR is.** The IEEE Conference on **Virtual Reality and 3D User Interfaces** — VR/AR, perception, interaction, and 3D UIs. The top accepted papers go to a special issue of IEEE TVCG; the others appear in the IEEE VR proceedings on IEEE Xplore.
 - **vs I3D.** I3D (ACM SIGGRAPH) is **real-time rendering / interactive 3D graphics**; IEEE VR is VR/3DUI-centered.
 - **vs SIGGRAPH.** SIGGRAPH is the broad graphics flagship; IEEE VR is the VR/3DUI specialist.
 
@@ -55,7 +55,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use current vision baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
+- Evaluate the contribution itself (user study, benchmark, or comparison with existing systems or techniques); the 2027 call asks every paper for this.
 - Keep the anonymous submission self-contained; external material should follow the current-cycle policy exactly.
 - For generated or foundation-model outputs, show robustness, data provenance, and evaluation beyond cherry-picked visuals.
 - For IEEE VR, the evidence must support the venue-specific signature: a VR paper that connects technical novelty to measured immersive user experience.
@@ -63,7 +63,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Structure & house style
 
-- Lead with the visual problem and the technical insight; then prove it across datasets, metrics, and ablations.
+- Lead with the immersive-interaction problem and the insight; then support it with the evaluation.
 - Make figures do work: pipeline, qualitative wins/failures, and compact quantitative comparisons.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
@@ -71,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://ieeevr.org/
+- Official call: https://ieeevr.org/2027/contribute/papers/ (IEEE VR 2027 papers, read 2026-12-27).
+- Verified essentials, IEEE VR 2027 (Melbourne, February 27 - March 3, 2027), as of that date:
+  - The paper deadline has passed (abstract August 24, paper August 31, 2026). No IEEE VR 2028 site was found.
+  - One submission process with three outcomes: IEEE TVCG paper, IEEE VR conference paper, or reject. Authors do not choose the track. Rejected papers are not converted to posters automatically.
+  - 4-9 pages of text, figures, tables and appendices in IEEE VGTC conference format, plus at most 2 pages of references; breaking either limit means desk rejection.
+  - Double-blind, through PCS. Ethics-board status and participant demographics must be reported for human-subject studies, and all senior authors are expected to volunteer as reviewers.
+  - Papers with little or no VR/AR/MR/3DUI literature may be desk-rejected. AI-generated content must be disclosed in the acknowledgments; in-person presentation is expected.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses IEEE VR's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses IEEE VR's bar, compare against `ieee-international-symposium-on-mixed-and-augmented-reality` / `acm-symposium-on-virtual-reality-software-and-technology` / `acm-siggraph-symposium-on-interactive-3d-graphics-and-games` / `acm-chi-conference-on-human-factors-in-computing-systems`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

@@ -32,23 +32,27 @@ Chem is the Cell Press flagship chemistry journal, publishing fundamental chemic
 - Stability, reusability, and scalability data are expected when the work is framed as relevant to applications; a single-cycle or thin-film result that ignores bulk performance is insufficient.
 - Computational work must be validated against experimental observables; stand-alone DFT data without experimental corroboration require exceptional justification.
 - Cross-disciplinary claims (e.g., biological activity, device performance) must meet the methodological standard of the receiving field, not just the chemist's standard.
-- STAR Methods is the Cell Press format for full methods; reviewers will check reproducibility in detail.
+- Chem does not use the STAR Methods layout of the Cell Press life-science titles: a "Methods" section must appear in the main text, with further detail in Supplemental Methods. Reviewers will check reproducibility in detail.
 
 ## Structure & house style
 
 - The opening paragraph of the introduction must state the big problem, why current chemical approaches fall short, and precisely what conceptual advance this paper makes — not a literature survey.
-- Cell Press uses a structured format: main text, STAR Methods, and supplementary information; the significance/contribution framing follows the Cell Press "In Brief" and "Highlights" convention.
+- Section order is Summary, Introduction, Results, Discussion, Methods, Resource Availability, then back matter. Significance is framed in "The Bigger Picture" (a plain-language statement of 300 words or fewer), plus Highlights and an eTOC blurb.
 - Figures should tell the scientific story without the text: figure panels should build from concept to mechanism to performance, with clear axis labels and appropriate controls visible in the figure itself.
 - Graphical abstract is mandatory; it must accurately represent the conceptual advance, not just illustrate a molecule.
 - The discussion should connect results back to the big-picture problem and to outstanding open questions, not merely recapitulate the data.
-- Re-check current article-type options (Article vs. Report vs. Preview) and length limits on the live author guide.
+- Article types surfaced on the official page: research articles, Reviews, Perspectives, Previews, and Synergy pieces. Re-check limits on the live author guide.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Chem author instructions" or "Cell Press author guidelines" and follow the current version.
-- Re-check article-type definitions, length limits, figure-count limits, STAR Methods requirements, and supplemental information scope.
-- Re-check graphical abstract format specs, "In Brief" and "Highlights" word limits, and the significance statement requirement.
+- Official author guidelines: https://www.cell.com/chem/information-for-authors (cell.com refuses automated reads; read 2026-12-27 as an archive snapshot of 2025-07-08 and a search rendering of the article-types page).
+- Verified essentials (also in the Final File Requirements PDF (URL time stamp 2024-12-04), https://www.cell.com/pb-assets/journals/EM/MasterFFCs/CHEMPRFFC-1733346009907.pdf, read directly 2026-12-27):
+  - Research articles have no rigid cap on length, figures, or references; a typical one runs about 55,000 characters including spaces. Perspective: 5,000 words, 8 figures, 70 references. Preview: 1,500 words, 1 figure, 10 references. Synergy: 1,500 words, 1 figure, 15 references. (All from the search rendering.)
+  - Summary: one paragraph, 150 words or fewer. "The Bigger Picture" (300 words or fewer) is supplied with the abstract at initial submission. Highlights: 3-4, 85 characters each.
+  - eTOC blurb length differs between official sources: 80 words in the PDF, 50 on the final-submission page (search rendering). Write to 50.
+  - Other formatting rules need not be met at first submission. Presubmission inquiries are answered in 6-10 business days. Hybrid; open access was listed at USD 9,350 (search rendering of https://www.cell.com/open-access).
+- Re-check supplemental information scope and the graphical abstract specification (1200 x 1200 pixels, 300 dpi in the PDF); photovoltaic and battery papers have their own reporting checklists.
 - Confirm data/code availability policy, deposition requirements for crystallographic or sequence data, and any reporting-checklist requirements for biological assays.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -59,7 +63,7 @@ Chem is the Cell Press flagship chemistry journal, publishing fundamental chemic
 - [ ] The contribution is framed as a conceptual/mechanistic advance, not as "first synthesis of" or "highest reported yield."
 - [ ] The big-picture problem (sustainability, energy, medicine, or another cross-disciplinary challenge) is explicitly connected to the chemical results in the introduction and discussion.
 - [ ] Mechanism is established by direct evidence, not inferred from product distribution alone.
-- [ ] STAR Methods is complete, figures are self-explanatory, and graphical abstract is accurate.
+- [ ] The main-text Methods section and Supplemental Methods are complete, figures are self-explanatory, and "The Bigger Picture" and graphical abstract are accurate.
 - [ ] Application-relevant data (stability, scalability, real-world metrics) are included where the framing invokes practical significance.
 
 ## Common desk-reject triggers
@@ -86,6 +90,6 @@ Chem is the Cell Press flagship chemistry journal, publishing fundamental chemic
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the chemistry establish a new conceptual principle with mechanistic evidence and real-world contextualization?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type / STAR Methods / graphical abstract / highlights / data deposition / disclosures>
+[Official items to re-check] <article type / Methods section / Bigger Picture / graphical abstract / highlights / data deposition / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

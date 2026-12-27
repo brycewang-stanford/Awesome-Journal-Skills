@@ -36,19 +36,23 @@ Molecular Ecology is a Wiley journal and the flagship venue for work that uses m
 
 ## Structure & house style
 
-- Molecular Ecology publishes full-length research articles; re-check current article types, length, and figure limits on the live site.
+- Primary research appears as Original Articles, or as "From the Cover" papers when of exceptional interest to a wide audience; the journal also publishes Invited and Mini Reviews, Syntheses, Opinions, Comments, and Meeting Reports.
 - The Introduction must establish the ecological/evolutionary question and hypotheses before the molecular approach; Methods document sampling, lab/sequencing, and bioinformatics in reproducible detail.
 - Results should integrate genetic patterns with biological interpretation rather than presenting genotype summaries in isolation; the Discussion must return to the opening question.
 - Figures favor informative population-genetic visualizations — structure plots, ordinations, maps, demographic models — each carrying a clear inference.
 - Extensive bioinformatic detail, parameter tables, and supplementary analyses belong in Supporting Information; the main text stays focused on the question.
-- A clear data-accessibility statement with all repository accessions is a standard required element; confirm the current format.
+- A "Data Accessibility and Benefit-Sharing" section is required beneath the references; manuscripts without it are not passed to an editor. It may hold the Data Accessibility Statement alone when there are no benefits to report.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Molecular Ecology author guidelines" and follow the current Wiley version.
-- Re-check current article types, length and figure limits, and any distinction between full articles and shorter formats.
-- Re-check the data-accessibility policy: required repositories for raw sequence data, genotypes, and code, plus the data-accessibility-statement format.
+- Official author guidelines: https://onlinelibrary.wiley.com/page/journal/1365294x/homepage/forauthors.html (Wiley refuses automated reads; read 2026-12-27 as an archive snapshot of 2024-11-09, so confirm every item on the live page).
+- Verified essentials, as of that snapshot:
+  - Original Article and From the Cover: up to 8,000 words, counting Abstract through Discussion. Mini Review: about 3,000 words and at most two figures or tables. Opinion: under 6,000 words excluding references.
+  - Abstract no more than 250 words; four to six keywords. The cover letter must say how the work fits the Aims and Scope.
+  - Free Format initial submission. The Data Accessibility Statement may describe archiving plans at submission, but the data must be archived before final acceptance.
+  - Open access is optional and charged for; a search rendering of Wiley's page on 2026-12-27 listed USD 5,210 / GBP 3,900 / EUR 4,550, which may not be the current price. The review model was not stated.
+- Re-check the repositories expected for raw sequence data, genotypes, and code.
 - Re-check competing-interests, funding, ethics/permits (sampling, CITES), and AI-use disclosure requirements; confirm preprint policy (bioRxiv/EcoEvoRxiv generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -63,7 +67,8 @@ Molecular Ecology is a Wiley journal and the flagship venue for work that uses m
 
 ## Common desk-reject triggers
 
-- A marker-development, primer, or genotyping-protocol note without an ecological or evolutionary question.
+- A marker-development, primer, or genotyping-protocol note without an ecological or evolutionary question (the guidelines send technical methods, programs, and genomic resources to Molecular Ecology Resources).
+- Single-species phylogeography resting on one locus, or a study based mainly on RAPD/ISSR markers; the guidelines say the first is typically not sent for review and the second rarely passes it.
 - Descriptive population genotyping that reports structure or diversity statistics without testing a hypothesis or drawing ecological inference.
 - A study whose sampling design (too few populations, too few individuals) cannot support its demographic or selection claims.
 - A microbiome or eDNA dataset presented as a species/taxa list without ecological or evolutionary interpretation.
@@ -74,7 +79,7 @@ Molecular Ecology is a Wiley journal and the flagship venue for work that uses m
 - Molecular-evolutionary or phylogenetic methodology and molecular-evolution theory at the core: Molecular Biology and Evolution (`molecular-biology-and-evolution`).
 - A conceptually broad eco-evolutionary advance of general significance beyond the molecular-ecology community: Nature Ecology & Evolution (`nature-ecology-and-evolution`).
 - A concise conceptual advance integrating theory and data: Ecology Letters (`ecology-letters`).
-- A primarily bioinformatic method or software tool: a methods venue (e.g., Methods in Ecology and Evolution, Molecular Ecology Resources).
+- A primarily bioinformatic method or software tool: a methods venue (e.g., Methods in Ecology and Evolution, Molecular Ecology Resources). Wiley announced that Molecular Ecology Resources would be open access from 1 January 2026, so expect a publication charge there.
 
 ## Output format
 

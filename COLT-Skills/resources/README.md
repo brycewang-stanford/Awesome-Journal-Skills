@@ -11,8 +11,8 @@ without importing empirical-venue machinery.
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Study a before-to-after rewrite of a learning-theory abstract/introduction into the COLT first-pages arc. Fictional paper; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Position against real COLT papers verified on PMLR, organized by result type and technique, with volume-trap guardrails. |
-| [`official-source-map.md`](official-source-map.md) | Check which COLT facts in this pack are verified (with sources and the 2026-07-08 access date) and which remain 待核实. |
-| [`external_tools.md`](external_tools.md) | Jump to the live CFP, CMT portal, PMLR volumes, and the do-not-infer list. |
+| [`official-source-map.md`](official-source-map.md) | Check which COLT facts in this pack are verified (with sources and each source's access date) and which remain 待核实. |
+| [`external_tools.md`](external_tools.md) | Jump to the live CFP, portal status, PMLR volumes, and the do-not-infer list. |
 | [`code/README.md`](code/README.md) | Adapt the shared ML-conference kit to COLT's illustration-only code norms. |
 
 ## Scope Note
@@ -22,7 +22,8 @@ form, artifact badge, or experiments requirement to satisfy at COLT — do not i
 those workflows from NeurIPS/ICML-style packs. The binding constraints are the ones in
 `official-source-map.md`: the 12-page PMLR-format body, the single PDF with unlimited
 appendix, double-anonymous review with an informed area chair, the parallel-submission
-ban, and the CMT deadline.
+ban (with its COLT 2027 STOC exception), the "AI usage" declaration, the retroactive
+submission cap, and the January 29, 2027 AoE deadline.
 
 ## Suggested Workflow
 

@@ -10,7 +10,7 @@ Conference on Software Engineering — is the flagship of the SE research commun
 which means its reviewer pool expects a contribution *to software engineering
 knowledge*, evaluated against the five posted criteria of the research track:
 novelty, rigor, relevance, verifiability/transparency, and presentation (ICSE
-2028 CFP wording, checked 2026-11-24; 2027 listed the first four). A technically excellent paper whose lesson is about databases,
+2028 CFP wording, checked 2026-12-27; 2027 listed the first four). A technically excellent paper whose lesson is about databases,
 PL semantics, or pure ML will be respected and then rejected as out of scope.
 
 ## The two-question fit test
@@ -58,8 +58,8 @@ PL semantics, or pure ML will be respected and then rejected as out of scope.
 ## Timing reality for the current cycle
 
 The ICSE 2027 research-track deadline (June 30, 2026) has passed, and the
-ICSE 2028 call (checked 2026-11-24) again posts a **single submission cycle** —
-abstract June 24, submission July 1, 2027, AoE — after the two-cycle model ICSE
+ICSE 2028 call (checked 2026-12-27) again posts a **single submission cycle** —
+abstract June 23, submission June 30, 2027, AoE — after the two-cycle model ICSE
 ran in 2025 and 2026. So "just aim for the next ICSE window" means a fixed
 once-a-year date. That makes routing honesty cheaper than it used to be: FSE,
 ASE, ISSTA, and the journals may have nearer deadlines, and a journal-first

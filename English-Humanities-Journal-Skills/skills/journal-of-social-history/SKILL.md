@@ -1,25 +1,25 @@
 ---
 name: journal-of-social-history
-description: Use when targeting the Journal of Social History or deciding whether a social-history manuscript on everyday life, class, gender, family, work, crime, or marginalized groups fits this venue. Encodes the journal's fit, its methodologically self-conscious social-history bar, primary-source and historiographical expectations, Chicago house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting the Journal of Social History or deciding whether a social-history manuscript on everyday life, class, gender, family, work, crime, or marginalized groups fits this venue. Encodes the journal's fit, its methodologically self-conscious social-history bar, primary-source and historiographical expectations, Chicago-style endnotes and double-blind norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Journal of Social History (journal-of-social-history)
 
 ## Journal positioning
 
-The Journal of Social History, published by Oxford University Press, is a leading venue
-for social history — the history of everyday life, social structures, and lived
-experience: class, gender, family, work, sexuality, crime and punishment, childhood,
-aging, leisure, and the experience of marginalized and ordinary people across periods
-and regions. Its defining expectation is an argument that recovers and explains social
-experience with **methodological self-consciousness**: an explicit account of how the
-sources are read to reach people who left few records, and a historiographical stake in
-how social history understands its subject. A study of high politics, formal
-institutions, or canonical ideas with no attention to lived social experience is a poor
-fit, as is a descriptive recovery with no argument or method. This skill is a **fit /
-venue-selection / re-framing** aid. It does not replace the journal's current submission
-guidelines. Before submitting, re-check the live Journal of Social History author
-instructions and style guide.
+The Journal of Social History, published by Oxford University Press, is a leading venue for
+social history — the history of everyday life, social structures, and lived experience:
+class, gender, family, work, sexuality, crime and punishment, childhood, aging, leisure, and
+the experience of marginalized and ordinary people. The journal is a quarterly covering all
+regions from the early modern period to the present, so ancient or medieval topics fall
+outside its stated range. Its defining expectation is an argument that recovers and explains
+social experience with **methodological self-consciousness**: an explicit account of how the
+sources are read to reach people who left few records, and a historiographical stake in how
+social history understands its subject. A study of high politics, formal institutions, or
+canonical ideas with no attention to lived social experience is a poor fit, as is a
+descriptive recovery with no argument or method. This skill is a **fit / venue-selection /
+re-framing** aid. It does not replace the journal's current submission guidelines. Before
+submitting, re-check the live Journal of Social History author instructions and style guide.
 
 ## When to trigger
 
@@ -40,7 +40,7 @@ instructions and style guide.
 - Crime, deviance, policing, and punishment read for what they reveal about social order
   and the people caught in it.
 - Material life, consumption, leisure, the body, emotions, and everyday practice across
-  periods and regions.
+  regions, from the early modern period onward.
 - Histories of marginalized and subaltern groups recovered through creative, critical use
   of records not made about them.
 - Methodologically reflective social history that engages quantitative, qualitative, or
@@ -62,10 +62,10 @@ instructions and style guide.
 
 ## Structure & house style
 
-- Long-form scholarly article with a sustained argument; defer exact word limits and
-  article types to the live guide.
-- Chicago notes-and-bibliography style with full footnotes; archival, quantitative, and
-  record-series citations follow the journal's form.
+- Scholarly article with a sustained argument; there is no length requirement, though articles
+  tend to run 20-30 pages.
+- Chicago Manual of Style, preferred at submission and required on acceptance; double-spaced endnotes with
+  complete references on pages separate from the text.
 - Double-blind review: anonymize the manuscript — self-identifying citations and
   acknowledgements — per current policy.
 - Prose is argument-led and legible beyond the subfield; non-English sources are quoted and
@@ -78,10 +78,17 @@ instructions and style guide.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the OUP anchors, then cite the
   current Journal of Social History page you checked.
-- Search the live site for "Journal of Social History submission guidelines" and follow the
-  current version.
-- Re-check article types, word limits, the Chicago footnote form, and the abstract
-  requirement.
+- Official author guidelines: https://academic.oup.com/jsh/pages/For_Authors (the live page
+  refused automated access on 2026-12-27; facts below come from search excerpts of it, so re-check
+  them).
+- Essentials on that basis:
+  - Double-anonymised peer review; no length requirement; no abstract requirement appeared in the
+    excerpts, which is not proof that there is none.
+  - Manuscripts in English except for quotations; alt text is required for every image or figure.
+  - Data availability is encouraged where ethically feasible; open access is optional and may be
+    covered by an institutional agreement with OUP.
+- Re-check article types, length, the Chicago endnote form, and whether the submission system asks
+  for an abstract.
 - Confirm anonymization requirements for double-blind review.
 - Re-check image/table permissions and specifications, and the translation policy for
   non-English sources.
@@ -97,7 +104,7 @@ instructions and style guide.
 - [ ] The social-history historiographical stake names the conversation it revises.
 - [ ] Claims are proportioned to fragmentary evidence and alert to source bias.
 - [ ] The manuscript is anonymized for double-blind review per current policy.
-- [ ] Chicago footnotes, any abstract, and image/table permissions and translations are handled.
+- [ ] Chicago endnotes, any abstract, and image/table permissions and translations are handled.
 
 ## Common desk-reject triggers
 
@@ -105,7 +112,7 @@ instructions and style guide.
 - A descriptive recovery of a group or practice with no argument or method.
 - Source use with no explicit strategy for reaching people who left few records, no methodological self-consciousness where quantitative or microhistorical techniques are deployed, or claims over-reading thin sources.
 - No explicit positioning in social-history scholarship — restating the literature without revising it.
-- Wrong venue: a piece pitched to a political-history or single-area community better served elsewhere.
+- Wrong venue: a pre-early-modern topic, or a piece pitched to a political-history or single-area community better served elsewhere.
 
 ## Re-routing decision
 

@@ -24,7 +24,10 @@ with a link.
 
 Anonymize for the Research Track, which is double-blind in KDD 2027. ADS, Datasets and
 Benchmarks, and AI for Sciences are single-blind in KDD 2027, so their repositories need
-not hide authorship — but the no-links-after-the-deadline rule applies to every track.
+not hide authorship — but the no-links-after-the-deadline rule applies to every track. In Datasets and
+Benchmarks the repository is not optional: KDD 2027 Cycle 2 submissions must make code and
+data available for review at submission, and public on acceptance; the OpenReview form makes
+authors certify that both are publicly accessible through a link in the manuscript.
 
 - Create a **fresh** repository, never a scrubbed clone: git history, CI configs,
   issue templates, and `.git` metadata leak identity that no README edit removes.
@@ -80,11 +83,12 @@ never ships. Reviewers accept that trade when the package contains:
   camera-ready must carry the durable link (see `kdd-camera-ready`).
 - Prefer an archival deposit (DOI-stamped release) over a bare git URL for the version
   that the proceedings reference.
-- KDD 2027 (Research, Datasets and Benchmarks): authors may pledge artifact availability
-  at submission, reneging on the pledge can retract acceptance, the ACM "Artifacts
-  Available" badge needs an archival repository with a DOI, and an artifact evaluation
-  committee checks artifacts after acceptance. Re-check each cycle — such programs
-  change year to year.
+- KDD 2027 (all four track calls): authors may pledge artifact availability at submission,
+  reneging on the pledge can retract acceptance, and an artifact evaluation committee checks
+  artifacts after acceptance. The ACM "Artifacts Available" badge (all main tracks) needs an
+  archival repository with a DOI and a "Resource Availability" statement in the camera-ready,
+  submitted together with it: January 4, 2027 (AoE) for Cycle 1 papers; the Cycle 2
+  camera-ready is May 17, 2027. Re-check each cycle — such programs change year to year.
 
 ## Vignette: packaging a billion-edge graph paper
 

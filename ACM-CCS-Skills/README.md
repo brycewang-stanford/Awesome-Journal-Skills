@@ -8,40 +8,49 @@ evidence, packaging the anonymized HotCRP submission, clearing the ethics and di
 surviving the two-cycle review and rebuttal, and delivering the ACM camera-ready plus optional
 artifact evaluation.
 
-Official basis first checked on 2026-07-08 and **re-verified 2026-11-24** by direct fetch of
-the CCS 2026 Call for Papers, the call for artifacts, the CCS 2026 home and organizing-committee
-pages, and the CCS 2027 placeholder and HotCRP site. CCS 2026 (The Hague, November 15-19, 2026)
-has met; CCS 2027 is announced for Atlanta, October 11-15, 2027, but its call is not out, so the
-pack keeps the CCS 2026 rules as its reference edition. The full trail, including everything
-still marked 待核实, is in
+Official basis first checked on 2026-07-08 and **re-verified 2026-12-27** by direct fetch of the
+**CCS 2027** Call for Papers, home page, news log, organizing committee and HotCRP site. The pack now
+describes **CCS 2027 (Atlanta, USA, October 11-15, 2027)**; first-cycle abstracts are due
+**January 11, 2027** and full papers **January 15, 2027** (11:59 PM AoE). CCS 2026 (The Hague,
+November 15-19, 2026) has met and is kept as labelled history. The site's news log still calls the
+posted call a draft to be finalized, so reopen it before each deadline. The full trail, including
+everything still marked 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes CCS different from its siblings
 
-These venue mechanics, verified for the 2026 cycle, drive most of the advice in the skills —
+These venue mechanics, verified for CCS 2027, drive most of the advice in the skills —
 and most of the mistakes made by authors arriving from another security venue or from ML/theory
 conferences:
 
-- **Two review cycles, one conference.** CCS runs Cycle A and Cycle B each year on HotCRP. A
+- **Two review cycles, one conference.** CCS runs a first and a second cycle each year on HotCRP. A
   paper enters one cycle; work rejected in the first cycle **cannot be resubmitted the same
   year**. Cycle choice is a strategic decision, not a formality.
-- **Abstract registration is mandatory and comes first.** Title, authors, abstract, and topics
-  must be registered about a week before the full-paper deadline; no registered abstract, no
-  paper.
+- **Abstract registration is mandatory and comes first.** Title, abstract, author
+  list, affiliations, and track are due at the abstract deadline and then frozen; every author's
+  ORCID iD is due by then too. In the first CCS 2027 cycle that is only **4 days** before the full paper (7 days in the
+  second).
 - **A hard 12-page ACM `sigconf` body.** Twelve pages in the unaltered two-column ACM template,
   excluding bibliography and well-marked appendices. Whitespace or margin tampering is a
-  desk-reject trigger.
+  desk-reject trigger. The final version of an accepted paper is capped at **15 pages in total**
+  (CCS 2027), bibliography and appendices included.
+- **R0 triage is new in 2027.** Track chairs reject clearly immature papers shortly after the
+  full-paper deadline, so contribution, evaluation, and readability must be evident at once.
 - **Anonymized submission with third-person self-citation.** Papers not properly anonymized may
   be rejected without review.
-- **An "Open Science" appendix is mandatory** (2026): after the body and bibliography, list
-  where every artifact needed to evaluate the paper lives (anonymous URLs, also entered on
-  HotCRP, live within 3 days of submission) or state that there are none.
+- **An "Open Science" appendix is mandatory** (2027): after the body and bibliography, list
+  every artifact needed to evaluate the paper and how to reach it, or state that none is needed.
+  The anonymous URL must be in the paper and on HotCRP by the full-paper deadline; its content may
+  follow within 3 days and must not change after that.
 - **An "Ethical Considerations" appendix is required** for work touching human subjects, user
-  data, or real-world vulnerabilities — in 2026, after the body and bibliography, outside the
+  data, or real-world vulnerabilities — in 2027, after the body and bibliography, outside the
   page count. IRB/ERB approval is neither necessary nor sufficient on its own.
-- **Generative-AI use must be disclosed** (ACM authorship policy): minor editing in the
-  Acknowledgements, substantive use in a "Generative AI Usage" section. CCS 2026 did not
-  accept SoK or survey papers.
+- **AI help with writing needs no disclosure in 2027; AI used in the research does.** Describe
+  the latter in the methods section. (CCS 2026 required disclosure of all use.) Fabricated
+  references may be desk rejected.
+- **No SoK or survey papers** (2026 and 2027).
+- **Withdrawal is restricted** after the full-paper stage: exceptional circumstances only, with
+  Program Chair approval.
 - **Decisions are not binary.** Accept, minor revision (revise within the cycle), or reject.
 - **Optional post-acceptance artifact evaluation** awards ACM badges — Artifacts Available,
   Functional, Reusable, and Results Reproduced — printed on the paper's first page.
@@ -69,7 +78,7 @@ conferences:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Nine official sources with URLs and access dates; the access-method note; verified 2026 facts; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates; the CCS 2027 calendar; the 2026-to-2027 change table; the explicit 待核实 list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus author-side verification passes to run before upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Six metadata-verified CCS papers (four Test-of-Time winners) across six contribution types, with self-check questions and an anti-misattribution guide. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional side-channel abstract and introduction rebuilt to the CCS first-page arc, before → after. |
@@ -125,54 +134,57 @@ ACM-CCS-Skills/
 3. **While writing** — `ccs-writing-style` for the body, `ccs-supplementary` for the
    body/appendix/ethics split, `ccs-related-work` for positioning against the big four and the
    CVE record; compare against the worked example's before/after.
-4. **Deadline week** — register the abstract early, then run `ccs-submission` end to end,
+4. **Deadline week** — settle the author list and ORCID iDs, register the abstract early, then run `ccs-submission` end to end,
    including the anonymity and template checks and the ethics section.
 5. **After submission** — `ccs-review-process` to time expectations, `ccs-author-response` when
    reviews land, then `ccs-camera-ready` and optional `ccs-artifact-evaluation` on acceptance,
    or big-four re-routing on a reject.
 
-## 2026 anchor facts (historical snapshot, not permanent rules)
+## CCS 2027 anchor facts (as posted 2026-12-27; reopen the call before relying on them)
 
-- CCS 2026: **The Hague, Netherlands, November 15-19, 2026** (has met).
-- Cycle A: abstract registration **Jan 7**, full paper **Jan 14**, early reject **Feb 20**,
-  rebuttal **Mar 17-20**, notification **Apr 9**, camera-ready **Aug 9, 2026**.
-- Cycle B: abstract registration **Apr 22**, full paper **Apr 29**, online artifacts **May 2**,
-  early reject **Jun 12**, rebuttal **Jun 29-Jul 1**, notification **Jul 17**, camera-ready
-  **Sep 13, 2026**. All deadlines AoE.
-- Format: unaltered ACM `sigconf` two-column template · **12-page** main body excluding
-  bibliography, well-marked appendices, and supplementary material.
-- Anonymized submission · mandatory registration with track and track justification ·
-  Open Science appendix · ethics appendix when needed · ORCIDs for all authors ·
-  up to **7 papers per author per cycle** · first-cycle rejects cannot return the same year.
-- Optional artifact evaluation with ACM badges; accepted papers publish in the ACM Digital
-  Library.
-- Accepted papers are open access in the ACM DL; authors outside ACM Open institutions paid
-  an APC (2026: USD 250 ACM/SIG members, 350 non-members).
-- **CCS 2027 is announced for Atlanta, USA, October 11-15, 2027**, but as of 2026-11-24 its
-  call is not out; treat the 2026 calendar as a template, not as 2027 dates.
+- CCS 2027: **Atlanta, USA, October 11-15, 2027**. All submission deadlines are 11:59 PM AoE (UTC-12).
+- First cycle: abstract registration **Jan 11**, full paper **Jan 15**, online artifacts **Jan 18**,
+  R0/R1 early rejection **Mar 3**, rebuttal **Mar 15-22**, notification **Apr 14**, camera-ready
+  **Jul 5, 2027**.
+- Second cycle: abstract registration **Apr 12**, full paper **Apr 19**, online artifacts **Apr 22**,
+  R0/R1 early rejection **Jun 2**, rebuttal **Jun 21-28**, notification **Jul 14**, camera-ready
+  **Aug 8, 2027**.
+- Format: unaltered ACM `sigconf` two-column format · **12-page** main body at submission,
+  excluding bibliography, well-marked appendices, and supplementary material · final version
+  **at most 15 pages in total**.
+- Anonymized submission · author list, title, abstract, affiliations, and track frozen at the
+  abstract deadline · ORCID iDs for all authors by then · submission terms acknowledged by all authors
+  by the full-paper deadline · Open Science appendix · ethics appendix
+  when needed · up to **7 papers per author per cycle** · first-cycle rejects cannot return the
+  same year.
+- Optional artifact evaluation; accepted papers publish open access in the ACM Digital Library.
+  Authors outside ACM Open institutions may need to pay an APC; the 2027 amount is not published yet.
+
+**CCS 2026 (history, closed):** The Hague, November 15-19, 2026. Cycle A abstract Jan 7 / paper
+Jan 14 / notification Apr 9; Cycle B abstract Apr 22 / paper Apr 29 / notification Jul 17, 2026. APC
+USD 250 ACM/SIG members, 350 non-members (2026 subsidized rate, not a 2027 figure).
 
 ## Fact discipline
 
 This pack separates three classes of statement, and the skills keep them distinguishable:
 
-1. **Verified 2026-cycle facts** — carry dates/caps and trace to a numbered source in the
-   source map (e.g., the 12-page body, the two-cycle structure, the ACM badge set).
+1. **Verified edition-labelled facts** — carry dates/caps and trace to a numbered source in the
+   source map (e.g., the 12-page body, the two-cycle structure, the cycle deadlines).
 2. **Reported facts** — found only in secondary sources and labeled as such.
 3. **Unverifiable-at-check-time items** — explicitly marked 待核实 and phrased as questions to
-   resolve, never as facts (e.g., the camera-ready page allowance, the CCS 2027 call and
-   cycle dates).
+   resolve, never as facts (e.g., the 2027 APC amount, the CCS 2027 call for artifacts).
 
 If you find any statement in the skills that presents class 2 or 3 material as class 1, treat
 it as a bug and fix it against the live official pages.
 
 ## Maintenance notes
 
-- Every date and cap above is a **2026-cycle snapshot**; reopen the current
+- Every date and cap above is a snapshot of **CCS 2027 as posted on 2026-12-27**; reopen the current
   `sigsac.org/ccs/CCS<year>` CFP and the cycle's HotCRP site before deadline-sensitive advice.
-- Items that could not be verified live on 2026-11-24 are marked 待核实 in the source map —
-  notably every CCS 2027 rule and date, the exact rebuttal format, and the camera-ready page
-  allowance. Do not state these as facts until confirmed.
-- CCS chairs and policy re-set every edition and can differ between Cycle A and Cycle B; treat
+- Items that could not be verified live on 2026-12-27 are marked 待核实 in the source map —
+  notably the 2027 APC amount, the exact rebuttal format, the HotCRP submission links, and the
+  2027 call for artifacts. Do not state these as facts until confirmed.
+- CCS chairs and policy re-set every edition and can differ between the two cycles; treat
   editor-style continuity assumptions (carried over from journal packs) as errors here.
 - When adding exemplar papers, follow the verification recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md) — a famous security result

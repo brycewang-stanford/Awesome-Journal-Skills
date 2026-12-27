@@ -1,6 +1,6 @@
 ---
 name: osdi-author-response
-description: Use when handling author-side dialogue in an OSDI cycle — which since OSDI '26 (and in the OSDI '27 CFP) means no rebuttal at all: pre-empting objections inside the submission, then treating the conditional-accept shepherd exchange as the real author response, with a protocol for mandated revisions and for cycles that reinstate a response phase.
+description: "Use when handling author-side dialogue in an OSDI cycle — which since OSDI '26 (and in the OSDI '27 CFP) means no rebuttal at all: pre-empting objections inside the submission, then treating the conditional-accept shepherd exchange as the real author response, with a protocol for mandated revisions and for cycles that reinstate a response phase."
 ---
 
 # OSDI Author Response

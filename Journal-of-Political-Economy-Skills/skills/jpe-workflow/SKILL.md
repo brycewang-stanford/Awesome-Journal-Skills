@@ -9,7 +9,7 @@ description: Use when deciding which jpe-* sub-skill to invoke next, or when seq
 
 This is the router. It does not replace any specialized skill. It tells you **which jpe-* skill to use given where you are right now** in a Journal of Political Economy (JPE) submission.
 
-Default assumption: unless the user says otherwise, treat the target as **JPE proper** (University of Chicago Press; lead editor Esteban Rossi-Hansberg). The same routing applies to the **2023-launched companion journals** — JPE Microeconomics (lead editor John List) and JPE Macroeconomics (lead editor Greg Kaplan) — but those are narrower in scope; flag that routing choice in `jpe-topic-selection`. Note two JPE-specific gates that shape the whole pipeline: a **non-refundable $250 / $125 submission fee** with a 3-referee-reports waiver, and a conditional accept that triggers the **JPE Data Editor** verifying a DCAS package deposited to the **JPE Dataverse**.
+Default assumption: unless the user says otherwise, treat the target as **JPE proper** (University of Chicago Press; lead editor Esteban Rossi-Hansberg). The same routing applies to the **2023-launched companion journals** — JPE Microeconomics (lead editor John List) and JPE Macroeconomics (lead editor Greg Kaplan) — but those are narrower in scope; flag that routing choice in `jpe-topic-selection`. Note two JPE-specific gates that shape the whole pipeline: a **non-refundable $250 / $125 submission fee** ($500 / $375 from January 1, 2027) with a 3-referee-reports waiver, and a conditional accept that triggers the **JPE Data Editor** verifying a DCAS package deposited to the **JPE Dataverse**.
 
 The single organizing question behind every JPE skill: **"What does economic theory predict here, and does the evidence bear it out?"** A Chicago referee will read the paper as an economic argument, not a regression table. Internal consistency of that argument is scrutinized harder than at most journals.
 
@@ -35,7 +35,7 @@ The single organizing question behind every JPE skill: **"What does economic the
 | Prose is verbose / hedged / not in JPE's spare analytical voice        | `jpe-writing-style`         |
 | Conditionally accepted; need a DCAS package for the JPE Data Editor / JPE Dataverse | `jpe-replication-package` |
 | Want to anticipate the price-theory / GE objections a referee will raise | `jpe-referee-strategy`    |
-| Ready to submit; need Editorial Manager preflight + $250/$125 fee/format check | `jpe-submission`     |
+| Ready to submit; need Editorial Manager preflight + fee ($250/$125; $500/$375 from January 1, 2027) and format check | `jpe-submission`     |
 | Received an R&R; need to draft the response letter                     | `jpe-rebuttal`              |
 
 ## Default order
@@ -49,7 +49,7 @@ The single organizing question behind every JPE skill: **"What does economic the
 7. `jpe-writing-style` — tighten prose into JPE's analytical register (polish)
 8. `jpe-referee-strategy` — pre-mortem the report you expect, patch holes
 9. `jpe-replication-package` — assemble data/code to DCAS standard for the JPE Data Editor / JPE Dataverse
-10. `jpe-submission` — Editorial Manager preflight ($250/$125 fee, Chicago author-date format, single-blind)
+10. `jpe-submission` — Editorial Manager preflight ($250/$125 fee, $500/$375 from January 1, 2027; Chicago author-date format, single-blind)
 11. `jpe-rebuttal` — after the R&R lands
 
 > `jpe-writing-style` is a **late polish** stage. Do not chase prose before the identification and the model are sound. `jpe-theory-model` and `jpe-identification` often iterate together — for JPE the model frequently disciplines the empirical specification, not the reverse.
@@ -82,7 +82,7 @@ jpe_pipeline:
     - {skill: jpe-writing-style,          status: todo,    gate: "spare analytical register throughout"}
     - {skill: jpe-referee-strategy,       status: todo,    gate: "price-theory / GE objections pre-answered"}
     - {skill: jpe-replication-package,    status: todo,    gate: "DCAS package ready for JPE Dataverse deposit"}
-    - {skill: jpe-submission,             status: todo,    gate: "Editorial Manager preflight; $250/$125 fee cleared"}
+    - {skill: jpe-submission,             status: todo,    gate: "Editorial Manager preflight; fee cleared ($250/$125; $500/$375 from 2027-01-01)"}
     - {skill: jpe-rebuttal,               status: n/a,     gate: "activates only after an R&R decision"}
   rule: "route to the first stage whose status is blocked or todo; never polish downstream of a blocked gate"
 ```

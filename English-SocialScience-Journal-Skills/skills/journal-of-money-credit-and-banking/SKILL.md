@@ -36,15 +36,22 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the money/credit/policy question, the identification or model, the mechanism, the headline, and the policy implication, and says why it matters for monetary or banking economics.
 - Make the contribution explicit against the closest monetary/banking work; tie the empirical or quantitative result to a policy reading where relevant.
-- The journal uses an abstract and JEL codes; an online/supplementary appendix carries derivations, additional specifications, and robustness.
+- An online appendix (outside the recommended page count) carries derivations, additional specifications, and robustness.
 - Exhibits report magnitudes, impulse responses, and policy-relevant quantities; the central result should be legible from a key figure or table.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Money, Credit and Banking submission guidelines / author instructions" and follow the current Ohio State / Wiley version, not a third-party broker's copy.
-- Re-check formatting, abstract/JEL codes, reference style, anonymization expectations, the supplementary-appendix policy, and the data & code availability requirements.
-- Re-check the current replication/data-deposit expectation and any structured-submission requirements on the editorial system.
+- Official author guidelines: https://economics.osu.edu/about-us/journal-money-credit-banking/submission-instructions (facts below from the JMCB depth pack's source map, verified 2026-11-24 on the live Ohio State pages; the Wiley pages could not be read directly).
+- Verified essentials, as of that date:
+  - PDF manuscript and cover letter through Editorial Express (http://editorialexpress.com/jmcb), with a title page giving each author's name, title, and affiliation.
+  - "Strongly recommend" no more than 40 pages at 1.5 line spacing, including references, figures, and tables but not the online appendix; excessively long submissions may be summarily rejected.
+  - Fee of USD 150 (subscribers) or USD 200 (non-subscribers), refunded minus USD 50 if declined without referees; no fee for a resubmitted revision.
+  - If the data cannot be shared publicly, request a data exemption at submission; authors of accepted papers send final files, data, and code to the editorial office.
+  - Not stated on those pages: review mode, abstract limit, JEL codes.
+- For the full workflow install `jmcb-skills`.
+- Re-check abstract/JEL requirements, anonymization expectations (the title page names the authors), reference style, and the online-appendix policy.
+- Re-check the current replication/data-deposit expectation.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

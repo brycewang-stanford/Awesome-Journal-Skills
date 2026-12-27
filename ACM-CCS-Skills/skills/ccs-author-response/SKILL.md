@@ -6,7 +6,11 @@ description: Use when drafting an ACM CCS rebuttal during the HotCRP author-resp
 # CCS Author Response
 
 Use this after CCS reviews are released. Reopen the current HotCRP rebuttal instructions and
-any length or format limits before drafting, because response mechanics are set per cycle.
+any length or format limits before drafting, because response mechanics are set per cycle. The
+CCS 2027 rebuttal periods are March 15-22, 2027 (first cycle) and June 21-28, 2027 (second cycle).
+The call states 11:59 PM AoE for submission deadlines only, so confirm the closing hour on HotCRP; it
+also states no length or format limit. Early rejections (R0 and R1) are notified on March 3 and June 2,
+2027, before the rebuttal opens, so those papers most likely get none (inferred from the calendar).
 
 ## Triage
 

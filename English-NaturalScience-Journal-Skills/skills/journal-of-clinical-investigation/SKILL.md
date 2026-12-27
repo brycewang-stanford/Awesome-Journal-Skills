@@ -34,24 +34,30 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Mechanistic rigor: the study should interrogate a specific molecular or cellular mechanism (pathway, interaction, functional consequence) rather than cataloguing associations or correlations; "this is associated with" is not a JCI finding; "this pathway drives X via Y mechanism" is.
 - Animal models must use disease-relevant models (patient-derived xenografts, humanized mice, knock-in models), not generic healthy-animal physiology; model-to-human translation must be explicitly argued.
 - Multi-omics studies (single-cell, proteomics, metabolomics) are welcome when functional validation of key findings is included; descriptive multi-omics without mechanistic follow-through will not clear the bar.
-- Reporting guideline checklists (ARRIVE, CONSORT, STROBE, or equivalent) must be completed; data availability and code statements expected.
+- Clinical studies include the appropriate flow diagram and EQUATOR checklist; every human or animal study opens Methods with a "Sex as a biological variable" paragraph and closes it with a "Data availability" paragraph.
 
 ## Structure & house style
 
-- Unstructured abstract (re-check the current length limit); the abstract must state the disease question, the mechanistic finding, and the human-relevance implication in three to four crisp sentences.
+- Research manuscripts take an unstructured single-paragraph abstract of at most 200 words; Clinical Research and Public Health manuscripts take a structured abstract of at most 250. The abstract must state the disease question, the mechanistic finding, and the human-relevance implication in three to four crisp sentences.
 - The introduction should define the specific mechanistic gap in disease biology, not just the clinical need; JCI readers are physician-scientists who demand the biology to be precise.
 - Results section must be organized around mechanistic questions, not assay types; each figure should address a logical step in the mechanistic argument.
 - Discussion should connect back to human disease and explain what the mechanism implies for disease understanding, biomarker development, or therapeutic targeting — without overclaiming drug development implications.
 - JCI does not use STAR Methods or extended-data frameworks; supplementary methods and additional figures carry supporting data.
-- Research Articles vs. Brief Reports differ in scope and length — confirm current specifications; a brief mechanistic advance may fit the Research Letter format.
+- Original-data categories are Research, Clinical Research and Public Health, and Research Letter; a brief advance may fit the Research Letter format (1,200 words, 1 display item).
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "JCI author instructions" on the ASCI / JCI platform and follow the current version.
-- Re-check article-type classification (Research Article, Research Letter, Clinical Medicine, Commentary) and confirm current length and figure limits.
+- Official author guidelines: https://www.jci.org/kiosks/authors (jci.org dropped automated connections; read 2026-12-27 as the archive snapshot of 2026-12-21, with formatting from the 2026-07-11 snapshot of https://www.jci.org/kiosks/submission-first).
+- Verified essentials, as of those dates:
+  - Research and Clinical Research and Public Health: 9,000 words recommended, 12,000 maximum, counting everything from title page to references, legends, and tables.
+  - A Supporting Data Values file (Excel, one tab per figure panel) is required at submission for data shown in graphs or as mean ± SD.
+  - An "AI disclosures" paragraph is required; if no AI was used, the journal supplies a statement to include.
+  - Gold open access, CC BY: APC $5,900 for the two full categories and $2,500 for a Research Letter, with ASCI member discounts.
+  - Optional Dual-Journal Submission automatically routes papers JCI declines to JCI Insight. Whether author names are hidden from reviewers is not stated on the pages read.
+- Re-check article-type classification (Research, Clinical Research and Public Health, Research Letter, Letter to the Editor; unsolicited reviews, viewpoints, and commentaries are not considered) and confirm current length and figure limits.
 - Upload ethics/IRB and patient-consent documentation for all human sample studies; IACUC documentation for animal studies.
-- Complete and upload the applicable reporting guideline checklist (ARRIVE, CONSORT, STROBE, or equivalent).
+- For clinical studies, put the applicable EQUATOR checklist (CONSORT, STROBE, or equivalent) in the supplemental material.
 - Verify ASCI conflict-of-interest and funding disclosure requirements; confirm data and code availability statement.
 - Re-check sequencing or multi-omics data deposition requirements (GEO, dbGaP, Zenodo, or equivalent) with accession numbers in the manuscript.
 - Confirm current AI-use disclosure policy and open-access options.
@@ -72,7 +78,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Descriptive multi-omics studies (transcriptomics, proteomics) that profile a disease state without mechanistic follow-through or functional validation.
 - Biomarker discovery or association studies that do not establish mechanism; correlation of protein X with disease Y without mechanistic inquiry is insufficient.
 - Papers primarily presenting a new research tool or technology rather than a disease mechanism; those belong in `nature-methods` or `nature-biotechnology`.
-- Clinical trials or purely clinical epidemiology studies without mechanistic investigation; those belong in `circulation`, `gastroenterology`, or similar clinical venues.
+- Clinical or epidemiological studies that do not inform disease pathogenesis, therapeutics, diagnosis, or prevention for a broad readership. Trials, observational analyses, and epidemiology are in scope under Clinical Research and Public Health; narrower specialty studies fit `circulation`, `gastroenterology`, or similar venues.
 
 ## Re-routing decision
 
@@ -89,6 +95,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the human-sample primary layer / mechanism specificity / disease context clear the JCI bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type / unstructured abstract / ARRIVE or equivalent / ethics/consent / data deposition / ASCI COI>
+[Official items to re-check] <article type / abstract format / EQUATOR checklist / AI disclosures / ethics/consent / data deposition / ASCI COI>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

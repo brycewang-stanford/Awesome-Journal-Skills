@@ -9,12 +9,12 @@
 |---|---|
 | **学科** | 金融学 |
 | **主办/出版** | 中国人民银行主管 · 中国金融学会主办 |
-| **创刊** | 1958 |
+| **创刊** | 1980 |
 | **ISSN** | 1002-7246 · CN 11-1268/F |
 | **周期** | 月刊 |
-| **收录/地位** | CSSCI · 北大中文核心 |
+| **收录/地位** | CSSCI（2023–2024） · 北大中文核心（2023 年版） |
 | **官网** | [jryj.org.cn](http://www.jryj.org.cn/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`journal-of-financial-research`](../Chinese-SocialScience-Journal-Skills/skills/journal-of-financial-research/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

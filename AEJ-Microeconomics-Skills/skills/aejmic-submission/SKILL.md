@@ -1,6 +1,6 @@
 ---
 name: aejmic-submission
-description: Use when running the final pre-submission preflight for the American Economic Journal: Microeconomics (AEJ: Micro) via the AEA ScholarOne system — the author-anonymized manuscript and title page, the 100-word abstract, JEL classification, the submission fee, format, and the AEA Data and Code Availability Policy. Final checks; it does not draft content.
+description: "Use when running the final pre-submission preflight for the American Economic Journal: Microeconomics (AEJ: Micro) via the AEA ScholarOne system — the author-anonymized manuscript and title page, the 100-word abstract, JEL classification, the submission fee, format, and the AEA Data and Code Availability Policy. Final checks; it does not draft content."
 ---
 
 # Submission Preflight (aejmic-submission)

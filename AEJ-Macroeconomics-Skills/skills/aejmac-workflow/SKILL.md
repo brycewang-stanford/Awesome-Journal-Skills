@@ -1,6 +1,6 @@
 ---
 name: aejmac-workflow
-description: Use when deciding which aejmac-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an American Economic Journal: Macroeconomics (AEJ: Macro) submission. Routes — it does not replace — the specialized skills.
+description: "Use when deciding which aejmac-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an American Economic Journal: Macroeconomics (AEJ: Macro) submission. Routes — it does not replace — the specialized skills."
 ---
 
 # AEJ: Macro Workflow Router (aejmac-workflow)

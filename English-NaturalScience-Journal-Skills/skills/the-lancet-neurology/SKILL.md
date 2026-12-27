@@ -39,7 +39,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The Lancet Neurology uses the Lancet family structured abstract (background, methods, findings, interpretation) with a mandatory funding statement.
-- An "Added value of this study" panel (what is already known, what this study adds) is required; the panel must identify the specific evidence gap—not a general statement that the topic is important.
+- A "Research in context" panel (evidence before this study, added value of this study, implications of all the available evidence) is required; the panel must identify the specific evidence gap—not a general statement that the topic is important.
 - Opening paragraphs must frame the unmet clinical need, the current standard of care in neurology, and the population-level burden that motivates the study.
 - Survival or time-to-event analyses in neurological trials (e.g., time to relapse, time to disability worsening) must include Kaplan-Meier curves with patients-at-risk tables and hazard ratios with confidence intervals.
 - Neuroimaging figures should be high resolution and include representative cases plus quantitative group-level data; captions must include acquisition parameters where critical.
@@ -48,8 +48,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "The Lancet Neurology information for authors" and follow the current Elsevier/Lancet version.
-- Re-check article type, current word and figure limits, and "Added value" panel format.
+- Official author guidelines: https://www.thelancet.com/pb-assets/Lancet/authors/tln-info-for-authors.pdf (August 2026 edition; read 2026-12-27).
+- Verified essentials, as of that date:
+  - Articles: up to 3,500 words of main text (4,500 for randomised controlled trials) with 30 references; five-paragraph summary (Background, Methods, Findings, Interpretation, Funding) not exceeding 300 words. Rapid Reviews: at most 3,000 words, 75 references, and two tables or figures.
+  - Single-anonymised review by at least two reviewers and a statistician; papers judged eligible for fast-track are reviewed within 3-5 days.
+  - Trials follow CONSORT 2025 and are submitted with the protocol. A data sharing statement is required, plus an AI declaration if AI tools were used.
+  - Submission is free. Hybrid journal: open access is offered for research Articles whose funders require it; the charge was not verified.
+- Re-check article type, figure limits, and "Research in context" panel format.
 - Confirm trial registration number, ethics approval reference, and informed-consent statement in the manuscript.
 - Submit CONSORT checklist (or PRISMA for reviews, or STROBE for observational studies) with page-number citations.
 - Re-check data-sharing statement; for trials, specify what IPD will be shared, via which repository, and under what access conditions.
@@ -61,7 +66,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - [ ] One sentence stating which current standard of neurological care this study changes, and for which patient population and disease stage.
 - [ ] The CONSORT flow diagram is prepared; Kaplan-Meier curves include patients-at-risk tables; hazard ratios and absolute outcome rates are reported.
-- [ ] The "Added value" panel identifies the specific evidence gap (not generic importance) and what is now established by this study.
+- [ ] The "Research in context" panel identifies the specific evidence gap (not generic importance) and what is now established by this study.
 - [ ] Biomarker analyses are labelled as pre-specified (for primary/secondary endpoints) or exploratory (for hypothesis-generating correlatives).
 - [ ] Trial registration, ethics, and data-sharing statement are complete and self-consistent.
 - [ ] Neuroimaging or biomarker methodologies are described in sufficient detail for reproducibility; multisite harmonisation is documented.
@@ -70,7 +75,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Phase II or small phase III trial with a surrogate imaging endpoint and no patient-centred functional or survival outcome.
 - Primary endpoint switched from the registered endpoint without a protocol-amendment explanation.
-- CONSORT non-compliance; "Added value" panel absent or generic.
+- CONSORT non-compliance; "Research in context" panel absent or generic.
 - Neuroimaging study presented as practice-changing without clinical trial validation; proof-of-concept imaging biomarkers without a companion clinical cohort.
 - Epidemiological study limited to a single country or region without addressing how findings extend to the global neurological disease burden.
 - Translational neuroscience study with animal or in vitro data only and no human clinical data in the same paper.
@@ -91,6 +96,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does registration / CONSORT / patient-centred endpoint / global burden framing clear the journal's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type/length / structured abstract / Added-value panel / CONSORT checklist / survival figures / data sharing / ethics / disclosure>
+[Official items to re-check] <article type/length / structured abstract / Research in context panel / CONSORT checklist / survival figures / data sharing / ethics / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -18,20 +18,21 @@ When giving user-facing advice, name the live source checked and date-sensitive
 items that still need re-checking. If official instructions conflict with a
 skill, the official instructions win.
 
-For per-journal starting queries, use `official-source-map.md` in this directory.
+For each journal's official author page and how it was last read, use `official-source-map.md` in this directory.
 
 ## Sources checked while improving this bundle
 
 - Root repository roadmap: `README.zh-CN.md`, section `中文 -- 经管主流 100 本`.
 - CSSCI / AMI / FMS journal-list mirrors for roster-level validation only.
 - Official or journal-hosted pages found in live search, including:
-  - 《经济研究》 official site: `https://jjyj.soripan.net/`
-  - 《管理世界》 CNKI-hosted journal site: `https://www.glsj.cbpt.cnki.net/WKB2/WebPublication/index.aspx?mid=GLSJ`
+  - 《经济研究》 submission notes: `https://erj.ajcass.com/#/detail?id=157467&channelId=11782`
+  - 《管理世界》 author guidelines on the journal's own site: `http://www.mwm.net.cn/Web/Instruction`
+    (its CNKI page still shows a different abstract limit)
   - 《中国工业经济》 official site: `https://ciejournal.ajcass.com/`
   - 《世界经济》 author instructions: `https://sjjj.magtech.com.cn/CN/column/column6.shtml`
   - 《会计研究》 China Accounting Society pages: `https://www.asc.net.cn/AccountingResearch/MagazineProfile.aspx?type=tgzn`
   - 《中国农村经济》 official journal site: `https://zgncjj.ajcass.com/`
-  - 《中国农村观察》 CNKI-hosted journal page: `https://zncg.cbpt.cnki.net/`
+  - 《中国农村观察》 submission notice: `https://zgncgc.ajcass.com/Show/1185?itemID=157675`
   - 《经济学(季刊)》 Peking University / NSD-hosted issue and instruction PDFs.
   - 《管理科学学报》 official Tianjin University site / anti-fraud notice:
     `https://jmsc.tju.edu.cn/jmsc/news/view/20251201163215001`

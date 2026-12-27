@@ -50,7 +50,7 @@ Before submitting, re-check the live JAMA Psychiatry author instructions.
 - Trials must be adequately powered with a prespecified primary outcome using a
   validated, clinically meaningful measure; minimal clinically important differences and
   response/remission definitions should be addressed.
-- The applicable reporting guideline and checklist are required: CONSORT for trials
+- The applicable reporting guideline must be followed: CONSORT for trials
   (including extensions for non-pharmacologic/psychotherapy and digital interventions),
   STROBE for observational studies, PRISMA for systematic reviews.
 - Trials require prospective registration; registration number, protocol, and
@@ -78,8 +78,26 @@ Before submitting, re-check the live JAMA Psychiatry author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the ICMJE and JAMA Network
   anchors, then cite the current JAMA Psychiatry page you checked.
-- Search the live site for "JAMA Psychiatry instructions for authors" and follow the
-  current version.
+- Official author guidelines:
+  https://jamanetwork.com/journals/jamapsychiatry/pages/instructions-for-authors (read
+  2026-12-27 in the archive snapshot of 2026-12-18; the live site refuses automated
+  reads).
+- Verified essentials, as of that snapshot. Original Investigation: 3000 words of text,
+  at most 5 tables/figures, structured abstract up to 350 words, Key Points of 75-100
+  words. Research Letter: 800 words, 10 references, 2 small tables/figures, no abstract
+  or Key Points. Brief Report: 1200 words recommended, at most 3 tables/figures and 15
+  references, structured abstract and Key Points.
+- Review is single-anonymized. Causal language (including "effect" and "efficacy") is
+  reserved for randomized trials; every other design, including meta-analyses of trials,
+  must report associations.
+- Trials need registration, the full protocol with statistical analysis plan, and a
+  completed checklist (CONSORT, or TREND if nonrandomized); systematic reviews and
+  meta-analyses need a completed PRISMA checklist (MOOSE for meta-analyses of
+  observational studies). For other designs the guide says to follow the EQUATOR
+  guideline without asking for a checklist upload. All research needs a Data Sharing
+  Statement. Observational data older than 5 years at submission get lower
+  priority unless justified.
+- Fees: none for the public-access option; optional open access costs US$6000.
 - Re-check article types and word/reference/table limits, structured-abstract and Key
   Points format, and the JAMA Network statistical-reporting requirements.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA), the

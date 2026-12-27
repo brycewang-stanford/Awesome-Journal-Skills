@@ -6,7 +6,7 @@ description: Use when planning an ICSE research-track campaign end to end, cover
 # ICSE Workflow
 
 An ICSE campaign is a ten-month pipeline with one entrance. The ICSE 2028
-cycle (call re-checked 2026-11-24) runs a **single submission cycle**, as
+cycle (call re-checked 2026-12-27; its dates differ from the 2026-11-24 reading) runs a **single submission cycle**, as
 ICSE 2027 did after the two-cycle 2025/2026 model, so a missed deadline costs
 a full year, and the calendar below is the whole game.
 
@@ -14,23 +14,23 @@ a full year, and the calendar below is the whole game.
 
 | Date (all AoE where applicable) | Milestone | Your workstream |
 |---|---|---|
-| Jun 24, 2027 | Abstract (mandatory); reciprocal reviewer nominated | Real title + abstract frozen |
-| Jul 1, 2027 | Full paper deadline | 10+2 ACM `sigconf` PDF, artifact link live |
+| Jun 23, 2027 | Abstract (mandatory); reciprocal-reviewer nominee agreed (the call says nominated "at the time of submission", without naming which deadline) | Real title + abstract frozen |
+| Jun 30, 2027 | Full paper deadline | 10+2 ACM `sigconf` PDF, artifact link live |
 | Jul–Sep 2027 | Reviews written; all-negative papers rejected early | Prepare response infrastructure |
-| Sep 24–26, 2027 | Author response window (3 days) | Criterion-mapped replies (`icse-author-response`) |
-| Oct 21, 2027 | Decisions: Accept / Major Revision / Reject | Branch: celebrate / sprint / reroute |
-| Nov 18, 2027 | Major Revision due | Four-week revision sprint |
+| Sep 28 – Oct 1, 2027 | Author response window (posted as 3 days) | Criterion-mapped replies (`icse-author-response`) |
+| Oct 22, 2027 | Decisions: Accept / Major Revision / Reject | Branch: celebrate / sprint / reroute |
+| Nov 19, 2027 | Major Revision due | Four-week revision sprint |
 | Nov 25, 2027 | Camera-ready of directly accepted papers | +1 page allowance, ACM production |
-| Dec 19, 2027 | Final MR decisions | Terminal for the cycle |
+| Dec 20, 2027 | Final MR decisions | Terminal for the cycle |
 | Early 2028 (待核实) | Artifact evaluation window | Badge submission (`icse-artifact-evaluation`) |
-| Jan 26, 2028 | Camera-ready of accepted MR papers | +1 page allowance, ACM production |
+| Jan 28, 2028 | Camera-ready of accepted MR papers | +1 page allowance, ACM production |
 | Apr 29 – May 7, 2028 | ICSE in Waikoloa, Hawaii (main conference May 3–5) | Talk, artifact, networking plan |
 
 Artifact-evaluation dates for 2028 are not posted yet; ICSE 2027 ran artifact
 registration on January 22 and submission on January 29, 2027, which is the
 planning anchor until real dates appear.
 
-## Working backward from July 1
+## Working backward from June 30
 
 A credible empirical-SE paper cannot be compressed into deadline month, because
 its long poles — subject recruitment, benchmark construction, multi-week tool
@@ -38,22 +38,24 @@ runs, qualitative coding with a second rater — do not parallelize late. Plan
 backward:
 
 ```text
-Jul 01  freeze: PDF + anonymized replication package
-Jun 17  full internal mock review against the five criteria
-Jun 03  results complete; threats-to-validity written from real limitations
-May 06  evaluation running at scale; paper skeleton has real numbers
-Apr 08  study design locked (RQs, baselines, metrics, subjects); pilot done
+Jun 30  freeze: PDF + anonymized replication package
+Jun 16  full internal mock review against the five criteria
+Jun 02  results complete; threats-to-validity written from real limitations
+May 05  evaluation running at scale; paper skeleton has real numbers
+Apr 07  study design locked (RQs, baselines, metrics, subjects); pilot done
 Mar 2027 and earlier: idea vetted with icse-topic-selection; related work swept
 ```
 
 The two dates authors most often plan around wrongly: the **abstract deadline
-is mandatory** (June 24 — a week before the paper, not a formality), and the
-**response window is three days in late September** (24–26 in 2027), which lands in teaching-start season for most
-groups — reserve the days now.
+is mandatory** (June 23 — a week before the paper, not a formality), and the
+**response window is posted as three days across the turn of the month**
+(September 28 – October 1, 2027), which lands in teaching-start season for most
+groups — reserve the days now, and plan to finish by September 30 AoE until HotCRP
+shows the exact closing time.
 
 ## Role assignments that prevent deadline-week chaos
 
-- **Evidence owner** — benchmarks, baselines, statistics; owns Jun 3 freeze.
+- **Evidence owner** — benchmarks, baselines, statistics; owns Jun 2 freeze.
 - **Artifact owner** — replication package, anonymization, availability
   statement; owns the link that goes in the paper.
 - **Prose owner** — the 10-page budget, the threats section, the criterion
@@ -64,7 +66,7 @@ groups — reserve the days now.
 
 One person can hold two hats; no hat may be unheld.
 
-## Branch plans after October 21
+## Branch plans after October 22
 
 - **Accept:** artifact-evaluation submission (badges are opt-in and
   post-acceptance), camera-ready with the extra page (due November 25, 2027
@@ -100,7 +102,7 @@ there is still a month to fix them rather than four weeks in November.
   downstream date and the rerouting math. The template also flipped (ACM in
   2026, IEEE in 2027, ACM in 2028).
 - Response-format caps, artifact deadlines, the HotCRP URL, and registration
-  rules were unposted for 2028 at check time (2026-11-24) — 待核实 before
+  rules were unposted for 2028 at check time (2026-12-27) — 待核实 before
   promising them to coauthors.
 - Early rejection (new in 2028) means some papers never reach the response
   window; do not plan the September week as guaranteed.

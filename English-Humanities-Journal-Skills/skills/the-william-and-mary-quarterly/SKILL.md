@@ -9,16 +9,16 @@ description: Use when targeting The William and Mary Quarterly or deciding wheth
 
 The William and Mary Quarterly, published by the Omohundro Institute of Early American
 History and Culture, is the leading journal of early American history and the Atlantic
-world to roughly 1820 — the field it has helped define as a capacious, connective "vast
-early America" that crosses imperial, indigenous, African, and European boundaries. Its
-defining expectation is an original argument that **reshapes the field's
-conversation**, grounded in deep and critically handled primary research and an explicit
-historiographical intervention attentive to questions of empire, slavery, indigeneity,
-gender, and exchange across the early-modern Atlantic. A sound but parochial study of a
-single locale with no wider stake in the field's debates is a poor fit. This skill is a
-**fit / venue-selection / re-framing** aid. It does not replace the journal's current
-submission guidelines. Before submitting, re-check the live William and Mary Quarterly
-author instructions and style guide.
+world from the fifteenth to the early nineteenth century — the field it has helped define
+as a capacious, connective "vast early America" that crosses imperial, indigenous,
+African, and European boundaries. Its defining expectation is an original argument that
+**reshapes the field's conversation**, grounded in deep and critically handled primary
+research and an explicit historiographical intervention attentive to questions of empire,
+slavery, indigeneity, gender, and exchange across the early-modern Atlantic. A sound but
+parochial study of a single locale with no wider stake in the field's debates is a poor
+fit. This skill is a **fit / venue-selection / re-framing** aid. It does not replace the
+journal's current submission guidelines. Before submitting, re-check the live William and
+Mary Quarterly author instructions and style guide.
 
 ## When to trigger
 
@@ -32,8 +32,9 @@ author instructions and style guide.
 
 ## Scope & topic fit
 
-- Early American history to roughly 1820 — colonial, revolutionary, and early-national —
-  read as part of a connected Atlantic and continental world.
+- Early American history from the fifteenth to the early nineteenth century — early
+  contact, colonial, revolutionary, and early-national — read as part of a connected
+  Atlantic and continental world.
 - Histories of slavery, the slave trade, and African diasporas in the Americas, and of
   freedom and bondage as the field now frames them.
 - Indigenous histories and Native-European-African encounters, sovereignty, and
@@ -61,31 +62,61 @@ author instructions and style guide.
 
 ## Structure & house style
 
-- Long-form scholarly article with a sustained argument; defer exact word limits and
-  article types to the live guide.
-- Chicago notes-and-bibliography style with full footnotes; archival and manuscript
-  citations follow the journal's form, including repository and collection detail.
+- Long-form scholarly article with a sustained argument, or one of two shorter
+  peer-reviewed formats: Sources and Interpretations (focused on one document, text, image,
+  or object) and Methods and Practices. Edited historical documents with annotation are also
+  peer reviewed, under separate guidelines linked from the submission page.
+- No subheadings: sections are marked by space breaks, and the journal steers authors away
+  from announcement language ("In this essay I will argue...").
+- Chicago style with full embedded footnotes and no parenthetical citations; archival and
+  manuscript citations follow the journal's form, including repository and collection
+  detail.
 - Double-blind review: anonymize the manuscript — self-identifying citations and
   acknowledgements — per current policy.
 - Prose is argument-led and accessible to early-Americanists across the field's strands;
-  non-English colonial sources are quoted and translated per policy.
+  the submission page states no rule for quoting or translating non-English sources, so ask
+  the editors.
 - Maps, images, or plates, where used, require reproduction permissions and meet the
   journal's specifications.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
-  `../../resources/official-source-map.md`; start from the Omohundro Institute anchors,
-  then cite the current William and Mary Quarterly page you checked.
-- Search the live site for "William and Mary Quarterly submission guidelines" and follow
-  the current version.
-- Re-check article types, word limits, the Chicago footnote form, and the abstract
-  requirement.
-- Confirm anonymization requirements for double-blind review.
-- Re-check map/image permissions and specifications, and the translation policy for
-  non-English colonial sources.
-- Re-check competing-interest, funding (if applicable), and AI-use disclosure, and any
-  open-access terms.
+  `../../resources/official-source-map.md`; start from the Omohundro Institute page listed
+  there and below, then cite the current William and Mary Quarterly page you checked.
+- Official author guidelines:
+  https://oieahc.wm.edu/publications/wmq/submitting-manuscript/ (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Length: articles up to 10,000 words excluding notes, tables, and figures, with notes
+    up to 5,000 words in total; Sources and Interpretations and Methods and Practices
+    pieces about 6,000 words plus 3,000 in notes.
+  - Submission: Word file emailed to the Editorial Coordinator (wmq@wm.edu), with a cover
+    letter containing a 300-word abstract and naming anyone who has critiqued the
+    manuscript; list of works cited, tables, illustrations, and captions go in separate files.
+  - Exclusivity: not previously published in any form, forthcoming, or under consideration
+    elsewhere.
+  - Review: editor screening, then double-blind peer review, normally completed within four
+    months; remove identification from the text, document properties, and proxy links.
+  - Style and disclosure: Chicago Manual of Style, 18th edition, with house modifications;
+    substantive generative-AI use must be disclosed in a general statement at the start of
+    the article and at each point of use (limited language refinement is exempt); keep the
+    tool version and prompts in case the editors ask.
+- Authors obtain and pay for illustration permissions, including for the online version on
+  Project MUSE; digital images need at least 300 dpi, or 600 dpi to use a detail (JPG, TIF,
+  or EPS).
+- Open access: the journal's page for authors says the Omohundro Institute holds copyright
+  and that authors of restricted content may not post copies online or deposit them in
+  open-access repositories; authors under a funder or employer mandate should ask the Editor
+  about waivers (https://oieahc.wm.edu/publications/wmq/open-access/authors/, read
+  2026-12-27). A separate UK authors page describes repository deposit of the author
+  manuscript under a two-year embargo, but it is written for REF 2021, so confirm it still
+  applies.
+- Not stated on the submission page, so ask the editors: any submission fee,
+  competing-interest or funding statements, and translation of non-English sources.
+- Editorship is in transition: Nick Popper is Interim Editor while the institute searches for
+  a permanent Editor whose appointment begins 25 June 2027
+  (https://oieahc.wm.edu/publications/wmq/now-seeking-wmq-editor/, updated 3 September 2026);
+  check who is Editor before addressing the cover letter.
 - If the live official instructions conflict with this skill, the official instructions
   win.
 
@@ -96,7 +127,7 @@ author instructions and style guide.
 - [ ] Primary sources are read critically, with attention to the archive's silences around enslaved and indigenous people.
 - [ ] Connective or Atlantic framing situates the case in "vast early America."
 - [ ] The manuscript is anonymized for double-blind review per current policy.
-- [ ] Chicago footnotes, any abstract, and map/image permissions and translations are handled.
+- [ ] Chicago footnotes, the 300-word abstract, and map/image permissions and translations are handled.
 
 ## Common desk-reject triggers
 
@@ -119,7 +150,7 @@ author instructions and style guide.
 ```text
 [Fit] High / Medium / Low (one-line reason)
 [Target] The William and Mary Quarterly
-[Field/period/region] <closest field within early America / Atlantic world, to ~1820>
+[Field/period/region] <closest field within early America / Atlantic world, 15th to early 19th c.>
 [Argument] <the intervention in one line — what field conversation it reshapes>
 [Sources/historiography] <does the primary research + Atlantic framing clear WMQ's field-shaping bar?>
 [Top risk] <the single most likely reason for rejection>

@@ -56,7 +56,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Method & evidence bar
 
 - Use current vision baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
-- Keep the anonymous submission self-contained; external material should follow the current-cycle policy exactly.
+- Keep the submission self-contained. ISBI 2027 reviews full papers single-blind, so author names stay on the paper; external material should follow the current-cycle policy exactly.
 - For generated or foundation-model outputs, show robustness, data provenance, and evaluation beyond cherry-picked visuals.
 - For ISBI, the evidence must support the venue-specific signature: an imaging-methods paper with strong experimental design and biomedical relevance.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
@@ -71,7 +71,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://biomedicalimaging.org/
+- Official author instructions: https://biomedicalimaging.org/2027/papers/ . The site refuses automated reads; read 2026-12-27 through a Wayback snapshot of 2026-12-20. The call for papers PDF (https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi27/isbi27-cfp_web-03.pdf, linked from the IEEE SPS announcement) was read directly.
+- Verified essentials for ISBI 2027 (Lausanne, May 25-28, 2027, run by IEEE SPS and IEEE EMBS), as of that date:
+  - The 4-page paper deadline has passed (November 2, 2026 on the conference site; the call PDF still says October 26). One-page abstracts, poster only and not published, are due February 1, 2027.
+  - Four pages for all technical content; an optional fifth page ($200) may hold only the ethics section, acknowledgments with conflicts of interest, and references.
+  - Single-blind review; at most two first-author submissions per person; preprints allowed.
+  - Required in the paper: a "Compliance with Ethical Standards" section and a conflict-of-interest statement, even when there is nothing to declare. AI-generated content is disclosed in the acknowledgments.
+  - In-person presentation only; a paper not presented is withdrawn from the proceedings.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
@@ -95,7 +101,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ISBI's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ISBI's bar, compare against `medical-image-computing-and-computer-assisted-intervention` first, then `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` for general vision methods. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

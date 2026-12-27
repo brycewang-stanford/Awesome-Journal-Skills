@@ -49,10 +49,14 @@ model snapshot, or the prompt; write so each claim names which.
 
 - Write self-reference in third person: "Smith (2024) introduced X," never
   "In our previous work." Keep it in place until camera-ready.
-- Do not cite "anonymous (under review)" material that reviewers cannot read;
-  ARR bars relying on documents unavailable to them.
-- Acknowledgements, funding, and AI-assistance credits are omitted at
-  submission and added at camera-ready.
+- Do not lean on documents reviewers cannot read. Your own related concurrent
+  submissions are the exception that must be cited: use "Anonymous (2026). Title.
+  Under review.", explain the difference in related work, and upload the anonymized
+  PDF in the "concurrent submissions" field (ARR CFP, verified 2026-12-27).
+- Thanks to people and funding are omitted at submission and added at
+  camera-ready. Generative-AI use is different: disclose it in the Responsible NLP
+  checklist and, if details are needed, in an Acknowledgements section that
+  contains nothing else.
 
 ## Compression into 8 (or 4) pages
 

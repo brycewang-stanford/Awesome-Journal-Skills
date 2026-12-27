@@ -1,6 +1,6 @@
 ---
 name: robotics-science-and-systems
-description: Use when targeting Robotics: Science and Systems (RSS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for robotics flagship.
+description: "Use when targeting Robotics: Science and Systems (RSS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for robotics flagship."
 ---
 
 # Robotics: Science and Systems (RSS)
@@ -70,9 +70,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://roboticsconference.org/
+- Official call: https://roboticsconference.org/information/cfp/ (re-read 2026-12-27; the `rss-skills` source map has more detail).
+- **RSS 2027 (Athens, July 6-11, 2027) is closed to new papers:** the Stage 1 Extended Abstract was due December 4, 2026. No later edition's call was found.
+- **New two-stage process:** Stage 1 is a semi-complete paper of at most 5 content pages plus 1 page of references, with no supplement. Papers that pass get a rebuttal (due February 12, 2027); those that pass again on February 26 get an Extension Charter and submit a final paper of at most 8 pages excluding references by April 16, 2027.
+- **Review:** anonymized submissions on OpenReview, with no links to external websites; even anonymous links are discouraged and are not reviewed at Stage 1. Reviews of accepted papers are published with reviewer names. Hallucinated references may be desk-rejected; disclosing AI use is encouraged, not mandatory.
+- Proceedings are free online at https://www.roboticsproceedings.org/. For the full workflow install `rss-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: OpenReview; every author needs an account.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

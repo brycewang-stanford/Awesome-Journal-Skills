@@ -36,8 +36,8 @@
 | `journal-of-wuhan-sports-university` | 《武汉体育学院学报》 | 武体·综合性 |
 | `journal-of-xian-physical-education-university` | 《西安体育学院学报》 | 西体·综合性 |
 | `journal-of-shenyang-sport-university` | 《沈阳体育学院学报》 | 沈体·综合性 |
-| `journal-of-tianjin-university-of-sport` | 《天津体育学院学报》 | 天体·综合性（运动人体科学偏强） |
-| `journal-of-physical-education` | 《体育学刊》 | 华南师大·人文社科 / 学校体育 |
+| `journal-of-tianjin-university-of-sport` | 《天津体育学院学报》 | 天体·综合性（2026 年以体育人文社会学为主） |
+| `journal-of-physical-education` | 《体育学刊》 | 华南理工、华南师大·人文社科 / 学校体育 |
 | `journal-of-sports-research` | 《体育学研究》 | 南京体院·体育社会科学 / 理论 |
 | `sports-and-science` | 《体育与科学》 | 江苏·思辨 / 跨学科人文社科 |
 
@@ -49,14 +49,14 @@
 
 ## 设计铁律（与姊妹包一致）
 
-- **不写易变事实**：不写影响因子、版面费、ISSN、精确字数 / 栏目 / 编辑姓名 —— 这些在官网且会变。
+- **不写无日期的易变事实**：不写影响因子、ISSN、编辑姓名；篇幅与费用只在注明官方页面和读取日期时给出。
 - **不捏造文献**：文献一律泛指，不编造具体引用。
 - **只用稳定惯例**：仅用持久的结构性事实（主办单位、学科偏向、自然科学 vs 人文社科双路径、伦理 / 报告规范）辅助判断对口。
 - **官网优先**：官网现行规定与 skill 冲突时，以官网为准。
 
 ## 来源纪律
 
-期刊规则会变。[`resources/source-basis.md`](resources/source-basis.md) 记录本包的来源纪律，[`resources/official-source-map.md`](resources/official-source-map.md) 为每本期刊列出官方来源起点。正式投稿前，必须重新核对该刊最新官方投稿须知 / 征稿简则 / 作者指南；若 skill 与官方要求冲突，以官方要求为准。
+期刊规则会变。[`resources/source-basis.md`](resources/source-basis.md) 记录本包的来源纪律，[`resources/official-source-map.md`](resources/official-source-map.md) 列出每本期刊的官方投稿须知页面及读取情况。正式投稿前，必须重新核对该刊最新官方投稿须知 / 征稿简则 / 作者指南；若 skill 与官方要求冲突，以官方要求为准。
 
 ## 许可
 

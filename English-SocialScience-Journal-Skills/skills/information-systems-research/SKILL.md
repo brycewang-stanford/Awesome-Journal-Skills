@@ -7,16 +7,16 @@ description: Use when targeting Information Systems Research (ISR) or deciding w
 
 ## Journal positioning
 
-Information Systems Research (ISR) is INFORMS's flagship IS journal and a member of the AIS Senior Scholars' Basket of eight. It publishes rigorous IS research across behavioral, economic, and design-science traditions, often with a strongly quantitative or economic orientation reflecting its INFORMS lineage. Like MISQ it demands a genuine theoretical contribution to IS, but its center of gravity tilts toward analytical models, econometric identification, and quantitative design-science. The readership is the quantitative IS research community.
+Information Systems Research (ISR) is INFORMS's flagship IS journal and one of the eleven journals on the AIS Senior Scholars' List of Premier Journals (the former "Basket of eight", expanded in 2023; https://aisnet.org/research/seniorscholarsbasket/, read 2026-12-27). It publishes rigorous IS research across behavioral, economic, and design-science traditions, often with a strongly quantitative or economic orientation reflecting its INFORMS lineage. Like MISQ it demands a genuine theoretical contribution to IS, but its center of gravity tilts toward analytical models, econometric identification, and quantitative design-science. The readership is the quantitative IS research community.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the INFORMS / ISR site and the editorial submission system.
 
 ## When to trigger
 
-- The author names ISR (or the AIS Senior Scholars' Basket / INFORMS IS flagship) as the venue.
+- The author names ISR (or the AIS Senior Scholars' List / INFORMS IS flagship) as the venue.
 - A quantitative or economic IS paper — econometric, analytical-modeling, or quantitative design-science — needs an IS flagship.
 - A behavioral IS paper with strong measurement needs an INFORMS-audience home.
-- The author needs ISR's desk-reject risks and a credible Basket / INFORMS alternative list before submitting.
+- The author needs ISR's desk-reject risks and a credible AIS-list / INFORMS alternative list before submitting.
 
 ## Scope & topic fit
 
@@ -42,9 +42,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Information Systems Research submission guidelines / author instructions" and follow the current INFORMS version, including area/department scope.
-- Re-check formatting, abstract length, anonymization/double-blind policy, and reference style.
-- Re-check the current data and code availability / reproducibility policy and electronic-companion rules.
+- Official author guidelines: https://pubsonline.informs.org/page/isre/submission-guidelines (verified 2026-11-24 from an archive snapshot of 2025-07-31 and a search rendering; the live page blocks automated reads).
+- Verified essentials, as of that date:
+  - Review is double-anonymous.
+  - Research Articles: at most 32 pages of text and 38 pages in all, double-spaced, at least 11-point. Research Commentaries and Research Notes: at most 20 pages plus 8 pages of figures and tables. Abstract: at most 300 words.
+  - The cover letter must carry a contribution statement of fewer than 500 words, or the paper does not move forward. Authors certify their right to use the data and publish the results.
+  - Submit through ScholarOne, nominating Senior Editors, Associate Editors, and reviewers. No submission fee is stated.
+- For the full workflow install `isr-skills`.
+- Re-check formatting, page limits, the nomination rules, anonymization, and reference style.
+- Re-check the current data-provenance rules, any code or reproducibility policy, and electronic-companion rules.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

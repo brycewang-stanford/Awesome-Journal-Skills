@@ -75,9 +75,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://lifelong-ml.cc/
+- Official call: https://lifelong-ml.cc/Conferences/2026/call (CoLLAs 2026, the latest published call, read 2026-12-27; the site needs JavaScript). CoLLAs 2027 is announced for September 14-17, 2027 in Montreal; no 2027 call was found on that date.
+- Verified essentials from the CoLLAs 2026 call; re-check them when the 2027 call appears:
+  - Double-blind review on OpenReview; accept, reject or conditional acceptance; authors may update the paper once during the rebuttal, with changes marked.
+  - Strict limit of 9 single-column pages in the CoLLAs LaTeX style (LaTeX only), plus unlimited references and appendices in the same PDF; 10 pages at camera-ready.
+  - Accepted main-track papers are published in PMLR. A separate non-archival track takes work in progress and recently published papers.
+  - Large language models are allowed as a writing aid; authors stay fully responsible, and models cannot be authors.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

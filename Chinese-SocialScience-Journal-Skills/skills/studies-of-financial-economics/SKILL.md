@@ -1,6 +1,6 @@
 ---
 name: studies-of-financial-economics
-description: Use when targeting 《金融经济学研究》(Studies of Financial Economics — 广东金融学院主办、双向匿名评审、不收版面费的金融学术双月刊) or deciding whether a Chinese finance/econ manuscript fits this journal. Encodes the journal's fit, framing, fee-free policy, word-count/abstract house style, official採编-system submission re-check, and desk-reject heuristics.
+description: Use when targeting 《金融经济学研究》(Studies of Financial Economics, 官方英文刊名 Financial Economics Research — 广东金融学院主办、双向匿名评审、不收版面费、来稿不少于 18500 字的金融学术双月刊) or deciding whether a Chinese finance/econ manuscript fits this journal. Encodes the journal's fit, framing, fee-free policy, word-count/abstract house style, official採编-system submission re-check, and desk-reject heuristics.
 ---
 
 # 《金融经济学研究》投稿（studies-of-financial-economics）
@@ -13,20 +13,21 @@ description: Use when targeting 《金融经济学研究》(Studies of Financial
 
 ## 触发时机
 
-- 用户明确说目标期刊是《金融经济学研究》或 Studies of Financial Economics
+- 用户明确说目标期刊是《金融经济学研究》或 Financial Economics Research（亦译 Studies of Financial Economics）
 - 稿件主题接近本刊，但不确定问题意识、方法强度和读者对象是否匹配
 - 需要把一篇通用中文经管稿改写成《金融经济学研究》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，读自官方采编平台；以最新《投稿须知》为准）
 
-- **主办/主管**：广东金融学院主办，广东省教育厅主管；金融经济学专业学术刊。
-- **费用**：编辑部声明**不收版面费**（审稿费同样以官网最新声明为准）。
-- **审稿模式**：**双向匿名评审**；审稿周期一般**不超过 3 个月**。
-- **篇幅**：来稿**不足 8000 字一般不予审阅**，**以 10000–25000 字为宜**（重大理论/学术问题可适当加长）。
-- **摘要**：内容摘要应客观反映论文主要信息，**一般不超过 200 字**。
-- **参考文献**：限作者直接阅读过、最主要的、刊载于正式出版物的文献；未公开刊载资料一般不入参考文献表。
-- **投稿方式**：唯一收稿渠道为**采编系统**（从广东金融学院主页"科学研究"栏"学术期刊"进入）；编辑部邮箱曾公布 jrjjxyj@163.com、电话 020-37216137，均以官网为准。
+- **主办/主管**：广东金融学院主办，广东省教育厅主管；**双月刊**；ISSN 2097-1346，CN 44-1696/F。
+- **英文刊名**：采编平台“期刊信息”栏为 **Financial Economics Research**。
+- **沿革**：1986 年创刊，原名《广州金融专科学校学报》《广州金融高等专科学校学报》《广东金融学院学报》，**2013 年起用现名**。
+- **费用**：声明**不收版面费**，优质稿件付稿酬；投稿须知未提审稿费。
+- **审稿模式**：**双向匿名评审**；审稿周期一般**不超过 3 个月**；不采用的稿件不提供外审意见。
+- **篇幅**：来稿应**不少于 18500 字**，重大理论或学术问题可稍长。
+- **摘要/关键词**：中文摘要 **200–300 字左右**，另附英文摘要；关键词 3–5 个。
+- **投稿方式**：**只接受投稿系统投稿**（https://jiro.cbpt.cnki.net/）；编辑部邮箱 jrjjxyj@163.com、电话 020-37216137 用于联系。
 
 ## 选题偏好
 
@@ -49,32 +50,35 @@ description: Use when targeting 《金融经济学研究》(Studies of Financial
 ## 路由防误投
 
 - 本刊快速定位属于“金融财经”通道；只有当稿件的核心贡献满足“金融机构、资本市场、监管、公司金融或国际金融机制必须是主线”时，才把 《金融经济学研究》 作为首选。
-- 相近 profile 先比较：`studies-in-labor-economics`（《劳动经济研究》） / `studies-in-science-of-science`（《科学学研究》） / `studies-of-international-finance`（《国际金融研究》） / `systems-engineering-theory-and-practice`（《系统工程理论与实践》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`journal-of-financial-research`（《金融研究》） / `studies-of-international-finance`（《国际金融研究》） / `modern-financial-research`（《现代金融研究》） / `financial-regulation-research`（《金融监管研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若金融只是机制之一，优先比较产业、财政、区域或综合经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 核对投稿须知中的字数、摘要关键词、图表格式和匿名作者信息
+- 官方投稿须知：<https://jiro.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v>（2026-12-27 读取）；不要沿用二手代投网站格式
+- 截至该日已核实：
+  - 不少于 18500 字；中文摘要 200–300 字左右，附英文摘要、3–5 个关键词
+  - 投稿文档同时包含论文信息页和匿名正文，文件名按“论文题目-作者（专投栏目）”填写；采编平台下载栏有投稿模板
+  - 不收版面费；录用后需另交约 3000 字论文摘要
 - 确认金融监管文件、市场规则和样本期间准确
-- 检索“《金融经济学研究》 投稿须知 / 征稿简则 / 作者指南”，以广东金融学院"学术期刊"采编系统最新页面为准；不要沿用二手代投网站格式
-- 核对：字数下限/区间、摘要 200 字内、双向匿名正文、作者信息页、基金信息单列、参考文献仅收正式出版物、不收版面费声明
+- 核对：参考文献与图表体例（投稿须知未写明，以投稿模板为准）、基金项目类别与编号、知网收录声明、期刊与作者许可协议
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检
 
 - [ ] 一句话说明为什么这篇稿件属于《金融经济学研究》的核心读者范围
 - [ ] 引言前 3 段已经出现本刊关心的问题层级、理论/机制和主要证据
-- [ ] 正文字数已达 8000 字以上、控制在 10000–25000 字区间；摘要不超过 200 字
+- [ ] 全文不少于 18500 字；中文摘要 200–300 字左右，附英文摘要与 3–5 个关键词
 - [ ] 文献综述至少对话 2-3 篇本刊或同层级中文期刊近年同主题文章
-- [ ] 正文已做双向匿名处理；参考文献仅列正式出版物且为作者直接阅读过的主要文献
+- [ ] 正文已做双向匿名处理，论文信息页与匿名正文放在同一投稿文档
 - [ ] 政策/管理启示从本文证据推出，而不是泛泛口号
 
 ## 高频拒稿雷区
 
 - 公司金融题写成一般企业实证，缺金融机制
 - 货币政策题没有冲击识别
-- 篇幅不足 8000 字直接不予审阅；只说缓解融资约束，不展示渠道证据
+- 篇幅低于 18500 字的下限；只说缓解融资约束，不展示渠道证据
 
 ## 改投判断
 

@@ -19,8 +19,10 @@ or shepherd email before advising authors.
   expanding the contribution beyond what was reviewed.
 - Place any artifact-evaluation badges earned (Available, Functional, Reusable, Results
   Reproduced) as instructed; badge placement is part of the ACM camera-ready workflow.
-- Confirm the final title and abstract match the HotCRP-registered title and abstract if the
-  cycle froze them at registration.
+- Keep the final version within **15 pages in total**, bibliography and appendices included (CCS
+  2027). A 12-page body plus long appendices that was fine at submission can exceed this.
+- Keep the author list exactly as registered: CCS 2027 allows title, abstract, and affiliation
+  adjustments at camera-ready but no author changes.
 - Coordinate disclosure timing: the public proceedings version and any released exploit or
   advisory should not appear before the agreed vendor-disclosure date.
 
@@ -47,8 +49,8 @@ or shepherd email before advising authors.
 - Switching from the submission build to the final `sigconf` build changes spacing; recheck
   every page break, protocol figure, and wide result table after adding the author block.
 - Material that fit the 12-page anonymous body can overflow once affiliations,
-  acknowledgements, and the rights block are added; confirm the final length against the
-  camera-ready page instruction rather than assuming.
+  acknowledgements, and the rights block are added; count every page against the 15-page total cap
+  (CCS 2027) and move long proofs or extra tables to a citable extended version if needed.
 - Keep theorem, protocol, and section numbering identical to the reviewed version so the
   meta-review and shepherd record stay traceable.
 
@@ -61,10 +63,13 @@ the appendix — without strengthening any claim the reviewers did not see.
 
 ## Hedged logistics
 
-- CCS 2026 camera-ready deadlines were August 9, 2026 (Cycle A) and September 13, 2026
-  (Cycle B); at least one author must register and present in person.
-- Open access: authors outside ACM Open institutions pay an APC (2026 subsidized rate: USD 250
-  ACM/SIG members, 350 non-members).
+- CCS 2027 camera-ready deadlines are July 5, 2027 (first cycle) and August 8, 2027 (second
+  cycle), as posted on 2026-12-27; at least one author must register and present in person.
+- The official publication date is the first day of the conference (October 11, 2027), which
+  affects patent-filing deadlines.
+- Open access: authors outside ACM Open institutions may need to pay an APC unless they qualify
+  for a waiver. No 2027 amount is published yet; the 2026 subsidized rate was USD 250 ACM/SIG
+  members, 350 non-members.
 - Registration pricing, the rights-form deadlines, and badge-placement mechanics change every
   cycle; confirm against the notification email and current instructions.
 

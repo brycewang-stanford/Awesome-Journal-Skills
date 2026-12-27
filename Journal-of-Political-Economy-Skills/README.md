@@ -33,7 +33,7 @@ JPE sits among the top-five but has a distinct house taste that differs material
 | Equilibrium reasoning    | General-equilibrium / incentive considerations scrutinized           | Partial-equilibrium stories that ignore GE are vulnerable       |
 | References               | Author-date (Chicago/UChicago Press)                                 | Numbered/bracket citations are wrong house style                |
 | Format                   | Theory + empirics integrated; proofs/robustness in appendices        | Online appendix carries the heavy material                      |
-| Process                  | Editorial Manager; submission fee applies (verify)                   | Selective and demanding; fee step gates review                  |
+| Process                  | Editorial Manager; submission fee applies (verify)                   | Selective and demanding; decision withheld until fee is paid or waived |
 | Replication              | Data/code required for accepted papers (AEA standard; verify)        | Reproducible master script + README expected                    |
 
 Generic "scientific writing" or "economics writing" packs do not address these constraints.

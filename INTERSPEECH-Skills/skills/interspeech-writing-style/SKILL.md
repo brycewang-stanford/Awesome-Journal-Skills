@@ -14,7 +14,7 @@ delta in one pass. Everything below serves that one-pass property.
 
 - **Title**: task and mechanism, in community vocabulary. Searchable in the ISCA
   Archive beats clever.
-- **Abstract** (~100–150 words): task → limitation of current practice → your move
+- **Abstract** (~100–150 words; hard cap 1,000 characters in 2027, no citations): task → limitation of current practice → your move
   → corpus + metric + headline number → one-clause takeaway. Numbers belong in
   Interspeech abstracts; "significant improvements" without a number reads as
   evasion.
@@ -58,7 +58,7 @@ the introduction — common and accepted at this venue (see
 5. Only then consider dropping an experiment — and if the paper still does not
    fit, that is a Long Paper or journal signal, not a formatting problem.
 
-Never buy space with template tricks; the PDF checker and the format police are
+Never buy space with template tricks; the format police are
 real (see `interspeech-submission`).
 
 ## Micro-example: results sentence, before → after
@@ -119,7 +119,8 @@ outside your language's community must still follow the claim.
 [Escalation] fits in 4pp / needs Long Paper / needs journal
 ```
 
-Format facts (4 content pages + 2 reference/acknowledgment pages; Long Papers 8 + 2)
-follow the Interspeech 2027 call as logged in `resources/official-source-map.md`
-(re-verified 2026-11-24); the paper kit of the current cycle is the sole format
+Format facts (4 content pages, appendices included, + 2 pages for the mandatory "Generative AI
+Use Disclosure" section, references and acknowledgments; Long Papers 8 + 2; LaTeX only) follow the
+Interspeech 2027 call and paper kit as logged in `resources/official-source-map.md`
+(re-verified 2026-12-27); the paper kit of the current cycle is the sole format
 authority.

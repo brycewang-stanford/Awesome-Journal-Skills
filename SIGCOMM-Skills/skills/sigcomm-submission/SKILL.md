@@ -7,16 +7,18 @@ description: Use when running the final pre-upload audit of an ACM SIGCOMM submi
 
 SIGCOMM gives you one main-track deadline a year, so this audit is unforgiving by design.
 Reopen the current CFP, submission page, and the HotCRP `/deadlines` clock before trusting
-any number below; the SIGCOMM 2027 figures are a dated snapshot (re-verified 2026-11-24).
+any number below; the SIGCOMM 2027 figures are a dated snapshot (re-verified 2026-12-27).
 
 ## One hard deadline — read the clock on HotCRP
 
-SIGCOMM 2027 publishes **one** paper deadline, **February 2, 2027**, "a hard deadline and no
-extensions will be given". Unlike SIGCOMM 2026 (abstracts January 30, papers February 6, 2026,
-AoE), the 2027 pages announce no separate abstract-registration date and no time zone; the
-`sigcomm27.hotcrp.com` site was not yet open on 2026-11-24. When it opens, read its
-`/deadlines` page for the exact cutoff and any registration step, and convert each coauthor's
-local time from that page rather than memory. Start the HotCRP record early anyway: the form
+SIGCOMM 2027 publishes **one** paper deadline, **February 2, 2027, AoE**, "a hard deadline and no
+extensions will be given". The paper is submitted "to PACMNET in response to this call". Unlike
+SIGCOMM 2026 (abstracts January 30, papers February 6, 2026, AoE), the 2027 pages announce no
+separate abstract-registration date. On 2026-12-27 `sigcomm27.hotcrp.com` was up but said
+"Submissions are currently closed", and its `/deadlines` page listed no dates. When it opens, check
+that page for any registration step, and convert each coauthor's local time from AoE. The CFP text
+was revised without notice between November and December 2026, so reread it before upload.
+Start the HotCRP record early anyway: the form
 asks for the track, topics, an ethics description, PC conflicts, ORCIDs and a named
 **reciprocal reviewer** (an author, normally holding a PhD, who may be asked to review as many
 papers as they submitted). Each author may appear on at most **eight** submissions across both
@@ -42,17 +44,17 @@ whose motivation or approach most networking researchers would not understand.
 |---|---|---|
 | Body | ≤ 12 single-spaced pages **before references**, including figures and tables | Count pages up to the references; over-length is not reviewed |
 | References | as many pages as needed, outside the cap | Confirm nothing load-bearing hides there |
-| Appendices | optional, after references, outside the cap; reviewers need not read them | Body must stand without them; no main-body claim may depend on an appendix experiment |
+| Appendices | optional, after references, outside the cap; reviewers need not read them, and the shepherd must approve their necessity | Body must stand without them; no main-body claim may depend on an appendix experiment |
 | Author block | "Paper #N, 12 pages body, 14 pages total"-style line under the title | Fill in the HotCRP number and the real counts |
 | Abstract | no more than 200 words | Count words; paste the same text into HotCRP |
 | Layout | Letter, two-column, 10-point or larger, at most 55 lines per column, numbered pages | Run Banal (the HotCRP checker) before upload |
 | File | PDF only, under 15 MB | Embed fonts; check legibility of plot labels |
-| Template | ACM `acmart.cls` (or ACM Word), unmodified | Diff class options against the distributed file |
+| Template | ACM `acmart`, `\documentclass[sigplan,review]{acmart}` recommended; official template at github.com/epfl-laser/sigcomm27-latex-template | Diff class options against the distributed file |
 | Track | research / experience | Matches the evidence actually in the paper |
 
 The page cap at SIGCOMM is figure pressure — figures and tables count against the 12 pages.
-The remedy is content triage, never margin, spacing, or font surgery; the ACM production
-path and reviewers both notice geometry games.
+The remedy is content triage, never margin, spacing, or font surgery; the chairs
+run Banal after the deadline and can desk-reject format violations.
 
 ## Double-blind sweep
 
@@ -92,7 +94,7 @@ site's definitions — completely and no wider than defined.
    near-final PDF.
 4. T-1: coauthor sign-off; HotCRP title/abstract verbatim-match the PDF; author-block page
    counts correct.
-5. T-0 (February 2, 2027, at the cutoff HotCRP states): upload, mark the submission complete,
+5. T-0 (February 2, 2027, AoE): upload, mark the submission complete,
    then re-download and read the uploaded bytes — the submitted file, not the local copy, is
    what reviewers see.
 
@@ -121,7 +123,7 @@ it lists as *not checked* still needs the manual items below.
 ## Output format
 
 ```text
-[Clock] HotCRP site + cutoff and time zone confirmed from /deadlines
+[Clock] February 2, 2027 AoE; HotCRP open, any registration step confirmed from /deadlines
 [Track] research / experience — matches the evidence
 [Format] 12-page pre-reference / 200-word abstract / author block / template / 15 MB — pass or blocker
 [Form] ORCIDs / reciprocal reviewer / ethics text / ≤8 papers per author — done or missing

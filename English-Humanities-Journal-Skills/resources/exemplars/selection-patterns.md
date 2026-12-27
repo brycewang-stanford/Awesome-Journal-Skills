@@ -33,16 +33,21 @@ exemplars.
   `history-of-religions`, and `harvard-theological-review`.
 - Linguistics matches framework: disciplinary flagship `language`, generative
   `linguistic-inquiry`, framework-neutral `journal-of-linguistics`, and
-  `natural-language-and-linguistic-theory` for formal syntactic theory.
+  `natural-language-and-linguistic-theory` for formal theory in syntax, morphology,
+  phonology, or semantics tested on rich language data.
+- `language` and the research articles of `journal-of-linguistics` are open access
+  only, with a publication charge; check agreements and waivers before choosing.
 
 ## House Style And Field Practice As Substantive
 
 - House style is substantive: Chicago versus MLA versus discipline style,
-  double-blind anonymization, and complete referencing are conditions of fit.
-- Art history and musicology require image and example permissions; route
+  anonymization where the journal asks for it, and complete referencing are
+  conditions of fit. `history-and-theory` asks for authors' names on the manuscript.
+- Art history and musicology require image and example permissions, though who
+  pays varies (`the-burlington-magazine` pays all image costs); route
   attribution work to venues like `the-burlington-magazine` and analysis to
   `music-theory-spectrum` versus historical work in
   `journal-of-the-american-musicological-society`.
 - Aesthetics as philosophy of art routes to
-  `the-journal-of-aesthetics-and-art-criticism`; clear the theoretical idiom
-  before choosing the venue.
+  `the-journal-of-aesthetics-and-art-criticism`, which does not publish
+  criticism; clear the theoretical idiom before choosing the venue.

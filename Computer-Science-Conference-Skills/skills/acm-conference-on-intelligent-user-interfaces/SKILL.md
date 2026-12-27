@@ -76,9 +76,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://iui.acm.org/
+- Official call for papers, newest edition: https://iui.acm.org/2027/call-for-papers/ (IUI 2027, Helsinki, February 8-11, 2027; read 2026-12-27). The August 2026 abstract and paper deadlines have passed.
+- Verified for IUI 2027 only:
+  - Length is in words, not pages, with no hard cap stated: authors are encouraged to stay within 8,000 excluding references, captions, and appendices, and papers over 10,000 should add a closing note justifying the length. Single-column ACM template (`manuscript,review,anonymous`).
+  - Double-blind on PCS; initial notifications are followed by a rebuttal by invitation only. Undeclared closely related concurrent submissions are desk rejected.
+  - Human-subjects work needs a short note to reviewers on ethics review. AI used in the research is described in the methods section; AI writing help need not be disclosed.
+  - At least one author must present in person. Authors outside ACM Open institutions pay an APC; the page states only the 2026 rate (USD 250 / 350).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current ACM PCS/Precision Conference author guide and contribution-type policy.
+- Confirm the review workflow and portal: IUI 2027 uses PCS (SIGCHI, "IUI 2027 Papers"); confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

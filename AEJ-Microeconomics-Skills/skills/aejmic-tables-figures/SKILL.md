@@ -1,6 +1,6 @@
 ---
 name: aejmic-tables-figures
-description: Use when presenting results for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript — propositions, numerical examples, schematic theory figures, and empirical/experimental tables. Builds exhibits to AEA house norms; it does not derive the results (see aejmic-theory-model).
+description: "Use when presenting results for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript — propositions, numerical examples, schematic theory figures, and empirical/experimental tables. Builds exhibits to AEA house norms; it does not derive the results (see aejmic-theory-model)."
 ---
 
 # Result Presentation: Propositions, Examples & Exhibits (aejmic-tables-figures)

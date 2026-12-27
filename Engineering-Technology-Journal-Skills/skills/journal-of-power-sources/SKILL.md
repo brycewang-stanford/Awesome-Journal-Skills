@@ -8,9 +8,9 @@ description: Use when targeting Journal of Power Sources or deciding whether an 
 ## Journal positioning
 
 Journal of Power Sources (Elsevier) is an archival venue for the **science and
-technology of electrochemical power devices**: batteries, fuel cells, and
-supercapacitors at the cell/electrode/electrolyte level — their engineering,
-performance, degradation, and diagnostics. Its center of gravity is the **device and
+technology of electrochemical power devices**: batteries, fuel cells, electrolyzers, and
+supercapacitors — their engineering, performance, degradation, and diagnostics. Its
+stated scope runs from materials discovery and components to system integration. Its center of gravity is the **device and
 its electrochemistry**: how an electrode, electrolyte, interface, or cell architecture
 governs measured device behavior (capacity, rate, efficiency, cycle life, failure). A
 paper that reports only a new active material's properties, with electrochemistry as an
@@ -43,7 +43,11 @@ Authors on the Elsevier site.
   device-level rate and energy/power characterization.
 - Diagnostics and characterization methods (EIS, operando, modeling of cells) that
   illuminate device behavior, performance, or degradation mechanisms.
-- Cell-level modeling and battery-management-relevant analysis tied to measured devices.
+- Cell-level modeling and battery-management-relevant analysis tied to measured devices
+  (the journal asks for experimentally validated theory and computation).
+- Photoelectrochemical cells, electrochemical CO₂ reduction, and ammonia synthesis, which
+  the current scope names; sector applications count only when they advance the
+  electrochemistry of materials and components.
 
 ## Method & evidence bar
 
@@ -63,8 +67,8 @@ Authors on the Elsevier site.
 ## Structure & house style
 
 - Standard research-article structure (introduction, experimental, results,
-  discussion); the journal uses highlights and a graphical abstract — re-check current
-  article types and requirements on the live guide.
+  discussion) within the 8,000-word, 8-figure cap for research papers; highlights and a
+  graphical abstract are both encouraged rather than required.
 - The introduction frames the device/electrochemistry gap and the performance or
   degradation problem; the discussion ties electrode/electrolyte/interface variables to
   measured cell behavior.
@@ -78,8 +82,19 @@ Authors on the Elsevier site.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite
   the current Journal of Power Sources Guide for Authors page you checked.
-- Search the live site for "Journal of Power Sources guide for authors" and follow the
-  current Elsevier/Editorial Manager version.
+- Official author guidelines: <https://www.sciencedirect.com/journal/journal-of-power-sources/publish/guide-for-authors>
+  (automated reading refused; read 2026-12-27 as the archive snapshot of 2026-03-24).
+- Verified essentials, as of that snapshot:
+  - Research papers up to 8,000 words and 8 figures; reviews at least 10,000 words, 8
+    figures; perspectives 2,000-4,000 words, up to 5 figures. The count excludes abstract,
+    figures, tables, and references. Short communications are no longer considered (they
+    are transferred to Journal of Power Sources Advances).
+  - Abstract up to 200 words; highlights (3-5 bullets of up to 85 characters) and a
+    graphical abstract are encouraged. Single-anonymized review.
+  - Read the journal's Good Practice Guide for batteries, supercapacitors, or fuel and
+    electrolysis cells before submitting.
+  - Research data must be deposited and linked, or the reason for not sharing stated; a
+    data statement and CRediT roles are required.
 - Re-check article types, highlights and graphical-abstract requirements, and
   electrochemical-reporting conventions (loadings, current densities, cell type).
 - Confirm data-availability and any expectation to report full cell-build and cycling

@@ -3,11 +3,13 @@
 A structural template for a *Review of Financial Studies* submission (OUP for the SFS; SFS
 Editorial Express portal; double-blind). RFS norms: abstract **≤ 100 words**, **Chicago
 Manual of Style author-date** references, double-spaced (≤ 28 lines/page, font ≥ 11), fee
-(high-income) $400 member / $460 non-member, middle-income $260 / $320 (confirm on
+(high-income) $400 member / $460 non-member, middle-income $260 / $320; invited dual
+submissions also pay from 1 January 2027 (confirm on
 sfs.org/review-of-financial-studies/submit-a-paper). RFS requires **public release of all
 code** — and, under the Code and Data Sharing Policy, a verified data-and-code package — as a
-condition of publication, and offers two routes JF/JFE do not:
-**Registered Reports** (Stage 1 design review) and **SFS Cavalcade dual submission**. This is
+condition of publication. Two further routes: **Registered Reports** (Stage 1 design review; confirm
+an open RFS call) and **dual submission through a conference whose call names RFS** (recent SFS
+Cavalcade calls name RAPS and RCFS, with possible referral to RFS). This is
 a structure guide, not a style manual.
 
 ## Title page (separate, non-anonymized file)
@@ -80,7 +82,7 @@ a structure guide, not a style manual.
 ## Cover letter (separate)
 - The question, the contribution, and why it fits RFS (novelty + rigor).
 - The closest RFS/JF/JFE papers and the delta vs. each.
-- Prior presentations / working-paper version / any SFS Cavalcade submission.
-- Conflict disclosures; no concurrent submission elsewhere (RFS–Cavalcade dual submission is the permitted exception).
+- Prior presentations / working-paper version / any conference dual submission.
+- Conflict disclosures; no concurrent submission elsewhere (dual submission through a conference whose call names RFS is the permitted exception).
 - If code cannot be publicly released, the reason (per RFS policy).
 - Suggested and opposed referees (no current RFS editor among suggested).

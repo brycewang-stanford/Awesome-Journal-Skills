@@ -1,6 +1,6 @@
 # External Tools - ACL
 
-Access date: 2026-07-08
+Access date: 2026-07-08; ARR and ACL 2027 pages re-verified 2026-12-27
 
 Open these after re-checking the current ARR cycle and the target conference's
 calls. Note the access caveat in `official-source-map.md`: some gateways block
@@ -13,10 +13,15 @@ these domains directly; the ARR pages can be read from the
 - ARR cycle calendar and venue commitment windows: https://aclrollingreview.org/dates
 - ARR author guidelines: https://aclrollingreview.org/authors
 - Responsible NLP checklist: https://aclrollingreview.org/responsibleNLPresearch/
+- ARR author submission checklist: https://aclrollingreview.org/authorchecklist
+- Service-contributor qualifications and checker: https://aclrollingreview.org/qualifications
+- ACL 2027 main-conference call (all dates): https://2027.aclweb.org/calls/main/
+- ARR January 2027 submission group (last cycle for ACL 2027): https://openreview.net/group?id=aclweb.org/ACL/ARR/2027/January
 - OpenReview ARR cycle groups (pattern): https://openreview.net/group?id=aclweb.org/ACL/ARR/{year}/{month}
 - Current ACL edition site (pattern): https://{year}.aclweb.org/ — calls, commitment link, camera-ready instructions
 - ACL Anthology (proceedings of record): https://aclanthology.org/
 - Official ACL paper style files: https://github.com/acl-org/acl-style-files
+- \*ACL formatting guidelines (abstract length, A4, Limitations, appendices): https://acl-org.github.io/ACLPUB/formatting.html
 - \*ACL camera-ready FAQ: https://acl-org.github.io/pubdocs/camera-ready-faq.html
 - ACL member portal announcements (commitment links, policy updates): https://www.aclweb.org/portal/
 
@@ -28,13 +33,14 @@ these domains directly; the ARR pages can be read from the
   present; references/appendices placement; anonymized PDF and archive;
   preprint declaration; resubmission link + change summary if applicable.
 - **Checklist**: every Responsible NLP item answered against the actual PDF,
-  with section pointers.
+  with section pointers, in its own OpenReview form within 48 hours after the
+  deadline; service contributor registered in the same 48 hours.
 - **Response window**: anonymous, evidence-anchored replies; review-issue
   flags for deficient reviews.
 - **Commitment**: complete package (reviews + meta-review), correct venue
-  group, before the venue's commitment deadline.
+  group, before the venue's commitment deadline (ACL 2027: March 15, 2027 AoE).
 - **Camera-ready**: extra page used on reviewer-mandated edits; authors,
-  acknowledgements, funding, and AI-assistance disclosure restored; Anthology
+  acknowledgements and funding restored, AI-assistance disclosure kept; Anthology
   metadata clean; public artifact links live.
 
 ## Do not infer

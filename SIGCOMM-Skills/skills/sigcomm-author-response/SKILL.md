@@ -1,11 +1,11 @@
 ---
 name: sigcomm-author-response
-description: Use when deciding how an ACM SIGCOMM author can respond to reviewers — in SIGCOMM 2027 there is no rebuttal and no one-shot revision, so the replies are the submission itself, the CCR-acceptance choice, and the shepherd's camera-ready revision; also use the retained SIGCOMM 2026-style rebuttal and one-shot-revision playbook if a later edition restores them.
+description: Use when deciding how an ACM SIGCOMM author can respond to reviewers — in SIGCOMM 2027 there is no author response period, so the replies are the submission itself, the shepherded minor or major revision, and the choice on the journal-only option; also use the retained SIGCOMM 2026-style rebuttal and one-shot-revision playbook if a later edition restores them.
 ---
 
 # SIGCOMM Author Response
 
-**SIGCOMM 2027 has no rebuttals and no one-shot revisions** (CFP, re-verified 2026-11-24).
+**SIGCOMM 2027 has no author response period** (CFP, re-verified 2026-12-27).
 Reviewers discuss each paper "collaboratively" from the start and return **one relatively
 short consensus review** after the decision. The author's voice therefore lives in three
 places, and this skill covers each; the rebuttal and one-shot sections further down are the
@@ -17,15 +17,15 @@ drafting anything.
 | Signal in the letter | You are in | The move |
 |---|---|---|
 | Nothing yet — paper still being written | Pre-submission (2027) | Pre-empt the objections in the paper: there is no later chance to answer them |
-| "Accepted into the SIGCOMM conference" plus a shepherd | Accept (2027) | Map the consensus review to edits and agree them with the shepherd |
-| "Accepted into CCR" | CCR offer (2027) | Decide: take the CCR research article, or decline and resubmit elsewhere |
-| Rejected from both | Reject (2027) | No reply reopens it; use the consensus review to redirect the work |
+| Minor revision plus a shepherd | Conditional accept into PACMNET (2027) | Map the consensus review to edits and agree them with the shepherd |
+| Major revision, journal-only option | Journal-only offer (2027) | Decide: revise under the shepherd for the journal, or withdraw and submit elsewhere (terms 待核实) |
+| Rejected | Reject (2027) | No reply reopens it; use the consensus review to redirect the work |
 | Reviews plus an invitation to respond, no verdict | Rebuttal (2026 model) | Answer the decision-critical objection concisely |
 | A merits summary and a list of required changes | One-shot revision (2026 model) | Treat the list as a binding contract; resubmit with a packet |
 
 ## SIGCOMM 2027: answer the reviewers before they ask
 
-With no rebuttal, the paper must carry its own answers:
+With no response period, the paper must carry its own answers:
 
 - Put the decision-critical evidence (realistic evaluation, the strongest baseline, the tail
   numbers) in the **12-page body**; reviewers need not read appendices and body claims cannot
@@ -35,20 +35,25 @@ With no rebuttal, the paper must carry its own answers:
 - Anticipate the obvious "does it generalize?" and "why not X?" questions with a sentence and a
   pointer each — a consensus review will not ask twice.
 
-## SIGCOMM 2027: the CCR offer
+## SIGCOMM 2027: the journal-only option
 
-A paper rejected from the conference may instead be **accepted into CCR** as a regular research
-article. Authors may decline and resubmit elsewhere. Decide on the merits of the consensus
-review: if it names fixable gaps that another venue would weigh differently, declining can be
-right; if the work is complete and the gap is fit or breadth, a CCR article is a real
-publication. Record the decision and its reason with the coauthors before replying.
+A paper the PC supports but that needs **major revisions** is offered publication in a journal
+instead of a place at the conference; it will not be presented at SIGCOMM. The CFP does not name
+the journal (it expects "further details in January") and does not state the timetable or what
+happens to authors who decline, so confirm those before deciding. (An earlier 2027 CFP text
+offered CCR here; the current one does not mention CCR.) Then decide on the merits: if the
+required changes are ones you would make anyway and timely publication matters, take it; if the
+in-person SIGCOMM audience or another venue matters more, weigh a resubmission. Record the
+decision and its reason with the coauthors before replying.
 
 ## SIGCOMM 2027: shepherd-led revision of accepted papers
 
-Every conference paper gets a **shepherd**. Map each point in the consensus review to a
-concrete edit, agree the map with the shepherd early through HotCRP, and expect the shepherd to
-judge whether each appendix is necessary. Accepted papers also owe a **video** and an
-in-person presenter at a small-scale discussion session (details 待核实).
+**Every acceptance is conditional** on the approval of an assigned **shepherd**, who oversees
+minor and major revisions alike. Map each point in the consensus review to a concrete edit, agree
+the map with the shepherd early through HotCRP, and expect the shepherd to judge whether each
+appendix is necessary. Presenting is optional: authors who accept the invitation owe a **video**
+and an in-person presenter at a small-scale discussion session (details 待核实). The revision
+timetable is not published.
 
 ## Writing the rebuttal (SIGCOMM 2026 model — not offered in 2027)
 
@@ -99,11 +104,11 @@ state-of-the-art baseline X at matched throughput (Table 2)." No unlisted claims
 ## Output format
 
 ```text
-[Reply type] pre-submission pre-emption / CCR decision / shepherd revision / n-a (reject) — or, where an edition restores them, rebuttal / one-shot revision
+[Reply type] pre-submission pre-emption / shepherd revision / journal-only decision / n-a (reject) — or, where an edition restores them, rebuttal / one-shot revision
 [Priority issue] <the objection that decides the outcome>
 [Evidence anchor] <table / figure / appendix / new run>
 [Revision packet] response / marked diff / change list — status
 [Shepherd touchpoint] <what to confirm before building>
-[CCR decision] accept / decline (+ reason) / n-a
+[Journal-only decision] accept / decline (+ reason, terms confirmed) / n-a
 [Forbidden content removed] <identity leaks, unlisted new claims>
 ```

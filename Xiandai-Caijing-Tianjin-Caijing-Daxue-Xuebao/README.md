@@ -10,11 +10,11 @@
 | **学科** | 财政金融与经济 |
 | **主办/出版** | 天津市教育委员会主管 · 天津财经大学主办 |
 | **创刊** | 1981 |
-| **ISSN** | 1005-1007 · CN 12-1224/F |
+| **ISSN** | 1005-1007 · CN 12-1387/F |
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
-| **官网** | [xcxb.cbpt.cnki.net](http://xcxb.cbpt.cnki.net/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [xcxb.cbpt.cnki.net](https://xcxb.cbpt.cnki.net/portal) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`modern-finance-and-economics`](../Chinese-SocialScience-Journal-Skills/skills/modern-finance-and-economics/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

@@ -1,13 +1,13 @@
 ---
 name: journal-of-wuhan-sports-university
-description: Use when targeting 《武汉体育学院学报》(Journal of Wuhan Sports University) — a CSSCI comprehensive sport-science journal hosted by Wuhan Sports University, covering sports training & competitive sport, exercise science, and sport humanities & social science with a solid all-round profile. Best for well-evidenced studies across sub-fields without a narrowly specialist home; route history/ethnic-traditional-sport to 成都, strongly theory-led social science to 上海/南京, and applied competitive work to 《中国体育科技》.
+description: Use when targeting 《武汉体育学院学报》(Journal of Wuhan Sports University) — a CSSCI comprehensive sport-science journal hosted by Wuhan Sports University, with four standing sections (体育人文社会学, 运动人体科学, 体育教育训练学, 武术与民族传统体育学), of which 体育人文社会学 is its Ministry of Education flagship column. Its guidelines require funding at provincial/ministerial level or above. Best for funded, well-evidenced studies that fit one of these sections; route sport-history work to 成都, strongly theory-led social science to 上海/南京, and applied competitive work to 《中国体育科技》.
 ---
 
 # 《武汉体育学院学报》投稿（journal-of-wuhan-sports-university）
 
 ## 期刊定位
 
-武汉体育学院主办的 CSSCI 综合性体育学报，**口径宽、各子学科较均衡**：运动训练与竞技体育、运动人体科学、体育人文社会学、学校体育皆收。核心要求是**学科本体真问题 + 规范设计 + 扎实证据**。它适合分量中上、方法规范但不一定有强专门归属的稿件；评审看重研究完整性与边际贡献。
+武汉体育学院主办的 CSSCI 综合性体育学报（月刊），常设**体育人文社会学、运动人体科学、体育教育训练学、武术与民族传统体育学**四大栏目，其中体育人文社会学自 2011 年起入选教育部名栏建设工程，是重点品牌栏目；2026 年第 12 期目录另见“体育法学”“体育产业与市场开发”栏目。**投稿指南要求研究课题有省部级以上基金资助**，无此类资助的稿件先向编辑部确认再投。核心要求是**学科本体真问题 + 规范设计 + 扎实证据**。它适合分量中上、方法规范但不一定有强专门归属的稿件；评审看重研究完整性与边际贡献。
 
 ## 触发时机
 
@@ -22,6 +22,7 @@ description: Use when targeting 《武汉体育学院学报》(Journal of Wuhan 
 2. **运动人体科学**：运动生理生化、生物力学、运动医学与健康促进
 3. **体育人文社会学**：体育治理与政策、体育产业、全民健身、体育社会问题
 4. **学校体育**：体育教学、青少年体质与健康
+5. **武术与民族传统体育**：武学思想、武术非遗与传承（常设栏目）
 
 ## 方法（自然科学 / 人文社科并重）
 
@@ -39,20 +40,26 @@ description: Use when targeting 《武汉体育学院学报》(Journal of Wuhan 
 
 ## 路由防误投
 
-- 本刊是均衡的"综合学报"通道，无强专门特色，适合按质量与完整性对口。
-- 先比较：体育史 / 民族传统体育 → `journal-of-chengdu-sport-university`；强理论体育社会科学 → `journal-of-shanghai-university-of-sport` / `journal-of-sports-research`；运动人体科学实验偏重 → `journal-of-tianjin-university-of-sport`；应用 / 竞技 → `china-sport-science-and-technology`；学科理论引领 → `china-sport-science`；学校体育 → `journal-of-physical-education`。
+- 本刊是"综合学报"通道，品牌栏目为体育人文社会学；先确认省部级以上基金资助，再按栏目对口。
+- 先比较：体育史 → `journal-of-chengdu-sport-university`（武术与民族传统体育本刊有常设栏目，可两刊比较）；强理论体育社会科学 → `journal-of-shanghai-university-of-sport` / `journal-of-sports-research`；运动人体科学实验偏重 → 本刊运动人体科学栏目或 `china-sport-science`；应用 / 竞技 → `china-sport-science-and-technology`；学科理论引领 → `china-sport-science`；学校体育 → `journal-of-physical-education`。
 - 常见误投：体育只是案例的经管 / 临床稿，回对应学科渠道（见 `cn-sport-journal-workflow`）。正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式 / 流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从武汉体育学院 / 期刊官网、官方采编系统或官方 CNKI 页面开始核验，并说明核验日期。
-- 检索"《武汉体育学院学报》 投稿须知 / 征稿简则 / 作者指南"，以官方页面为准；不要沿用二手代投网站格式
+- 官方投稿指南：<http://xuebao.whsu.edu.cn/CN/column/column3.shtml>（2026-12-27 读取，页面未标更新日期）。不要沿用二手代投网站格式
+- 截至该日已核实的要点：
+  - 硬门槛：研究课题必须有省部级以上基金资助，并在首页脚注注明项目及编号
+  - 双向匿名审稿，文档中须删去作者及项目信息，否则驳回重投
+  - 题名一般不超过 20 个汉字；该刊知网页面（<https://wtxb.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v>，内容较旧）另写摘要一般不超过 200 字、关键词 3～8 个、参考文献用顺序编码制
+  - 两处页面均未写全文篇幅，也未提及审稿费或版面费
 - 核对匿名正文、作者信息页、基金信息、摘要 / 关键词 / 中图分类号、参考文献格式
 - 自然科学稿核对伦理审查与知情同意、数据 / 补充材料要求
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检
 
+- [ ] 有省部级以上基金资助，且正文已匿名
 - [ ] 有清晰的体育学本体问题与文献定位
 - [ ] 研究设计完整、证据扎实
 - [ ] 自然科学：受试者 / 对照 / 信效度 / 统计 / 伦理齐备
@@ -70,16 +77,16 @@ description: Use when targeting 《武汉体育学院学报》(Journal of Wuhan 
 
 ## 决策口诀
 
-- "体育学任一子学科 + 完整设计 + 扎实证据" → 本刊对口
-- "体育史 / 民族传统体育" → 《成都体育学院学报》
+- "四大栏目之一 + 省部级以上基金 + 完整设计" → 本刊对口
+- "体育史" → 《成都体育学院学报》；"武术 / 民族传统体育" → 本刊或《成都体育学院学报》
 - "强理论体育社会科学" → 《上海体育大学学报》/《体育学研究》
-- "运动人体科学实验" → 《天津体育学院学报》
+- "运动人体科学实验" → 本刊或《体育科学》
 
 ## 输出格式
 
 ```
 【匹配度】高 / 中 / 低
-【路径】运动训练竞技 / 运动人体科学 / 体育人文社会学 / 学校体育
+【路径】体育人文社会学 / 运动人体科学 / 体育教育训练学 / 武术与民族传统体育学
 【问题意识】<体育学本体问题一句话>
 【证据完整性】问题—设计—证据—结论闭环 / 有断点（需补）
 【贡献】推进 <子学科认识>

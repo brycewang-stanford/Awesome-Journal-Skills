@@ -6,7 +6,7 @@ description: Use when planning a CIKM project calendar across the May abstract/p
 # CIKM Workflow
 
 CIKM runs a spring-submission, autumn-meeting year. The verified 2026 shape (source
-map, re-verified 2026-11-24): full-paper and applied-research abstracts May 16 and
+map, re-verified 2026-12-27): full-paper and applied-research abstracts May 16 and
 papers May 23; short, resource, and demo abstracts May 30 and papers June 6;
 notification for all tracks August 7; camera-ready and author registration August 23;
 conference November 7-11 in Rome (main conference November 9-11) — every cutoff
@@ -16,9 +16,12 @@ them; CIKM re-issues its calendar annually under a new host committee.
 
 ## Where the cycle stands now
 
-As of 2026-11-24 CIKM 2026 has met in Rome. CIKM 2027 is announced for Sydney,
-Australia (CIKM series page), with no dates or call yet. The two working modes below
-describe the 2026 shape and remain the template for 2027:
+As of 2026-12-27 CIKM 2026 has met in Rome. CIKM 2027 is announced for Sydney,
+Australia, with **no call, deadlines, tracks or page limits yet**. Even the conference
+dates conflict: 1-5 November 2027 on the organiser's holding page (cikm2027.org),
+25-29 October 2027 on the ACM SIGWEB calendar. Report the 2027 deadline as "not
+published" and re-check both pages. The two working modes below describe the 2026 shape
+and serve as a provisional template for 2027:
 
 **Mode A — paper under review (July → August 7).** Do the work whose absence hurts in
 August: keep the experimental environment runnable rather than dismantled, pre-draft
@@ -29,7 +32,7 @@ no author-response step; if a later cycle adds one, `cikm-author-response` takes
 on short notice.
 
 **Mode B — aiming at the next edition (CIKM 2027, Sydney).** The May/November rhythm
-is a planning prior only until the 2027 site posts dates. Build backward from a provisional mid-May gate
+is a planning prior only until the 2027 site posts a call. Build backward from a provisional mid-May gate
 and treat the abstract deadline as the real freeze: title, abstract, author list —
 authorship is frozen there under the ACM policy — and the track choice.
 

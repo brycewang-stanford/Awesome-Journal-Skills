@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: high-performance architecture, accelerators, memory systems, interconnects, and datacenter hardware.
 - Distinctive fingerprint for reviewer calibration: high-performance, architecture, accelerators, memory, interconnects, datacenter, hardware, venue-specific, contribution, hpca-conf.
-- Official anchor domain: hpca-conf.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: hpca-conf.org for the series; the HPCA 2027 call is on conf.researchr.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -71,9 +71,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://hpca-conf.org/
+- Official call: https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference (depth-pack source map, verified 2026-12-27); series home: https://hpca-conf.org/
+- Verified essentials for HPCA 2027 (33rd edition, Salt Lake City, March 20-24, 2027), as of 2026-12-27; submission closed on July 31, 2026 and no HPCA 2028 call was found:
+  - 11 pages of two-column text excluding references; every reference must list all authors, and papers that do not comply are rejected.
+  - Double-blind, with one combined revision/rebuttal window. A paper already on arXiv must change its title for HPCA.
+  - Title and author list are fixed at registration, one week before the paper deadline.
+  - AI-generated content is disclosed in the acknowledgments and in an "AI use" appendix outside the page limit. Artifact evaluation is voluntary, after acceptance, with IEEE badges.
+- For the full workflow install `hpca-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Review workflow and portal: HotCRP for HPCA 2027. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +101,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses HPCA's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses HPCA's bar, compare against `international-symposium-on-computer-architecture` / `ieee-acm-international-symposium-on-microarchitecture` / `architectural-support-for-programming-languages-and-operating-systems`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

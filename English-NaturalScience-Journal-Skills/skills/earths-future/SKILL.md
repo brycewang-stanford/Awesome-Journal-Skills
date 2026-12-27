@@ -1,6 +1,6 @@
 ---
 name: earths-future
-description: Use when targeting Earth's Future (Earth's Future) or deciding whether an Anthropocene, Earth-system-futures, or sustainability manuscript fits this AGU open-access venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Earth's Future (AGU) or deciding whether an Anthropocene, Earth-system-futures, or sustainability manuscript fits this AGU open-access venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Earth's Future (earths-future)
@@ -31,13 +31,13 @@ Earth's Future is an open-access American Geophysical Union (AGU) journal, publi
 - Quantitative methods — models, scenarios, integrated assessment, statistical or observational analysis — must be appropriate, validated, and transparent about assumptions and uncertainty.
 - Scenario and projection studies must justify scenario choices, document model configuration and forcing, and characterize structural and parametric uncertainty.
 - Interdisciplinary studies must be rigorous on both sides: the physical analysis and the human/social or policy analysis must each meet the standards of their field.
-- Data and code must be deposited in an AGU-compliant FAIR repository (e.g., Zenodo, PANGAEA, or a domain archive) with persistent identifiers; AGU enforces data availability at acceptance.
+- Data and code must be deposited in an AGU-compliant FAIR repository (e.g., Zenodo, PANGAEA, or a domain archive) with persistent identifiers; AGU requires the data to be available at the time of peer review as well as at publication.
 - Claims about implications for policy or management must be grounded in the evidence presented, not asserted beyond what the analysis supports.
 
 ## Structure & house style
 
-- Earth's Future uses a standard full-length structure: Abstract, Plain Language Summary, Introduction, Data/Methods, Results, Discussion, Conclusions, with full references.
-- A Plain Language Summary is required in addition to the technical abstract and is especially important given the policy-facing, interdisciplinary readership.
+- Earth's Future uses a standard full-length structure: Key Points, Abstract, Plain Language Summary (optional), Introduction, Data/Methods, Results, Discussion, Conclusions, with full references.
+- A Plain Language Summary is not on AGU's list of journals that require one, so it is optional here; it is still worth writing given the policy-facing, interdisciplinary readership.
 - The introduction must frame the Earth-system-futures or human-Earth significance clearly so a cross-disciplinary reader sees why the question matters.
 - Figures should communicate across disciplines: projections, scenarios, and risk results must be legible to readers outside the authors' home field.
 - Methods and model details must be reproducible from the main text or Supporting Information, including scenario definitions and data provenance.
@@ -46,9 +46,13 @@ Earth's Future is an open-access American Geophysical Union (AGU) journal, publi
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Earth's Future author guidelines" and follow the current AGU/Wiley version.
-- Re-check article-type definitions, length expectations, and the Plain Language Summary requirement.
-- Re-check open-access terms and article-processing-charge details, and AGU's Open Research / data-and-software availability policy and accepted FAIR repositories.
+- Official sources: journal and submission site https://earthsfuture-submit.agu.org/ (read 2026-12-27) and AGU Text & Graphics Requirements https://www.agu.org/publications/authors/journals/text-graphics-requirements (live page refuses automated reads; read from the archive snapshot of 2026-04-21).
+- Verified essentials, as of those pages:
+  - The journal publishes articles, reviews, and commentaries, and highlights three Thematic Areas (Climate Impacts; Communities and Resilience; Sustainable Resource Systems) that do not narrow its scope.
+  - AGU-wide length rule "for most journals": Research Articles up to 25 publication units (1 unit = 500 words or one figure/table), Commentaries 6. An Earth's Future-specific limit was not verified.
+  - 1–3 Key Points of at most 140 characters each; an Open Research section; data available at peer review; AI-tool use disclosed; ORCID for the corresponding author.
+  - APC: $3,450, with no base publication or excess-page fee; Commentaries and Comments are free to publish, and AGU offers waivers (AGU fee page https://www.agu.org/publications/authors/journals/publication-fees, archive snapshot of 2026-12-18). Confirm the live amount. The review-anonymity model was not verified.
+- Re-check AGU's Open Research / data-and-software availability policy and accepted FAIR repositories.
 - Re-check competing-interests, funding, authorship (CRediT), and AI-use disclosure requirements; confirm preprint policy (ESSOAr/preprint posting is generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -57,7 +61,7 @@ Earth's Future is an open-access American Geophysical Union (AGU) journal, publi
 - [ ] One sentence — the Earth-system-futures or human-Earth question advanced and why it matters across disciplines.
 - [ ] The study engages futures/coupling with real rigor rather than as framing around a single-discipline result.
 - [ ] Scenario, model, and data choices are justified, reproducible, and accompanied by an uncertainty treatment on both physical and human sides.
-- [ ] A jargon-free Plain Language Summary is written and accurate for a policy-facing readership.
+- [ ] Key Points are within limits, and any Plain Language Summary (optional, at most 200 words) is jargon-free and accurate for a policy-facing readership.
 - [ ] Data and code are deposited in a FAIR repository with persistent identifiers; the Open Research statement is complete.
 - [ ] The paper is positioned against recent Earth's Future / One Earth / sustainability-science literature on this question.
 
@@ -72,7 +76,7 @@ Earth's Future is an open-access American Geophysical Union (AGU) journal, publi
 ## Re-routing decision
 
 - Solutions-focused sustainability science with strong cross-cutting reach: One Earth or `nature-sustainability`.
-- Primarily social-science framing of environmental change and human dimensions: `global-environmental-change`.
+- Primarily social-science framing of environmental change and human dimensions: Global Environmental Change (standalone pack `Global-Environmental-Change-Skills`).
 - A process-level atmospheric or physical-climate study without the human-Earth coupling: `journal-of-geophysical-research-atmospheres`.
 - A commissioned synthesis rather than primary research: `nature-reviews-earth-and-environment`.
 

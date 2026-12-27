@@ -14,7 +14,7 @@
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
 | **官网** | [icbc.com.cn](https://www.icbc.com.cn/column/1438058384883859598.html) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`modern-financial-research`](../Chinese-SocialScience-Journal-Skills/skills/modern-financial-research/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

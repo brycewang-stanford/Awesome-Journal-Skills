@@ -11,10 +11,10 @@
 | **Publisher** | Oxford University Press for the Review of Economic Studies Ltd |
 | **Founded** | 1933 |
 | **ISSN** | 0034-6527 (print) · 1467-937X (online) |
-| **Frequency** | Quarterly |
+| **Frequency** | Bimonthly |
 | **Standing** | economics “top-5” |
 | **Official** | [academic.oup.com](https://academic.oup.com/restud) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`review-of-economic-studies`](../English-SocialScience-Journal-Skills/skills/review-of-economic-studies/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

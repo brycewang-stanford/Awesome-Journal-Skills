@@ -98,9 +98,8 @@ numbers, two renderings); when a result updates, update body summary, appendix
 table, and artifact data in the same commit; and record in the artifact README
 which commit corresponds to the submitted PDF, so a reviewer comparing the two
 sees agreement, not archaeology. A number that differs between the PDF and the
-artifact is read as sloppiness at best — and at a venue that reserves automated
-compliance checking, consistency across submitted surfaces is the cheap kind of
-integrity to maintain.
+artifact is read as sloppiness at best; consistency across submitted surfaces is the
+cheap kind of integrity to maintain.
 
 ## Pre-upload verification
 

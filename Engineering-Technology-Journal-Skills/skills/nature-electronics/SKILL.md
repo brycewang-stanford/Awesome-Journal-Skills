@@ -64,7 +64,7 @@ Portfolio site.
 ## Structure & house style
 
 - Nature-Portfolio article structure with a significance-forward abstract and
-  introduction; re-check current article types and length/format on the live guide.
+  introduction; short and long primary reports alike are Articles.
 - The introduction establishes the broad-significance gap and the stakes for
   electronics before the technical development, in accessible language.
 - Main display items are curated and load-bearing: device characteristics with
@@ -79,10 +79,19 @@ Portfolio site.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Nature-Portfolio anchors,
   then cite the current Nature Electronics guidelines page you checked.
-- Search the live site for "Nature Electronics submission guidelines" and follow the
-  current Nature-Portfolio submission system.
-- Re-check article types (Article, Letter/short formats), length/format expectations,
-  and the abstract requirements.
+- Official author guidelines: <https://www.nature.com/natelectron/content> (formats;
+  nature.com was unavailable to automated reading, so this was read 2026-12-27 as the archive
+  snapshot of 2024-12-08; a 2026-12-27 search rendering showed the same limits).
+- Verified essentials, as of that snapshot:
+  - Primary research has one format, the Article, from short communications to in-depth
+    reports: main text typically up to 3,500 words excluding abstract, Methods, references,
+    and legends; abstract about 150 words, unreferenced; up to 6 display items; about 50
+    references. There is no Letter format. A separate Analysis type, for comparative studies
+    of existing or new data, has the same limits.
+  - Reviews typically up to 5,000 words and Perspectives up to 4,000; these and the other
+    non-primary types are not eligible for open access.
+- Re-check length/format expectations and the abstract requirements for the Article
+  format; submit a short result as an Article, not a Letter.
 - Confirm data-availability, code-availability, and reporting-summary requirements of
   Nature Portfolio.
 - Re-check open-access options, ORCID, competing-interests, funding,

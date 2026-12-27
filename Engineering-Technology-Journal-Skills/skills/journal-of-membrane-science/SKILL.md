@@ -63,8 +63,8 @@ the live Journal of Membrane Science Guide for Authors on the Elsevier site.
 ## Structure & house style
 
 - Standard research-article structure (introduction, materials/methods, results,
-  discussion); the journal uses highlights and a graphical abstract — re-check current
-  article types and requirements on the live guide.
+  discussion), with highlights and a graphical abstract. Perspectives are by invitation,
+  and both reviews and perspectives start with a message to the Co-Editors-in-Chief.
 - The introduction frames the membrane/transport gap and the separation challenge; the
   discussion makes the structure–transport–performance argument explicit.
 - Figures are load-bearing: cross-section morphology, permeation/selectivity plots
@@ -77,8 +77,20 @@ the live Journal of Membrane Science Guide for Authors on the Elsevier site.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite
   the current Journal of Membrane Science Guide for Authors page you checked.
-- Search the live site for "Journal of Membrane Science guide for authors" and follow
-  the current Elsevier/Editorial Manager version.
+- Official author guidelines: <https://www.sciencedirect.com/journal/journal-of-membrane-science/publish/guide-for-authors>
+  (automated reading refused; checked 2026-12-27 through a search rendering of the live guide
+  and an archive snapshot of 2023-10-03 of Elsevier's copy).
+- What those sources support; confirm each on the live page:
+  - Types: full-length article, review article, perspective. Perspectives are by invitation
+    only; contact the Co-Editors-in-Chief before submitting a review or perspective.
+  - The 2023 snapshot requires a 100-200 word abstract and a graphical abstract. The search
+    rendering showed up to 250 words and a graphical abstract only encouraged; that was not
+    confirmed on the page itself, so check before upload.
+  - Highlights (mandatory in the 2023 snapshot): 3-5 bullets of up to 85 characters, in a
+    separate file.
+  - Single-anonymized review, SI-based units (bar and h accepted; psi, atm, and Torr to be
+    avoided), and three suggested international reviewers were in the 2023 snapshot; no
+    limit on article length was found.
 - Re-check article types, highlights and graphical-abstract requirements, and
   reporting conventions for permeation/selectivity (units, normalization).
 - Confirm data-availability and any expectation to report membrane thickness, area, and

@@ -7,7 +7,7 @@ description: Use when targeting Current Biology or deciding whether a general-bi
 
 ## Journal positioning
 
-Current Biology is Cell Press's broad biology journal, covering the full range of life sciences — from molecular and cell biology through developmental biology, neuroscience, ecology, evolution, and animal behavior — with the unifying criterion that each paper must report a novel, complete advance that is interesting to biologists outside the primary specialty. Unlike the focused Cell Press sibling journals (Neuron, Immunity, Cancer Cell), Current Biology deliberately embraces cross-disciplinary scope; its dual currency is rigor plus novelty-with-breadth. The readership is biologists broadly, so a paper must carry an accessible narrative hook alongside the technical contribution.
+Current Biology is Cell Press's broad biology journal, covering the full range of life sciences — from molecular and cell biology through developmental biology, neuroscience, ecology, evolution, and animal behavior — with the unifying criterion that each paper must have a sufficient claim to general interest. The journal says this can be because the advance is important for a specific field, or because it is intrinsically of wide interest to biologists. Unlike the focused Cell Press sibling journals (Neuron, Immunity, Cancer Cell), Current Biology deliberately embraces cross-disciplinary scope; its dual currency is rigor plus novelty-with-breadth. The readership is biologists broadly, so a paper must carry an accessible narrative hook alongside the technical contribution.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Cell Press site or submission system.
 
@@ -33,43 +33,47 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Replication and appropriate statistical power expected; ecology and behavior papers must address sample size and spatial/temporal scope.
 - Mechanistic claims need experimental validation; correlational or observational studies need to be clearly framed as such and must argue for their own conceptual significance.
 - Quantitative or computational methods are welcome; code/data availability expected.
-- STAR Methods required for Articles; shorter Report format has condensed methods that must still be complete.
+- STAR Methods is required for accepted papers in both formats, Articles and Reports; it is encouraged but not required at initial submission, when design and analysis must still be fully reported.
 - Interdisciplinary studies should be clearly accessible to the breadth of the readership; technical jargon from one subfield should be translated.
 
 ## Structure & house style
 
-- Two article formats: Article (full length, STAR Methods) and Report (shorter, for complete but focused results). Re-check current format definitions and limits.
-- STAR Methods required for Articles; key resources table for both formats.
-- Structured abstract; Cell Press "in brief" / highlights box.
+- Three original-research formats: Article (full length), Report (shorter, for complete but focused results), and Correspondence (very short).
+- STAR Methods with a key resources table applies to Articles and Reports alike.
+- The Summary is a single unstructured paragraph of 250 words or fewer. In a Report it also carries the essential background, with references cited in it, because the text opens directly with the results. Highlights and an eTOC blurb come at final submission.
 - Titles should be accessible to non-specialists while being scientifically precise; avoid over-specialized terminology in the title.
 - Figures should be self-explanatory to a generalist biologist; each figure panel should be labeled and the caption should enable interpretation without the text.
 - The introduction must make the biological question immediately engaging to a broad readership; the contribution is stated explicitly at the end.
-- Source data for all quantitative figures; data/code availability statement required.
+- A data and code availability statement is required; standardized datasets and original code must be deposited (code may go in the supplement) before acceptance.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search "Current Biology author information" on the Cell Press site and follow the current version.
-- Re-check article types (Article vs. Report vs. Correspondence), length and figure limits, and supplemental policy.
-- Confirm STAR Methods requirements for Articles and the condensed methods requirements for Reports.
+- Official author guidelines: https://www.cell.com/current-biology/information-for-authors (cell.com refuses automated reads; read 2026-12-27 as an archive snapshot of 2025-05-07 and a search rendering of the article-types page).
+- Verified essentials, as of those versions:
+  - Article: about 10 journal pages, roughly 5,000 words of main text, up to 7 display items. Report: about 6 pages, roughly 2,500 words, up to 4. Correspondence: two pages, about 1,000 words, 10 references, 1. Summary, STAR Methods, supplemental text, and references are excluded.
+  - Summary: 250 words or fewer. First submissions can be a single PDF without Highlights, eTOC blurb, or graphical abstract, but should stay close to the length and figure limits.
+  - The editors strongly encourage a presubmission inquiry by e-mail and usually reply within 24 hours. The graphical abstract is optional even in the final files.
+  - Hybrid; open access was listed at USD 7,030 (search rendering of https://www.cell.com/open-access).
+- Re-check these limits and the supplemental policy on the live article-types page.
 - Re-check animal ethics, human-subjects, and field-collection permits where applicable.
 - Verify data and code deposition requirements; field data should be deposited in appropriate repositories (Dryad, Zenodo, GenBank/SRA for sequencing).
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure requirements.
-- Confirm preprint policy and open-access/license options.
+- Preprints of the original submitted version are allowed, though the editors ask authors to contact them first; posting revised or published versions is not supported. Re-check open-access/license options.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
 
-- [ ] One sentence explaining why a biologist outside this specialty would find this result interesting.
+- [ ] One sentence stating the claim to general interest: why it matters to its field, or why biologists elsewhere would care.
 - [ ] The advance is complete: the central question is answered, not merely raised.
 - [ ] The title and abstract are accessible to a generalist biologist, not only to specialists.
 - [ ] Statistical power, replication, and study scope are appropriate to the claims.
-- [ ] STAR Methods / condensed methods and data/code deposition are prepared.
+- [ ] STAR Methods and data/code deposition are prepared.
 - [ ] The framing positions the advance in a way that connects to broader biological principles.
 
 ## Common desk-reject triggers
 
-- Advance is significant within a specialty but lacks a hook or implication for biologists outside it.
+- Advance is neither clearly important for its own field nor of evident interest to biologists more widely.
 - An incomplete story: the key biological question is partially addressed, with important controls or validations missing.
 - A descriptive field survey or biodiversity study without a conceptual advance.
 - Study belongs in a focused Cell Press journal (Neuron, Immunity, Cancer Cell, Developmental Cell) and was submitted to Current Biology to avoid that venue's higher bar — editors recognize this.

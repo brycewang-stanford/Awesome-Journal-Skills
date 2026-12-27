@@ -36,19 +36,26 @@ Joule is the Cell Press flagship for sustainable energy research, positioned at 
 
 ## Structure & house style
 
-- Joule follows the Cell Press format: main text, STAR Methods, and Supplementary Information; the STAR Methods section is the primary location for detailed protocols.
+- Joule's research-article format uses a "Methods" section, not STAR Methods, plus Supplemental Information; the key experimental procedures needed to understand the work belong in the main text.
+- Research articles and reports carry a "Context & scale" box for non-experts (1–2 paragraphs, at most 300 words) on implications, policy relevance, and scaling.
 - The introduction must state the energy problem, quantify the gap, identify the mechanistic or systems-level insight this paper contributes, and distinguish it from recent high-profile literature — not a generic background survey.
 - Device performance data must be presented with certified measurements (or clearly labeled as uncertified with appropriate caveats), full J-V or polarization curves, and EQE/stability plots as appropriate.
 - Figures: include a performance-benchmarking panel that places the result in the context of current best values in the literature; readers should immediately see where this result stands.
 - The Discussion must address scalability, cost trajectory, and remaining barriers to deployment — Cell Press/Joule expects authors to engage honestly with the gap between lab results and practical application.
-- Graphical abstract is mandatory and must convey the system (not just a molecule) and the performance advance.
+- A graphical abstract is part of the final submission files and must convey the system (not just a molecule) and the performance advance.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Joule author instructions" or "Cell Press submission guidelines" and follow the current version.
-- Re-check article-type options (Article, Report, Perspective, Review, Correspondence), word/figure limits, STAR Methods requirements, and SI scope.
-- Re-check graphical abstract specifications and "In Brief"/"Highlights" word limits.
+- Official author guidelines: https://www.cell.com/joule/information-for-authors and https://www.cell.com/joule/information-for-authors/article-types (Cell Press refuses automated reads; read 2026-12-27 as archive snapshots of 2025-08-05 and 2025-04-27).
+- Verified essentials, as of those dates:
+  - Research article: no rigid limits; typically 4,000 words, 3–5 figures, and 30 references. Report: typically up to 2,500 words and at most 4 display items.
+  - "Context & scale" box of at most 300 words in research articles, reports, reviews, and perspectives.
+  - Formatting rules apply at revision, not at first submission; presubmission inquiries are answered in 3–5 business days.
+  - Reviews and perspectives are generally commissioned, but short synopses are welcome.
+  - The open access fee was not confirmed, so check the live site. The review model was not visible in the snapshots.
+- Re-check article-type options (Research article, Report, Review, Perspective, Preview, Future Energy, Commentary), word/figure limits, Methods requirements, and SI scope.
+- Re-check graphical abstract specifications and the "Context & scale" word limit.
 - Confirm data and code availability requirements; deposition of raw device characterization data may be required.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure requirements.
 - For efficiency record claims, re-check Joule's certification and independent verification requirements.
@@ -61,7 +68,7 @@ Joule is the Cell Press flagship for sustainable energy research, positioned at 
 - [ ] Is the mechanism connecting structure/composition to performance established by direct characterization, not inferred from performance alone?
 - [ ] Does a benchmarking panel show where this result stands relative to current literature?
 - [ ] Does the Discussion explicitly address scalability, cost, and remaining barriers — not just claim future promise?
-- [ ] Are STAR Methods, graphical abstract, and supplementary data complete and self-consistent?
+- [ ] Are the Methods, Context & scale box, graphical abstract, and supplementary data complete and self-consistent?
 
 ## Common desk-reject triggers
 
@@ -88,6 +95,6 @@ Joule is the Cell Press flagship for sustainable energy research, positioned at 
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the paper provide full-cell performance, realistic stability, mechanistic evidence, and systems-level contextualization?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type / STAR Methods / graphical abstract / certification / data deposition / disclosures>
+[Official items to re-check] <article type / Methods / Context & scale / graphical abstract / certification / data deposition / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

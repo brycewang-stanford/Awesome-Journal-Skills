@@ -43,7 +43,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What ISS is.** The **ACM** Conference on **Interactive Surfaces and Spaces** — tabletops, large displays, and spatial interaction.
+- **What ISS is.** The **ACM** Conference on **Interactive Surfaces and Spaces** (formerly ITS, Interactive Tabletops and Surfaces) — tabletops, large displays, and spatial interaction.
+- **Publication model.** Full papers are reviewed through the **PACM HCI** journal's ISS track, in two rounds a year, and presented at the conference. No conference was held in 2025: for lack of host bids it was postponed to 2026, while the two PACM HCI rounds went ahead and accepted authors were invited to present at ISS 2026 (https://iss.acm.org/2025/).
 - **Real neighbors.** CHI, UIST, and TEI (tangible) — not crowdsourcing venues.
 - **Routing.** Surface/spatial-interaction here; broad HCI to CHI, systems/UI tech to UIST.
 
@@ -55,25 +56,30 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
-- Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
-- Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
+- Match the evidence to the contribution: controlled study, deployment, hardware/sensing characterization, toolkit, or design method.
+- Compare against established interaction techniques or setups, and report participants, tasks, apparatus and analysis in enough detail for HCI review.
+- Characterize the sensing/display setup (accuracy, latency, space, viewing and reach constraints) wherever it bears on the claim.
 - For ISS, the evidence must support the venue-specific signature: an interactive-surface paper where hardware, interaction technique, and user task fit are all visible.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory observations.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://iss.acm.org/
+- Official papers page, ISS 2027 (Banff, November 13-17, 2027): https://iss.acm.org/2027/authors/papers/ (read 2026-12-27: a placeholder with empty deadlines and no rules yet). Latest complete call, ISS 2026 (Turin, November 23-26, 2026): https://iss.acm.org/2026/authors/papers/ (read 2026-12-27).
+- Verified essentials from the ISS 2026 call (re-check when the 2027 text appears):
+  - Accepted papers are published in PACM HCI. Decisions are accept, minor revision, major revision (resubmit in a later round), or reject, with desk/quick rejects.
+  - No minimum or maximum length; 5-15 pages plus references are recommended (submit in single-column format), and typical papers are under 8,500 words.
+  - Anonymized submission with your own prior work cited in the third person, never blanked out; a brief ethics-review note is needed for studies with human subjects.
+  - Open access: no APC for ACM Open institutions, otherwise an APC unless waived (2026 subsidized rate $250 with an ACM/SIG member, $350 without; it applied to publications appearing in 2026 only). At least one author takes a full conference registration, charged separately.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Portal: PCS (`new.precisionconference.com`) for ISS 2026; round dates for 2027 were not published.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -87,15 +93,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Leaderboard-only novelty with weak explanation of why the method works.
-- Unclear data contamination, missing baselines, or evaluation that cannot be reproduced.
-- Claims about safety, fairness, health, or society without matching evidence and limitations.
+- A demo of a surface or space with no contribution to interaction knowledge.
+- A user study too small or poorly matched to the interaction claim.
+- Incomplete work, or a length out of proportion to the contribution.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving ISS reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses ISS's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ISS's bar, compare against `acm-chi-conference-on-human-factors-in-computing-systems` / `acm-symposium-on-user-interface-software-and-technology` / `acm-international-conference-on-tangible-embedded-and-embodied-interaction` / `acm-conference-on-designing-interactive-systems` / `ieee-international-symposium-on-mixed-and-augmented-reality`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

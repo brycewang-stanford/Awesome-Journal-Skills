@@ -37,13 +37,18 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The front end frames an IB theoretical problem and makes the cross-border dimension explicit from the start.
 - A strong JIBS paper states its contribution to IB theory and how the international element changes predictions.
 - Construct equivalence, country-level controls, and robustness are addressed; exhibits make cross-national comparisons legible.
-- JIBS often expects an explicit statement of the international/IB contribution; re-check current requirements for that and for any structured elements.
+- Substantial international-business content must be a primary focus under the editorial policy; the official guidelines read do not ask for a separate contribution statement, so make the case in the introduction.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of International Business Studies submission guidelines / author guidelines" and follow the current version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style, and any required statement of the international-business contribution.
+- Official author guidelines: https://link.springer.com/journal/41267/submission-guidelines (verified 2026-11-24 in the depth pack).
+- Verified essentials, as of 2026-11-24:
+  - Double-blind review: separate title page, and a manuscript that starts with an anonymized abstract page.
+  - About 10,000 words for strong contributions and about 7,000 for narrower ones, counting abstract, text, endnotes, and references but not tables and figures; Research Notes 4,000-6,000 words including everything. Much longer papers are returned without review.
+  - Abstract up to 200 words; 3-6 keywords, the first three from the JIBS list; APA references.
+  - Every submission needs an AI-use disclosure and a "comply or explain" data-sharing statement. No APC on the subscription route; optional open access USD 4,990.
+- For the full workflow install `jibs-skills`.
 - Re-check current open-science, data-availability, replication, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -53,7 +58,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] Cross-national measurement equivalence, sampling, and country-level confounds are addressed.
 - [ ] Distance/institutional constructs are carefully operationalized and theorized.
 - [ ] The institutional/cultural context is theorized, not just described.
-- [ ] Framing, references, anonymization, and any IB-contribution statement match the current JIBS guide.
+- [ ] Framing, references, anonymization, the AI-use disclosure, and the data-sharing statement match the current JIBS guide.
 
 ## Common desk-reject triggers
 
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is the cross-border dimension central and the IB contribution + rigor at JIBS's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / length / references / IB-contribution statement / open-science>
+[Official items to re-check] <submission system / length / references / AI-use disclosure / data-sharing statement>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

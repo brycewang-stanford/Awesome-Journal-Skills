@@ -9,7 +9,7 @@ Reproducibility is unusually load-bearing at SIGIR for two reasons. First, the v
 runs a dedicated track — split out of the former combined Resource & Reproducibility
 track in 2026 and renamed the **Reproducibility and Replicability Track** for SIGIR 2027
 (9 pages + references, double-anonymous, abstract February 4 / paper February 11, 2027;
-checked 2026-11-24) — so reproduction and replication studies are publishable
+checked 2026-12-27) — so reproduction and replication studies are publishable
 first-class work. Second, the
 field's own literature documents how often reported IR gains fail to replicate under
 matched tuning — reviewers of *regular* papers therefore read reproducibility signals

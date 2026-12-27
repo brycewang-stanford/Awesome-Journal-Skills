@@ -1,6 +1,6 @@
 ---
 name: modern-language-quarterly
-description: Use when targeting Modern Language Quarterly (MLQ) or deciding whether a literary-history manuscript fits this venue. Encodes the journal's literary-history fit, the historically grounded argument bar, periodization and change-over-time expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Modern Language Quarterly (MLQ) or deciding whether a literary-history manuscript fits this venue. Encodes the journal's literary-history fit, the historically grounded argument bar, periodization and change-over-time expectations, house style and anonymization checks, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Modern Language Quarterly (modern-language-quarterly)
@@ -31,7 +31,8 @@ author instructions.
 - Periodization and the conceptual work of literary-historical categories (the medieval, the early modern, the modern, and their boundaries).
 - Studies of literary change across an author's career, a movement, a national tradition, or a transnational current.
 - Reception, transmission, and the long histories of texts and reading practices.
-- Methodological essays on how literary history should be written, anchored in concrete cases.
+- Arguments about how literary history should be written, but only when carried by a concrete historical case;
+  the journal does not publish general theory.
 - Work in any period or language tradition where the argument is genuinely about historical change.
 
 ## Method & evidence bar
@@ -46,8 +47,9 @@ author instructions.
 ## Structure & house style
 
 - Scholarly essay developing a literary-historical argument; re-check current length expectations and essay types on the live guide.
-- Citation follows the journal's current humanities style; notes carry contexts, editions, qualification, and secondary debate.
-- Double-blind review: anonymize the manuscript (self-citations and acknowledgements) per current policy.
+- Accepted essays follow the MLQ style sheet; notes carry contexts, editions, qualification, and secondary debate.
+- Peer review runs through ScholarOne; the author page does not state the review model, so confirm
+  whether to anonymize (self-citations and acknowledgements).
 - Non-English quotations are given with translations per policy; textual and editorial references are precise.
 - Any reproduced material requires permissions and meets the journal's specifications.
 - Prose is argument-driven and legible across literary fields, not confined to one specialty.
@@ -55,9 +57,21 @@ author instructions.
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the Duke University Press anchors, then cite the current MLQ page you checked.
-- Search the live site for "Modern Language Quarterly submission guidelines" and follow the current version.
+- Official author guidelines: https://www.dukeupress.edu/modern-language-quarterly#ForAuthors
+  (read 2026-12-27); submission site https://mc04.manuscriptcentral.com/dup-mlq.
+- Verified essentials, as of that date:
+  - Essays "do not usually exceed 9,000 words, including notes".
+  - "General theory, historicist contextualizations, and self-contained close readings are not published."
+  - Initial submissions need not follow the MLQ style sheet, only professional norms and page numbers;
+    accepted essays do, in Word, with a 100-200 word abstract and a contributor's note of up to 60 words.
+    The style sheet builds on Chicago (18th edition) and sets a bracketed translation after a set-off
+    non-English quotation.
+  - The author page does not state the review model.
+  - Publisher-wide policy (https://www.dukeupress.edu/journals/journal-authors-editors/ethics-statement-for-journals,
+    read 2026-12-27): no simultaneous submission; no work substantially written by generative AI; other AI
+    use, funding and conflicts of interest are disclosed.
 - Re-check essay types, length expectations, and the abstract requirement.
-- Confirm the citation/style format and anonymization for double-blind review.
+- Confirm the review model and whether the manuscript must be anonymized.
 - Re-check the translation policy for non-English quotation and any permissions.
 - Re-check prior-presentation/preprint, simultaneous-submission, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -69,12 +83,13 @@ author instructions.
 - [ ] The essay engages literary-historical scholarship and debates about periodization and method.
 - [ ] Evidence for the trajectory is systematic rather than anecdotal, and alert to counter-cases.
 - [ ] Theory and close reading serve the historical demonstration rather than replacing it.
-- [ ] The manuscript is anonymized, follows current style, and has translations/permissions in hand.
+- [ ] Anonymization is settled with the journal, and the manuscript has translations/permissions in hand.
 
 ## Common desk-reject triggers
 
 - A formalist or close reading with no argument about historical change.
-- A theory-application essay indifferent to literary history or periodization.
+- General theory, a historicist contextualization, or a theory-application essay indifferent to literary
+  change or periodization.
 - A "history" asserted from one or two examples rather than a demonstrated trajectory.
 - No engagement with literary-historical scholarship or the method debates the essay enters.
 - Claims about origins or shifts out of proportion to the evidence, ignoring counter-cases.

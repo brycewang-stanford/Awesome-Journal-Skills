@@ -71,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.k-cap.org/
+- Official call, newest edition: https://easychair.org/cfp/k-cap-2027 (the organizers' EasyChair call; conference site https://www.k-cap.org/2027/; both read 2026-12-27). K-CAP 2027, the 14th, is at Carnegie Mellon University, Pittsburgh, September 13-15, 2027, co-located with NeSy 2027. No submission deadline was posted on either page.
+- K-CAP has run every two years, in odd years, since 2001, so do not plan around a 2028 edition unless one is announced.
+- Verified for K-CAP 2027 only:
+  - Full papers up to 8 pages including references and appendices; short papers up to 4 and visionary papers up to 2, both including references; ACM two-column proceedings template.
+  - Not double-blind: authors list names and affiliations.
+  - Full and short papers appear in the proceedings; generative-AI use must be acknowledged and documented.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: K-CAP 2027 uses EasyChair; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

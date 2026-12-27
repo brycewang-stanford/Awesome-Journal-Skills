@@ -11,10 +11,10 @@
 | **Publisher** | Elsevier |
 | **Founded** | 1971 |
 | **ISSN** | 0048-7333 (print) · 1873-7625 (online) |
-| **Frequency** | Monthly |
+| **Frequency** | 10 issues/year |
 | **Standing** | FT50 |
 | **Official** | [sciencedirect.com](https://www.sciencedirect.com/journal/research-policy) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`research-policy`](../English-SocialScience-Journal-Skills/skills/research-policy/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

@@ -1,23 +1,23 @@
 ---
 name: the-philosophical-review
-description: Use when targeting The Philosophical Review or deciding whether an analytic philosophy manuscript fits this venue. Encodes the journal's fit, the argument-rigor and originality bar, dialectical-engagement expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting The Philosophical Review or deciding whether an analytic philosophy manuscript fits this venue. Encodes the journal's fit, the argument-rigor and originality bar, dialectical-engagement expectations, house style and triple-blind review norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # The Philosophical Review (the-philosophical-review)
 
 ## Journal positioning
 
-The Philosophical Review is one of the most selective generalist journals in analytic
-philosophy, publishing full-length articles of the highest quality across all core
-areas — metaphysics, epistemology, philosophy of mind and language, ethics, and the
-history of philosophy treated philosophically. Its defining expectation is a
-**rigorous, original argument** that advances a live debate: a clearly stated thesis,
-a valid and carefully defended line of reasoning, and decisive engagement with the
-strongest opposing positions. A competent survey, a small variation on a known move,
-or a paper that does not engage the best objections is a poor fit. This skill is a
-**fit / venue-selection / re-framing** aid. It does not replace the journal's current
-submission guidelines. Before submitting, re-check the live Philosophical Review author
-instructions.
+The Philosophical Review, a quarterly published by Duke University Press and edited by the
+faculty of the Sage School of Philosophy at Cornell University, is one of the most selective
+generalist journals in analytic philosophy, publishing full-length articles of the highest
+quality across all core areas — metaphysics, epistemology, philosophy of mind and language,
+ethics, and the history of philosophy treated philosophically. Its defining expectation is a
+**rigorous, original argument** that advances a live debate: a clearly stated thesis, a
+valid and carefully defended line of reasoning, and decisive engagement with the strongest
+opposing positions. A competent survey, a small variation on a known move, or a paper that
+does not engage the best objections is a poor fit. This skill is a **fit / venue-selection /
+re-framing** aid. It does not replace the journal's current submission guidelines. Before
+submitting, re-check the live Philosophical Review author instructions.
 
 ## When to trigger
 
@@ -55,14 +55,15 @@ instructions.
 
 ## Structure & house style
 
-- Full-length analytic article with a sustained argument; re-check current length
-  expectations and article types on the live guide.
+- Full-length analytic article with a sustained argument; there is no set maximum, but
+  papers over 15,000 words are discouraged.
 - The thesis and roadmap appear early; sections build the argument step by step;
   objections-and-replies are integral, not appended.
-- Citation follows the journal's current style (typically author-date with a reference
-  list); footnotes carry qualifications and secondary dialectic.
-- Double-blind review: anonymize the manuscript (self-citations and acknowledgements)
-  per current policy.
+- Accepted papers must conform to The Chicago Manual of Style (18th ed.), with a separate
+  list of works cited giving full author names; footnotes carry qualifications and secondary
+  dialectic.
+- Triple-blind review: editors do not learn the author's identity until a final decision, so
+  anonymize self-citations and acknowledgements.
 - Prose is precise and economical; technical apparatus is used only where it earns its
   keep.
 
@@ -71,10 +72,19 @@ instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the press/society anchors, then
   cite the current Philosophical Review page you checked.
-- Search the live site for "The Philosophical Review submission guidelines" and follow
-  the current version.
-- Re-check article types, length expectations, and the abstract requirement.
-- Confirm the citation/style format and anonymization for double-blind review.
+- Official author guidelines:
+  https://read.dukeupress.edu/the-philosophical-review/pages/Submission_Guidelines (live press page
+  refused automated reading on 2026-12-27; read as the archive snapshot of 2026-07-22). Submit at
+  https://philosophicalreview.org.
+- Verified essentials, as of that snapshot:
+  - No set maximum length, but more than 15,000 words, including abstract, references, and footnotes,
+    is discouraged; put an abstract of about 150 words and a word count at the top.
+  - PDF only: Word, RTF, and LaTeX files are not accepted.
+  - One submission at a time, and one per twelve months, per corresponding author; concurrent
+    submission to another journal brings a five-year ban.
+  - Unsolicited book reviews are not accepted.
+- Re-check the length guidance and the abstract requirement.
+- Confirm the citation format and anonymization for triple-blind review.
 - Re-check the journal's policy on prior presentation/preprints, simultaneous
   submission, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions

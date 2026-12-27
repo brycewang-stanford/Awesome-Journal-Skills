@@ -1,31 +1,36 @@
 ---
 name: iccv-supplementary
-description: Use when planning or auditing ICCV supplementary material under the same-day paper-plus-supplement deadline, covering what moves out of the 8-page body, parallel production of videos and code from February onward, double-blind hygiene inside the archive, and making depth material navigable for reviewers who choose to open it.
+description: Use when planning or auditing ICCV supplementary material against its own deadline one week after the paper (March 18, 2027 AoE for ICCV 2027), covering what moves out of the page-limited body, parallel production of videos and code from February onward, double-blind hygiene inside the archive, and making depth material navigable for reviewers who choose to open it.
 ---
 
 # ICCV Supplementary Material
 
-Since the 2025 cycle, ICCV collects the supplement **at the paper deadline** —
-one upload event in early March (March 7, 2025, 11:59pm HST; announced as a
-deliberate process change that also shortened the decision timeline). That
-single scheduling fact rewrites supplement strategy: there is no packaging week
-after the paper freezes, so the supplement is a parallel product with its own
-owner from February, or it is a casualty.
+**ICCV 2027 gives the supplement its own deadline: March 18, 2027 AoE, one week after the
+paper (March 11, 2027 AoE)** (Call for Papers, checked 2026-12-27). That reverses ICCV
+2025, which collected both on the same day. The week helps with packaging; it does not make
+the supplement an afterthought, because the paper that points into it is already frozen.
+The ICCV 2027 Author Guidelines were not yet available on that date, so size, format and
+content rules are open; content rules below are ICCV 2025's.
 
-## What the same-day rule changes in practice
+## How to use the extra week
 
-| Old two-deadline habit | Same-day reality |
+| Do before March 11 (paper freeze) | Leave for March 11-18 |
 |---|---|
-| "Ship the paper, then render videos next week" | Videos render while the paper is still being edited — reserve machines for both |
-| Supplement absorbs deadline-night leftovers | Anything unfinished at the deadline simply does not exist for reviewers |
-| Code scrubbed after the PDF freezes | Identity scan runs on paper *and* archive the same night |
-| Supplement pointers checked at leisure | "See Suppl. C" written on deadline day points at a section that must already exist |
+| Fix the supplement's section list and numbering, since the PDF cites them | Final video renders and compression |
+| Have every number the paper quotes from the supplement final | Formatting, index page, cross-reference check against the frozen PDF |
+| Draft proofs and full ablation tables | Code scrub, clean-machine test, archive identity scan |
+| Decide what the body must carry on its own | Upload early, download, and re-open the archive |
+
+Do not use the week to add a new method variant or headline result that the paper does not
+report. ICCV 2025 barred it outright: the supplement could not include results from an improved
+version of the method, or an updated or corrected copy of the submission PDF. The 2027 wording
+is not published yet; assume the same.
 
 Practical rule: the supplement's content list is frozen when the paper's section
 structure freezes (about two weeks out), and from then on the archive only
 *executes* that list.
 
-## Division of labor with the 8 pages
+## Division of labor with the body (8 pages in ICCV 2025; 2027 limit not published yet)
 
 The body must stand alone for a reviewer who never opens the archive; the
 supplement rewards the reviewer who does. Sort content by the question it
@@ -55,7 +60,7 @@ The archive is reviewed under full double-blind rules, and archives leak
 differently than PDFs:
 
 ```bash
-# Same-night sweep across the whole supplement
+# Pre-upload sweep across the whole supplement
 unzip -l supplement.zip | grep -viE '^\s*(Archive|Length|----)' | grep -iE 'user|home|<labname>' 
 ffprobe -v quiet -show_format videos/main_comparison.mp4 | grep -i 'artist\|author\|comment'
 grep -rniE 'wandb|slurm|/nfs/|@(gmail|edu)' code/ --include='*.py' --include='*.yaml' | head
@@ -106,15 +111,15 @@ and no page of the paper.
 3. Videos that only play in one player — test the archive on a machine that
    never touched your toolchain.
 4. A 300 MB gallery where 30 MB of curated depth would review better — size
-   limits for 2025 were not verifiable (待核实), so design for a strict cap.
+   limits for 2025 were not verifiable and 2027's are not published (待核实), so design
+   for a strict cap.
 5. Third-party assets carrying their authors' watermarks into your anonymous
    archive.
 
 ## Reverify each cycle
 
-- Whether the unified deadline persists in 2027 or the supplement regains its
-  own date.
-- Size caps and permitted formats (待核实 even for 2025).
+- The March 18, 2027 AoE date on the live Dates page.
+- Size caps and permitted formats (待核实 for 2027, and even for 2025).
 - Any change to the do-not-cite-your-repo wording.
 
 ## Output format

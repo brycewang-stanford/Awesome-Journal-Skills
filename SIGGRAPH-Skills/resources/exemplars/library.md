@@ -15,7 +15,7 @@
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent results, metrics, or timing numbers — read the original on ACM DL before
-> citing anything. For SIGGRAPH-specific policy, the dual-track model, and the cycle calendar, see
+> citing anything. For SIGGRAPH-specific policy, the acceptance model, and the cycle calendar, see
 > [`../official-source-map.md`](../official-source-map.md).
 
 ---

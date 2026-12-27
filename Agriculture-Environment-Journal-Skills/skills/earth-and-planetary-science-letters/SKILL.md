@@ -12,9 +12,10 @@ journal for **quantitative research on the physical and chemical processes of th
 other planets**. The defining expectation is a process-oriented, quantitatively rigorous
 advance — in geochemistry, geophysics, geodynamics, petrology and mineral physics, planetary
 processes, or paleoclimate/paleoceanography proxy science — that is significant to a wide
-earth- and planetary-science readership rather than to one specialty alone. Despite the
-"Letters" name, EPSL favors complete, self-contained articles in which the data, modeling,
-and interpretation jointly support a generalizable mechanism; a purely descriptive regional
+earth- and planetary-science readership rather than to one specialty alone. EPSL
+publishes concise, high-impact "Letters" (main text up to 6,500 words) and discourages companion
+papers, so the data, modeling, and interpretation must jointly support a generalizable mechanism in
+one self-contained paper; a purely descriptive regional
 report, a method note with no process payoff, or a result of interest only to a narrow
 sub-field is a weak fit. This skill is a **fit / venue-selection / re-framing** tool. It
 does not replace the journal's current author guidance. Before submitting, re-check the live
@@ -26,7 +27,7 @@ EPSL / Elsevier author instructions and data policy.
   planetary-science paper.
 - A regional geochemical or geophysical study must be re-framed into a transferable
   process or mechanism of broad interest.
-- The author is choosing between EPSL (longer quantitative process article) and `geology`
+- The author is choosing between EPSL (quantitative process Letter of up to 6,500 words) and `geology`
   (short, high-immediacy GSA letter).
 - The author needs EPSL's broad-interest significance bar and quantitative evidence
   expectations.
@@ -62,8 +63,8 @@ EPSL / Elsevier author instructions and data policy.
 
 ## Structure & house style
 
-- Elsevier article format; EPSL is article-length and self-contained despite the "Letters"
-  name — re-check current article types and length on the live guide.
+- Elsevier article format; Letters are concise but self-contained. Frontiers papers are by
+  editor invitation.
 - The introduction must state the earth/planetary-science gap and the broad-interest
   contribution, not merely describe a field area or sample set.
 - Figures should be quantitative and load-bearing (data with uncertainty, model–data
@@ -78,8 +79,21 @@ EPSL / Elsevier author instructions and data policy.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier/EPSL anchors, then cite
   the current EPSL page you checked.
-- Search the live site for "Earth and Planetary Science Letters guide for authors" and
-  follow the current Elsevier version.
+- Official author guidelines: <https://www.sciencedirect.com/journal/earth-and-planetary-science-letters/publish/guide-for-authors>
+  (taken from the EPSL depth pack's source map, verified 2026-12-27 through search renderings because the
+  live page refuses automated reading).
+- Verified essentials, as of that date; confirm each on the live page:
+  - Main text at most 6,500 words, introduction to conclusion; figures and tables together at most 10;
+    references at most 70. Abstract at most 250 words; 1 to 7 keywords.
+  - Highlights are required: 3-5 bullets, at most 85 characters each, in a separate file.
+  - Single-anonymized review, typically at least two reviewers.
+  - Data must be deposited, cited and linked, or the reason for not sharing stated; competing interests are
+    always declared.
+  - Hybrid journal: optional open access costs USD 4,000 / EUR 3,650 / GBP 3,200 before tax on
+    Elsevier's price list of 2 December 2026
+    (<https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx>);
+    another Elsevier page showed USD 4,440, so check the live figure.
+  - For the full workflow install `epsl-skills`.
 - Re-check article types, abstract/format expectations, and length/figure expectations.
 - Confirm the **research-data policy**: deposit data/code in a FAIR repository or provide
   machine-readable data tables, and cite them appropriately.

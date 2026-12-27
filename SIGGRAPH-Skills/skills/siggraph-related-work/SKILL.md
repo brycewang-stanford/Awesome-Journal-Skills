@@ -60,12 +60,15 @@ Graphics ideas migrate across venues; attribute precisely:
 
 ## Self-positioning and blinding
 
-SIGGRAPH Technical Papers review is **double-blind** (2026 call, re-verified 2026-11-24). Cite your
+SIGGRAPH Technical Papers review is **double-blind** (SIGGRAPH 2027 call, re-verified 2026-12-27). Cite your
 own published work in the third person, never "our previous system X". Overlapping work of yours
 that is under review elsewhere is cited anonymously and uploaded as anonymous supplemental; a public
 arXiv version of *this* paper is not cited at all but listed in the form's hidden "Prepublication"
 field. You need not compare against recent non-peer-reviewed preprints, but must cite those that
-inspired you.
+inspired you. Papers published after **14 December 2026** are generally not held against a SIGGRAPH 2027
+submission for missing comparisons (the reviewer instructions still print 31 October 2026), and a
+comparison cannot be required to work without public code or data. Never cite what you have not checked:
+a non-existent reference is a desk reject.
 
 ## Anti-patterns
 

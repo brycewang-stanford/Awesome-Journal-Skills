@@ -17,7 +17,8 @@ modeling. The defining expectation is a generalizable method, model, or theorem 
 a new formulation, a proven property, a new estimator or algorithm with
 analytical justification — not an applied case study that uses existing methods.
 A well-executed empirical application with no methodological novelty belongs in
-Part A; this skill is a **fit / venue-selection / re-framing** tool. It does not
+Part A, although the editors' author guide also admits an innovative application that
+uses state-of-the-art methods. This skill is a **fit / venue-selection / re-framing** tool. It does not
 replace the journal's current official author guidelines. Before submitting,
 re-check the live Transportation Research Part B Guide for Authors.
 
@@ -69,8 +70,8 @@ re-check the live Transportation Research Part B Guide for Authors.
 - Standard methodological-article structure: precise problem formulation,
   model/method development, analytical results (propositions/theorems with
   proofs), and numerical experiments; Part B publishes full-length methodological
-  articles, so route applied or short pieces elsewhere and re-check current article
-  types on the live guide.
+  articles, so route applied or short pieces elsewhere. The editors ask for a high
+  ratio of knowledge value to length.
 - The introduction motivates the methodological gap in the transportation
   literature, not the policy importance of a corridor or city.
 - Notation must be standard and consistent; the formulation is stated precisely
@@ -86,11 +87,24 @@ re-check the live Transportation Research Part B Guide for Authors.
   and `../../resources/official-source-map.md`; start from the Elsevier anchors,
   then cite the current Transportation Research Part B Guide for Authors page you
   checked.
-- Search the live site for "Transportation Research Part B guide for authors" and
-  follow the current Elsevier/Editorial Manager version; confirm you are targeting
-  Part B (Methodological), not Part A/C/E.
-- Re-check article types, length expectations, and structured-abstract or
-  highlights requirements if applicable.
+- Official author guidelines:
+  https://www.sciencedirect.com/journal/transportation-research-part-b-methodological/publish/guide-for-authors
+  (ScienceDirect refuses automated reading; checked 2026-12-27 through an archive snapshot
+  of 2024-02-24). Confirm you are targeting Part B (Methodological), not Part A/C/E.
+- Verified essentials, with the date of each source:
+  - Single-anonymized review; a single Word or PDF file with no strict formatting is
+    enough at first submission, and editable source files are required at revision
+    (LaTeX preferred for equation-heavy papers) (2024-02-24).
+  - Highlights are mandatory: 3 to 5 bullets of at most 85 characters; at most 6
+    keywords (2024-02-24). That snapshot asks for a concise, factual abstract without
+    giving a word limit; check the live guide for one.
+  - The guide snapshot states no page or word limit. The editors' supplementary author
+    guide (https://www.elsevier.com/__data/promis_misc/transportation-01080409.docx,
+    archive snapshot of 2022-07-07) asks for text of at least 12 points, a clear
+    statement of contributions, and a revision within 75 days; it says resubmissions of
+    rejected papers are generally not accepted.
+  - No publication fee on the subscription route; open access is USD 3,460 before tax
+    (journal homepage, archive snapshot of 2026-10-17).
 - Confirm data/code availability expectations for numerical experiments and any
   benchmark-instance sharing policy.
 - Re-check competing-interests, funding, author-contribution (CRediT), and AI-use

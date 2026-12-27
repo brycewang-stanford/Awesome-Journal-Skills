@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: speech recognition, synthesis, paralinguistics, spoken dialogue, audio-language modeling, and speech resources.
 - Distinctive fingerprint for reviewer calibration: speech, recognition, synthesis, paralinguistics, spoken, dialogue, audio-language, modeling, resources, venue-specific, contribution, processing, isca-archive.
-- Official anchor domain: www.isca-archive.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor: the per-edition site (https://interspeech2027.org/ for 2027). www.isca-archive.org is the open-access proceedings archive, not the source of the call. Quote annual rules only after opening the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -42,43 +42,51 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Closest roster neighbors to compare before final routing: `joint-international-conference-on-
   computational-linguistics-language-resources-and-evaluation` (LREC-COLING), `starsem-
   conference-on-computational-semantics` (*SEM), `ieee-automatic-speech-recognition-and-
-  understanding-workshop` (ASRU), `ieee-spoken-language-technology-workshop` (SLT). Break ties
+  understanding-workshop` and `ieee-spoken-language-technology-workshop` (ASRU and SLT, merged
+  into IEEE ASLI from 2027). Break ties
   by contribution type, evidence shape, reviewer community, and the current official CFP from
-  www.isca-archive.org.
+  the edition site (interspeech2027.org for 2027).
 
 ## What distinguishes this venue from its closest siblings
 
 - **What Interspeech is.** The **ISCA** flagship — the broadest **speech** conference (ASR, TTS, speaker, prosody, spoken-language processing).
-- **vs ASRU / SLT.** ASRU (IEEE) is a biennial **ASR-and-understanding** workshop; SLT (IEEE) is a biennial **spoken-language-technology** workshop — both narrower and smaller than Interspeech.
+- **vs ASLI (formerly ASRU / SLT).** ASRU (**ASR and understanding**) and SLT (**spoken-language technology**) were smaller, narrower IEEE workshops. From 2027 they are one conference, IEEE ASLI, with a wider audio scope; how it will compare with Interspeech is not yet known.
 - **vs ICASSP.** ICASSP is the broad signal-processing flagship; Interspeech is speech-science-and-technology-centered.
 
 ## INTERSPEECH-specific routing detail
 
 - Prefer INTERSPEECH when the contribution is speech science or technology: recognition, synthesis, spoken dialogue, phonetics, paralinguistics, audio-language modeling, or speech evaluation.
-- Route workshop-scale spoken-language technology to SLT, text retrieval campaigns to TREC, and non-speech NLP to ACL/EMNLP/NAACL.
+- Consider IEEE ASLI for spoken-language technology, and route text retrieval campaigns to TREC, and non-speech NLP to ACL/EMNLP/NAACL.
 - INTERSPEECH evidence should make speech modality, corpora, speaker/language variation, acoustic conditions, metrics, and perceptual or linguistic analysis explicit.
 
 ## Method & evidence bar
 
-- Use task-appropriate baselines, multiple datasets or languages when the claim is broad, and error analysis that explains model behavior.
-- For LLM work, control for data leakage, prompt sensitivity, evaluation contamination, and human-evaluation reliability.
-- For resources, document annotation, licensing, demographics, quality control, and intended use.
+- Use speech baselines and metrics that fit the area: error rate for recognition, equal error rate for speaker work, controlled listening tests for synthesis, statistical models with speaker and item effects for phonetics.
+- Keep speakers apart between training and test, and report results by language, accent, noise, or recording condition when the claim depends on them.
+- For audio-language and generative models, check pretraining overlap with the test corpora, and pair automatic scores with human listening where perception is the claim.
+- For speech resources, document speakers, elicitation, recording setup, transcription, consent, and licensing.
 - For INTERSPEECH, the evidence must support the venue-specific signature: a speech paper with audio-specific evaluation, datasets, and error analysis beyond text NLP.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- State the language phenomenon, task, or system behavior before the model name.
-- Connect examples to measured errors; reviewers dislike anecdotal examples presented as evidence.
+- State the speech phenomenon, task, or listener outcome before the model name.
+- Use spectrograms, samples, and transcripts to explain a measured result, not in place of one.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.isca-archive.org/
+- Official call: https://interspeech2027.org/calls/call_for_papers/ and https://interspeech2027.org/for_authors/prepare-a-submission/ (both read 2026-12-27).
+- **Interspeech 2027:** São Paulo, Brazil, August 29 - September 2, 2027. Portal opens January 19, 2027; paper submission February 9; paper update February 16; rebuttal April 13-20; notification June 2.
+- **Length:** regular papers up to 4 two-column pages plus 2 pages for the generative-AI disclosure, references, and acknowledgments; Long Papers up to 8 plus 2, with targeted acceptance below 30%. The same work may not go to both tracks.
+- **Format:** the 2027 paper kit is posted and is LaTeX only; there is no Word template, and not using the kit is a desk rejection. A `.bib` file with all references goes in with the PDF.
+- **Required statement:** a "Generative AI Use Disclosure" section before the references, whether or not AI was used; leaving it out is a desk rejection.
+- **Review and limits:** double-blind, with no anonymity period for preprints; at most two papers per person as first author, counted across the Main and Industry Tracks (https://interspeech2027.org/for_authors/submission-policy/). If any co-author meets ISCA's reviewer criteria, at least one must review. Papers entirely written by AI or citing non-existent references are desk-rejected. Accepted papers are presented in person.
+- Accepted papers appear in the open ISCA Archive under CC BY-NC 4.0 (https://isca-speech.org/ISCA-Archive-licence), and each must be covered by one co-author's full registration. For the full workflow install `interspeech-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: the 2027 site names CMT, but the submission link was not live yet when read on 2026-12-27.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -92,15 +100,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Evaluation that is only a prompt table or cherry-picked generation examples.
-- Missing dataset documentation, licensing, or annotation reliability.
-- Claims of general language understanding from narrow English-only benchmarks.
+- A text NLP paper whose speech input makes no difference to the method or the findings.
+- Perceptual quality claims without a described listening test, or with automatic scores only.
+- The verified 2027 desk-rejection grounds: no Generative AI Use Disclosure, not using the paper kit, non-existent references, or a paper written entirely by AI.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving INTERSPEECH reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses INTERSPEECH's bar, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `european-chapter-of-the-association-for-computational-linguistics`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses INTERSPEECH's bar, compare against `ieee-international-conference-on-acoustics-speech-and-signal-processing` / `ieee-automatic-speech-recognition-and-understanding-workshop` / `ieee-spoken-language-technology-workshop` (or `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` when text rather than speech carries the claim). Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

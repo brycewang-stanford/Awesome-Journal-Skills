@@ -21,8 +21,11 @@ that a broad program committee can evaluate quickly.
   version.
 - Include an ethics or broader-impact statement when sensitive data, high-stakes deployment,
   safety, discrimination, privacy, consent, copyright, or societal harm is plausible.
-- Treat LLM assistance conservatively. Style polishing may be acceptable in some cycles, but
-  LLM-written manuscript text, fake citations, or unverified claims can trigger rejection.
+- Write the text yourselves. IJCAI 2027 allows AI to polish wording, not to generate the
+  initial text, and authors must check every reference against the work it cites.
+- If AI helped with proofs, code, experiments or analysis, label those parts and write a short
+  "Use of AI" statement (tools, use, how checked). It may sit on the reference pages, so it
+  need not cost body space.
 
 ## Writing for a cross-subfield committee
 

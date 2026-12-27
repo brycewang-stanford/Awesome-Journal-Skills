@@ -1,6 +1,6 @@
 ---
 name: philosophy-and-public-affairs
-description: Use when targeting Philosophy & Public Affairs or deciding whether an applied/political-moral philosophy manuscript on a matter of public concern fits this venue. Encodes the journal's fit, the rigorous-argument and public-significance bar, dialectical-engagement expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Philosophy & Public Affairs or deciding whether an applied/political-moral philosophy manuscript on a matter of public concern fits this venue. Encodes the journal's fit, the rigorous-argument and public-significance bar, dialectical-engagement expectations, house style and triple-blind norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Philosophy & Public Affairs (philosophy-and-public-affairs)
@@ -13,7 +13,10 @@ bioethics, the environment, and questions of policy. Its defining expectation is
 original argument** that genuinely bears on a problem people outside academic philosophy care
 about: a clearly stated thesis, a valid and carefully defended line of reasoning, and head-on
 engagement with the strongest opposing positions, while remaining tethered to the real
-practical or political question. It is the applied/political-moral counterpart to Ethics, which
+practical or political question. The previous editorial team resigned in 2024 and founded *Free & Equal: A Journal of Ethics and
+Public Affairs* (Open Library of Humanities, diamond open access); Philosophy & Public Affairs continues
+at Wiley under editor-in-chief Jason Brennan, so older accounts of its editorial practice may not
+apply. It is the applied/political-moral counterpart to Ethics, which
 ranges more widely into moral theory and metaethics; choose between them by whether the center
 of gravity is a public-affairs problem or a question of moral theory. Abstract theory with no
 public stake, or opinion with no argument, is a poor fit. This skill is a **fit /
@@ -60,8 +63,9 @@ guidelines. Before submitting, re-check the live Philosophy & Public Affairs aut
   a public problem; re-check current length expectations and article types on the live guide.
 - Thesis and roadmap appear early; sections build the argument step by step; objections-and-replies
   are integral, not appended.
-- Citation follows the journal's current style; footnotes carry qualifications and secondary dialectic.
-- Double-blind review: anonymize the manuscript (self-citations and acknowledgements) per current policy.
+- Chicago-style footnotes hold all bibliographic information, along with qualifications and secondary
+  dialectic.
+- Triple-blind review (the editor-in-chief does not know the author either): anonymize the manuscript (self-citations and acknowledgements) per current policy.
 - Prose is precise and accessible, keeping the practical stake visible to readers beyond the
   immediate sub-area.
 
@@ -70,10 +74,19 @@ guidelines. Before submitting, re-check the live Philosophy & Public Affairs aut
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the press/society anchors, then cite the
   current Philosophy & Public Affairs page you checked.
-- Search the live site for "Philosophy and Public Affairs submission guidelines" (Wiley) and follow
-  the current version.
+- Official author guidelines: https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html
+  (the live page refuses automated reads; read 2026-12-27 in the archive snapshot of 2024-07-17, whose text
+  is dated 2023-11-11 and predates the current editors; a search rendering of the page on 2026-12-27 gave the
+  same word limits, but confirm every item on the live page).
+- Verified essentials, as of that snapshot:
+  - Submissions of up to 12,000 words preferred, and longer ones may be returned unreviewed; Letters up to
+    4,000; review essays about 7,000-9,000. Abstract of up to 200 words.
+  - Triple-blind review: keep identifying details out of the text and acknowledgements. A
+    conflict-of-interest statement and the submitting author's ORCID iD are required.
+  - Free-format first submission; Chicago-style footnotes carry all references at revision.
+  - Rejected papers may not be resubmitted without an invitation. Open access is optional, for a charge.
 - Re-check article types, length expectations, and the abstract requirement.
-- Confirm the citation/style format and anonymization for double-blind review.
+- Confirm the citation/style format and anonymization for triple-blind review.
 - Re-check the journal's policy on prior presentation/preprints, simultaneous submission, and
   AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -99,6 +112,8 @@ guidelines. Before submitting, re-check the live Philosophy & Public Affairs aut
 ## Re-routing decision
 
 - Moral-theoretical or metaethical center of gravity → `ethics`.
+- Same subject matter, diamond open access, or the pre-2024 editorial team → Free & Equal
+  (https://freeandequaljournal.org/; no profile in this bundle).
 - Equally strong generalist article with broad philosophical reach → `the-philosophical-review` / `nous` / `the-journal-of-philosophy`.
 - Broad philosophy, especially in the UK tradition → `mind`.
 - Short, focused normative argument or counterexample → `analysis`.

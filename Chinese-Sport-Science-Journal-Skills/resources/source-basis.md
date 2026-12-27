@@ -6,7 +6,7 @@ from an "Other" entry inside `Chinese-SocialScience-Journal-Skills` to its own
 first-class discipline bundle. It is a positioning and re-framing aid, **not** a
 static substitute for any journal's live author instructions.
 
-For per-journal starting queries, use `official-source-map.md` in this directory.
+For each journal's official guideline page and how far it was read, use `official-source-map.md` in this directory.
 
 ## What this bundle covers (and why these venues)
 
@@ -21,10 +21,11 @@ gives each one a self-contained skill:
 - **Comprehensive sport-university journals.** The学报 of Beijing, Shanghai,
   Chengdu, Wuhan, Xi'an, Shenyang and Tianjin sport universities — each broadly
   comprehensive across sport science, with house tilts noted in the skills (e.g.
-  Chengdu's strength in sport history / ethnic traditional sport; Tianjin's tilt
-  toward exercise/human movement science; Shanghai's social-science strength).
+  Chengdu's strength in sport history / ethnic traditional sport; Tianjin's
+  2026 issues, mostly sport social science with some training theory; Shanghai's social-science strength).
 - **Humanities / social-science leaning.** 《体育学刊》 (school PE and sport
-  humanities, South China Normal University), 《体育学研究》 (sport social science
+  humanities, co-hosted by South China University of Technology and South China
+  Normal University), 《体育学研究》 (sport social science
   and theory, Nanjing Sport Institute), and 《体育与科学》 (reflective,
   interdisciplinary, theory-forward sport studies, Jiangsu).
 
@@ -40,13 +41,14 @@ field; and the ethics / human-subjects / reporting expectations that apply to th
 natural-science path. CSSCI 体育学 membership itself is treated as a stable
 positioning fact, but is **re-verifiable** against the current CSSCI list.
 
-## What each profile deliberately does NOT assert
+## What each profile does and does not assert
 
-To stay correct over time, every profile **omits volatile facts** and defers them
-to the official-submission checklist instead of stating a number:
+Length limits, abstract and keyword counts, review mode and fees appear only in a
+profile's official-submission checklist, with the official page and the date it was
+read. The other limits still hold for every profile:
 
 - No impact factors, CiteScores, acceptance rates, or "ranked #N" claims.
-- No ISSNs, exact word/figure limits, APC amounts, column names, or editor names.
+- No ISSNs or editor names.
 - No fabricated citations (literatures are referred to generically).
 
 ## Operational rule for every journal skill

@@ -30,6 +30,17 @@ Use cs-ai-conference-workflow to route my paper to the right CS/AI conference, t
 
 ## Official-Source Discipline
 
-Conference policies change every year. These skills intentionally avoid hard-coding volatile page limits, deadlines, chair names, fees, locations, and acceptance rates. Before submission, always re-check the current official CFP, author kit, submission portal, ethics policy, AI-use policy, artifact/code policy, rebuttal instructions, and camera-ready requirements.
+Conference policies change every year. The profiles record some rules and dates from the newest official edition found on 2026-12-27; treat them as a record of that edition, not as standing rules. Before submission, always re-check the current official CFP, author kit, submission portal, ethics policy, AI-use policy, artifact/code policy, rebuttal instructions, and camera-ready requirements.
+
+Of the 155 venues, 146 were read directly on their official pages, 7 mainly through archived copies, and 2 only through search-engine renderings.
+
+Skill names stay the same even where a venue has changed:
+
+- HCOMP is now an ACM conference with a new name (Human-AI Complementarity and Alignment).
+- USENIX ATC ended after 2025 and continues as the ACM SIGOPS ATC.
+- ASRU and SLT merge into IEEE ASLI from 2027.
+- LREC-COLING was a joint event in 2024 only; LREC and COLING are separate again.
+- NAACL now stands for the Nations of the Americas Chapter of the ACL.
+- PacificVis now calls itself a conference, not a symposium.
 
 See `resources/conference-roster.md` and `resources/official-source-map.md`.

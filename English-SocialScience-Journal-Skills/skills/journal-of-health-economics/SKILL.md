@@ -23,6 +23,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Healthcare markets, provider and hospital behavior, competition, and pricing.
 - Health insurance: design, selection, moral hazard, and reform evaluation.
 - Health behaviors and the production of health (risky behaviors, prevention, addiction).
+- Results must matter outside narrow geographic boundaries. Papers of any length are considered, and short papers are encouraged.
 - Health policy and program evaluation, mortality/morbidity outcomes, and the economics of long-term care and aging.
 
 ## Method & evidence bar
@@ -36,15 +37,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the health-economics question, the data, the identification/structure, and the headline result early, and says why it matters for health markets or policy.
 - Position against the relevant health-economics literature; "first to study X in healthcare setting Y" is not a contribution without an advance.
-- Uses an unstructured abstract and JEL codes; an online appendix carries robustness, heterogeneity, and data detail.
+- Uses an abstract of at most 250 words and 1-7 keywords; whether JEL codes are still required could not be verified. An online appendix carries robustness, heterogeneity, and data detail.
 - Exhibits report interpretable magnitudes and transparent identification (event studies, balance, first stages), not only point estimates.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Health Economics guide for authors / submission guidelines" and follow the current Elsevier version.
-- Re-check formatting, abstract/JEL requirements, anonymization, and figure/table standards on the submission system.
-- Re-check the current data and code availability / replication policy and any ethics/IRB and data-use disclosures for health data.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-health-economics/publish/guide-for-authors (verified 2026-12-27 in the depth pack; the live page refuses automated reads, so it was read by search rendering, with archive snapshots of the journal home, 2026-10-13, and the data-policy notice, 2026-05-10).
+- Verified essentials, as of those dates:
+  - Single-anonymized review; abstract of at most 250 words; 1-7 keywords; no length limit.
+  - Every submission needs a Data Availability Statement (policy of 6 May 2026); on acceptance, empirical papers supply a replication package with code always and data unless restricted.
+  - Elsevier's competing-interests declaration is always required; declare generative-AI use if any.
+  - About 75% of papers are desk-rejected. Optional open access USD 4,240 before tax. The pages read mention no submission fee, but the full guide could not be opened to confirm there is none.
+- For the full workflow install `jhe-skills`.
+- Re-check highlights, JEL codes, exhibit limits, and any ethics/IRB and data-use disclosures for health data on the live guide.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -53,7 +59,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is stated as a credible causal/structural answer + mechanism, not as statistical significance.
 - [ ] The introduction positions the paper against the current health-economics frontier on this question.
 - [ ] Identification threats are addressed by design; estimator and inference choices are state-of-the-art.
-- [ ] Data, code, and any health-data disclosures are ready for the official policy.
+- [ ] The Data Availability Statement, replication code and data, and any health-data disclosures are ready.
 
 ## Common desk-reject triggers
 
@@ -61,6 +67,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - "First to study X in healthcare context Y" with no economic mechanism or methodological advance.
 - Outdated methods (naive TWFE on staggered policy, weak IV, cosmetic RDD).
 - A paper that is really clinical/epidemiological with no economics contribution.
+- A type the journal says it does not normally publish: opinion pieces, (systematic) reviews, cost-of-illness studies, routine cost-effectiveness, efficiency, or discrete-choice applications, and time-series analyses.
 
 ## Re-routing decision
 

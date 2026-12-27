@@ -42,13 +42,16 @@ description: Use when targeting 《中国工业经济》(China Industrial Econom
 ## 路由防误投
 
 - 本刊快速定位属于“产业经济与创新”通道；只有当稿件的核心贡献满足“产业组织、企业行为、创新、数字经济或区域产业政策必须是主线”时，才把 《中国工业经济》 作为首选。
-- 相近 profile 先比较：`china-economic-quarterly`（《经济学（季刊）》） / `china-economic-studies`（《中国经济问题》） / `china-public-administration-review`（《公共管理评论》） / `china-rural-economy`（《中国农村经济》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`economic-research`（《经济研究》） / `management-world`（《管理世界》） / `industrial-economics-research`（《产业经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若理论贡献高于产业场景，比较综合经济旗舰。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 检索“《中国工业经济》 投稿须知 / 征稿简则 / 作者指南”，以官网、主办单位页面、采编系统或期刊官方 CNKI 页面为准
+- 官方投稿（修改）指南（2022 年 7 月版）：<https://ciejournal.ajcass.com/CommonBlock/SiteContentDetail?contentID=147144>（2026-12-27 直读，与本仓库深度包来源表一致）
+- 截至该日已核实：双向匿名专家审稿；全文 2.5 万字左右；摘要 450–500 字、关键词 3–5 个；英文摘要须填 3 个 JEL 分类号；重复率控制在 5% 以内（含自引）
+- 初审通过后须提供原始数据及处理过程、程序代码，录用后须提供数据、程序及完整结果；未通过各审次的稿件不再接受二次投稿。该指南未写明是否收费
+- 完整投稿流程请安装 `china-industrial-economics-skills`
 - 核对是否要求匿名正文、作者信息页、基金信息单列、摘要/关键词/JEL 或中图分类号、图表/参考文献格式
 - 核对是否有数据、程序、补充材料、版权协议、不收费声明或特殊栏目要求
 - 若本 skill 与最新官方要求冲突，以官方要求为准

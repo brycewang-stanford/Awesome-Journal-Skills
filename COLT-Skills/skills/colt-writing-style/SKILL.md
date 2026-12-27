@@ -24,6 +24,12 @@ the technique is new before the appendix is opened.
    arguments could not, named honestly (a new potential function, a reduction, a
    coupling, a lower-bound instance family).
 
+The COLT 2027 call now makes part of this arc a requirement: every submission must
+**motivate** the problem (why it is interesting and worth solving), **contextualise** the
+contribution against neighbouring work, problems and fields, and **explain** it (the insights
+gained and their significance). Reviewers are told to place a high emphasis on quality of
+exposition, so check that a reader can point to the sentence doing each job.
+
 ## Informal/formal pairing
 
 State important results twice — an informal version in the introduction and the formal
@@ -76,7 +82,8 @@ version is a credibility leak).
 ## Budgeting 12 pages
 
 The COLT 2027 CFP allows 12 PMLR-formatted body pages (references, appendix, and special
-sections such as an Ethics or AI statement free; checked 2026-11-23). A working allocation for a two-theorem paper:
+sections such as Ethics and AI statements free; checked 2026-12-27). The "AI usage" section
+therefore costs no body space. A working allocation for a two-theorem paper:
 
 - 1.5 pages: introduction with the known-vs-new table.
 - 1 page: related work (compressed to contrasts; full survey in the appendix).

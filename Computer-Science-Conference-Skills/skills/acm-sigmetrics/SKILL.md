@@ -70,9 +70,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.sigmetrics.org/
+- Official call: https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html (depth-pack source map, verified 2026-12-27); series home: https://www.sigmetrics.org/
+- Verified essentials, as of 2026-12-27:
+  - SIGMETRICS 2027 (Atlanta, June 7-10, 2027) has summer, fall and winter deadlines; the winter one is abstract January 4, 2027, paper January 11, 2027 (AoE). Papers are published in the journal POMACS.
+  - Up to 20 pages in single-column `acmsmall` including tables and figures, references unlimited; an appendix may only justify technical correctness.
+  - Double-anonymous. First-round outcomes are Accept with Shepherding, Resubmit (to one of the next three deadlines, as a new submission) or Reject (12-month bar). The call describes no author rebuttal.
+  - AI/LLM use is disclosed in the Methods section, and authors declare at submission what data and code they will release. One senior co-author must be nominated as a referee, with exemptions.
+- For the full workflow install `sigmetrics-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Review workflow and portal: HotCRP, one site per deadline. No artifact-evaluation track is described for 2027. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

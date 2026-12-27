@@ -1,31 +1,33 @@
 ---
 name: review-of-political-economy
-description: Use when targeting 《政治经济学评论》(China Review of Political Economy — 教育部主管、中国人民大学书报资料中心主办、人大经济学院主编的政治经济学 CSSCI 季刊) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's theoretical framing, house-style, official-submission-check (crpe.ruc.edu.cn), and desk-reject heuristics.
+description: Use when targeting 《政治经济学评论》(China Review of Political Economy — 教育部主管、中国人民大学主办、书报资料中心出版、人大经济学院主编的政治经济学 CSSCI 双月刊, 双向匿名评审) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's theoretical framing, house-style, official-submission-check (crpe.ruc.edu.cn), and desk-reject heuristics.
 ---
 
 # 《政治经济学评论》投稿（review-of-political-economy）
 
 ## 期刊定位
 
-《政治经济学评论》（China Review of Political Economy）由**教育部**主管、**中国人民大学书报资料中心**主办、**中国人民大学经济学院**主编，是政治经济学理论学术**季刊**（CSSCI 来源期刊；ISSN 1674-7542，CN 11-5859/D）。覆盖马克思主义政治经济学、中国特色社会主义政治经济学、资本与分配、生产关系、共同富裕、中国式现代化与经济理论创新。本刊以**理论建构与制度分析**为主，对纯经验政策评估包容度低，要求问题意识与理论对话清晰。
+《政治经济学评论》（China Review of Political Economy）由**教育部**主管、**中国人民大学**主办、**中国人民大学书报资料中心**出版、**中国人民大学经济学院**主编，是政治经济学理论学术**双月刊**（CSSCI 来源期刊；ISSN 1674-7542，CN 11-5859/D）。覆盖马克思主义政治经济学、中国特色社会主义政治经济学、资本与分配、生产关系、共同富裕、中国式现代化与经济理论创新。本刊以**理论建构与制度分析**为主，对纯经验政策评估包容度低，要求问题意识与理论对话清晰。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
 ## 触发时机
 
-- 用户明确说目标期刊是《政治经济学评论》或 Review of Political Economy
+- 用户明确说目标期刊是《政治经济学评论》或 China Review of Political Economy（注意：英文刊 Review of Political Economy 是另一份期刊）
 - 稿件主题接近本刊，但不确定问题意识、方法强度和读者对象是否匹配
 - 需要把一篇通用中文经管稿改写成《政治经济学评论》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，注明“未核到”者除外；以官网最新《投稿须知》为准）
 
-- **主管/主办/主编**：教育部主管、中国人民大学书报资料中心主办、中国人民大学经济学院主编；政治经济学理论季刊，CSSCI 来源期刊。
+- **主管/主办/出版/主编**：教育部主管、中国人民大学主办、中国人民大学书报资料中心出版（官网首页简介与页脚版权信息，2026-12-27）；中国人民大学经济学院主编。来稿须知与 2011 年发刊词仍称书报资料中心主办，与首页不一致，正式引用以当期版权页为准；政治经济学理论刊，CSSCI 来源期刊。
+- **刊期**：官网首页写**双月刊**，过刊目录 2019–2024 年每年 6 期；来稿须知和 2011 年的订阅页仍写“季刊”，以实际出刊为准。截至核验日官网目录只更新到 2025 年第 4 期。
 - **刊号**：ISSN 1674-7542；CN 11-5859/D。
-- **审稿周期**：审稿时间约 **1–3 个月**（以官网最新公示为准）。
-- **来稿格式**：一律使用 **Word** 格式；表格用**三线表**，图用黑线图、线条均匀；须注明作者详细联系方式与作品独立完成、无知识产权与学术道德问题的声明。
-- **投稿/联系**：官网/投稿指南 **crpe.ruc.edu.cn**；编辑部地址北京市中关村大街 59 号，邮编 100872，邮箱 crpe@ruc.edu.cn。
-- **摘要/关键词/费用**：摘要字数、关键词数与费用政策以官网最新《投稿指南》为准（**待核实**）。
+- **审稿**：**双向匿名评审**；来稿须知未写审稿周期，**未核到**。
+- **摘要/关键词**：研究论文须有 **200–300 字**中英文摘要和 **3–5 个**关键词；以中文稿为主，海外学者可用英文投稿。
+- **引文**：采用**页下注（脚注）**，每页单独编号，按本刊自有引文注释规定著录，不用文后参考文献体例。
+- **投稿/联系**：**2025 年 7 月 31 日后仅接收线上投稿**，官网 crpe.ruc.edu.cn，首页“作者投稿查稿”进入 http://crpe.ruc.edu.cn/journalx_zzjj/authorLogOn.action （2026-12-27 核对）；编辑部电话 010-82500228 / 62514976，地址北京市中关村大街 59 号，邮编 100872，邮箱 crpe@ruc.edu.cn（咨询用，不再收稿）。
+- **费用/篇幅**：来稿须知未写费用和字数，**未核到**。
 
 ## 选题偏好
 
@@ -48,16 +50,16 @@ description: Use when targeting 《政治经济学评论》(China Review of Poli
 ## 路由防误投
 
 - 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《政治经济学评论》 作为首选。
-- 相近 profile 先比较：`research-on-economics-and-management`（《经济与管理研究》） / `research-on-financial-and-economic-issues`（《财经问题研究》） / `rural-economy`（《农村经济》） / `science-and-technology-progress-and-policy`（《科技进步与对策》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`social-sciences-in-china`（《中国社会科学》） / `economic-perspectives`（《经济学动态》） / `economist-cn`（《经济学家》） / `comparative-economic-and-social-systems`（《经济社会体制比较》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 核对栏目、字数、摘要关键词、作者信息、Word 格式与三线表/黑线图等版式要求
+- 官方来稿须知（2025 年 3 月版）：<http://crpe.ruc.edu.cn/CN/column/item19.shtml>（2026-12-27 直读）；历次版本列于 <http://crpe.ruc.edu.cn/CN/column/column3.shtml>，用最新一版；刊期见首页 <http://crpe.ruc.edu.cn/CN/home>。
 - 确认理论文献、经典引证与制度材料的出处
-- 检索“《政治经济学评论》 投稿指南”，以官网 crpe.ruc.edu.cn 最新页面为准；不要沿用二手代投网站格式
-- 核对是否要求匿名正文、作者信息页、基金信息单列、版权协议或费用声明；复核摘要字数与关键词数（上面数值可能随官网更新而变化）
+- 截至该日已核实：上面“关键事实”各项；须分别上传两份文件，“稿件全文”不含任何作者信息，“作者信息”为首页带作者信息的完整稿件；不得先在其他出版物或学术网站发表主要观点。
+- 须知未提 AI 使用，也未写基金信息放在哪份文件，向编辑部确认。
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检

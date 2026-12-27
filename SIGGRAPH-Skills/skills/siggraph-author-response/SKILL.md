@@ -8,22 +8,26 @@ description: Use when writing the SIGGRAPH / SIGGRAPH Asia Technical Papers rebu
 SIGGRAPH gives you exactly one written turn before the decision — the **rebuttal** — and, if the
 paper is conditionally accepted, a second-stage revision handled through the camera-ready. These
 are different instruments; do not treat the rebuttal like a journal response letter. Facts below
-were read from the SIGGRAPH 2026 call and reviewer-instructions/ethics page (first 2026-07-09,
-re-verified 2026-11-24; `resources/official-source-map.md`); reconfirm the length and window on the
+were read from the SIGGRAPH 2027 call, FAQ and reviewer-instructions page (re-verified 2026-12-27;
+`resources/official-source-map.md`); reconfirm the length and window on the
 live call. Review is double-blind, so the rebuttal must not reveal who you are.
 
 ## The rebuttal: a hard 1000-word, text-only turn
 
 - **Length:** up to **1000 words of text only** — **no images, no video, no URLs to external
-  pages**. Everything you say must be self-contained in prose. (SIGGRAPH 2026 window: 5-12 March
-  2026; upload before 22:00 UTC/GMT on the close date.)
+  pages**. Everything you say must be self-contained in prose. (SIGGRAPH 2027 window: 8-15 March
+  2027; upload before 22:00 UTC/GMT on 15 March.)
 - **Timing:** you see the *complete set* of reviews when the window opens; the rebuttal is read by
   the referees and factored into the Technical Papers Committee discussion that produces the
   decision.
 - **Purpose (narrow):** correct **factual errors** in the reviews and answer **specific
   questions**. It is *not* a channel for new results, revised text, or a redesigned evaluation that
-  does not directly answer a reviewer's question. Promising a new experiment rarely moves a score;
-  correcting a reviewer's factual misreading can.
+  does not directly answer a reviewer's question; such material is ignored. The 2027 FAQ does allow a
+  short numeric answer to a direct question: runtimes, the submitted technique on another standard
+  input, or a baseline a reviewer named whose code is already available. Improved or optimized variants
+  of your method are not allowed.
+- **Promises bind:** results promised in the rebuttal and then missing from the final version are
+  grounds for rescinding a conditional acceptance.
 
 ## Triage the reviews before writing a word
 
@@ -51,6 +55,14 @@ live call. Review is double-blind, so the rebuttal must not reveal who you are.
 - **Protect the results video.** Many graphics rejections turn on artifacts a reviewer saw in
   motion. If the criticism is about a visual artifact, address the specific shot and timestamp; if
   it is a genuine limitation, say so and scope the claim.
+
+## The validation objection matters more in 2027
+
+A submission of at most 9 pages (excluding references) that is heading for rejection can still be
+accepted as a Conference Paper if the reviewers' main complaint is insufficient validation or
+comparisons. You cannot ask for that outcome. What the rebuttal can do is remove the *other* objections
+— novelty, correctness, clarity — with facts, and defend the new idea, so that thin validation is the
+only weakness left. Papers over 9 pages have no such fallback: answer the validation concern itself.
 
 ## Draft structure (fits 1000 words)
 

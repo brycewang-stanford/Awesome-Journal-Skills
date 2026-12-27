@@ -8,66 +8,42 @@
 
 | Verified | Packs |
 |---|---:|
-| 2026-06 | 6 |
-| 2026-08 | 3 |
-| 2026-11 | 154 |
-| 2026-12 | 139 |
+| 2026-11 | 129 |
+| 2026-12 | 173 |
 
-Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 0 with no date at all.
+Provenance: 302 stated explicitly, 0 inferred from the newest date in the file, 0 with no date at all.
 
 ## Per pack
 
 | Pack | Kind | Last verified | Provenance |
 |---|---|---|---|
-| Chinese-Sport-Science-Journal-Skills | bundle | 2026-06-19 | inferred |
-| Chinese-SocialScience-Journal-Skills | bundle | 2026-06-22 | inferred |
-| Computer-Science-Conference-Skills | bundle | 2026-06-22 | stated |
-| English-Humanities-Journal-Skills | bundle | 2026-06-22 | inferred |
-| English-NaturalScience-Journal-Skills | bundle | 2026-06-22 | inferred |
-| English-SocialScience-Journal-Skills | bundle | 2026-06-22 | inferred |
-| Agriculture-Environment-Journal-Skills | bundle | 2026-08-09 | stated |
-| Clinical-Medicine-Journal-Skills | bundle | 2026-08-09 | stated |
-| Engineering-Technology-Journal-Skills | bundle | 2026-08-09 | stated |
-| ACL-Skills | depth | 2026-11-23 | stated |
 | AEJ-Applied-Economics-Skills | depth | 2026-11-23 | stated |
 | AER-Insights-Skills | depth | 2026-11-23 | stated |
 | AISTATS-Skills | depth | 2026-11-23 | stated |
 | Academy-of-Management-Journal-Skills | depth | 2026-11-23 | stated |
 | Academy-of-Management-Review-Skills | depth | 2026-11-23 | stated |
 | Administrative-Science-Quarterly-Skills | depth | 2026-11-23 | stated |
-| COLT-Skills | depth | 2026-11-23 | stated |
 | Cell-Skills | depth | 2026-11-23 | stated |
 | China-Industrial-Economics-Skills | depth | 2026-11-23 | stated |
-| ECAI-Skills | depth | 2026-11-23 | stated |
 | Econometrica-Skills | depth | 2026-11-23 | stated |
 | Economic-Research-Journal-Skills | depth | 2026-11-23 | stated |
-| ICCV-Skills | depth | 2026-11-23 | stated |
-| ICML-Skills | depth | 2026-11-23 | stated |
 | ICSME-Skills | depth | 2026-11-23 | stated |
-| IJCAI-Skills | depth | 2026-11-23 | stated |
 | IMC-Skills | depth | 2026-11-23 | stated |
 | Journal-of-Finance-Skills | depth | 2026-11-23 | stated |
 | Journal-of-Financial-Economics-Skills | depth | 2026-11-23 | stated |
-| Journal-of-Management-World-Skills | depth | 2026-11-23 | stated |
 | Journal-of-Political-Economy-Skills | depth | 2026-11-23 | stated |
 | Journal-of-World-Economy-Skills | depth | 2026-11-23 | stated |
 | Journal-of-the-European-Economic-Association-Skills | depth | 2026-11-23 | stated |
-| KDD-Skills | depth | 2026-11-23 | stated |
 | Management-Science-Skills | depth | 2026-11-23 | stated |
 | Marketing-Science-Skills | depth | 2026-11-23 | stated |
 | NEJM-Skills | depth | 2026-11-23 | stated |
 | PNAS-Nexus-Skills | depth | 2026-11-23 | stated |
 | PNAS-Skills | depth | 2026-11-23 | stated |
-| Quarterly-Journal-of-Economics-Skills | depth | 2026-11-23 | stated |
-| RecSys-Skills | depth | 2026-11-23 | stated |
 | Review-of-Economic-Studies-Skills | depth | 2026-11-23 | stated |
-| Review-of-Financial-Studies-Skills | depth | 2026-11-23 | stated |
 | Science-Skills | depth | 2026-11-23 | stated |
 | Social-Sciences-in-China-Skills | depth | 2026-11-23 | stated |
 | Strategic-Management-Journal-Skills | depth | 2026-11-23 | stated |
 | The-Economic-Journal-Skills | depth | 2026-11-23 | stated |
-| AAAI-Skills | depth | 2026-11-24 | stated |
-| ACM-CCS-Skills | depth | 2026-11-24 | stated |
 | ACM-MM-Skills | depth | 2026-11-24 | stated |
 | AEJ-Economic-Policy-Skills | depth | 2026-11-24 | stated |
 | AEJ-Macroeconomics-Skills | depth | 2026-11-24 | stated |
@@ -82,16 +58,13 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | American-Sociological-Review-Skills | depth | 2026-11-24 | stated |
 | CAV-Skills | depth | 2026-11-24 | stated |
 | CHI-Skills | depth | 2026-11-24 | stated |
-| CIKM-Skills | depth | 2026-11-24 | stated |
 | CSCW-Skills | depth | 2026-11-24 | stated |
 | CVPR-Skills | depth | 2026-11-24 | stated |
 | Cancer-Cell-Skills | depth | 2026-11-24 | stated |
-| China-Economic-Quarterly-Skills | depth | 2026-11-24 | stated |
 | CoRL-Skills | depth | 2026-11-24 | stated |
 | Cognitive-Psychology-Skills | depth | 2026-11-24 | stated |
 | DAC-Skills | depth | 2026-11-24 | stated |
 | Developmental-Psychology-Skills | depth | 2026-11-24 | stated |
-| EACL-Skills | depth | 2026-11-24 | stated |
 | Econometric-Theory-Skills | depth | 2026-11-24 | stated |
 | Environmental-Science-and-Technology-Skills | depth | 2026-11-24 | stated |
 | EuroSys-Skills | depth | 2026-11-24 | stated |
@@ -106,9 +79,7 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | ICDE-Skills | depth | 2026-11-24 | stated |
 | ICDM-Skills | depth | 2026-11-24 | stated |
 | ICLR-Skills | depth | 2026-11-24 | stated |
-| ICSE-Skills | depth | 2026-11-24 | stated |
 | IEEE-SP-Skills | depth | 2026-11-24 | stated |
-| INTERSPEECH-Skills | depth | 2026-11-24 | stated |
 | IROS-Skills | depth | 2026-11-24 | stated |
 | ISSTA-Skills | depth | 2026-11-24 | stated |
 | Information-Systems-Research-Skills | depth | 2026-11-24 | stated |
@@ -128,7 +99,6 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | Journal-of-Financial-Markets-Skills | depth | 2026-11-24 | stated |
 | Journal-of-Financial-Research-Skills | depth | 2026-11-24 | stated |
 | Journal-of-Financial-and-Quantitative-Analysis-Skills | depth | 2026-11-24 | stated |
-| Journal-of-Human-Resources-Skills | depth | 2026-11-24 | stated |
 | Journal-of-International-Business-Studies-Skills | depth | 2026-11-24 | stated |
 | Journal-of-International-Economics-Skills | depth | 2026-11-24 | stated |
 | Journal-of-International-Money-and-Finance-Skills | depth | 2026-11-24 | stated |
@@ -139,7 +109,6 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | Journal-of-Management-Studies-Skills | depth | 2026-11-24 | stated |
 | Journal-of-Monetary-Economics-Skills | depth | 2026-11-24 | stated |
 | Journal-of-Money-Credit-and-Banking-Skills | depth | 2026-11-24 | stated |
-| Journal-of-Operations-Management-Skills | depth | 2026-11-24 | stated |
 | Journal-of-Personality-and-Social-Psychology-Skills | depth | 2026-11-24 | stated |
 | Journal-of-Public-Economics-Skills | depth | 2026-11-24 | stated |
 | Journal-of-Quantitative-and-Technological-Economics-Skills | depth | 2026-11-24 | stated |
@@ -153,7 +122,6 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | NAACL-Skills | depth | 2026-11-24 | stated |
 | NDSS-Skills | depth | 2026-11-24 | stated |
 | NSDI-Skills | depth | 2026-11-24 | stated |
-| Nankai-Business-Review-Skills | depth | 2026-11-24 | stated |
 | NeurIPS-Skills | depth | 2026-11-24 | stated |
 | OOPSLA-Skills | depth | 2026-11-24 | stated |
 | OSDI-Skills | depth | 2026-11-24 | stated |
@@ -171,27 +139,27 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | RSS-Skills | depth | 2026-11-24 | stated |
 | Research-Policy-Skills | depth | 2026-11-24 | stated |
 | Review-of-Finance-Skills | depth | 2026-11-24 | stated |
-| SIGCOMM-Skills | depth | 2026-11-24 | stated |
-| SIGGRAPH-Skills | depth | 2026-11-24 | stated |
-| SIGIR-Skills | depth | 2026-11-24 | stated |
 | SIGMOD-Skills | depth | 2026-11-24 | stated |
 | Sociological-Studies-Skills | depth | 2026-11-24 | stated |
 | The-Accounting-Review-Skills | depth | 2026-11-24 | stated |
 | The-Econometrics-Journal-Skills | depth | 2026-11-24 | stated |
 | UIST-Skills | depth | 2026-11-24 | stated |
 | USENIX-Security-Skills | depth | 2026-11-24 | stated |
-| VIS-Skills | depth | 2026-11-24 | stated |
 | VLDB-Skills | depth | 2026-11-24 | stated |
 | China-Journal-of-Econometrics-Skills | depth | 2026-12-14 | stated |
 | Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills | depth | 2026-12-14 | stated |
 | Statistical-Research-Skills | depth | 2026-12-14 | stated |
+| AAAI-Skills | depth | 2026-12-27 | stated |
 | AAMAS-Skills | depth | 2026-12-27 | stated |
+| ACL-Skills | depth | 2026-12-27 | stated |
+| ACM-CCS-Skills | depth | 2026-12-27 | stated |
 | ASPLOS-Skills | depth | 2026-12-27 | stated |
 | Accounting-Organizations-and-Society-Skills | depth | 2026-12-27 | stated |
 | Acta-Automatica-Sinica-Skills | depth | 2026-12-27 | stated |
 | Acta-Electronica-Sinica-Skills | depth | 2026-12-27 | stated |
 | Advanced-Materials-Skills | depth | 2026-12-27 | stated |
 | Agricultural-Systems-Skills | depth | 2026-12-27 | stated |
+| Agriculture-Environment-Journal-Skills | bundle | 2026-12-27 | stated |
 | American-Anthropologist-Skills | depth | 2026-12-27 | stated |
 | American-Educational-Research-Journal-Skills | depth | 2026-12-27 | stated |
 | American-Historical-Review-Skills | depth | 2026-12-27 | stated |
@@ -201,14 +169,21 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | Annual-Review-of-Psychology-Skills | depth | 2026-12-27 | stated |
 | Annual-Review-of-Sociology-Skills | depth | 2026-12-27 | stated |
 | British-Journal-of-Political-Science-Skills | depth | 2026-12-27 | stated |
+| CIKM-Skills | depth | 2026-12-27 | stated |
 | COLM-Skills | depth | 2026-12-27 | stated |
+| COLT-Skills | depth | 2026-12-27 | stated |
+| China-Economic-Quarterly-Skills | depth | 2026-12-27 | stated |
 | China-Rural-Economy-Skills | depth | 2026-12-27 | stated |
 | Chinese-Journal-of-Computers-Skills | depth | 2026-12-27 | stated |
 | Chinese-Journal-of-Management-Science-Skills | depth | 2026-12-27 | stated |
 | Chinese-Public-Administration-Skills | depth | 2026-12-27 | stated |
+| Chinese-SocialScience-Journal-Skills | bundle | 2026-12-27 | stated |
+| Chinese-Sport-Science-Journal-Skills | bundle | 2026-12-27 | stated |
+| Clinical-Medicine-Journal-Skills | bundle | 2026-12-27 | stated |
 | CoNEXT-Skills | depth | 2026-12-27 | stated |
 | Communication-Research-Skills | depth | 2026-12-27 | stated |
 | Comparative-Political-Studies-Skills | depth | 2026-12-27 | stated |
+| Computer-Science-Conference-Skills | bundle | 2026-12-27 | stated |
 | Computer-Science-Journal-Skills | depth | 2026-12-27 | stated |
 | Conservation-Biology-Skills | depth | 2026-12-27 | stated |
 | Contemporary-Accounting-Research-Skills | depth | 2026-12-27 | stated |
@@ -216,11 +191,17 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | Critical-Inquiry-Skills | depth | 2026-12-27 | stated |
 | Current-Anthropology-Skills | depth | 2026-12-27 | stated |
 | Demography-Skills | depth | 2026-12-27 | stated |
+| EACL-Skills | depth | 2026-12-27 | stated |
+| ECAI-Skills | depth | 2026-12-27 | stated |
 | ECCV-Skills | depth | 2026-12-27 | stated |
 | EDBT-Skills | depth | 2026-12-27 | stated |
 | EMNLP-Skills | depth | 2026-12-27 | stated |
 | Earth-and-Planetary-Science-Letters-Skills | depth | 2026-12-27 | stated |
 | Economic-Policy-Skills | depth | 2026-12-27 | stated |
+| Engineering-Technology-Journal-Skills | bundle | 2026-12-27 | stated |
+| English-Humanities-Journal-Skills | bundle | 2026-12-27 | stated |
+| English-NaturalScience-Journal-Skills | bundle | 2026-12-27 | stated |
+| English-SocialScience-Journal-Skills | bundle | 2026-12-27 | stated |
 | Entrepreneurship-Theory-and-Practice-Skills | depth | 2026-12-27 | stated |
 | European-Sociological-Review-Skills | depth | 2026-12-27 | stated |
 | Experimental-Economics-Skills | depth | 2026-12-27 | stated |
@@ -235,11 +216,16 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | HRI-Skills | depth | 2026-12-27 | stated |
 | Harvard-Law-Review-Skills | depth | 2026-12-27 | stated |
 | ICASSP-Skills | depth | 2026-12-27 | stated |
+| ICCV-Skills | depth | 2026-12-27 | stated |
 | ICDT-Skills | depth | 2026-12-27 | stated |
+| ICML-Skills | depth | 2026-12-27 | stated |
 | ICRA-Skills | depth | 2026-12-27 | stated |
+| ICSE-Skills | depth | 2026-12-27 | stated |
+| IJCAI-Skills | depth | 2026-12-27 | stated |
 | IMF-Economic-Review-Skills | depth | 2026-12-27 | stated |
 | INFOCOM-Skills | depth | 2026-12-27 | stated |
 | INFORMS-Journal-on-Computing-Skills | depth | 2026-12-27 | stated |
+| INTERSPEECH-Skills | depth | 2026-12-27 | stated |
 | IPSN-Skills | depth | 2026-12-27 | stated |
 | ISCA-Skills | depth | 2026-12-27 | stated |
 | ITCS-Skills | depth | 2026-12-27 | stated |
@@ -259,12 +245,15 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | Journal-of-Environmental-Economics-and-Management-Skills | depth | 2026-12-27 | stated |
 | Journal-of-Finance-and-Economics-Skills | depth | 2026-12-27 | stated |
 | Journal-of-Health-Economics-Skills | depth | 2026-12-27 | stated |
+| Journal-of-Human-Resources-Skills | depth | 2026-12-27 | stated |
 | Journal-of-International-Marketing-Skills | depth | 2026-12-27 | stated |
 | Journal-of-Law-Economics-and-Organization-Skills | depth | 2026-12-27 | stated |
 | Journal-of-Law-and-Economics-Skills | depth | 2026-12-27 | stated |
+| Journal-of-Management-World-Skills | depth | 2026-12-27 | stated |
 | Journal-of-Marketing-Research-Skills | depth | 2026-12-27 | stated |
 | Journal-of-Marketing-Skills | depth | 2026-12-27 | stated |
 | Journal-of-Marriage-and-Family-Skills | depth | 2026-12-27 | stated |
+| Journal-of-Operations-Management-Skills | depth | 2026-12-27 | stated |
 | Journal-of-Policy-Analysis-and-Management-Skills | depth | 2026-12-27 | stated |
 | Journal-of-Politics-Skills | depth | 2026-12-27 | stated |
 | Journal-of-Public-Administration-Research-and-Theory-Skills | depth | 2026-12-27 | stated |
@@ -277,11 +266,13 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | Journal-of-the-American-Academy-of-Religion-Skills | depth | 2026-12-27 | stated |
 | Journal-of-the-American-Chemical-Society-Skills | depth | 2026-12-27 | stated |
 | Journal-on-Communications-Skills | depth | 2026-12-27 | stated |
+| KDD-Skills | depth | 2026-12-27 | stated |
 | Lancet-Skills | depth | 2026-12-27 | stated |
 | Language-Linguistic-Society-Skills | depth | 2026-12-27 | stated |
 | MLSys-Skills | depth | 2026-12-27 | stated |
 | Mind-Skills | depth | 2026-12-27 | stated |
 | Molecular-Cell-Skills | depth | 2026-12-27 | stated |
+| Nankai-Business-Review-Skills | depth | 2026-12-27 | stated |
 | Nature-Geoscience-Skills | depth | 2026-12-27 | stated |
 | New-Media-and-Society-Skills | depth | 2026-12-27 | stated |
 | PLDI-Skills | depth | 2026-12-27 | stated |
@@ -296,10 +287,16 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | Progress-in-Human-Geography-Skills | depth | 2026-12-27 | stated |
 | Public-Administration-Review-Skills | depth | 2026-12-27 | stated |
 | Public-Opinion-Quarterly-Skills | depth | 2026-12-27 | stated |
+| Quarterly-Journal-of-Economics-Skills | depth | 2026-12-27 | stated |
+| RecSys-Skills | depth | 2026-12-27 | stated |
 | Review-of-Accounting-Studies-Skills | depth | 2026-12-27 | stated |
 | Review-of-Economic-Dynamics-Skills | depth | 2026-12-27 | stated |
 | Review-of-Economics-and-Statistics-Skills | depth | 2026-12-27 | stated |
 | Review-of-Educational-Research-Skills | depth | 2026-12-27 | stated |
+| Review-of-Financial-Studies-Skills | depth | 2026-12-27 | stated |
+| SIGCOMM-Skills | depth | 2026-12-27 | stated |
+| SIGGRAPH-Skills | depth | 2026-12-27 | stated |
+| SIGIR-Skills | depth | 2026-12-27 | stated |
 | SIGMETRICS-Skills | depth | 2026-12-27 | stated |
 | SODA-Skills | depth | 2026-12-27 | stated |
 | SOSP-Skills | depth | 2026-12-27 | stated |
@@ -315,6 +312,7 @@ Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 
 | The-Art-Bulletin-Skills | depth | 2026-12-27 | stated |
 | The-Web-Conference-Skills | depth | 2026-12-27 | stated |
 | UAI-Skills | depth | 2026-12-27 | stated |
+| VIS-Skills | depth | 2026-12-27 | stated |
 | WACV-Skills | depth | 2026-12-27 | stated |
 | WSDM-Skills | depth | 2026-12-27 | stated |
 | World-Bank-Economic-Review-Skills | depth | 2026-12-27 | stated |

@@ -56,9 +56,9 @@ instructions, and defer all reporting specifics to the official page.
 
 ## Structure & house style
 
-- Full-length article building a formal argument step by step; squibs are short and
-  tightly focused — re-check current length limits and article types on the live guide.
-- Citation follows the journal's current style with a reference list; theoretical
+- Full-length article building a formal argument step by step; Remarks and Replies respond to published
+  work or make a shorter point; squibs are short and tightly focused.
+- Submitted manuscripts already follow the Linguistic Inquiry style sheet, with a reference list; theoretical
   notation and tree/derivation conventions are consistent and defined.
 - Double-blind review: anonymize the manuscript (self-citations and acknowledgements)
   per current policy.
@@ -72,9 +72,17 @@ instructions, and defer all reporting specifics to the official page.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the MIT Press anchors, then cite
   the current Linguistic Inquiry page you checked.
-- Search the live site for "Linguistic Inquiry submission guidelines" and follow the
-  current MIT Press version.
-- Re-check article types (Article vs. Squib), length limits, and the abstract requirement.
+- Official author guidelines: https://direct.mit.edu/ling/pages/submission-guidelines (the live page
+  refuses automated reads; read 2026-12-27 in the archive snapshot of 2026-09-24).
+- Verified essentials, as of that snapshot:
+  - Requested limits, in double-spaced 12-point pages with notes, tables and figures but not references:
+    articles 50, Remarks and Replies 25, Squibs and Discussion 12. A squib need not propose a solution.
+  - Double-blind review; manuscripts that identify the author are returned without review. Submission is
+    by email, with separate addresses for European articles, other articles and Replies, and squibs.
+  - Supply a list of related work on the same topic by any of the authors, saying what is novel here.
+  - All AI use must be declared in the manuscript; undeclared use is grounds for immediate rejection.
+  - The page states no abstract requirement.
+- Re-check article types (Article, Remarks and Replies, Squibs and Discussion), length limits, and the abstract requirement.
 - Confirm the citation/notation style and anonymization for double-blind review.
 - Re-check the example/glossing format and tree/derivation typesetting requirements.
 - Re-check any data, elicitation ethics, and AI-use/competing-interest disclosures.

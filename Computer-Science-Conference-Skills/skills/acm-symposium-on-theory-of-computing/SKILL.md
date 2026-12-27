@@ -39,15 +39,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in theory
   flagship and the author can say why STOC reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-sigmod-international-
-  conference-on-management-of-data` (SIGMOD), `international-conference-on-very-large-data-
-  bases` (VLDB), `ieee-symposium-on-foundations-of-computer-science` (FOCS). Break ties by
+- Closest roster neighbors to compare before final routing: `ieee-symposium-on-
+  foundations-of-computer-science` (FOCS), `conference-on-learning-theory` (COLT), and
+  `acm-ieee-symposium-on-logic-in-computer-science` (LICS). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   acm-stoc.org.
 
 ## What distinguishes this venue from its closest siblings
 
-- **Sponsorship & season.** **ACM SIGACT**, held each **spring**; with **FOCS** (its **IEEE**-sponsored **autumn** sister) it forms the top-two theory-of-computing pair.
+- **Sponsorship & season.** **ACM SIGACT**, held annually since 1969, traditionally in **May/June**; with **FOCS** (its **IEEE**-sponsored **autumn** sister) it forms the top-two theory-of-computing pair.
 - **Scope is near-identical to FOCS.** Differentiate by **deadline/cycle and program committee**, not by topic or prestige; pick whichever cycle the result is ready for.
 - **vs SODA/CCC/ITCS.** Algorithms-heavy work may fit SODA; complexity-specific work CCC; conceptual/early theory ITCS — route by sub-area when STOC/FOCS breadth is not the best home.
 
@@ -59,25 +59,31 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- For systems/data papers, use realistic workloads, data sizes, and baselines; for theory papers, give exact statements and complete proofs.
-- Explain the data model, assumptions, complexity, and implementation details at the level reviewers can audit.
-- Connect the result to a durable database, algorithmic, or theoretical problem rather than a one-off benchmark.
+- Give exact theorem statements and complete proofs.
+- Explain the computational model, assumptions, and complexity bounds at the level reviewers can audit.
+- Connect the result to a durable algorithmic or theoretical problem rather than a one-off instance.
 - For STOC, the evidence must support the venue-specific signature: a theory paper with major theorem contribution and broad theoretical-computer-science significance.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- Lead with the formal or systems problem and the new capability the paper creates.
-- Use figures or examples to make the model clear before dense proof or system detail.
+- Lead with the formal problem and the new capability the paper creates.
+- Use figures or examples to make the model clear before dense proof detail.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://acm-stoc.org/
+- Official call: https://acm-stoc.org/stoc2027/stoc2027-cfp.html (depth-pack source map, verified 2026-12-27); series home: https://acm-stoc.org/
+- Verified essentials, as of 2026-12-27:
+  - STOC 2027 (59th, Atlanta, June 6-10, 2027) is the latest published call; its deadline, November 2, 2026, has passed. No STOC 2028 page exists.
+  - No page limit, but only the abstract, table of contents and first twelve pages are sure to be read; single column, 11 pt or larger, 1-inch margins.
+  - STOC 2027 submissions are not anonymous (STOC 2026 was double-blind). They are posted publicly with author consent, capped at five per author, and need a 20-30 minute author video. The call labels several of these policy experiments, so do not assume them for 2028.
+  - Substantive generative-AI use goes in an AI methodology statement at the end of the paper. No rebuttal round is announced.
+- For the full workflow install `stoc-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: HotCRP (stoc27.hotcrp.com for 2027). Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -91,15 +97,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Benchmark gains with no explanation of why the method generalizes.
+- Experimental gains offered in place of a theorem.
 - Theory result whose significance is unclear outside a narrow variant.
-- Missing implementation details or proof gaps in the central claim.
+- Proof gaps in the central claim.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving STOC reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses STOC's bar, compare against `acm-sigmod-international-conference-on-management-of-data` / `international-conference-on-very-large-data-bases` / `ieee-international-conference-on-data-engineering` / `ieee-symposium-on-foundations-of-computer-science`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses STOC's bar, compare against `ieee-symposium-on-foundations-of-computer-science` / `conference-on-learning-theory` / `acm-ieee-symposium-on-logic-in-computer-science`, and SODA, CCC or ITCS (no profile in this bundle). Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

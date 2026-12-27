@@ -30,7 +30,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - Clinical trials must be pre-registered, CONSORT-compliant in full, and powered for clinically or epidemiologically meaningful primary endpoints; for vaccine trials, the primary endpoint should relate to clinical outcomes or established immune correlates of protection.
-- Observational and epidemiological studies require STROBE adherence; genomic-epidemiology studies should follow STREGA or equivalent molecular-epidemiology reporting standards.
+- Observational and epidemiological studies require STROBE adherence; the journal requires STROME-ID for molecular epidemiology of infectious diseases and STREGA for genetic association studies, and asks for GATHER for global health estimates and ORION for infection-control interventions and nosocomial outbreak reports.
 - Systematic reviews and meta-analyses of ID trials require PRISMA, PROSPERO registration, and GRADE evidence grading, especially for WHO guideline-supporting reviews.
 - Outbreak investigations should include case definitions, attack rates with confidence intervals, environmental and laboratory confirmation, and a policy-relevant interpretation.
 - Epidemiological models must state assumptions explicitly, validate against observed data, and provide uncertainty ranges; code and data should be publicly available.
@@ -39,7 +39,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The Lancet Infectious Diseases uses the Lancet family structured abstract (background, methods, findings, interpretation) with a mandatory funding statement at the end of the abstract.
-- An "Added value of this study" panel (what is already known, what this study adds) is required and must be precise about the evidence gap this study closes.
+- A "Research in context" panel (evidence before this study, added value of this study, implications of all the available evidence) is required and must be precise about the evidence gap this study closes.
 - Opening paragraphs must establish the global burden, policy context, or clinical unmet need—a local epidemiological context without international relevance is insufficient.
 - Epidemiological figures: maps with burden data, epidemic curves, and forest plots for meta-analyses are standard; colour-blind-accessible palettes expected.
 - Statistical reporting must include absolute as well as relative effect measures; vaccine efficacy should be reported with confidence intervals and the corresponding absolute risk reduction.
@@ -48,10 +48,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "The Lancet Infectious Diseases information for authors" and follow the current Elsevier/Lancet version.
-- Re-check article type, current word and figure limits, and "Added value" panel format.
+- Official author guidelines: https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf (August 2026 edition; read 2026-12-27).
+- Verified essentials, as of that date:
+  - Articles: up to 3,500 words of main text (4,500 for randomised controlled trials) with 30 references. The five-paragraph summary must not exceed 250 words, against 300 at The Lancet.
+  - Single-anonymised review by at least two reviewers and a statistician; papers judged eligible for fast-track are reviewed within 3-5 days.
+  - Trials follow CONSORT 2025 and are submitted with the protocol. A data sharing statement is required, plus an AI declaration if AI tools were used.
+  - Submission is free. Hybrid journal: open access is offered for research Articles whose funders require it; the charge was not verified.
+- Re-check article type, figure limits, and "Research in context" panel format.
 - Confirm trial or review registration number, ethics approval reference, and informed-consent statement.
-- Submit CONSORT (trials), PRISMA (reviews), STROBE (observational), or STREGA (molecular epidemiology) checklist as appropriate.
+- Submit CONSORT (trials), PRISMA (reviews), STROBE (observational), STROME-ID (molecular epidemiology), or STREGA (genetic association) checklist as appropriate.
 - Re-check data-sharing statement; for genomic-epidemiology and modelling studies, specify repository accession or DOI.
 - Re-check competing-interests declaration, funding disclosure (especially for vaccine-industry-funded trials), ICMJE author-contribution statement, and AI-use disclosure.
 - Re-check open-access/APC, licensing, and preprint policy.
@@ -60,7 +65,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Pre-submission self-check
 
 - [ ] One sentence stating which clinical practice, public-health guideline, or outbreak-control policy this finding changes or informs.
-- [ ] The "Added value" panel is specific: what question was unanswered before this study, and what is now established.
+- [ ] The "Research in context" panel is specific: what question was unanswered before this study, and what is now established.
 - [ ] The global-health or policy framing is data-supported: burden estimates, LMIC context, or WHO-relevance are documented, not asserted.
 - [ ] Reporting-guideline checklist is complete and ready to upload; trial registration and ethics approval are cited in the methods.
 - [ ] For genomic or modelling studies, code and data are deposited with a repository identifier.
@@ -71,7 +76,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Clinical study on a pathogen or intervention with demonstrated local significance but no argument for broader policy or public-health impact.
 - CONSORT non-compliance or absent trial registration; primary endpoint switched without documented protocol amendment.
 - Epidemiological or modelling study without code or data availability, or whose assumptions are not validated against real-world data.
-- "Added value" panel that is generic or duplicates what existing reviews have already established.
+- "Research in context" panel that is generic or duplicates what existing reviews have already established.
 - Outbreak report with descriptive epidemiology only, no clinical management, control-intervention, or pathogen-characterisation data that advances beyond a standard line-list analysis.
 - Vaccine immunogenicity study without clinical efficacy correlates or policy-relevant comparator.
 
@@ -89,8 +94,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] The Lancet Infectious Diseases
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <does registration / CONSORT / global-health framing / Added-value panel clear the journal's bar?>
+[Method/evidence] <does registration / CONSORT / global-health framing / Research in context panel clear the journal's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type/length / structured abstract / Added-value panel / reporting checklist / data & code / ethics / disclosure>
+[Official items to re-check] <article type/length / structured abstract / Research in context panel / reporting checklist / data & code / ethics / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

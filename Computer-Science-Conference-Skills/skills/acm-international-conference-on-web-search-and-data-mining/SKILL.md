@@ -39,9 +39,10 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in web search
   and mining and the author can say why WSDM reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `asian-conference-on-machine-
-  learning` (ACML), `the-web-conference` (WWW), `acm-international-conference-on-information-
-  and-knowledge-management` (CIKM), `international-semantic-web-conference` (ISWC). Break ties
+- Closest roster neighbors to compare before final routing: `acm-sigir-conference-on-
+  research-and-development-in-information-retrieval` (SIGIR), `the-web-conference` (WWW),
+  `acm-international-conference-on-information-and-knowledge-management` (CIKM),
+  `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (KDD). Break ties
   by contribution type, evidence shape, reviewer community, and the current official CFP from
   www.wsdm-conference.org.
 
@@ -75,9 +76,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.wsdm-conference.org/
+- Official call: https://www.wsdm-conference.org/2027/cffp.html (WSDM 2027 full papers; facts below re-read on the calls, 2026-12-27). Series page: https://www.wsdm-conference.org/
+- **Edition status:** WSDM 2027 is the 20th edition (Hong Kong, February 15-19, 2027) and all its paper deadlines have passed. For WSDM 2028 only a call for hosting proposals exists (region: the Americas): no city, dates, or CFP, so do not project the 2027 dates.
+- **Verified essentials, WSDM 2027:** full papers at most 9 pages and short papers at most 4, counting figures, tables, and appendices but not references or the ethical-considerations section; `acmart` `[sigconf,anonymous,review]`; double-blind to PC and senior PC, while Associate Chairs see authorship.
+- Submission was through Microsoft CMT; at most 10 full papers per author; the calls describe no rebuttal phase. Main-track papers may instead be offered "Findings of WSDM" (posters only; authors may withdraw instead; not in the 2026 call). ACM Open covers the APC for participating institutions; otherwise the 2027 rate is $500 (ACM/SIG member) or $750 (non-member).
+- For the full workflow install `wsdm-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal for the next cycle: it changed from EasyChair (2026) to Microsoft CMT (2027).
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -99,7 +104,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses WSDM's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses WSDM's bar, compare against `acm-sigir-conference-on-research-and-development-in-information-retrieval` / `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` / `the-web-conference` / `acm-international-conference-on-information-and-knowledge-management`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

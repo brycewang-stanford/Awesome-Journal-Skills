@@ -1,6 +1,6 @@
 ---
 name: aejmac-literature-positioning
-description: Use when the contribution of an American Economic Journal: Macroeconomics (AEJ: Macro) manuscript relative to the macro frontier is fuzzy, contested, or undersold. Frames the marginal contribution against quantitative-theory and identified-empirical literatures; it does not fix the identification or the model itself.
+description: "Use when the contribution of an American Economic Journal: Macroeconomics (AEJ: Macro) manuscript relative to the macro frontier is fuzzy, contested, or undersold. Frames the marginal contribution against quantitative-theory and identified-empirical literatures; it does not fix the identification or the model itself."
 ---
 
 # Literature Positioning (aejmac-literature-positioning)

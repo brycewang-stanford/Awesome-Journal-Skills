@@ -1,6 +1,6 @@
 ---
 name: ijcai-review-process
-description: Use when explaining or planning around IJCAI or IJCAI-ECAI two-phase review, summary rejection, PC/SPC/AC/SAC roles, author response visibility, reviewer confidentiality, conflict-of-interest policy, ethics checks, and decision dynamics.
+description: Use when explaining or planning around IJCAI or IJCAI-ECAI two-phase review, summary rejection, PC/SPC/AC roles, author response visibility, reviewer confidentiality, conflict-of-interest policy, ethics checks, and decision dynamics.
 ---
 
 # IJCAI Review Process
@@ -13,10 +13,13 @@ principles, and conflict policy before making process claims.
 - Phase 1 can be decisive. The IJCAI 2027 CFP keeps the two-phase design: papers with two
   good-quality but insufficiently positive Phase 1 reviews are summarily rejected without
   author response (summary-reject notification February 25, 2027).
-- Reciprocal reviewing binds the submission: if the designated author-reviewer misses Phase 1
+- Reciprocal reviewing binds Main Track submissions (special tracks are exempt): if the designated author-reviewer misses Phase 1
   or Phase 2 duties, the IJCAI 2027 submission is desk rejected.
-- Papers advancing to full review receive additional review and discussion by PC/SPC members,
-  with AC coordination and SAC cross-checking.
+- Papers advancing to full review receive additional review and discussion by PC members. In
+  the 2027 CFP the SPC coordinates and writes the meta-review with a recommendation, and an
+  AC cross-checks it.
+- Special tracks differ: none has an author response, and AI for Social Good also has no
+  summary-reject phase.
 - The response is concise and visible to the decision group specified by current rules; it is
   not a dialogue with reviewers.
 - Ethics concerns can be flagged by reviewers and escalated to the Ethics Chair.
@@ -32,7 +35,7 @@ principles, and conflict policy before making process claims.
 | --- | --- | --- | --- |
 | Phase 1 summary reject | Two PC reviewers, AC | None: there is usually no response here | Treating phase 1 as if a rebuttal will save it |
 | Full review | PC, SPC, AC discussion | Concise response on pressing questions and factual errors | New experiments, code links, or scope changes |
-| Decision | AC recommends, SAC cross-checks, chairs finalize | Clarity already in the paper, ethics flags resolved | Contacting or guessing reviewer identity |
+| Decision | SPC recommends, AC cross-checks, chairs finalize | Clarity already in the paper, ethics flags resolved | Contacting or guessing reviewer identity |
 | Ethics escalation | Ethics Chair | Confidential channel for unethical-review concerns | Using ethics box to argue scores |
 
 Because IJCAI spans many AI subcommunities, a paper can draw one in-area and one out-of-area
@@ -60,7 +63,7 @@ one. Diagnose this risk pre-submission, since phase 1 may give no chance to repl
 
 ```text
 [Current stage] submitted / phase 1 / full review / response / decision
-[Decision actors] <PC/SPC/AC/SAC/chairs>
+[Decision actors] <PC/SPC/AC/chairs>
 [Likely leverage] <paper clarity / factual correction / ethics / reproducibility>
 [Forbidden moves] <contact reviewers / new results / identity leakage>
 ```

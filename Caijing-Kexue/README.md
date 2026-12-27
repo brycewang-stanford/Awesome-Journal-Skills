@@ -3,18 +3,18 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/finance-and-economics/"><img src="../assets/covers/finance-and-economics.png" alt="《财经科学》封面" width="150" align="right"></a>
 
-> 综合性经济理论学术期刊，西南地区最早的经济类专业刊物之一。
+> 财经类综合性学术期刊，以经济学与管理学研究为主体，以金融学科为特色。
 
 | 期刊概览 | |
 |---|---|
-| **学科** | 经济学 |
-| **主办/出版** | 西南财经大学主办 |
+| **学科** | 经济学 · 管理学 |
+| **主办/出版** | 西南财经大学主管主办 |
 | **创刊** | 1957 |
 | **ISSN** | 1000-8306 · CN 51-1104/F |
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
-| **官网** | [cjkxzz.cn](http://www.cjkxzz.cn/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [cjkx.ijournals.cn](http://cjkx.ijournals.cn/cjkx/home) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`finance-and-economics`](../Chinese-SocialScience-Journal-Skills/skills/finance-and-economics/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

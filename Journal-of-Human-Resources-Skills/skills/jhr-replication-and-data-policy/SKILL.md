@@ -1,6 +1,6 @@
 ---
 name: jhr-replication-and-data-policy
-description: Use when preparing Journal of Human Resources data and replication materials: archive plan footnote, public repository deposit, CC0 license, Data Availability Statement, read-me file, waiver requests, RCT pre-analysis-plan statements, and code package.
+description: "Use when preparing Journal of Human Resources data and replication materials: archive plan footnote, public repository deposit, CC0 license, Data Availability Statement, read-me file, waiver requests, RCT pre-analysis-plan statements, and code package."
 ---
 
 # Replication & Data Policy (jhr-replication-and-data-policy)

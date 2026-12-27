@@ -71,9 +71,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.ieee-security.org/TC/SP-Index.html
+- Official call: https://sp2027.ieee-security.org/cfpapers.html (S&P 2027; read 2026-12-27); series index: https://www.ieee-security.org/TC/SP-Index.html
+- Verified for S&P 2027 only (48th edition, Montreal, May 17-19, 2027, with workshops on May 20):
+  - Two submission cycles, both closed (papers were due June 11 and November 17, 2026). No S&P 2028 call was found on 2026-12-27.
+  - Up to 13 pages of text plus up to 5 pages of references and appendices, 18 in total (SoK references are not counted); IEEEtran `conference,compsoc`. Over-length papers are rejected without review.
+  - Double-blind; decisions are Accept or Reject only, with a rebuttal for second-round papers. A rejected paper may not return for one year from its original submission date.
+  - Registration needs the full abstract, the final author list with ORCIDs, and an "Ethics Considerations" field; generative-AI use has its own field. At most 6 papers per author per cycle.
+- For the full workflow install `ieee-sp-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current security-conference CFP, ethics/disclosure policy, artifact policy, and submission system.
+- Confirm the review workflow and portal: S&P 2027 used one HotCRP site per cycle; artifact evaluation follows acceptance and is optional.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

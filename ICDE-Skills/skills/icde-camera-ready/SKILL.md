@@ -1,6 +1,6 @@
 ---
 name: icde-camera-ready
-description: Use when preparing an accepted IEEE ICDE paper for camera-ready and IEEE Xplore publication: IEEE eCopyright and PDF-eXpress validation, the IEEE double-column final format, integrating required changes without scope creep, final artifact release, registration and presentation, and the TKDE extended-version invitation.
+description: "Use when preparing an accepted IEEE ICDE paper for camera-ready and IEEE Xplore publication: IEEE eCopyright and PDF-eXpress validation, the IEEE double-column final format, integrating required changes without scope creep, final artifact release, registration and presentation, and the TKDE extended-version invitation."
 ---
 
 # ICDE Camera Ready

@@ -6,7 +6,7 @@ description: Use when deciding whether a result is COLT-shaped (Conference on Le
 # COLT Topic Selection
 
 Use this before writing begins. COLT solicits papers on theoretical aspects of machine
-learning, described in the COLT 2027 CFP (checked 2026-11-23) as a subject at the
+learning, described in the COLT 2027 CFP (checked 2026-12-27) as a subject at the
 intersection of computer science, statistics, and applied mathematics, with an
 explicitly inclusive view that includes theory shedding light on empirical phenomena.
 The practical bar: the contribution must be a theorem — a rate, a separation, a
@@ -46,7 +46,8 @@ Krishnamurthy, Langford, Luo & Schapire, "Open Problem: First-Order Regret Bound
 Contextual Bandits," COLT 2017, PMLR v65:4-7; several such problems have been resolved
 by later full papers). In the 2025 cycle the format was: at most 4 pages excluding
 references, title beginning "Open Problem:", non-anonymous, submitted via CMT on its
-own timeline. Whether and how the track runs in your cycle: 待核实 in the current CFP.
+own timeline; the 2026 call kept that format but took submissions by email (due May 25,
+2026). No COLT 2027 call existed on 2026-12-27. Whether and how the track runs in your cycle: 待核实 in the current CFP.
 
 Choose the open-problem route when you can state the question with full formality,
 prove the easy directions, explain why standard techniques fail, and ideally attach a
@@ -104,6 +105,11 @@ a global minimum under an over-parameterization condition.
 
 ## Timing considerations
 
+- COLT 2027 expects to cap submissions per author retroactively (between 3 and 5) and to
+  remove surplus papers at random, so send only the results you would defend first.
+- A paper under submission to STOC 2027 may also go to COLT 2027 if duly improved, and leaves
+  COLT review if STOC accepts it. STOC's own call does not allow simultaneous submission;
+  see `colt-submission` before using this.
 - COLT's single annual deadline (January 29, 2027 for COLT 2027, the 40th edition) sits between
   the autumn ML-conference cluster and summer; a NeurIPS reject in September leaves
   comfortable repair time, an ICML reject usually does not — plan the cascade.

@@ -14,7 +14,7 @@
 | **Frequency** | Bimonthly |
 | **Standing** | SSCI |
 | **Official** | [sciencedirect.com](https://www.sciencedirect.com/journal/journal-of-development-economics) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-development-economics`](../English-SocialScience-Journal-Skills/skills/journal-of-development-economics/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

@@ -9,6 +9,8 @@ description: Use when targeting Human Relations or deciding whether an interdisc
 
 Human Relations, founded in the tradition of the Tavistock Institute and published by SAGE, is a leading interdisciplinary journal for the social science of work, employment, and organizations. It deliberately bridges disciplines — organizational behavior, sociology, psychology, industrial relations, and critical management — and welcomes critical and qualitative approaches alongside quantitative work. Its hallmark is intellectual breadth with a theoretical contribution and a concern for the human and social dimensions of organizing. The audience is interdisciplinary social scientists of work, so a paper must offer conceptual insight that crosses disciplinary boundaries, not a narrow technical result.
 
+**FT50 status.** Human Relations left the Financial Times FT50 list in the April 2026 revision (per the [USC](https://libguides.usc.edu/blogs/marshall/financial-times-50) and [McMaster](https://libguides.mcmaster.ca/ft-top50) library guides, read 2026-12-27). If your school counts FT50 papers, check which version of the list it uses.
+
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Tavistock / Human Relations / SAGE site and the submission system.
 
 ## When to trigger
@@ -42,9 +44,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Human Relations submission guidelines / SAGE author guidelines" and follow the current version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style, and any article-type rules.
-- Re-check current open-science, data-transparency (appropriate to method), and AI-use disclosure policies.
+- Official author guidelines: https://www.humanrelationsjournal.org/journal/submission-guidelines/ (links to the January 2026 "How to prepare your submission" PDF) and the policies page https://www.humanrelationsjournal.org/journal/our-policies/ (all read 2026-12-27).
+- Verified essentials, as of that date:
+  - Double-blind review: no author names, acknowledgements or external links in the manuscript.
+  - At most 13,000 words including abstract, endnotes, references and appendices (tables and figures excluded); abstract of 100-200 words; endnotes, not footnotes; SAGE Harvard references. Over-length papers are sent back.
+  - A cover letter names the Human Relations work the paper connects to. AI is allowed only for copy-editing or proofing and is declared in the submission form and cover letter, not in the submitted manuscript. If other papers use the same dataset, supply a data transparency matrix.
+  - Review articles are taken only through the annual critical-reviews special-issue call. An author may submit at most two single-authored papers in 12 months, at least six months apart.
+- Not verified: submission fee and open-access charge.
+- For the full workflow install `human-relations-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

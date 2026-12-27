@@ -7,7 +7,7 @@ description: Use when targeting Molecular Biology and Evolution (MBE) or decidin
 
 ## Journal positioning
 
-Molecular Biology and Evolution is the flagship research journal of the Society for Molecular Biology and Evolution (SMBE), published by Oxford University Press. It covers the quantitative study of molecular evolution, population genetics, phylogenetics, and the molecular basis of evolutionary change — emphasizing methodological rigor, inference under explicit evolutionary models, and the integration of genomic data with evolutionary theory. The readership is molecular evolutionists, population geneticists, phylogeneticists, and computational biologists who use sequence data and evolutionary models as primary tools. A paper must deliver either a new method with demonstrated performance advantages or a biological insight derived from rigorous molecular-evolutionary analysis — preferably both. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the MBE Oxford Academic site.
+Molecular Biology and Evolution is the flagship research journal of the Society for Molecular Biology and Evolution (SMBE), published by Oxford University Press. It covers the quantitative study of molecular evolution, population genetics, phylogenetics, and the molecular basis of evolutionary change — emphasizing methodological rigor, inference under explicit evolutionary models, and the integration of genomic data with evolutionary theory. The readership is molecular evolutionists, population geneticists, phylogeneticists, and computational biologists who use sequence data and evolutionary models as primary tools. A paper must deliver a new method with demonstrated performance advantages, a widely useful software or database resource, or a biological insight derived from rigorous molecular-evolutionary analysis. The journal is fully open access. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the MBE Oxford Academic site.
 
 ## When to trigger
 
@@ -35,7 +35,7 @@ Molecular Biology and Evolution is the flagship research journal of the Society 
 
 ## Structure & house style
 
-- Research Articles are the primary format; Letters (shorter) exist for unusually rapid or compact advances — re-check current article-type options.
+- Research papers are submitted as Discoveries (empirical or theoretical results), Methods, or Resources (software tools and databases); Brief Communications are the short format. Reviews, Protocols, and Perspectives are also published. There is no "Letters" type.
 - The title should name the evolutionary question or methodological advance, not just the taxon or genome studied.
 - Abstracts should state the evolutionary question, the analytical approach, the key result, and its significance to molecular evolutionary biology.
 - Methods sections must be detailed enough to reproduce the analysis; references to code repositories and parameter files are expected.
@@ -45,10 +45,14 @@ Molecular Biology and Evolution is the flagship research journal of the Society 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Molecular Biology and Evolution author guidelines" and follow the current SMBE/OUP version.
-- Re-check article-type and length limits; confirm the current definition and scope of Letters vs. Articles.
+- Official author guidelines: https://academic.oup.com/mbe/pages/author-guidelines (read 2026-12-27; the length limits come from a search rendering of the same page).
+- Verified essentials, as of that date:
+  - Full-length types (Discoveries, Methods, Resources, Reviews, Protocols): abstract up to 250 words; no main-text cap was found. Brief Communications and Perspectives: abstract up to 150 words, main text up to 2,000 words, up to three figures or tables. An older "Manuscript Types" page shows smaller Brief Communication limits; follow the author guidelines.
+  - Single-anonymized review, usually two reviewers.
+  - A data availability statement is required, and data and code must be released publicly where ethically possible. AI use is disclosed in the cover letter and in the Methods or Acknowledgements.
+  - Fully open access: a charge is payable on acceptance, with a 20% society-member discount listed. The amount was not verified; use the charge calculator on the page.
 - Re-check data-deposition requirements: sequence data in GenBank/SRA, trees in Dryad/Zenodo/TreeBASE, code in a persistent repository with version tag.
-- Re-check SMBE membership requirements (if any apply to submission fees), open-access options, and licence choices.
+- Re-check the current open access charge, the member discount, Read and Publish or waiver eligibility, and the licence choice (CC BY or CC BY-NC); there is no subscription route.
 - Confirm competing-interests and funding disclosure, AI-use policy, and preprint compatibility (bioRxiv posting is generally supported).
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -84,6 +88,6 @@ Molecular Biology and Evolution is the flagship research journal of the Society 
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the molecular-evolutionary rigor — explicit models, benchmarking, uncertainty — clear the MBE bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type/length / data-code deposition / open-access options / disclosure / preprint policy>
+[Official items to re-check] <article type/length / data-code deposition / open access charge / disclosure / preprint policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

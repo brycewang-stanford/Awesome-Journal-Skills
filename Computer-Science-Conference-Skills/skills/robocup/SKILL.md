@@ -48,8 +48,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## What distinguishes this venue from its closest siblings
 
 - **What RoboCup is.** Organized by the **RoboCup Federation**: a **symposium paired with robot competitions/leagues** (soccer, rescue, @Home), where benchmark-through-competition is the culture.
-- **vs Humanoids.** Humanoids (IEEE-RAS) is an archival humanoid-robotics conference; bring competition-grounded or league-benchmark work here, fundamental humanoid science there.
-- **vs ICRA/IROS.** Route mature, generalizable robotics results to the IEEE flagships; reserve RoboCup for results best evidenced in its standardized leagues.
+- **vs Humanoids.** Humanoids (IEEE-RAS) is an archival humanoid-robotics conference; bring competition-grounded or league-benchmark work here, fundamental humanoid science there. The RoboCup Symposium is also archival: its proceedings appear in Springer's LNAI series after the event.
+- **vs ICRA/IROS.** Route mature, generalizable robotics results to the IEEE flagships; RoboCup is strongest for results evidenced in its standardized leagues, although the call accepts general robotics and AI papers and does not require taking part in the competitions.
 
 ## RoboCup-specific routing detail
 
@@ -75,9 +75,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.robocup.org/
+- Official pages: https://www.robocup.org/symposium (series) and https://2026.robocup.org/symposium/ (newest published call), both read 2026-12-27.
+- **The 2026 call is history:** 29th symposium, Incheon, July 6, 2026; papers were due April 24, 2026. RoboCup 2027 is June 17-21, 2027 in Nuremberg (https://2027.robocup.org/); no symposium call or deadline was posted there yet.
+- **Length, 2026 baseline:** Main Track up to 12 pages including references, in Springer LNAI format; Open Platforms & Tools (the former Development Track) is an extended abstract of up to 4 pages with a link to a public tutorial site.
+- The 2026 page says papers are peer-reviewed by the Program Committee but states no anonymity rule; that was not verified.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: the 2026 symposium used EasyChair.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

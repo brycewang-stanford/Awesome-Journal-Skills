@@ -11,7 +11,7 @@ reproducibility artifacts without importing the economics code kit.
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before-to-after abstract/introduction rewrite for a networking-systems paper built on measured evidence. Illustrative fictional paper; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against real, venue-verified SIGCOMM papers and avoid networking-sibling confusion (NSDI, MobiCom, CoNEXT, IMC). |
 | [`official-source-map.md`](official-source-map.md) | Confirm current-cycle SIGCOMM submission, review, formatting, artifact, and camera-ready sources before giving submission-ready advice. |
-| [`external_tools.md`](external_tools.md) | Open official venue systems, HotCRP, TAPS, artifact, and award links, with the author-side verification passes. |
+| [`external_tools.md`](external_tools.md) | Open official venue systems, HotCRP, template, artifact, and award links, with the author-side verification passes. |
 | [`code/README.md`](code/README.md) | Use the shared systems/ML reproducibility kit: experiment matrix, artifact checklist, and a dependency-free smoke checker for anonymous evaluation packages. This is not the econometrics code kit. |
 
 ## Scope Note

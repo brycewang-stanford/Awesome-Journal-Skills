@@ -14,6 +14,8 @@ description: Use when choosing and justifying the research design for an Organiz
 
 ## Method follows the theoretical question — and OS leans qualitative
 
+A design is not optional: since June 2025 OS research articles must draw on empirical data (qualitative, quantitative or mixed). A paper *about* method belongs to the separate Method/ology type (≤13,000 words including references).
+
 At OS, **no method is privileged in principle**, but the journal's center of gravity is **qualitative, ethnographic, process, and historical** research, and such work is genuinely first-class here — not a tolerated minority. The non-negotiable is that the design fits the question (see `orgstud-theory-development`) and is executed with craft. A sophisticated estimator cannot rescue a thin theory, and a single immersive case can carry an OS paper if the theoretical insight is deep — a different bar from venues where a clean identification design is itself treated as the contribution. OS reviewers ask, above all, *does this design let you see the organizing process you claim to theorize?*
 
 ## Branch A — Qualitative / process / ethnographic / historical
@@ -45,7 +47,7 @@ Use for *whether/how much/under what conditions* across many cases — welcome a
 ## Execution bridge (StatsPAI / Stata MCP)
 
 For the **empirical / causal lane**, estimate and audit rather than only specify. Full
-map: [`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md). Organization Studies is largely qualitative/theoretical; use the chain below only for its quantitative-empirical papers, and say so when a study is interpretive.
+map: [`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md). Organization Studies is largely qualitative (its research articles must be empirical); use the chain below only for its quantitative-empirical papers, and say so when a study is interpretive.
 
 - `detect_design` → `recommend` → fit with `as_handle=true` → `audit_result` to
   enumerate the checks the design owes.

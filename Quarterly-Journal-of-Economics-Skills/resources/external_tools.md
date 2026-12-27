@@ -88,7 +88,7 @@ reproducible replication package. Check licenses and current access terms before
 | Item | Note |
 |------|------|
 | Submission portal | Editorial Express (`editorialexpress.com/qje`) — PDF only |
-| Submission fee | None stated on the official pages (no fee); re-confirm before submitting |
+| Submission fee | From **January 2027**: $200 standard; $100 if all authors are at institutions in middle- or low-income countries; free if all are in low-income countries (World Bank). Nonrefundable. Before January 2027: none stated. Read 2026-12-27 on the [Instructions to Authors](https://academic.oup.com/qje/pages/Instructions_To_Authors); re-confirm before submitting |
 | Replication deposit | Required for accepted empirical papers; verify current data-editor policy |
 | Publisher | Oxford University Press |
 

@@ -43,15 +43,18 @@ Several of these flagships also ship as first-party **depth packs** in the paren
    style sheet (see `resources/official-source-map.md`) — the live page always wins,
    and presses/styles do change.
 
-## Design rules (shared with the sibling bundles)
+## Design rules
 
-- **No volatile facts.** No impact factors, acceptance rates, ISSNs, exact limits, fees,
-  or editor names.
+- **Volatile facts are dated and linked.** Word limits, fees, and submission windows appear
+  with the official link and the date read (or the archive-snapshot date), and a profile says
+  when the live page could not be opened. Confirm every number before submitting.
+- **No rankings data.** No impact factors, ISSNs, or third-party acceptance rates. An editor
+  is named only where a change of editor affects a submission.
 - **No fabricated citations or quotations.** Scholarship is referred to generically; no
   claims about specific articles or a living scholar's positions.
-- **Stable conventions only.** Durable structural facts (society/press affiliations,
-  field citation styles — Chicago / MLA / discipline styles, double-blind review, image
-  permissions) are used where they help fit.
+- **Fit advice rests on stable conventions.** Society/press affiliations, field citation
+  styles (Chicago / MLA / discipline styles), anonymous review, and image permissions are
+  used where they help fit.
 - **Official page wins.** If a live instruction conflicts with a skill, follow the
   official instruction.
 

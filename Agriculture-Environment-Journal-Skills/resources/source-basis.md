@@ -26,7 +26,7 @@ For per-journal starting queries, use `official-source-map.md` in this directory
   and Forest Meteorology, Forest Ecology and Management, the Bulletin of the
   American Meteorological Society, and Limnology and Oceanography (ASLO).
 
-## Stable, public facts used for fit (no volatile numbers)
+## Stable, public facts used for fit
 
 Only durable structural conventions inform fit — e.g. the Nature Portfolio
 significance-statement and reporting-summary system; the society affiliations of the
@@ -39,12 +39,16 @@ data-availability expectations now standard in environmental and earth science.
 
 ## What each profile deliberately does NOT assert
 
-To stay correct over time, every profile **omits volatile facts** and defers them
-to the official-submission checklist instead of stating a number:
-
 - No impact factors, CiteScores, acceptance rates, or "ranked #N" claims.
-- No ISSNs, exact word/figure limits, APC amounts, or editor names.
+- No editor names.
 - No fabricated citations (literatures are referred to generically).
+
+## Volatile facts: stated only with a source and a date
+
+Word limits, figure limits, APC amounts, and similar rules appear only when they come
+from an official source, with the date it was read or the date of the archive snapshot.
+`official-source-map.md` records how each journal's page was read. The live page wins
+wherever the two differ.
 
 ## Operational rule for every journal skill
 

@@ -7,7 +7,7 @@ description: Use when targeting Angewandte Chemie International Edition (Angew C
 
 ## Journal positioning
 
-Angewandte Chemie International Edition, published by Wiley-VCH on behalf of the German Chemical Society (GDCh), is one of the two broadest and most prestigious general chemistry journals alongside JACS, and the primary European-flagship venue for chemistry. It publishes Communications (short, high-impact), Full Papers (comprehensive mechanistic studies), and Reviews/Minireviews across the full scope of chemistry. The novelty bar for Communications is high: the result must represent a genuine conceptual or practical advance, not merely a new example within an established class. Reviews are largely invited but unsolicited minireviews with a clear thesis are considered.
+Angewandte Chemie International Edition, owned by the German Chemical Society (GDCh) and published by Wiley-VCH, is one of the two broadest and most prestigious general chemistry journals alongside JACS, and the primary European-flagship venue for chemistry. It publishes Communications (short, high-impact), Research Articles (comprehensive studies; the category once called Full Papers), Reviews, Minireviews, Scientific Perspectives, Viewpoint Articles, and Highlights across the full scope of chemistry. The novelty bar for Communications is high: the result must represent a genuine conceptual or practical advance, not merely a new example within an established class. Reviews and Minireviews both start with a Review Proposal form; for Scientific Perspectives, Viewpoint Articles, and Highlights, contact the editorial office first (the archived notice says unsolicited Perspectives and Highlights cannot be considered).
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Wiley submission portal.
 
@@ -30,28 +30,32 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Communications must be complete, not preliminary: the central claim must be fully supported by the experiments presented; the journal will not accept "proof of concept" without proof.
 - Mechanistic claims require supporting evidence: kinetics, isotope labelling, computational modeling, or spectroscopic characterisation — not just product observation.
-- Full Papers require comprehensive substrate scope, control experiments, and detailed SI with all characterisation data.
+- Research Articles require comprehensive substrate scope, control experiments, and detailed SI with all characterisation data.
 - New compounds require full spectroscopic characterisation; crystal structures are valued where obtainable.
 - Computational studies must specify the level of theory, software, and benchmarking against experiment; standalone computational papers need experimental validation or direct predictive utility.
 
 ## Structure & house style
 
-- Communications are short (re-check current page/word limit on the live site) with a tight narrative: context → gap → result → significance in the first paragraph.
-- Full Papers have a conventional structure (Introduction, Results and Discussion, Conclusion) with an extensive SI.
-- A structured or unstructured abstract (re-check current requirement) appears before the main text; it must be accessible to the broad chemistry readership.
-- A graphical abstract or TOC entry is required; re-check current format specifications.
-- Angewandte style uses a numbered reference system (not author-year); re-check the current Wiley reference format.
-- Supporting Information carries full experimental procedures, spectral data, and computational details.
+- Communications are short (typically 2,500 words) with a tight narrative: context → gap → result → significance in the first paragraph.
+- Research Articles run up to 5,000 words in a conventional structure (Introduction, Results and Discussion, Conclusion) with an extensive SI.
+- An abstract of at most 200 words appears before the main text; it must be accessible to the broad chemistry readership.
+- A Table of Contents graphic with a text of up to 50 words is required.
+- Angewandte style uses numbered references in superscript square brackets, not author-year.
+- Detailed experimental procedures, full characterization data, and computational details go in the Supporting Information, not in the article itself.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Angewandte Chemie author guidelines" and follow the current Wiley/GDCh version.
-- Re-check the article type (Communication vs. Full Paper vs. Minireview vs. Review) and the current length constraints for each.
-- Confirm graphical abstract/TOC specifications and any cover-art submission option.
-- Verify CCDC or CSD deposition requirements for crystal structures.
-- Check GDCh membership fee waiver policy, open-access/APC options, and licensing.
-- Confirm competing-interests, funding, and AI-use disclosure requirements.
+- Official Notice to Authors: https://onlinelibrary.wiley.com/page/journal/15213773/homepage/notice-to-authors (Wiley refuses automated reads; checked 2026-12-27 through search renderings of the live version 10/26 and an archive snapshot of 2024-07-25, version 06/24).
+- Verified essentials (lengths, abstract, keywords, and TOC text from the 10/26 version; the rest from the 2024 snapshot, so confirm live):
+  - Length from the start of the abstract to the end of the conclusion, references excluded: Communication typically 2,500 words, Research Article up to 5,000, Review up to 12,000. Minireview: up to 5,000 words (references included, per the 2024 snapshot).
+  - Abstract up to 200 words; up to five keywords, at least two from the journal's keyword list; TOC text up to 50 words (450 characters) with an image of at most 5.5 × 5.0 cm or 11.5 × 2.5 cm; short cover letter justifying publication in the journal, with suggested impartial reviewers.
+  - Strict single-anonymous review; data availability statement required; ORCID required for the submitting author; conflicts of interest declared even when there are none.
+  - AI-tool use described in the Methods or Acknowledgements (spelling, grammar, and general editing exempt); preprints allowed, original submitted version only.
+- The older page `.../homepage/2002_guideline.html` with character-based limits still appears in searches; do not use it.
+- Crystallographic data must be deposited with the CCDC/FIZ Karlsruhe service before submission (2024 snapshot).
+- Hybrid journal: open access is optional and carries a charge; check the current amount on the journal's Open Access page. No GDCh member discount on that charge was found.
+- Confirm funding disclosure requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -67,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - A Communication presenting a new substrate scope or a new example within an established methodology without a fresh conceptual element.
 - Mechanistic claims supported only by product distribution or yield data, without kinetic, labelling, or spectroscopic evidence.
 - Insufficient characterisation data: missing NMR spectra, HRMS, or crystal structure data for key new compounds.
-- A Full Paper that is essentially an incremental extension of a prior JACS/ACIE Communication without the comprehensive mechanistic depth that justifies a Full Paper format.
+- A Research Article that is essentially an incremental extension of a prior JACS/ACIE Communication without the comprehensive mechanistic depth that justifies the longer format.
 - Abstract and introduction pitched at specialists; the broad chemistry reader cannot determine the significance from the first paragraph.
 
 ## Re-routing decision
@@ -85,6 +89,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the result clear the ACIE novelty bar with mechanistic completeness?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type Communication/Full Paper / length / graphical abstract / CCDC / APC / disclosure>
+[Official items to re-check] <article type Communication/Research Article / length / graphical abstract / CCDC / APC / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

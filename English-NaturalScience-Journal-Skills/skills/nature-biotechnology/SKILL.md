@@ -48,8 +48,12 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search "Nature Biotechnology author information" on the Nature Portfolio site and follow the current version.
-- Re-check article types (Article vs. Brief Communication), length and figure limits, and Extended Data policy.
+- Official author guidelines: https://www.nature.com/nbt/submission-guidelines, with content types at https://www.nature.com/nbt/content (nature.com returned an error to automated reads; both pages read 2026-12-27 as archive snapshots of 2026-09-29).
+- Verified essentials, as of those snapshots:
+  - Article, and Resource (large datasets of broad utility): main text up to 3,000 words excluding abstract, Methods, references, and legends; abstract up to 150 words (100-150 for a Resource); up to 6 display items; up to about 50 references.
+  - Brief Communication: 1,000-1,500 words including abstract, references, and legends; abstract up to 70 words; title up to 10 words or 90 characters; up to 2 display items; about 20 references.
+  - Reviews, Perspectives, and other non-primary types cannot be published open access. Double-anonymized review is offered as an option. The open access price was not verified.
+- Re-check the Extended Data allowance, which the content-types page does not state.
 - Confirm Nature reporting summary requirements and applicable field-specific checklists (ARRIVE, ICH guidelines for preclinical studies).
 - Re-check code/software deposition requirements and protocol deposition (protocols.io).
 - Verify competing-interests disclosure — including patent applications, company affiliations, and equity — which is scrutinized closely at this venue.

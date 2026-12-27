@@ -36,14 +36,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction should state the decision-theoretic question, what existing models miss, and how the paper resolves or tests it.
 - Frame the contribution as a model, a discriminating test, or a valuation advance — situate it among the standard risk-preference models.
-- Use an abstract and (where applicable) JEL codes; relegate proofs, instructions, and robustness to appendices.
+- Provide an abstract, keywords, and JEL codes (see the checklist); relegate proofs, instructions, and robustness to appendices.
 - Exhibits should make the model comparison or valuation legible, with clear treatment of incentives and parameter estimates.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Risk and Uncertainty submission guidelines / instructions for authors" and follow the current Springer version.
-- Re-check word/figure limits, abstract and JEL/keyword requirements, reference style, anonymization expectations, and disclosure.
+- Official author guidelines: https://link.springer.com/journal/11166/submission-guidelines (facts below from the JRU depth pack's source map, verified 2026-12-27; the live site was unavailable, so the page was read as an archive snapshot of 2025-10-08, with the length limit and fee confirmed in a search rendering of the current page).
+- Verified essentials, as of that date:
+  - Single-anonymous review (https://link.springer.com/journal/11166/ethics-and-disclosures): referees see the authors' names. No submission fee.
+  - Manuscripts should not exceed 40 pages including notes, references, tables, and legends; anything over 50 pages is rejected without review.
+  - Abstract of 150-250 words, 4-6 keywords, and JEL codes; Word files (LaTeX also accepted for mathematical content), with complete editable source files.
+  - Required: a "Statements and Declarations" section with competing interests and a data availability statement; ethics approval and consent for human participants; LLM use documented in Methods (AI-assisted copy editing need not be declared).
+  - The aims-and-scope page says JRU does not publish finance or behavioral finance, game theory, note-length work, or papers that treat Likert-type scales as having cardinal significance.
+- For the full workflow install `jru-skills`.
+- Re-check the page limit, abstract and JEL/keyword requirements, reference style (APA), and declarations.
 - Re-check the current data and code availability policy, experimental-materials / pre-registration expectations, and ethics approval for human-subjects experiments.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -61,6 +68,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - A new "anomaly" demonstration that does not discriminate among existing models or advance theory.
 - An experiment with weak incentives, confounded design, or no model-testing payoff.
 - A valuation study with no credible identification of the risk–WTP relationship.
+- A topic the journal says it does not publish: finance or behavioral finance, game theory, note-length work, or Likert-type scales treated as cardinal.
 
 ## Re-routing decision
 

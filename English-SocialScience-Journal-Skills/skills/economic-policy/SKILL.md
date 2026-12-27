@@ -1,21 +1,21 @@
 ---
 name: economic-policy
-description: Use when targeting Economic Policy or deciding whether a policy-oriented economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, the panel-review route, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Economic Policy or deciding whether a policy-oriented economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, the commissioned-only route (no unsolicited submissions), official-submission re-check, and desk-reject heuristics.
 ---
 
 # Economic Policy (economic-policy)
 
 ## Journal positioning
 
-Economic Policy is a leading European policy-oriented economics journal that publishes rigorous-but-accessible analysis intended to inform European and international policy debate. Its distinctive feature is the Economic Policy Panel: papers are typically presented at the Panel meeting and reviewed there, with the aim of producing timely, authoritative, policy-relevant work that economists and policymakers can both read. What wins here is serious economics on a live policy question, written so a policy audience can use it — analytical depth without becoming a narrow technical paper.
+Economic Policy is a leading European policy-oriented economics journal, owned by CEPR, CESifo and Sciences Po and published by Oxford University Press, that publishes rigorous-but-accessible analysis intended to inform European and international policy debate. It relaunched in 2026 as *Economic Policy: Papers on European and Global Issues*: online-only, two issues a year. Its distinctive feature is the conference: commissioned papers are presented at a summer or winter conference and discussed by two invited discussants, with the aim of producing timely, authoritative, policy-relevant work that economists and policymakers can both read. What wins here is serious economics on a live policy question, written so a policy audience can use it — analytical depth without becoming a narrow technical paper.
 
-**The route runs through the Economic Policy Panel.** Papers are commissioned / selected and presented at Panel meetings, where they are discussed before publication; the path in is often a proposal or invitation rather than a routine open submission. Treat this skill as a fit check for a *proposed* Economic Policy paper and a guide to its house style.
+**Commissioned papers only.** All articles are invited by the Managing Editor and unsolicited submissions are not accepted; no official page describes a proposal route. An author without an invitation should choose another venue from the re-routing list. Treat this skill as a guide to the house style for *invited* authors and as a check on whether a policy paper reads like an Economic Policy paper.
 
-This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before proposing or submitting, re-check the live author / Panel instructions on the Economic Policy / publisher site.
+This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before drafting to a commission, re-check the live author instructions on the Economic Policy / Oxford University Press site and the instructions sent by the editorial office.
 
 ## When to trigger
 
-- The author names Economic Policy as the target venue or hopes to present at the Panel.
+- The author has been invited to write for Economic Policy, or names it as a target and needs to know that it takes commissioned papers only.
 - A policy-relevant economics paper needs the accessible, debate-informing Economic Policy framing.
 - A technical applied paper needs re-framing toward a European / international policy question and audience.
 - The author needs this venue's expectations and a credible policy-economics alternative list.
@@ -36,7 +36,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- Papers are presented at the Panel and discussed; write anticipating informed critique and a policy-literate readership.
+- Papers are presented at the journal's conference and published with the discussants' comments; write anticipating informed critique and a policy-literate readership.
 - The introduction should state the policy question, the approach, the headline finding, and the policy implication early and accessibly.
 - Keep technical machinery proportionate; relegate derivations and robustness to appendices so the main text stays readable.
 - Follow the current Economic Policy formatting, abstract, and exhibit conventions; magnitudes and policy stakes should be legible.
@@ -44,9 +44,16 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Because the venue is Panel-driven, first confirm the route (proposal / invitation / Panel meeting); search the live site for "Economic Policy submission / Panel / instructions for authors" and the current process and timeline.
-- Re-check word/figure limits, abstract format, reference style, anonymization expectations, and disclosure-of-interest.
-- Re-check the current data and code availability / replication policy.
+- First confirm that the paper has been commissioned; there is no open submission route.
+- Official author guidelines: https://economic-policy.org/author-guidelines/ and https://academic.oup.com/economicpolicy/pages/author-guidelines (the first read directly 2026-12-27; the Oxford page refuses automated reads and was read as an archive snapshot of 2026-04-08).
+- Verified essentials, as of that date:
+  - Open (non-anonymized) peer review: evaluation by the Editorial Board, then two invited discussants who act as referees; the journal's own site also mentions external referees. Do not anonymize the file.
+  - Data sets, programs, a full source list and replication information are required for accepted papers, and the journal replicates results before publication; authors who cannot share data must give the editors a reason and explain how to obtain access.
+  - Funding is named in the manuscript; all authors disclose potential conflicts; AI use is disclosed in the cover letter and in the Methods or Acknowledgements; figures need alt text.
+  - First drafts are typically due 8-12 weeks after the invitation, and the paper is embargoed until its conference presentation: do not post a working draft.
+  - No page or colour charges; open access is optional and paid unless an institutional agreement covers it.
+- Not stated publicly: length, abstract, keyword or JEL rules. Invited authors receive a template.
+- For the full workflow install `economic-policy-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -55,14 +62,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is stated as a policy-relevant finding / assessment, not as statistical significance.
 - [ ] The technical content is proportionate and the main text is readable by a policy audience.
 - [ ] Methods, magnitudes, and uncertainty are transparent; the policy reading is defensible.
-- [ ] The Panel / proposal route and timeline are confirmed.
+- [ ] The commission from the Managing Editor and the conference timeline are confirmed.
 
 ## Common desk-reject triggers
 
 - A narrow technical paper with no clear policy question or usable conclusion.
 - A pure-theory or methods paper with no policy relevance.
 - A US-centric or region-specific paper with no European / international policy angle.
-- Ignoring the Panel workflow and writing an inaccessible, jargon-heavy main text.
+- An unsolicited submission: it is not accepted, whatever its quality.
+- An inaccessible, jargon-heavy main text.
 
 ## Re-routing decision
 
@@ -78,6 +86,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the analysis clear this venue's rigorous-but-policy-relevant bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <Panel/proposal route / timeline / abstract / data-code / disclosure>
+[Official items to re-check] <commission confirmed / conference timeline / template / data-code / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

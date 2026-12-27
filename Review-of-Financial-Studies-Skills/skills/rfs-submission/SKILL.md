@@ -15,8 +15,8 @@ description: Use when running the final pre-submission preflight for a The Revie
 
 - RFS submits through the **SFS Editorial Express portal** (editorialexpress.com), reached from sfs.org/review-of-financial-studies/submit-a-paper — **not** ScholarOne or Editorial Manager. Create/verify your account.
 - The handling structure is an **Executive Editor (Tarun Ramadorai, LSE, 2024–2027) → handling Editor → referees**. An Editor desk-screens before sending out; many manuscripts never reach referees.
-- **Submission fee** (tiered by World Bank income band and SFS membership; schedule effective 8 July 2024, **re-verified 2026-11-23** on sfs.org; the same fees apply to resubmissions): high-income economies **$400 SFS member / $460 non-member**; middle-income (all coauthors resident) **$260 / $320**; low-income **waived**. Desk-reject refund **$200** (high-income) / **$130** (middle-income); an appeal costs **$860**. SFS membership lets you submit to any SFS journal at the member rate, so joining is often cheaper than the non-member differential. The fee is **waived for current-year SFS members on a conditionally accepted paper** and for invited dual submissions (first round); **re-verify the current figures on sfs.org/review-of-financial-studies/submit-a-paper before submitting**.
-- **Two RFS-specific on-ramps JF/JFE lack:** (1) **Registered Reports** — Stage 1 design-only review and in-principle acceptance (`rfs-identification`); RFS has run these as dedicated calls, and the OUP Registered Reports page returned 404 on 2026-11-23, so confirm an open RFS call on sfs.org before choosing this route; (2) **dual submission with the SFS Cavalcade** — the conference reviews the paper and forwards it with reviews to RFS *at no charge*; do not also submit it to RFS directly while that is pending. For an invited Cavalcade dual submission, the **first-round fee is waived**.
+- **Submission fee** (tiered by World Bank income band and SFS membership; schedule effective 8 July 2024, **re-verified 2026-12-27** on sfs.org; the same fees apply to resubmissions): high-income economies **$400 SFS member / $460 non-member**; middle-income (all coauthors resident) **$260 / $320**; low-income **waived**. Desk-reject refund **$200** (high-income) / **$130** (middle-income); an appeal costs **$860**. SFS membership lets you submit to any SFS journal at the member rate, so joining is often cheaper than the non-member differential. The fee is **waived for conditionally accepted papers**. For **invited dual submissions** the first round is **waived through 31 December 2026**; **from 1 January 2027 the normal fees apply** (SFS announcement of 17 December 2026); **re-verify the current figures on sfs.org/review-of-financial-studies/submit-a-paper before submitting**.
+- **Two routes besides a standard submission:** (1) **Registered Reports** — Stage 1 design-only review and in-principle acceptance (`rfs-identification`); RFS has run these as dedicated calls, and the OUP Registered Reports page returned 404 on 2026-11-23, so confirm an open RFS call on sfs.org before choosing this route; (2) **conference dual submission** — a partner conference whose call names RFS (for example the 2026 WEFIDEV RFS-CEPR conference) reviews the paper and forwards it with its reviews to RFS *at no charge*; do not also submit it to RFS directly while that is pending. That forwarding stays free, but an **invited** dual submission uploaded to RFS **pays the normal submission fee from 1 January 2027**; the first-round waiver runs only **through 31 December 2026**, and later rounds pay unless the paper is conditionally accepted. SFS does not say how it treats a paper invited in 2026 and uploaded in 2027: ask the editorial office. **The SFS Cavalcade is not a direct route to RFS:** the North America 2026 and 2027 and Asia-Pacific 2026 and 2027 pages offer dual submission to **RAPS or RCFS**, whose editor may refer a paper to RFS for possible review. Check which journals the conference call names.
 - **Code-release condition:** RFS requires authors to **publicly release all code** underlying a published paper as a condition of publication. The **Code and Data Sharing Policy** (applies to papers conditionally accepted on/after **1 October 2025**) requires a full replication **package — data (or documented non-public data plus pseudo data), code, README with a Data Availability Statement, and a license** — which the **RFS Data Editors** verify by reproducing the key tables and figures before final acceptance; the package is published in the RFS Dataverse. If you need to withhold code or data, request it **at submission** — name the portions, the withholding period, and the justification, uploaded in Editorial Express Step 4 (do not request exemptions merely for licensed, non-public data).
 - **AI assistance:** by submitting, authors take full responsibility for the content under the AFA Code of Professional Conduct and Ethics; AI assistance does not absolve that responsibility (SFS submit page).
 
@@ -42,13 +42,13 @@ description: Use when running the final pre-submission preflight for a The Revie
 ### Cover letter
 - [ ] States the question, the contribution, and why it fits RFS (novelty + rigor)
 - [ ] Names the most related RFS/JF/JFE papers and the delta
-- [ ] Notes any prior presentation / working-paper version / SFS Cavalcade submission
-- [ ] Discloses related submissions and conflicts; no concurrent submission at another journal (distinct from the *permitted* RFS–Cavalcade dual submission)
+- [ ] Notes any prior presentation / working-paper version / conference dual submission (SFS asks for a cover letter mentioning the conference)
+- [ ] Discloses related submissions and conflicts; no concurrent submission at another journal (distinct from a *permitted* dual submission through a conference whose call names RFS)
 - [ ] If code cannot be released, the reason is stated here (per RFS policy)
 - [ ] Suggested and opposed referees prepared (see `rfs-referee-strategy`)
 
 ### Administrative
-- [ ] Submission fee handled; SFS-member rate used if applicable (high-income $400 member vs. $460 non-member; middle-income $260/$320; low-income waived); waiver checked (conditionally accepted / low-income economy / invited Cavalcade first round)
+- [ ] Submission fee handled; SFS-member rate used if applicable (high-income $400 member vs. $460 non-member; middle-income $260/$320; low-income waived); waiver checked (conditionally accepted / low-income economy / invited dual submission first round, only through 31 December 2026; normal fee from 1 January 2027)
 - [ ] All coauthors approve the submission
 - [ ] Contact details current in the Editorial Express account
 - [ ] File naming follows portal conventions
@@ -80,7 +80,7 @@ it lists as *not checked* still needs the manual items below.
 - Leaving an identifying self-citation or acknowledgment in the blinded file.
 - Submitting without a plan to publicly release code — RFS treats code release as a condition of publication, not an afterthought.
 - Paying the non-member fee when SFS membership would have been cheaper and renewable.
-- Submitting the IA inside the main PDF instead of as the portal-specified file.
+- Uploading the Internet Appendix as a separate file: SFS wants it inside the manuscript PDF, clearly marked and without author names.
 - A cover letter that summarizes the paper but never states the RFS-specific novelty.
 - In-text citations that do not match the reference list.
 
@@ -93,7 +93,7 @@ it lists as *not checked* still needs the manual items below.
 【Abstract+JEL+keywords】complete? yes/no
 【Fee】SFS-member rate used (high-income $400/$460; mid $260/$320) / waiver applies? yes/no
 【Code-release】replication package planned, or exemption uploaded at submission? yes/no
-【Route】standard / Registered Report / SFS Cavalcade dual submission
+【Route】standard / Registered Report / invited conference dual submission
 【Cover letter】states RFS-specific novelty? yes/no
 【Next step】rfs-referee-strategy → submit (Editorial Express) → await decision → rfs-rebuttal
 ```

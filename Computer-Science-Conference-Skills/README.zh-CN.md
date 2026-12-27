@@ -30,6 +30,17 @@ Use cs-ai-conference-workflow to route my paper to the right CS/AI conference, t
 
 ## 官方来源纪律
 
-会议政策每年都会变化。本包刻意不把年度 deadline、页数限制、主席名单、费用、地点、录用率等易变事实写死。正式投稿前，必须重新核验当年官方 CFP、author kit、投稿系统、伦理政策、AI 使用政策、artifact/code 政策、rebuttal 规则和 camera-ready 要求。
+会议政策每年都会变化。各 profile 记录了 2026-12-27 所能找到的最新一届官方规则和日期；这些内容只代表那一届，不是长期有效的规定。正式投稿前，必须重新核验当年官方 CFP、author kit、投稿系统、伦理政策、AI 使用政策、artifact/code 政策、rebuttal 规则和 camera-ready 要求。
+
+155 个会议中，146 个直接读取了官方页面，7 个主要通过网页存档读取，2 个只看到搜索引擎呈现的官方页面内容。
+
+以下会议已有变动，但技能名称保持不变：
+
+- HCOMP 已改为 ACM 主办，并更名为 Human-AI Complementarity and Alignment。
+- USENIX ATC 在 2025 年之后停办，由 ACM SIGOPS ATC 延续。
+- ASRU 与 SLT 自 2027 年起合并为 IEEE ASLI。
+- LREC-COLING 仅在 2024 年联合举办，LREC 与 COLING 现已恢复各自办会。
+- NAACL 现指 ACL 的 Nations of the Americas Chapter（美洲国家分会）。
+- PacificVis 官网现称其为 Conference，不再是 Symposium。
 
 详见 `resources/conference-roster.md` 和 `resources/official-source-map.md`。

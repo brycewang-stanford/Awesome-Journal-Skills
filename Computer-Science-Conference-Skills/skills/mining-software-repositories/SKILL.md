@@ -76,9 +76,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.msrconf.org/
+- Official call: https://2027.msrconf.org/track/msr-2027-technical-papers (read 2026-12-27). MSR 2027, the 24th edition, is April 26-27, 2027 in Dublin, co-located with ICSE 2027.
+- **Submissions for 2027 are closed:** abstract October 20 and paper October 23, 2026; notification January 8, 2027. Use the rules below as a baseline for 2028.
+- **Length:** full papers up to 10 pages including figures, tables, and appendices, plus 2 pages of references; short work-in-progress papers up to 4 plus 1. One extra page at camera-ready. IEEE conference format in 2027 (2026 used the ACM format).
+- **Review:** double-anonymous on HotCRP, with early rejection and an author-response period; replicability is a scored criterion.
+- **Required statements:** a data-availability statement, with the reason if data cannot be shared, and disclosure of generative-AI content in the acknowledgments. Fabricated references may be desk-rejected.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal and template for the target edition; MSR 2026 used the ACM format and MSR 2027 the IEEE format.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -100,7 +104,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses MSR's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `acm-sigplan-conference-on-programming-language-design-and-implementation`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses MSR's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-international-conference-on-software-analysis-evolution-and-reengineering` / `international-symposium-on-empirical-software-engineering-and-measurement`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

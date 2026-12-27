@@ -75,9 +75,17 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conferences.sigcomm.org/sigcomm/
+- Official call: https://conferences.sigcomm.org/sigcomm/2027/cfp/ and https://conferences.sigcomm.org/sigcomm/2027/submission/ (both read 2026-12-27; they now differ from the `sigcomm-skills` source map of 2026-11-24 on publication and decision outcomes).
+- **SIGCOMM 2027:** 41st edition, Bangkok, August 8-12, 2027. One hard paper deadline, February 2, 2027, with no extensions.
+- **Length and format:** body at most 12 pages including figures and tables; references and optional appendices are extra, and body claims cannot rest on appendix experiments; abstract at most 200 words; 10-point two-column ACM format (`\documentclass[sigplan,review]{acmart}` recommended), PDF under 15 MB.
+- **Review:** double-blind, with **no author response period in 2027**. Acceptances are conditional on a shepherd-approved revision, and authors receive one short consensus review rather than separate reports. Accepted papers are published in the SIGCOMM issue of PACMNET.
+- **Journal-only option:** a paper the PC supports but that needs a major revision may be offered publication in a journal, without a SIGCOMM presentation. The call does not name the journal and expects to give details in January 2027, so re-read it before relying on this route.
+- **Accessibility is a review criterion:** the PC says it will reject papers whose motivation or approach most SIGCOMM attendees would likely not understand.
+- Every submission names a reciprocal reviewer; at most eight submissions per author; ORCIDs and an ethics description are required on submission.
+- Experience-track titles start with "Experience:" and are judged on lessons from deployment or operation.
+- For the full workflow install `sigcomm-skills`, but use the live call for decision outcomes: its source map still lists a CCR article route that the call no longer mentions.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the portal: HotCRP; the 2027 call names `sigcomm27.hotcrp.com`.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -99,7 +107,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses SIGCOMM's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `architectural-support-for-programming-languages-and-operating-systems`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses SIGCOMM's bar, compare against `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-conext` / `ieee-infocom` / `acm-mobicom`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

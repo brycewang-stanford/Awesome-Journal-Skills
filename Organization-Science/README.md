@@ -14,7 +14,7 @@
 | **Frequency** | Bimonthly |
 | **Standing** | SSCI · FT50 · UTD24 · ABS 4★ |
 | **Official** | [pubsonline.informs.org](https://pubsonline.informs.org/journal/orsc) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`organization-science`](../English-SocialScience-Journal-Skills/skills/organization-science/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

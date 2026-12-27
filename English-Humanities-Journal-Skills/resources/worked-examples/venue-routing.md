@@ -13,8 +13,9 @@ Route:
   fields and periods, not because the archive is rich.
 - Route to `past-and-present` when the contribution is social/cultural and
   reframes how a problem is understood.
-- Route to `the-journal-of-modern-history` or `the-english-historical-review`
-  when period and national field define the real reviewer community, and to
+- Route to `the-journal-of-modern-history` (Europe since about 1500) or
+  `the-english-historical-review` (British, European, and world history since
+  about 400 CE) when period and field define the real reviewer community, and to
   `the-william-and-mary-quarterly` for early-America scope.
 - Route to `history-and-theory` only when the claim is meta-level about method,
   historiography, or what counts as explanation.
@@ -29,6 +30,11 @@ Route:
 - Route to `ethics` or `philosophy-and-public-affairs` when the contribution is
   moral, political, or public-affairs theory; route to `mind` for language,
   mind, or logic emphasis.
+- Philosophy & Public Affairs changed editors in 2024, and the former team now
+  runs Free & Equal (no profile here). Judge fit by recent issues, not by the
+  journal's older reputation.
+- Before ranking `the-journal-of-philosophy`, check that submissions are open; it
+  has closed them at times.
 - Route a short, self-contained point to `analysis` rather than padding it into
   a flagship-length article.
 
@@ -40,8 +46,11 @@ Route:
 - Route to `pmla` for a broad MLA audience; to `critical-inquiry` for high
   theory; to `new-literary-history` for theory-of-literature stakes.
 - Route to `representations` for new-historicist framing, to
-  `modern-language-quarterly` for literary history, and to
+  `modern-language-quarterly` for an argument about literary change (it does not
+  publish general theory or self-contained close readings), and to
   `comparative-literature` for world/comparative scope.
+- Two gates can remove a venue: `pmla` requires every author to be an MLA member,
+  and `comparative-literature` allows one submission per author every 24 months.
 - Match the theoretical idiom and period to the journal's conversation; a strong
   reading aimed at the wrong idiom reads as off-key.
 
@@ -53,5 +62,7 @@ Route:
 - Route to `the-art-bulletin` for a generalist intervention; to `art-history`
   when theory drives the claim; to `october` for contemporary/avant-garde
   stakes; to `the-burlington-magazine` for connoisseurship and attribution.
-- Confirm image and example permissions early, since reproduction and figure
-  clearances are substantive to the submission, not an afterthought.
+- For `the-burlington-magazine`, email a synopsis to the editorial office before
+  submitting.
+- Settle early who clears and pays for images. Authors pay reproduction fees at
+  `the-art-bulletin`, while `the-burlington-magazine` pays all image costs.

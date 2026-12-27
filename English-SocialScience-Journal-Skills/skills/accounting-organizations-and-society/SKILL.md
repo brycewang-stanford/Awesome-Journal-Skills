@@ -42,8 +42,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Accounting, Organizations and Society submission guidelines / author instructions" and follow the current Elsevier version.
-- Re-check formatting, abstract conventions, anonymization, reference style, and any supplementary-materials requirement.
+- Official author guidelines: https://www.sciencedirect.com/journal/accounting-organizations-and-society/publish/guide-for-authors (the live page refuses automated reads; read 2026-12-27 through search renderings of the official page, as recorded in the depth pack's source map).
+- Verified essentials, as of that date:
+  - Double-anonymized review: separate title page and anonymized manuscript, submitted through Editorial Manager.
+  - Abstract at most 250 words; 1 to 7 keywords; highlights optional; APA (7th edition) references.
+  - Declare AI use in manuscript preparation in a section before the references. Deposit and link the data, or state why they cannot be shared.
+  - Subscription publication carries no publication charge; the optional open-access list price was USD 3,460 before tax (journal home page, archive snapshot of 2026-10-17).
+- Not verified: a manuscript length limit (none appeared in the text read) and whether there is a submission fee. Confirm both in Editorial Manager.
+- For the full workflow install `aos-skills`.
+- Re-check the abstract cap, anonymization, reference style, and supplementary-material rules on the live page.
 - Re-check current research-ethics expectations (especially for fieldwork/human subjects), data/transparency norms appropriate to qualitative work, and disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 

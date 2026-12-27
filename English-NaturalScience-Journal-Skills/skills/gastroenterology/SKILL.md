@@ -21,15 +21,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Scope & topic fit
 
 - Mechanistic studies of gut, liver, and pancreatic disease — inflammatory bowel disease, colorectal cancer, NAFLD/MASH, hepatitis, celiac disease, gastrointestinal motility — from cellular/molecular to in vivo model levels with human translational data.
-- Randomized clinical trials in GI disease (IBD, liver cirrhosis, GI cancers, functional bowel disorders) that meet AGA practice-change or guideline-informing significance.
+- Randomized clinical trials (phases II–IV; typically not phase I) in GI disease (IBD, liver cirrhosis, GI cancers, functional bowel disorders) that meet AGA practice-change or guideline-informing significance.
 - Gut microbiome and host-microbiome interaction studies with mechanistic or clinical depth beyond descriptive microbial profiling.
 - GI epidemiology and population-based studies establishing disease burden, risk factors, or prevention evidence at a scale that matters for AGA clinical practice.
 - Endoscopy and GI procedural advances where diagnostic yield, safety, or clinical management is rigorously validated.
-- Clinical guidelines, technical reviews, and systematic reviews commissioned or endorsed by the AGA (primarily invited or concept-approved).
+- Systematic reviews, diagnostic accuracy studies, and economic analyses, which the journal lists among its clinical research interests; AGA clinical guidelines and technical reviews are society documents.
 
 ## Method & evidence bar
 
-- Mechanistic studies must include human tissue, clinical samples, or genetic evidence corroborating the in vitro or animal findings; a murine model alone without human validation will not meet the bar.
+- Mechanistic studies must include human tissue, clinical samples, or genetic evidence corroborating the in vitro or animal findings where possible. The author guide does accept high-impact basic studies, including novel experimental disease models, so this is a strong advantage rather than a stated requirement.
 - RCTs must be prospectively registered, CONSORT-compliant, and powered for a clinically meaningful primary endpoint with AGA/clinical-practice relevance.
 - Microbiome studies must use pre-specified analytical approaches, appropriate controls, and integrate functional validation beyond 16S or metagenomic profiling alone; compositional analysis standards are expected.
 - Observational epidemiology studies must employ validated exposure and outcome definitions, appropriate confounding control, and pre-specified analysis plans.
@@ -38,20 +38,26 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- Structured abstract for clinical research; unstructured abstract may be acceptable for basic/mechanistic papers — re-check current format requirements.
+- Structured abstract (Background and Aims / Methods / Results / Conclusion) of 260 words for every Original Article, clinical or basic; Research Letters have no abstract.
 - The introduction should frame the key mechanistic question or clinical gap, citing the current state of AGA clinical understanding; make explicit what the result changes for either disease understanding or clinical practice.
-- Lay summary or translation-to-clinical-practice paragraph is valued and in some article types required; the AGA readership spans basic scientists and gastroenterologists.
+- Original Articles need a "What You Need to Know" box (Background and Context, New Findings, Limitations, Clinical Research Relevance, Basic Research Relevance) and, at revision, a 25–30-word lay summary.
 - Figures should be self-explanatory; mechanistic papers typically carry detailed methods in supplementary materials but must retain the core experimental logic in the main text.
-- Research Article vs. Brief Report vs. Letter distinctions carry different length norms — confirm current limits; Clinical Research articles follow the structured format for trials.
-- Reporting guideline checklists must be uploaded with submission.
+- The original-research types are the Original Article (clinical, translational, or basic) and the Research Letter (formerly Brief Communication); a Letter to the Editor only responds to a published article.
+- Randomized trials need the CONSORT checklist as a supplemental file and a CONSORT flowchart as a figure; other designs should follow the matching guideline (STROBE, STARD, TRIPOD, CHEERS, PRISMA, ARRIVE), with flow charts for STARD and PRISMA.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Gastroenterology author instructions" on the Elsevier/AGA platform and follow the current version.
-- Re-check article-type classification (Research Article, Brief Report, Clinical Research, Review, Letter) and confirm length/figure limits.
+- Official guide for authors: https://www.gastrojournal.org/content/authorinfo (live page refuses automated reads; read 2026-12-27 from the archive snapshot of 2025-07-26, so re-check limits live).
+- Verified essentials, as of that snapshot:
+  - Original Article: 7,000 words including references and legends, at most seven tables and/or figures, 4–5 keywords, Word file only, Methods directly after the Introduction. Research Letter: 1,000 words, one table or figure, 10 references, six authors.
+  - Editor triage, then two to four anonymous reviewers. A CONSORT checklist and the trial protocol are required for trials.
+  - Required: conflict-of-interest statement, author contributions, and a data/materials availability statement on the title page, plus, if AI tools were used in writing, a generative-AI declaration before the References.
+  - Preprints are allowed if disclosed with a DOI on the title page, but clinical preprints are discouraged and may affect acceptance. Optional open access was priced at $4,180.
+- Re-check article-type classification against the live guide; narrative Reviews are by invitation only, though topic suggestions are considered.
+- AGA QuickSubmit lets Original Articles and Research Letters go in without strict formatting at first submission; formatting may be requested on acceptance.
 - Confirm trial or study pre-registration and upload ethics/IRB/consent documentation; confirm IACUC documentation for animal studies.
-- Complete and upload the applicable reporting guideline checklist (CONSORT, STROBE, PRISMA, TRIPOD, ARRIVE, or equivalent).
+- Complete the applicable reporting guideline checklist; the CONSORT checklist is an explicit upload for randomized trials.
 - Verify AGA conflict-of-interest policy compliance and funding disclosure for all authors.
 - Confirm data and code availability statement, open-access/APC options, and current AI-use disclosure policy.
 - Re-check microbiome data deposition requirements (NCBI SRA or equivalent) if applicable.
@@ -61,14 +67,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - [ ] One sentence stating why this paper advances GI disease understanding or AGA clinical practice in a way that matters to both clinicians and scientists.
 - [ ] The contribution is framed as a mechanism discovery, definitive clinical evidence, or validated tool — not as an uncontrolled case series or descriptive survey.
-- [ ] Human validation data is explicitly included for any mechanistic study; the bridge from model to human is stated clearly in Results, not only in Discussion.
+- [ ] Human validation data is included for a mechanistic study where possible, with the bridge from model to human stated in Results; if absent, the disease-mechanism advance stands on its own.
 - [ ] The applicable reporting guideline checklist is complete and registration/ethics documents are ready for upload.
 - [ ] Microbiome or multi-omics data are deposited in a public repository and the accession number is included in the manuscript.
-- [ ] Article type matches scope and length: a mechanistic advance belongs in Research Article, not a Letter.
+- [ ] Article type matches scope and length: a full mechanistic advance belongs in an Original Article, not a Research Letter.
 
 ## Common desk-reject triggers
 
-- Basic-science or animal studies with no human translational evidence (tissue, genetic, biomarker) corroborating the primary finding.
+- Basic-science or animal studies with neither human evidence nor a clear, high-impact link to a digestive-disease mechanism.
 - Descriptive microbiome surveys (16S compositional data alone) without mechanistic or functional follow-through.
 - Small underpowered single-center clinical trials or retrospective case series without pre-specified hypotheses.
 - Epidemiologic studies with inadequate confounding control or absent pre-specified analysis plans presented as providing causal evidence.

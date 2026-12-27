@@ -1,6 +1,6 @@
 ---
 name: poq-transparency-and-data-policy
-description: Use when preparing the transparency materials for a Public Opinion Quarterly (POQ) manuscript — the AAPOR-standard "Appendix A: Disclosure Elements", the replication package deposited to POQ's Harvard Dataverse, and the Data Availability Statement. POQ requires materials that reproduce exactly all published tables and figures, archived before typesetting. Prepares the materials; it does not waive requirements.
+description: "Use when preparing the transparency materials for a Public Opinion Quarterly (POQ) manuscript — the AAPOR-standard \"Appendix A: Disclosure Elements\", the replication package deposited to POQ's Harvard Dataverse, and the Data Availability Statement. POQ requires materials that reproduce exactly all published tables and figures, archived before typesetting. Prepares the materials; it does not waive requirements."
 ---
 
 # Transparency & Data Policy (poq-transparency-and-data-policy)

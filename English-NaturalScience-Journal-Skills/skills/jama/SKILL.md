@@ -32,7 +32,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Randomised trials must be prospectively registered (ClinicalTrials.gov or equivalent), CONSORT-compliant in full, and must report the primary outcome as pre-specified; post-hoc re-labelling of outcomes is grounds for rejection.
 - Systematic reviews require PRISMA adherence; PROSPERO registration is strongly expected; risk-of-bias assessment and GRADE rating of evidence are expected.
 - Observational studies require STROBE adherence, pre-specified analysis plan where feasible, and thorough confounding control with explicit statement of residual confounding.
-- JAMA applies strict reporting-guideline compliance: authors must submit the relevant guideline checklist (CONSORT, PRISMA, STROBE, STARD, or TRIPOD) as a required file.
+- JAMA applies strict reporting-guideline compliance: authors follow the relevant EQUATOR guideline (PRISMA, STROBE, STARD, TRIPOD), and randomized trials submit the CONSORT flow diagram and checklist.
 - Ethics approval and informed consent are mandatory; ICMJE authorship criteria must be met with author contributions stated.
 - Statistical reporting must include absolute risk differences and confidence intervals alongside relative measures; numbers needed to treat/harm are expected for trial results.
 
@@ -48,12 +48,18 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "JAMA instructions for authors" and follow the current AMA version.
+- Official author guidelines: https://jamanetwork.com/journals/jama/pages/instructions-for-authors (refuses automated reads; read 2026-12-27 as the archive snapshot of 2026-12-20, and consistent with the `jama-skills` source map).
+- Verified essentials, as of that date:
+  - Single-anonymized peer review; cover letter required.
+  - Original Investigation: at most 3,000 words of text and 5 tables and/or figures in total; structured abstract of at most 350 words; 3 Key Points (Question, Findings, Meaning) of 75–100 words in total.
+  - Trial registration at the end of the abstract, and protocol with statistical analysis plan, for clinical trials; Data Sharing Statement, funding and role of the sponsor, and conflicts of interest for all research reports.
+  - AI use in manuscript preparation is reported in the Acknowledgment section; preprints are allowed if linked and described at submission.
+  - For the full workflow install `jama-skills`.
 - Re-check article type, current word count, abstract heading requirements, and the Key Points format.
 - Confirm registration number (for trials and reviews), ethics approval, and informed-consent statement.
-- Submit the appropriate reporting-guideline checklist (CONSORT/PRISMA/STROBE/STARD/TRIPOD) as a required file.
+- Submit the CONSORT checklist and flow diagram for randomized trials; for other designs, check whether the EQUATOR checklist must be uploaded.
 - Re-check competing-interests disclosure (all authors), funding source disclosure, author-contribution statement per ICMJE, and AI-use disclosure.
-- Re-check data-sharing policy: a data-sharing statement for clinical trials is required; confirm what data will be made available, when, and how.
+- Re-check data-sharing policy: a Data Sharing Statement is required for all research reports, not only trials; confirm what data will be made available, when, and how.
 - Re-check preprint policy and open-access/APC options if applicable.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -70,7 +76,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Structured abstract headings missing or using non-JAMA headings; Key Points section absent or not clinician-facing.
 - Trials not pre-registered or with primary outcome switched from the registered version without transparent declaration.
-- CONSORT, PRISMA, or STROBE checklist not submitted; reporting-guideline non-compliance identified during initial screening.
+- CONSORT checklist or flow diagram missing from a randomized trial; reporting-guideline non-compliance identified during initial screening.
 - Studies powered only for surrogate endpoints without patient-centred outcome data.
 - Single-centre, small-sample studies that lack generalisability to clinical practice.
 - Industry-sponsored trials with undisclosed conflicts or ghost-authored manuscripts.

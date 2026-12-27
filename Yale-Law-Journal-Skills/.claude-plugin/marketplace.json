@@ -15,7 +15,7 @@
       "name": "yale-law-journal-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve-skill bundle covering the The Yale Law Journal (YLJ) manuscript lifecycle for Articles, Essays, Features, student Notes & Comments, and the online YLJ Forum.",
+      "description": "Twelve-skill bundle covering the The Yale Law Journal (YLJ) manuscript lifecycle for Articles, Essays, student Notes & Comments, and the online YLJ Forum.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

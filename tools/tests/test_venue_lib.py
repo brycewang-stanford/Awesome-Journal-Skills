@@ -15,6 +15,7 @@ import unittest
 from . import context  # noqa: F401  (import for the sys.path side effect)
 
 import venue_lib as v
+import gen_venue_index as g  # noqa: E402
 
 
 class TestTokenize(unittest.TestCase):
@@ -114,6 +115,53 @@ class TestIdentityKeys(unittest.TestCase):
 
     def test_keys_shorter_than_three_characters_are_dropped(self):
         self.assertTrue(all(len(k) >= 3 for k in v.identity_keys("# AI", "AI", "ai")))
+
+
+class TestDistinctVenuesStayDistinct(unittest.TestCase):
+    """Eleven journals were missing from the index because each was taken for another."""
+
+    def shared(self, a, b):
+        return a[0] & b[0]
+
+    def venue(self, snippet, display):
+        return (v.identity_keys(snippet, display, display), v.venue_long_names(snippet, display))
+
+    def test_a_publisher_in_parentheses_is_not_an_alias(self):
+        self.assertNotIn("cellpress", v.identity_keys("Chem\n# Chem (Cell Press)", "Chem", "chem"))
+
+    def test_a_multi_word_alias_still_counts(self):
+        keys = v.identity_keys("USENIX Security Symposium (USENIX Security)",
+                               "USENIX Security Symposium", "usenix-security-symposium")
+        self.assertIn("usenixsecurity", keys)
+        keys = v.identity_keys("MICRO (IEEE/ACM International Symposium on Microarchitecture)",
+                               "MICRO", "micro")
+        self.assertIn("ieeeacminternationalsymposiumonmicroarchitecture", keys)
+
+    def test_the_same_acronym_with_different_names_is_two_venues(self):
+        for one, two, acronym in (
+            ("Journal of Fluid Mechanics", "Journal of Financial Markets", "JFM"),
+            ("Global Ecology and Biogeography", "Games and Economic Behavior", "GEB"),
+        ):
+            a = self.venue(f"{one} ({acronym})", one)
+            b = self.venue(f"{two} ({acronym})", two)
+            self.assertEqual(self.shared(a, b), {acronym.lower()})
+            self.assertTrue(v.only_acronym_in_common(self.shared(a, b), a[1], b[1]))
+
+    def test_an_acronym_pack_and_its_spelled_out_profile_are_one_venue(self):
+        a = self.venue("ICML", "ICML")
+        name = "International Conference on Machine Learning"
+        b = self.venue(f"{name} (ICML)", name)
+        self.assertFalse(v.only_acronym_in_common(self.shared(a, b), a[1], b[1]))
+
+
+class TestOwnNameClause(unittest.TestCase):
+    def test_neighbouring_journals_named_after_the_dash_are_left_out(self):
+        clause = g.own_name_clause(
+            "Use when targeting 《武汉体育学院学报》(Journal of Wuhan Sports University) — a "
+            "CSSCI journal; route applied work to 《中国体育科技》."
+        )
+        self.assertIn("武汉体育学院学报", clause)
+        self.assertNotIn("中国体育科技", clause)
 
 
 class TestDisplayNameAndSlug(unittest.TestCase):

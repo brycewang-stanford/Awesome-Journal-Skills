@@ -58,7 +58,7 @@ guidelines. Before submitting, re-check the live Nature Plants submission guidan
 
 - Nature Portfolio format: a significance-forward abstract and an introduction that frames
   the broad problem and gap; re-check current article types (Article, Letter, Resource,
-  Perspective, etc.) on the live guide.
+  Brief Communication, Review, Perspective, etc.) on the live guide.
 - Main display items must carry the broad-significance argument; specialist controls and
   extended datasets move to supplementary information.
 - Methods are detailed and reproducible; the reporting summary, statistics reporting, and
@@ -71,8 +71,18 @@ guidelines. Before submitting, re-check the live Nature Plants submission guidan
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Nature Portfolio anchors, then
   cite the current Nature Plants page you checked.
-- Search the live site for "Nature Plants submission guidelines" and follow the current
-  version.
+- Official author guidelines: https://www.nature.com/nplants/submission-guidelines and
+  https://www.nature.com/nplants/content (read 2026-12-27 as archive snapshots of 2025-04-06
+  and 2026-12-19; the live site returned an error that day).
+- Verified essentials, as of those snapshots:
+  - Article: main text up to 3,000 words (excluding abstract, Methods, references, legends),
+    unreferenced abstract up to 150 words, up to 6 display items; up to 50 references as a guideline.
+  - Letter: up to 2,000 words, 2-3 display items, and a referenced opening paragraph (up to
+    150 words, not counted in the 2,000) in place of an abstract. Resource: same limits as
+    Article, abstract 100-150 words.
+  - Research formats are peer reviewed; double-blind review is offered as an author option.
+  - Reviews, Perspectives and Comments should not carry original findings and are published only
+    by the subscription route (not eligible for open access).
 - Re-check article types, abstract/format expectations, the reporting summary, and the
   data/code-availability policy.
 - Confirm sequence/structure/germplasm deposition requirements and accession-number

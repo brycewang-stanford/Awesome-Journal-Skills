@@ -7,7 +7,7 @@ description: Use when targeting The Plant Cell or deciding whether a plant biolo
 
 ## Journal positioning
 
-The Plant Cell is the flagship research journal of the American Society of Plant Biologists (ASPB) and the premier venue for mechanistic plant cell and molecular biology. It publishes discoveries in the molecular and cellular mechanisms governing plant growth, development, stress responses, metabolism, and gene expression — where the central findings are mechanism-level, not merely observational or phenotypic. The journal is distinguished from general plant science venues by its insistence on mechanistic depth: a new gene or pathway must be explained at the molecular and cellular level, not just identified by a mutant phenotype. Readership spans plant molecular biologists, cell biologists, geneticists, and biochemists for whom Arabidopsis (and increasingly other model and crop systems) is shared experimental currency. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ASPB/Plant Cell site.
+The Plant Cell is the flagship research journal of the American Society of Plant Biologists (ASPB), published with Oxford University Press, and the premier venue for mechanistic plant cell and molecular biology. It publishes discoveries in the molecular and cellular mechanisms governing plant growth, development, stress responses, metabolism, and gene expression — where the central findings are mechanism-level, not merely observational or phenotypic. The journal is distinguished from general plant science venues by its insistence on mechanistic depth: a new gene or pathway must be explained at the molecular and cellular level, not just identified by a mutant phenotype. Readership spans plant molecular biologists, cell biologists, geneticists, and biochemists for whom Arabidopsis (and increasingly other model and crop systems) is shared experimental currency. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the journal's Oxford Academic site.
 
 ## When to trigger
 
@@ -37,20 +37,24 @@ The Plant Cell is the flagship research journal of the American Society of Plant
 
 ## Structure & house style
 
-- Research Articles are the primary format; the Plant Cell also publishes Methods and Tools, and other specialized article types — re-check current types on the live site.
+- Research Articles are the primary format; the journal also publishes Breakthrough Reports, Large-Scale Biology articles, Reviews, Perspectives, and Letters to the Editor.
 - The introduction must define the unanswered mechanistic question, not merely describe the biological process; reviewers evaluate whether the gap justifies the study.
 - A working model figure is expected in most mechanistic papers: a diagram showing the pathway or mechanism established by the study, clearly distinguishing what is new from prior knowledge.
 - Methods must be reproducible; seed stock accessions, construct sequences, antibody sources and catalogue numbers, and key reagent provenance are required.
 - Supplementary figures carry additional supporting data; a Supplementary Methods section may be used for detailed protocols.
-- ASPB publishes concurrent preprints on bioRxiv as a matter of policy; familiarize yourself with the current ASPB-bioRxiv relationship before submitting.
+- Preprints are allowed but not posted for you: authors may submit directly from bioRxiv to the journal, and must update the preprint with the published DOI after acceptance.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "The Plant Cell author instructions" and follow the current ASPB version.
-- Re-check article-type definitions and length/figure limits; confirm the current status of the ASPB's policies on open access, licencing, and publication fees.
+- Official author guidelines: https://academic.oup.com/plcell/pages/author-guidelines (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Single-anonymized review. Abstract of about 250 words, without citations.
+  - Breakthrough Reports: about 12 printed pages and 5 figures/tables; Letters: about 1,500 words. No length limit was found for regular Research Articles.
+  - Data availability statement, Accession Numbers, and Author Contributions sections are required; AI use is disclosed in the cover letter and in the Methods or Acknowledgements.
+  - Hybrid journal. Primary research under the standard licence carries a publication fee of USD 2,500 (ASPB members 2,100), rising to 2,750 (2,200) for papers submitted from 2027-01-01. Authors who choose open access pay the open access charge instead: USD 5,781 (members 4,624).
 - Re-check reagent and data availability requirements: seed stocks (TAIR, NASC), plasmid deposits, sequence data (NCBI/SRA/GEO), and proteomics data repositories.
-- Re-check ASPB's current policy on bioRxiv preprints and concurrent submission; confirm ethics and biosafety declaration requirements for GM plant work.
+- Confirm ethics and biosafety declaration requirements for GM plant work.
 - Re-check competing-interests and funding disclosure; confirm AI-use policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -86,6 +90,6 @@ The Plant Cell is the flagship research journal of the American Society of Plant
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the study deliver plant cell/molecular mechanism — not just phenotype or correlation — at the Plant Cell bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type/length / seed-stock and data deposition / ASPB-bioRxiv policy / open-access / disclosure>
+[Official items to re-check] <article type/length / seed-stock and data deposition / preprint policy / open-access / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

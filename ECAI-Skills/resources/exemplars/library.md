@@ -11,8 +11,8 @@
 > **Sibling-confusion guard:** ECAI is **not** IJCAI, **not** AAAI, **not** AAMAS, **not** KR, and
 > **not** a pure-ML venue (NeurIPS/ICML). A famous method or author does **not** prove an ECAI
 > placement — general-AI work is often split across these venues. Each row was checked to be an
-> ECAI or PAIS edition specifically (see omissions). Note the 2026 twist: **ECAI 2026 is the joint
-> IJCAI-ECAI 2026**, so its accepted papers will index under **IJCAI**, not a standalone ECAI
+> ECAI or PAIS edition specifically (see omissions). Note the 2026 twist: **ECAI 2026 was the joint
+> IJCAI-ECAI 2026**, so its papers index under **IJCAI**, not a standalone ECAI
 > proceedings.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
@@ -128,7 +128,7 @@ To keep the list zero-hallucination, the following classes were **excluded**:
 - **Pure-ML landmark papers (NeurIPS/ICML).** Method fame does not imply an ECAI edition; omitted.
 - **AAMAS multi-agent classics.** The dedicated MAS venue is AAMAS; do not relabel an AAMAS paper
   as ECAI merely because ECAI also publishes multi-agent work.
-- **Any ECAI 2026 paper.** Because ECAI 2026 is the **joint IJCAI-ECAI 2026**, its papers will
+- **Any ECAI 2026 paper.** Because ECAI 2026 was the **joint IJCAI-ECAI 2026**, its papers
   index under IJCAI's proceedings; treat attributions accordingly and re-verify per paper.
 
 Before adding any paper, confirm it on **dblp** and the **IOS Press FAIA volume** (or the IJCAI

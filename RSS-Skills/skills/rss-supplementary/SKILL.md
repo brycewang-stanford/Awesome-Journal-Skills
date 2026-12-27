@@ -1,6 +1,6 @@
 ---
 name: rss-supplementary
-description: Use when assembling RSS (Robotics: Science and Systems) supplementary material — in RSS 2027 accepted only at Stage 2 (zip, 100MB, three days after the final paper) — deciding what leaves the self-contained main PDF, cutting robot video that functions as evidence rather than promotion, anonymizing footage and archives, and packaging appendices and trial logs.
+description: "Use when assembling RSS (Robotics: Science and Systems) supplementary material — in RSS 2027 accepted only at Stage 2 (zip, 100MB, three days after the final paper) — deciding what leaves the self-contained main PDF, cutting robot video that functions as evidence rather than promotion, anonymizing footage and archives, and packaging appendices and trial logs."
 ---
 
 # RSS Supplementary

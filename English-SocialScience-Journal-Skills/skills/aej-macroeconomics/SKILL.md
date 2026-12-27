@@ -1,6 +1,6 @@
 ---
 name: aej-macroeconomics
-description: Use when targeting American Economic Journal: Macroeconomics or deciding whether a macroeconomics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: "Use when targeting American Economic Journal: Macroeconomics or deciding whether a macroeconomics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics."
 ---
 
 # American Economic Journal: Macroeconomics (aej-macroeconomics)
@@ -9,7 +9,7 @@ description: Use when targeting American Economic Journal: Macroeconomics or dec
 
 AEJ: Macroeconomics is the American Economic Association's field home for macro one tier below AER's general-interest bar. It publishes macro, monetary, growth, and business-cycle research — both quantitative/structural models (DSGE, HANK, heterogeneous-agent and quantitative frameworks) and empirical macro. The contribution can be field-specific rather than discipline-wide, but the model discipline or empirical identification must be top-quality; this is the natural home for serious macro that is excellent but narrower than a top-5 swing.
 
-This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the editorial-manager submission system.
+This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the ScholarOne submission system.
 
 ## When to trigger
 
@@ -36,14 +36,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the macro question, the model or identification, the headline quantitative result, and what it implies for the macro debate.
 - Lead with the mechanism and its quantitative magnitude; relegate derivations, full model details, and robustness to appendices and online supplements.
-- AEJ uses an unstructured abstract and JEL codes; computational details and sensitivity analysis live in the appendix.
+- The abstract is capped at 100 words, and the AEA Style Guide (optional at submission, required once accepted) wants standard errors in parentheses and no significance asterisks; computational details and sensitivity analysis live in the appendix.
 - Exhibits should make the quantitative result (impulse responses, decompositions, counterfactuals) legible and tie back to the mechanism.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "AEJ: Macroeconomics submission guidelines" and the AEA "Data and Code Availability Policy," and follow the current versions.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and figure/table standards on the editorial-manager system.
+- Official author guidelines: https://www.aeaweb.org/journals/mac/submissions (read 2026-11-24, as recorded in the depth pack's source map).
+- Data and code policy: https://www.aeaweb.org/journals/data/data-code-policy.
+- Verified essentials, as of that date:
+  - Every manuscript must be anonymized, because the AEA is running a three-year trial of author-anonymized review: title and abstract on page 1, with names, affiliations, and acknowledgements in a separate "title page" PDF. The editorial-policy page still describes single-blind review.
+  - Abstract at most 100 words. Strongly recommended maximum of 40 pages at 11-point or 45 pages at 12-point (1.5 spacing, 1-inch margins), including figures, tables, references, and appendices.
+  - Submission fee: AEA members USD 200 / 100 / 0, nonmembers USD 300 / 200 / 0 (high- / middle- / low-income country), with 50 percent refunded if rejected without review; USD 15 per typeset page on publication.
+  - A Disclosure Statement PDF from each author, or the paper is not reviewed. AI use is described at submission; field experiments need an AEA RCT Registry number.
+- For the full workflow install `aej-macroeconomics-skills`.
+- Re-check the fee tier, anonymization rules, and exhibit standards. The AEA pages read do not mention JEL codes; the ScholarOne form may still ask for them.
 - Re-check the current data/code and computational replication-package deposit and verification workflow (openICPSR / AEA Data Editor) — enforced before acceptance.
 - If the live official instructions conflict with this skill, the official instructions win.
 

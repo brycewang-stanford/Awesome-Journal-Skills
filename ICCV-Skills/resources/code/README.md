@@ -18,12 +18,13 @@ python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package
 
 ## ICCV-specific checks the shared kit does not cover
 
-Run these on top of the smoke check, because they encode 2025-cycle ICCV rules
+Run these on top of the smoke check; they encode ICCV 2027 dates and, where the 2027
+Author Guidelines are still unpublished, ICCV 2025 rules
 (see [`../official-source-map.md`](../official-source-map.md)):
 
-1. **Same-day readiness** — the code package ships *with* the paper (unified
-   paper+supplement deadline since 2025); verify the archive builds and smoke-tests
-   on the paper's internal freeze date, not after it.
+1. **Archive readiness** — the ICCV 2027 supplement is due March 18, 2027 AoE, one week
+   after the paper (2025 had one shared deadline); verify the archive builds and
+   smoke-tests by the paper's freeze date, and keep the week for scrubbing and checks.
 2. **Repo-citation scan** — the paper and archive must not cite or link your public
    codebase (2025 anonymity rule); grep the PDF text and all README/config files for
    repository URLs and lab-identifying paths.

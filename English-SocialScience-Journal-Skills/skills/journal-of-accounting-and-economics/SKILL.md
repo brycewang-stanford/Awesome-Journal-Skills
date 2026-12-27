@@ -36,14 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the economic mechanism, the testable implications, and the identification, distinguishing the contribution from the nearest prior work.
 - A strong JAE paper ties every empirical test back to the economic theory and treats robustness/falsification as central.
-- JAE expects an online appendix for derivations, additional tests, and variable detail, with strong data/code transparency.
+- An online appendix is a common home for derivations, additional tests, and variable detail. The guide archived in 2024 encourages data sharing but does not require it.
 - Writing is economics-flavored and mechanism-driven; magnitudes and economic interpretation lead.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Accounting and Economics submission guidelines / author instructions" and follow the current Elsevier version.
-- Re-check formatting, abstract conventions, anonymization, reference style, and the online-appendix requirement.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-accounting-and-economics/publish/guide-for-authors (pack map verified 2026-11-24, but the live guide was blocked, so the review and file rules below come from an archive snapshot of 2024-02-20).
+- Verified essentials, as of that date:
+  - Review was double-anonymized, with a separate title page. The guide asked for up to six keywords and up to six JEL codes. It contradicted itself on Highlights: one section called them mandatory (2-5 bullets of up to 125 characters), another optional (3-5 bullets of up to 85). No length or abstract limit was found. Confirm all of these on the live guide.
+  - Submission fee: US$750 for unsolicited new manuscripts and none for resubmissions, per a search rendering of the guide on 2026-12-27; the 2027 JAE Conference call also charges US$750. The fee was US$650 as recently as 2026-06-22, so check the amount before paying.
+  - The 2027 JAE Conference takes submissions until 2027-02-26 (https://eaa-online.org/arc/events/2027-jae-call-for-papers). They count as formal JAE submissions, and rejected papers may not be resubmitted.
+  - Submit through Editorial Manager (https://www.editorialmanager.com/jacec/).
+- For the full workflow install `jae-skills`.
+- Re-check the submission fee, Highlights, keywords and JEL codes, abstract conventions, anonymization, and reference style.
 - Re-check current data and code availability / replication policies and disclosure/ethics requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: verification, model checking, SMT, theorem proving, synthesis, and formal methods tools.
 - Distinctive fingerprint for reviewer calibration: verification, model, checking, theorem, proving, synthesis, formal, methods, tools, venue-specific, contribution, cavconference.
-- Official anchor domain: cavconference.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: i-cav.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -71,9 +71,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://cavconference.org/
+- Official call, newest edition: https://conferences.i-cav.org/2027/cfp/ (CAV 2027, the 39th, Amsterdam, July 19-23, 2027; read 2026-12-27). Submission deadline: January 20, 2027 AoE. Series home: https://i-cav.org/.
+- Verified for CAV 2027 only:
+  - Three categories, Springer LNCS format, limits excluding references, appendices, the data-availability statement, and the AI declaration: Regular Papers 18 pages, Tool Papers 18 pages, Application/Industrial Experience/Case Study Papers 10 pages.
+  - Only Regular Papers are double-blind; Tool and Application papers are single-blind and need not be anonymized.
+  - Tool Papers must also pass artifact evaluation to be accepted, unless the chairs grant an exemption requested at submission; for other papers the artifact is invited after acceptance.
+  - Two-stage review with early rejection, then a rebuttal for papers that reach stage two; at most 5 submissions per author.
+- For the full workflow install `cav-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: CAV 2027 uses HotCRP; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

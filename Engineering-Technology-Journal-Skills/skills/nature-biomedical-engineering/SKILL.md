@@ -66,7 +66,7 @@ Engineering submission guidelines on the Nature Portfolio site.
 ## Structure & house style
 
 - Nature-Portfolio article structure with a significance-forward abstract and
-  introduction; re-check current article types and length/format on the live guide.
+  introduction; the Article is the only format for original research.
 - The introduction frames the clinical/biological problem and the engineering rationale
   before technical development, in accessible language.
 - Main display items are curated and load-bearing: device/assay performance with
@@ -81,8 +81,17 @@ Engineering submission guidelines on the Nature Portfolio site.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Nature-Portfolio anchors,
   then cite the current Nature Biomedical Engineering guidelines page you checked.
-- Search the live site for "Nature Biomedical Engineering submission guidelines" and
-  follow the current Nature-Portfolio submission system.
+- Official author guidelines: <https://www.nature.com/natbiomedeng/content> (formats) and
+  <https://www.nature.com/natbiomedeng/submission-guidelines> (nature.com was unavailable to
+  automated reading; the formats page was read 2026-12-27 as the archive snapshot of 2025-07-24,
+  and the submission guidelines were not read).
+- Verified essentials, as of that snapshot:
+  - Original research has one format, the Article: main text up to 3,500 words excluding
+    abstract, Methods, references, and legends; abstract up to 175 words, unreferenced; up
+    to 8 display items; about 50 references.
+  - Review Articles and Perspectives (4,000-8,000 words) are typically commissioned; for an
+    unsolicited one, send a synopsis of about 1,000 words as a presubmission enquiry.
+  - Non-primary content types are not eligible for open access.
 - Re-check article types, length/format expectations, and the abstract requirements.
 - Confirm ethics approval, animal-use (e.g., ARRIVE), clinical-trial registration, and
   relevant reporting-guideline requirements for biomedical studies.

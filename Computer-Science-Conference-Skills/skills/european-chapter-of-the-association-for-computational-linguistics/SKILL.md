@@ -38,14 +38,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Route to EACL when the paper is an NLP contribution and the European ACL chapter
   cycle/community is the right fit for timing, topic, or audience.
-- Do not treat EACL as a generic fallback from ACL/EMNLP. Resource-heavy papers may fit LREC-
-  COLING; dialogue, semantics, or generation may fit SIGDIAL, *SEM, or INLG.
+- Do not treat EACL as a generic fallback from ACL/EMNLP. Resource-heavy papers may fit LREC
+  or COLING; dialogue, semantics, or generation may fit SIGDIAL, *SEM, or INLG.
 
 ## What distinguishes this venue from its closest siblings
 
-- **Which ACL chapter.** EACL is the ACL's **European** chapter; its community, host locations, and program rhythm are anchored in Europe.
-- **Same review pipeline.** It draws on the **ACL Rolling Review (ARR)** commitment model shared with ACL and NAACL, so the bar and topic scope are common — the real choice is *which chapter's cycle and audience* you want.
-- **Do not route by prestige.** Pick EACL for fit with the European cycle/community; ACL is the international meeting and NAACL the North American one.
+- **Which ACL chapter.** EACL is the ACL's **European** chapter; its community is anchored in Europe, but the meeting is not always held there (EACL 2026 was in Rabat, Morocco; EACL 2027 is in Athens).
+- **Same review pipeline.** It draws on the **ACL Rolling Review (ARR)** commitment model shared with ACL, EMNLP and NAACL, so the bar and topic scope are common — the real choice is *which chapter's cycle and audience* you want.
+- **Do not route by prestige.** Pick EACL for fit with the European cycle/community; ACL is the international meeting and NAACL the one for the Americas.
 
 ## Method & evidence bar
 
@@ -65,9 +65,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://eacl.org/
+- Official call: https://2027.eacl.org/calls/papers/ (EACL 2027; read 2026-12-27). The submission cycle for EACL 2027 (Athens, March 9-14, 2027) is over.
+- Verified essentials, EACL 2027, as of that date:
+  - Papers had to be submitted to ACL Rolling Review (https://aclrollingreview.org/cfp) by its August 2026 cycle at the latest, then committed to EACL by October 11, 2026; papers reviewed in earlier ARR cycles could also be committed. Check early which ARR cycle feeds the next edition.
+  - 8 content pages (long) or 4 (short), one more at camera-ready; unlimited references; mandatory Limitations section outside the page count; Responsible NLP checklist; no anonymity period.
+  - Committed papers are accepted to the main conference or to Findings: 397 main and 721 Findings out of 1,761 committed (https://2027.eacl.org/news/acceptance-rates/). The author list cannot change at commitment.
+  - Every bibliography is screened: a paper with an unverifiable reference may be desk-rejected (https://2027.eacl.org/calls/paper-integrity-policy/).
+- For the full workflow install `eacl-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: ARR/START/ACL Rolling Review or the current ACL-family submission portal, plus ACLPUB formatting when applicable.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -89,7 +94,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses EACL's bar, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `interspeech`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+EACL also accepts papers into Findings. If the paper misses both the main conference and Findings, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `interspeech`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

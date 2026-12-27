@@ -7,7 +7,7 @@ description: Use when targeting Journal of the American Mathematical Society (JA
 
 ## Journal positioning
 
-The Journal of the American Mathematical Society (JAMS) is the flagship research journal of the American Mathematical Society, publishing the most important new mathematics across all areas of pure and applied mathematics. Together with Annals of Mathematics and Inventiones Mathematicae, it forms the top tier of general mathematics journals. JAMS publishes at a selective frequency, accepting only papers that its editorial board — drawn from across the mathematical spectrum — judges to be of the highest significance. It is an AMS publication, carries the AMS's institutional prestige, and is widely read by mathematicians across specialties who use it as a signal of landmark results.
+The Journal of the American Mathematical Society (JAMS) is the flagship research journal of the American Mathematical Society, publishing the most important new mathematics across all areas of pure and applied mathematics. Together with Annals of Mathematics and Inventiones Mathematicae, it forms the top tier of general mathematics journals. JAMS is a quarterly, accepting only papers that its editorial board — drawn from across the mathematical spectrum — judges to be of the highest significance. It is an AMS publication, carries the AMS's institutional prestige, and is widely read by mathematicians across specialties who use it as a signal of landmark results.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AMS site (ams.org/journals/jams) and confirm current submission procedures.
 
@@ -37,7 +37,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Standard mathematical structure: introduction (precise theorem statements, motivation, significance, proof outline), technical preliminaries, core proof sections, appendix if needed.
 - The introduction must serve a dual purpose: convince the editorial board of significance on first reading, and orient specialist referees — balance is required between accessibility and precision.
-- AMS LaTeX class file (amsart) is expected; re-check the current JAMS formatting requirements at ams.org/journals/jams/about.
+- Initial submission is simply a PDF; AMS-prepared style files (AMS-LaTeX) are encouraged, and become relevant after acceptance.
 - References follow AMS style (MathSciNet citation format preferred); include complete bibliographic information.
 - arXiv identifier should be included in the submission when the paper has been posted; arXiv posting is the norm.
 - Length is determined by the mathematics; JAMS papers range from short focused results to long comprehensive treatments.
@@ -45,11 +45,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Check ams.org/journals/jams for current submission instructions; submit via the AMS editorial system.
-- Use the current AMS amsart class file and follow JAMS formatting guidelines.
-- Assign MSC primary and secondary classification codes.
+- Official author guidelines: https://www.ams.org/jams/jamssubmit.html, with the journal overview at https://www.ams.org/aboutjams (the live site refuses automated reads; archive snapshots of 2025-02-12 and 2025-07-08, read 2026-12-27).
+- Verified essentials, as of those snapshots:
+  - Single-anonymous review; editors may reject without external review.
+  - Upload a PDF through the AMS Initial Manuscript Submission form (Centralized Manuscript Processing). Authors should suggest an appropriate JAMS editor.
+  - 2020 Mathematics Subject Classification codes, primary and secondary, go in the footnotes.
+  - No abstract is needed at first submission; one is requested on acceptance, at least one complete sentence and at most 300 words.
+  - No page limit or author fee is mentioned on the pages read.
 - Post to arXiv if not already done; note the arXiv identifier.
-- Prepare a cover letter stating the main result, its significance, and potential referee suggestions (and conflicts).
+- A short cover letter with the main result, its significance, the suggested editor, and any conflicts is useful; the pages read do not require one.
 - Confirm AMS ethical standards compliance (no duplicate submission, all authors consent).
 - Check current AMS open-access options if applicable; JAMS is a subscription journal — verify current terms.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -59,7 +63,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] One sentence stating the main theorem and why it is important to mathematics — both within its area and more broadly.
 - [ ] Every stated result is completely proved in the paper; no gaps, "it can be shown," or implicit cases.
 - [ ] The introduction states theorems precisely, motivates their significance, and outlines the key proof ideas for a broad mathematical audience.
-- [ ] AMS amsart class file is used; MSC codes are correctly assigned; arXiv is posted.
+- [ ] MSC 2020 codes are correctly assigned; a suitable JAMS editor is identified; arXiv is posted.
 - [ ] An honest self-assessment: does this result belong at the JAMS / top-three level, or is `inventiones-mathematicae` or a specialty journal more appropriate?
 - [ ] Cover letter is prepared with a clear significance statement.
 
@@ -83,6 +87,6 @@ Results at the very apex of mathematical significance → `annals-of-mathematics
 [Topic tags] <2–3 MSC areas>
 [Method/evidence] <is the main theorem completely proved, conceptually novel, and of broad mathematical importance?>
 [Top risk] <the single most likely reason for rejection — usually significance level>
-[Official items to re-check] <AMS submission system / amsart class file / MSC codes / arXiv / cover letter / ethics>
+[Official items to re-check] <AMS submission form / suggested editor / MSC codes / arXiv / ethics>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

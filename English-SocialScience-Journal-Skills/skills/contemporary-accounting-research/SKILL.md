@@ -36,15 +36,19 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The front end states the accounting question, its motivation, and the contribution to the literature explicitly.
 - A strong CAR paper grounds its argument in theory or institutions appropriate to its method and states how accounting understanding changes.
-- CAR expects an online appendix/supplementary materials for variable detail, robustness, and technical content, with data/code transparency.
+- An online-only supplementary appendix is an option for material that does not fit CAR's page limits; data and code transparency is required for empirical work.
 - Writing is precise and accessible to a broad, method-diverse accounting audience.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Contemporary Accounting Research submission guidelines / author instructions" and follow the current CAAA/Wiley version.
-- Re-check formatting, abstract conventions, anonymization for double-blind review, reference style, and the supplementary-materials requirement.
-- Re-check current data and code availability / replication policies and ethics/disclosure requirements.
+- Official author guidelines: https://www.caaa.ca/car-info-for-authors (links to the June 2026 guidelines PDF; page and PDF read 2026-12-27).
+- Verified essentials, as of that date:
+  - Double-anonymized review, with a blind manuscript file and a separate title page.
+  - At most 50 pages overall, with a 30-page guideline for the main text that papers (especially qualitative ones) can occasionally exceed (12-pt, double-spaced; title page, abstract and references excluded); abstract at most 300 words; up to six keywords; JEL codes optional.
+  - Required: signed author declaration, data availability statement for papers using data, data-source and data-access disclosures, uploaded ethics-approval proof for human participants, and a declaration if generative AI produced any part of the manuscript. Code is archived for the final version; the data themselves need not be made public.
+  - Submission fee CA $300 (CAAA members) or CA $700 (non-members), with half refunded on desk rejection.
+- For the full workflow install `car-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -53,7 +57,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is stated appropriately for the method (identification / theory / mechanism / measurement / insight).
 - [ ] The design clears current standards for its method.
 - [ ] The introduction positions the paper against recent CAR / top-accounting work.
-- [ ] Supplementary materials and data/code transparency match the current CAR guide.
+- [ ] Page limits, required declarations, and data/code transparency match the current CAR guide.
 
 ## Common desk-reject triggers
 
@@ -77,6 +81,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the design clear CAR's method-appropriate bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / supplementary materials / data-code / disclosure>
+[Official items to re-check] <submission fee / page limits / data-code / ethics proof / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

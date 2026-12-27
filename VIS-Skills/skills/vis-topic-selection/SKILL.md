@@ -34,7 +34,10 @@ the visualization system, it is a VIS paper.
 
 Your primary area determines the Area Paper Chair and the reviewer pool, so choose the area whose
 community will best appreciate the contribution — not merely the one that mentions your keywords.
-When a paper spans two areas, pick the one carrying the **primary** contribution and use keywords to
+Avoid an area where you or a co-author conflict with all of its Area Paper Chairs (the VIS 2027 roster
+is on the conference-committee page).
+When a paper spans two areas, pick the one carrying the **primary** contribution and use the PCS
+reviewer expertise descriptors ("keywords" until 2026) to
 signal the secondary.
 
 ## Sibling-venue routing table

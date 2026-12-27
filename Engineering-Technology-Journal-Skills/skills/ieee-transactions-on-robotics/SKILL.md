@@ -7,8 +7,8 @@ description: Use when targeting IEEE Transactions on Robotics (T-RO) or deciding
 
 ## Journal positioning
 
-IEEE Transactions on Robotics (T-RO), published jointly by the IEEE Robotics and
-Automation Society and partnering societies, is a flagship archival venue for
+IEEE Transactions on Robotics (T-RO), sponsored by the IEEE Robotics and
+Automation Society, is a flagship archival venue for
 **complete, rigorously validated robotics contributions**: manipulation,
 locomotion, motion planning, control, perception-for-action, estimation, and
 mechanism/system design. The defining expectation is a self-contained advance
@@ -63,24 +63,37 @@ Before submitting, re-check the live IEEE T-RO author guidance and submission sy
 
 ## Structure & house style
 
-- IEEE double-column format; T-RO publishes full-length **Papers** (substantial,
-  archival) — match the contribution to that scope and re-check current article types
-  and length policy on the live guide.
+- IEEE double-column format; T-RO publishes **Regular Papers** (substantial,
+  archival), **Survey Papers** (proposal first), and short **Communication Items**
+  such as rebuttals or counterexamples. The former short-paper category closed in 2020.
+  Re-check current article types and length policy on the live guide.
 - The introduction frames the robotics problem and the gap, then states the complete
-  contribution; conference-to-journal extensions must add substantial new content.
+  contribution. The "evolved paper" category ended in January 2025: a manuscript that
+  builds on a published paper must report new results of substantive significance, not
+  just fuller proofs, extra experiments, or more background.
 - Figures are load-bearing: system/method diagrams, experimental setups, result
   plots with error bars, and frames from the accompanying video.
 - A thorough experimental-results section is central; tables summarize quantitative
   comparisons across baselines and conditions.
-- A supplementary video is strongly expected for hardware results.
+- A video or dataset attachment is allowed and is reviewed with the paper; for
+  hardware results it is good practice, though the author page does not require it. The same
+  page says T-RO accepts no supplementary files, so keep proofs and extra results in the paper.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center
   anchors, then cite the current T-RO-specific page you checked.
-- Search the live site for "IEEE Transactions on Robotics information for authors"
-  and follow the current ScholarOne/IEEE version.
+- Official author guidelines:
+  https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/ (read 2026-12-27).
+- Verified essentials, as of that date:
+  - **Double-anonymous** review since January 2025: no author names in the PDF, and cite your own
+    earlier work in the third person. Submission is through PaperCept, not ScholarOne.
+  - Regular and survey papers: at most 18 pages at first submission, 20 final. Communication items: at
+    most 4 pages. $175 per page beyond 12 (regular), 14 (survey) or 3 (communication).
+  - Abstract of at most 200 words (50 for communication items). Surveys need a proposal to the
+    Editor-in-Chief first.
+  - Submitting commits the authors to provide up to three reviews of other T-RO papers if asked.
 - Re-check article types, page/length limits and overlength policy, and the IEEE
   double-column template.
 - Confirm video, code/data, and reproducibility submission requirements.
@@ -95,7 +108,7 @@ Before submitting, re-check the live IEEE T-RO author guidance and submission sy
 - [ ] Validation is on real robots (or justified high-fidelity simulation) with quantitative metrics.
 - [ ] Results report trials/success rates/errors with appropriate baselines and ablations.
 - [ ] Learning-based claims address transfer, generalization, and robustness beyond one setup.
-- [ ] Any conference precursor is substantially extended with new content.
+- [ ] Any conference precursor is exceeded by new results of substantive significance, and is cited without revealing authorship.
 - [ ] A supplementary video and reproducibility detail accompany hardware results; length fits current limits.
 
 ## Common desk-reject triggers
@@ -112,7 +125,10 @@ Before submitting, re-check the live IEEE T-RO author guidance and submission sy
 - Control-theoretic result with guarantees as the core → `ieee-transactions-on-automatic-control` / `automatica`.
 - Industrial robot deployment with hardware-system focus → `ieee-transactions-on-industrial-electronics`.
 - Medical/surgical-robotics imaging contribution → `ieee-transactions-on-medical-imaging` / `ieee-transactions-on-biomedical-engineering`.
-- Focused, timely result → a robotics letters venue or conference.
+- AI or learning method for robots as the core → IEEE Transactions on Robot Learning (T-RL; no
+  profile in this bundle).
+- Focused, timely result → IEEE Robotics and Automation Letters (T-RO itself points papers of 8 pages
+  or fewer there) or a conference.
 
 ## Output format
 
@@ -123,7 +139,7 @@ Before submitting, re-check the live IEEE T-RO author guidance and submission sy
 [Contribution] <the complete robotics advance in one line>
 [Method/evidence] <does the real-robot / high-fidelity validation clear T-RO's completeness bar?>
 [Top risk] <the single most likely reason for rejection>
-[Article type] Paper
+[Article type] Regular Paper / Survey Paper / Communication Item
 [Official items to re-check] <article type / length / template / video-code-data / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

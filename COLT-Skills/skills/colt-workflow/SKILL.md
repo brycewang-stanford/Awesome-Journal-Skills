@@ -6,7 +6,7 @@ description: Use when planning a COLT (Conference on Learning Theory) submission
 # COLT Workflow
 
 Use this as the project-management layer for a COLT paper. Anchor everything to the
-live timetable: for COLT 2027, the 40th edition, the CFP (checked 2026-11-23) sets one
+live timetable: for COLT 2027, the 40th edition, the CFP (checked 2026-12-27) sets one
 submission deadline — January 29, 2027, Anywhere on Earth — for a conference running
 June 28 to July 2, 2027 in Tokyo, with an expected rebuttal period March 29 to April 2
 and author notification on or before May 3, 2027. The 2027 portal (CMT in 2025-2026)
@@ -29,7 +29,8 @@ acceptance email of your cycle.
   distill overviews into the body, so the body never promises what the appendix
   cannot deliver.
 - **Submission week**: portal record (CMT in recent cycles) early, anonymity sweep, single-PDF assembly
-  (`colt-submission`).
+  (`colt-submission`), the "AI usage" section, and a check of every coauthor's COLT
+  submission count against the expected cap of 3 to 5 papers.
 - **Rebuttal**: reviews arrive before decisions; for COLT 2027 block March 29 to
   April 2, 2027 now (`colt-author-response`).
 - **Aftermath**: acceptance → PMLR camera-ready and talk prep (`colt-camera-ready`);
@@ -45,7 +46,7 @@ acceptance email of your cycle.
 | 4 | Independent verification pass complete; bugs triaged | "We'll verify while writing" (you will not) |
 | 3 | Body drafted: setup, results, proof overviews, known-vs-new table | Overview promises diverging from actual proofs |
 | 2 | Internal mock review by an uninvolved theorist | No one external has read the model section |
-| 1 | Anonymity sweep, notation audit, cross-reference check | Renumbering theorems this late |
+| 1 | Anonymity sweep, AI usage section, notation audit, cross-reference check | Renumbering theorems this late |
 | 0 | Upload, re-download, verify the stored PDF; stop editing | Compiling at the AoE boundary |
 
 Weeks are heuristics; the deadline is not. AoE means when it is January 29 anywhere
@@ -68,11 +69,12 @@ that Lemma 6 is false. Mitigations:
 
 ```text
 # colt-plan.txt
-DEADLINE (AoE):        2027-01-29  -> local cutoff 2027-01-30 11:59 UTC-12
+DEADLINE (AoE):        2027-01-29  -> 2027-01-30 11:59 UTC; convert to local time
 RESULT FREEZE:         2026-12-04  owner: all
 PROOF APPENDIX DRAFT:  2026-12-16  owner: A (Thm 1), B (Thm 2, lower bound)
 VERIFICATION PASS:     2027-01-04  owner: swap (B checks Thm 1, A checks Thm 2)
 BODY + OVERVIEWS:      2027-01-11  owner: A
+AI USAGE SECTION:      2027-01-14  owner: all (models, purposes, prompts, ideas supplied)
 MOCK REVIEW:           2027-01-16  reader: C (not a coauthor)
 ANONYMITY + PDF QA:    2027-01-23  owner: B
 UPLOAD TARGET:         2027-01-27  (two days of slack; portal record made 01-20)
@@ -96,6 +98,8 @@ REBUTTAL WINDOW:       2027-03-29 .. 2027-04-02 (expected) -> block capacity now
 
 ## After the decision
 
+- Under submission to STOC 2027 as well: STOC notifies on or before February 1, 2027, and a
+  paper accepted there leaves COLT review; tell the COLT chairs at once.
 - Accepted: camera-ready per instructions; book Tokyo travel and visas early (at
   least one author must attend in person under the COLT 2027 call); decide who talks.
 - Rejected with deep reviews: the reviews are a free verification report — patch and
@@ -114,7 +118,9 @@ REBUTTAL WINDOW:       2027-03-29 .. 2027-04-02 (expected) -> block capacity now
   registration timing are 待核实 until announced.
 - Whether an Open Problems track (with its own deadline) runs in your cycle: check
   the CFP; the 2025 and 2026 editions ran one with a later, non-anonymous, 4-page
-  format (2026: due May 25), and no COLT 2027 call existed on 2026-11-23.
+  format (2026: due May 25), and no COLT 2027 call existed on 2026-12-27.
+- The submission-cap estimate, style files and portal: the chairs say they will update the
+  cap, and the other two are still "coming soon", so re-read the CFP weekly in January 2027.
 
 ## Output format
 

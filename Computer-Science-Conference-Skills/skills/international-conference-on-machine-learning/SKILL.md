@@ -71,9 +71,17 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://icml.cc/
+- Official author instructions, newest edition: https://icml.cc/Conferences/2027/AuthorInstructions (ICML 2027, the 44th, Rio de Janeiro, July 31 - August 6, 2027; read 2026-12-27 with the call, https://icml.cc/Conferences/2027/CallForPapers). Abstracts are due January 14, 2027 and full papers January 22, 2027, both AoE.
+- Verified for ICML 2027 only:
+  - Main body at most 8 pages, with unlimited references and appendices in the same PDF; LaTeX only, `icml2027` style.
+  - Double-blind on OpenReview, two-stage: first-stage rejections by February 23, 2027, final decisions May 3, 2027.
+  - An impact statement and an AI Disclosure Statement are both required and do not count toward the page limit.
+  - A nonrefundable $20 submission fee per paper, due January 28, 2027 AoE; unpaid papers without a waiver are desk-rejected. The fee is waived on request if all authors are from institutions in low-income economies, and reduced to $10 if all are from low-income or lower-middle-income economies.
+  - At most 20 submissions per author; each submission names an eligible reciprocal reviewer at abstract registration. If no author is eligible the paper is exempt, but each author may be on only one such paper. Authors on 3 or more submissions must serve on the program committee.
+  - Author lists are frozen after the abstract deadline; the organizers ask co-authors to create OpenReview profiles by December 31, 2026.
+- For the full workflow install `icml-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview and the current-year official author guide.
+- Confirm the review workflow and portal: ICML 2027 uses OpenReview; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

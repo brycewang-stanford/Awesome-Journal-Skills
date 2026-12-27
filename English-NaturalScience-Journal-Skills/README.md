@@ -1,7 +1,7 @@
 # English Natural-Science Journal Skills
 
 <p align="center">
-  <img src="assets/cover.svg" alt="English Natural-Science Journal Skills — 100 flagship natural-science, clinical & physical-science journals" width="220">
+  <img src="assets/cover.svg" alt="English Natural-Science Journal Skills — 154 flagship natural-science, clinical & physical-science journals" width="220">
 </p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -10,9 +10,9 @@
 
 English | [简体中文](README.zh-CN.md)
 
-An opinionated agent skill stack for **100 mainstream English-language natural-science, clinical/medical, physical, and formal-science journals** — the general-science triad (Nature, Science, PNAS), the Cell Press and Nature Portfolio families, the APS Physical Review family, the ACS / RSC / Wiley chemistry flagships, the "big four" general medical journals and the major clinical society venues, and the top pure-mathematics journals.
+An opinionated agent skill stack for **154 mainstream English-language natural-science, clinical/medical, physical, and formal-science journals** — the general-science triad (Nature, Science, PNAS), the Cell Press and Nature Portfolio families, the APS Physical Review family, the ACS / RSC / Wiley chemistry flagships, the "big four" general medical journals and the major clinical society venues, and leading mathematics journals.
 
-This is the natural-science sibling of [`English-SocialScience-Journal-Skills`](../English-SocialScience-Journal-Skills/) — the "other 100" complementing that bundle's 100 econ / finance / management journals. Like the siblings, it ships **one self-contained fit-and-house-style skill per journal**, plus `en-natsci-journal-workflow` for routing. Each journal skill helps answer: *is my manuscript on-target, how should it be framed, what method and evidence does this venue expect, and what official submission details must be re-checked?*
+This is the natural-science sibling of [`English-SocialScience-Journal-Skills`](../English-SocialScience-Journal-Skills/) — it complements that bundle's 100 econ / finance / management journals. Like the siblings, it ships **one self-contained fit-and-house-style skill per journal**, plus `en-natsci-journal-workflow` for routing. Each journal skill helps answer: *is my manuscript on-target, how should it be framed, what method and evidence does this venue expect, and what official submission details must be re-checked?*
 
 The flagship venues that also ship as first-party depth packs in the parent repo (Science, Cell, PNAS, NEJM, The Lancet) and the third-party Nature packs are intentionally covered here as quick fit cards too — exactly as `american-economic-review` is covered both in a depth pack and in the social-science breadth bundle.
 
@@ -20,23 +20,23 @@ The flagship venues that also ship as first-party depth packs in the parent repo
 
 | Group | Count |
 |---|--:|
-| General & multidisciplinary science | 7 |
-| Cell, molecular & genome biology | 16 |
-| Ecology, evolution & plant biology | 5 |
+| General & multidisciplinary science | 8 |
+| Cell, molecular & genome biology | 17 |
+| Ecology, evolution & plant biology | 12 |
 | Immunology, microbiology & experimental medicine | 4 |
 | Open-access & genomics biology | 3 |
 | Neuroscience & behaviour | 4 |
 | Clinical medicine — general | 7 |
-| Clinical medicine — specialty | 11 |
-| Translational & cancer medicine | 4 |
-| Physics | 9 |
-| Astronomy & astrophysics | 3 |
-| Chemistry | 10 |
-| Materials & energy | 5 |
-| Earth, environment & climate | 5 |
-| Computer science, AI & engineering | 4 |
-| Mathematics | 3 |
-| **Total** | **100** |
+| Clinical medicine — specialty | 12 |
+| Translational & cancer medicine | 6 |
+| Physics | 17 |
+| Astronomy & astrophysics | 7 |
+| Chemistry | 16 |
+| Materials & energy | 11 |
+| Earth, environment & climate | 14 |
+| Computer science, AI & engineering | 6 |
+| Mathematics | 10 |
+| **Total** | **154** |
 
 ## Quick Start
 
@@ -62,7 +62,7 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 
 ## Skills
 
-### General & multidisciplinary science (7)
+### General & multidisciplinary science (8)
 
 | Skill | Journal |
 |---|---|
@@ -73,8 +73,9 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `science-advances` | Science Advances (Sci Adv) |
 | `national-science-review` | National Science Review (NSR) |
 | `the-innovation` | The Innovation (The Innovation) |
+| `nature-reviews-methods-primers` | Nature Reviews Methods Primers (Nat Rev Methods Primers) |
 
-### Cell, molecular & genome biology (16)
+### Cell, molecular & genome biology (17)
 
 | Skill | Journal |
 |---|---|
@@ -94,8 +95,9 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `nature-structural-and-molecular-biology` | Nature Structural & Molecular Biology (NSMB) |
 | `the-embo-journal` | The EMBO Journal (EMBO J) |
 | `nucleic-acids-research` | Nucleic Acids Research (NAR) |
+| `science-signaling` | Science Signaling (Sci Signal) |
 
-### Ecology, evolution & plant biology (5)
+### Ecology, evolution & plant biology (12)
 
 | Skill | Journal |
 |---|---|
@@ -104,6 +106,13 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `ecology-letters` | Ecology Letters (Ecol Lett) |
 | `the-plant-cell` | The Plant Cell (Plant Cell) |
 | `nature-microbiology` | Nature Microbiology (Nat Microbiol) |
+| `annual-review-of-ecology-evolution-and-systematics` | Annual Review of Ecology, Evolution, and Systematics (AREES) |
+| `functional-ecology` | Functional Ecology (Funct Ecol) |
+| `global-ecology-and-biogeography` | Global Ecology and Biogeography (GEB) |
+| `journal-of-ecology` | Journal of Ecology (J Ecol) |
+| `molecular-ecology` | Molecular Ecology (Mol Ecol) |
+| `the-isme-journal` | The ISME Journal (ISME J) |
+| `trends-in-ecology-and-evolution` | Trends in Ecology & Evolution (TREE) |
 
 ### Immunology, microbiology & experimental medicine (4)
 
@@ -143,7 +152,7 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `nature-medicine` | Nature Medicine (Nat Med) |
 | `plos-medicine` | PLOS Medicine (PLOS Med) |
 
-### Clinical medicine — specialty (11)
+### Clinical medicine — specialty (12)
 
 | Skill | Journal |
 |---|---|
@@ -158,8 +167,9 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `gut` | Gut (Gut) |
 | `blood` | Blood (Blood) |
 | `diabetes-care` | Diabetes Care (Diabetes Care) |
+| `the-lancet-digital-health` | The Lancet Digital Health (Lancet Digit Health) |
 
-### Translational & cancer medicine (4)
+### Translational & cancer medicine (6)
 
 | Skill | Journal |
 |---|---|
@@ -167,8 +177,10 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `science-translational-medicine` | Science Translational Medicine (Sci Transl Med) |
 | `cancer-discovery` | Cancer Discovery (Cancer Discov) |
 | `ca-a-cancer-journal-for-clinicians` | CA: A Cancer Journal for Clinicians (CA Cancer J Clin) |
+| `cell-reports-medicine` | Cell Reports Medicine (Cell Rep Med) |
+| `nature-reviews-drug-discovery` | Nature Reviews Drug Discovery (Nat Rev Drug Discov) |
 
-### Physics (9)
+### Physics (17)
 
 | Skill | Journal |
 |---|---|
@@ -181,16 +193,28 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `physical-review-d` | Physical Review D (PRD) |
 | `physical-review-b` | Physical Review B (PRB) |
 | `reports-on-progress-in-physics` | Reports on Progress in Physics (RoPP) |
+| `classical-and-quantum-gravity` | Classical and Quantum Gravity (CQG) |
+| `journal-of-high-energy-physics` | Journal of High Energy Physics (JHEP) |
+| `living-reviews-in-relativity` | Living Reviews in Relativity (LRR) |
+| `nature-reviews-physics` | Nature Reviews Physics (Nat Rev Phys) |
+| `new-journal-of-physics` | New Journal of Physics (NJP) |
+| `physical-review-applied` | Physical Review Applied (PRApplied) |
+| `physical-review-e` | Physical Review E (PRE) |
+| `physics-reports` | Physics Reports (Phys Rep) |
 
-### Astronomy & astrophysics (3)
+### Astronomy & astrophysics (7)
 
 | Skill | Journal |
 |---|---|
 | `nature-astronomy` | Nature Astronomy (Nat Astron) |
 | `the-astrophysical-journal` | The Astrophysical Journal (ApJ) |
 | `monthly-notices-of-the-royal-astronomical-society` | Monthly Notices of the Royal Astronomical Society (MNRAS) |
+| `annual-review-of-astronomy-and-astrophysics` | Annual Review of Astronomy and Astrophysics (ARA&A) |
+| `astronomy-and-astrophysics` | Astronomy & Astrophysics (A&A) |
+| `astrophysical-journal-letters` | The Astrophysical Journal Letters (ApJL) |
+| `the-astronomical-journal` | The Astronomical Journal (AJ) |
 
-### Chemistry (10)
+### Chemistry (16)
 
 | Skill | Journal |
 |---|---|
@@ -204,8 +228,14 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `chem` | Chem (Chem) |
 | `acs-nano` | ACS Nano (ACS Nano) |
 | `nature-nanotechnology` | Nature Nanotechnology (Nat Nanotechnol) |
+| `acs-catalysis` | ACS Catalysis (ACS Catal) |
+| `acs-central-science` | ACS Central Science (ACS Cent Sci) |
+| `coordination-chemistry-reviews` | Coordination Chemistry Reviews (CCR) |
+| `jacs-au` | JACS Au (JACS Au) |
+| `nature-reviews-chemistry` | Nature Reviews Chemistry (Nat Rev Chem) |
+| `nature-synthesis` | Nature Synthesis (Nature Synthesis) |
 
-### Materials & energy (5)
+### Materials & energy (11)
 
 | Skill | Journal |
 |---|---|
@@ -214,8 +244,14 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `nature-energy` | Nature Energy (Nat Energy) |
 | `joule` | Joule (Joule) |
 | `energy-and-environmental-science` | Energy & Environmental Science (EES) |
+| `acs-energy-letters` | ACS Energy Letters (ACS Energy Lett) |
+| `advanced-energy-materials` | Advanced Energy Materials (Adv Energy Mater) |
+| `advanced-functional-materials` | Advanced Functional Materials (Adv Funct Mater) |
+| `matter` | Matter (Matter) |
+| `nature-reviews-materials` | Nature Reviews Materials (Nat Rev Mater) |
+| `npj-computational-materials` | npj Computational Materials (npj Comput Mater) |
 
-### Earth, environment & climate (5)
+### Earth, environment & climate (14)
 
 | Skill | Journal |
 |---|---|
@@ -224,8 +260,17 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `nature-sustainability` | Nature Sustainability (Nat Sustain) |
 | `environmental-science-and-technology` | Environmental Science & Technology (ES&T) |
 | `one-earth` | One Earth (One Earth) |
+| `atmospheric-chemistry-and-physics` | Atmospheric Chemistry and Physics (ACP) |
+| `earths-future` | Earth's Future (Earth's Future) |
+| `geophysical-research-letters` | Geophysical Research Letters (GRL) |
+| `journal-of-geophysical-research-atmospheres` | Journal of Geophysical Research: Atmospheres (JGR-Atmospheres) |
+| `nature-reviews-earth-and-environment` | Nature Reviews Earth & Environment (Nat Rev Earth Environ) |
+| `nature-water` | Nature Water (Nat Water) |
+| `reviews-of-geophysics` | Reviews of Geophysics (Rev Geophys) |
+| `the-cryosphere` | The Cryosphere (TC) |
+| `water-research` | Water Research (Water Res) |
 
-### Computer science, AI & engineering (4)
+### Computer science, AI & engineering (6)
 
 | Skill | Journal |
 |---|---|
@@ -233,14 +278,23 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `science-robotics` | Science Robotics (Sci Robot) |
 | `ieee-transactions-on-pattern-analysis-and-machine-intelligence` | IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) |
 | `journal-of-machine-learning-research` | Journal of Machine Learning Research (JMLR) |
+| `journal-of-the-acm` | Journal of the ACM (JACM) |
+| `siam-journal-on-computing` | SIAM Journal on Computing (SICOMP) |
 
-### Mathematics (3)
+### Mathematics (10)
 
 | Skill | Journal |
 |---|---|
 | `annals-of-mathematics` | Annals of Mathematics (Ann. of Math.) |
 | `inventiones-mathematicae` | Inventiones Mathematicae (Invent. Math.) |
 | `journal-of-the-american-mathematical-society` | Journal of the American Mathematical Society (JAMS) |
+| `acta-mathematica` | Acta Mathematica (Acta Math.) |
+| `advances-in-mathematics` | Advances in Mathematics (Adv. Math.) |
+| `communications-on-pure-and-applied-mathematics` | Communications on Pure and Applied Mathematics (CPAM; ends with 2026, succeeded by the Courant Journal of Pure and Applied Mathematics, also CPAM) |
+| `duke-mathematical-journal` | Duke Mathematical Journal (Duke Math. J.) |
+| `foundations-of-computational-mathematics` | Foundations of Computational Mathematics (FoCM) |
+| `geometry-and-topology` | Geometry & Topology (Geom. Topol.) |
+| `siam-review` | SIAM Review (SIAM Rev.) |
 
 ### Routing
 
@@ -250,4 +304,4 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 
 ## Source Discipline
 
-Editorial rules change. The bundled [`resources/source-basis.md`](resources/source-basis.md) records the reference lists and source policy used for this expansion, [`resources/official-source-map.md`](resources/official-source-map.md) gives one official-source starting query per journal, and volatile facts (impact factors, acceptance rates, word/figure limits, APCs) are deliberately omitted. The [`resources/_build-spec.md`](resources/_build-spec.md) is the canonical template and factual-discipline contract, and [`resources/journal-roster.md`](resources/journal-roster.md) is the locked 100-venue roster. Before final submission, always verify the live official author instructions on the publisher's own site or submission system -- for clinical work this includes the applicable reporting guideline (CONSORT / PRISMA / STROBE / ARRIVE) and trial registration.
+Editorial rules change. The bundled [`resources/source-basis.md`](resources/source-basis.md) records the reference lists and source policy used for this expansion, [`resources/official-source-map.md`](resources/official-source-map.md) lists each journal's official author page and how it was last read (most were read through archives, search excerpts or a depth pack's map, not live). Impact factors and acceptance rates are deliberately omitted; word/figure limits and APCs in the profiles are dated notes to re-check. The [`resources/_build-spec.md`](resources/_build-spec.md) is the canonical template and factual-discipline contract, and [`resources/journal-roster.md`](resources/journal-roster.md) is the locked 154-venue roster. Before final submission, always verify the live official author instructions on the publisher's own site or submission system -- for clinical work this includes the applicable reporting guideline (CONSORT / PRISMA / STROBE / ARRIVE) and trial registration.

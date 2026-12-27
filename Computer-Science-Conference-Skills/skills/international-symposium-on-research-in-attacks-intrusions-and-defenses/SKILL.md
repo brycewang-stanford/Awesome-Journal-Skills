@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat RAID as a attacks and defenses venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: intrusion detection, attacks, malware, defenses, cybercrime measurement, and security operations.
-- Distinctive fingerprint for reviewer calibration: intrusion, detection, attacks, malware, defenses, cybercrime, measurement, security, operations, venue-specific, contribution, raid-symposium.
-- Official anchor domain: www.raid-symposium.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: intrusion, detection, attacks, malware, defenses, cybercrime, measurement, security, operations, venue-specific, contribution.
+- Official anchor domain: one site per edition (raid2026.org, raid2027.org). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -58,16 +58,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; reviewers punish overclaiming and hidden cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.raid-symposium.org/
+- Newest published call: https://raid2026.org/call.html (read 2026-12-27). Each edition has its own site; the older `raid-symposium.org` address did not respond.
+- **Edition status:** RAID 2026 (29th, Lancaster, UK, October 11-14, 2026) has met; its single deadline was April 16, 2026. RAID 2027 (30th, Chicago) has a site, https://raid2027.org/, but its call was still "announced soon". The bullets below are **2026** rules.
+- **Length and format:** 20 pages excluding references, in unmodified Springer LNCS; appendices are unlimited at submission but reviewers need not read them, and a total page cap applies to the camera-ready. The 2026 proceedings are with Springer.
+- **Review:** double-blind, at least three reviewers, no major or minor revision rounds. Avoid a title that matches a public technical report.
+- **Ethics:** disclose IRB approval or waiver, vulnerability-disclosure steps, and handling of personal data where they apply.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: HotCRP in 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -89,7 +93,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses RAID's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses RAID's bar, compare against `annual-computer-security-applications-conference` / `european-symposium-on-research-in-computer-security` / `network-and-distributed-system-security-symposium` / `acm-asia-conference-on-computer-and-communications-security`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

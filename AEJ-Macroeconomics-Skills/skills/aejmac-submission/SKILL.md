@@ -1,6 +1,6 @@
 ---
 name: aejmac-submission
-description: Use when running the final pre-submission preflight for the American Economic Journal: Macroeconomics (AEJ: Macro) via the AEA ScholarOne system — author-anonymized manuscript and title page, membership-scaled fee, JEL codes, PDF and length rules, ≤100-word abstract, disclosure statements, and data/code readiness. Final checks; it does not draft content.
+description: "Use when running the final pre-submission preflight for the American Economic Journal: Macroeconomics (AEJ: Macro) via the AEA ScholarOne system — author-anonymized manuscript and title page, membership-scaled fee, JEL codes, PDF and length rules, ≤100-word abstract, disclosure statements, and data/code readiness. Final checks; it does not draft content."
 ---
 
 # Submission Preflight (aejmac-submission)

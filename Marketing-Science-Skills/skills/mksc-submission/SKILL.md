@@ -15,7 +15,7 @@ description: Use when preparing to submit a Marketing Science manuscript through
 ## Submission system and blinding
 
 - Submit through **ScholarOne Manuscripts at mc.manuscriptcentral.com/mksc**.
-- Regular submissions use **double-anonymous review**: remove author names, institutions, and acknowledgments from the manuscript; phrase self-citations in the third person.
+- The journal uses **double-anonymous review**, and its guidelines state no exception for any track: remove author names, institutions, and acknowledgments from the manuscript; phrase self-citations in the third person.
 - The **cover letter is visible to the Editor and AE but not reviewers** — use it for context, prior-review history, and self-overlap disclosure, while keeping the manuscript itself blinded.
 
 ## Choose the right track
@@ -23,7 +23,8 @@ description: Use when preparing to submit a Marketing Science manuscript through
 - **Regular (Original Article)** — authors "should strive to keep their manuscripts to 40 double-spaced pages, including all references, tables, graphs, and appendices"; online appendices do not count and can be any length; shorter is welcome.
 - **Frontiers in Marketing Science** — Science-like, faster review, **strict 6,000-word total cap** (including references, tables, graphs, appendices); requires a major contribution on one primary dimension.
 - **Database** — built around a novel dataset.
-- **Practice Paper / Practice Prize** — requires a **500–1,000-word Impact Statement** and uses a **single-blind** process; Science-to-Practice is a related track.
+- **Practice Paper** — at most **25 double-spaced pages** including references, tables, graphs, and appendices (online appendices excluded), plus a **500–1,000-word Impact Statement** that goes to the review team with the manuscript; an endorsement letter from the partner organization strengthens it (if you include one, also upload the impact summary as a separate supplementary file). The Practice Paper page **does not mention blinding**, so anonymize the manuscript as for any submission. The Impact Statement or letter may name you or your partner: ask the editorial office how to handle that before you upload.
+- Not tracks of the journal's peer review: the **Gary L. Lilien Practice Prize** is a separate competition with its own submission and outcome (a paper can go to either or both), and the **Science-to-Practice Initiative** collects teaching presentations of published articles.
 
 ## Format and front matter
 
@@ -46,7 +47,7 @@ No mandatory submission or publication fee for standard subscription publication
 ## Checklist
 
 - [ ] Manuscript blinded (names, affiliations, acknowledgments, self-citations)
-- [ ] Track chosen; regular paper ≤ ~40 double-spaced pages incl. references/tables/appendices (online appendix excluded); Frontiers within 6,000-word total cap; Practice has Impact Statement
+- [ ] Track chosen; regular paper ≤ ~40 double-spaced pages incl. references/tables/appendices (online appendix excluded); Frontiers within 6,000-word total cap; Practice Paper ≤ 25 double-spaced pages (online appendix excluded) with a 500–1,000-word Impact Statement
 - [ ] Abstract ≤ 200 words; 3–6 keywords; INFORMS author-year + alphabetical refs
 - [ ] Format: double-spaced 11–12 pt, one-inch margins; Word/LaTeX → Word/PDF
 - [ ] Cover letter (Editor/AE-only) with self-overlap disclosure
@@ -81,7 +82,7 @@ it lists as *not checked* still needs the manual items below.
 - Leaving author identifiers or "our prior paper" phrasing in a double-anonymous manuscript.
 - Submitting an over-length Frontiers paper.
 - Treating replication as an afterthought; "code on request."
-- Confusing the single-blind Practice track rules with regular double-anonymous submission.
+- Leaving authors' names in a Practice Paper on the assumption that the track is single-blind. Older INFORMS text that calls the journal single-blind still turns up in searches; the current guidelines say double-anonymous.
 
 ## Replication package layout (assemble before you submit)
 

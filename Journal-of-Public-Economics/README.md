@@ -14,7 +14,7 @@
 | **Frequency** | Monthly |
 | **Standing** | SSCI |
 | **Official** | [sciencedirect.com](https://www.sciencedirect.com/journal/journal-of-public-economics) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-public-economics`](../English-SocialScience-Journal-Skills/skills/journal-of-public-economics/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

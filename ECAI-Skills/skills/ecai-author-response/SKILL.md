@@ -1,6 +1,6 @@
 ---
 name: ecai-author-response
-description: Use when writing the ECAI author response (rebuttal) — the single, short, double-blind reply during the response window (IJCAI-ECAI 2026: 7-10 April 2026) that must correct factual misreadings and supply asked-for evidence within a strict length limit, knowing there is no second round and the area chair decides.
+description: Use when writing the ECAI author response (rebuttal) — the single, short, double-blind reply during the response window (ECAI 2027, 26-30 June 2027 AoE) that must correct factual misreadings and supply asked-for evidence concisely, knowing there is no second round and the area chair decides.
 ---
 
 # ECAI Author Response
@@ -11,9 +11,11 @@ chair reads before the accept/reject discussion. Write it as a **precision instr
 factually wrong, supply the one number a reviewer said was missing, and give the area chair a clean
 reason to champion the paper.
 
-For **IJCAI-ECAI 2026** the author-response window is **7-10 April 2026**, after the summary-reject
-phase (4 Mar) and before final notification (29 Apr). Verify the exact window and any length limit
-on the current call before writing.
+For **ECAI 2027** the author-response window is **26-30 June 2027 (23:59 AoE)**, before the final
+notification on 16 July. **Only papers that pass Phase 1 (notification 11 June) get a response**;
+papers rejected in Phase 1 do not. The call asks for a "concise" response and says it is not a venue
+for substantial new results; no length limit was published on 2026-12-27, so check the submission
+site when the window opens. (IJCAI-ECAI 2026 ran its window on 7-10 April 2026.)
 
 ## What the response can and cannot do
 
@@ -26,7 +28,7 @@ on the current call before writing.
 
 ## Structure (short and scannable)
 
-Length is tight (verify the cap). Do not spend it on throat-clearing.
+Keep it short (ECAI 2027 had not published a length cap on 2026-12-27; verify it). Do not spend it on throat-clearing.
 
 1. **One-line framing (optional, ≤1 sentence).** The single most important correction, up front.
 2. **Per-reviewer, per-point answers.** Address the specific objections each reviewer raised, in
@@ -83,7 +85,7 @@ You cannot fix everything in a few hundred words. Prioritize:
 ## Output format
 
 ```text
-[Response budget] length cap: <chars/words>; window: <dates>
+[Response budget] length cap: <chars/words, or not published>; window: 26-30 June 2027 AoE
 [Reject-driving points] <list, each mapped to a checkable answer in the existing paper/supplement>
 [Per-reviewer answers] R1: ... / R2: ... / R3: ...  (concern -> evidenced reply)
 [Camera-ready-legal promises] only minor edits (assumption lists, surfacing an existing number)

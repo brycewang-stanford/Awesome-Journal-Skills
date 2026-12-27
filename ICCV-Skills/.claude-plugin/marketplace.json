@@ -15,7 +15,7 @@
       "name": "iccv-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve ICCV-specific skills for the odd-year IEEE/CVF International Conference on Computer Vision, grounded in the ICCV 2025 Call for Papers, Author and Reviewer Guidelines, the 2025 Changes page, OpenReview group, and CVF open access, checked 2026-07-08.",
+      "description": "Twelve ICCV-specific skills for the odd-year IEEE/CVF International Conference on Computer Vision, grounded in the ICCV 2027 Call for Papers and Dates page (checked 2026-12-27), the ICCV 2025 Author and Reviewer Guidelines, OpenReview, and CVF open access.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

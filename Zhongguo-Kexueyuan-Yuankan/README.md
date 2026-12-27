@@ -8,13 +8,13 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 科技战略与决策 |
-| **主办/出版** | 中国科学院主办 |
+| **主办/出版** | 中国科学院主管、主办 |
 | **创刊** | 1986 |
-| **ISSN** | 1000-3045 · CN 11-1806/N |
+| **ISSN** | 1000-3045（印刷版）· 2097-6410（网络版）· CN 11-1806/N |
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 · CSCD |
 | **官网** | [bulletin.cas.cn](http://www.bulletin.cas.cn/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`bulletin-of-chinese-academy-of-sciences`](../Chinese-SocialScience-Journal-Skills/skills/bulletin-of-chinese-academy-of-sciences/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

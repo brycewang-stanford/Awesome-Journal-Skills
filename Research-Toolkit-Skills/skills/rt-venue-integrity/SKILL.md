@@ -5,7 +5,7 @@ description: Use before submitting to a venue this repository does not cover, on
 
 # Venue Integrity Check (rt-venue-integrity)
 
-The 743 venues in
+The venues in
 [`shared-resources/journal-selection/venue-index.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/venue-index.tsv)
 were each curated into this repository from their own published guidance, so a venue
 being in the index is at least evidence that someone looked. The moment an author steps

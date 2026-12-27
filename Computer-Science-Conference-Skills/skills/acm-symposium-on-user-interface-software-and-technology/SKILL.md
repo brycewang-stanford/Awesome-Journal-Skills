@@ -39,22 +39,24 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in UI systems
   and the author can say why UIST reviewers are the primary audience, not merely a convenient
   deadline.
-- Closest roster neighbors to compare before final routing: `acm-conference-on-recommender-
-  systems` (RecSys), `acm-symposium-on-operating-systems-principles` (SOSP), `usenix-
-  symposium-on-operating-systems-design-and-implementation` (OSDI). Break ties by contribution
-  type, evidence shape, reviewer community, and the current official CFP from uist.acm.org.
+- Closest roster neighbors to compare before final routing: `acm-chi-conference-on-human-factors-in-computing-
+  systems` (CHI), `acm-conference-on-designing-interactive-systems` (DIS), `acm-interactive-
+  surfaces-and-spaces` (ISS), `acm-international-conference-on-tangible-embedded-and-embodied-
+  interaction` (TEI), `acm-symposium-on-virtual-reality-software-and-technology` (VRST).
+  Break ties by contribution type, evidence shape, reviewer community, and the current
+  official CFP from uist.acm.org.
 
 ## Method & evidence bar
 
-- Build the artifact or prototype far enough that the core design can be measured under realistic workloads.
-- Use appropriate baselines, sensitivity analyses, and workload characterization; systems reviewers look for hidden bottlenecks.
+- Build the prototype far enough that the interaction technique or tool can be shown working and its central claim tested.
+- Match the evaluation to the claim: technical measurement, comparison with an existing technique, demonstration of what the tool enables, or a user study. The Author Guide does not require a user study.
 - Separate engineering effort from research contribution: name the abstraction, mechanism, or tradeoff.
 - For UIST, the evidence must support the venue-specific signature: a UI paper where the technical interaction system is novel and demonstrated through convincing usage.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- Start from a systems pain point and show why existing abstractions fail.
+- Start from the interaction limitation and show what users or developers cannot do with existing techniques.
 - Use evaluation sections that answer research questions, not a tour of every benchmark run.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
@@ -62,7 +64,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://uist.acm.org/
+- Official calls: https://uist.acm.org/2026/cfp/ and https://uist.acm.org/2026/author-guide/ (UIST 2026, Detroit, November 2-5, 2026, now past); next edition https://uist.acm.org/2027/ (Vienna, October 26-29, 2027). Source: the `uist-skills` depth pack's official source map, verified 2026-11-24; pages re-read 2026-12-27.
+- Verified essentials, as of 2026-12-27:
+  - UIST 2027 Papers deadlines: abstract March 31, full paper April 7, supplementary materials April 9, 2027. The pages at `/2027/cfp/` and `/2027/author-guide/` carry a 2027 title but still hold the UIST 2026 text and dates, so the limits below are UIST 2026 rules.
+  - Length: 10 pages standard or 5 pages short in two-column `acmart` `[sigconf,review,anonymous]`, excluding references and appendices; acknowledgements count; over-length is a desk reject.
+  - Review: anonymous submission through PCS; rebuttal of at most 5,000 characters. User studies are not required, but every claim needs evidence.
+  - AI tools: the 2026 call asks authors to avoid generating content with AI agents such as LLMs; editing and checking the author's own text is allowed.
+  - Fees: ACM open access; authors outside ACM Open institutions paid a subsidised 2026 APC of $250 (ACM/SIG member) or $350 (non-member).
+- For the full workflow install `uist-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Confirm the review workflow and portal: the current ACM PCS/Precision Conference author guide and contribution-type policy.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
@@ -78,15 +87,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Toy implementation or microbenchmark-only evidence for a systems claim.
-- No comparison to mature systems or no explanation of deployment constraints.
-- Performance gains with unclear workload representativeness.
+- A claimed interaction capability that the prototype, video figure, or evaluation does not demonstrate.
+- No positioning against the closest prior interaction techniques, devices, or toolkits.
+- Reliance on appendices or supplementary material for content the main paper needs.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving UIST reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses UIST's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses UIST's bar, compare against `acm-chi-conference-on-human-factors-in-computing-systems` / `acm-conference-on-designing-interactive-systems` / `acm-international-conference-on-tangible-embedded-and-embodied-interaction` / `ieee-conference-on-virtual-reality-and-3d-user-interfaces`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

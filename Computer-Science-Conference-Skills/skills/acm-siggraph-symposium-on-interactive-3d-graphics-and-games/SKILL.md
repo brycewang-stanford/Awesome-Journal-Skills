@@ -55,7 +55,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use current vision baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
+- Use current graphics baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
 - Keep the anonymous submission self-contained; external material should follow the current-cycle policy exactly.
 - For generated or foundation-model outputs, show robustness, data provenance, and evaluation beyond cherry-picked visuals.
 - For I3D, the evidence must support the venue-specific signature: an interactive graphics paper where real-time performance and visual quality both matter.
@@ -71,9 +71,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://i3dsymposium.org/
+- Official call: https://i3dsymposium.org/2027/cfp.html (read 2026-12-27). I3D 2027 is May 24-26, 2027, at Cesium, Philadelphia.
+- **Dates (AoE):** paper February 4, 2027; notification March 17; revisions of conditionally accepted papers April 2; camera-ready April 19.
+- **Length and format:** at most 16 pages including appendices, excluding references, in the ACM small-trim journal format (`acmsmall`), not `sigconf`. A video is required for techniques involving motion or animation.
+- **Review and publication:** double-blind, **no rebuttal**, with a second round checking mandatory changes. Accepted papers are published in the I3D issue of PACMCGIT (*Proceedings of the ACM on Computer Graphics and Interactive Techniques*); papers without an in-person presenter may not be published. ACM Open covers the APC for participating institutions; otherwise the 2027 rate is $500 (ACM/SIG member) or $750 (non-member).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: EasyChair (`conf=i3d27`) for 2027.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +98,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses I3D's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses I3D's bar, compare against `acm-siggraph` / `acm-siggraph-asia` / `eurographics` / `ieee-conference-on-virtual-reality-and-3d-user-interfaces`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

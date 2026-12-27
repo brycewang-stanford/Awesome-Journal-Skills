@@ -7,7 +7,7 @@ description: Use when targeting The Econometrics Journal (EctJ) or deciding whet
 
 ## Journal positioning
 
-The Econometrics Journal is the Royal Economic Society's econometrics journal, with a European base, publishing econometric theory and methods. It covers new estimators, inference procedures, and theoretical results, as well as substantial methodological contributions, typically technical in nature. What wins here is a genuine econometric advance — a new method with established properties, or a theoretical result that improves how empirical work is done. The readership is econometricians and methodologically oriented empirical economists.
+The Econometrics Journal is the Royal Economic Society's econometrics journal, with a European base, publishing econometric theory and methods. It covers new estimators, inference procedures, and theoretical results, as well as substantial methodological contributions; its stated emphasis is on original work of direct or potential applied value and on leading-case (path-breaking) articles rather than exhaustive treatment. What wins here is a genuine econometric advance — a new method with established properties, or a theoretical result that improves how empirical work is done. The readership is econometricians and methodologically oriented empirical economists.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the RES / Oxford University Press site and the submission system.
 
@@ -29,22 +29,27 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - A genuine methodological contribution: a new procedure with derived properties (consistency, asymptotic distribution, finite-sample behavior) or an important theoretical result.
 - Proofs and regularity conditions must be complete and correct; assumptions clearly stated and defensible.
-- Monte Carlo evidence should be informative about finite-sample performance, not a token table; an empirical illustration is often expected.
+- Monte Carlo evidence should be informative about finite-sample performance, not a token table; submissions must show applied relevance with an empirical application (exemptions, requested in the cover letter, are exceptional, e.g. new results for methods already in frequent use).
 - Positioning against the closest existing methods — what the new method does that incumbents cannot.
 
 ## Structure & house style
 
 - The introduction should state the inferential problem, why existing methods fall short, the new procedure, and its properties.
 - Frame as a methods contribution; an empirical application illustrates the method rather than carrying the paper.
-- Use an abstract and JEL codes; relegate proofs and extended Monte Carlo / derivations to appendices or a supplement.
+- Keep the paper compact (see the page limit below): proofs of main results belong in the main text or printed appendix, not the online appendix; normally summarize simulations within one page and put the details online.
 - Notation and theorem-proof structure must be clean and standard; results should be stated precisely.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "The Econometrics Journal submission guidelines / RES instructions for authors" and follow the current OUP version.
-- Re-check word/figure limits, abstract and JEL requirements, reference and math/notation style, and anonymization expectations.
-- Re-check the current replication / data and code and supplementary-material policy.
+- Official author guidelines: https://res.org.uk/journals/the-econometrics-journal/submissions/ (Royal Economic Society; this page and the RES review, replication, disclosure, and fee pages were read 2026-12-27).
+- Verified essentials, as of that date:
+  - Normally at most 20 pages including the printed appendix; summary (abstract) at most 150 words; PDF typeset in the EctJ LaTeX template, submitted through Editorial Express. Non-conforming submissions are routinely rejected.
+  - Acknowledge funding on the manuscript. Send a cover letter only to disclose interests or editor conflicts, request an exemption, or ask for prior referee reports to be used.
+  - A replication package is encouraged at first submission and required for acceptance; request data exemptions at first submission.
+  - Fee: GBP 75 plus 20% VAT per new submission, with no RES-member discount; resubmissions are free.
+- Not stated on the RES pages read: whether review is single- or double-blind, any JEL or keyword requirement, and any AI-use rule. Check these in the portal.
+- For the full workflow install `ectj-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -52,7 +57,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] One sentence stating the inferential problem and what the new method does that existing methods cannot.
 - [ ] The contribution is stated as a method / theorem with established properties, not as an empirical finding.
 - [ ] Proofs, regularity conditions, and asymptotics are complete and correct.
-- [ ] Monte Carlo evidence is informative about finite-sample behavior; the illustration supports the method.
+- [ ] Monte Carlo evidence is informative about finite-sample behavior; an empirical application shows applied relevance.
 - [ ] Notation, formatting, and replication materials meet the current guide.
 
 ## Common desk-reject triggers
@@ -76,6 +81,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the method contribution and its theory clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / JEL / notation / data-code / supplement>
+[Official items to re-check] <submission system / 20-page limit / LaTeX template / fee / data-code / supplement>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -7,7 +7,7 @@ description: Use when targeting Nature or deciding whether a manuscript fits thi
 
 ## Journal positioning
 
-Nature is the world's most broadly read scientific weekly, published by Springer Nature. It publishes a tiny selection of primary research that represents a single, decisive conceptual or empirical advance of exceptional significance to scientists across disciplines — not just to specialists in the author's field. The readership spans biology, physics, chemistry, earth science, and beyond; every paper must therefore tell a compelling story to a scientifically literate non-specialist. Almost all manuscripts are desk-rejected by editors before reaching peer review because they do not clear the broad-significance bar.
+Nature is the world's most broadly read scientific weekly, published by Springer Nature. It publishes a tiny selection of primary research that represents a single, decisive conceptual or empirical advance of exceptional significance to scientists across disciplines — not just to specialists in the author's field. The readership spans biology, physics, chemistry, earth science, and beyond; every paper must therefore tell a compelling story to a scientifically literate non-specialist. Many manuscripts are declined by editors before peer review because they do not clear the broad-significance bar.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer Nature site and the submission system.
 
@@ -29,26 +29,30 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - The central claim must be robustly supported and self-contained: controls, statistics, replication across conditions, and data quality must be unimpeachable, because Nature's post-publication scrutiny is intense.
-- Reporting standards are strict: a Nature reporting summary (life sciences) covering statistics, randomization, blinding, sample sizes, and replication must accompany biological papers; equivalent rigor is expected in physical-science methods sections.
+- Reporting standards are strict: a reporting summary covering statistics, randomization, blinding, sample sizes, and replication must accompany papers in the life, behavioural and social, and ecological, evolutionary and environmental sciences (solar-cell and lasing claims have their own forms); equivalent rigor is expected in physical-science methods sections.
 - Extended Data (up to 10 figures/tables) carries essential validation, freeing the main figures for the narrative advance.
 - Data and code availability statements are mandatory; deposition in community-standard repositories is expected.
-- For studies involving human participants: ethics approval, consent, pre-registration, and reporting-guideline compliance are required.
+- For studies involving human participants: ethics approval, consent, trial registration where applicable, and reporting-guideline compliance are required.
 
 ## Structure & house style
 
-- Articles are short (main text is tightly constrained — re-check current word limits); the paper must make its conceptual contribution clear in the opening two paragraphs without assuming deep specialist knowledge.
+- Articles are short (typically about 2,500 words with 4 modest display items over 6 pages, or 4,300 words with 5-6 items over 8 pages); the paper must make its conceptual contribution clear in the opening two paragraphs without assuming deep specialist knowledge.
 - The title and abstract must convey the advance to a broad scientist: frame the finding ("We show that X causes Y") not the method ("We used CRISPR to ...").
-- Letters (legacy format) and Articles both carry a brief Methods section in the main text; detailed protocols go into Supplementary Information or Extended Data, not the body.
-- A significance statement or editor-facing cover letter must articulate in plain language why this result matters beyond the immediate field — editors use this as the first triage filter.
-- Figures are publication-quality and must stand alone with legends; Nature is a print+online journal with tight figure-count limits (re-check current limits).
+- Articles are the main format for original research (Registered Reports and Matters Arising have their own pages). Methods follow the figure legends, appear online but not in print, and typically do not exceed 3,000 words; they cannot contain figures or tables.
+- The cover letter is officially optional and is not shown to referees, but it is the place to explain in plain language why this result matters beyond the immediate field.
+- Figures are publication-quality and must stand alone with legends; Nature is a print+online journal, and each large composite figure costs text length.
 - Supplementary Information is for secondary validation; moving core results to the SI to meet length limits is a common desk-reject trigger.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature author instructions" and follow the current Springer Nature version.
-- Re-check current article-type options (Article, Letter if still active, Brief Communication), word/figure limits, abstract format, and Extended Data allowance.
-- Re-check reporting summary requirements (life-sciences checklist; physical/earth-sciences equivalents), data/code deposition policy, and materials-availability statement.
+- Official author guidelines: https://www.nature.com/nature/for-authors/formatting-guide (nature.com returned an error to automated reads; read 2026-12-27 as an archive snapshot of 2026-12-14).
+- Verified essentials, as of that snapshot:
+  - Article: opens with a fully referenced summary paragraph, ideally up to 200 words. About 2,500 words including it and 4 modest display items for 6 pages, or 4,300 words and 5-6 items for 8 pages; physical-science papers normally stay within 6 pages, and biological, clinical, and social-science papers within 8. Typically up to 50 main-text references and up to 10 Extended Data items. Title up to 75 characters.
+  - Required: separate data and code availability statements, author contributions, competing interests.
+  - Double-anonymized review is optional, and LLM use should be documented in the Methods or a suitable alternative section (https://www.nature.com/nature/for-authors/initial-submission, snapshot 2026-10-15).
+  - Subscription route, or gold open access at GBP 9,390 / USD 12,850 / EUR 10,850 (https://www.nature.com/nature/for-authors/publishing-options, snapshot 2026-10-15). A separate fee applies to printing colour figures; the formatting guide gives no amount and says inability to pay will not block essential colour figures if agreed with the editor before acceptance.
+- Re-check reporting summary requirements (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards), data/code deposition policy, and materials-availability statement.
 - Re-check preprint policy, embargo policy, AI-use disclosure, competing-interests and funding disclosure.
 - Re-check ethics/consent/registration requirements for human or vertebrate-animal studies.
 - If the live official instructions conflict with this skill, the official instructions win.

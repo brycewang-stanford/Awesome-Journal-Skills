@@ -29,7 +29,8 @@ description: Use when deciding which Chinese sport-science (体育学) journal s
 | 竞技体育、运动训练实战、运动表现与备战、应用性强 | `china-sport-science-and-technology` |
 | 综合性体育学（运动人体科学 + 人文社科皆可），院校综合学报 | `journal-of-beijing-sport-university` / `journal-of-wuhan-sports-university` / `journal-of-xian-physical-education-university` / `journal-of-shenyang-sport-university` |
 | 体育社会科学问题意识强、理论对话足 | `journal-of-shanghai-university-of-sport` / `journal-of-sports-research` |
-| 运动人体科学（运动生理生化 / 生物力学 / 运动医学）偏重 | `journal-of-tianjin-university-of-sport` / `china-sport-science` |
+| 运动人体科学（运动生理生化 / 生物力学 / 运动医学）偏重 | `china-sport-science` / `china-sport-science-and-technology`；有省部级以上基金的可看 `journal-of-wuhan-sports-university` 的运动人体科学栏目 |
+| 体育产业、全民健身、赛事、户外运动等现实议题，或运动训练理论 | `journal-of-tianjin-university-of-sport` |
 | 体育史、体育文化、民族传统体育 | `journal-of-chengdu-sport-university` |
 | 学校体育、体育教育、青少年体质与健康促进 | `journal-of-physical-education` |
 | 思辨性、跨学科、理论批判与方法论反思 | `sports-and-science` |
@@ -40,7 +41,7 @@ description: Use when deciding which Chinese sport-science (体育学) journal s
 | 容易混淆 | 区分规则 |
 |---|---|
 | 《体育科学》 vs 《中国体育科技》 | 前者要求学科本体的理论 / 机制贡献、综合分量足；后者更适合竞技体育、运动训练实战、备战应用与运动人体科学的应用研究。 |
-| 院校综合学报之间 | 看主办院校的传统强项与栏目：成体偏体育史 / 民族传统体育；天体运动人体科学偏强；上体社科偏强。题材贴近哪家的强项就优先哪家，不要只按地域或名气。 |
+| 院校综合学报之间 | 看主办院校的传统强项与栏目：成体偏体育史 / 民族传统体育；天体 2026 年各期以体育社科和训练理论为主，实验室稿很少；武体常设四大栏目但要求省部级以上基金；上体社科偏强。题材贴近哪家的强项就优先哪家，不要只按地域或名气。 |
 | 《体育学研究》 vs 《体育与科学》 | 两者都偏体育社会科学；前者更重规范的社会科学问题意识与理论对话，后者更接纳思辨性、跨学科与方法论反思的理论文章。 |
 | 体育刊 vs 经管 / 临床刊 | 只有体育学本体问题（运动机制 / 训练规律 / 体育制度与社会过程）才投体育刊；体育只是案例的经济 / 管理实证回经管刊，纯医学临床研究回临床医学渠道。 |
 

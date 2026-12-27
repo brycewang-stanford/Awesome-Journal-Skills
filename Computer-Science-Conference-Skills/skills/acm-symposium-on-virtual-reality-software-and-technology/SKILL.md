@@ -39,10 +39,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in VR software
   and the author can say why VRST reviewers are the primary audience, not merely a convenient
   deadline.
-- Closest roster neighbors to compare before final routing: `acm-international-conference-on-
-  tangible-embedded-and-embodied-interaction` (TEI), `acm-sigaccess-conference-on-computers-
-  and-accessibility` (ASSETS). Break ties by contribution type, evidence shape, reviewer
-  community, and the current official CFP from vrst.acm.org.
+- Closest roster neighbors to compare before final routing: `ieee-conference-on-virtual-reality-and-3d-user-
+  interfaces` (IEEE VR), `ieee-international-symposium-on-mixed-and-augmented-reality` (ISMAR),
+  `acm-symposium-on-user-interface-software-and-technology` (UIST), `acm-international-
+  conference-on-tangible-embedded-and-embodied-interaction` (TEI).
+  Break ties by contribution type, evidence shape, reviewer community, and the current
+  official CFP from vrst.acm.org.
 
 ## VRST-specific routing detail
 
@@ -52,25 +54,30 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use real programs, benchmarks, proofs, developer studies, or artifacts matched to the contribution type.
-- For tools, report usability, scalability, false positives/negatives, and reproducible artifact details.
-- For theory, provide precise definitions and complete proofs; for empirical SE, foreground validity threats.
+- Match evidence to the contribution type: system or latency measurement, interaction-technique comparison, perception or presence study, or demonstration of new functionality.
+- For systems built from known techniques, state and demonstrate the new functionality they enable; the VRST 2026 author guide tells reviewers to judge that novelty.
+- For user studies, report participant demographics and limits of the sample; replications of earlier XR findings are welcome when they add clear scientific value.
 - For VRST, the evidence must support the venue-specific signature: a VR systems paper with software contribution and immersive-performance evidence.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- State the software-engineering or language problem in terms of developer, program, proof, or runtime consequence.
-- Keep examples small but nontrivial, then scale evidence to realistic code or formal benchmarks.
+- State the XR problem in terms of its consequence for the user, the developer, or real-time performance.
+- Show the system running in a realistic immersive scenario, then report the measurements that support the claim.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://vrst.acm.org/
+- Official call and author guidelines: https://vrst.acm.org/vrst2026/cfp/ and https://vrst.acm.org/vrst2026/authorguide/ (read 2026-12-27). VRST 2026, the 32nd edition, met in Sendai, November 16-18, 2026; `vrst.acm.org/vrst2027/` returned 404 that day, so no 2027 rule is known.
+- Verified essentials for VRST 2026:
+  - Length: LaTeX 4 to 9 double-column pages excluding references (`[sigconf,review,anonymous]{acmart}`), or about 8,000 words in Word; no appendices in the paper; supplementary files at most 50 MB. The abstract was due seven days before the paper.
+  - Review: double-blind, on PCS, with a short revised-paper round before the final decision; the author guide asks each senior author on a submission to register to review at least one paper.
+  - Human-participant studies: report the ethics board, protocol title and number, and approval date in the submission system; if the institution has no formal board, say so and give a detailed ethics statement. Incorrect reporting is a desk rejection.
+  - Accepted papers are presented orally in person and published in the ACM Digital Library; authors outside ACM Open institutions paid a subsidised 2026 APC of $250 (ACM/SIG member) or $350 (non-member).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: PCS (Society SIGCHI, then the VRST edition) in 2026; re-check for the next edition.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -84,15 +91,16 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Toy examples with no evidence on real programs or benchmarks.
-- Tool paper without artifact clarity or comparison to current systems.
-- Empirical claims without validity analysis or reproducible data pipeline.
+- Listed in the VRST 2026 desk-reject policy (https://vrst.acm.org/vrst2026/desk-reject-policies/): author names in the file, under 4 or over 9 LaTeX pages, over 8,000 words in Word, appendices in the main paper, wrong template, incomplete or out-of-scope submissions, and public promotion that reveals the authors.
+- A claimed immersive capability with no working system, measurement, or study behind it.
+- System paper without clear new functionality or comparison to current XR techniques.
+- Human-participant study with missing or incorrect ethics reporting.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving VRST reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses VRST's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `acm-sigplan-conference-on-programming-language-design-and-implementation`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses VRST's bar, compare against `ieee-conference-on-virtual-reality-and-3d-user-interfaces` / `ieee-international-symposium-on-mixed-and-augmented-reality` / `acm-symposium-on-user-interface-software-and-technology` / `acm-chi-conference-on-human-factors-in-computing-systems`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

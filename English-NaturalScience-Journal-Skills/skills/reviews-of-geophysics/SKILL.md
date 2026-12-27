@@ -1,13 +1,13 @@
 ---
 name: reviews-of-geophysics
-description: Use when targeting Reviews of Geophysics (Rev Geophys) or deciding whether an Earth or space science review fits this authoritative, very-high-impact invited-review venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Reviews of Geophysics (Rev Geophys) or deciding whether an Earth or space science review fits this authoritative, very-high-impact, invitation-only review venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Reviews of Geophysics (reviews-of-geophysics)
 
 ## Journal positioning
 
-Reviews of Geophysics is an American Geophysical Union (AGU) journal published by Wiley, and it is among the highest-impact venues in the Earth and space sciences. Its defining character is authority and synthesis: the journal publishes long-form, comprehensive review articles that survey the state of knowledge across a major geophysical topic, integrate disparate subdisciplines, and chart the open questions that will define a field for years. It does not publish primary research. Many articles are invited, and unsolicited proposals are typically vetted before a full manuscript is encouraged. The journal rewards reviews that are genuinely synthetic and forward-looking — not annotated bibliographies — and that are accessible to readers across the breadth of AGU's community. Readership is the entire Earth and space science community plus advanced students entering a field. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Reviews of Geophysics AGU/Wiley site.
+Reviews of Geophysics is an American Geophysical Union (AGU) journal published by Wiley, and it is among the highest-impact venues in the Earth and space sciences. Its defining character is authority and synthesis: the journal publishes long-form, comprehensive review articles that survey the state of knowledge across a major geophysical topic, integrate disparate subdisciplines, and chart the open questions that will define a field for years. It does not publish primary research. Authorship is by invitation only, but suggestions are welcome: a would-be author sends the editors a brief proposal to request an invitation. The journal rewards reviews that are genuinely synthetic and forward-looking — not annotated bibliographies — and that are accessible to readers across the breadth of AGU's community. Readership is the entire Earth and space science community plus advanced students entering a field. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Reviews of Geophysics AGU/Wiley site.
 
 ## When to trigger
 
@@ -36,19 +36,24 @@ Reviews of Geophysics is an American Geophysical Union (AGU) journal published b
 
 ## Structure & house style
 
-- Articles are long-form and comprehensive; there is no short-format option — re-check current length expectations and figure conventions on the live site.
+- Articles are long-form and comprehensive; re-check current length guidance and figure conventions on the live site.
 - The structure is thematic rather than IMRaD: an introduction that frames the field's significance, thematic sections that synthesize sub-areas, and a forward-looking synthesis of open questions.
 - Figures are often original schematic syntheses, harmonized data compilations, and conceptual diagrams that consolidate the field; high production quality is expected.
 - Extensive, current, and balanced referencing is required; the reference list itself is a resource for the community.
-- A plain-language summary is required and must convey the significance to non-specialists.
+- A plain-language summary (required, according to search renderings of the submission page) must convey the significance to non-specialists.
 - Writing must be authoritative yet accessible, defining terms and orienting readers from adjacent disciplines.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Reviews of Geophysics submission guidelines" and follow the current AGU/Wiley version.
-- Re-check the proposal/pre-submission process — most articles are invited or proposal-vetted; confirm how to submit a proposal before a full draft.
-- Re-check current length expectations, figure conventions, and the plain-language summary requirement.
+- Official submission page: https://agupubs.onlinelibrary.wiley.com/hub/journal/19449208/journal-menu/submit-an-article (refuses automated reads; checked 2026-12-27 through search renderings). The journal's submission site, https://reviewsofgeophysics-submit.agu.org/, was read directly the same day.
+- Verified essentials, as of that date:
+  - Invitation-only, with a request-an-invitation link on the submission site. ORCID required for corresponding authors. Data and software needed to evaluate the work must be available at peer review and in a suitable repository by publication (https://reviewsofgeophysics-submit.agu.org/cgi-bin/main.plex?form_type=display_auth_instructions).
+  - From search renderings only: the proposal covers a working title, potential authors, the scientific questions, an abstract, an outline, and an analysis of recent similar reviews; the manuscript is due within three months of the invitation.
+  - From search renderings only: plain-language summary required, at most 200 words; abstract under 250 words; no base publication fee or excess-page fee.
+  - A second check could not reopen those Wiley and AGU pages, so confirm every search-rendering item on the live page.
+  - Not verified: the open-access charge (official pages gave conflicting figures), the review model, and any length guidance.
+- Re-check figure conventions and how the plain-language summary is submitted.
 - Re-check AGU's data and software availability policy for any compiled products; confirm competing-interests, funding, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -56,7 +61,7 @@ Reviews of Geophysics is an American Geophysical Union (AGU) journal published b
 
 - [ ] One sentence — the field-level synthesis this review provides and why the community needs it now.
 - [ ] The review is genuinely synthetic and critical, not an annotated bibliography, and reconciles conflicting findings.
-- [ ] A pre-submission proposal has been submitted or invitation secured per current journal process.
+- [ ] An invitation has been secured, through a proposal if the editors did not approach you.
 - [ ] The forward-looking section states specific open questions and an observational/modeling agenda.
 - [ ] Figures are original syntheses or harmonized compilations; any data products have FAIR deposition and persistent identifiers.
 - [ ] A plain-language summary communicates the significance to non-specialists, and the text is accessible across subfields.
@@ -65,14 +70,14 @@ Reviews of Geophysics is an American Geophysical Union (AGU) journal published b
 
 - A primary research manuscript, or a review that is mostly a vehicle for the authors' own new results.
 - A narrow, enumerative literature survey without genuine synthesis or a forward-looking agenda.
-- A review submitted without the expected proposal/invitation vetting where the journal requires it.
+- A review submitted without an invitation.
 - A review whose scope is too narrow or too subdiscipline-specific to interest the broad AGU readership.
 - A missing plain-language summary, or text inaccessible to readers outside the immediate field.
 
 ## Re-routing decision
 
-- A high-impact review better matched to a commissioned cross-journal series: the relevant `nature-reviews` family venue (e.g., Nature Reviews Earth & Environment).
-- Primary research needing full-length comprehensive treatment: the relevant section of `journal-of-geophysical-research`.
+- A high-impact review better matched to a commissioned cross-journal series: `nature-reviews-earth-and-environment`.
+- Primary research needing full-length comprehensive treatment: the relevant section of the Journal of Geophysical Research (for atmospheres, `journal-of-geophysical-research-atmospheres`).
 - A short, high-impact primary finding rather than a review: `geophysical-research-letters`.
 - A water-science synthesis better matched to a water-focused venue: `nature-water` or `water-research`.
 

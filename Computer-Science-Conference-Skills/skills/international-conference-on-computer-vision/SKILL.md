@@ -71,9 +71,19 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://iccv.thecvf.com/
+- Official call, newest edition: https://iccv.thecvf.com/Conferences/2027/CallForPapers (ICCV 2027, Hong Kong, October 3-7, 2027; posted December 26, 2026 and read 2026-12-27). The `iccv-skills` source map, last checked 2026-11-23, predates it.
+- Verified for ICCV 2027 only, deadlines AoE:
+  - Paper enrollment March 4, 2027 and submission March 11, 2027, both fixed with no extension; supplementary material March 18, 2027; rebuttal May 5-12, 2027; decisions June 9, 2027.
+  - Submission on OpenReview; every co-author needs an up-to-date profile, and a new one made without an institutional email can take up to two weeks to activate.
+  - All authors commit to serve as reviewers or area chairs when invited; exceptions need program-chair approval. A per-author submission limit may apply, with details due by February 1, 2027.
+  - The 2027 Author Guidelines page still said "not yet available", so the 2027 page limit, template, and rebuttal format are unconfirmed.
+- Newest published author guidelines: https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines. Verified for ICCV 2025 only, a baseline and not 2027 policy:
+  - 8 pages including figures and tables, extra pages for cited references only; over-length, non-anonymous, or off-template papers are rejected without review.
+  - Double-blind on OpenReview with a one-page rebuttal PDF; paper and supplementary material shared one deadline (2027 separates them).
+  - Every author had to be available as a reviewer unless exempt, and authors were capped at 25 submissions.
+- For the full workflow install `iccv-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current CVF/ECCV/CMT/OpenReview author kit and anonymity policy.
+- Confirm the review workflow and portal: ICCV 2027 uses OpenReview; wait for its own author kit rather than reusing the 2025 one.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

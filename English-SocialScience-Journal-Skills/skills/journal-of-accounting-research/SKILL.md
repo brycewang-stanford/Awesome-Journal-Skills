@@ -7,7 +7,7 @@ description: Use when targeting Journal of Accounting Research (JAR) or deciding
 
 ## Journal positioning
 
-JAR, published out of Chicago Booth, is one of accounting's "big three" and the standard-bearer for economics-based, empirically rigorous accounting research. Its core is archival capital-markets and analytical work judged on the strength of the research design and identification, with a famously high empirical bar. JAR runs an annual conference issue that publishes new, discussant-vetted research. Readership is the economics-oriented accounting and accounting-finance community.
+JAR, published out of Chicago Booth, is one of accounting's "big three" and the standard-bearer for economics-based, empirically rigorous accounting research. Its core is archival capital-markets and analytical work judged on the strength of the research design and identification, with a famously high empirical bar. JAR runs an annual conference issue that publishes conference papers that also pass its editorial review. Readership is the economics-oriented accounting and accounting-finance community.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JAR / Chicago Booth / Wiley site and the submission system.
 
@@ -24,6 +24,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Economics of disclosure and reporting, contracting, and the consequences of regulation and standards.
 - Analytical accounting theory with empirically relevant implications.
 - Auditing, tax, and managerial questions when framed with an economics lens and strong identification.
+- Experimental and field-study work is also in scope, and Registered Reports are a separate article type with a two-stage review, open only when JAR issues a call: the author guidelines say it does not accept proposals on a rolling basis.
 
 ## Method & evidence bar
 
@@ -36,14 +37,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the economic question, the identification strategy, and the contribution up front, distinguishing it from the closest prior work.
 - A strong JAR paper foregrounds the research design and treats robustness/falsification as central, not appendix afterthoughts.
-- JAR expects an online appendix for additional tests and a strong data/code transparency posture.
+- Additional tests commonly go in an online appendix; the data and code sharing policy is mandatory for empirical papers.
 - Writing is spare and economics-flavored; magnitudes and mechanisms matter more than significance stars.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Accounting Research submission guidelines / author instructions" and follow the current version, including any conference-issue call.
-- Re-check submission fee, formatting, abstract conventions, anonymization, reference style, and the online-appendix requirement.
+- Official author guidelines: https://onlinelibrary.wiley.com/page/journal/1475679x/homepage/forauthors.html (Wiley) and https://www.chicagobooth.edu/research/chookaszian/journal-of-accounting-research (Chicago Booth) (verified 2026-12-27; the Booth pages were read directly, the Wiley page through a search rendering).
+- Verified essentials, as of that date:
+  - Review is double-anonymized, with a separate title page. An author may submit at most four new papers in a rolling two-year period. No length or abstract limit could be confirmed.
+  - The submission fee is US$750, or US$500 / US$50 when all authors reside in lower-tier countries, due within one week (https://www.chicagobooth.edu/research/chookaszian/journal-of-accounting-research/payment).
+  - Empirical papers need a separate data description sheet at initial submission, and any exception must be requested then. Code, a full log file, and (where feasible) sample identifiers are due on acceptance (https://www.chicagobooth.edu/-/media/research/arc/docs/journal/jardatapolicyasof4124.pdf).
+  - Studies that generate their own data must be pre-registered before data collection if it starts after 2027-01-01 (https://www.chicagobooth.edu/research/chookaszian/journal-of-accounting-research/news-and-updates). The call for the 2027 conference closed on 2026-12-01.
+- For the full workflow install `jar-skills`.
+- Re-check the submission fee, formatting, abstract conventions, anonymization, reference style, and any new conference-issue call.
 - Re-check current data and code availability / replication policies and disclosure/ethics requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 

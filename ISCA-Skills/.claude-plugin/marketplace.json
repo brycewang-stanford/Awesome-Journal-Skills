@@ -15,7 +15,7 @@
       "name": "isca-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve ISCA-specific skills covering the full arc from architecture-venue fit through HotCRP submission, two-round review with rebuttal and revision, camera-ready, and ACM-badged artifact evaluation, grounded in ISCA 2026 official pages checked 2026-07-08.",
+      "description": "Twelve ISCA-specific skills covering the full arc from architecture-venue fit through HotCRP submission, two-round review with rebuttal and revision, camera-ready, and ACM-badged artifact evaluation, grounded in the ISCA 2027 call and ISCA 2026 pages.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

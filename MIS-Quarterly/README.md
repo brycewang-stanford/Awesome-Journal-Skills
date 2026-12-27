@@ -14,7 +14,7 @@
 | **Frequency** | Quarterly |
 | **Standing** | FT50 · UTD24 |
 | **Official** | [misq.umn.edu](https://misq.umn.edu/) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`mis-quarterly`](../English-SocialScience-Journal-Skills/skills/mis-quarterly/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

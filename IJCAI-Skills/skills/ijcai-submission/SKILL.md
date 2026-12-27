@@ -1,6 +1,6 @@
 ---
 name: ijcai-submission
-description: Use when auditing an IJCAI main-track submission for submission-site readiness, abstract and author-information deadlines, page limits, double-blind anonymity, supplementary files, reproducibility, resubmission information, author limits, dual-submission policy, and LLM-use policy.
+description: Use when auditing an IJCAI main-track submission for submission-site readiness, abstract and author-information deadlines, page limits, double-blind anonymity, supplementary files, reproducibility, resubmission information, author limits, dual-submission policy, and the Use of AI statement.
 ---
 
 # IJCAI Submission
@@ -11,17 +11,29 @@ deadline-ready advice.
 
 ## Submission audit
 
-- Confirm the target program: main track, one of the special tracks, Survey Track, or a
-  non-main program. Track rules and deadlines can differ.
-- Verify submission-site account access (the IJCAI 2027 site was still "TBA" on 2026-11-23;
-  2026 used Chairing Tool), title, abstract, author details, compulsory ORCID validation,
+- Confirm the target program: main track, one of the four 2027 special tracks (AI4Science;
+  AI and Health; AI, the Arts and Creativity; AI for Social Good), or a non-main program.
+  IJCAI 2027 deadlines, 23:59 AoE (UTC-12): abstract **January 4, 2027**; author information
+  and full paper **January 11, 2027**. The main CFP says special tracks have the same
+  deadlines, but their own calls list no abstract date: register by January 4 anyway.
+- AI for Social Good only: the main text must name the societal problem, the stakeholders and
+  domain experts with their roles, the evaluation and the real-world impact. Papers without
+  this are rejected without review. Keep the partners' description anonymous.
+- Verify access to ChairingTool, the IJCAI 2027 submission site, through the link for your
+  track on the submission-process page (verified 2026-12-27), then title, abstract, author details, compulsory ORCID validation,
   author confirmations, up to 3 content-area keywords, conflicts, the reciprocal-reviewer
-  designation, and any Primary Paper Initiative fee exposure (USD 100 per non-primary paper
-  for IJCAI 2027).
-- Apply the current author kit. IJCAI 2027 main-track papers use a 9-page total limit:
-  7 pages for body text, figures, and tables, plus up to 2 pages for references.
+  designation or exemption request (Main Track only, at most two submissions per reviewer;
+  the person needs five full papers at the listed venues or a current PC/SPC/AC role, and must
+  register as an IJCAI 2027 reviewer), and any Primary Paper Initiative fee exposure (USD 100
+  per submission; waived only if no author is on any other IJCAI 2027 submission, so two papers
+  sharing an author both pay).
+- Apply the current author kit; the 2027 files were reissued on 2026-12-10, so download them
+  again, and switch line numbers on for the review version. IJCAI 2027 main-track papers use a 9-page total limit:
+  7 pages for body text, figures, and tables, plus up to 2 pages for references. The kit caps the
+  abstract at 200 words.
 - Check that no acknowledgements or contribution statements appear in the anonymous review
-  version, and that the optional ethics statement sits where current rules permit.
+  version, and that the optional ethics statement and any Use of AI statement sit in the body or on
+  the reference pages.
 - Enforce double-blind anonymity in PDF content, metadata, filenames, supplement, code,
   paths, URLs, and resubmission files.
 - Submit supplementary material (IJCAI 2027: up to 50MB, PDF or ZIP, appendix due with the
@@ -29,17 +41,23 @@ deadline-ready advice.
 - Confirm the per-author submission limit (IJCAI 2027: no more than 8 submissions per author
   across main and special tracks), the dual-submission policy, and whether a recent-rejection
   disclosure is still required (it was in 2026; the 2027 pages are silent) before upload.
-- Apply the current LLM-use policy. For IJCAI 2027, LLMs may only polish text the authors
-  wrote; LLM-generated new content is prohibited and prompt injection is forbidden.
+- Apply the IJCAI Generative AI Policy (updated 9 December 2026). AI may only polish text the
+  authors wrote, never generate it, not even as a first draft. If AI helped with proofs,
+  code, experiments or analysis, label those parts where they appear and add an unnumbered
+  "Use of AI" section before the references: tools, what they did, how you checked the
+  results, with nothing that reveals identity. Polishing alone needs no statement. Prompt
+  injection is forbidden.
 
 ## Blocking risks
 
 - Missing abstract registration or missing author information.
 - Overlength PDF or template manipulation.
 - Identity leakage in the paper, supplement, code, data, paths, or metadata.
-- Missing required resubmission information for a recent rejected version.
+- A missing or unqualified reciprocal reviewer on a Main Track paper.
+- Missing resubmission information, if the 2027 submission form asks for it.
 - Concurrent formal archival submission.
-- LLM-generated paper text, hallucinated references, or unsupported claims.
+- LLM-generated paper text, undisclosed AI-assisted results, hallucinated references,
+  or unsupported claims.
 
 ## Desk-reject risk matrix
 
@@ -51,9 +69,11 @@ scientific review. Sort each risk by whether it is auto-fatal at intake.
 | Missing abstract registration | Fatal | Abstract filed by its earlier deadline |
 | Overlength or template manipulation | Fatal | Page count and Author Kit style verified |
 | Anonymity leak in PDF/metadata/code | Fatal | Names, URLs, filenames scrubbed |
-| Missing resubmission file | Fatal | Anonymized rejected version attached |
+| No reciprocal reviewer or exemption request (Main Track) | Fatal | Qualified author named by January 11, 2027 |
+| Missing resubmission file | Fatal in 2026; unconfirmed for 2027 | Check the ChairingTool form |
 | Concurrent archival submission | Fatal | No venue overlap during review |
 | LLM-written manuscript text | High | Only policy-allowed polishing |
+| AI-assisted results without a Use of AI statement | High | Parts labelled; statement present and anonymous |
 
 ## Worked vignette: a multi-agent paper at intake
 
@@ -94,7 +114,7 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 [IJCAI readiness] Ready / Needs fixes / Not ready
-[Track] main / special / survey / other
+[Track] main / special / other
 [Blocking checks] <page/anonymity/authors/ORCID/supplement/resubmission/dual-submission/LLM>
 [Highest desk-reject risk] <one issue>
 [Fix order] <ordered fixes before submission>

@@ -69,8 +69,8 @@ author instructions and data policy.
   describe a basin or list prior work.
 - Figures should be quantitative and load-bearing (hydrographs, maps, skill/benchmark
   comparisons, uncertainty bands); study-area maps must support, not replace, analysis.
-- A highlights list and a structured or graphical abstract are commonly expected — re-check
-  current requirements on the live guide.
+- A highlights list and a graphical abstract are encouraged but optional — re-check current
+  requirements on the live guide.
 - Methods and data-availability statements must let a reader reproduce the central result.
 
 ## Official-submission checklist
@@ -78,8 +78,21 @@ author instructions and data policy.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite the
   current Journal of Hydrology page you checked.
-- Search the live site for "Journal of Hydrology guide for authors" and follow the current
-  Elsevier version.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-hydrology/publish/guide-for-authors (read 2026-12-27 through
+  search renderings of the page, because ScienceDirect refuses automated reads). A second check the same day
+  confirmed the scope and the APC but could not reopen the guide, so confirm the
+  guide's limits below on the live page.
+- Verified essentials, as of that date:
+  - Review: single anonymized, normally at least two reviewers after an editor screen.
+  - Types: Research Articles, Review Articles, Focussed Reviews (3,000 words, 80 references), Technical
+    Notes, and Discussions of papers from the previous 12 months. No word limit for Research Articles
+    surfaced; check the live page.
+  - Abstract at most 250 words; highlights (3-5 bullets, 85 characters each) and a graphical abstract are
+    encouraged, not required. Data availability must be stated at submission.
+  - Fees: hybrid; optional open-access APC USD 4,500 excluding tax (Elsevier price list dated 2026-12-02).
+- Scope split (https://shop.elsevier.com/journals/journal-of-hydrology/0022-1694, read 2026-12-27): work
+  should matter at catchment scale rather than only at a local site; region-specific problems can go to
+  the companion title, Journal of Hydrology: Regional Studies.
 - Re-check article types, highlights/abstract format, and word/figure expectations.
 - Confirm the data-availability/research-data policy and any repository or data-statement
   requirements.
@@ -110,6 +123,7 @@ author instructions and data policy.
 ## Re-routing decision
 
 - Fundamental, strongly novel water-science theory/methodology → `water-resources-research`.
+- Region-specific problem, analysis, or solution → Journal of Hydrology: Regional Studies (companion title).
 - Land–atmosphere water/energy/flux process focus → `agricultural-and-forest-meteorology`.
 - Carbon/nutrient biogeochemical cycling dominant → `global-biogeochemical-cycles`.
 - Climate-dynamics or large-scale climate framing dominant → `journal-of-climate`.

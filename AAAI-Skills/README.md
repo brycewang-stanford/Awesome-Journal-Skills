@@ -5,12 +5,17 @@ pack focuses on OpenReview submission readiness, two-phase review, the AI-assist
 short author rebuttals, reproducibility checklists, supplementary files, and camera-ready
 publication.
 
-Official basis checked on 2026-08-26 and anchored to **AAAI-27** (41st, February 16-23, 2027,
-Montréal): AAAI-27 conference page, Main Technical Track CFP, submission instructions, review
+Official basis re-verified 2026-12-27 and anchored to **AAAI-27** (41st, February 16-23, 2027,
+Montréal; paper, decision and camera-ready dates have passed, and no AAAI-28 call is published): AAAI-27 conference page, Main Technical Track CFP, submission instructions, review
 process, supplementary-material rules, author policies, and publication/attendance rules. Two facts
 still come from AAAI-26 because AAAI-27 has published no replacement — the rebuttal FAQ and the
 AI-assisted review pilot FAQ — and the source map says so on their rows. See
 `resources/official-source-map.md` for the exact source map.
+
+**AI-use policy.** Two official AAAI-27 author-policy pages conflict. The current one, linked from the
+conference menu, lets authors judiciously use generative AI tools and holds them fully responsible;
+the older page prohibited LLM-generated text outside the experimental analysis. AAAI's publication
+policy also requires the role of any AI system to be documented in the manuscript.
 
 ## Skills
 

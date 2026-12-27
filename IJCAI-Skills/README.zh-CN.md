@@ -1,11 +1,12 @@
 # IJCAI Skills
 
 面向 IJCAI 主会论文（当前为 IJCAI 2027，京都；与 ECAI 合办的年份称 IJCAI-ECAI）的 12 个
-agent skills。这个包覆盖投稿系统、摘要与作者信息截止、互惠审稿、两阶段审稿、作者回复、
+agent skills。这个包覆盖投稿系统（ChairingTool）、摘要与作者信息截止
+（2027 年 1 月 4 日与 1 月 11 日，23:59 AoE）、互惠审稿（仅主轨）、两阶段审稿、作者回复、
 可复现性证据、补充材料、重投信息、
-LLM 使用政策与 camera-ready。
+AI 使用政策（含 Use of AI 声明）与 camera-ready。
 
-官方依据重新核验日期：2026-11-23。已核验 IJCAI 2027 Main Track CFP（含 important
+官方依据重新核验日期：2026-12-27。已核验 IJCAI 2027 Main Track CFP（含 important
 dates）、Submission Process、Primary Paper Initiative、Reciprocal Review Policy、
 Reproducibility、Author Kit（IJCAI 2027 模板）、IJCAI Generative AI Policy、Peer Review
 Principles、Conference Committee 与 IJCAI COI policy。精确来源见
@@ -15,7 +16,7 @@ Principles、Conference Committee 与 IJCAI COI policy。精确来源见
 
 - `ijcai-submission`：核查投稿系统、作者信息、ORCID、页数、匿名、补充材料、
   重投信息、作者上限、一稿多投与 LLM 使用政策。
-- `ijcai-author-response`：按 1 页模板处理 reviewer pressing questions、事实错误与
+- `ijcai-author-response`：撰写作者回复（仅主轨；2026 年为 1 页模板，2027 年格式尚未公布），处理 reviewer pressing questions、事实错误与
   unethical review escalation，不加入新结果。
 - `ijcai-camera-ready`：处理去匿名、最终格式、元数据、版权、注册、现场报告与 artifact
   发布节奏。
@@ -25,7 +26,7 @@ Principles、Conference Committee 与 IJCAI COI policy。精确来源见
   算法、数据集与计算实验。
 - `ijcai-supplementary`：整理 Technical Appendix、ZIP 与 Resubmission File，控制截止、
   格式、大小与匿名风险。
-- `ijcai-review-process`：解释 Phase 1 summary reject、完整评审、PC/SPC/AC/SAC 角色、
+- `ijcai-review-process`：解释 Phase 1 summary reject、完整评审、PC/SPC/AC 角色、
   ethics、保密与 COI。
 - `ijcai-writing-style`：压缩 7 页正文，强化 broad AI significance、自洽表述、匿名写法、
   ethics 与 reproducibility。
@@ -35,7 +36,7 @@ Principles、Conference Committee 与 IJCAI COI policy。精确来源见
   可复现性。
 - `ijcai-workflow`：从选题到摘要注册、作者信息、全文上传、回复、录用、camera-ready 与
   现场报告做项目管理。
-- `ijcai-topic-selection`：判断项目适合 IJCAI 主轨、special track、survey track，还是更
+- `ijcai-topic-selection`：判断项目适合 IJCAI 主轨、special track（2027 年 call 未列 survey track），还是更
   适合 NeurIPS / ICML / ICLR / AAAI 等其它 AI venue。
 
 ## 维护说明

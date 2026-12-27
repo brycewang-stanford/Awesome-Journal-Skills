@@ -66,18 +66,29 @@ re-check the live Proceedings of the IEEE author information and any active call
   organizes; section structure should mirror a clear taxonomy of the field.
 - Figures and tables are pedagogical and comparative — conceptual schematics,
   taxonomies, and side-by-side comparison tables — not data from a single study.
-- Many articles are invited or tied to special issues; unsolicited submissions are
-  possible but must clear the same comprehensiveness bar — confirm the current path.
+- Many articles are tied to special issues; unsolicited regular papers are accepted, but
+  the journal states a low acceptance rate and a longer review than typical IEEE titles.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center anchors,
   then cite the current Proceedings of the IEEE page you checked.
-- Search the live site for "Proceedings of the IEEE information for authors" and
-  follow the current submission-system version.
-- Re-check whether unsolicited reviews are accepted and any white-paper/proposal or
-  pre-submission-inquiry step, plus active special-issue calls.
+- Official author guidelines: <https://proceedingsoftheieee.ieee.org/resources/preparing-your-regular-paper/>
+  (read 2026-12-27; special-issue papers have their own instruction page on the same site).
+- Verified essentials for a regular paper, as of that date:
+  - A detailed cover letter is mandatory: topic and importance to a broad audience, type of
+    coverage (survey, review, tutorial), difference from existing surveys, author
+    qualifications, and background citations beyond the authors' own work. Without it the
+    paper may be returned without review.
+  - Every paper must offer new insight for a broad audience; the page rules out niche-topic
+    treatments and systematic literature reviews without critical evaluation.
+  - Typically 20-25 pages in the IEEE transactions template; no page limit, but no more than
+    35 pages is strongly recommended. Author photos and biographies (up to 200 words).
+  - Editorial prescreening, then single-anonymous review. AI-generated text must be
+    disclosed in the acknowledgements and cited. Hybrid open access.
+- Unsolicited regular papers go straight to submission with the cover letter above (the
+  page lists no white-paper or proposal step); re-check active special-issue calls.
 - Re-check article types, length expectations, and the IEEE template.
 - Re-check ORCID, competing-interests, funding, author-contribution, and AI-use
   disclosure requirements, and IEEE open-access options.
@@ -91,7 +102,7 @@ re-check the live Proceedings of the IEEE author information and any active call
 - [ ] A clear taxonomy or unifying framework organizes the material and adds insight.
 - [ ] Open problems and future directions are substantive and grounded in the reviewed evidence.
 - [ ] The writing is accessible to engineers outside the immediate sub-community.
-- [ ] The article type, length, and (if required) proposal/invitation path match the live guide.
+- [ ] The article type, length, and mandatory cover-letter content match the live guide.
 
 ## Common desk-reject triggers
 
@@ -119,7 +130,7 @@ re-check the live Proceedings of the IEEE author information and any active call
 [Article type] Tutorial / Survey / Scoped review
 [Coverage] <is the synthesis comprehensive and balanced across groups?>
 [Top risk] <the single most likely reason for rejection>
-[Invitation path] unsolicited / special-issue call / proposal-first (re-check)
-[Official items to re-check] <article type / length / proposal path / disclosures>
+[Submission path] regular paper (unsolicited, cover letter) / special-issue call
+[Official items to re-check] <article type / length / cover letter / special-issue calls / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

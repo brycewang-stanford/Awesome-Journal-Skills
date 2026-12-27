@@ -15,7 +15,7 @@
       "name": "psychological-review-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve-skill theory-development bundle for Psychological Review, the APA's new-theory/formal-model flagship. Theory-problem framing, formal/conceptual model construction, prediction derivation against rival models and existing data, scope and boundary conditions, model diagrams and simulation-of-model-behavior exhibits, APA style, contribution differentiation, and masked review via Editorial Manager. NO primary empirical reports — that is the lane of the JEP family / Psychological Science.",
+      "description": "Twelve-skill theory-development bundle for Psychological Review, the APA's new-theory/formal-model flagship. Theory-problem framing, formal/conceptual model construction, prediction derivation against rival models and existing data, scope and boundary conditions, model diagrams and simulation-of-model-behavior exhibits, APA style, contribution differentiation, and peer review via Editorial Manager. NO primary empirical reports — that is the lane of the JEP family / Psychological Science.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

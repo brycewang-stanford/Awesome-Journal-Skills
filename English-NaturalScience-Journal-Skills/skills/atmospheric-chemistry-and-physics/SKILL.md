@@ -7,13 +7,13 @@ description: Use when targeting Atmospheric Chemistry and Physics (ACP) or decid
 
 ## Journal positioning
 
-Atmospheric Chemistry and Physics is a European Geosciences Union (EGU) journal published by Copernicus, and it is a leading venue for research on the Earth's atmosphere — its composition, chemistry, aerosols, clouds, dynamics, and the physical processes that govern them. Its defining character is open access combined with interactive public peer review: manuscripts are first posted as discussion papers (ACPD) and undergo open, citable, public commentary alongside designated referees before final acceptance. The journal rewards rigorous, well-documented atmospheric science with clear methodological transparency, and the open-review model places a premium on completeness, reproducibility, and the ability to withstand public scrutiny. It values full-length, thorough treatments rather than short rapid communications. Readership is the international atmospheric-science community. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ACP/EGU/Copernicus site.
+Atmospheric Chemistry and Physics is a European Geosciences Union (EGU) journal published by Copernicus, and it is a leading venue for research on the Earth's atmosphere — its composition, chemistry, aerosols, clouds, dynamics, and the physical processes that govern them. Its defining character is open access combined with interactive public peer review: manuscripts are first posted as preprints on EGUsphere (which has replaced the former ACPD discussion papers) and undergo open, citable, public commentary alongside designated referees before final acceptance. The journal rewards rigorous, well-documented atmospheric science with clear methodological transparency, and the open-review model places a premium on completeness, reproducibility, and the ability to withstand public scrutiny. Most papers are full-length, thorough treatments; ACP Letters is a short format for particularly important results. Readership is the international atmospheric-science community. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ACP/EGU/Copernicus site.
 
 ## When to trigger
 
 - The author names ACP as the target venue for a thorough atmospheric-composition, aerosol, cloud, chemistry, or dynamics study.
-- A manuscript is rigorous and complete enough to withstand open public peer review, and the author values open access and the interactive ACPD model.
-- A paper needs full-length space to document methods, data, and analysis thoroughly rather than a short rapid communication.
+- A manuscript is rigorous and complete enough to withstand open public peer review, and the author values open access and interactive public discussion.
+- A paper needs full-length space to document methods, data, and analysis thoroughly, or is a major advance concise enough for ACP Letters.
 - The author needs ACP's interactive-review expectations, scope boundaries, and desk-reject criteria before submission.
 
 ## Scope & topic fit
@@ -31,34 +31,38 @@ Atmospheric Chemistry and Physics is a European Geosciences Union (EGU) journal 
 - Measurement studies need full instrument characterization, calibration, uncertainty quantification, and treatment of artifacts and biases.
 - Modeling studies need clear configuration, evaluation against observations, sensitivity analyses, and honest discussion of structural uncertainty.
 - Laboratory studies need reproducible conditions, error analysis, and clear linkage to atmospheric relevance.
-- Data and code must be deposited in a FAIR-compliant repository with persistent identifiers, consistent with Copernicus open-data policy; availability statements are mandatory.
+- A data availability statement is mandatory, and at minimum the data behind the figures must be public. Deposit in a FAIR-aligned repository with a persistent identifier is requested, with an explanation if data cannot be shared; code deposit is encouraged.
 - Statistical claims about trends, correlations, or differences must account for atmospheric variability and autocorrelation.
 
 ## Structure & house style
 
-- ACP uses a full-length IMRaD format suited to thorough documentation; re-check current length and figure conventions on the live site.
-- The manuscript is first published as an ACPD discussion paper and undergoes interactive public review; authors must be prepared to respond to public comments and designated referees in the open.
+- Research articles carry no stated word or figure limit. Other types include measurement reports, technical notes, reviews (contact the executive editors first with an outline), and opinions; several need a set title prefix.
+- The manuscript is first posted on EGUsphere and undergoes interactive public review; authors must be prepared to respond to public comments and designated referees in the open.
 - The introduction situates the work in the atmospheric-science literature and states the scientific question; methods are detailed and reproducible.
-- Figures and tables must be efficient and publication-quality; supplementary material carries extended data, additional analyses, and instrument details.
+- Figures and tables must be efficient and publication-quality; supplementary material is only for items that cannot reasonably go in the text or appendices, and may not hold interpretations or findings beyond the manuscript.
 - The abstract is unstructured and must convey the question, approach, and key findings.
 - Copernicus formatting, reference style, and code/data availability sections must be followed.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Atmospheric Chemistry and Physics submission guidelines" and follow the current EGU/Copernicus version.
-- Re-check the interactive public peer-review (ACPD) process and the obligations it places on authors during open discussion.
-- Re-check current length and figure conventions, Copernicus manuscript-preparation requirements, and supplementary-material conventions.
-- Re-check the FAIR data and code availability policy and accepted repositories; confirm article-processing-charge (APC) and open-access licensing terms, competing-interests, funding, and AI-use disclosure.
+- Official submission guidelines: https://www.atmospheric-chemistry-and-physics.net/submission.html; manuscript types: https://www.atmospheric-chemistry-and-physics.net/about/manuscript_types.html (both read 2026-12-27).
+- Verified essentials, as of that date:
+  - Review: access review, then a 6-week open discussion on EGUsphere (4 weeks for Letters), then a public final response and revision. Referees choose to be anonymous or named.
+  - Abstract up to 250 words (its expected components, and those of the required concluding section, are listed at https://www.atmospheric-chemistry-and-physics.net/policies/guidelines_for_authors.html), plus a non-technical short summary of up to 500 characters. ACP Letters: main text under 2,500 words, abstract 200 words.
+  - Required sections: data availability, author contribution, competing interests. Grammar and readability help from AI needs no declaration; other generative use (for example, schematics) must be declared in the Methods or Acknowledgements, and generative AI must not be used for text or interpretations (https://www.atmospheric-chemistry-and-physics.net/policies/ai_policy.html).
+  - List-price APC (net, submissions from 1 January 2025): €1,800 per full-length article, €900 for ACP Letters, with reductions and waivers (https://www.atmospheric-chemistry-and-physics.net/about/article_processing_charges.html).
+- Re-check the Copernicus LaTeX/Word templates and supplementary-material conventions.
+- Re-check the data policy, accepted repositories, licensing terms, and funding disclosure.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
 
 - [ ] One sentence — the atmospheric-science question answered and why the result matters.
-- [ ] The manuscript is complete and rigorous enough to withstand open public peer review in ACPD.
+- [ ] The manuscript is complete and rigorous enough to withstand open public peer review on EGUsphere.
 - [ ] Measurements have full characterization, calibration, and uncertainty; models are evaluated against observations with sensitivity analysis.
 - [ ] Methods and data are documented thoroughly enough for reproducibility under public scrutiny.
-- [ ] Data and code are deposited in a FAIR repository with persistent identifiers; availability statements are ready.
+- [ ] Data (and code where possible) are in a FAIR-aligned repository with persistent identifiers; availability statements are ready.
 - [ ] APC, open-access licensing, and Copernicus formatting requirements are understood and prepared.
 
 ## Common desk-reject triggers
@@ -67,11 +71,11 @@ Atmospheric Chemistry and Physics is a European Geosciences Union (EGU) journal 
 - An incomplete or insufficiently documented manuscript that could not withstand open public review.
 - Measurement work lacking instrument characterization, calibration, or uncertainty quantification.
 - Modeling work without evaluation against observations or treatment of structural uncertainty.
-- A missing or non-compliant FAIR data/code availability statement, or failure to meet Copernicus open-access and formatting requirements.
+- A missing or non-compliant data availability statement, or failure to meet Copernicus open-access and formatting requirements.
 
 ## Re-routing decision
 
-- A short, high-impact atmospheric finding that does not need full-length documentation: `geophysical-research-letters`.
+- A short, high-impact atmospheric finding that does not need full-length documentation: ACP Letters, or `geophysical-research-letters`.
 - A full-length atmospheric study better matched to the AGU community: `journal-of-geophysical-research-atmospheres`.
 - A higher-impact, broader-reach atmospheric or climate result with cross-disciplinary significance: `nature-geoscience`.
 - An authoritative invited review of an atmospheric topic rather than primary research: `reviews-of-geophysics`.
@@ -84,6 +88,6 @@ Atmospheric Chemistry and Physics is a European Geosciences Union (EGU) journal 
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is the study rigorous, complete, and well-documented enough to withstand open public peer review, with full characterization and uncertainty?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <interactive ACPD review process / length & Copernicus formatting / FAIR data-code deposition / APC & open-access licensing / disclosure>
+[Official items to re-check] <interactive EGUsphere review process / length & Copernicus formatting / FAIR data-code deposition / APC & open-access licensing / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

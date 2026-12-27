@@ -49,7 +49,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## SC-specific routing detail
 
 - Prefer SC when the contribution is high-performance computing at scale: supercomputing systems, parallel applications, performance engineering, networking/storage for HPC, accelerators, or scientific workloads.
-- Route architecture-only work to ISCA/HPCA, cross-layer PL/OS/architecture mechanisms to ASPLOS, and distributed cloud/HPC systems below supercomputing scale to HPDC.
+- Route architecture-only work to ISCA/HPCA, cross-layer PL/OS/architecture mechanisms to ASPLOS, and work centered on parallel and distributed systems rather than on supercomputing practice to HPDC. Scale alone is not the test: the SC27 call welcomes small-scale and even single-node studies that clearly convey their contribution to HPC.
 - SC evidence should include scale, system configuration, application workload realism, performance portability, resource efficiency, and reproducibility of the HPC experiment.
 
 ## Method & evidence bar
@@ -70,9 +70,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://supercomputing.org/
+- Official call: https://sc27.supercomputing.org/program/papers/ (read 2026-12-27); series home: https://supercomputing.org/
+- Verified for SC27 only (Denver, papers presented November 16-18, 2027):
+  - Submissions open February 25, 2027; abstracts due March 25 and papers April 1 (no extensions); rebuttal May 31 - June 3; notification July 1.
+  - Up to 10 two-column US-letter pages excluding the bibliography, ACM proceedings template (`sigconf`).
+  - Double-anonymous paper review. An Artifact Description appendix, or an explanation of why there is none, is mandatory (due April 28); Artifact Evaluation is optional. Neither counts toward the 10 pages, and appendix reviewers see author names.
+  - AI-generated text is disclosed in the acknowledgments, and the sections using it cite the AI system. A paper not presented in person is removed from the proceedings.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Portal: the SC online submission system (Linklings). Authors pick one of ten primary areas, one of which, State of the Practice, does not require novel research.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -94,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses SC's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses SC's bar, compare against `acm-international-symposium-on-high-performance-parallel-and-distributed-computing` / `acm-sigplan-symposium-on-principles-and-practice-of-parallel-programming` / `ieee-international-symposium-on-high-performance-computer-architecture` / `architectural-support-for-programming-languages-and-operating-systems`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

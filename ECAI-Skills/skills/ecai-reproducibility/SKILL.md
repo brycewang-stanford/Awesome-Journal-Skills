@@ -55,7 +55,8 @@ unzip -l supplement.zip | grep -Ei '\.git/|/home/|/Users/|\.DS_Store' | head
 ```
 
 Strip repository owners, institution names, funding lines, and any system named after your group.
-A de-anonymizing supplement can trigger a summary reject before the science is even read.
+A de-anonymizing supplement can end the paper before the science is even read. (PAIS 2027 is
+single-blind, so this sweep applies to the main track.)
 
 ## Honesty over completeness
 

@@ -7,7 +7,7 @@ description: Use when targeting 《西安体育学院学报》(Journal of Xi'an 
 
 ## 期刊定位
 
-西安体育学院主办的 CSSCI 综合性体育学报，覆盖体育学全谱：运动训练与竞技体育、运动人体科学、体育人文社会学、学校体育。核心要求是**学科本体真问题 + 规范设计 + 扎实证据**。它是一本均衡的综合学报，适合方法规范、分量中上的稿件；评审看重研究完整性与学理规范。
+西安体育学院主办的 CSSCI 综合性体育学报，覆盖体育学全谱：运动训练与竞技体育、运动人体科学、体育人文社会学、学校体育；2026 年目录中“体育法学”“民族传统体育”也是反复出现的栏目。核心要求是**学科本体真问题 + 规范设计 + 扎实证据**。它是一本均衡的综合学报，适合方法规范、分量中上的稿件；评审看重研究完整性与学理规范。
 
 ## 触发时机
 
@@ -22,6 +22,7 @@ description: Use when targeting 《西安体育学院学报》(Journal of Xi'an 
 2. **运动人体科学**：运动生理生化、生物力学、运动医学与健康促进
 3. **体育人文社会学**：体育治理与政策、体育产业、全民健身、体育社会问题
 4. **学校体育**：体育教学、青少年体质与健康
+5. **体育法学与民族传统体育**：赛事监管与体育仲裁、武术史料与武术文化
 
 ## 方法（自然科学 / 人文社科并重）
 
@@ -40,13 +41,18 @@ description: Use when targeting 《西安体育学院学报》(Journal of Xi'an 
 ## 路由防误投
 
 - 本刊是均衡的"综合学报"通道；当稿件有更鲜明的专门归属时，优先专门刊。
-- 先比较：体育史 / 民族传统体育 → `journal-of-chengdu-sport-university`；强理论体育社会科学 → `journal-of-shanghai-university-of-sport` / `journal-of-sports-research`；运动人体科学实验偏重 → `journal-of-tianjin-university-of-sport`；应用 / 竞技 → `china-sport-science-and-technology`；学科理论引领 → `china-sport-science`；学校体育 → `journal-of-physical-education`。
+- 先比较：体育史 → `journal-of-chengdu-sport-university`（武术与民族传统体育稿本刊也有栏目，可两刊比较）；强理论体育社会科学 → `journal-of-shanghai-university-of-sport` / `journal-of-sports-research`；运动人体科学实验偏重 → `china-sport-science` / `china-sport-science-and-technology`（本刊也设运动人体科学栏目，但 2026 年目录中只零星见到，如第 4 期的动物实验稿）；应用 / 竞技 → `china-sport-science-and-technology`；学科理论引领 → `china-sport-science`；学校体育 → `journal-of-physical-education`。
 - 常见误投：体育只是案例的经管 / 临床稿，回对应学科渠道（见 `cn-sport-journal-workflow`）。正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式 / 流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从西安体育学院 / 期刊官网、官方采编系统或官方 CNKI 页面开始核验，并说明核验日期。
-- 检索"《西安体育学院学报》 投稿须知 / 征稿简则 / 作者指南"，以官方页面为准；不要沿用二手代投网站格式
+- 官方投稿指南：<https://xaty.cbpt.cnki.net/portal/journal/portal/client/news/XATY_0a96be87-490b-49ff-90aa-bee7b5d1b2cc>（2026-12-27 读取，页面日期仍标 2011-10-18，部分内容可能较旧）。不要沿用二手代投网站格式
+- 截至该日已核实的要点：
+  - 双月刊；中文题名一般不超过 20 字，摘要以 200 字为宜，关键词 3～8 个，须附中图分类号；全文篇幅上限未写明
+  - 2 名及以上作者须在正文结尾提供“作者贡献说明”；基金项目须附批文或证书复印件
+  - **收版面费**：2024-01-01 起的新投稿件录用后收取，金额见录用通知（<https://xaty.cbpt.cnki.net/portal/journal/portal/client/news/xaty_2cb1a63f-c05c-4fe9-8bb0-a633e3646fc2>）
+  - 可提交附加材料（数据、程序、图表等）随文网络出版；指南未说明是否匿名审稿
 - 核对匿名正文、作者信息页、基金信息、摘要 / 关键词 / 中图分类号、参考文献格式
 - 自然科学稿核对伦理审查与知情同意、数据 / 补充材料要求
 - 若本 skill 与最新官方要求冲突，以官方要求为准
@@ -71,15 +77,15 @@ description: Use when targeting 《西安体育学院学报》(Journal of Xi'an 
 ## 决策口诀
 
 - "体育学任一子学科 + 完整设计 + 扎实证据" → 本刊对口
-- "体育史 / 民族传统体育" → 《成都体育学院学报》
+- "体育史" → 《成都体育学院学报》；"武术 / 民族传统体育 / 体育法学" → 本刊亦可
 - "强理论体育社会科学" → 《上海体育大学学报》/《体育学研究》
-- "运动人体科学实验" → 《天津体育学院学报》
+- "运动人体科学实验" → 《体育科学》/《中国体育科技》
 
 ## 输出格式
 
 ```
 【匹配度】高 / 中 / 低
-【路径】运动训练竞技 / 运动人体科学 / 体育人文社会学 / 学校体育
+【路径】运动训练竞技 / 运动人体科学 / 体育人文社会学 / 学校体育 / 体育法学 / 民族传统体育
 【问题意识】<体育学本体问题一句话>
 【证据完整性】问题—设计—证据—结论闭环 / 有断点（需补）
 【贡献】推进 <子学科认识>

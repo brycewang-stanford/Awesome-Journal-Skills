@@ -32,24 +32,24 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: AR/MR systems, tracking, perception, interaction, displays, and immersive computing.
 - Distinctive fingerprint for reviewer calibration: tracking, perception, interaction, displays, immersive, computing, venue-specific, contribution, mixed, augmented, reality, ismar.
-- Official anchor domain: ismar.net. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: ismar.net for the series; each call is on www.ieeeismar.net. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
 - Use this profile only when the manuscript's central contribution is genuinely in mixed and
   augmented reality and the author can say why ISMAR reviewers are the primary audience, not
   merely a convenient deadline.
-- Closest roster neighbors to compare before final routing: `international-conference-on-
-  pattern-recognition` (ICPR), `acm-siggraph-eurographics-symposium-on-computer-animation`
-  (SCA), `ieee-conference-on-virtual-reality-and-3d-user-interfaces` (IEEE VR),
-  `international-conference-on-computational-linguistics` (COLING). Break ties by contribution
-  type, evidence shape, reviewer community, and the current official CFP from ismar.net.
+- Closest roster neighbors to compare before final routing: `ieee-conference-on-virtual-reality-
+  and-3d-user-interfaces` (IEEE VR), `acm-symposium-on-virtual-reality-software-and-technology`
+  (VRST), `acm-symposium-on-user-interface-software-and-technology` (UIST). Break ties by
+  contribution type, evidence shape, reviewer community, and the current official CFP from
+  www.ieeeismar.net.
 
 ## Method & evidence bar
 
 - Clone-audit guardrail: ISMAR should not be treated as a vision, medical-imaging,
   or generic interface venue merely because cameras or displays appear in the
-  system. Keep ISMAR only when mixed/augmented reality is the research object:
+  system. Keep ISMAR only when AR, MR or VR is the research object (the 2027 call covers all three):
   tracking in situated environments, registration error, spatial perception,
   display/latency constraints, embodied interaction, or user performance inside
   an immersive workflow. If the novelty is segmentation, diagnosis, or a static
@@ -70,9 +70,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://ismar.net/
+- Official call: https://www.ieeeismar.net/2027/call-for-papers/ (read 2026-12-27); series home: https://ismar.net/
+- Verified essentials for ISMAR 2027 (26th edition, Kobe, Japan, October 11-15, 2027), as of that date; the call marks its dates as tentative and says an extended version will follow:
+  - Abstract due March 8 and paper March 15, 2027 (AoE).
+  - One deadline and one review process for both IEEE TVCG journal papers and conference papers.
+  - 4-9 pages plus 2 pages for references, anonymized, in the IEEE VGTC conference format; do not use the TVCG journal template.
+  - ISMAR 2026 rules, to re-check for 2027: rebuttal before decisions, disclosure of generative AI use in the acknowledgments, ethics approval and informed consent reported for studies with participants, and a senior author who reviews at least three papers.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: PCS (Precision Conference) in 2026; re-check for 2027.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -94,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ISMAR's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ISMAR's bar, compare against `ieee-conference-on-virtual-reality-and-3d-user-interfaces` / `acm-symposium-on-virtual-reality-software-and-technology` / `acm-chi-conference-on-human-factors-in-computing-systems` / `computer-vision-and-pattern-recognition` (vision methods). Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

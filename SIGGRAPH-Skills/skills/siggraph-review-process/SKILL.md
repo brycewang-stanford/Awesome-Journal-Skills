@@ -1,6 +1,6 @@
 ---
 name: siggraph-review-process
-description: Use to model the SIGGRAPH / SIGGRAPH Asia Technical Papers review pipeline and calibrate expectations, covering the single 6-point score scale, the primary/secondary/tertiary reviewer structure, the 1000-word rebuttal, the Technical Papers Committee meeting, conditional acceptance with second-stage verification, and the dual-track Journal-vs-Conference decision.
+description: Use to model the SIGGRAPH / SIGGRAPH Asia Technical Papers review pipeline and calibrate expectations, covering the single 6-point score scale, the primary/secondary/tertiary reviewer structure, the 1000-word rebuttal, the Technical Papers Committee meeting, conditional acceptance with second-stage verification, and the committee's Journal-vs-Conference acceptance decision.
 ---
 
 # SIGGRAPH Review Process
@@ -9,8 +9,8 @@ Understanding the SIGGRAPH pipeline tells you where author leverage exists and w
 The process is a hybrid: a **conference clock** (one deadline, a short rebuttal, a committee
 meeting that decides in one round) wrapped around a **journal outcome** (an ACM Transactions on
 Graphics article, with a conditional-accept revision to reach the journal bar). Facts below trace
-to the SIGGRAPH 2026 call and reviewer-instructions/ethics page (`resources/official-source-map.md`,
-re-verified 2026-11-24); reconfirm per cycle. Review is **double-blind**, and every paper that
+to the SIGGRAPH 2027 call and reviewer-instructions/ethics page (`resources/official-source-map.md`,
+re-verified 2026-12-27); reconfirm per cycle. Review is **double-blind**, and every paper that
 survives the sort gets **four full reviews** (secondary + three tertiary) with the primary
 moderating.
 
@@ -21,18 +21,19 @@ Submission form (authors locked) -> full submission (PDF + supplemental video)
    -> assignment to a Technical Papers Committee member (primary) + secondary + external tertiary reviewers
    -> reviews written; authors see the full set
    -> rebuttal window (<=1000 words, text only, anonymous)
-   -> Technical Papers Committee meeting: conditional accept / reject, and track assignment
+   -> Technical Papers Committee meeting: conditional accept (Journal or Conference) / reject
    -> [if conditional] second-stage review verifies the final version
    -> publication in the SIGGRAPH issue of ACM TOG (or the Conference Proceedings)
 ```
 
 ## One scale for everyone
 
-All submissions — dual-track and Journal-only — are scored on a **single scale**: Strong Reject,
-Reject, Borderline Reject, Borderline Accept, Accept, Strong Accept. There is **no separate journal
-vs conference review**; the same reviews serve both possible outcomes, and the committee decides
-the *track* afterward. Practically, this means you write one paper to the journal bar and let the
-committee route it — you do not get to argue "but it's only a conference paper."
+SIGGRAPH 2027 has one submission track, and every paper is scored on a **single scale**: Strong Reject,
+Reject, Borderline Reject, Borderline Accept, Accept, Strong Accept. The score answers one question:
+is this a **Journal Paper**? Reviewers do not recommend a type of acceptance; those recommending
+rejection also say whether **insufficient validation or comparisons** is the main reason, and that
+answer is what can open the Conference outcome. Write one paper to the journal bar — you do not get to
+argue "but it's only a conference paper."
 
 ## Who reads your paper
 
@@ -52,7 +53,8 @@ committee route it — you do not get to argue "but it's only a conference paper
 | Rebuttal | Narrow but real | 1000 text-only words can flip a *factual* error, rarely a judgment |
 | Committee meeting | None directly | The primary argues on your behalf; you are not in the room |
 | Conditional accept | High | Deliver every required change; the second-stage reviewer can still hold the paper |
-| Track assignment | Low | The committee decides Journal vs Conference; you cannot appeal the track |
+| Journal vs Conference | Only through length | At most 9 pages excluding references keeps the Conference outcome open; the committee decides, and you cannot request or appeal it |
+| Your own review duty | High, and a risk | Failing the reviews you committed to desk-rejects all your submissions |
 
 ## Conditional acceptance and the second stage
 
@@ -62,14 +64,27 @@ and the changes were made. This is the journal-grade revision folded into a conf
 treat the conditions as binding, not advisory (see `siggraph-author-response` and
 `siggraph-camera-ready`).
 
-## The dual-track decision
+## The Journal-or-Conference decision (2027)
 
-For a dual-track submission the committee chooses **Journal (TOG)** or **Conference** publication.
-Reviewers are **less demanding about formal completeness, validation, and experimental
-evaluation** when accepting to the **Conference** track — that track exists to publish riskier or
-earlier-stage work. A Conference-track accept is a real acceptance and a real SIGGRAPH
-presentation; it is published in the Conference Proceedings rather than the TOG issue. Do not read a
-Conference-track outcome as a rejection of the idea.
+Every submission is considered as a Journal (TOG) paper. After the rebuttal, the primary and secondary
+may recommend a **Conference Paper** acceptance only when all three hold:
+
+1. the preliminary recommendation is "rejected" or "tabled";
+2. most reviewers recommending rejection gave insufficient validation or comparisons as the main reason;
+3. the submission is at most **9 pages** excluding references (figures and tables count).
+
+They do so when the paper has important new ideas that are not yet thoroughly validated. Reviewers may
+not ask you to cut a longer paper to qualify. A Conference acceptance is a real SIGGRAPH paper and
+presentation, published in the Conference Proceedings instead of the TOG issue.
+
+SIGGRAPH Asia 2026, the last published Asia call, still let authors choose dual-track (7 pages) or
+Journal-only; its 2027 rules are not out as of 2026-12-27.
+
+## SIGGRAPH 2027 dates to plan around (22:00 UTC)
+
+Reviews and rebuttal open 8 March, rebuttal due 15 March, decisions 5 April, revised paper 4 May, final
+version 11 May 2027. Reviewers may not use an LLM to write reviews, and that applies to the reviews you
+owe as an author.
 
 ## Calibrating outcomes
 
@@ -90,5 +105,5 @@ Conference-track outcome as a rejection of the idea.
 [Leverage] what this stage can and cannot change
 [Rebuttal target] the factual error / specific question to address (if in window)
 [If conditional] required changes -> plan -> second-stage risk
-[Track expectation] dual-track (journal/conference) or journal-only
+[Outcome space] <=9 pages: Journal, Conference or reject / >9 pages: Journal or reject
 ```

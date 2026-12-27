@@ -1,51 +1,54 @@
 ---
 name: ecai-submission
-description: Use when auditing an ECAI submission for readiness — the abstract-then-full-paper two-deadline flow, the tight 7-page body budget, double-blind anonymity, the correct template/publisher regime (ecai.cls/FAIA for a standalone ECAI vs ijcai.sty/IJCAI proceedings for the joint IJCAI-ECAI 2026), the per-author submission cap, the ethics statement, and desk-reject triage before the AoE cutoff.
+description: Use when auditing an ECAI submission for readiness — the abstract-then-full-paper two-deadline flow, the tight 7-page body budget, double-blind anonymity, the edition-specific template (ECAI 2027 LaTeX template), the 5-paper and 3-lead-author submission limit, the reciprocal-reviewer nomination, the resubmission document, the ethics statement, and desk-reject triage before the AoE cutoff.
 ---
 
 # ECAI Submission
 
-Run this audit before uploading to the ECAI submission site. **First settle which regime the target
-edition is in**, because it changes the template, the publisher, and the page budget:
+Run this audit before uploading to the ECAI submission site. The live edition is **ECAI 2027**
+(standalone; Athens, 2-7 October 2027). Every ECAI 2027 number below was read from its main-track
+call and Important Dates page on 2026-12-27 (see `resources/official-source-map.md`); reopen
+https://ecai2027.org/calls/main-track.html before acting.
 
-- **A standalone ECAI** (e.g. ECAI 2023/2024) publishes in **IOS Press FAIA** (Frontiers in
-  Artificial Intelligence and Applications), uses the **`ecai.cls`** template, and allows
-  **7 pages of body + 1 page of references**.
-- **ECAI 2026 is the joint IJCAI-ECAI 2026** (Bremen, 15-21 Aug 2026). It follows **IJCAI**:
-  the **`ijcai.sty`** template, **7 pages body + 2 pages references** plus an optional ethics
-  statement, and **IJCAI's own open-access proceedings** — not FAIA this cycle.
+**Do not carry over an earlier edition's rules.** ECAI 2024/2025 allowed 1 reference page, and
+IJCAI-ECAI 2026 ran on IJCAI's template, dates, 8-paper cap and fee. ECAI 2027 has its own set.
 
-Every number below was read from the IJCAI-ECAI 2026 and ECAI 2024 calls on 2026-07-09 via search
-renderings (see `resources/official-source-map.md`); treat them as a one-cycle snapshot and reopen
-the live call first.
+## The two-deadline flow (ECAI 2027, 23:59 AoE)
 
-## The two-deadline flow
+- **Submission site opens:** 14 February 2027.
+- **Abstract: 26 April 2027.** Registering a meaningful abstract and keywords is mandatory, and
+  placeholders are not permitted. **The author list is final at this deadline:** nobody can be
+  added or removed afterwards. Miss it and there is no paper to upload.
+- **Full paper: 30 April 2027.** Four days later, not a week. The anonymized PDF goes in here.
 
-ECAI separates an **abstract/registration** deadline from the **paper** deadline, and both are AoE:
+An earlier version of the site listed the full paper on 14 April 2027; that date is superseded.
 
-- **Abstract** locks in title, abstract text, authors, and topics about a week early
-  (IJCAI-ECAI 2026: **12 January 2026**; ECAI 2024: registration **19 April 2024**). Miss it and
-  the system will not accept the PDF later.
-- **Paper** uploads the anonymized PDF (IJCAI-ECAI 2026: **19 January 2026**; ECAI 2024:
-  **25 April 2024**).
+Register with the *real* title and abstract (plain text, normally around 100-300 words): abstracts
+and keywords drive reviewer assignment, and only minor edits are expected after the deadline.
 
-Register with the *real* title and abstract (plain text, ~100-300 words), not a placeholder — the
-abstract drives reviewer bidding and area-chair assignment, and a registered abstract that diverges
-from the final paper quietly worsens your match.
+## Format and page budget (ECAI 2027)
 
-## Format and page budget
+- **Template:** the **ECAI 2027 LaTeX template** with its double-blind option. The call says it
+  "will be published soon"; it was not out on 2026-12-27. Draft in an earlier `ecai.cls` if you
+  must, but rebuild in the 2027 files. It is **not** `ijcai.sty`, ACM `acmart`, IEEE `IEEEtran` or
+  LNCS.
+- **Page budget:** at most **7 pages** of main text, plus up to **2 additional pages** holding
+  references and, if needed, an ethics statement. Overlength papers may be rejected without review.
+  Anything a reviewer must read to judge the paper lives in the 7-page body.
+- **Ethics statement:** optional, in the body or on the reference pages.
+- **ORCID** and a complete author profile are required; final details will be on the submission site.
+- Do not modify style files, margins, font sizes or layout parameters.
 
-- **Template:** `ijcai.sty` for IJCAI-ECAI 2026; `ecai.cls` for a standalone ECAI. This is **not**
-  the ACM `acmart` path, **not** IEEE `IEEEtran`, and **not** LNCS — do not carry a sibling-venue
-  habit over.
-- **Page budget (verify per cycle):** **7 pages of body** for all text and figures. References
-  are the only overflow — **1 page** (standalone ECAI) or **2 pages** (IJCAI-ECAI 2026). There is
-  no unlimited appendix inside the paper; anything a reviewer must read to judge the paper lives in
-  the 7-page body.
-- **Ethics statement (2026):** optional, may sit in the body or the reference pages; recommended
-  for sensitive data or tasks.
-- Margins, font, and spacing are fixed by the template; editorial compression, not template
-  tampering, is how you recover space.
+## Reviewer nomination and resubmission document (ECAI 2027)
+
+- **Reciprocal reviewer:** nominate one author with at least three papers in leading AI
+  conferences or journals, if the paper has one. If that person's reviews are late or missing
+  without an approved exception, **the paper may be desk rejected**, so choose someone available
+  from May to July 2027.
+- **Rejected elsewhere in the last 12 months?** A revised version of a paper rejected from a
+  double-blind conference with archival proceedings must include one anonymised PDF: a 1-page cover
+  letter on what changed, the previous reviews and meta-review, and the previous submission.
+- **Concurrent submission** to another archival venue is barred from 30 April to 16 July 2027.
 
 ## Double-blind sweep
 
@@ -67,23 +70,27 @@ upload.
 
 ## Per-author cap and topics
 
-- **Submission cap:** IJCAI-ECAI 2026 limits each author to **no more than 8 submissions** to the
-  main track (verify per cycle). Count every paper on which a person is an author across your group.
+- **Submission limit (ECAI 2027):** each person may be on at most **5** papers as co-author and at
+  most **3** as lead author. Count every paper across your group before 26 April.
 - **Topics/keywords:** select the areas that match your evidence so the paper routes to the right
   area chair and reviewer pool — the single largest lever you control before reviews.
-- **Track choice:** a *deployed application* paper may belong in **PAIS** (standalone editions) or
-  an applied special track rather than the main track — decide before the abstract deadline
+- **Track choice:** a *deployed application* paper may belong in **PAIS 2027** (same deadlines, page
+  budget and limits, but **single-blind**), and trustworthy or socially beneficial AI work may fit
+  the special **Responsible AI track** — decide before the abstract deadline
   (`ecai-topic-selection`).
 
 ## Desk-risk triage
 
 | Finding at audit time | Severity | Real fix |
 |---|---|---|
-| Body over 7 pages | Desk-reject-grade | Cut or move to the supplement; reference pages do not absorb body text |
-| Wrong template (`acmart`/`IEEEtran`/LNCS) or altered margins | Named desk-reject ground | Recompile in `ijcai.sty`/`ecai.cls`, recover space editorially |
+| Body over 7 pages | Desk-reject-grade | Cut or move to the supplement; the 2 extra pages hold only references and an ethics statement |
+| Wrong template (`acmart`/`IEEEtran`/LNCS) or altered margins | Named desk-reject ground | Recompile in the edition's own template (ECAI 2027: the ECAI 2027 LaTeX template), recover space editorially |
 | Identity leak in PDF, supplement, or method name | Anonymity violation | Re-anonymize and re-host; scrub PDF metadata |
 | Abstract not registered by the earlier date | No submission slot exists | Nothing fixes this post-AoE — calendar it now |
-| Author over the per-author submission cap | Submissions may be dropped | Prioritize and withdraw the weakest before the cutoff |
+| Author over the submission limit (5, or 3 as lead) | Breaks a stated policy | Prioritize and withdraw the weakest before the cutoff |
+| Missing or extra coauthor found after 26 April 2027 | Author list is final | Nothing; settle authorship before the abstract deadline |
+| Link that supplies extra material (project page, video, web appendix) | Not permitted during review | Put the content in the anonymized supplement (up to 50 MB) |
+| Coauthor promoting the submission on social media | Stated desk-reject ground when meant to reveal its identity to reviewers | Hold publicity until the decision; a non-anonymous preprint itself is allowed |
 | Same work under review elsewhere | Dual-submission violation | Withdraw one venue; check the current concurrent-submission wording |
 
 ## Final-week order of operations
@@ -92,15 +99,17 @@ upload.
 2. Register title/abstract/authors/topics before the abstract cutoff.
 3. Build the anonymized supplement (proofs, extra tables, code) and reference it from the body.
 4. Run the mechanical double-blind checks on the *final* PDF and the *final* archive.
-5. Confirm the template regime (`ijcai.sty` vs `ecai.cls`) and the exact page budget for THIS
-   edition — do not assume 7+1 in a joint year.
+5. Confirm the template and the exact page budget for THIS edition — ECAI 2027 is 7+2, on its own
+   template.
 6. Re-download the uploaded PDF and read it cold to confirm it is the file you meant.
 
 ## Reverify each cycle
 
-- Whether the edition is standalone (FAIA/`ecai.cls`, 7+1, PAIS) or joint with IJCAI
-  (IJCAI proceedings/`ijcai.sty`, 7+2) — this flips template, publisher, and budget.
-- All dates and AoE cutoffs; the per-author submission cap; the ethics-statement and
+- Whether the edition is standalone (ECAI 2027) or joint with IJCAI (2026) — this flips template,
+  publisher, and process.
+- For ECAI 2027: the template files, submission-site address, publisher and ORCID details, all
+  unpublished on 2026-12-27.
+- All dates and AoE cutoffs; the submission limit; the ethics-statement and
   generative-AI policy wording.
 - Supplementary-material rules and whether an appendix is allowed.
 
@@ -130,10 +139,11 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 [ECAI submission status] ready / blocked / needs work
-[Regime] standalone ECAI (FAIA/ecai.cls) / joint IJCAI-ECAI (IJCAI/ijcai.sty)
+[Edition] ECAI 2027 rules confirmed on the live call? date checked
 [Abstract step] title/abstract/authors/topics locked by the earlier deadline? yes/no
 [Format] pages used (body/refs), template compliance
 [Anonymity] clean / leaks: <where>
-[Caps & tracks] within per-author cap? correct track (main/PAIS)?
+[Caps & tracks] within 5 / 3-lead limit? correct track (main/Responsible AI/PAIS)?
+[Duties] reciprocal reviewer named; resubmission PDF needed? yes/no
 [Fix queue] <ordered, with owners and dates before the AoE cutoff>
 ```

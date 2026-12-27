@@ -1,7 +1,6 @@
 ---
 name: etp-review-process
-description: Use when calibrating expectations for the Entrepreneurship Theory and Practice (ETP) review cycle — desk-reject odds, the developmental double-anonymized review, R&R norms, and revision choreography.
-Sets expectations and strategy; it does not draft the response letter (etp-rebuttal).
+description: Use when calibrating expectations for the Entrepreneurship Theory and Practice (ETP) review cycle — desk-reject odds, the developmental double-anonymized review, R&R norms, and revision choreography. Sets expectations and strategy; it does not draft the response letter (etp-rebuttal).
 ---
 
 # Review Process (etp-review-process)

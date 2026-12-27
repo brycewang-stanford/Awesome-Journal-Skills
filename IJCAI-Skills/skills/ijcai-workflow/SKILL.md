@@ -11,19 +11,26 @@ current official timetable and work backwards from the submission-site cutoffs.
 IJCAI 2027 (Kyoto, August 7-13, 2027; Hengqin satellite August 15-17) runs: abstract January 4,
 author information and full paper January 11, non-primary payment January 18, summary-reject
 notification February 25, author response March 30 - April 2, notification April 21,
-camera-ready May 7, 2027 (all 23:59 AoE; verified 2026-11-23).
+camera-ready May 7, 2027 (main track; all 23:59 AoE, UTC-12; verified 2026-12-27). The four
+special tracks share the January 11, January 18 and April 21 dates; their calls list no abstract
+date, but the main CFP says deadlines are the same, so register by January 4. They have no
+author response, and their
+camera-ready dates are May 24 (AI4Science), May 28 (AI for Social Good) and June 1 (AI and
+Health; AI, the Arts and Creativity). Submission is on ChairingTool, one link per track.
 
 IJCAI is a conference, not a journal: it has no standing editor-in-chief and no article-processing
 charge. The rotating leadership is the per-edition Conference Chair and Program Chair (IJCAI 2027:
-Conference Chair Sarit Kraus; PC Chair Bo An, verified 2026-11-23), and the
-cost model is registration fees, not APCs. The Primary Paper Initiative fee below applies only to an
-author's non-primary (extra) submissions and is a submission-volume disincentive, not a per-article
+Conference Chair Sarit Kraus; PC Chair Bo An, verified 2026-12-27), and the
+cost model is registration fees, not APCs. The Primary Paper Initiative fee below applies to every
+submission that shares an author with another IJCAI 2027 submission (so both papers pay, not only
+the second) and is a submission-volume disincentive, not a per-article
 publication charge. Conference organizers rotate yearly, so re-check the current CFP and
 conference-committee page rather than carrying a name forward.
 
 ## Milestones
 
-- Venue fit: choose main track, a special track, Survey Track, or a different AI venue.
+- Venue fit: choose main track, a special track, or a different AI venue. The 2027 CFP lists
+  no Survey Track.
 - Evidence lock: freeze contribution, experiments, proofs, datasets, reproducibility story,
   supplement, and resubmission package.
 - Abstract deadline: register a real title, brief abstract, authors, contact details, and
@@ -31,10 +38,11 @@ conference-committee page rather than carrying a name forward.
 - Author-information deadline: ensure every coauthor has confirmed authorship, ORCID status,
   and required profile fields.
 - Full-paper deadline: upload anonymous PDF, supplementary material, any resubmission files
-  the current rules require, the reciprocal-reviewer designation, and submission-site fields.
+  the current rules require, the reciprocal-reviewer designation (Main Track), the Use of AI
+  statement if one is needed, and submission-site fields.
 - Payment checkpoint: handle any non-primary paper fee by the current deadline.
-- Phase 1: plan for summary-reject risk by making the contribution obvious within two reads.
-- Response period: answer only pressing questions, factual errors, or unethical-review issues.
+- Phase 1 (not in AI for Social Good): plan for summary-reject risk by making the contribution obvious within two reads.
+- Response period (main track only): answer only pressing questions, factual errors, or unethical-review issues.
 - Acceptance: submit camera-ready files, copyright/metadata, registration, presentation plan,
   and public artifact release.
 

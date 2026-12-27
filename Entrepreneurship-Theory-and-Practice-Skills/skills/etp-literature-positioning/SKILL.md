@@ -1,7 +1,6 @@
 ---
 name: etp-literature-positioning
-description: Use when staking the contribution of an Entrepreneurship Theory and Practice (ETP) manuscript against the entrepreneurship frontier and its sibling journals (JBV, SEJ, AMJ, Research Policy).
-Locates the gap and the conversation; it does not build the mechanism (etp-theory-development) or sharpen the headline claim (etp-contribution-framing).
+description: Use when staking the contribution of an Entrepreneurship Theory and Practice (ETP) manuscript against the entrepreneurship frontier and its sibling journals (JBV, SEJ, AMJ, Research Policy). Locates the gap and the conversation; it does not build the mechanism (etp-theory-development) or sharpen the headline claim (etp-contribution-framing).
 ---
 
 # Literature Positioning (etp-literature-positioning)

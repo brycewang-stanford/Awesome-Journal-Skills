@@ -8,7 +8,7 @@ description: Use when deciding whether a project belongs at KDD and in which tra
 Use this before any writing. KDD routing is a **two-stage decision** — first whether
 the work is KDD-shaped at all, then which track — and the second stage is the one
 teams get wrong, because the Research and ADS tracks want different papers written
-about the same system. A submission may enter exactly one of them per cycle.
+about the same system. A paper may enter exactly one track, with no transfers.
 
 ## Stage 1: is it KDD-shaped?
 
@@ -34,9 +34,9 @@ The decisive question: **what is the strongest evidence you can honestly produce
 |---|---|---|
 | New mechanism + ablations + scale curves on (mostly) public data | Research | Delta over the mining lineage, mechanism isolated |
 | A system running in production with measurable post-launch outcomes | ADS | **Quantified post-launch performance — its absence is a desk reject (KDD 2027 CFP)**; ADS is single-blind; lessons learned expected |
-| A dataset/benchmark others will build on, with licenses and baselines | Datasets & Benchmarks | Documentation, provenance, maintenance story |
-| Mining/ML advancing a natural-science question | AI for Sciences | Scientific validity alongside method quality |
-| A provocative direction without full evidence | Blue Sky Ideas | Argument quality; check the track's own CFP |
+| A dataset/benchmark others will build on, with licenses and baselines | Datasets & Benchmarks | Documentation, provenance, maintenance story; code and data available for review at submission (KDD 2027 Cycle 2) |
+| Mining/ML advancing a natural-science question | AI for Sciences | Scientific validity alongside method quality; domain co-authors preferred; full papers only in KDD 2027 Cycle 2 |
+| A provocative direction without full evidence | Blue Sky | Named for KDD 2027, but no call or deadline was posted on 2026-12-27 (待核实); wait for its own CFP |
 
 Two frequent mis-forks:
 
@@ -79,7 +79,8 @@ Route AWAY from KDD when:
 If the paper misses at KDD, the reviews tell you which axis failed
 (`kdd-review-process`); a mechanism-novelty objection with solid deployment evidence
 often means the right venue was the ADS track all along — a track switch, not a
-venue switch.
+venue switch. In KDD 2027 that switch is open in the next cycle only when the rejection was for
+misfit with the original track, at the receiving track's discretion; other rejects wait a year.
 
 ## Fit-signal reference
 
@@ -96,7 +97,8 @@ venue switch.
 ## Timing interacts with routing
 
 Because KDD runs two cycles, track choice is also schedule choice: a Research paper
-can target the nearest cycle, while the ADS version of the same project may need to
+can target the nearest cycle (KDD 2027 Cycle 2: abstract January 18, paper January 25, 2027,
+AoE), while the ADS version of the same project may need to
 wait for its measurement window to close (`kdd-workflow`). When co-authors disagree
 on track, the tiebreaker question is: *which paper's gate evidence exists today?*
 Projected evidence loses to existing evidence at this venue every time — the ADS

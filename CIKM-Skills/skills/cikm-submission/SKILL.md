@@ -9,7 +9,8 @@ A CIKM submission clears three gates that generic conference checklists miss: an
 EasyChair form with consequences (track selection, reviewer nomination, arXiv
 declaration), a page budget that counts appendices inside it, and a named
 GenAI Usage Disclosure section that must physically exist in the PDF. All specifics
-below are the verified CIKM 2026 rules (source map, 2026-07-08); reopen the current
+below are the verified CIKM 2026 rules (source map, re-verified 2026-12-27), the last
+published ones — CIKM 2027 (Sydney) has no call or limits yet; reopen the current
 track call and policies page before certifying anything.
 
 ## Per-track budget card (2026)
@@ -24,7 +25,9 @@ track call and policies page before certifying anything.
 
 All tracks: ACM proceedings template (two-column), English, PDF. Applied Research
 additionally requires practical-application evidence — a system launch, data
-release, or equivalent — as part of the claim, not as decoration.
+release, or equivalent — as part of the claim, not as decoration. The 2026 call
+desk-rejects a paper with no metrics on post-launch performance and usage, and names
+testing only on synthetic data as an example.
 
 ## The EasyChair form is part of the submission
 
@@ -52,9 +55,9 @@ Every CIKM 2026 submission includes a section titled for GenAI usage disclosure,
 placed after the main content and appendix and before the references, uncounted.
 It must cover generative-AI use in *all* stages — research design, code, data, and
 writing. Write it factually and specifically ("code assistants used for evaluation
-scripts; no generated text in the manuscript" beats boilerplate), because the
-conference reserves the right to run automated compliance checks against the ACM AI
-policy. A missing section is a compliance failure on an explicitly stated rule.
+scripts; no generated text in the manuscript" beats boilerplate). The 2026
+policies page reserves automated checks for the ACM plagiarism, misrepresentation and
+falsification policy, not specifically for this section. A missing section is a compliance failure on an explicitly stated rule.
 
 ## Anonymity sweep (Full and Short tracks)
 
@@ -111,10 +114,11 @@ May 23 in 2026) and does more than reserve a slot:
 |---|---|
 | Missing reviewer nomination | Explicitly stated 2026 consequence |
 | Undeclared public non-anonymized version, or one sharing the submission's title/abstract | Explicitly stated 2026 consequence |
+| Applied paper without post-launch performance/usage metrics | Explicitly stated 2026 consequence |
 | Over budget once appendices are counted | Budget includes appendices by rule |
 | Identity leakage in PDF or metadata (Full/Short) | Double-blind policy |
 | Concurrent submission elsewhere | Originality policy, no exceptions |
-| Missing/hollow GenAI disclosure section | ACM AI-policy compliance, automated checks reserved |
+| Missing/hollow GenAI disclosure section | Section required of every submission under the ACM AI policy |
 
 ## Automated preflight (run this first)
 

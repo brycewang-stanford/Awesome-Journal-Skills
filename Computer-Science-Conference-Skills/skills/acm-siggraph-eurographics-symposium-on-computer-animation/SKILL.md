@@ -39,17 +39,16 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in computer
   animation and the author can say why SCA reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `aaai-conference-on-human-
-  computation-and-crowdsourcing` (HCOMP), `international-conference-on-pattern-recognition`
-  (ICPR), `ieee-international-symposium-on-mixed-and-augmented-reality` (ISMAR), `ieee-
-  conference-on-virtual-reality-and-3d-user-interfaces` (IEEE VR). Break ties by contribution
+- Closest roster neighbors to compare before final routing: `acm-siggraph`
+  (SIGGRAPH), `acm-siggraph-asia` (SIGGRAPH Asia), `eurographics` (Eurographics),
+  `acm-siggraph-symposium-on-interactive-3d-graphics-and-games` (I3D). Break ties by contribution
   type, evidence shape, reviewer community, and the current official CFP from
   computeranimation.org.
 
 ## SCA-specific routing detail
 
 - Prefer SCA when the contribution is computer animation: character motion, physical simulation for animation, motion control, performance capture, animation systems, or artist-facing animation tools.
-- Route computational linguistics to COLING/LREC-COLING, real-time 3D rendering to I3D, and flagship graphics papers to SIGGRAPH/SIGGRAPH Asia.
+- Route real-time 3D rendering to I3D, immersive-interface studies to IEEE VR/ISMAR, and flagship graphics papers to SIGGRAPH/SIGGRAPH Asia.
 - SCA evidence should show animation quality, controllability, physical or perceptual plausibility, artist/user workflow, and comparisons to animation baselines.
 
 ## Method & evidence bar
@@ -76,9 +75,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://computeranimation.org/
+- Official call: https://computeranimation.org/instructions.html (read 2026-12-27). The site still shows **SCA 2026** (25th edition, Barcelona, July 8-10, 2026, already held); no SCA 2027 call is posted there.
+- **Publication:** accepted full papers appear in the journal *Computer Graphics Forum* (2026: Volume 45, Issue 8), not in an ACM proceedings volume; they pass a second round of revision and review first. Posters (two pages, single-blind) go to the proceedings.
+- **Length:** no strict maximum in 2026; up to 10 pages excluding references recommended, and needless length may lower scores. Eurographics LaTeX template; supplementary files up to 500 MB.
+- **Review:** dual-anonymous with a rebuttal period (May 12-19 in 2026, after an April 17 paper deadline), following SIGGRAPH's anonymity policy; Eurographics rules on AI and LLM use apply, with possible desk rejection.
+- The 2026 call also invited experimental and benchmark evaluations of existing methods, judged on design and insight rather than algorithmic novelty.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: the Eurographics SRMv2 system in 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -100,7 +103,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses SCA's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses SCA's bar, compare against `acm-siggraph` / `acm-siggraph-asia` / `eurographics` / `pacific-graphics`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

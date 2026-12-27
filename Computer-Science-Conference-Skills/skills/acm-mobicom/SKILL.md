@@ -51,7 +51,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Prefer MobiCom when the core novelty is a mobile or wireless networking mechanism: radio behavior, spectrum use, protocol design, edge connectivity, measurement at mobility scale, or network performance under realistic channel and deployment constraints.
 - Use MobiSys when the research claim is an end-to-end mobile/embedded platform, sensing pipeline, wearable system, or mobile service whose artifact behavior matters more than the wireless/networking mechanism.
-- Compare with SIGCOMM/NSDI for broader networked-systems claims, WiSec for security/privacy, SenSys/UbiComp for sensing and ubiquitous computing, and MobiSys for device/platform/system integration.
+- Compare with SIGCOMM/NSDI for broader networked-systems claims, WiSec for security/privacy, SenSys (which has absorbed IPSN and IoTDI) and UbiComp for sensing and ubiquitous computing, and MobiSys for device/platform/system integration.
 
 ## Method & evidence bar
 
@@ -71,9 +71,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.sigmobile.org/mobicom/
+- Official call: https://www.sigmobile.org/mobicom/2027/cfp.html (read 2026-12-27). Series page: https://www.sigmobile.org/mobicom/
+- **Edition status:** MobiCom 2027 is the 33rd edition (Athens, October 18-22, 2027). Its summer round has closed; every winter-round date is still "TBD".
+- **Length and format:** at most 12 pages including figures and tables, references extra; appendices allowed but reviewers need not read them; `\documentclass[sigconf,10pt]{acmart}`; no embedded hyperlinks in the PDF; registration abstract of at least 100 words.
+- **Review:** double-blind, two rounds per deadline, optional rebuttal of at most 500 words with no new experiments; outcomes are accept, one-shot revision, or reject (then no resubmission until 11 months after the MobiCom deadline the paper was submitted to). Each submission names a senior author who reviews up to three papers. ACM Open covers the APC for participating institutions; otherwise the 2027 rate is $500 (ACM/SIG member) or $750 (non-member).
+- For the full workflow install `mobicom-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the portal: HotCRP, one site per edition (`mobicom27.hotcrp.com` for 2027).
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses MobiCom's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses MobiCom's bar, compare against `acm-mobisys` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm` / `ieee-infocom`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

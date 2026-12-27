@@ -7,7 +7,8 @@ description: Use when targeting Language (the Linguistic Society of America jour
 
 ## Journal positioning
 
-Language is the flagship journal of the Linguistic Society of America and the
+Language, published by Cambridge University Press for its owner, the Linguistic Society of
+America (open access since 2026), is the society's flagship journal and the
 discipline-wide generalist venue for all of linguistics — phonetics and phonology,
 morphology and syntax, semantics and pragmatics, sociolinguistics, historical and
 typological linguistics, language acquisition, and psycholinguistics. Its defining
@@ -57,9 +58,11 @@ author instructions and style sheet, and defer all reporting specifics to the of
 
 ## Structure & house style
 
-- Full-length research article with a sustained argument; re-check current length
-  limits and article types (including short reports/discussion notes) on the live guide.
-- Citation follows the journal's current author-date style sheet with a reference list.
+- General Research Article with a sustained argument, or a shorter Research Report (a targeted data or
+  methods contribution, similar to a squib). Other sections include Language Revitalization and
+  Documentation, Language and Public Policy, Teaching Linguistics, and Perspectives/Commentary.
+- Citation follows the LSA Journals author-date style with a reference list (required for the final
+  version, not the initial submission).
 - Double-blind review: anonymize the manuscript (self-citations and acknowledgements)
   per current policy.
 - Numbered linguistic examples with aligned interlinear glosses and source attribution;
@@ -70,9 +73,23 @@ author instructions and style sheet, and defer all reporting specifics to the of
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
-  `../../resources/official-source-map.md`; start from the LSA anchors, then cite the
+  `../../resources/official-source-map.md`; start from the LSA and Cambridge anchors, then cite the
   current Language page you checked.
-- Search the live site for "Language LSA author guidelines" and follow the current version.
+- Official author guidelines:
+  https://www.cambridge.org/core/journals/language/information/author-instructions/preparing-your-materials
+  (read 2026-12-27).
+- Verified essentials, as of that date:
+  - General Research Article: ideally up to 12,000 words, hard limit 18,000 (notes, tables and
+    appendices count, references do not); Research Report: under 9,000. Abstract up to 200 words,
+    5-7 keywords.
+  - Double-anonymous review; submit one anonymized, double-spaced PDF. The LSA style sheet is
+    required only at or near acceptance.
+  - Conflict-of-interest, ethics (50-80 words) and data-availability statements are mandatory.
+    Generative AI use is declared: text in the acknowledgements or a footnote, data work in the methods
+    section, images in the caption.
+  - At most two papers in review per author, no more than one of them sole-authored.
+  - Fully open access since 2026: listed article processing charge USD 3,655 / GBP 2,610, with a 15%
+    LSA-member discount, institutional agreements and waivers (fees page, same date).
 - Re-check article types, length limits, abstract requirement, and the LSA style sheet.
 - Confirm anonymization for double-blind review and the example/glossing format.
 - Re-check data-availability/replication expectations and any elicitation/IRB ethics
@@ -86,7 +103,7 @@ author instructions and style sheet, and defer all reporting specifics to the of
 - [ ] Language data (examples, corpus, or experiment) are representative and adequate to the claim.
 - [ ] Cross-linguistic or otherwise general evidence supports the generality asserted.
 - [ ] Numbered examples carry Leipzig-style interlinear glosses and translations.
-- [ ] The manuscript is anonymized and follows the current LSA style sheet.
+- [ ] The manuscript is anonymized, including file metadata; the LSA style sheet is applied by acceptance.
 - [ ] Engagement with the literature is fair and current across approaches, not only one.
 
 ## Common desk-reject triggers

@@ -20,6 +20,8 @@
 严格的统计标准（效应量 + 置信区间、样本量论证、充分披露），以及该刊 **2024 年后的开放科学制度**——
 强制开放数据与材料，外加一份会被**评分**的 **研究透明度声明（Research Transparency Statement）**。
 
+**FT50：**《金融时报》2026 年 4 月修订名单时新增（见 [USC 图书馆](https://libguides.usc.edu/blogs/marshall/financial-times-50)、[McMaster 大学图书馆](https://libguides.mcmaster.ca/ft-top50)，2026-12-27 查阅）。
+
 ---
 
 ## 《心理科学》是什么，为何需要专属技能栈？

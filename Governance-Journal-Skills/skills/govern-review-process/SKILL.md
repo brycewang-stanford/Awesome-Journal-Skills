@@ -1,6 +1,6 @@
 ---
 name: govern-review-process
-description: Use when you need to understand how Governance: An International Journal of Policy, Administration, and Institutions evaluates a manuscript — double-blind review by at least two referees, desk screening for scope (corporate governance and literature reviews are desk-rejected), the reject / R&R / accept decision categories, and how comparative-institutional reviewers judge. Sets expectations and shapes the paper to survive review; it does not contact editors.
+description: "Use when you need to understand how Governance: An International Journal of Policy, Administration, and Institutions evaluates a manuscript — double-blind review by at least two referees, desk screening for scope (corporate governance and literature reviews are desk-rejected), the reject / R&R / accept decision categories, and how comparative-institutional reviewers judge. Sets expectations and shapes the paper to survive review; it does not contact editors."
 ---
 
 # Review Process (govern-review-process)

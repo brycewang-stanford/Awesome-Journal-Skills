@@ -36,7 +36,7 @@ Advanced Functional Materials is a Wiley journal in the Advanced family and the 
 
 ## Structure & house style
 
-- Advanced Functional Materials uses the Advanced-family format; Full Papers, Communications, and Reviews are typical article types — re-check current types and limits on the live site.
+- Advanced Functional Materials uses the Advanced-family format. Article types are Research Articles, Reviews, and Perspectives, plus Comments on published papers; Communications and Full Papers, named in older guides, are no longer listed.
 - The introduction concisely frames the functional gap and the application motivation; background is minimal because the readership is expert, and the advance is stated early.
 - Figures must be efficient and quantitative: each carries a key structure-function or device-performance result, with comparisons that situate the work against the literature.
 - A comprehensive Supporting Information carries full synthesis, characterization, device fabrication, and supplementary functional data.
@@ -46,10 +46,15 @@ Advanced Functional Materials is a Wiley journal in the Advanced family and the 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Advanced Functional Materials author guidelines" and follow the current Wiley version.
-- Re-check current article types, word/figure limits, and abstract format; confirm Experimental Section and Supporting Information conventions.
+- Official author guidelines: https://advanced.onlinelibrary.wiley.com/hub/journal/16163028/author-guidelines (Wiley refuses automated reads; checked 2026-12-27 through search renderings of the live page and an archive snapshot of 2025-06-30).
+- Verified essentials (length, abstract, and keywords from both sources; the rest from the 2025 snapshot, so confirm live):
+  - Research Article: typically 3,000–8,000 words in its entirety with 3–8 display items, any length allowed if the content justifies it; abstract up to 200 words; 3–7 keywords. Reviews (typically 10,000–20,000 words) may be submitted without an invitation.
+  - Single-anonymous review; ORCID iD needed; conflict of interest declared even when there is none; generative-AI use described in the Methods, a disclosure, or the Acknowledgements.
+  - Free-format first submission; TOC entry of 50–60 words plus an image; field checklists (battery, biomedical, machine learning, solar cell, supercapacitor) uploaded where they apply.
+  - Preprints allowed on non-profit servers (ChemRxiv, bioRxiv, arXiv), original submitted version only.
+- Open access is optional: the OnlineOpen page, read through a search rendering, showed USD 6,380; confirm before budgeting.
 - Re-check data-availability and characterization-reporting requirements; confirm device-testing expectations for the relevant application area.
-- Re-check competing-interests, funding, and AI-use disclosure requirements; confirm preprint policy (ChemRxiv/arXiv posting compatibility).
+- Include the required data availability statement and funding statement.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

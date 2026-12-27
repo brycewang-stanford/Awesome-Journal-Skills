@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: data engineering, database systems, data streams, graph data, cloud data management, and analytics systems.
 - Distinctive fingerprint for reviewer calibration: data, engineering, database, streams, graph, cloud, management, analytics, venue-specific, contribution, ieee-icde.
-- Official anchor domain: ieee-icde.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: ieee-icde.org for the series; each call is on `icdeYYYY.github.io`. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -65,9 +65,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://ieee-icde.org/
+- Official call: https://icde2027.github.io/cf-research-papers.html (depth-pack source map, verified 2026-11-24; re-read 2026-12-27); series home: https://ieee-icde.org/
+- Verified essentials for ICDE 2027 (Copenhagen, May 17-21, 2027), as of 2026-11-24; both research rounds (June 11 and November 11, 2026) have closed and no ICDE 2028 call is out:
+  - Research and Experiment, Analysis and Benchmark papers: at most 12 pages excluding references and the AI-generated content declaration; no appendix.
+  - Single-blind review with a rebuttal. Each round ends in Accept or Reject with no revision, and a rejected paper cannot return until a year after its previous submission date.
+  - Code, data and other artifacts are expected at an openly accessible URL, or an explanation; Experiment, Analysis and Benchmark papers must provide all artifacts, with no exceptions. ORCIDs for all authors; at most 5 research-track papers per author per round.
+- For the full workflow install `icde-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: Microsoft CMT for ICDE 2027. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -89,7 +94,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ICDE's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ICDE's bar, compare against `acm-sigmod-international-conference-on-management-of-data` / `international-conference-on-very-large-data-bases` / `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (mining methods). Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

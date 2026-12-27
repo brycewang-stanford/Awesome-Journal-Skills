@@ -9,7 +9,7 @@ description: Use when deciding which ceq-* sub-skill to invoke next, or when seq
 
 这是路由器，不替代任何专用 skill。它告诉你**当前阶段该用哪个 ceq-* skill**。
 
-默认假设：目标是国内最贴近国际主流范式的中文刊 CEQ（北大 CCER/NSD 主办，2001 年创办，2021 年起全年六期）。衡量标准是**可信识别 + 国际可对话**，方法规范性要求在国内经济学刊中最高。基础事实见 `resources/journal-profile.md`。
+默认假设：目标是国内最贴近国际主流范式的中文刊 CEQ（北京大学主办、CCER/NSD 创办，2001 年创刊，双月刊，2021 年起全年六期）。衡量标准是**可信识别 + 国际可对话**，方法规范性要求在国内经济学刊中最高。基础事实见 `resources/journal-profile.md`。
 
 ## 触发时机
 

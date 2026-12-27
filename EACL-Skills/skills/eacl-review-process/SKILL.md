@@ -26,15 +26,19 @@ the rebuttal should aim to shape it.
 
 ## Findings is a real outcome
 
-- **Findings of ACL: EACL** is archival, Anthology-published, and decided at commitment;
-  notification is simultaneous with the main track. A Findings offer is an acceptance, not a
+- **Findings of ACL: EACL** is archival, Anthology-published, and decided on committed papers by the
+  same PC decision as the main track (EACL 2027: 397 Main, 721 Findings, 634 rejected of 1761
+  committed). The EACL 2027 call does not say whether consideration is automatic (待核实), so read
+  the commitment form. A Findings offer is an acceptance, not a
   rejection — weigh it as such (see `eacl-topic-selection` for the accept-Findings calculus).
 
-## The single-cycle consequence for routing
+## The last-cycle consequence for routing
 
-- Because an edition like EACL 2027 draws from **one ARR cycle with no fallback**, a package that
-  misses commitment or is rejected cannot simply wait for "the next EACL cycle" — the next
-  opportunity is a **different conference**. Plan re-routing to a sibling *ACL venue (ACL, EMNLP,
+- EACL 2027 took commitments from the **August 2026 ARR cycle or any earlier one**, but no later
+  cycle. A paper with a full set of earlier ARR reviews could commit without a new review round; a
+  package that missed commitment or was rejected cannot wait for "the next EACL cycle" — the next
+  opportunity is a **different conference**. ARR lets a paper commit within 6 months of its
+  meta-review release; after that it needs a new review. Plan re-routing to a sibling *ACL venue (ACL, EMNLP,
   NAACL, AACL) as a first-class option, carrying the ARR reviews forward.
 
 ## Confidentiality and conduct

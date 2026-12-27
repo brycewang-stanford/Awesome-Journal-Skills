@@ -47,7 +47,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What PETS is.** The **Privacy Enhancing Technologies Symposium**, publishing in **PoPETs (Proceedings on Privacy Enhancing Technologies)** — privacy as the defining topic.
+- **What PETS is.** The **Privacy Enhancing Technologies Symposium**, publishing in **PoPETs (Proceedings on Privacy Enhancing Technologies)**, a self-published open-access journal with four submission deadlines a year — privacy as the defining topic.
 - **vs ESORICS.** ESORICS is broad European security (Springer LNCS); bring privacy-technology contributions here, general security there.
 - **vs ACSAC.** ACSAC is applied security; PETS is privacy-research-specific with its own rolling-issue model.
 
@@ -75,9 +75,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://petsymposium.org/
+- Official call and author guidelines: https://petsymposium.org/cfp27.php and https://petsymposium.org/authors-2027.php (read 2026-12-27). PETS 2027, the 27th edition, is in Delft, July 19-24, 2027.
+- **Next deadline: Issue 4, February 28, 2027 (AoE, firm)**; rebuttal April 10-16; notification May 1, 2027. Papers rejected after review (Early Reject or Reject) must skip one full issue before resubmission.
+- **Length:** 12 pages for the main body, in the mandatory 2027 LaTeX template; references, appendices, and the three required sections (ethical considerations, open science, AI use) are extra. A Revise decision or acceptance allows 13.
+- **Scope gate:** the first page must state the relevance to real-world privacy applications; tests only on synthetic or non-privacy datasets such as MNIST need a marked paragraph explaining why they carry over.
+- **Review and fees:** double-blind; accept, revise (up to four months with a revision editor), or reject; 250-word rebuttal per review; at most four submissions per author per issue; no submission or publication charge. Reviews from an earlier rejection at any venue must be supplied; a summary of changes is mandatory for PoPETs resubmissions, and the author page is inconsistent on whether it is for papers rejected elsewhere, so include one.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current security-conference CFP, ethics/disclosure policy, artifact policy, and submission system.
+- Confirm the portal: https://submit.petsymposium.org/, named in the 2027 call.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

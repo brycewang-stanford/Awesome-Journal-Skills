@@ -7,7 +7,7 @@ description: Use when targeting Cancer Cell or deciding whether a cancer-biology
 
 ## Journal positioning
 
-Cancer Cell is Cell Press's flagship cancer-biology journal, publishing mechanistic studies that illuminate how tumors initiate, progress, resist therapy, or interact with the immune microenvironment — and that carry explicit translational or clinical relevance. The readership spans cancer biologists, oncologists, and physician-scientists, so a paper must deliver both mechanistic depth and a clear statement of why the finding matters for cancer biology or patient care. Descriptive oncology, biomarker discovery without mechanism, or purely clinical trial reporting do not belong here.
+Cancer Cell is Cell Press's flagship cancer-biology journal, publishing mechanistic studies that illuminate how tumors initiate, progress, resist therapy, or interact with the immune microenvironment — and that carry explicit translational or clinical relevance. The readership spans cancer biologists, oncologists, and physician-scientists, so a paper must deliver both mechanistic depth and a clear statement of why the finding matters for cancer biology or patient care. It also publishes clinical and translational work, including clinical trials that yield biological insight (aims page, seen only in search rendering: https://www.cell.com/cancer-cell/aims). Descriptive oncology and biomarker discovery without mechanism do not belong here.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Cell Press site or submission system.
 
@@ -38,22 +38,27 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- Cell Press format: structured abstract with a "significance" or "in brief" summary; title is declarative and mechanistic, not a question.
+- Cell Press format: an unstructured one-paragraph Summary, with Highlights and an eTOC blurb supplied at final submission; title is declarative and mechanistic, not a question.
 - STAR Methods section is mandatory and must be self-contained; key resources table (antibodies, cell lines, organisms, software, reagents) is a Cell Press standard.
 - Figures should narrate a coherent mechanistic story across panels; extended data or supplemental figures carry additional validation; the main figure pathway should be readable without the supplement.
 - The introduction positions the study against the current mechanistic understanding, not just citing incidence statistics; the final paragraph of the introduction should state the key advance clearly.
-- Significance/In Brief box: a brief plain-language paragraph summarizing the biological question, key findings, and translational relevance — re-check the current format and length requirements.
+- eTOC blurb (third person, at most 50 words) and 3–4 Highlights (at most 85 characters each) carry the plain-language statement of context and significance.
 - Data and code availability statement required; image quantification and source data for all graphs expected.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search "Cancer Cell author information" or "Cancer Cell submission guidelines" on the Cell Press / current-biology.com site and follow the live version.
-- Re-check current article types (Article vs. Short Article vs. Brief Communication), length and figure limits, and supplemental-information policy.
-- Confirm STAR Methods requirements and key resources table format for this submission cycle.
-- Re-check competing-interests declaration, funding, author-contribution statement, and AI-use disclosure requirements.
+- Official author guidelines: https://www.cell.com/cancer-cell/information-for-authors (facts below verified 2026-11-24 in the depth pack's source map, partly through search rendering because cell.com refuses automated reads).
+- Verified essentials, as of that date:
+  - First submission is format-free (PDF or Word, under 20 MB in total), but the Declaration of Interests form is required from the start. The limits below apply at final submission.
+  - Articles up to 7,000 words, Reports up to 4,000 (STAR Methods and references excluded); up to 8 main figures and tables; Summary up to 150 words; title up to 145 characters. A square graphical abstract is also requested. Source: the final-file checklist, https://www.cell.com/pb-assets/journals/EM/MasterFFCs/CCELLFFC-1753703594713.pdf (read directly 2026-12-27).
+  - Single-anonymous review is the Cell Press standard; generative-AI use in writing needs its own declaration.
+  - Optional open access USD 10,400 excluding taxes; the subscription route has only color-figure charges.
+- For the full workflow install `cancer-cell-skills`.
+- Confirm the key resources table format for this submission cycle.
+- Re-check funding and author-contribution statement requirements.
 - Verify data/code/reagent deposition requirements (GEO for sequencing, PDB for structures, cell-line authentication).
-- Confirm the journal's preprint policy and open-access/license options.
+- Confirm the journal's preprint policy (not verified) and license options.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -71,14 +76,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Mechanism is proposed but evidence is indirect — no rescue, no orthogonal validation, correlation only.
 - Translational hook is absent or superficial: the introduction cites patient statistics, but no patient-derived data or clinical correlation appears in the study.
 - Study is entirely cell-line-based with no in vivo component and the biology could be addressed in vivo.
-- Clinical-trial or purely biomarker-discovery papers with no mechanistic content — better suited to JCO, JAMA Oncology, or Cancer Discovery's clinical track.
+- Clinical-trial or biomarker-discovery papers that yield no biological insight — better suited to JCO, JAMA Oncology, or another clinical oncology journal.
 
 ## Re-routing decision
 
 - Strong mechanistic story but less explicit translational angle → `cell` (if the advance is truly paradigm-shifting at the molecular level) or `molecular-cell` (if the mechanism is primarily molecular/structural).
-- High-impact translational or clinical-trial result with mechanistic context → `cancer-discovery` (AACR flagship, more clinical-translational latitude).
+- High-impact translational or clinical-trial result with mechanistic context → also consider `cancer-discovery` (AACR).
 - Mechanistic immunology of cancer → `immunity` or `nature-immunology` if immunology is the primary advance, not the cancer angle.
-- Solid mechanistic study below the Cancer Cell significance bar → `cell-reports`, `cancer-research`, or `oncogene`.
+- Solid mechanistic study below the Cancer Cell significance bar → Cell Reports, Cancer Research, or Oncogene.
 
 ## Output format
 

@@ -32,18 +32,18 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: signal processing, speech, audio, image, ML for signals, and communications signal methods.
 - Distinctive fingerprint for reviewer calibration: signal, processing, speech, audio, image, signals, communications, methods, venue-specific, contribution, ieeeicassp.
-- Official anchor domain: 2026.ieeeicassp.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: 2027.ieeeicassp.org (each edition has its own `YYYY.ieeeicassp.org` site). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
 - Use this profile only when the manuscript's central contribution is genuinely in signal
   processing and the author can say why ICASSP reviewers are the primary audience, not merely
   a convenient deadline.
-- Closest roster neighbors to compare before final routing: `ieee-conference-on-virtual-reality-
-  and-3d-user-interfaces` (IEEE VR), `international-conference-on-computational-linguistics`
-  (COLING), `acm-sigir-conference-on-human-information-interaction-and-retrieval` (CHIIR),
-  `acm-ieee-joint-conference-on-digital-libraries` (JCDL). Break ties by contribution type,
-  evidence shape, reviewer community, and the current official CFP from 2026.ieeeicassp.org.
+- Closest roster neighbors to compare before final routing: `interspeech` (Interspeech) and
+  `ieee-automatic-speech-recognition-and-understanding-workshop` (IEEE ASLI, formerly ASRU) for speech, and
+  `ieee-international-symposium-on-biomedical-imaging` (ISBI) for biomedical images. Break ties
+  by contribution type, evidence shape, reviewer community, and the current official CFP from
+  2027.ieeeicassp.org.
 
 ## Method & evidence bar
 
@@ -70,9 +70,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://2026.ieeeicassp.org/
+- Official call: https://2027.ieeeicassp.org/call-for-papers/ ; paper kit: https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php (depth-pack source map, verified 2026-12-27).
+- Verified essentials for ICASSP 2027 (Toronto, May 16-21, 2027), as of 2026-12-27; the paper deadline (September 23, 2026) has passed and no ICASSP 2028 call is out:
+  - Length: 4 pages with figures and references, plus an optional 5th page that may hold only references, funding acknowledgements and the ethics statement. Abstract about 100-150 words, up to 5 index terms.
+  - Single-anonymous review: author names stay on the PDF. Optional rebuttal, read by the chairs and not by the original reviewers. Every author needs an ORCID iD.
+  - Required in the paper even when there is nothing to declare: a conflict-of-interest statement and a "Compliance with Ethical Standards" section. AI-generated content is disclosed in the acknowledgments.
+  - At most 9 submitted papers per author; an author registers by February 10, 2027 and presents in person.
+- For the full workflow install `icassp-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: the CMS portal at cmsworkshops.com for ICASSP 2027. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -94,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ICASSP's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ICASSP's bar, compare against `interspeech` for speech work, or `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` for general ML methods. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

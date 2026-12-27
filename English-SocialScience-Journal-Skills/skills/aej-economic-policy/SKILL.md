@@ -1,6 +1,6 @@
 ---
 name: aej-economic-policy
-description: Use when targeting American Economic Journal: Economic Policy or deciding whether a policy-relevant applied economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: "Use when targeting American Economic Journal: Economic Policy or deciding whether a policy-relevant applied economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics."
 ---
 
 # American Economic Journal: Economic Policy (aej-economic-policy)
@@ -9,7 +9,7 @@ description: Use when targeting American Economic Journal: Economic Policy or de
 
 AEJ: Economic Policy is the American Economic Association's field home for policy-relevant applied economics one tier below AER's general-interest bar. It publishes credible evaluations of public, health, education, environmental, and tax/transfer policy — work where the identification is sound and the magnitudes speak directly to a policy question. The contribution is the policy lesson backed by clean causal evidence; this is the home for excellent policy-evaluation papers that are narrower than an AER general-interest swing.
 
-This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the editorial-manager submission system.
+This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the ScholarOne submission system.
 
 ## When to trigger
 
@@ -22,7 +22,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Public economics and the design/evaluation of taxes, transfers, social insurance, and public programs.
 - Health, education, and environmental/energy policy evaluation with credible identification.
-- Regulation, market design in the public interest, and the distributional and welfare consequences of policy.
+- Regulation, market design in the public interest, and the distributional and welfare consequences of policy; the journal also names urban and regional economics, law and economics, and political institutions.
 - Applied work where the policy question and its quantitative answer are the contribution, not a methodological novelty.
 
 ## Method & evidence bar
@@ -36,14 +36,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the policy question, the identification, the headline effect and its policy-relevant magnitude, and the lesson for policy design.
 - Lead with the design and the policy-relevant estimate; develop welfare/distributional implications and mechanisms as support, with secondary analyses in an online appendix.
-- AEJ uses an unstructured abstract and JEL codes; robustness and supplementary tables belong in the appendix.
+- The abstract is capped at 100 words, and the AEA Style Guide (optional at submission, required once accepted) wants standard errors in parentheses and no significance asterisks; robustness and supplementary tables belong in the appendix.
 - Exhibits should report magnitudes in interpretable units and connect estimates to the policy counterfactual.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "AEJ: Economic Policy submission guidelines" and the AEA "Data and Code Availability Policy," and follow the current versions.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and figure/table standards on the editorial-manager system.
+- Official author guidelines: https://www.aeaweb.org/journals/pol/submissions (read 2026-11-24, as recorded in the depth pack's source map).
+- Data and code policy: https://www.aeaweb.org/journals/data/data-code-policy.
+- Verified essentials, as of that date:
+  - Every manuscript must be anonymized, because the AEA is running a three-year trial of author-anonymized review: title and abstract on page 1, with names, affiliations, and acknowledgements in a separate "title page" PDF. The editorial-policy page still describes single-blind review.
+  - Abstract at most 100 words. Strongly recommended maximum of 40 pages at 11-point or 45 pages at 12-point (1.5 spacing, 1-inch margins), including figures, tables, references, and appendices.
+  - Submission fee: AEA members USD 200 / 100 / 0, nonmembers USD 300 / 200 / 0 (high- / middle- / low-income country), with 50 percent refunded if rejected without review; USD 15 per typeset page on publication.
+  - A Disclosure Statement PDF from each author, or the paper is not reviewed. AI use is described at submission; field experiments need an AEA RCT Registry number.
+- For the full workflow install `aej-economic-policy-skills`.
+- Re-check the fee tier, anonymization rules, and exhibit standards. The AEA pages read do not mention JEL codes; the ScholarOne form may still ask for them.
 - Re-check the current data/code deposit and verification workflow (openICPSR / AEA Data Editor), and for experiments any pre-registration / pre-analysis-plan expectations — enforced before acceptance.
 - If the live official instructions conflict with this skill, the official instructions win.
 

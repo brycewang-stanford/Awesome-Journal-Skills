@@ -77,8 +77,17 @@ author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and SCCM anchors,
   then cite the current Critical Care Medicine page you checked.
-- Search the live site for "Critical Care Medicine SCCM instructions for authors" and follow
-  the current version.
+- Official author guidelines: https://journals.lww.com/ccmjournal/Pages/informationforauthors.aspx
+  (live page not opened; read in an archive snapshot of 2026-05-03, whose text is marked updated
+  April 4, 2025).
+- Verified essentials, as of that snapshot:
+  - Clinical or Laboratory Investigation: 3,000 words, 50 references, 6 tables/figures; structured
+    abstract of up to 300 words (Objective, Design, Setting, Patients/Subjects, Interventions,
+    Measurements and Main Results, Conclusions). Research Report: 1,500 words, 10 references.
+  - Key Points (Question, Findings, Meaning; about 100 words) and a 280-character summary are required.
+  - Single-blinded review; completed CONSORT, STROBE, PRISMA, ARRIVE, or TRIPOD checklist as the
+    first item of the supplement.
+  - Emailed presubmission consultation (about 150 words) is encouraged when fit is unclear.
 - Re-check article types, abstract and key-points format, and word/figure/reference limits.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/ARRIVE),
   data/code-availability, and protocol/SAP submission.

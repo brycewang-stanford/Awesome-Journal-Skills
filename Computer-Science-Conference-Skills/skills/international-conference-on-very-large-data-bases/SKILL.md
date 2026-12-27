@@ -16,7 +16,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names VLDB / International Conference on Very Large Data Bases as the target venue.
 - A manuscript in database systems needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, author-identification (single-blind), artifact, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
@@ -71,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.vldb.org/
+- Official guidelines: https://www.vldb.org/2027/submission-guidelines.html (facts below from the `vldb-skills` source map, verified 2026-11-24). Series page: https://www.vldb.org/
+- **PVLDB Volume 20 / VLDB 2027** (Athens, August 23-27, 2027): papers go to PVLDB, not to the conference. Deadlines fall on the 1st of each month at 5:00 PM Pacific, with a mandatory abstract by the 25th of the month before; the last Volume 20 deadline is March 1, 2027. Volume 21 rules were not yet published.
+- **Review is single-blind:** names and affiliations must appear on the first page.
+- **Length, excluding references:** Regular Research and Experiment, Analysis & Benchmark 12 pages, Scalable Data Science 8, Vision 6; appendices and acknowledgements count. PVLDB template is mandatory.
+- **Outcomes:** accept, one-shot revision (up to 2.5 months), or reject with a 12-month resubmission embargo. Supplemental material is mandatory unless its absence is reasonably explained, with no exception for Experiment, Analysis & Benchmark papers; at most two submissions per author per month and twelve per volume.
+- For the full workflow install `vldb-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: Microsoft CMT, one site per PVLDB volume.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -82,7 +87,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at VLDB, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle database flagship papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper satisfies the current official template, single-blind author block, ethics, artifact, and rebuttal requirements.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -90,12 +95,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Benchmark gains with no explanation of why the method generalizes.
 - Theory result whose significance is unclear outside a narrow variant.
 - Missing implementation details or proof gaps in the central claim.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- Formatting, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving VLDB reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses VLDB's bar, compare against `acm-sigmod-international-conference-on-management-of-data` / `ieee-international-conference-on-data-engineering` / `acm-symposium-on-theory-of-computing` / `ieee-symposium-on-foundations-of-computer-science`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses VLDB's bar, compare against `acm-sigmod-international-conference-on-management-of-data` / `ieee-international-conference-on-data-engineering` / `acm-international-conference-on-information-and-knowledge-management` / `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

@@ -36,15 +36,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the institutional/organizational question, the model or data, the approach, and the headline result early, and explains the law-economics-organization contribution.
 - Position against the relevant positive-political-theory / organizational-economics literature; relate the model or design to the institutional setting explicitly.
-- Uses an unstructured abstract; an appendix carries proofs, derivations, institutional detail, and robustness.
+- The abstract is capped at 150 words; an appendix carries proofs, derivations, institutional detail, and robustness.
 - Propositions and exhibits should be self-contained; the central result (model implication or credible effect) should be clearly stated.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Law, Economics, and Organization instructions for authors / submission guidelines" and follow the current Oxford University Press version.
-- Re-check formatting, abstract requirements, anonymization, and proof/appendix conventions on the submission system.
-- Re-check the current data and code availability / replication policy for empirical work.
+- Official author guidelines: https://academic.oup.com/jleo/pages/Submission_Online (facts below from the JLEO depth pack's source map, verified 2026-12-27; the live page refuses automated reads, so it was read as an archive snapshot of 2023-05-28 and cross-checked in search renderings of the current page).
+- Verified essentials, as of that date:
+  - Double-anonymized review (stated at https://academic.oup.com/jleo/pages/why-publish); submit a double-spaced PDF through Editorial Express (https://editorialexpress.com/jleo). The submission page gives no anonymization instructions, so strip identifying material yourself.
+  - Abstract of not more than 150 words; relevant JEL codes should be provided at submission. No manuscript length limit was found.
+  - USD 100 non-refundable submission fee for new manuscripts, except where all authors are from countries on OUP's lists A and B; none for invited revisions.
+  - Data, programs, and log files are a condition of publication for quantitative papers unless an exemption is granted; tell the editor at submission if data are proprietary or confidential, and name funding sources (or state none).
+- For the full workflow install `jleo-skills`.
+- Re-check formatting, any length limit, and proof/appendix conventions on the submission system.
+- Re-check the data and code policy: two passages on the page disagree on timing (before publication vs. within 3 years of publication), so plan for the stricter one.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

@@ -28,7 +28,8 @@ what that lane's standard evidence is:
 
 The Applied Research row is a track requirement, not a style preference: CIKM 2026's
 call demands substantiation by a system launch, data release, or equivalent
-practical evidence.
+practical evidence, and desk-rejects submissions without metrics on post-launch
+performance and usage (or tested only on synthetic data).
 
 ## Dataset strategy for a blended panel
 

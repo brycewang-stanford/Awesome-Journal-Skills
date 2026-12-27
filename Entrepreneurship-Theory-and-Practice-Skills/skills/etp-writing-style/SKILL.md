@@ -1,7 +1,6 @@
 ---
 name: etp-writing-style
-description: Use when the prose, abstract, or introduction of an Entrepreneurship Theory and Practice (ETP) manuscript does not land the journal's theory-and-practice voice.
-Polishes the writing; it does not build the contribution (etp-contribution-framing) or run the submission preflight (etp-submission).
+description: Use when the prose, abstract, or introduction of an Entrepreneurship Theory and Practice (ETP) manuscript does not land the journal's theory-and-practice voice. Polishes the writing; it does not build the contribution (etp-contribution-framing) or run the submission preflight (etp-submission).
 ---
 
 # Writing Style (etp-writing-style)

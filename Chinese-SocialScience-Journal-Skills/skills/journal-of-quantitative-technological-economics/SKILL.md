@@ -42,15 +42,17 @@ description: Use when targeting 《数量经济技术经济研究》(The Journal
 ## 路由防误投
 
 - 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《数量经济技术经济研究》 作为首选。
-- 相近 profile 先比较：`journal-of-management-sciences-china`（《管理科学学报》） / `journal-of-public-management`（《公共管理学报》） / `journal-of-shanghai-university-of-finance-and-economics`（《上海财经大学学报》） / `journal-of-shanxi-university-of-finance-and-economics`（《山西财经大学学报》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`economic-research`（《经济研究》） / `china-industrial-economics`（《中国工业经济》） / `journal-of-management-sciences-china`（《管理科学学报》） / `macroeconomics`（《宏观经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 检索“《数量经济技术经济研究》 投稿须知 / 征稿简则 / 作者指南”，以官网、主办单位页面、采编系统或期刊官方 CNKI 页面为准
-- 核对是否要求匿名正文、作者信息页、基金信息单列、摘要/关键词/JEL 或中图分类号、图表/参考文献格式
-- 核对是否有数据、程序、补充材料、版权协议、不收费声明或特殊栏目要求
+- 官方投稿须知：https://www.jqte.net/sljjjsjjyj/ch/first_menu.aspx?parent_id=20121231100350001 （2026-12-27 连同首页“常用下载”所挂《体例（定稿）》《数据公开体例》直接读取，与深度包来源表一致）。
+- 截至该日已核实：至少两位匿名评审专家，但稿件题目下须署作者姓名和单位；作者不超过四位；中文题目一般不超过 20 字。
+- 摘要不超过 500 字，关键词不超过 5 个，中图分类号一个，JEL 至少两个，英文 Summary 600–800 词。文末须有政策建议：须知写不少于 1000 字（纯方法类除外），体例写不少于 1200 字，按较严者准备。
+- 论文附录、数据、程序公开刊发，录用后一周内提交，初投时不要求。全文字数、收费与 AI 政策官网未列。
+- 完整投稿流程请安装 `journal-of-quantitative-and-technological-economics-skills`。
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检

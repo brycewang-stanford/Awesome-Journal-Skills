@@ -1,13 +1,13 @@
 ---
 name: scientific-management-research
-description: Use when targeting 《科学管理研究》(Scientific Management Research — 内蒙古自治区软科学研究会主办的科学管理/科技政策双月刊) or deciding whether a Chinese S&T-management/policy manuscript fits this venue. Encodes the journal's fit, framing, bilingual abstract house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《科学管理研究》(Scientific Management Research — 内蒙古自治区软科学研究会主办的科学管理/科技政策双月刊) or deciding whether a Chinese S&T-management/policy manuscript fits this venue. Encodes the journal's fit, framing, official CNKI portal and unverified-limits warning, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《科学管理研究》投稿（scientific-management-research）
 
 ## 期刊定位
 
-《科学管理研究》由**内蒙古自治区科学技术厅主管，内蒙古自治区软科学研究会主办**，**双月刊**。它是科学管理与科技政策综合刊，适合**创新管理、科技政策评价、区域科技、企业研发、成果转化与人才管理**等选题。相对偏国家战略的《中国软科学》与偏理论的《科学学研究》，本刊对区域/应用落点更包容，但仍要求选题新颖、论据可靠、体例规范。
+《科学管理研究》由**内蒙古自治区软科学研究会主办**，1981 年创刊，**双月刊**。它是科学管理与科技政策综合刊，适合**创新管理、科技政策评价、区域科技、企业研发、成果转化与人才管理**等选题。相对偏国家战略的《中国软科学》与偏理论的《科学学研究》，本刊对区域/应用落点更包容，但仍要求选题新颖、论据可靠、体例规范。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -18,16 +18,12 @@ description: Use when targeting 《科学管理研究》(Scientific Management R
 - 需要把一篇通用中文经管稿改写成《科学管理研究》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，读自该刊知网采编平台；以编辑部最新稿约为准）
 
-- **主管/主办**：内蒙古自治区科学技术厅主管；内蒙古自治区软科学研究会主办；**双月刊**。
-- **题目**：中英文标题**不超过 20 字**。
-- **摘要**：中英文摘要一般 **100–200 字**。
-- **关键词**：中英文关键词一般 **3–5 个**。
-- **结构要件**：中英文署名、中英文作者单位（含全称与所在地）、图表清晰、数据准确；稿件不得泄露国家机密。
-- **投稿/联系**：编辑部地址呼和浩特市新城西街总局街 3 号科技大厦 B 座 305 室；官网入口 kxglyj.mqikan.com 可查最新稿约。
-- **审稿周期**：约 **1–3 个月**（以编辑部最新通知为准）。
-- 上述数值与流程以官网最新《投稿须知》为准。
+- **主办**：内蒙古自治区软科学研究会；**1981 年**创刊，**双月刊**；CN 15-1103/G3，ISSN 1004-115X。主管单位（旧记录为内蒙古自治区科学技术厅）平台页未列，未核实。
+- **题目、摘要、关键词、篇幅、费用**：平台的“投稿指南”“上传稿件注意事项”“汇款注意事项”页均显示“建设中”，**没有可核实的官方数值**；网上流传的字数要求多出自代投网站，不要采用。
+- **投稿/联系**：知网采编平台 https://kxgy.cbpt.cnki.net/portal 的“作者投稿入口”；平台所列地址为呼和浩特市新城西街 47 号汇通饭店 316 室。kxglyj.mqikan.com 不是官网，勿用于投稿。
+- **审稿周期**：未核实，向编辑部确认。
 
 ## 选题偏好
 
@@ -56,9 +52,8 @@ description: Use when targeting 《科学管理研究》(Scientific Management R
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
-- 检索“《科学管理研究》 投稿须知 / 征稿简则 / 作者指南”，以官网采编系统最新页面为准；不要沿用二手代投网站格式。
-- 核对：题目≤20 字、中英文摘要 100–200 字、关键词 3–5 个、中英文署名与单位、图表数据、保密审查、版权与收录授权。
-- 再次确认审稿周期与投稿入口（上面数值可能随官网更新而变化）。
+- 官方采编平台：https://kxgy.cbpt.cnki.net/portal （2026-12-27 读取）；投稿指南页：https://kxgy.cbpt.cnki.net/portal/journal/portal/client/news/KXGY_0a96be87-490b-49ff-90aa-bee7b5d1b2cc （当日内容为“建设中”）。不要沿用二手代投网站格式。
+- 截至该日已核实：主办单位、双月刊、刊号与投稿平台。篇幅、摘要、关键词、匿名要求和费用**均未核实**，投稿前向编辑部索取现行稿约，或对照近期刊出论文的体例。
 - 若本 skill 与最新官方要求冲突，以官方要求为准。
 
 ## 投稿前自检
@@ -66,7 +61,7 @@ description: Use when targeting 《科学管理研究》(Scientific Management R
 - [ ] 一句话说明为什么这篇稿件属于《科学管理研究》的核心读者范围
 - [ ] 引言前 3 段已出现本刊关心的问题层级、理论/机制和主要证据
 - [ ] 文献综述至少对话 2-3 篇本刊或同层级中文期刊近年同主题文章
-- [ ] 题目≤20 字、中英文摘要 100–200 字、关键词 3–5 个、中英文署名与单位已按官方稿约复核
+- [ ] 题目、摘要、关键词、署名与单位已按编辑部提供的现行稿约复核
 - [ ] 政策/管理启示从本文证据推出，而不是泛泛口号
 
 ## 高频拒稿雷区

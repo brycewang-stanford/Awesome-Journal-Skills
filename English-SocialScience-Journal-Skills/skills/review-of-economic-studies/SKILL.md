@@ -36,15 +36,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the question, the novel contribution, the approach, and the result, and makes the case that the advance is new relative to the frontier.
 - Lead with what is new — model, method, or result — and let the rest of the paper establish it rigorously.
-- REStud uses an unstructured abstract and JEL codes; proofs, derivations, robustness, and secondary analyses move to appendices and online supplements.
+- REStud asks for a short abstract, keywords, and JEL codes. Appendices count toward the page limit; the separate online appendix is for results and robustness that are not central to the paper. Proofs of key results, or at least a sketch of the argument, belong in the main paper.
 - Exhibits and propositions should be self-contained; the central new result should be legible on its own.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Review of Economic Studies submission guidelines" / "information for authors" and the data and code availability policy, and follow the current OUP / editorial versions.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and figure/table standards on the submission system.
-- Re-check the current data/code deposit and replication-verification workflow — confirm it is enforced before acceptance.
+- Official author guidelines: https://www.restud.com/submissions/ (read 2026-12-27). JEL rule: https://academic.oup.com/restud/pages/general_instructions (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Under 45 pages including title page, tables, figures, references, and appendices (1.5 spacing, 12-point font); online appendix of at most 30 pages.
+  - Abstract of at most 150 words, plus keywords; JEL codes are given at submission.
+  - The title page lists author names and affiliations, so do not anonymize; the page does not name a review mode.
+  - Submission fee US$250, or US$150 if every author is a student, within six years of the PhD, or resident in a low- or middle-income economy; it is due even without external review, and again on a reject-and-resubmit but not on other resubmissions.
+  - Accepted papers pass a Data Editor check before publication; request any data or code exemption in the cover letter at first submission.
+- For the full workflow install `restud-skills`.
+- Re-check fees, the page limit, and the data policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -67,7 +73,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - More technical / formal than topical → `econometrica` (theorem or new estimator with full proofs); general theory → `journal-of-economic-theory`.
 - General-interest empirical importance → `american-economic-review`, `quarterly-journal-of-economics`, or `journal-of-political-economy`.
 - Excellent but narrower applied micro → `aej-applied-economics` or `review-of-economics-and-statistics`; micro theory → `aej-microeconomics`.
-- Macro/growth/dynamics → `aej-macroeconomics`; one crisp single-result idea → `aer-insights`.
+- Macro/growth/dynamics → `aej-macroeconomics`; one crisp single-result idea → `aer-insights`, or the sibling REStud: Insights (open access, short papers, up-or-out decisions, its own US$250 / US$150 submission fee; https://www.restud.com/restud-insights/submissions/, read 2026-12-27).
 
 ## Output format
 
@@ -77,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the novelty + rigor clear REStud's frontier bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / fee / JEL / data-code policy / exhibits>
+[Official items to re-check] <submission system / fee tier / page limit / JEL and keywords / data-code policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《经济学(季刊)》 (China Economic Quarterly, CEQ)** — the Peking University / CCER (now National School of Development) journal that sits **closest to international top-field economics standards** among Chinese-language outlets (founded 2001; six issues per year since 2021; ISSN 2095-1086; CN 11-6010/F).
+Agent skill stack for manuscripts targeted at **《经济学(季刊)》 (China Economic Quarterly, CEQ)** — the journal sponsored by Peking University under the Ministry of Education and founded by its CCER (now National School of Development), which sits **closest to international top-field economics standards** among Chinese-language outlets (founded 2001; bimonthly, six issues per year since 2021; ISSN 2095-1086; CN 11-6010/F).
 
 This repository is opinionated. It is **not** a generic econometrics toolbox. It is a **CEQ-specific** stack built around the journal's defining bar: **credible identification + international legibility over everything else.** CEQ is the strictest Chinese economics journal on methodology, and the least tolerant of policy sloganeering.
 
@@ -33,6 +33,7 @@ CEQ imposes constraints that differ from sibling Chinese econ journals (经济�
 | Exhibits | Figures over tables (event-study / bin-scatter) | Table-only results under-sell the design |
 | Abstract | English abstract ≤ 100 words, must read to field peers | Many readers only read the English abstract + figures |
 | Citations | In-text author-date (页内夹注), 3 JEL codes | Footnote-style citation is off-format |
+| AI disclosure | The journal's AI-use form is required (notice of 2026-03-26) | Stand-alone form shown to editors and referees, not published; the site does not say when or how to hand it in |
 
 ---
 

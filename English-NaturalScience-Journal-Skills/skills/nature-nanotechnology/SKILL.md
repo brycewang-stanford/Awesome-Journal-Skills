@@ -30,23 +30,28 @@ Nature Nanotechnology publishes papers that represent a significant conceptual a
 - The conceptual advance must be clearly identifiable: a paper that improves device efficiency by a factor without revealing a new principle will not clear the bar.
 - Direct nanoscale characterization at the relevant length scale is mandatory; ensemble-averaged measurements that do not isolate the nanoscale mechanism are insufficient.
 - For functional claims, the demonstration must be compelling and statistically supported; single-device or single-particle demonstrations require rigorous statistical treatment across multiple independently prepared samples.
-- Theoretical/computational work must be directly coupled to experiment — either as the basis for a surprising experimental prediction that is verified, or as an explanation of an unexpected experimental observation.
-- Reproducibility: synthesis protocols and device fabrication must be described in sufficient detail for replication; Nature's reporting summary requirements apply.
+- Theoretical/computational work is in scope (the aims and scope page names computational work and simulations); it is strongest when tied to experiment, either as a prediction that is verified or as an explanation of an unexpected observation.
+- Reproducibility: synthesis protocols and device fabrication must be described in sufficient detail for replication; a Nature reporting summary applies to life-science work and to solar-cell and lasing claims.
 - Claims involving biomedical relevance require appropriate in-vivo or mechanistically validated in-vitro evidence — cell viability alone is insufficient for drug delivery claims.
 
 ## Structure & house style
 
-- Nature Nanotechnology publishes Articles and Letters (re-check current type options); both are short by disciplinary standards, with a large fraction of the evidence in Extended Data and Supplementary Information.
+- Primary-research types are Article and Analysis (which includes comparative studies); Letter is not on the content-types page. Both are short by disciplinary standards, with much of the evidence in Extended Data and Supplementary Information.
+- Articles use 4 to 6 topical section headings (under 60 characters each); generic headings such as "Introduction", "Results", and "Discussion" are to be avoided, and the last heading should be "Conclusions".
 - The main text must be written for the broad nanoscience community, not for specialists: the significance of the advance must be intelligible to a physicist unfamiliar with the specific chemical system, and vice versa.
-- The introduction should state the conceptual gap in one or two paragraphs, the advance in one sentence, and reserve literature review for Supplementary Information.
-- Extended Data figures carry essential controls and supporting experiments; SI carries full methods and secondary data.
-- Nature's reporting summary (Methods) and data/code availability statement are required; re-check current policy for specific deposition requirements.
-- A "Significance statement" or equivalent plain-language summary may be required; re-check current editorial requirements.
+- The introduction should state the conceptual gap in one or two paragraphs, and the advance in one sentence, without an extended literature review.
+- Extended Data figures carry essential controls and supporting experiments; Methods (up to 3,000 additional words) appear online as part of the paper, not in the SI, which carries secondary data.
+- A data availability statement is required, and a code availability statement when custom code is central; the reporting summary is required for life-science work and, in the physical sciences, for solar cells and claims of lasing.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Nanotechnology author instructions" or "Nature Portfolio submission guidelines" and follow the current version.
+- Official author guidelines: https://www.nature.com/nnano/submission-guidelines (hub) and https://www.nature.com/nnano/content (content types and limits). nature.com returned HTTP 503 on 2026-12-27, so the pages below were read that day as archive snapshots.
+- Verified essentials (content types, snapshot 2025-12-27):
+  - Article and Analysis: main text up to 3,000 words excluding abstract, Methods, references, and legends; unreferenced abstract up to 150 words; up to 6 display items and 10 Extended Data items; Methods up to 3,000 additional words; about 50 references.
+  - Peer review: double-anonymized review is optional at submission (hub, snapshot 2025-12-27).
+  - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22): every original-research paper needs a data availability statement, plus a code availability statement when custom code is central; in the physical sciences a Reporting Summary is required only in specific areas (solar cells, claims of lasing); life-science work always needs one.
+  - Fees: hybrid. Primary research can go by the subscription route or gold open access with an APC (https://www.nature.com/nnano/our-publishing-models, snapshot 2026-12-18); Reviews and other non-primary types are subscription-only. The current APC amount was not verified; see https://www.nature.com/nnano/submission-guidelines/publishing-options.
 - Re-check article-type definitions, word/figure limits, Extended Data limits, and Supplementary Information scope.
 - Re-check the Nature reporting summary requirements (statistics, reproducibility, blinding, sample sizes, animal/human research).
 - Confirm data and code availability statement requirements and any deposition obligations for atomic coordinates, sequence data, or device fabrication files.
@@ -60,7 +65,7 @@ Nature Nanotechnology publishes papers that represent a significant conceptual a
 - [ ] The advance is framed as a new principle, new phenomenon, or new capability, not as an improved metric.
 - [ ] The paper is written for the full nanoscience community, not for a sub-specialty audience.
 - [ ] Direct nanoscale characterization supports every central claim; ensemble measurements are supplementary.
-- [ ] Extended Data and reporting summary are complete; reproducibility information is in the Methods.
+- [ ] Extended Data (and the reporting summary, if your topic requires one) are complete; reproducibility information is in the Methods.
 - [ ] Significance is genuinely at the Nature-portfolio tier, not a strong ACS Nano paper re-packaged.
 
 ## Common desk-reject triggers

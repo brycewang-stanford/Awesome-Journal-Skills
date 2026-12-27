@@ -30,21 +30,26 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The contribution is the theorem: results must be correct, rigorously proved, and non-trivial, with clearly stated assumptions and regularity conditions.
 - Generality and sharpness matter — weaker conditions, sharper rates, or more general processes than existing results.
 - Proofs are the heart of the paper and are expected to be complete and self-contained or fully referenced.
-- Empirical illustration and Monte Carlo are optional and secondary; they never substitute for the theory.
+- Empirical illustration and Monte Carlo are encouraged but not required (most regular articles include one, and editors or reviewers can ask for it); they never substitute for the theory.
 
 ## Structure & house style
 
 - The introduction should state the theoretical problem, the assumptions, the main result, and how it strengthens or generalizes existing theory.
 - Frame as a theory paper: theorems, lemmas, and proofs carry the contribution; applications are illustrative at most.
 - Use precise, standard mathematical notation and a clean theorem-proof structure; state conditions explicitly.
-- Relegate long proofs and technical lemmas to appendices; the main text should make the result and its significance clear.
+- Long proofs and technical lemmas can go to appendices, but appendices count toward the page limit and the journal wants the main paper, including all proofs, as self-contained as possible; the main text should make the result and its significance clear.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Econometric Theory submission guidelines / instructions for authors" and follow the current Cambridge University Press version.
-- Re-check length, abstract and JEL/keyword requirements, mathematical-notation and reference style, and anonymization expectations.
-- Re-check any supplementary-material policy for extended proofs and the data/code policy if an empirical illustration is included.
+- Official author guidelines: https://www.cambridge.org/core/journals/econometric-theory/information/author-instructions/preparing-your-materials (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Single-anonymous review: reviewers know the authors, so names stay on the title page.
+  - Regular Articles at most 50 pages including references, tables, figures and appendices (at least 11-pt font, 1.5 spacing, 1.25-inch margins); a longer paper needs the journal manager's approval before submission; Miscellanea are typically under 20 pages. Abstract at most 200 words; keywords required; APA references.
+  - Competing-interest and funding statements in the manuscript; AI use declared (minor language checks exempt); any supplementary material is submitted with the paper; papers with a simulation or application should give a URL to public code and data, which the editorial board may make a condition of publication.
+  - No submission fee is listed; gold open access is optional and paid. New submissions go through ScholarOne.
+- Not stated on the official pages: whether JEL codes are expected.
+- For the full workflow install `ectheory-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -76,6 +81,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is the core a correct, non-trivial theorem that clears this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / notation / JEL-keywords / supplementary proofs>
+[Official items to re-check] <ScholarOne portal / 50-page limit / keywords / declarations / supplementary proofs>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

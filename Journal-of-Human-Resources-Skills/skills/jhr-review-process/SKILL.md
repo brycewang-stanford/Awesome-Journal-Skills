@@ -14,7 +14,7 @@ description: Use when you need to understand and plan around the Journal of Huma
 
 ## How JHR review works (verified 2026-06-01)
 
-- **Single-anonymous (single-blind):** "Referees are anonymous, but author names are not kept from reviewers." The process is run by the **Editor (Anna Aizer, Brown; Michael Lovenheim, Cornell, from 2026-07-01)**, coeditors, and associate editors, with volunteer expert reviewers.
+- **Single-anonymous (single-blind):** "Referees are anonymous, but author names are not kept from reviewers." The process is run by the **Editor (Michael Lovenheim, Cornell, since 2026-07-01)**, coeditors, and associate editors, with volunteer expert reviewers.
 - **Fast desk-reject WITHOUT outside review.** Papers a handling editor/coeditor judges unlikely to survive review are **released quickly without being sent to referees**, at the editor's discretion. The **$175 fee does not guarantee outside review** and is **not refunded** for out-of-scope (management/personnel) papers — so the desk screen is the first real hurdle.
 - **Reconciliation requirement (distinctive):** manuscripts are judged partly on whether they **reconcile their results with prior published work** on the same topic. Authors **may be required to run comparative estimation** (re-estimate under the prior literature's spec/sample) and **present sensitivity tests**. Build this in before submitting, not after a referee demands it.
 - **Review-recycling shortcut (optional):** authors may **submit a prior journal's decision letter and referee reports**; JHR may use them — and may **contact the prior journal's editor or referees** — to speed review. Useful when a paper was close at another journal and the reports are constructive.

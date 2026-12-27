@@ -37,7 +37,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - ApJ full articles may be long; thoroughness is valued. Appendices carry supplementary derivations; online-only material carries large data tables.
-- ApJL articles are subject to a strict length limit (re-check current limit on the live site); conciseness is mandatory without sacrificing rigor.
+- ApJL articles are expected to be concise and most should stay within published guideline lengths, but AAS says these are no longer compulsory and longer papers are at the Scientific Editor's discretion.
 - Abstract is unstructured; it should summarise the observational/theoretical approach and the quantitative headline result.
 - A "facilities" keyword list and software/code citation section are standard community practice; re-check current AAS journal policy.
 - Machine-readable tables, data behind figures, and code repositories should be linked; re-check current data availability requirements.
@@ -45,9 +45,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Astrophysical Journal author instructions" or "AAS journals information for authors" and follow the current IOP/AAS version.
+- Official author guidelines: https://journals.aas.org/manuscript-preparation/ (the live site refuses automated reads; read 2026-12-27 from the archive snapshot of 2026-11-04). Scope and review policy: https://iopscience.iop.org/journal/0004-637X/page/about-the-journal (read live 2026-12-27).
+- Verified essentials, as of those dates:
+  - Abstract up to 250 words; line numbers required at submission and revision; AASTeX strongly encouraged, Word accepted; LLM use must be acknowledged and cited. No main-text limit is stated for ApJ.
+  - ApJL guideline lengths: 3,500 words of main text and 5 figures and tables combined (https://journals.aas.org/the-astrophysical-journal-letters/, snapshot of 2026-09-09).
+  - Usually one reviewer; dual-anonymous review is available if the authors ask for it.
+  - Fully open access, CC BY 4.0, authors keep copyright. 2026 ApJ charges: USD 1,425 (up to 30 digital quanta), 3,162 (31-50), 5,581 (51-100), with a listed long-article surcharge of 250 above 100; ApJL 2,978 (up to 40), with a surcharge of 450 above 40 (https://journals.aas.org/article-charges-and-copyright/, snapshot of 2026-12-20).
 - Confirm which article type applies: ApJ Article, ApJL Letter, or ApJS (Supplement Series) for large data products.
-- Re-check the current length limit for ApJL, abstract length, and figure/table policies.
 - Verify facilities list, software citations, data/code availability, and machine-readable table requirements.
 - Confirm author-contribution, competing-interests, and funding-acknowledgement requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -58,19 +62,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] Systematic uncertainties are characterised and the analysis is reproducible from the Methods description.
 - [ ] Data tables, code, and model outputs are linked or will be deposited; facilities and software are cited.
 - [ ] Abstract states the quantitative result, not just the topic.
-- [ ] For ApJL: manuscript fits within the current length limit and the cover letter articulates the urgency.
+- [ ] For ApJL: manuscript fits the guideline lengths, or the excess is justified, and the cover letter articulates the urgency.
 
 ## Common desk-reject triggers
 
-- An ApJL submission that exceeds the length limit or whose result is solid but not urgent enough to justify rapid publication.
+- An ApJL submission that runs well past the guideline lengths without justification, or whose result is solid but not urgent enough to justify rapid publication.
 - A paper with serious unaddressed systematics (e.g., uncalibrated photometry, unquantified selection effects) that makes the headline result unreliable.
 - A theoretical paper with no connection to observable predictions, appropriate instead for a pure-theory preprint archive with subsequent submission elsewhere.
-- A pipeline or data-release paper with no astrophysical analysis; those belong in ApJS or instrument-focused venues.
+- A thin pipeline or data-release paper with no demonstrated astrophysical use. Instrumentation, surveys, and software are within ApJ's stated scope, but a large data product may sit better in ApJS or `the-astronomical-journal`.
 - Results already superseded by published work, or where the claimed advance is incremental by ApJ community standards.
 
 ## Re-routing decision
 
 - Conceptual headline result with broad significance beyond astrophysics → `nature-astronomy` or Nature/Science.
+- Urgent, compact, broad-interest astrophysics → `astrophysical-journal-letters`.
+- Measurement-, survey-, or catalog-led observational work → `the-astronomical-journal`.
 - Large data releases or survey descriptions without deep per-object analysis → The Astrophysical Journal Supplement Series (ApJS).
 - Broad archival astronomy (especially non-US community, optical surveys, stellar/galactic) → `monthly-notices-of-the-royal-astronomical-society`.
 

@@ -44,7 +44,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **Sponsorship.** **SIAM**-sponsored data-mining conference; sibling to **IEEE ICDM** and **ACM KDD**.
+- **Sponsorship.** **SIAM**-sponsored data-mining conference (sponsored by the SIAM Activity Group on Data Science), with archival proceedings that SIAM also makes available on its website. SDM26 was held jointly with the SIAM imaging-science (IS26) and mathematics-of-data-science (MDS26) conferences; sibling to **IEEE ICDM** and **ACM KDD**.
 - **Center of gravity.** SIAM venues lean **methodological/algorithmic with an applied-math framing**; route theory-forward mining methods here and large-scale applied/industrial work to KDD.
 - **Routing.** Scope overlaps ICDM/KDD heavily — differentiate by **community and cycle**, not prestige.
 
@@ -72,9 +72,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.siam.org/conferences-events/
+- Official submission page: https://www.siam.org/conferences-events/siam-conferences/sdm26/submissions/ (SDM26; siam.org refuses automated reads, so this was read 2026-12-27 from the archive snapshot of 2026-03-31, and the conference page from the snapshot of 2026-12-06).
+- Verified for SDM26 only (Salt Lake City, November 19-20, 2026), which has met; its deadlines were April 10 (abstract, required) and April 17, 2026 (paper). No SDM27 page or call was found, so do not project these dates:
+  - At most 8 pages including all text and figures; references and appendices are unlimited but may not be reviewed. US Letter, LaTeX with SIAM's double-column macro; other macros are not accepted.
+  - Review is **triple blind**; a violation of the blind policy is rejected without review. arXiv postings are allowed; parallel submission is not.
+  - LLMs may edit or polish text; their use must be disclosed in the submission form, and described in the paper when they are part of the method.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: SDM26 used OpenReview; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

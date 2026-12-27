@@ -12,7 +12,7 @@ accepted papers arrive through it.
 
 ## The five scored criteria
 
-The ICSE 2028 call (read 2026-11-24) evaluates each paper on:
+The ICSE 2028 call (read 2026-12-27) evaluates each paper on:
 
 1. **Novelty** — originality of solutions, problem formulations, methodologies,
    theories, or evaluations relative to the state of the art.
@@ -37,12 +37,12 @@ tells you whether the cure is new evidence, new framing, or new packaging;
 
 | Stage (2028 cycle) | Date | What happens |
 |---|---|---|
-| Submission closes | Jul 1, 2027 AoE | Automatic assignment (no bidding), checked by the chairs |
+| Submission closes | Jun 30, 2027 AoE | Automatic assignment (no bidding), checked by the chairs |
 | Early rejection | Before the response | Papers with all-negative initial reviews are rejected |
-| Author response | Sep 24–26, 2027 | Three days; authors see reviews and reply (format 待核实) |
-| First decisions | Oct 21, 2027 | Accept / Major Revision / Reject |
-| Revision due | Nov 18, 2027 | Revised paper, latexdiff copy, and "Author Response" document |
-| Final MR decisions | Dec 19, 2027 | Accept or Reject, no second revision |
+| Author response | Sep 28 – Oct 1, 2027 | Posted as three days; authors see reviews and reply (format 待核实) |
+| First decisions | Oct 22, 2027 | Accept / Major Revision / Reject |
+| Revision due | Nov 19, 2027 | Revised paper, latexdiff copy, and "Author Response" document |
+| Final MR decisions | Dec 20, 2027 | Accept or Reject, no second revision |
 | Conference | Apr 29 – May 7, 2028 | Waikoloa, Hawaii; main conference May 3–5 |
 
 Two consequences. First, a Major Revision gives you roughly **four weeks** to
@@ -64,7 +64,8 @@ no baseline), because the process is built to reward repairable papers.
 ## Who reads you
 
 Reviews come from a large research-track Program Committee working
-double-anonymously, organized by area chairs across nine research areas. In
+double-anonymously, organized by area chairs across eight research areas
+(authors choose one, optionally a second). In
 2028 the PC is augmented by **reciprocal reviewers** — each submission
 nominates one qualified potential reviewer, and approved nominees may be
 assigned papers. ICSE also runs a Shadow PC in some years (2027 posted one;

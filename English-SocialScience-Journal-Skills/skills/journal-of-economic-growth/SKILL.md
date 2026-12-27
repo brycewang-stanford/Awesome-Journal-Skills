@@ -23,7 +23,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Growth theory: endogenous growth, human-capital and technology models, unified growth theory linking demographic transition, fertility, and takeoff.
 - Cross-country growth empirics and the long-run determinants of development: geography, culture, institutions, colonial legacy, deep history.
 - Institutions, political economy, and persistence: how fundamentals shape comparative development over long horizons.
-- Long-run questions on inequality, demographics, innovation, and structural transformation framed as growth, not as short-run applied micro.
+- Long-run questions on inequality, demographics, innovation, and structural transformation framed as growth, not as short-run applied micro. Population-economics papers judged unsuitable may be transferred, with referee reports, to the Journal of Population Economics.
 
 ## Method & evidence bar
 
@@ -42,7 +42,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Economic Growth submission guidelines / instructions for authors" and follow the current Springer version, not a third-party broker's copy.
+- Official author guidelines: https://link.springer.com/journal/10887/submission-guidelines (verified 2026-12-27 in the depth pack's source map, from the archive snapshot of 2026-06-08; the live page was unavailable that day).
+- Verified essentials, as of that snapshot:
+  - Abstract 150-250 words; 4-6 keywords; JEL codes; APA 7 references; no length limit stated.
+  - A "Statements and Declarations" section with competing interests (papers without it are returned) and a data availability statement are required. Repository deposit is strongly encouraged, not required.
+  - LaTeX preferred, Word accepted; a paper without complete editable source files is not considered for review.
+  - Unresolved: a non-refundable US$100 submission fee appears in the December 2025 guidelines but not in the June 2026 copy, and a search rendering of the springer.com guidelines on 2026-12-27 still shows it. Budget for it and check the submission form. The peer-review blinding model could not be verified.
+- For the full workflow install `jeg-skills`.
 - Re-check formatting, abstract/JEL codes, reference style, the online-appendix policy, and the data & code availability requirements.
 - Re-check the current replication/data-deposit expectation and any structured-submission requirements on the editorial system.
 - If the live official instructions conflict with this skill, the official instructions win.

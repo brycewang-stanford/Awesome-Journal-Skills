@@ -40,15 +40,18 @@ This is the specialty-clinical sibling of [`English-NaturalScience-Journal-Skill
    (see `resources/official-source-map.md`), confirm the applicable reporting guideline
    (CONSORT/PRISMA/STROBE/STARD) and trial registration — the live page always wins.
 
-## Design rules (shared with the sibling bundles)
+## Design rules
 
-- **No volatile facts.** No impact factors, acceptance rates, ISSNs, exact limits, APC
-  amounts, or editor names.
+- **Volatile facts are dated and linked.** Word limits, display-item limits, and fees appear
+  with the official link and the date read (or the archive-snapshot date), and a profile says
+  when the live page could not be opened. Confirm every number before submitting.
+- **No rankings data.** No impact factors, ISSNs, editor names, or third-party acceptance
+  rates.
 - **No fabricated citations.** Literatures are referred to generically.
 - **No clinical advice.** These are venue-fit and house-style tools.
-- **Stable conventions only.** Durable structural facts (structured abstracts, the
-  evidence hierarchy, ICMJE trial-registration and authorship rules, the EQUATOR
-  reporting guidelines, society affiliations) are used where they help fit.
+- **Fit advice rests on stable conventions.** Structured abstracts, the evidence hierarchy,
+  ICMJE trial-registration and authorship rules, the EQUATOR reporting guidelines, and
+  society affiliations are used where they help fit.
 - **Official page wins.** If a live instruction conflicts with a skill, follow the
   official instruction.
 

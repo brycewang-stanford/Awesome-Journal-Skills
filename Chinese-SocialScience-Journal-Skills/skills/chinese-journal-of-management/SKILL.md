@@ -1,6 +1,6 @@
 ---
 name: chinese-journal-of-management
-description: Use when targeting 《管理学报》(Chinese Journal of Management — 华中科技大学主办、教育部主管的全国性管理学月刊, 2004 年创刊, 双向匿名审稿) or deciding whether a Chinese management manuscript fits this venue. Encodes the journal's fit, framing, double-blind review, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《管理学报》(Chinese Journal of Management — 华中科技大学主办、教育部主管的全国性管理学月刊, 2004 年创刊, 收取版面费) or deciding whether a Chinese management manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/reference house style, page-charge policy, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《管理学报》投稿（chinese-journal-of-management）
@@ -18,13 +18,14 @@ description: Use when targeting 《管理学报》(Chinese Journal of Management
 - 需要把一篇通用中文管理稿改写成《管理学报》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，读自官网投稿指南；以官网最新版本为准）
 
-- **主管/主办**：教育部主管；华中科技大学主办；2004 年创刊，管理学学术刊物。
-- **审稿**：实行**双向匿名审稿**；审稿周期一般约 **3 个月**，3 个月内未收到刊用意见可自行处理来稿（以官网为准）。
-- **费用**：据作者反馈存在审稿费与版面费（数额随年度调整），录用后寄样刊；**具体收费以编辑部最新说明为准，待核实**。
-- **参考文献**：同一文献再次引证时只标注责任者、题名、页码，出版信息可省略（关键词数量、摘要字数等格式细节以官网稿约为准，**待核实**）。
-- **投稿方式**：官网在线投稿系统（编辑部邮箱 glxb@foxmail.com、电话 027-87542154；具体投稿网址以最新官网为准）。
+- **主管/主办**：教育部主管；华中科技大学主办，38 所高校联合共办；2004 年 7 月创刊，**月刊**；ISSN 1672-884X，CN 42-1725/C。
+- **审稿**：编辑部一般在**两个月内**通知处理结果；**超过半年**未收到录用或退稿通知，作者可另行处理，但需通知编辑部。官网投稿指南**没有写明是否双向匿名**，且要求来稿有作者署名、附第一作者及导师简介，匿名要求以投稿系统提示为准。
+- **费用**：官网写明**收取版面费**（未列金额），未交费视为自动撤稿；刊出后付稿酬并赠样刊 1 册。审稿费官网未提。
+- **摘要/关键词**：中英文摘要，中文 **150–300 字**，第三人称；关键词 **3–8 个**，中英文对应；中图分类号 1–3 个。
+- **参考文献**：**顺序编码法**，按文内出现先后编号；责任者 3 名以内全列，超过 3 名列前三位后加"等"。
+- **投稿方式**：网刊系统在线投稿（官网入口 http://glxb.hust.edu.cn ，现跳转至 manu68.magtech.com.cn/glxb），不需另发邮件或寄打印稿；glxb@foxmail.com，027-87542154。
 
 ## 选题偏好
 
@@ -53,9 +54,13 @@ description: Use when targeting 《管理学报》(Chinese Journal of Management
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
-- 检索“《管理学报》 投稿须知 / 征稿简则”，以华中科技大学官网与在线投稿系统最新提示为准；切勿与新乡学院《管理学刊》或《中国管理科学》混淆，也不要沿用二手代投网站格式。
-- 核对：正文匿名要求、摘要字数与关键词数量、参考文献体例、图表/基金/作者信息单列、查重阈值、收费与样刊政策、版权协议。
-- 再次确认审稿系统入口与最新格式（上面数值可能随官网更新而变化）。
+- 官方投稿指南：https://manu68.magtech.com.cn/glxb/CN/column/column3.shtml （2026-12-27 读取，页面发布日期 2025-12-26）。
+- 截至该日已核实：
+  - 中文摘要 150–300 字；关键词 3–8 个；中图分类号 1–3 个；顺序编码参考文献
+  - 基金项目与批准号在文稿首页说明；曾在会议宣读、内部刊物刊出或以其他文种发表的，投稿时须说明
+  - 收版面费（金额未列）；全文字数上限、查重阈值、AI 政策在投稿指南中未写明
+- 切勿与新乡学院《管理学刊》或《中国管理科学》混淆，也不要沿用二手代投网站格式。
+- 向编辑部或投稿系统确认：是否需匿名正文、版面费金额、查重阈值、版权协议。
 - 若本 skill 与最新官方要求冲突，以官方要求为准。
 
 ## 投稿前自检
@@ -63,7 +68,7 @@ description: Use when targeting 《管理学报》(Chinese Journal of Management
 - [ ] 一句话说明为什么这篇稿件属于《管理学报》的核心读者范围
 - [ ] 已确认目标是华中科技大学《管理学报》，而非《管理学刊》/《中国管理科学》
 - [ ] 引言前 3 段已出现管理理论缺口、机制和主要证据
-- [ ] 正文已匿名；摘要、关键词、参考文献格式按最新官方稿约复核
+- [ ] 已确认是否需要匿名稿；摘要 150–300 字、关键词 3–8 个、中图分类号、顺序编码参考文献按官方投稿指南复核
 - [ ] 量表信效度 / 共同方法偏差已检验；中国情境已进入理论而非仅作样本来源
 
 ## 高频拒稿雷区

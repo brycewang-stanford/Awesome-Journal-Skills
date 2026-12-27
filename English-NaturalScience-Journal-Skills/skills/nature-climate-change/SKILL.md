@@ -7,7 +7,7 @@ description: Use when targeting Nature Climate Change or deciding whether a clim
 
 ## Journal positioning
 
-Nature Climate Change publishes research that advances understanding of the physical science, impacts, mitigation, adaptation, and policy dimensions of climate change — and is unique among Nature-portfolio journals in intentionally bridging natural science and social science under one editorial identity. A paper on climate model projections and a paper on farmer adaptation behavior both belong here if they are methodologically rigorous and have significance for understanding or responding to the climate challenge. The readership includes climate physicists, ecologists, economists, political scientists, and policymakers, so significance must be legible across this range. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Nature Portfolio site.
+Nature Climate Change publishes research that advances understanding of the physical science, impacts, mitigation, adaptation, and policy dimensions of climate change — and publishes original research across both the natural and the social sciences under one editorial identity. A paper on climate model projections and a paper on farmer adaptation behavior both belong here if they are methodologically rigorous and have significance for understanding or responding to the climate challenge. The readership includes climate physicists, ecologists, economists, political scientists, and policymakers, so significance must be legible across this range. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Nature Portfolio site.
 
 ## When to trigger
 
@@ -23,7 +23,7 @@ Nature Climate Change publishes research that advances understanding of the phys
 - Human and societal impacts: agriculture, water security, health, migration, infrastructure — when rigorously quantified and attributable to climate change, not just correlated with climate variables.
 - Mitigation: carbon pricing, renewable energy deployment, technological abatement pathways — when supported by quantitative modeling with transparent assumptions and policy relevance beyond a specific country or sector.
 - Adaptation: behavioral, institutional, or technological responses to climate change — when rigorously evaluated (not just proposed) with measurable outcomes and scalability addressed.
-- Paleoclimate when it constrains Earth-system sensitivity, demonstrates abrupt transition risk, or calibrates future projection uncertainty — not primarily archival record extension.
+- Paleoclimate only when it sheds significant new light on the nature, causes, or impacts of current climate change — the journal says it can consider no other palaeoclimate work.
 
 ## Method & evidence bar
 
@@ -36,18 +36,22 @@ Nature Climate Change publishes research that advances understanding of the phys
 
 ## Structure & house style
 
-- Nature Climate Change publishes Articles and Letters (re-check current type options on the live guide); format follows Nature-portfolio standards with Extended Data and Supplementary Information.
+- Original research appears as Articles, Analyses, Brief Communications, and Registered Reports; there is no Letter format. A systematic, replicable literature study counts as original research and goes in as an Article or Analysis, not a Review.
 - The introduction must establish climate significance for the full cross-disciplinary readership — physical scientists and social scientists alike must immediately grasp the importance without reading past the first paragraph.
 - The central advance must be stated in one sentence accessible to a non-specialist; the paper must resist framing that requires climate-model expertise to evaluate.
 - Extended Data carries essential supporting analyses, sensitivity tests, and additional regional breakdowns; SI carries full methods, data sources, model documentation, and code.
-- Nature's reporting summary and data/code availability statement are required; re-check current requirements for climate model output, observational data, and code deposition.
-- A plain-language summary or significance statement may be required; re-check current editorial requirements.
+- A data availability statement is required, plus a code availability statement when custom code is central; a Reporting Summary applies to life-science, behavioural/social, and ecology/environmental studies. The content-types page lists no significance statement or plain-language summary.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Climate Change author instructions" and follow the current Nature Portfolio version.
-- Re-check article-type definitions and word/figure/Extended Data limits.
+- Official author guidelines: https://www.nature.com/nclimate/submission-guidelines (hub) and https://www.nature.com/nclimate/content (content types). nature.com returned HTTP 503 on 2026-12-27, so the content-types page was read that day as an archive snapshot of 2026-09-25.
+- Verified essentials, as of that snapshot:
+  - Article and Analysis: main text up to 3,000 words (excluding abstract, online Methods, references, and legends); unreferenced abstract up to 150 words; up to 6 display items; about 50 references.
+  - Brief Communication: 1,000–1,500 words, abstract of 3 sentences up to 70 words, up to 2 display items. Registered Report (Stage 2): up to 3,000 words and 8 display items. Unsolicited Reviews, Perspectives, and Progress articles need a 1–2 page synopsis first.
+  - Hybrid journal: subscription route or gold open access. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850. A separate 2027 list exists but could not be opened, so check https://www.nature.com/nclimate/submission-guidelines/publishing-options for the current figure. Reviews and other non-primary types are subscription-only.
+  - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22; https://www.nature.com/nature-portfolio/editorial-policies/ai, snapshot 2026-12-03): every original-research paper needs a data availability statement, and a code availability statement if custom code is central; a Reporting Summary is required for life-science, behavioural/social, and ecology/environmental studies, and in physical sciences only for some topics (solar cells, claims of lasing); AI use beyond light language polishing or formatting help must be disclosed (extensive copy editing or writing support counts).
+- Re-check Extended Data limits, which the content-types page does not give.
 - Re-check Nature's reporting summary requirements (statistics, reproducibility, sample sizes, datasets, code).
 - Confirm data and code deposition requirements: climate model output (e.g., CMIP data nodes), observational datasets, and analysis code repositories.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure requirements.
@@ -79,7 +83,7 @@ Nature Climate Change publishes research that advances understanding of the phys
 - Sustainability and solutions orientation dominant → `nature-sustainability`.
 - Energy mitigation technology is the primary story → `nature-energy` or `joule`.
 - Environmental chemistry or biogeochemical cycle → `environmental-science-and-technology` or Global Biogeochemical Cycles.
-- Social-science framing without the physical-science anchor → Nature Human Behaviour or relevant social-science venues.
+- Social-science framing without the physical-science anchor → `nature-human-behaviour` or relevant social-science venues.
 
 ## Output format
 

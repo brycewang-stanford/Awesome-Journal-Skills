@@ -1,7 +1,7 @@
 # Reproducibility tooling pointer (EACL)
 
 An EACL paper's evidence travels twice: once as an anonymized archive attached to the
-August ARR cycle, and again as a public release after commitment. Both passes benefit from
+ARR submission, and again as a public release after commitment. Both passes benefit from
 the same lightweight, dependency-free scaffolding, so this pack does not ship its own copy —
 it borrows the repository-wide **ML-conference methods kit**. (That kit is unrelated to the
 Stata/econometrics library used by the economics journal packs in this repository.)
@@ -19,8 +19,8 @@ The kit sits three levels up, under `shared-resources/ml-conference-methods/`:
 
 Use the planner and matrix **before results exist**, during the design phase driven by
 `eacl-experiments`. Run the smoke checker on the archive you intend to attach to ARR, days
-before the single cycle deadline — never on deadline night, because there is no later cycle
-to absorb a surprise:
+before the ARR deadline — never on deadline night, because after an edition's last eligible
+cycle there is no later one to absorb a surprise:
 
 ```bash
 python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py /path/to/anonymous-supplement

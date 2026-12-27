@@ -8,8 +8,9 @@ description: Use when preparing an accepted ACL main-conference or Findings pape
 Use this after ACL (or Findings of ACL) acceptance. Camera-ready quality
 controls how the paper looks forever in the ACL Anthology, which is the
 permanent open-access record. For ACL 2026 the camera-ready deadline was
-April 19, 2026; for ACL 2027 it is still TBA (checked 2026-11-23) — confirm
-the current edition's date in the acceptance email before planning anything.
+April 19, 2026; for ACL 2027 it is **May 21, 2027** (11:59 pm AoE), two weeks after
+the May 7 notification and the same day as the withdrawal deadline (verified
+2026-12-27) — confirm it in the acceptance email before planning anything.
 
 ## The extra page and what it is for
 
@@ -28,8 +29,10 @@ the current edition's date in the acceptance email before planning anything.
   self-citations ("Smith showed") back to natural first person where clearer.
 - Replace anonymous supplement links with the permanent public repository,
   dataset page, or model card; test every URL logged out.
-- Add the funding and AI-assistance acknowledgements: ACL policy requires
-  generative-AI use beyond polishing to be disclosed, with details in the
+- Add the people and funding acknowledgements, and carry over the AI-assistance
+  disclosure that was already allowed in the review version: ACL policy requires
+  generative-AI use to be disclosed (only proofreading tools such as grammar or spell
+  checkers and predictive keyboards are exempt), with details in the
   Acknowledgements matching your Responsible NLP checklist answers.
 
 ## Anthology-facing metadata

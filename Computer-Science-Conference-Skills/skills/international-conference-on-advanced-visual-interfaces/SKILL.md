@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat AVI as a visual interfaces venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: visual interaction, information interfaces, interactive visualization, multimodal interfaces, and design tools.
-- Distinctive fingerprint for reviewer calibration: visual, interaction, information, interfaces, interactive, visualization, multimodal, design, tools, venue-specific, contribution, avi-conference.
-- Official anchor domain: avi-conference.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: visual, interaction, information, interfaces, interactive, visualization, multimodal, design, tools, venue-specific, contribution, acm icps.
+- Official anchor: each edition's own site (AVI 2026: www.unive.it/avi2026). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -65,9 +65,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://avi-conference.org/
+- Newest official call: https://www.unive.it/web/en/16576/long-and-short-research-papers (read 2026-12-27; AVI 2026 home: https://www.unive.it/avi2026). The address https://avi-conference.org/ did not respond on that date.
+- Verified for AVI 2026 only (18th edition, Venice, June 8-12, 2026, now past):
+  - Long papers up to 8 pages and short papers up to 4, each plus 1 page of references. Limits are counted in ACM double-column format although submission uses the single-column template. Abstract of 250 words, due one week before the paper.
+  - Submissions must be anonymized, including the names of applications, software or projects. Chairs may desk reject technical work that gives no consideration to the interaction between people and systems.
+  - Proceedings are in ACM ICPS, which now charges an article processing charge unless the authors' institution is in ACM Open or a waiver applies.
+- AVI is not annual: AVI 2026 was the 18th edition since 1992. No call for a next edition was found on 2026-12-27.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: EasyChair for AVI 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

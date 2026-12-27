@@ -1,13 +1,13 @@
 ---
 name: journal-of-the-acm
-description: Use when targeting the Journal of the ACM (JACM) or deciding whether a theoretical computer science manuscript fits this most-prestigious broad CS-theory venue. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting the Journal of the ACM (JACM) or deciding whether a computer science manuscript, above all in theory, fits this highly selective general venue. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Journal of the ACM (journal-of-the-acm)
 
 ## Journal positioning
 
-The Journal of the ACM, published by the Association for Computing Machinery, is the most prestigious general journal in theoretical computer science. Its defining character is depth and definitiveness across the breadth of CS theory: algorithms, computational complexity, logic, data structures, distributed and parallel computation, cryptography, theory of databases and programming languages, and the theoretical foundations of systems. JACM publishes results that are not merely correct and novel but central — papers that define or settle a question, introduce a foundational model or technique, or deliver the definitive treatment of a problem. Many JACM papers are the full, complete journal versions of breakthrough conference results, with complete proofs that the conference format could not accommodate.
+The Journal of the ACM, published by the Association for Computing Machinery, is among the most prestigious general journals in computer science. Its stated scope is "principles of computer science, broadly construed", including core areas and the boundaries with other fields; in practice it is best known for theory. Its defining character is depth and definitiveness across algorithms, computational complexity, logic, data structures, distributed and parallel computation, cryptography, theory of databases and programming languages, and the theoretical foundations of systems. JACM publishes results that are not merely correct and novel but central — papers that define or settle a question, introduce a foundational model or technique, or deliver the definitive treatment of a problem. Many JACM papers are the full, complete journal versions of breakthrough conference results, with complete proofs that the conference format could not accommodate.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JACM site and confirm submission procedures.
 
@@ -25,7 +25,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Logic and computation: proof complexity, finite model theory, verification foundations, type theory and programming-language theory.
 - Cryptography and security theory with rigorous definitions and proofs.
 - Distributed, parallel, and online computation; theory of databases; foundations of machine learning when treated as theory.
-- Results must be foundational or definitive and of broad interest across CS theory — narrow or incremental results, however correct, are not in scope.
+- Work outside pure theory is eligible when it is of lasting value to the principles of computer science.
+- Results must be foundational or definitive and of broad interest — a paper must be judged "truly outstanding in its field" — narrow or incremental results, however correct, are not in scope.
 
 ## Method & evidence bar
 
@@ -47,11 +48,16 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Check the current JACM submission instructions on the ACM site and re-verify the submission system and procedure.
+- Official author guidelines: https://dl.acm.org/journal/jacm/author-guidelines (checked 2026-12-27 through search renderings; dl.acm.org refuses automated reads. The scope statement was read on the journal home page in an archive snapshot of 2026-10-17).
+- Verified essentials, as of that date:
+  - Submission is through JACM's ScholarOne/Manuscript Central site, in LaTeX or Word with the ACM templates; submitting authors need an ORCID, and CCS classifications are entered (at least one primary and two secondary).
+  - Conference versions: no JACM-specific rule was found. The editor guidelines of a sister journal, ACM TOPLAS, state that ACM requires at least 25% new material over the conference paper, and several ACM journals ask for 30%. ACM's own policy page could not be opened, so ask the JACM editors, and disclose the conference version in the cover letter.
+  - Fees: ACM publishes fully open access from 2026-01-01. ACM's 2026 rates for a journal article, which it calls temporary and subsidised, are USD 1,450, or USD 950 for ACM/SIG members, and nothing if the corresponding author's institution is in ACM Open; lower rates or waivers apply by country (https://authors.acm.org/open-access/acm-open-for-authors-home and https://dl.acm.org/journal/jacm/open-access, seen as search renderings).
+  - Not verified: review model, and any page or abstract word limit.
 - Assign ACM CCS concepts and state explicitly the relationship to any prior conference publication.
 - Post to arXiv/ECCC/IACR ePrint (or confirm prior posting) with the identifier ready for correspondence.
 - Prepare a cover letter stating the main result, its centrality to CS theory, the conference lineage, and suggested/excluded referees with conflicts noted.
-- Confirm all co-authors have approved the submission and re-check current ACM open-access/APC options.
+- Confirm all co-authors have approved the submission, and check ACM Open coverage of the corresponding author's institution before submitting: an unpaid subscription route no longer exists.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -73,7 +79,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-Primary machine-learning research with a theory component → `journal-of-machine-learning-research`. Fast-moving CS results where conference publication is the field norm → the appropriate top conference (STOC, FOCS, SODA, LICS, CRYPTO, etc.). Strong but specialized theory results → an area-specific theory journal (SICOMP, ACM Transactions, etc.). Deep mathematical content beyond CS theory → `advances-in-mathematics`.
+Primary machine-learning research with a theory component → `journal-of-machine-learning-research`. Fast-moving CS results where conference publication is the field norm → the appropriate top conference (STOC, FOCS, SODA, LICS, CRYPTO, etc.). Strong but specialized theory results → an area-specific theory journal (SICOMP: `siam-journal-on-computing`, ACM Transactions, etc.). Deep mathematical content beyond CS theory → `advances-in-mathematics`.
 
 ## Output format
 

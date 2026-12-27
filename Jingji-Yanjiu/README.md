@@ -10,11 +10,11 @@
 | **学科** | 经济学（综合） |
 | **主管 / 主办** | 中国社会科学院 主管 · 经济研究所 主办 |
 | **创刊** | 1955 年 |
-| **刊号** | ISSN 0577-9154 |
+| **刊号** | ISSN 0577-9154 · CN 11-1081/F |
 | **周期** | 月刊 |
 | **收录 / 地位** | CSSCI（南大）· 北大中文核心 · AMI 顶级期刊 · 国内经济学最权威期刊之一 |
-| **官网** | [erj.cn](http://www.erj.cn/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [erj.ajcass.com](https://erj.ajcass.com/) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`economic-research`](../Chinese-SocialScience-Journal-Skills/skills/economic-research/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

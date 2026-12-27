@@ -7,7 +7,7 @@ description: Use when targeting IACR Conference on Cryptographic Hardware and Em
 
 ## Conference positioning
 
-IACR Conference on Cryptographic Hardware and Embedded Systems (CHES) is a top computer-science conference venue for cryptographic hardware, side channels, embedded security, implementation attacks, and countermeasures. It rewards a crypto-implementation paper with precise leakage model and reproducible hardware evidence. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+IACR Conference on Cryptographic Hardware and Embedded Systems (CHES) is a top computer-science conference venue for cryptographic hardware, side channels, embedded security, implementation attacks, and countermeasures. CHES is a journal/conference hybrid: papers are submitted to and published in the gold open-access journal *IACR Transactions on Cryptographic Hardware and Embedded Systems* (TCHES), normally four issues a year, and are then presented at the annual CHES conference. It rewards a crypto-implementation paper with precise leakage model and reproducible hardware evidence. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -62,9 +62,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://ches.iacr.org/
+- Official author instructions: https://ches.iacr.org/2027/papersubmission.php; call: https://ches.iacr.org/2027/callforpapers.php; AI policy: https://ches.iacr.org/2027/aipolicy.php (all read 2026-12-27).
+- Verified essentials, CHES 2027 / TCHES volume 2027 (conference in Cancun, September 6-9, 2027), as of that date:
+  - Next deadline: TCHES 2027 Issue 3, 15 February 2027 (AoE; rebuttal 17-24 April, notification 15 May). It is the last regular 2027 issue: the Issue 4 deadline was cancelled as a temporary measure.
+  - Also for Issue 3: at most five submissions per author, a pre-screening step, and, if submissions exceed review capacity, random selection of which papers are reviewed.
+  - Up to 20 pages including figures, tables and appendices, excluding bibliography. Long Papers (up to 40 pages) need Editors-in-Chief approval requested at least one week before the deadline. Use the `iacrj` LaTeX class from Issue 3 onward (`iacrtrans` before).
+  - Anonymous submission with a rebuttal. Outcomes: Accept, Minor Revision, Major Revision, Reject & Resubmit, Reject; resubmitting a rejected paper needs approval. Accepted papers must be presented at CHES.
+  - Generative-AI use must be disclosed, with the version and prompts described for anything beyond basic editing. The policy asks for an acknowledgement even for grammar or spell checking, although the ACM text it paraphrases below that exempts such use; acknowledging it is the safe reading.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current security-conference CFP, ethics/disclosure policy, artifact policy, and submission system.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -86,7 +91,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses CHES's bar, compare against `ieee-symposium-on-security-and-privacy` / `usenix-security-symposium` / `acm-conference-on-computer-and-communications-security` / `network-and-distributed-system-security-symposium`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses CHES's bar, compare against `acm-asia-conference-on-computer-and-communications-security` / `european-symposium-on-research-in-computer-security` / `annual-computer-security-applications-conference` / `financial-cryptography-and-data-security`; the four security flagships fit only when the attack or defense matters beyond cryptographic implementation. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

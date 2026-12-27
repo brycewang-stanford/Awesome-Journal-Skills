@@ -25,7 +25,9 @@ Manuscript: any clinical study; the design dictates the checklist.
 Route:
 - Randomized trial: register the trial and report to CONSORT before routing.
 - Observational study: report to STROBE.
-- Systematic review or meta-analysis: report to PRISMA.
+- Systematic review or meta-analysis: report to PRISMA, and check that the venue
+  takes them. `brain` does not consider meta-analyses, and `anesthesiology` wants
+  an approved presubmission inquiry first.
 - Diagnostic-accuracy study: report to STARD.
 - A design-checklist mismatch is a desk-reject risk; fix it before venue choice.
 
@@ -34,10 +36,13 @@ Route:
 Manuscript: a synthesis of a clinical field.
 
 Route:
-- `nature-reviews-clinical-oncology` is invited-review-only; do not route an
-  uninvited primary study or unsolicited review there.
-- Route primary studies to a matching primary-research venue with the correct
-  reporting checklist.
+- `nature-reviews-clinical-oncology` invites most of its articles but considers
+  proposals for Review-type and Comment-type articles. For a narrative synthesis,
+  send a synopsis through its online submission system, not a full manuscript.
+- Do not route original research, case studies, systematic reviews, or
+  meta-analyses there; the journal does not publish them.
+- Route primary studies, systematic reviews, and meta-analyses to a matching
+  primary-research venue with the correct reporting checklist.
 
 ## Case 4: Society-Pair Routing Within A Specialty
 
@@ -47,5 +52,8 @@ Route:
 - Nephrology: weigh `journal-of-the-american-society-of-nephrology` against
   `kidney-international` by audience and study type.
 - Hepatology: weigh `journal-of-hepatology` against `hepatology` the same way.
+  Use the Wolters Kluwer author page for `hepatology`; its Wiley pages are
+  superseded.
+- Compare charges as well: both nephrology titles list page charges.
 - Trial registration and the matching reporting checklist remain prerequisites
   re-checked on each venue's official page.

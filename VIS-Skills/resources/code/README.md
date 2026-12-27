@@ -42,9 +42,9 @@ Papers and the VIS skills for experiments, reproducibility, and artifact/Replica
   volunteer must reproduce your figures/results from the public archive; provide a figure-to-script
   mapping, seeds/tolerances for GPU or stochastic output, and a one-command build
   (`../../skills/vis-artifact-evaluation/SKILL.md`).
-- **Open Practices and preregistration are disclosed honestly.** The camera-ready form collects
-  preprint/preregistration/open-data-and-code status; a study preregistration (e.g. on OSF) should
-  be cited and its deviations reported (`../../skills/vis-reproducibility/SKILL.md`).
+- **Open Practices and preregistration are disclosed honestly.** The VIS 2027 camera-ready
+  checklist covers Plan S compliance, a preprint, and archived supplemental material, not
+  preregistration; a study preregistration (e.g. on OSF) should be cited in the paper and its deviations reported (`../../skills/vis-reproducibility/SKILL.md`).
 
 This is not the econometrics/Stata kit used by the journal packs in this repository, and VIS evidence
 is not an ML leaderboard: do not import DiD notebooks or benchmark-accuracy framing here — VIS

@@ -1,6 +1,6 @@
 ---
 name: hrm-contribution-framing
-description: Use when the one-sentence claim is not sharp for a Human Resource Management (Wiley "HRM") manuscript — articulating the dual contribution the journal demands: a scholarly advance AND a clear implication for workforce policy or HRM practice. Frames the claim; it does not build the theory (hrm-theory-development).
+description: "Use when the one-sentence claim is not sharp for a Human Resource Management (Wiley \"HRM\") manuscript — articulating the dual contribution the journal demands: a scholarly advance AND a clear implication for workforce policy or HRM practice. Frames the claim; it does not build the theory (hrm-theory-development)."
 ---
 
 # Contribution Framing (hrm-contribution-framing)

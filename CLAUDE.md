@@ -1,1 +1,4 @@
-## Think and talk with me in English.
+## 请始终用中文和我讨论。
+
+- 所有对话、进度汇报、提问和总结都用中文。
+- 这条规则只管与我的交流，不改变仓库内容的语言：README.md、README.en.md、各 pack 的 skill、代码注释、CHANGELOG 等仍沿用各文件原有的语言。

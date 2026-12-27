@@ -11,17 +11,25 @@ the pack skill that owns the fix.
 
 What it checks (check IDs are stable; the benchmark and the skills cite them):
 
-    LEN-ABSTRACT  LEN-WORDS  LEN-PAGES  LEN-TITLE  KW-COUNT  ABS-STRUCTURE
+    LEN-ABSTRACT  LEN-WORDS  LEN-PAGES  LEN-TITLE  LEN-EXHIBITS  LEN-REFS  LEN-APPENDIX
+    KW-COUNT  ABS-STRUCTURE
     ANON-AUTHOR  ANON-SELFCITE  ANON-ACK  ANON-URL  ANON-META      (blind review only)
     STMT-MISSING                                                   (venue-required statements)
     REF-MISSING  REF-UNCITED  REF-UNRESOLVED (--online)
-    EXH-UNREFERENCED  EXH-NUMBERING  EXH-SE-NOTE
+    EXH-UNREFERENCED  EXH-NUMBERING  EXH-SE-NOTE  EXH-STARS
     NUM-MISMATCH  LEFTOVER-MARKER  LEFTOVER-TRACKED
 
 What it does NOT do: judge contribution, identification, or prose. Those are stages 1-3
 (the readiness scorecard and the simulated referee panel), which read this report first.
-It never reports PASS for a rule it could not test: unknown venue rules are listed under
-"not checked", never silently passed.
+It never reports PASS for a rule it could not test: unknown venue rules, files it could not
+find and citation styles it cannot read are listed under "not checked", never silently passed.
+
+A FAIL needs a rule that applies to every paper and clear evidence in the file. A limit the
+venue calls a guideline, or that holds for one submission track only, gives a FLAG. A statement
+the venue takes on a separate form, or only from some papers, gives an INFO.
+
+``--venue`` takes a full name, acronym or alias. A partial name is refused, with the venues it
+might mean, because the wrong journal's limits are worse than none.
 
     python3 tools/preflight.py paper.tex --venue "Journal of Finance"
     python3 tools/preflight.py paper.pdf --venue icml --json > preflight.json
@@ -29,12 +37,13 @@ It never reports PASS for a rule it could not test: unknown venue rules are list
     python3 tools/preflight.py --list-venues
 
 Exit status: 0 = GO or CONDITIONAL GO (no FAIL), 1 = NO-GO (at least one FAIL),
-2 = usage or input error. Stdlib only; ``pdftotext``/``pdfinfo`` (poppler) are used for
-PDFs when present.
+2 = usage or input error, including a file with no readable text (a scan). Stdlib
+only; ``pdftotext``/``pdfinfo`` (poppler) are used for PDFs when present.
 """
 from __future__ import annotations
 
 import argparse
+from bisect import bisect_left
 from collections import Counter
 import json
 import re
@@ -45,7 +54,8 @@ import unicodedata
 import urllib.parse
 import urllib.request
 import zipfile
-from dataclasses import asdict, dataclass, field
+import zlib
+from dataclasses import asdict, dataclass, field, replace
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -63,7 +73,26 @@ class Line:
     no: int            # 1-based line (tex/md/txt), paragraph (docx) or page (pdf)
     text: str          # plain text
     heading: int = 0   # heading level, 0 for body text
-    kind: str = "text"  # text | table | caption | ref | front
+    kind: str = "text"  # text | table | caption | ref | front | float | math | note
+    lead: str = ""     # bold/italic label that opens the paragraph ("**Funding.** …")
+    marks: list[tuple[int, int]] = field(default_factory=list)  # (offset in text, line no) of joined source lines
+    prose: str = ""    # text with each formula reduced to one word (tex); see ``words``
+    end: int = 0       # page a pdf paragraph ends on, when it differs from ``no``
+    where: str = ""    # location that has no line number ("footnote", "page header")
+
+    def at(self, pos: int) -> int:
+        """Source line of the character at ``pos``; paragraphs join several source lines."""
+        no = self.no
+        for off, n in self.marks:
+            if off > pos:
+                break
+            no = n
+        return no
+
+    @property
+    def words(self) -> str:
+        """What a word count and a placeholder scan should see: the text without formulas."""
+        return self.prose or self.text
 
 
 @dataclass
@@ -75,11 +104,14 @@ class Doc:
     lines: list[Line] = field(default_factory=list)
     cite_keys: list[tuple[str, int]] = field(default_factory=list)   # tex \cite keys
     bib_keys: dict[str, int] = field(default_factory=dict)           # tex \bibitem / .bib
+    bib_text: dict[str, str] = field(default_factory=dict)           # tex: key -> entry text of an external bibliography
     labels: dict[str, int] = field(default_factory=dict)             # tex \label
     refs: list[tuple[str, int]] = field(default_factory=list)        # tex \ref targets
-    tex_tables: list[dict] = field(default_factory=list)             # {label, text, line, kind}
+    ref_ranges: list[tuple[str, str]] = field(default_factory=list)  # tex \ref{a}--\ref{b}
+    tex_tables: list[dict] = field(default_factory=list)             # {label, labels, text, line, kind}
     comments: list[tuple[str, int]] = field(default_factory=list)    # tex comments / docx comments
     tracked: int = 0
+    reformatted: int = 0       # docx: tracked formatting changes
     pages: int | None = None
     ref_start_page: int | None = None
     metadata: dict = field(default_factory=dict)
@@ -87,6 +119,17 @@ class Doc:
     nocite_all: bool = False
     source: str = ""           # tex source with \input expanded and comments removed
     missing_inputs: list[str] = field(default_factory=list)          # tex \input not found
+    unread_bibs: list[str] = field(default_factory=list)             # tex .bib files not found
+    unread_labels: list[str] = field(default_factory=list)           # tex \externaldocument not found
+    origins: list[tuple[str, int]] = field(default_factory=list)     # tex: expanded line -> (file, line)
+    hides_authors: str = ""    # tex: the class/style option that removes author names from the PDF
+    hidden_acks: set[int] = field(default_factory=set)               # tex: lines of an acknowledgment that style leaves out
+    appendix_series: int = 0   # tex: line where exhibits start to be numbered A1, B1, …
+    images: int = 0            # md images whose caption carries no number
+    super_cites: list[tuple[int, int]] = field(default_factory=list)  # docx superscript citation numbers
+    links: list[tuple[str, int, str]] = field(default_factory=list)  # link targets: (url, location, context)
+    annotations: list[str] = field(default_factory=list)             # pdf comments
+    unread: list[str] = field(default_factory=list)                  # anything else the reader could not see
 
 
 @dataclass
@@ -131,6 +174,12 @@ def count_words(text: str) -> int:
     return len(WORD.findall(text))
 
 
+def count_spaced(text: str) -> int:
+    """Words as a word processor counts them: "30–40%" is one, and so is "Roll's" when its name is
+    a citation command. A FAIL needs a text that is too long under both counts."""
+    return sum(1 for t in text.split() if re.search(r"[^\W_]", t) and not re.fullmatch(r"['’]s\W*", t))
+
+
 def count_chars(text: str) -> int:
     """Chinese venues state length in 字: count CJK characters plus Latin words."""
     return len(CJK.findall(text)) + len(WORD.findall(text))
@@ -142,10 +191,36 @@ def norm_name(s: str) -> str:
     return re.sub(r"[^a-z\u3400-\u9fff]", "", s.lower())
 
 
+def read_text(path: Path, doc: Doc | None = None) -> str:
+    """Decode a text file. UTF-8 (with or without a BOM) first; a file that is not UTF-8 is
+    read as GB18030 when its high bytes come in runs, as Chinese text does, and as
+    Windows-1252 otherwise. Decoding to replacement characters would make every length and
+    content rule pass on an empty paper."""
+    raw = path.read_bytes()
+    if raw[:2] in (b"\xff\xfe", b"\xfe\xff"):
+        return raw.decode("utf-16", "replace")
+    try:
+        return raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        pass
+    high = sum(1 for b in raw if b >= 0x80)
+    paired = sum(len(m.group(0)) for m in re.finditer(rb"[\x80-\xff]{2,}", raw))
+    enc = "gb18030" if paired > 0.8 * high else "cp1252"
+    try:
+        text = raw.decode(enc)
+    except UnicodeDecodeError:
+        text = raw.decode(enc, "replace")
+    if doc is not None:
+        doc.unread.append(f"{path.name} is not UTF-8; it was read as {enc.upper()} — save it as UTF-8 and rerun if "
+                          "the counts look wrong")
+    return text
+
+
 def heading_core(text: str) -> str:
     t = text.strip().strip("*#").strip()
-    t = re.sub(r"^(?:\d+(?:\.\d+)*\.?|[IVXLC]+\.|[A-Z]\.|[一二三四五六七八九十]+、|（[一二三四五六七八九十]+）)\s*", "", t)
-    return t.strip().rstrip(":：").strip()
+    t = re.sub(r"^(?:\d+(?:\.\d+)*[.)]?|[IVXLC]+\.|[A-Z](?:\.\d+)+\.?(?=\s)|[A-Z]\.|[一二三四五六七八九十]+、|（[一二三四五六七八九十]+）)\s*", "", t)
+    t = re.sub(r"^[\[【]([^\]】]{1,12})[\]】]$", r"\1", t)  # "[摘要]", "【参考文献】"
+    return t.strip().rstrip(".:：。").strip()
 
 
 def is_abstract_h(h: str) -> bool:
@@ -153,17 +228,81 @@ def is_abstract_h(h: str) -> bool:
 
 
 def is_refs_h(h: str) -> bool:
-    return bool(re.fullmatch(r"(references?|bibliography|works cited|literature cited|参考文献|主要参考文献)",
+    return bool(re.fullmatch(r"(?:(?:online|internet|web|supplementary|supplemental|additional|appendix)\s+){0,3}(references?(?:\s+(?:and\s+notes|cited|list))?|bibliography|works cited|literature cited|参考文献|主要参考文献)",
                              heading_core(h), re.I))
 
 
+# "Supplementary Material" ends the main text; "The Supplemental Nutrition Assistance Program" does not.
+SUPPLEMENT_H = (r"supplement(?:ary|al)?\s+(?:online\s+)?(?:materials?|information|appendi(?:x|ces)|data|text|results|"
+                r"tables?|figures?|methods?|notes?|files?|contents?|analys[ei]s|proofs?)\b|^supplements?$|"
+                r"^supplementary$|supporting information|补充材料")
+
+
 def is_appendix_h(h: str) -> bool:
-    return bool(re.search(r"appendix|appendices|附录|supplementa|online appendix|internet appendix",
+    return bool(re.search(rf"\bappendix\b|\bappendices\b|附录|{SUPPLEMENT_H}", heading_core(h), re.I))
+
+
+def is_online_appendix_h(h: str) -> bool:
+    """An appendix that is published separately, which page limits often leave out."""
+    return bool(re.search(rf"\b(?:online|internet|web|electronic)\s+(?:\w+\s+)?appendi(?:x|ces)\b|网络附录|在线附录|{SUPPLEMENT_H}",
                           heading_core(h), re.I))
 
 
 def is_intro_h(h: str) -> bool:
     return bool(re.search(r"introduction|引言|导论|问题的提出|^绪论", heading_core(h), re.I))
+
+
+# "Abstract. We study …", "摘要：本文…", "[摘要] 本文…", "Abstract—We study …"
+RUNIN_ABSTRACT = re.compile(
+    r"^\s*(?:(abstract|summary)\s*[.:：—–]\s*|[\[【]?\s*(摘\s*要|内容提要|提要)\s*(?:[\]】]\s*[:：]?|[:：])\s*)(?=\S)", re.I)
+
+
+def runin_abstract(text: str, lead: str = "") -> str | None:
+    """The abstract's text when its label opens the paragraph, else None. ``lead`` is a
+    bold label, which needs no punctuation ("**Abstract** We study …")."""
+    m = RUNIN_ABSTRACT.match(text)
+    if m:
+        return text[m.end():]
+    if lead and is_abstract_h(lead) and len(text) > len(lead) + 20:
+        return text[len(lead):].lstrip(" .:：—–")
+    return None
+
+
+def close_abstract(doc: Doc, runin: bool = False) -> None:
+    """End the abstract where its text ends when no heading follows it: after the
+    Keywords/JEL lines, at the first page break (pdf), or after one paragraph when the label
+    was run in. Without this an introduction that has no heading is counted as abstract."""
+    lines = doc.lines
+    a = next((k for k, ln in enumerate(lines) if ln.heading and is_abstract_h(ln.text)), None)
+    if a is None:
+        return
+    stop = next((k for k in range(a + 1, len(lines)) if lines[k].heading), len(lines))
+    span = [k for k in range(a + 1, stop) if lines[k].kind in {"text", "math"}]
+    cut = None
+    seen_text = False
+    for k in span:
+        ln = lines[k]
+        if KW_LINE.match(ln.text) or JEL_LINE.match(ln.text):
+            if seen_text:
+                cut = k + 1
+        elif cut is not None:
+            break
+        else:
+            seen_text = True
+    if cut is None:
+        intro_next = stop < len(lines) and (is_intro_h(lines[stop].text) or lines[stop].heading > 1
+                                            or bool(re.match(r"1\b", lines[stop].text)))
+        text = [k for k in span if not FOOTNOTE_LEAD.match(lines[k].text)]
+        if runin and not intro_next and len(text) > 1:
+            k = 1
+            while k < len(text) and ABSTRACT_LABEL.match(lines[text[k]].text):
+                k += 1
+            cut = text[k - 1] + 1
+        elif doc.fmt == "pdf" and not intro_next:
+            cut = next((k for k in text if lines[k].no > lines[a].no and k > text[0]
+                        and re.search(r"[.!?。]$", lines[k - 1].text)), None)
+    if cut is not None and any(lines[k].kind == "text" for k in range(cut, stop)):
+        lines.insert(cut, Line(lines[cut].no, "", heading=9))
 
 
 # ----------------------------------------------------------------------------- loaders
@@ -179,345 +318,1359 @@ def load(path: Path, bib: Path | None) -> Doc:
     if suffix == ".pdf":
         return load_pdf(path)
     if suffix in {".txt", ".text"}:
-        return load_plain(path, path.read_text(encoding="utf-8", errors="replace"), "txt")
+        probe = Doc(path=path, fmt="txt")
+        doc = load_plain(path, read_text(path, probe), "txt")
+        doc.unread += probe.unread
+        return doc
     raise SystemExit(f"preflight: unsupported format {suffix} (use .tex .md .docx .pdf .txt)")
 
 
+# A paragraph is read from several source lines. Each line gets a private-use character that
+# survives the markup stripping, so a finding can still name the line it is on.
+_MARK = 0xE000
+
+
+def _join(rows: list[tuple[int, str]], plain) -> tuple[str, list[tuple[int, int]]]:
+    """Join source rows into one paragraph, strip its markup with ``plain``, and return the
+    text with (offset, line number) marks."""
+    if len(rows) == 1:
+        return plain(rows[0][1]), []
+    rows = rows[:6000]
+    text = plain(" ".join(chr(_MARK + k) + row for k, (_, row) in enumerate(rows)))
+    out: list[str] = []
+    marks: list[tuple[int, int]] = []
+    wrapped = False
+    hidden = 0
+    for ch in text:
+        k = ord(ch) - _MARK
+        if 0 <= k < 6400:
+            marks.append((len(out) - hidden, rows[k][0]))
+            wrapped = True
+        elif ch in "\x0e\x0f\x11":  # formula delimiters, removed after this step
+            out.append(ch)
+            hidden += 1
+        elif ch.isspace():
+            if out and out[-1] != " ":
+                out.append(" ")
+                if marks and marks[-1][0] == len(out) - hidden - 1:
+                    marks[-1] = (len(out) - hidden, marks[-1][1])
+        else:
+            if wrapped and len(out) > 1 and out[-1] == " " and CJK.match(out[-2]) and CJK.match(ch):
+                out.pop()  # Chinese text wraps without a space
+                marks[-1] = (len(out) - hidden, marks[-1][1])
+            wrapped = False
+            out.append(ch)
+    return "".join(out).rstrip(), marks
+
+
 def _md_inline(text: str) -> str:
-    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)
-    text = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r"\1 \2", text)
+    text = re.sub(r"!\[([^\]]{0,3000})\]\([^)]*\)(?:\{[^{}]*\})?", r" \1 ", text)
+    text = re.sub(r"\[([^\]]{1,1000})\]\((https?://[^)]+)\)", r"\1 \2", text)
     text = re.sub(r"<!--.*?-->", " ", text)
     text = re.sub(r"[*_`]{1,3}", "", text)
     return text
 
 
+def _blank(text: str) -> str:
+    """Same number of lines, no content."""
+    return "\n" * text.count("\n")
+
+
+def _yaml_front(raw: str) -> tuple[dict[str, tuple[int, list[str]]], int]:
+    """The subset of YAML that pandoc, R Markdown and Quarto headers use: top-level keys with
+    scalar, block or list values. Returns {key: (line, value lines)} and the header's length."""
+    m = re.match(r"---[ \t]*\n(.*?)\n(?:---|\.\.\.)[ \t]*(?:\n|$)", raw, re.S)
+    if not m or not re.search(r"^[A-Za-z][\w-]*\s*:", m.group(1), re.M):
+        return {}, 0
+    out: dict[str, tuple[int, list[str]]] = {}
+    key = ""
+    for i, line in enumerate(m.group(1).split("\n"), 2):
+        km = re.match(r"([A-Za-z][\w-]*)\s*:(?:\s+(.*)|\s*)$", line)
+        if km:
+            key = km.group(1).lower()
+            val = (km.group(2) or "").strip()
+            out[key] = (i, [] if re.fullmatch(r"[|>][+-]?\d?", val) or not val else [val])
+        elif key and line.strip():
+            out[key][1].append(line.strip())
+        elif key and out[key][1]:
+            out[key][1].append("")
+    return out, m.group(0).count("\n")
+
+
+def _yaml_values(rows: list[str]) -> list[str]:
+    vals = []
+    for r in rows:
+        r = re.sub(r"^-\s*", "", r)
+        r = re.sub(r"^[A-Za-z][\w-]*\s*:\s*", "", r).strip()
+        parts = r[1:-1].split(",") if r.startswith("[") and r.endswith("]") else [r]
+        vals += [p.strip().strip("\"'").strip() for p in parts]
+    return [v for v in vals if v]
+
+
+LIST_ITEM = re.compile(r"^\s{0,8}(?:[-*+]|\d{1,3}[.)])\s+")
+BOLD_LEAD = re.compile(r"^\s*(?:[-*+]\s+)?(\*\*|__|\*|_)(?=[^\s*_])(.+?)(?<=[^\s*_])\1")
+
+
 def load_md(path: Path) -> Doc:
-    raw = unicodedata.normalize("NFC", path.read_text(encoding="utf-8", errors="replace"))
     doc = Doc(path=path, fmt="md")
+    raw = unicodedata.normalize("NFC", read_text(path, doc)).replace("\r\n", "\n")
     doc.tracked = len(re.findall(r"\{\+\+.*?\+\+\}|\{--.*?--\}|\{~~.*?~~\}", raw, re.S))
     doc.comments = [(m.group(0)[:80], raw[: m.start()].count("\n") + 1)
                     for m in re.finditer(r"\{>>.*?<<\}", raw, re.S)]
-    in_code = False
-    seen_title = False
     front: list[str] = []
-    in_front = False
-    for i, line in enumerate(raw.splitlines(), 1):
-        if line.strip().startswith("```"):
-            in_code = not in_code
+    seen_title = in_front = runin = False
+    meta, skip = _yaml_front(raw)
+    raw = re.sub(r"<!--.*?-->", lambda m: _blank(m.group(0)) or " ", raw, flags=re.S)
+    if meta:
+        def val(key: str) -> str:
+            return " ".join(_yaml_values(meta[key][1])) if key in meta else ""
+        doc.title = _md_inline(val("title") + (": " + val("subtitle") if val("subtitle") else "")).strip()
+        seen_title = bool(doc.title)
+        front = [_md_inline(v) for k in ("author", "authors", "institute", "affiliation", "affiliations")
+                 if k in meta for v in _yaml_values(meta[k][1])]
+        doc.lines += [Line(meta.get("author", (1, []))[0], v, kind="front") for v in front]
+        for key, label in (("keywords", "Keywords"), ("jel", "JEL"), ("thanks", "Acknowledgments")):
+            if val(key):
+                doc.lines.append(Line(meta[key][0], f"{label}: " + "; ".join(_yaml_values(meta[key][1])), kind="front"))
+        if "abstract" in meta and meta["abstract"][1]:
+            no, rows = meta["abstract"]
+            doc.lines.append(Line(no, "Abstract", heading=1))
+            for para in re.split(r"\n\s*\n", "\n".join(r.strip("\"'") for r in rows)):
+                doc.lines.append(Line(no, _md_inline(" ".join(para.split()))))
+            doc.lines.append(Line(no, "", heading=9))
+
+    buf: list[tuple[int, str]] = []
+
+    def in_refs() -> bool:
+        return is_refs_h_current(doc)
+
+    def flush() -> None:
+        nonlocal buf, in_front, runin
+        rows, buf = buf, []
+        if not rows:
+            return
+        text, marks = _join(rows, lambda s: _md_inline(s).strip())
+        if not text:
+            return
+        first = rows[0][1]
+        lm = BOLD_LEAD.match(first if len(rows) == 1 else " ".join(r for _, r in rows))
+        lead = _md_inline(lm.group(2)).strip() if lm else ""
+        no = rows[0][0]
+        if not any(ln.heading and is_abstract_h(ln.text) for ln in doc.lines) \
+                and not any(ln.heading and ln.heading != 9 for ln in doc.lines):
+            if lead and is_abstract_h(text):  # "**Abstract**" on a line of its own
+                doc.lines.append(Line(no, text, heading=1))
+                in_front = False
+                return
+            rest = runin_abstract(text, lead)
+            if rest is not None:
+                doc.lines += [Line(no, "Abstract", heading=1), Line(no, rest)]
+                in_front, runin = False, True
+                return
+        if re.fullmatch(r"\s*!\[[^\]]*\]\([^)]*\)(?:\{[^{}]*\})?\s*", first) and len(rows) == 1:
+            if not caption_match(text):
+                doc.images += 1
+            doc.lines.append(Line(no, text, kind="caption"))
+            return
+        if in_front:
+            if not (KW_LINE.match(text) or JEL_LINE.match(text)):
+                front.append(text)
+            doc.lines.append(Line(no, text, kind="front", lead=lead))
+            return
+        doc.lines.append(Line(no, text, lead=lead, marks=marks))
+
+    fence = ""
+    rows = raw.split("\n")
+    for i, line in enumerate(rows, 1):
+        if i <= skip:
             continue
-        if in_code:
+        fm = re.match(r"\s*(`{3,}|~{3,})", line)
+        if fm:
+            flush()
+            if not fence:
+                fence = fm.group(1)[0]
+            elif fence == fm.group(1)[0]:
+                fence = ""
             continue
-        if re.match(r"^\s*<!--.*-->\s*$", line):
+        if fence:
             continue
-        m = re.match(r"^(#{1,6})\s+(.*)$", line)
+        if not line.strip():
+            flush()
+            continue
+        # Setext heading: a single text line underlined with === or ---
+        um = re.fullmatch(r"\s{0,3}(={2,}|-{2,})\s*", line)
+        if um and len(buf) == 1 and len(buf[0][1]) < 200 and not LIST_ITEM.match(buf[0][1]):
+            no, head = buf[0]
+            buf = []
+            m = re.match(r"(#+)\s+(.*)$", ("# " if um.group(1)[0] == "=" else "## ") + head.strip())
+        else:
+            no = i
+            m = re.match(r"^(#{1,6})\s+(.*)$", line)
         if m:
-            level, text = len(m.group(1)), _md_inline(m.group(2)).strip()
-            if level == 1 and not seen_title:
+            flush()
+            head = re.sub(r"\s*\{[^{}]*[-#.=][^{}]*\}\s*$|\s*\{-\}\s*$|\s+#+\s*$", "", m.group(2))
+            level, text = len(m.group(1)), _md_inline(head).strip()
+            if (level == 1 and not seen_title and not is_abstract_h(text) and not is_intro_h(text)
+                    and not any(ln.heading for ln in doc.lines)):
                 doc.title, seen_title, in_front = text, True, True
                 continue
             in_front = False
-            doc.lines.append(Line(i, text, heading=level))
+            doc.lines.append(Line(no, text, heading=level))
             continue
-        text = _md_inline(line).strip()
-        if not text:
+        if line.lstrip().startswith("|"):
+            flush()
+            if not re.fullmatch(r"[\s|:\-]+", line):
+                text = " ".join(c.strip() for c in _md_inline(line).strip().strip("|").split("|"))
+                doc.lines.append(Line(i, text, kind="table"))
             continue
-        if in_front:
-            front.append(text)
-            doc.lines.append(Line(i, text, kind="front"))
-            continue
-        kind = "table" if line.lstrip().startswith("|") else "text"
-        if kind == "table" and re.fullmatch(r"[\s|:\-]+", line):
-            continue
-        if kind == "table":
-            text = " ".join(c.strip() for c in line.strip().strip("|").split("|"))
-        doc.lines.append(Line(i, text, kind=kind))
+        plain = _md_inline(line).strip()
+        label = re.match(r"\s*(\*\*|__)[^*_]{2,60}?(?:[:.：。]\1|\1\s*[:：])", line)
+        hard_break = bool(buf) and bool(re.search(r"(?: {2,}|\\)$", buf[-1][1]))
+        if buf and (in_front or hard_break or label or LIST_ITEM.match(line) or KW_LINE.match(plain)
+                    or JEL_LINE.match(plain) or NOTE_LINE.match(plain) or caption_match(plain)
+                    or (in_refs() and not re.match(r"\s{2,}\S", line)
+                        and starts_entry([_md_inline(r) for _, r in buf], plain, _ahead(rows, i, _md_inline)))):
+            flush()
+        buf.append((i, line))
+    flush()
     doc.front = "\n".join(front)
+    close_abstract(doc, runin)
+    k = next((k for k, ln in enumerate(doc.lines) if ln.heading), 0)
+    if not doc.title and 0 < k <= 8 and all(len(ln.text) < 200 and ln.kind == "text" for ln in doc.lines[:k]):
+        _guess_front(doc)  # title and authors typed as plain lines above the first heading
     return doc
 
 
-TEX_KEEP = r"textbf|textit|emph|underline|textsc|textrm|texttt|mbox|text|mathrm|mathbf|footnote|thanks|url|hl"
+def _ahead(rows: list[str], i: int, plain=lambda s: s, n: int = 4) -> str:
+    """The ``n`` source rows after 1-based row ``i``, up to a blank one, as one string."""
+    out = []
+    for r in rows[i: i + n]:
+        if not r.strip():
+            break
+        out.append(plain(r).strip())
+    return " ".join(out)
+
+
+TEX_KEEP = (r"textbf|textit|textsl|textmd|textup|textnormal|emph|underline|uline|textsc|textrm|textsf|texttt|mbox|text|"
+            r"mathrm|mathbf|url|hl")
+# Notes set apart from the word they hang on: "large\footnote{TODO}" is two words.
+TEX_APART = r"footnote|footnotetext|thanks|titlenote|marginpar|marginnote|endnote|sym"
+# Commands whose first argument (or arguments) is a colour, a length, a column spec or a
+# file name: it is not typeset, so it is not text and not a number.
+TEX_DROP = {
+    1: r"vspace|hspace|vskip|hskip|setstretch|color|pagecolor|includegraphics|bibliographystyle|pagestyle|"
+       r"thispagestyle|cline|cmidrule|specialrule|raisebox|scalebox|parbox|hypersetup|usepackage|geometry|linespread|"
+       r"label|citestyle|captionsetup|arrayrulecolor|rowcolor|columncolor|cellcolor|graphicspath|input|include|"
+       r"theoremstyle|pagenumbering|captionof|enlargethispage|addvspace|textcolor|colorbox|"
+       r"extracolsep|sisetup|ccsdesc|acmDOI|acmISBN|acmYear|acmConference|vphantom|hphantom|phantom",
+    2: r"setlength|addtolength|setcounter|addtocounter|multicolumn|multirow|resizebox|rule|fcolorbox|definecolor|"
+       r"fontsize|DeclareSIUnit|newcolumntype|numberwithin",
+}
+CITE_CMD = (r"\\(?!cite(?:style|text|setup|reset|form|index|num)|Cite(?:style|text)|newcites(?![a-zA-Z]))"
+            r"(?:no|new|short|(?i:full|paren|text|auto|foot|footfull|smart|super|note|pnote|fnote|online|inline|possessive))?"
+            r"[Cc]ite(?:s\b|[a-zA-Z]*)")
+_OPT = r"(?:\s*(?:\[(?:[^\[\]{}]|\{[^{}]*\})*\]|<[^<>{}]*>))*"
+# \citep[..]{a,b}, and the biblatex multicite \parencites[..]{a}[..]{b}
+CITE = re.compile(rf"(\\(?i:paren|text|auto|foot|footfull|smart|super|full)?[Cc]ites\b)((?:{_OPT}\s*\{{[^{{}}]*\}})+)"
+                  rf"|({CITE_CMD})\*?({_OPT}\s*\{{[^{{}}]*\}})")
+REF_CMD = (r"\\(?:[aA]uto|c|C|eq|page|name|v|V|sub|f|F|th|full|Full|labelc|cpage|Cpage|vpage|namec|nameC|lcnamec|title|z)?"
+           r"refs?\*?")
+REF = re.compile(rf"{REF_CMD}\s*(?:\[[^\]]*\])?\s*\{{([^{{}}]+)\}}")
+REF_RANGE = re.compile(r"\\(?:[cC]|v|cpage|Cpage|eq|sub)?refrange\*?\s*\{([^{}]+)\}\s*\{([^{}]+)\}")
+HYPERREF = re.compile(r"\\hyperref\s*\[([^\]]+)\]")
+DISPLAY_ENV = r"equation|align|alignat|flalign|gather|multline|eqnarray|displaymath|math|IEEEeqnarray|dmath"
+FLOAT_ENV = {
+    "table": "table", "sidewaystable": "table", "longtable": "table", "wraptable": "table", "threeparttable": "table",
+    "talltblr": "table", "longtblr": "table", "supertabular": "table", "xltabular": "table", "margintable": "table",
+    "figure": "figure", "sidewaysfigure": "figure", "wrapfigure": "figure", "SCfigure": "figure",
+    "marginfigure": "figure",
+}
+# Front-matter and statement commands/environments of the common classes (acmart, elsarticle,
+# IEEEtran, INFORMS, Springer, MDPI, NeurIPS) -> the heading they print.
+TEX_STATEMENTS = {
+    "ack": "Acknowledgments", "acks": "Acknowledgments", "acknowledgments": "Acknowledgments",
+    "acknowledgements": "Acknowledgments", "acknowledgment": "Acknowledgments", "acknowledgement": "Acknowledgments",
+    "ACKNOWLEDGMENT": "Acknowledgments", "ACKNOWLEDGEMENT": "Acknowledgments", "funding": "Funding",
+    "FUNDING": "Funding", "dataavailability": "Data availability", "authorcontributions": "Author contributions",
+    "conflictsofinterest": "Conflicts of interest", "informedconsent": "Informed consent",
+    "institutionalreview": "Ethics statement", "highlights": "Highlights",
+}
+_INLINE, _DISPLAY, _END = "\x0e", "\x11", "\x0f"   # formula delimiters inside the plain text
+_STMT, _STMT_END = "\x02", "\x04"                   # a statement command/environment
 
 
 def _tex_plain(s: str) -> str:
-    s = re.sub(r"\\(?:no)?cite[a-zA-Z]*\*?(?:\[[^\]]*\])*\{[^}]*\}", " ⟨cite⟩ ", s)
-    s = re.sub(r"\\(?:auto|c|C|eq|page|name)?ref\*?\{[^}]*\}", " 1 ", s)
-    s = re.sub(r"\\label\{[^}]*\}", " ", s)
-    s = re.sub(r"\\href\{([^}]*)\}\{([^}]*)\}", r"\2 \1", s)
+    s = re.sub(r"\\\\\*?(?:\[\s*-?[\d.]*\s*(?:[a-z]{2}|\\[a-zA-Z]+)\s*\])?", " ", s)  # a line break is its own token
+    s = CITE.sub(" ⟨cite⟩ ", s)
+    s = HYPERREF.sub(" ", s)
+    s = REF_RANGE.sub(" 1 ", s)
+    s = REF.sub(" 1 ", s)
+    s = re.sub(r"\\label\s*(?:\[[^\]]*\])?\s*\{[^}]*\}", " ", s)
+    s = re.sub(r"\\href\s*\{([^}]*)\}\s*\{([^}]*)\}", r"\2 \1", s)
+    s = re.sub(r"\\(?:%s)(?![a-zA-Z])\*?\s*(?:\([^)]*\))?\s*(?:\[[^\]]*\])*\s*\{[^{}]*\}\s*(?:\[[^\]]*\])*\s*\{(?:[^{}]|\{[^{}]*\})*\}"
+               % TEX_DROP[2], " ", s)
+    s = re.sub(r"\\(?:%s)(?![a-zA-Z])\*?\s*(?:\([^)]*\))?\s*(?:\[[^\]]*\])*\s*\{(?:[^{}]|\{[^{}]*\})*\}" % TEX_DROP[1],
+               " ", s)
+    s = re.sub(r"\\(?:x?spaceskip|parskip|parindent|baselineskip|lineskip|leftskip|rightskip|hangindent|hangafter|looseness|tolerance|"
+               r"pretolerance|emergencystretch|[hv]badness|[hv]fuzz|\w+penalty|(?:above|below)displayskip)\s*=?\s*-?[\d.]+\s*(?:(?:em|ex|pt|cm|mm|in|pc|bp|sp)\b)?"
+               r"(?:\s*(?:plus|minus)\s*-?[\d.]+\s*[a-z]{2,4})*", " ", s)
+    s = re.sub(r"\\[vh]skip\s*-?[\d.]+\s*[a-z]{2}(?:\s*(?:plus|minus)\s*-?[\d.]+\s*[a-z]{2,4})*", " ", s)
+    s = re.sub(r"\\(?:%s)(?![a-zA-Z])\*?\s*(?:\[[^\]]*\])?\s*(?=\{)" % TEX_APART, " ", s)
     for _ in range(3):
         # \x01 marks the seam so "\noindent\textbf{JEL}" cannot collapse into "\noindentJEL"
         s = re.sub(r"\\(?:%s)\*?\{([^{}]*)\}" % TEX_KEEP, "\x01\\1", s)
+    s = re.sub(r"\\begin\s*\{(?:minipage|tabular[xy]?\*?|array|wrap\w+|subfigure|subtable|multicols|adjustbox|"
+               r"longtable|threeparttable|list)\*?\}(?:\s*(?:\[[^\]]*\]|\{(?:[^{}]|\{[^{}]*\})*\}))*", " ", s)
     s = re.sub(r"\\(?:begin|end)\{[^}]*\}(?:\{[^}]*\}|\[[^\]]*\])*", " ", s)
+    s = re.sub(r"\\([,;:!> /])", lambda m: "" if m.group(1) in "!/" else " ", s)
     s = re.sub(r"\\[a-zA-Z@]+\*?(?:\[[^\]]*\])?", " ", s)
     s = s.replace("\x01", "")
-    s = s.replace("\\%", "%").replace("\\&", "&").replace("\\$", "$").replace("\\_", "_")
-    s = s.replace("~", " ").replace("&", " ").replace("\\\\", " ")
-    s = re.sub(r"[{}$]", "", s)
+    s = s.replace("\\%", "%").replace("\\&", "\x05").replace("\\$", "\x06").replace("\\_", "_").replace("\\#", "#")
+    s = s.replace("~", " ").replace("&", " ")
+    s = re.sub(r"(?<=\d)\{,\}(?=\d)", ",", s)
+    s = re.sub(r"\}\s*\{", " ", s)  # two arguments are two pieces of text
+    s = re.sub(r"[{}$]", "", s).replace("\x05", "&").replace("\x06", "$")
     s = s.replace("``", '"').replace("''", '"')
     return re.sub(r"\s+", " ", s).strip()
 
 
+def _split_math(text: str) -> tuple[str, str]:
+    """(text, prose) from a plain line whose formulas are delimited: ``prose`` keeps plain
+    numbers and "XX percent" slots, and counts any other formula as one word."""
+    if _INLINE not in text and _DISPLAY not in text:
+        return text, ""
+
+    def one(m: re.Match) -> str:
+        body = m.group(2).strip()
+        if m.group(1) == _DISPLAY:
+            return " "
+        if re.fullmatch(r"[-−+±<>=~≈\s]*\d[\d,.]*\s*%?", body):
+            return body
+        if re.fullmatch(r"[Xx]{2,}(?:\.[Xx]+)?", body) and XX_UNIT.match(m.string, m.end()):
+            return body
+        return "x"
+    prose = re.sub(f"([{_INLINE}{_DISPLAY}])([^{_END}]*){_END}", one, text)
+    prose = re.sub(f"[{_INLINE}{_DISPLAY}{_END}]", "", prose)
+    plain = re.sub(f"[{_INLINE}{_DISPLAY}{_END}]", "", text)
+    return plain, prose or " "
+
+
+def _group(src: str, i: int) -> tuple[str, int]:
+    """The balanced {…} group that opens at ``src[i]``: (content, index after it)."""
+    depth, k = 0, i
+    while k < len(src):
+        c = src[k]
+        if c == "\\":
+            k += 2
+            continue
+        if c == "{":
+            depth += 1
+        elif c == "}":
+            depth -= 1
+            if not depth:
+                return src[i + 1: k], k + 1
+        k += 1
+    return src[i + 1:], len(src)
+
+
 def _tex_arg(src: str, cmd: str) -> tuple[str, int] | None:
-    m = re.search(r"\\%s\*?(?:\[[^\]]*\])?\{" % cmd, src)
+    m = re.search(r"\\%s\*?\s*(?:\[[^\]]*\])?\s*\{" % cmd, src)
     if not m:
         return None
-    depth, i = 1, m.end()
-    while i < len(src) and depth:
-        depth += {"{": 1, "}": -1}.get(src[i], 0)
-        i += 1
-    return src[m.end(): i - 1], src[: m.start()].count("\n") + 1
+    return _group(src, m.end() - 1)[0], src[: m.start()].count("\n") + 1
 
 
-def _expand_inputs(path: Path, missing: list[str], root: Path | None = None, depth: int = 0) -> str:
-    r"""Inline \input/\include files as LaTeX would compile them.
+def _tex_drop_cmd(src: str, names: str) -> str:
+    """Remove ``\\name[..]{..}`` with its (nested) argument."""
+    pat = re.compile(r"\\(?:%s)(?![a-zA-Z])\s*(?:\[[^\]]*\])?\s*\{" % names)
+    while True:
+        m = pat.search(src)
+        if not m:
+            return src
+        _, end = _group(src, m.end() - 1)
+        src = src[: m.start()] + _blank(src[m.start(): end]) + src[end:]
+
+
+# "\\%" is a line break followed by a comment; "\%" is a percent sign.
+TEX_COMMENT = re.compile(r"(?<!\\)((?:\\\\)*)%")
+
+
+def _comment_at(line: str) -> int:
+    m = TEX_COMMENT.search(line)
+    return m.end() - 1 if m else -1
+
+
+def _hide_untypeset(text: str) -> str:
+    """Turn text LaTeX never typesets — comment environments, \\iffalse … \\fi, anything after
+    \\end{document} or \\endinput — into %-comments, so it stays visible to the "notes shipped
+    in the source" scan and to nothing else."""
+    masked = "\n".join(ln if (c := _comment_at(ln)) < 0 else ln[:c] + " " * (len(ln) - c) for ln in text.split("\n"))
+    spans: list[tuple[int, int]] = []
+    m = re.search(r"\\end\s*\{document\}", masked)
+    if m:
+        spans.append((m.end(), len(text)))
+    m = re.search(r"^[^\n\\]*\\endinput\b", masked, re.M)
+    if m:
+        spans.append((m.end(), len(text)))
+    for m in re.finditer(r"\\begin\s*\{comment\}.*?\\end\s*\{comment\}", masked, re.S):
+        spans.append(m.span())
+    for m in re.finditer(r"\\iffalse\b|\\if0(?!\d)", masked):
+        depth, stop = 1, None
+        for t in re.finditer(r"\\(if[a-zA-Z@]*|else|fi)(?![a-zA-Z@])(\s*\{)?", masked[m.end():]):
+            if t.group(1) == "fi":
+                depth -= 1
+            elif t.group(1) == "else":
+                if depth == 1:
+                    depth = 0
+            elif t.group(1) != "iff" and not t.group(2):  # \iff is a symbol, \ifthenelse{..} a command
+                depth += 1
+            if not depth:
+                stop = m.end() + t.end()
+                break
+        if stop is not None:
+            spans.append((m.start(), stop))
+    merged: list[list[int]] = []
+    for a, b in sorted(spans):
+        if merged and a <= merged[-1][1]:
+            merged[-1][1] = max(merged[-1][1], b)
+        else:
+            merged.append([a, b])
+    for a, b in reversed(merged):
+        body = text[a:b]
+        eol = text.find("\n", b)
+        tail = text[b: eol if eol >= 0 else len(text)]
+        if tail.strip():  # something is typeset after it on the same line: keep that, drop the rest
+            text = text[:a] + _blank(body) + text[b:]
+        else:
+            text = text[:a] + "%" + body.replace("\n", "\n%") + text[b:]
+    return text
+
+
+_MACRO = re.compile(
+    r"\\(?:(?:re)?newcommand|providecommand|DeclareRobustCommand|(?:re)?newrobustcmd)\*?\s*(?:\{\s*\\([a-zA-Z@]+)\s*\}|\\([a-zA-Z@]+))"
+    r"\s*(?:\[(\d)\])?\s*(?:\[((?:[^\[\]]|\[[^\]]*\])*)\])?\s*(?=\{)"
+    r"|\\(?:New|Renew|Provide|Declare)DocumentCommand\s*(?:\{\s*\\([a-zA-Z@]+)\s*\}|\\([a-zA-Z@]+))\s*\{([^{}]*)\}\s*(?=\{)"
+    r"|\\[gex]?def\s*\\([a-zA-Z@]+)((?:#\d)*)\s*(?=\{)")
+
+
+def _macros(src: str) -> tuple[str, dict[str, tuple[int, str | None, str]]]:
+    """Blank the macro definitions in ``src`` (their bodies are not manuscript text) and
+    return {name: (arguments, default of an optional first argument, body)}."""
+    out: list[str] = []
+    found: dict[str, tuple[int, str | None, str]] = {}
+    pos = 0
+    while True:
+        m = _MACRO.search(src, pos)
+        if not m:
+            break
+        body, end = _group(src, m.end())
+        name = m.group(1) or m.group(2) or m.group(5) or m.group(6) or m.group(8)
+        if m.group(7) is not None:
+            n, default = m.group(7).count("m"), None
+        elif m.group(8):
+            n, default = m.group(9).count("#"), None
+        else:
+            n, default = int(m.group(3) or 0), m.group(4)
+        found[name] = (n, default, body)
+        out.append(src[pos: m.start()] + " " + _blank(src[m.start(): end]))
+        pos = end
+    out.append(src[pos:])
+    return "".join(out), found
+
+
+def _use_macro(src: str, name: str, spec: tuple[int, str | None, str], make=None) -> str:
+    """Replace every ``\\name{..}`` by the macro's body with its arguments filled in."""
+    n, default, body = spec
+    pat = re.compile(r"\\%s(?![a-zA-Z@])\*?" % re.escape(name))
+    out: list[str] = []
+    pos = 0
+    for m in pat.finditer(src):
+        if m.start() < pos:
+            continue
+        args: list[str] = []
+        k = m.end()
+        if default is not None:
+            om = re.compile(r"\s*\[([^\]]*)\]").match(src, k)
+            args.append(om.group(1) if om else default)
+            k = om.end() if om else k
+        while len(args) < n:
+            sm = re.compile(r"\s*(?=\{)").match(src, k)
+            if not sm:
+                break
+            arg, k = _group(src, sm.end())
+            args.append(arg)
+        if len(args) < n:
+            continue
+        text = " ".join(body.split("\n"))
+        for i, a in enumerate(args, 1):
+            text = text.replace(f"#{i}", a)
+        out.append(src[pos: m.start()] + text + _blank(src[m.start(): k]))
+        pos = k
+    out.append(src[pos:])
+    return "".join(out)
+
+
+INPUT_CMD = r"input|include|subfile|subfileinclude|subincludefrom|includefrom|inputfrom|subinputfrom|subimport|import"
+
+
+def _expand_inputs(path: Path, doc: Doc, root: Path | None = None, depth: int = 0,
+                   wrappers: dict | None = None) -> tuple[str, list[tuple[str, int]]]:
+    r"""Inline \input/\include/\subfile/\import files as LaTeX would compile them.
 
     Relative names resolve against the main file's directory (``root``), as LaTeX does,
     then against the including file's. Commented-out commands stay as comments. Names that
-    cannot be read are collected in ``missing`` so the report says they were not checked.
+    cannot be read are collected in ``doc.missing_inputs`` so the report says they were not
+    checked. The second value maps every line of the result to its (file, line).
     """
-    text = path.read_text(encoding="utf-8", errors="replace")
     root = root or path.parent
-    if depth > 4:
-        return text
+    wrappers = {} if wrappers is None else wrappers
+    text = read_text(path, doc).replace("\r\n", "\n").replace("\r", "\n")
+    text = _hide_untypeset(text)
+    try:
+        name = path.resolve().relative_to(root.resolve()).as_posix()
+    except ValueError:
+        name = path.name
+    first_line = 1
+    if depth:
+        m = re.search(r"\\begin\s*\{document\}", text)
+        if m:  # a subfile or standalone file: only its body is typeset
+            first_line = text[: m.end()].count("\n") + 1
+            text = re.sub(r"\\end\s*\{document\}", "", text[m.end():])
+    # \newcommand{\tabin}[1]{\input{tables/#1.tex}}
+    for mname, (n, default, body) in _macros(text)[1].items():
+        bm = re.search(r"\\(?:%s|@@?input)\s*(?:\{([^{}]*#1[^{}]*)\}|(#1))" % INPUT_CMD, body)
+        if bm and n == 1 and default is None:
+            wrappers[mname] = bm.group(1) or bm.group(2)
 
-    def sub(m: re.Match) -> str:
-        line_start = m.string.rfind("\n", 0, m.start()) + 1
-        if re.search(r"(?<!\\)%", m.string[line_start: m.start()]):
-            return m.group(0)
-        name = m.group(1).strip()
-        if "#" in name:  # a macro parameter, not a file name
-            return m.group(0)
-        names = [name] if name.endswith(".tex") else [name + ".tex", name]
-        for base in (root, path.parent):
-            for n in names:
-                if (base / n).is_file():
-                    return _expand_inputs(base / n, missing, root, depth + 1)
-        missing.append(name)
-        return m.group(0)
+    out: list[str] = []
+    origins: list[tuple[str, int]] = [(name, first_line)]
+    here = first_line
+    blank_line = True  # nothing on the current output line yet
 
-    return re.sub(r"\\(?:input|include)\{([^}]+)\}", sub, text)
+    def emit(chunk: str) -> None:
+        nonlocal here, blank_line
+        for _ in range(chunk.count("\n")):
+            here += 1
+            origins.append((name, here))
+        last = chunk.rsplit("\n", 1)[-1]
+        blank_line = not last.strip() if "\n" in chunk else (blank_line and not last.strip())
+        out.append(chunk)
+
+    names = "|".join([re.escape(w) for w in wrappers] + [INPUT_CMD])
+    pat = re.compile(r"\\(%s)(?![a-zA-Z@])\*?(?:\s*\{([^{}]+)\}(?:\s*\{([^{}]+)\})?|[ \t]+([^\s{}\\%%]+))" % names)
+    pos = 0
+    for m in pat.finditer(text):
+        if m.start() < pos:
+            continue
+        line_start = text.rfind("\n", 0, m.start()) + 1
+        if _comment_at(text[line_start: m.start()]) >= 0:
+            continue
+        cmd, arg, arg2, bare = m.groups()
+        end = m.end()
+        bases = [root, path.parent]
+        if cmd in wrappers:
+            target = wrappers[cmd].replace("#1", arg or bare or "")
+        elif re.search(r"import|from", cmd):
+            if not arg2:
+                continue
+            target = arg2
+            bases = [b / arg.strip() for b in ([path.parent, root] if cmd.startswith("sub") else [root, path.parent])]
+        elif bare and cmd not in {"input", "include"}:
+            continue
+        else:
+            target = arg or bare
+        if arg2 and "import" not in cmd and "from" not in cmd:
+            end = m.end(2) + 1
+        target = target.strip().strip('"')
+        if "#" in target:  # a macro parameter, not a file name
+            continue
+        cands = [target] if target.endswith(".tex") else [target + ".tex", target]
+        hit = next((b / c for b in bases for c in cands if (b / c).is_file()), None)
+        if hit is None or depth > 8:
+            doc.missing_inputs.append(target)
+            continue
+        emit(text[pos: m.start()])
+        child, corig = _expand_inputs(hit, doc, root, depth + 1, wrappers)
+        if blank_line:
+            origins[-1] = corig[0]
+        origins.extend(corig[1:])
+        out.append(child)
+        last = child.rsplit("\n", 1)[-1]
+        blank_line = not last.strip()
+        if blank_line and len(corig) > 1:
+            origins[-1] = (name, here + text[m.start(): end].count("\n"))
+        here += text[m.start(): end].count("\n")
+        pos = end
+    emit(text[pos:])
+    return "".join(out), origins
+
+
+BIBITEM = re.compile(r"\\bibitem\s*(?:\[((?:[^\[\]{}]|\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\})*)\])?\s*\{([^}]+)\}")
+
+
+def _bib_printed(body: str) -> str:
+    """The fields of a .bib entry that a reference list prints, as one string."""
+    out = []
+    pos = 0
+    pat = re.compile(r"\b([A-Za-z]\w*)\s*=\s*")
+    while True:
+        m = pat.search(body, pos)
+        if not m:
+            return re.sub(r"[{}\\]", "", " ".join(out))
+        k = m.end()
+        if body[k: k + 1] == "{":
+            val, pos = _group(body, k)
+        else:
+            vm = re.compile(r'"([^"]*)"|([^,\n]*)').match(body, k)
+            val, pos = vm.group(1) or vm.group(2) or "", max(vm.end(), k + 1)
+        if m.group(1).lower() in {"author", "editor", "title", "journal", "journaltitle", "booktitle", "publisher", "year",
+                                  "date", "volume", "number", "pages", "institution", "school", "address", "edition"}:
+            out.append(val)
+
+
+def _read_bibs(doc: Doc, src: str, path: Path, bib: Path | None) -> None:
+    for m in BIBITEM.finditer(src):
+        doc.bib_keys[m.group(2).strip()] = src[: m.start()].count("\n") + 1
+    # arXiv sources usually ship the compiled .bbl instead of the .bib
+    bbl = path.with_suffix(".bbl")
+    compiled = bbl.exists()
+    if compiled:
+        btxt = "\n".join(ln if (c := _comment_at(ln)) < 0 else ln[:c] for ln in read_text(bbl).splitlines())
+        items = list(BIBITEM.finditer(btxt))
+        for m, nxt in zip(items, items[1:] + [None]):
+            key = m.group(2).strip()
+            doc.bib_keys.setdefault(key, 0)
+            doc.bib_text[key] = _tex_plain(btxt[m.end(): nxt.start() if nxt else len(btxt)])
+        for m in re.finditer(r"\\entry\{([^{}]+)\}\{", btxt):  # biblatex
+            doc.bib_keys.setdefault(m.group(1).strip(), 0)
+        doc.metadata["bib_files"] = doc.metadata.get("bib_files", []) + [str(bbl)]
+    bibs = [bib] if bib else []
+    # multibib: \newcites{SM}{…} makes \citeSM and \bibliographySM
+    extra = "|".join(re.escape(x.strip()) for m in re.finditer(r"\\newcites\s*\{([^}]*)\}", src) for x in m.group(1).split(",") if x.strip())
+    for m in re.finditer(rf"\\(?:bibliography(?:{extra})?|addbibresource|addglobalbib)\s*(?:\[[^\]]*\])?\s*\{{([^}}]+)\}}", src):
+        for name in m.group(1).split(","):
+            name = name.strip()
+            if name:  # append .bib as BibTeX does: "refs.v2" is refs.v2.bib
+                bibs.append(path.parent / (name if name.endswith(".bib") else name + ".bib"))
+    for b in bibs:
+        if not b.is_file():
+            if not compiled:
+                doc.unread_bibs.append(str(b.relative_to(path.parent)) if path.parent in b.parents else str(b))
+            continue
+        btxt = read_text(b)
+        entries = [m for m in re.finditer(r"@(\w+)\s*[{(]\s*([^,\s{}]+)\s*,", btxt)
+                   if m.group(1).lower() not in {"comment", "string", "preamble"}]
+        for m, nxt in zip(entries, entries[1:] + [None]):
+            doc.bib_keys.setdefault(m.group(2), 0)
+            body = btxt[m.end(): nxt.start() if nxt else len(btxt)]
+            doc.bib_text.setdefault(m.group(2), _bib_printed(body))
+        doc.metadata["bib_files"] = doc.metadata.get("bib_files", []) + [str(b)]
+
+
+# Class and style options that take the author names out of the compiled PDF.
+def _hides_authors(src: str) -> str:
+    cm = re.search(r"\\documentclass\s*(?:\[([^\]]*)\])?\s*\{([^}]*)\}", src)
+    if cm:
+        opts = {o.strip() for o in (cm.group(1) or "").split(",")}
+        cls = cm.group(2).strip()
+        if cls.startswith("acmart") and opts & {"anonymous", "anonymous=true"}:
+            return "acmart [anonymous]"
+        if cls.startswith("informs") and any("blindrev" in o or "dblanonrev" in o for o in opts):
+            return f"{cls} [double-blind]"
+    for m in re.finditer(r"\\usepackage\s*(?:\[([^\]]*)\])?\s*\{([^}]*)\}", src):
+        opts = {o.strip() for o in (m.group(1) or "").split(",")}
+        for pkg in (p.strip() for p in m.group(2).split(",")):
+            if re.fullmatch(r"(?:icml|aistats)\d{4}", pkg) and not opts & {"accepted", "preprint"}:
+                return f"{pkg} without [accepted]"
+            if re.fullmatch(r"(?:neurips|corl)_\d{4}", pkg) and not opts & {"final", "preprint"}:
+                return f"{pkg} without [final]"
+            if re.fullmatch(r"iclr\d{4}_conference", pkg) and "\\iclrfinalcopy" not in src:
+                return f"{pkg} without \\iclrfinalcopy"
+            if pkg in {"acl", "cvpr", "iccv", "eccv", "wacv"} and "review" in opts:
+                return f"{pkg} [review]"
+            if re.fullmatch(r"aaai\d{2,4}", pkg) and "submission" in opts:
+                return f"{pkg} [submission]"
+    return ""
+
+
+def _hidden_acks(src: str, hides: str) -> set[int]:
+    """Lines of the acknowledgment environments and commands an anonymizing class leaves out of
+    the PDF. A plain "\\section*{Acknowledgments}" is printed by every style, and the ICML,
+    ICLR and ACL styles have nothing that hides one."""
+    if not re.match(r"neurips|corl|acmart|informs", hides):
+        return set()
+    out: set[int] = set()
+    for m in re.finditer(r"\\begin\s*\{(acks?|anonsuppress)\}.*?\\end\s*\{\1\}|\\(?:acknowledge?ments?|ACKNOWLEDGE?MENT)\s*(?=\{)", src, re.S):
+        end = m.end() if m.group(1) else _group(src, m.end())[1]
+        out.update(range(src.count("\n", 0, m.start()) + 1, src.count("\n", 0, end) + 2))
+    return out
+
+
+TITLE_CMD = ("title", "TITLE", "icmltitle", "Title")
+FRONT_CMD = ("author", "AUTHOR", "affiliation", "AFF", "affil", "icmlauthor", "icmlaffiliation",
+             "icmlcorrespondingauthor", "address", "email", "EMAIL", "institute")
+
+
+def _tex_title(src: str) -> str:
+    for cmd in TITLE_CMD:
+        t = _tex_arg(src, cmd)
+        if t:
+            return _tex_plain(_tex_drop_cmd(t[0], "thanks|footnote|titlenote|footnotemark|tnoteref|thanksref|tnotetext|subtitlenote"))
+    return ""
+
+
+def _tex_fronts(src: str) -> tuple[list[str], str]:
+    """The author block, one string per line, and the source with it blanked."""
+    fronts: list[str] = []
+    rest = list(src)
+    for cmd in FRONT_CMD:
+        for m in re.finditer(r"\\%s\*?\s*(?:\[[^\]]*\])?\s*\{" % cmd, src):
+            body, end = _group(src, m.end() - 1)
+            if cmd in {"icmlaffiliation", "icmlcorrespondingauthor"} and src[end: end + 1] == "{":
+                second, end = _group(src, end)
+                body = ("" if cmd == "icmlaffiliation" else body + "\\\\") + second  # {key}{address}, {name}{email}
+            rest[m.start(): end] = ["\n" if c == "\n" else " " for c in src[m.start(): end]]
+            body = _tex_drop_cmd(body, "thanks|footnote|titlenote|authornote|thanksref|inst")
+            for part in re.split(r"\\\\(?:\[[^\]]*\])?|\\(?:and|And|AND|quad|qquad|newline)(?![a-zA-Z])", body):
+                part = _tex_plain(part)
+                if part and part not in fronts:
+                    fronts.append(part)
+    return fronts, "".join(rest)
+
+
+def _tex_keyword_lines(src: str) -> tuple[str, list[Line]]:
+    """Keywords, JEL codes and the abstract given through class commands or environments.
+    Returns the source with keyword blocks blanked, and the front-matter lines they print."""
+    found: list[Line] = []
+
+    def keywords(body: str, no: int, label: str = "Keywords") -> None:
+        parts = re.split(r"\\(JEL|PACS|MSC)(?![a-zA-Z])\s*(?:\[[^\]]*\])?\s*(?:codes?\b|classification\b)?\s*[:：]?", body)
+        for lab, text in [(label, parts[0])] + list(zip(parts[1::2], parts[2::2])):
+            text = re.sub(r"\\sep(?![a-zA-Z])|\\and(?![a-zA-Z])|\\kwd\s*(?:\[[^\]]*\])?|\\\\", "; ", text)
+            text = re.sub(r"(?:;\s*)+", "; ", _tex_plain(text)).strip("; ")
+            if text:
+                found.append(Line(no, f"{lab}: {text}", kind="front"))
+
+    def lift(pat: str, label: str | None, env: bool) -> None:
+        nonlocal src
+        pos = 0
+        while True:
+            m = re.compile(pat, re.S).search(src, pos)
+            if not m:
+                return
+            if env:
+                body, end = m.group(1), m.end()
+            else:
+                body, end = _group(src, m.end() - 1)
+            lab = label or ("JEL" if re.search("JEL", m.group(0)) else "PACS")
+            keywords(body, src[: m.start()].count("\n") + 1, lab)
+            src = src[: m.start()] + _blank(src[m.start(): end]) + src[end:]
+            pos = m.start()
+
+    lift(r"\\begin\s*\{(?:keywords?|IEEEkeywords)\}(.*?)\\end\s*\{(?:keywords?|IEEEkeywords)\}", "Keywords", True)
+    lift(r"\\(?:keywords|KEYWORDS|keyword|icmlkeywords|Keywords)\s*\{", "Keywords", False)
+    lift(r"\\(?:JEL|jel|JELcodes|jelcodes|JELclass|jelclass|jelclassification|JELclassification)\s*\{", "JEL", False)
+    lift(r"\\pacs\s*(?:\[[^\]]*\])?\s*\{", None, False)
+    return src, found
+
+
+def _tex_structure(src: str) -> str:
+    """Rewrite class-specific abstract and statement markup into forms the line reader knows."""
+    for m in list(re.finditer(r"\\(?:abstract|ABSTRACT|Abstract)\s*\{", src))[::-1]:
+        body, end = _group(src, m.end() - 1)
+        src = src[: m.start()] + "\\begin{abstract}" + body + "\\end{abstract}" + src[end:]
+    names = "|".join(TEX_STATEMENTS)
+    src = re.sub(r"\\begin\s*\{(%s)\}(?:\[[^\]]*\])?" % names,
+                 lambda m: f"{_STMT}{TEX_STATEMENTS[m.group(1)]}{_END}", src)
+    src = re.sub(r"\\end\s*\{(?:%s)\}" % names, _STMT_END, src)
+    for m in list(re.finditer(r"\\(%s)\s*\{" % names, src))[::-1]:
+        body, end = _group(src, m.end() - 1)
+        src = src[: m.start()] + f"{_STMT}{TEX_STATEMENTS[m.group(1)]}{_END}{body}{_STMT_END}" + src[end:]
+    src = re.sub(r"\\(acknowledge?ments?)(?![a-zA-Z{])(?!\s*\{)",
+                 lambda m: f"{_STMT}{TEX_STATEMENTS.get(m.group(1), 'Acknowledgments')}{_END}", src)
+    return src
+
+
+def _mark_math(src: str) -> tuple[str, set[int]]:
+    """Delimit formulas. Returns the source with inline formulas (and displays that share a
+    line with text) wrapped in control characters, and the 1-based lines that hold only a
+    displayed formula."""
+    lines: set[int] = set()
+
+    def display(m: re.Match) -> str:
+        first = src[: m.start()].count("\n") + 1
+        before = src[src.rfind("\n", 0, m.start()) + 1: m.start()]
+        eol = src.find("\n", m.end())
+        after = src[m.end(): eol if eol >= 0 else len(src)]
+        if not before.strip() and not re.sub(r"[.,;]", "", after).strip():
+            lines.update(range(first, first + m.group(0).count("\n") + 1))
+            return m.group(0)
+        return "\n".join(f"{_DISPLAY}{ln}{_END}" for ln in m.group(0).split("\n"))
+
+    pat = re.compile(r"\\begin\{((?:%s)\*?)\}.*?\\end\{\1\}|(?<!\\)\\\[.*?\\\]|(?<!\\)\$\$.+?(?<!\\)\$\$" % DISPLAY_ENV, re.S)
+    marked = pat.sub(display, src)
+    para = r"(?:[^$\\\n]|\\.|\n(?!\s*\n))"
+    marked = re.sub(rf"(?<!\\)\$(?!\$)({para}+?)\$", lambda m: _INLINE + m.group(1) + _END, marked, flags=re.S)
+    marked = re.sub(r"(?<!\\)\\\((.+?)\\\)", lambda m: _INLINE + m.group(1) + _END, marked, flags=re.S)
+    return marked, lines
+
+
+def _env_labels(src: str) -> list[tuple[str, int]]:
+    """Labels an environment sets from its arguments: \\newenvironment{theorem}[2]{…\\label{thm:#2}}{…}
+    and \\newtcbtheorem[..]{theorem}{Theorem}{..}{thm}, both used as \\begin{theorem}{Title}{key}."""
+    made: dict[str, tuple[int, str]] = {}  # environment -> (number of arguments, label pattern)
+    for m in re.finditer(r"\\(?:re)?newenvironment\*?\s*\{(\w+\*?)\}\s*\[(\d)\]\s*(?=\{)", src):
+        lab = re.search(r"\\label\s*\{([^{}]*#\d[^{}]*)\}", _group(src, m.end())[0])
+        if lab:
+            made[m.group(1)] = (int(m.group(2)), lab.group(1))
+    for m in re.finditer(r"\\newtcbtheorem\s*(?:\[[^\]]*\])?\s*\{(\w+)\}\s*\{[^{}]*\}\s*(?=\{)", src):
+        end = _group(src, m.end())[1]
+        prefix = re.compile(r"\s*\{([^{}]*)\}").match(src, end)
+        if prefix:
+            made[m.group(1)] = (2, prefix.group(1) + ":#2")
+    out = []
+    for name, (n, pattern) in made.items():
+        for m in re.finditer(r"\\begin\s*\{%s\}\s*(?:\[[^\]]*\])?" % re.escape(name), src):
+            args, k = [], m.end()
+            while len(args) < n:
+                gap = re.compile(r"\s*(?=\{)").match(src, k)
+                if not gap:
+                    break
+                arg, k = _group(src, gap.end())
+                args.append(arg)
+            if len(args) == n:
+                out.append((re.sub(r"#(\d)", lambda d: args[int(d.group(1)) - 1] if 0 < int(d.group(1)) <= n else "", pattern).strip(), m.start()))
+    return out
 
 
 def load_tex(path: Path, bib: Path | None) -> Doc:
-    missing: list[str] = []
-    raw = _expand_inputs(path, missing)
-    doc = Doc(path=path, fmt="tex", missing_inputs=missing)
+    doc = Doc(path=path, fmt="tex")
+    raw, doc.origins = _expand_inputs(path, doc)
     # comments: keep them for the leftover scan, drop them from the text
     src_lines = []
-    for i, line in enumerate(raw.splitlines(), 1):
-        m = re.search(r"(?<!\\)%(.*)$", line)
-        if m:
-            if m.group(1).strip():
-                doc.comments.append((m.group(1).strip(), i))
-            line = line[: m.start()]
+    for i, line in enumerate(raw.split("\n"), 1):
+        c = _comment_at(line)
+        if c >= 0:
+            if line[c + 1:].strip():
+                doc.comments.append((line[c + 1:].strip(), i))
+            line = line[:c]
         src_lines.append(line)
     src = "\n".join(src_lines)
+    # \renewcommand{\thetable}{A\arabic{table}} starts an appendix series
+    m = re.search(r"\\renewcommand\*?\s*\{?\s*\\the(?:table|figure)\s*\}?\s*\{[^{}]*?(?:[A-Z]|\\Alph)", src[max(src.find("\\begin{document}"), 0):])
+    if m:
+        doc.appendix_series = src.count("\n", 0, max(src.find("\\begin{document}"), 0) + m.start()) + 1
+    src, macros = _macros(src)
+    # Wrappers such as \newcommand{\figref}[1]{Figure~\ref{#1}}: fill them in where they are used
+    probe = re.compile(rf"{REF_CMD}\s*\{{|{CITE_CMD}|\\hyperref|\\label\s*\{{|\\[cC]refrange")
+    for _ in range(3):
+        for name, spec in macros.items():
+            if spec[0] and "#" in spec[2] and probe.search(spec[2]) and f"\\{name}" in src and name not in {"ref", "cite", "label"}:
+                src = _use_macro(src, name, spec)
+
+    # \author{\paperauthors}, \title{\sys: …}: the names are in the macro, not in the command
+    block = " ".join(_group(src, m.end() - 1)[0] for m in re.finditer(r"\\(?:%s)\*?\s*(?:\[[^\]]*\])?\s*\{" % "|".join(TITLE_CMD + FRONT_CMD), src))
+    for name in re.findall(r"\\([a-zA-Z]+)", block):
+        if name in macros and not macros[name][0] and not re.search(r"\\(?:%s)(?![a-zA-Z])" % re.escape(name), macros[name][2]):
+            src = _use_macro(src, name, macros[name])
+
+    newlines = [m.start() for m in re.finditer("\n", src)]
+
+    def lineno(pos: int) -> int:
+        return bisect_left(newlines, pos) + 1
+
     doc.source = src
     doc.tracked = len(re.findall(r"\\DIF(?:add|del)(?:begin|end)?\b", src))
-    t = _tex_arg(src, "title")
-    doc.title = _tex_plain(t[0]) if t else ""
-    fronts = []
-    for cmd in ("author", "affiliation", "icmlauthor", "icmlaffiliation", "icmlcorrespondingauthor",
-                "address", "email", "institute"):
-        for m in re.finditer(r"\\%s\*?(?:\[[^\]]*\])?\{" % cmd, src):
-            a = _tex_arg(src[m.start():], cmd)
-            if a:
-                fronts.append(a[0])
-    doc.front = _tex_plain(" \n ".join(fronts))
+    doc.title = _tex_title(src)
+    fronts, no_front = _tex_fronts(src)
+    doc.front = "\n".join(fronts)
+    doc.hides_authors = _hides_authors(src)
+    doc.hidden_acks = _hidden_acks(src, doc.hides_authors)
     doc.nocite_all = bool(re.search(r"\\nocite\{\*\}", src))
 
-    for m in re.finditer(r"\\(?:no)?cite[a-zA-Z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}", src):
-        line = src[: m.start()].count("\n") + 1
-        if m.group(0).startswith("\\nocite"):
+    for m in CITE.finditer(src):
+        if (m.group(1) or m.group(3)).startswith("\\nocite"):
             continue
-        for key in m.group(1).split(","):
-            if key.strip():
-                doc.cite_keys.append((key.strip(), line))
-    for m in re.finditer(r"\\bibitem(?:\[[^\]]*\])?\{([^}]+)\}", src):
-        doc.bib_keys[m.group(1).strip()] = src[: m.start()].count("\n") + 1
-    bibs = []
-    if bib:
-        bibs.append(bib)
-    for m in re.finditer(r"\\(?:bibliography|addbibresource)\{([^}]+)\}", src):
-        for name in m.group(1).split(","):
-            p = path.parent / name.strip()
-            bibs.append(p if p.suffix == ".bib" else p.with_suffix(".bib"))
-    # arXiv sources usually ship the compiled .bbl instead of the .bib
-    bbl = path.with_suffix(".bbl")
-    if bbl.exists():
-        for m in re.finditer(r"\\bibitem(?:\[[^\]]*\])?\{([^}]+)\}", bbl.read_text(encoding="utf-8", errors="replace")):
-            doc.bib_keys.setdefault(m.group(1).strip(), 0)
-        doc.metadata["bib_files"] = doc.metadata.get("bib_files", []) + [str(bbl)]
-    for b in bibs:
-        if b.exists():
-            btxt = b.read_text(encoding="utf-8", errors="replace")
-            for m in re.finditer(r"@\w+\s*\{\s*([^,\s]+)\s*,", btxt):
-                if not m.group(0).lower().startswith(("@comment", "@string", "@preamble")):
-                    doc.bib_keys.setdefault(m.group(1), 0)
-            doc.metadata["bib_files"] = doc.metadata.get("bib_files", []) + [str(b)]
-    for m in re.finditer(r"\\label\{([^}]+)\}", src):
-        doc.labels[m.group(1)] = src[: m.start()].count("\n") + 1
-    for m in re.finditer(r"\\(?:auto|c|C|eq|page|name)?ref\*?\{([^}]+)\}", src):
-        for key in m.group(1).split(","):
-            doc.refs.append((key.strip(), src[: m.start()].count("\n") + 1))
-    for m in re.finditer(r"\\begin\{(table|figure)\*?\}(.*?)\\end\{\1\*?\}", src, re.S):
-        body = m.group(2)
-        lab = re.search(r"\\label\{([^}]+)\}", body)
+        args = re.sub(r"\[(?:[^\[\]{}]|\{[^{}]*\})*\]", "", m.group(2) or m.group(4))
+        for group in re.findall(r"\{([^{}]*)\}", args):
+            for key in group.split(","):
+                key = key.strip()
+                if key and not re.search(r"[#\\]", key):
+                    doc.cite_keys.append((key, lineno(m.start())))
+    _read_bibs(doc, src, path, bib)
+    for m in re.finditer(r"\\label\s*(?:\[[^\]]*\])?\s*\{([^}]+)\}", src):
+        doc.labels[m.group(1).strip()] = lineno(m.start())
+    for m in re.finditer(r"(?<![\\\w])label\s*=\s*\{?\s*([^,{}\[\]\s]+)", src):  # tabularray, listings, beamer options
+        doc.labels.setdefault(m.group(1), lineno(m.start()))
+    for key, pos in _env_labels(src):
+        doc.labels.setdefault(key, lineno(pos))
+    # \renewcommand{\@maketitle}{… \label{fig:teaser} …}: typeset wherever the macro is used
+    for name, (_, _, body) in macros.items():
+        if "@" in name or re.search(r"\\%s(?![a-zA-Z@])" % re.escape(name), src):
+            for m in re.finditer(r"\\label\s*(?:\[[^\]]*\])?\s*\{([^}#]+)\}", body):
+                doc.labels.setdefault(m.group(1).strip(), 0)
+    if re.search(r"\{[^{}]*\blastpage\b[^{}]*\}", src):
+        doc.labels.setdefault("LastPage", 0)
+    for m in re.finditer(r"\\external(?:cite)?document\s*(?:\[([^\]]*)\])?\s*(?:\[[^\]]*\])?\s*\{([^}]+)\}", src):
+        ext = path.parent / m.group(2).strip()
+        ext = next((e for e in (ext.with_name(ext.name + ".tex"), ext.with_name(ext.name + ".aux"), ext) if e.is_file()), None)
+        if ext is None:
+            doc.unread_labels.append(m.group(2).strip())
+            continue
+        etxt = _expand_inputs(ext, Doc(path=ext, fmt="tex"))[0] if ext.suffix == ".tex" else read_text(ext)
+        for lm in re.finditer(r"\\(?:new)?label\s*(?:\[[^\]]*\])?\s*\{([^}]+)\}", etxt):
+            doc.labels.setdefault((m.group(1) or "") + lm.group(1), 0)
+    refs = [(m.start(), key) for m in REF.finditer(src) for key in m.group(1).split(",")]
+    refs += [(m.start(), m.group(1)) for m in HYPERREF.finditer(src)]
+    for m in REF_RANGE.finditer(src):
+        refs += [(m.start(), m.group(1)), (m.start(), m.group(2))]
+        doc.ref_ranges.append((m.group(1).strip(), m.group(2).strip()))
+    for m in re.finditer(rf"{REF_CMD}\{{([^{{}},]+)\}}\)?\s*(?:-{{1,3}}|–|—|to|through)\s*(?:\\,|~)?\(?{REF_CMD}\{{([^{{}},]+)\}}", src):
+        doc.ref_ranges.append((m.group(1).strip(), m.group(2).strip()))
+    # \figref and friends defined in a class or style file that is not read here
+    known = {pos for pos, _ in refs}
+    refs += [(m.start(), m.group(1)) for m in re.finditer(r"\\[a-zA-Z]*[rR]ef[a-zA-Z]*\s*\{([^{}]+)\}", src)
+             if m.start() not in known and m.group(1).strip() in doc.labels]
+    doc.refs = [(key.strip(), lineno(pos)) for pos, key in sorted(refs) if key.strip() and "#" not in key]
+
+    floats: list[tuple[int, int]] = []  # line ranges of the outermost floats
+    pat = re.compile(r"\\begin\s*\{(%s)(\*?)\}" % "|".join(FLOAT_ENV))
+    pos = 0
+    while True:
+        m = pat.search(src, pos)
+        if not m:
+            break
+        env = m.group(1) + m.group(2)
+        em = re.compile(r"\\end\s*\{%s\}" % re.escape(env)).search(src, m.end())
+        end = em.end() if em else m.end()
+        body = src[m.end(): em.start() if em else m.end()]
+        pos = end
+        first, last = lineno(m.start()), lineno(end)
+        floats.append((first, last))
+        # A bare longtable/threeparttable/tblr is an exhibit only when it has a caption.
+        if m.group(1) in {"longtable", "threeparttable", "talltblr", "longtblr", "supertabular", "xltabular"} \
+                and not re.search(r"\\caption\b|(?<![\w\\])caption\s*=", body):
+            continue
+        labels = [x.strip() for x in re.findall(r"\\label\s*(?:\[[^\]]*\])?\s*\{([^}]+)\}", body)]
+        labels += re.findall(r"(?<![\\\w])label\s*=\s*\{?\s*([^,{}\[\]\s]+)", body)
         doc.tex_tables.append({
-            "kind": m.group(1),
-            "label": lab.group(1) if lab else "",
+            "kind": FLOAT_ENV[m.group(1)],
+            "label": labels[-1] if labels and FLOAT_ENV[m.group(1)] == "figure" else (labels[0] if labels else ""),
+            "labels": labels,
             "text": _tex_plain(body) + "\n" + "\n".join(_tex_plain(r) for r in re.split(r"\\\\", body)),
-            "line": src[: m.start()].count("\n") + 1,
+            "line": first,
         })
 
-    # body lines with headings
-    body_start = src.find("\\begin{document}")
-    in_abstract = in_bib = in_float = False
-    heading_re = re.compile(r"\\(part|chapter|section|subsection|subsubsection|paragraph)\*?(?:\[[^\]]*\])?\{")
-    lines = src.splitlines()
-    first = src[:body_start].count("\n") + 1 if body_start >= 0 else 1
-    i = first - 1
-    while i < len(lines):
-        no, line = i + 1, lines[i]
-        i += 1
-        if "\\begin{abstract}" in line:
-            in_abstract = True
-            doc.lines.append(Line(no, "Abstract", heading=1))
-            line = line.split("\\begin{abstract}", 1)[1]
-        if "\\end{abstract}" in line:
-            line = line.split("\\end{abstract}", 1)[0]
-            if line.strip():
-                doc.lines.append(Line(no, _tex_plain(line)))
-            in_abstract = False
-            doc.lines.append(Line(no, "", heading=9))  # sentinel: abstract ended
-            continue
-        if "\\begin{thebibliography}" in line:
-            in_bib = True
-            doc.lines.append(Line(no, "References", heading=1))
-            continue
-        if "\\end{thebibliography}" in line:
-            in_bib = False
-            continue
-        if re.search(r"\\(bibliography|printbibliography)\b", line) and not in_bib:
-            doc.lines.append(Line(no, "References", heading=1))
-            continue
-        if re.search(r"\\appendix\b", line):
-            doc.lines.append(Line(no, "Appendix", heading=1))
-            continue
-        hm = heading_re.search(line)
-        if hm:
-            a = _tex_arg(line[hm.start():] + "\n" + "\n".join(lines[i:i + 3]), hm.group(1))
-            level = {"part": 1, "chapter": 1, "section": 1, "subsection": 2,
-                     "subsubsection": 3, "paragraph": 4}[hm.group(1)]
-            htext = _tex_plain(a[0]) if a else ""
-            doc.lines.append(Line(no, htext, heading=level))
-            rest = line[hm.end():]
-            rest = rest.split("}", 1)[1] if "}" in rest else ""
-            if rest.strip():
-                doc.lines.append(Line(no, _tex_plain(rest)))
-            continue
-        if in_bib and "\\bibitem" in line:
-            doc.lines.append(Line(no, _tex_plain(re.sub(r"\\bibitem(?:\[[^\]]*\])?\{[^}]*\}", "", line)), kind="ref"))
-            continue
-        if re.search(r"\\begin\{(table|figure|threeparttable)\*?\}", line):
-            in_float = True
-        kind = "table" if "&" in line and "\\\\" in line else ("float" if in_float else "text")
-        if re.search(r"\\end\{(table|figure)\*?\}", line):
-            in_float = False
-        plain = _tex_plain(line)
-        if plain:
-            if re.search(r"\\caption", line):
-                kind = "caption"
-            doc.lines.append(Line(no, plain, kind=kind))
+    _tex_lines(doc, no_front, floats)
+    close_abstract(doc)
     return doc
 
 
+def _tex_lines(doc: Doc, src: str, floats: list[tuple[int, int]]) -> None:
+    """Fill ``doc.lines``: headings, and one line per paragraph, table row or caption."""
+    src, front = _tex_keyword_lines(src)
+    src = _tex_structure(src)
+    src, math_lines = _mark_math(src)
+    doc.lines += front
+    body_start = src.find("\\begin{document}")
+    m = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", src[:max(body_start, 0)], re.S)
+    if m:  # an abstract given in the preamble
+        no = src[: m.start()].count("\n") + 1
+        text, prose = _split_math(_tex_plain(m.group(1)))
+        doc.lines += [Line(no, "Abstract", heading=1), Line(no, text, prose=prose), Line(no, "", heading=9)]
+    in_bib = False
+    heading_re = re.compile(r"\\(part|chapter|section|subsection|subsubsection|paragraph|subparagraph)\*?\s*(?:\[[^\]]*\])?\s*\{")
+    levels = {"part": 1, "chapter": 1, "section": 1, "subsection": 2, "subsubsection": 3, "paragraph": 4, "subparagraph": 5}
+    lines = src.split("\n")
+    in_float = {k for a, b in floats for k in range(a, b + 1)}
+    buf: list[tuple[int, str]] = []
+
+    def flush() -> None:
+        nonlocal buf
+        rows, buf = buf, []
+        if not rows:
+            return
+        text, marks = _join(rows, _tex_plain)
+        text, prose = _split_math(text)
+        if not text.strip():
+            return
+        raw = rows[0][1] if len(rows) == 1 else " ".join(r for _, r in rows)
+        lm = re.match(r"\s*(?:\\(?:noindent|indent|par|item|medskip|smallskip|bigskip|vspace\*?\{[^}]*\}))*\s*(?:\[\])?\s*"
+                      r"\{?\s*\\(?:textbf|textit|textsc|emph|underline|bfseries|itshape|bf|it|em)(?![a-zA-Z])\s*(\{)?", raw)
+        lead = ""
+        if lm:
+            lead = _group(raw, lm.end() - 1)[0] if lm.group(1) else re.split(r"[}.:]", raw[lm.end():])[0]
+            lead = _split_math(_tex_plain(lead))[0]
+        doc.lines.append(Line(rows[0][0], text, lead=lead, marks=marks, prose=prose))
+
+    def heading(no: int, text: str, level: int) -> None:
+        flush()
+        doc.lines.append(Line(no, text, heading=level))
+
+    first = src[:body_start].count("\n") + 1 if body_start >= 0 else 1
+    i = first - 1
+    if body_start >= 0:
+        lines[i] = lines[i].split("\\begin{document}", 1)[1]
+    pending: list[str] = []
+    while i < len(lines) or pending:
+        if pending:
+            line = pending.pop(0)
+        else:
+            line = lines[i]
+            i += 1
+        no = i
+        if not line.strip():
+            flush()
+            continue
+        sm = re.search(rf"{_STMT}([^{_END}]*){_END}|{_STMT_END}|\\begin\{{abstract\}}|\\end\{{abstract\}}|"
+                       r"\\begin\{thebibliography\}(?:\{[^}]*\})?|\\end\{thebibliography\}|"
+                       r"\\(?:bibliography|printbibliography)(?![a-zA-Z])\s*(?:\[[^\]]*\])?\s*(?:\{[^}]*\})?|"
+                       r"\\appendix(?![a-zA-Z])|\\begin\{appendi(?:x|ces)\}|\\end\{appendi(?:x|ces)\}", line)
+        hm = heading_re.search(line)
+        if sm and not (hm and hm.start() < sm.start()):
+            tok = sm.group(0)
+            if line[: sm.start()].strip():
+                buf.append((no, line[: sm.start()]))
+            if tok[0] == _STMT:
+                heading(no, sm.group(1), 1)
+            elif tok[0] == _STMT_END:
+                flush()
+                if any(x.heading for x in doc.lines) and doc.lines[-1].heading != 9:
+                    doc.lines.append(Line(no, "", heading=9))
+            elif tok == "\\begin{abstract}":
+                heading(no, "Abstract", 1)
+            elif tok == "\\end{abstract}":
+                heading(no, "", 9)  # sentinel: abstract ended
+            elif tok.startswith("\\begin{thebibliography}"):
+                in_bib = True
+                heading(no, "References", 1)
+            elif tok == "\\end{thebibliography}":
+                flush()
+                in_bib = False
+            elif "appendi" in tok:
+                if not tok.startswith("\\end"):
+                    heading(no, "Appendix", 1)
+            elif not in_bib:
+                heading(no, "References", 1)
+            if line[sm.end():].strip():
+                pending.insert(0, line[sm.end():])
+            continue
+        if hm:
+            if line[: hm.start()].strip() and _tex_plain(line[: hm.start()]):
+                buf.append((no, line[: hm.start()]))
+            tail = line[hm.end() - 1:]
+            block = tail + "\n" + "\n".join(lines[i:i + 3])
+            arg, end = _group(block, 0)
+            extra = block[:end].count("\n")
+            i += extra
+            htext = _split_math(_tex_plain(_tex_drop_cmd(arg, "footnote|thanks|footnotemark")))[0]
+            heading(no, htext, levels[hm.group(1)])
+            rest = block[end:].split("\n", 1)[0]
+            if rest.strip():
+                pending.insert(0, rest)
+            continue
+        if in_bib:
+            if "\\bibitem" in line:
+                flush()
+                line = BIBITEM.sub("", line)
+                plain = _tex_plain(line)
+                if plain:
+                    doc.lines.append(Line(no, plain, kind="ref"))
+                continue
+            plain = _tex_plain(line)
+            if plain:
+                doc.lines.append(Line(no, plain, kind="ref"))
+            continue
+        cell = "\\\\" in line and re.search(r"(?<!\\)&", line)
+        if no in math_lines:
+            flush()
+            text = _split_math(_tex_plain(line))[0]
+            if text:
+                doc.lines.append(Line(no, text, kind="math"))
+            continue
+        if no in in_float or cell:
+            flush()
+            text, prose = _split_math(_tex_plain(line))
+            kind = "caption" if "\\caption" in line else ("table" if cell else "float")
+            if text:
+                doc.lines.append(Line(no, text, kind=kind, prose=prose))
+            continue
+        if re.match(r"\s*\\(?:newpage|clearpage|cleardoublepage|pagebreak)(?![a-zA-Z])", line) and doc.lines:
+            flush()
+            head = next((k for k in range(len(doc.lines) - 1, -1, -1) if doc.lines[k].heading), None)
+            if head is not None and is_abstract_h(doc.lines[head].text) and head < len(doc.lines) - 1:
+                heading(no, "", 9)  # a page break ends an abstract set as a section
+        plain = _split_math(_tex_plain(line))[0]
+        # Only a blank line, \par or a forced break ends a paragraph; anything else is a wrapped line.
+        starts = re.match(r"\s*(?:\\(?:noindent|par|item|begin|end|medskip|smallskip|bigskip|vspace|newpage|clearpage|"
+                          r"maketitle|centering|setstretch)(?![a-zA-Z]))", line)
+        if buf and (starts or KW_LINE.match(plain) or JEL_LINE.match(plain) or NOTE_LINE.match(plain)):
+            flush()
+        if plain:
+            buf.append((no, line))
+        if re.search(r"\\\\\*?(?:\[[^\]]*\])?\s*$|\\(?:par|newline)\s*$", line):
+            flush()
+    flush()
+
+
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+R_ID = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
+MC_FALLBACK = "{http://schemas.openxmlformats.org/markup-compatibility/2006}Fallback"
+# "Strict Open XML" uses other namespace names for the same elements.
+STRICT_NS = ((b"http://purl.oclc.org/ooxml/wordprocessingml/main", b"http://schemas.openxmlformats.org/wordprocessingml/2006/main"),
+             (b"http://purl.oclc.org/ooxml/officeDocument/relationships",
+              b"http://schemas.openxmlformats.org/officeDocument/2006/relationships"))
+
+
+def _docx_runs(p, out: list, boxes: list, links: list, sup: bool = False, bold: bool = False) -> None:
+    """Collect (text, bold, superscript) pieces of a paragraph in reading order. Line breaks
+    and tabs are whitespace; a text box is read once and as its own paragraph; text moved
+    away in a tracked move is not read."""
+    for el in p:
+        tag = el.tag
+        if tag in (MC_FALLBACK, W + "moveFrom", W + "del", W + "pPr"):
+            continue
+        if tag == W + "txbxContent":
+            boxes.append(el)
+        elif tag == W + "t":
+            out.append((el.text or "", bold, sup))
+        elif tag in (W + "br", W + "cr", W + "tab", W + "ptab"):
+            out.append((" ", bold, sup))
+        elif tag == W + "noBreakHyphen":
+            out.append(("-", bold, sup))
+        elif tag == W + "r":
+            pr = el.find(W + "rPr")
+            b = pr.find(W + "b") if pr is not None else None
+            v = pr.find(W + "vertAlign") if pr is not None else None
+            _docx_runs(el, out, boxes, links, v is not None and v.get(W + "val") == "superscript",
+                       b is not None and b.get(W + "val") not in {"0", "false", "off"})
+        else:
+            if tag == W + "hyperlink" and el.get(R_ID):
+                links.append(el.get(R_ID))
+            _docx_runs(el, out, boxes, links, sup, bold)
+
+
+def _docx_text(p) -> str:
+    out: list = []
+    boxes: list = []
+    _docx_runs(p, out, boxes, [])
+    text = "".join(t for t, _, _ in out)
+    return " ".join([text] + [_docx_text(b) for b in boxes]).strip()
+
+
+def _docx_blocks(parent):
+    """Paragraphs and tables of a story, looking inside content controls."""
+    for el in parent:
+        if el.tag in (W + "p", W + "tbl"):
+            yield el
+        elif el.tag not in (W + "sectPr", W + "sdtPr", MC_FALLBACK, W + "moveFrom", W + "del"):
+            yield from _docx_blocks(el)
 
 
 def load_docx(path: Path) -> Doc:
     doc = Doc(path=path, fmt="docx", loc_unit="paragraph")
+    levels: dict[str, int] = {}
     style_names: dict[str, str] = {}
     with zipfile.ZipFile(path) as z:
-        xml = z.read("word/document.xml")
-        names = set(z.namelist())
+        names = z.namelist()
+
+        def part(name: str):
+            raw = z.read(name)
+            for a, b in STRICT_NS:
+                raw = raw.replace(a, b)
+            return ET.fromstring(raw)
+
+        root = part("word/document.xml")
         if "word/styles.xml" in names:
             # styleIds are locale-dependent ("Heading1", or "1"/"2" in Chinese Word); the
-            # w:name ("heading 1", "Title") is not.
-            for st in ET.fromstring(z.read("word/styles.xml")).iter(W + "style"):
-                nm = st.find(W + "name")
-                if nm is not None and st.get(W + "styleId"):
-                    style_names[st.get(W + "styleId")] = (nm.get(W + "val") or "").lower()
+            # w:name ("heading 1", "Title") is not. Template styles are based on a heading.
+            based: dict[str, str] = {}
+            for st in part("word/styles.xml").iter(W + "style"):
+                sid = st.get(W + "styleId")
+                if not sid:
+                    continue
+                nm, base = st.find(W + "name"), st.find(W + "basedOn")
+                style_names[sid] = ((nm.get(W + "val") if nm is not None else "") or "").lower()
+                based[sid] = (base.get(W + "val") if base is not None else "") or ""
+                hm = re.match(r"(?:heading|标题)\s*(\d)", style_names[sid])
+                ol = st.find(f"{W}pPr/{W}outlineLvl")
+                if hm:
+                    levels[sid] = int(hm.group(1))
+                elif ol is not None and (ol.get(W + "val") or "9").isdigit() and int(ol.get(W + "val")) < 9:
+                    levels[sid] = int(ol.get(W + "val")) + 1
+            for sid in based:
+                cur, hops = sid, 0
+                while cur and cur not in levels and hops < 12 and style_names.get(cur) != "title":
+                    cur, hops = based.get(cur, ""), hops + 1
+                if cur in levels:
+                    levels[sid] = levels[cur]
+        rels: dict[str, str] = {}
+        if "word/_rels/document.xml.rels" in names:
+            for r in ET.fromstring(z.read("word/_rels/document.xml.rels")):
+                if r.get("TargetMode") == "External":
+                    rels[r.get("Id") or ""] = r.get("Target") or ""
         if "word/comments.xml" in names:
-            croot = ET.fromstring(z.read("word/comments.xml"))
-            for c in croot.iter(W + "comment"):
-                txt = "".join(t.text or "" for t in c.iter(W + "t"))
-                doc.comments.append((txt[:80], 0))
+            for c in part("word/comments.xml").iter(W + "comment"):
+                doc.comments.append((_docx_text(c)[:80], 0))
         if "docProps/core.xml" in names:
             core = z.read("docProps/core.xml").decode("utf-8", "replace")
             for tag in ("creator", "lastModifiedBy"):
                 m = re.search(r"<(?:dc|cp):%s>([^<]*)</" % tag, core)
                 if m and m.group(1).strip():
                     doc.metadata[tag] = m.group(1).strip()
-    root = ET.fromstring(xml)
-    doc.tracked = sum(1 for _ in root.iter(W + "ins")) + sum(1 for _ in root.iter(W + "del"))
+        stories = []
+        for name in sorted(names):
+            m = re.fullmatch(r"word/(footnote|endnote|header|footer)s?\d*\.xml", name)
+            if m:
+                stories.append((m.group(1), part(name)))
+    parts = [root] + [s for _, s in stories]
+    doc.tracked = sum(1 for s in parts for el in s.iter()
+                      if el.tag in {W + "ins", W + "del", W + "moveFrom", W + "moveTo"})
+    doc.reformatted = sum(1 for s in parts for el in s.iter() if str(el.tag).endswith("PrChange"))
     body = root.find(W + "body")
     n = 0
-    seen_title = False
-    in_front = False
-    for el in list(body) if body is not None else []:
-        if el.tag == W + "tbl":
-            for row in el.iter(W + "tr"):
-                cells = [" ".join("".join(t.text or "" for t in p.iter(W + "t")) for p in c.iter(W + "p"))
-                         for c in row.iter(W + "tc")]
-                n += 1
-                txt = " ".join(c.strip() for c in cells if c.strip())
-                if txt:
-                    doc.lines.append(Line(n, txt, kind="table"))
-            continue
-        if el.tag != W + "p":
-            continue
+    seen_title = in_front = runin = False
+
+    def add(line: Line) -> None:
+        doc.lines.append(line)
+
+    def paragraph(el) -> None:
+        nonlocal n, seen_title, in_front, runin
         n += 1
         style = el.find(f"{W}pPr/{W}pStyle")
         sid = (style.get(W + "val") if style is not None else "") or ""
-        sname = style_names.get(sid, sid)
-        txt = "".join(t.text or "" for t in el.iter(W + "t")).strip()  # deletions live in w:delText
-        if not txt:
-            continue
-        if sname.lower() == "title" and not seen_title:
-            doc.title, seen_title, in_front = txt, True, True
-            continue
-        hm = re.match(r"(?:heading|标题)\s*(\d)", sname, re.I) or (re.match(r"(\d)$", sname) if not style_names else None)
-        level = int(hm.group(1)) if hm else 0
-        if not level and (is_abstract_h(txt) or is_refs_h(txt)) and len(txt) < 40:
-            level = 1
-        if level:
-            in_front = False
-            doc.lines.append(Line(n, txt, heading=level))
-            continue
-        if in_front:
-            doc.front += txt + "\n"
-            doc.lines.append(Line(n, txt, kind="front"))
-            continue
-        kind = "caption" if caption_match(txt) else "text"
-        doc.lines.append(Line(n, txt, kind=kind))
+        sname = style_names.get(sid, sid).lower()
+        runs: list = []
+        boxes: list = []
+        links: list = []
+        _docx_runs(el, runs, boxes, links)
+        full = "".join(t for t, _, _ in runs)
+        txt = re.sub(r"\s+", " ", full).strip()
+        here = n
+        doc.links += [(rels[x], here, txt) for x in links if rels.get(x)]
+        pos = 0
+        for t, _, sup in runs:
+            # a superscript number after a word or punctuation is a citation; after a digit it is a power
+            if sup and re.fullmatch(r"\s*\d{1,3}(?:\s*[-–,]\s*\d{1,3})*\s*", t) and re.search(r"[^\W\d]$|[.,;:)”\"]$", full[:pos]):
+                doc.super_cites += [(k, here) for k in _number_list(t)]
+            pos += len(t)
+        if txt:
+            lead = ""
+            for t, b, _ in runs:
+                if not b and t.strip():
+                    break
+                lead += t
+            lead = lead.strip()
+            all_bold = bool(lead) and re.sub(r"\s+", " ", lead) == txt
+            level = levels.get(sid, 0)
+            if not level and not style_names:
+                hm = re.match(r"(?:heading|标题)?\s*(\d)$", sname)
+                level = int(hm.group(1)) if hm else 0
+            ol = el.find(f"{W}pPr/{W}outlineLvl")
+            if not level and ol is not None and (ol.get(W + "val") or "").isdigit() and int(ol.get(W + "val")) < 9:
+                level = int(ol.get(W + "val")) + 1
+            is_caption = sname == "caption" or bool(caption_match(txt))
+            if not level and not is_caption and len(txt) < 80:
+                if is_abstract_h(txt) or is_refs_h(txt):
+                    level = 1
+                elif not doc.lines and not seen_title:
+                    level = 0  # the first paragraph is the title
+                elif KNOWN_HEADINGS.match(heading_core(txt)) or statement_heading(txt):
+                    level = 1 if all_bold or not re.search(r"[.,;:]$", txt) else 0
+                elif all_bold and any(ln.heading for ln in doc.lines) and not re.search(r"[.,;:。，；：]$", txt) \
+                        and len(txt.split()) <= 12:
+                    level = 2 if re.match(r"\d+\.\d", txt) else 1
+            if sname == "title" and not seen_title:
+                doc.title, seen_title, in_front = txt, True, True
+            elif level:
+                in_front = False
+                add(Line(here, txt, heading=min(level, 6)))
+            elif not any(ln.heading for ln in doc.lines) and runin_abstract(txt, lead) is not None:
+                add(Line(here, "Abstract", heading=1))
+                add(Line(here, runin_abstract(txt, lead) or ""))
+                in_front, runin = False, True
+            elif in_front:
+                if not (KW_LINE.match(txt) or JEL_LINE.match(txt)):
+                    doc.front += txt + "\n"
+                add(Line(here, txt, kind="front", lead=lead))
+            else:
+                add(Line(here, txt, kind="caption" if is_caption else "text", lead=lead if not all_bold else ""))
+        for b in boxes:
+            for p in _docx_blocks(b):
+                block(p)
+
+    def block(el) -> None:
+        nonlocal n
+        if el.tag == W + "p":
+            paragraph(el)
+            return
+        for row in el.iter(W + "tr"):
+            cells = [" ".join(_docx_text(p) for p in c.iter(W + "p")) for c in row.iter(W + "tc")]
+            n += 1
+            txt = " ".join(c.strip() for c in cells if c.strip())
+            if txt:
+                add(Line(n, txt, kind="table"))
+
+    for el in _docx_blocks(body) if body is not None else []:
+        block(el)
     if not seen_title and doc.lines:
         _guess_front(doc)
+    close_abstract(doc, runin)
+    extra: list[Line] = []
+    for kind, story in stories:
+        if kind in {"footnote", "endnote"}:
+            for note in story.iter(W + kind):
+                for p in note.iter(W + "p"):
+                    txt = _docx_text(p)
+                    if txt:
+                        extra.append(Line(0, txt, kind="note", where=f"{kind} {note.get(W + 'id') or ''}".strip()))
+        else:
+            txt = " ".join(filter(None, (_docx_text(p) for p in story.iter(W + "p"))))
+            if txt and not re.fullmatch(r"(?:page\s*)?\d*(?:\s*(?:of|/)\s*\d+)?", txt, re.I):
+                extra.append(Line(0, txt, kind="note", where=f"page {kind}"))
+    if extra:
+        doc.lines += [Line(0, "(notes)", heading=9)] + extra
     return doc
+
+
+def _number_list(s: str) -> list[int]:
+    """'2,4-6' -> [2, 4, 5, 6]"""
+    out: list[int] = []
+    for part in s.split(","):
+        nums = [int(x) for x in re.findall(r"\d+", part)]
+        if len(nums) == 2 and 0 <= nums[1] - nums[0] < 50:
+            out.extend(range(nums[0], nums[1] + 1))
+        else:
+            out.extend(nums[:1])
+    return out
+
+
+class UnreadableFile(Exception):
+    """The file holds no text this tool can read, so no check ran."""
+
+
+def _run_pdf(tool: str, *args: str) -> subprocess.CompletedProcess:
+    return subprocess.run([tool, *args], capture_output=True, text=True, errors="replace", check=False)
 
 
 def load_pdf(path: Path) -> Doc:
     if not shutil.which("pdftotext"):
         raise SystemExit("preflight: PDF input needs pdftotext (poppler). Install it, or pass the .tex/.docx source.")
-    text = subprocess.run(["pdftotext", "-enc", "UTF-8", str(path), "-"], capture_output=True,
-                          text=True, check=False).stdout
+    res = _run_pdf("pdftotext", "-enc", "UTF-8", str(path), "-")
+    text = res.stdout
+    if res.returncode and not text.strip():
+        raise UnreadableFile(f"pdftotext failed ({(res.stderr.strip().splitlines() or ['unknown error'])[-1]})")
     if _two_column(path):
         # pdftotext's reading-order heuristic interleaves the columns of a two-column paper;
         # the content-stream order (-raw) of LaTeX/Word output reads column by column.
-        text = subprocess.run(["pdftotext", "-raw", "-enc", "UTF-8", str(path), "-"], capture_output=True,
-                              text=True, check=False).stdout
-    doc = load_plain(path, text, "pdf")
+        text = _run_pdf("pdftotext", "-raw", "-enc", "UTF-8", str(path), "-").stdout
+    n_pages = max(1, text.count("\f"))
+    if count_chars(text) < 5 * n_pages:
+        raise UnreadableFile(f"only {count_chars(text)} words of text in {n_pages} page(s) — a scanned or image-only PDF? "
+                             "Run OCR, or pass the .tex/.docx source")
+    doc = load_plain(path, text, "pdf", _title_lines(path))
     if shutil.which("pdfinfo"):
-        info = subprocess.run(["pdfinfo", str(path)], capture_output=True, text=True, check=False).stdout
+        info = _run_pdf("pdfinfo", str(path)).stdout
         m = re.search(r"^Pages:\s+(\d+)", info, re.M)
         doc.pages = int(m.group(1)) if m else None
         for key in ("Author", "Creator", "Title"):
@@ -525,8 +1678,60 @@ def load_pdf(path: Path) -> Doc:
             if m and m.group(1).strip():
                 doc.metadata[key.lower()] = m.group(1).strip()
     else:
-        doc.pages = text.count("\f") + 1
+        doc.pages = n_pages
+    _pdf_objects(path, doc)
     return doc
+
+
+def _title_lines(path: Path) -> int:
+    """How many of the first text lines are set in the title's type size. A title that wraps
+    is followed by lines of the same height; an author line is smaller. 0 = cannot tell."""
+    page = _run_pdf("pdftotext", "-bbox-layout", "-l", "1", str(path), "-").stdout
+    rows: list[tuple[float, float]] = []
+    for m in re.finditer(r"<line [^>]*>(.*?)</line>", page, re.S):
+        hs = [float(b) - float(a) for a, b in re.findall(r'<word [^>]*yMin="([\d.]+)"[^>]*yMax="([\d.]+)"', m.group(1))]
+        top = re.search(r'yMin="([\d.]+)"', m.group(0))
+        if hs and top:
+            rows.append((float(top.group(1)), max(hs)))
+    if len(rows) < 6:
+        return 0
+    body = sorted(h for _, h in rows)[len(rows) // 2]
+    big = [k for k, (_, h) in enumerate(rows) if h > 1.12 * body]
+    if not big:
+        return 0
+    size = rows[big[0]][1]
+    return sum(1 for k in big[:6] if abs(rows[k][1] - size) < 0.04 * size and k - big[0] < 6)
+
+
+def _pdf_objects(path: Path, doc: Doc) -> None:
+    """Link targets and reviewer annotations, from the file's objects (plain and in
+    compressed object streams). They are not part of the page text."""
+    raw = path.read_bytes()
+    if b"/Encrypt" in raw:
+        doc.unread.append("PDF link targets and comments (the file is encrypted)")
+        return
+    chunks = [re.sub(rb"stream\r?\n.*?endstream", b"", raw, flags=re.S)]
+    for m in re.finditer(rb"/ObjStm\b.{0,400}?stream\r?\n(.*?)endstream", raw, re.S):
+        try:
+            chunks.append(zlib.decompressobj().decompress(m.group(1), 20_000_000))
+        except zlib.error:
+            doc.unread.append("part of the PDF's links and comments (unreadable object stream)")
+            break
+    data = b"\n".join(chunks)
+
+    def string(b: bytes) -> str:
+        b = re.sub(rb"\\([()\\])", rb"\1", b)
+        return b[2:].decode("utf-16-be", "replace") if b[:2] == b"\xfe\xff" else b.decode("latin-1")
+    for m in re.finditer(rb"/URI\s*\(((?:[^()\\]|\\.)*)\)", data, re.S):
+        doc.links.append((string(m.group(1)), 0, ""))
+    kinds = rb"Text|FreeText|Highlight|Underline|StrikeOut|Squiggly|Caret|Ink|Stamp"
+    for m in re.finditer(rb"/Subtype\s*/(?:%s)\b" % kinds, data):
+        lo, hi = data.rfind(b"obj", 0, m.start()), data.find(b"endobj", m.end())
+        body = data[max(lo, m.start() - 1500): min(hi if hi > 0 else len(data), m.end() + 1500)]
+        if b"/Rect" not in body:
+            continue
+        cm = re.search(rb"/Contents\s*\(((?:[^()\\]|\\.)*)\)", body, re.S)
+        doc.annotations.append(string(cm.group(1)) if cm else "")
 
 
 def _two_column(path: Path) -> bool:
@@ -535,8 +1740,7 @@ def _two_column(path: Path) -> bool:
     (justified prose) have almost no such gaps. Measured on the benchmark PDFs: two-column
     papers put 44-51% of their full lines in one 9-character band, single-column ones at
     most 7%; the threshold sits between."""
-    lay = subprocess.run(["pdftotext", "-layout", "-l", "4", "-enc", "UTF-8", str(path), "-"],
-                         capture_output=True, text=True, check=False).stdout
+    lay = _run_pdf("pdftotext", "-layout", "-l", "4", "-enc", "UTF-8", str(path), "-").stdout
     lines = [ln.rstrip() for ln in lay.splitlines() if len(ln.strip()) > 50]
     if len(lines) < 30:
         return False
@@ -553,14 +1757,20 @@ def _two_column(path: Path) -> bool:
 
 KNOWN_HEADINGS = re.compile(
     r"^(abstract|introduction|related work|background|method(s|ology)?|data|results|discussion|"
-    r"conclusions?|references|bibliography|acknowledg(e)?ments?|limitations|appendix.*|"
-    r"(?:supplementary|online|internet|supplemental) (?:appendix|material).*|"
-    r"impact statement|broader impacts?|ethics statement|data availability.*|funding.*|"
-    r"conflicts? of interest.*|disclosure.*|摘\s*要|引言|参考文献|附录|结论|致谢|英文(?:梗概|摘要).*|"
+    r"conclusions?|references(?:\s+(?:and\s+notes|cited))?|reference list|bibliography|acknowledg(e)?ments?|limitations|"
+    r"appendi(?:x|ces)(?:\s+[A-Z0-9]{1,3}(?:\.\d+)*)?(?:\s*[.:—–-]\s*\S.*|\s+[A-Z(].*)?|"
+    r"(?:supplementary|online|internet|supplemental|web) (?:appendix|appendices|materials?|information)\b.*|"
+    r"impact statement|broader impacts?|ethics statement|data availability.*|funding(?: statement| sources?)?|"
+    r"conflicts? of interest.*|disclosures?(?: statement)?|摘\s*要|引言|参考文献|附录|结论|致谢|英文(?:梗概|摘要).*|"
     r"key points|trial registration|data sharing statement)$", re.I)
 
 
-CAPTION_EN = re.compile(r"^\s*(Table|Figure|Fig\.|Exhibit)\s*([A-Z]?)(\d+|[IVXL]+\b)\s*(?:[.:：|—–]|-\s|$)")
+# The letter of "Table A1" or "Table AI", but not the first numeral of "Table II"
+_SERIES = r"(?:[A-Z](?=\d)|[A-HJKM-UWYZ](?=[IVXL]))"
+CAPTION_EN = re.compile(rf"^\s*(Table|TABLE|Figure|FIGURE|Fig\.?|FIG\.?|Exhibit|EXHIBIT|Tab\.)\s*({_SERIES}?)(\d+|[IVXL]+\b)"
+                        r"\s*(?:[.:：|—–]|-\s|$)")
+# Word's caption style without punctuation: "Table 1 Outcome set"
+CAPTION_LOOSE = re.compile(rf"^\s*(Table|TABLE|Figure|FIGURE|Fig\.?|FIG\.?|Exhibit|EXHIBIT|Tab\.|表|图)\s*({_SERIES}?)(\d+|[IVXL]+\b)(?=\s|$)")
 ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
 
 
@@ -573,32 +1783,135 @@ def exhibit_number(tok: str) -> int:
         v = ROMAN.get(a, 0)
         total += -v if ROMAN.get(b, 0) > v else v
     return total
+
+
+def exhibit_series(word: str) -> str:
+    w = word.lower()
+    return "Figure" if w.startswith("fig") or w == "图" else ("Exhibit" if w.startswith("exh") else "Table")
+
+
 # "表1：…" / "表 1 描述性统计" — but not prose that starts with a reference ("表 4 Panel A 显示，…")
 CAPTION_CN = re.compile(r"^\s*(表|图)\s*([A-Z]?)(\d+)\s*(?:[.:：]|\s+[^，。,；]{1,40}$)")
 
 
-def caption_match(text: str):
+def caption_match(text: str, loose: bool = False):
     m = CAPTION_EN.match(text)
     if m:
         return m
     m = CAPTION_CN.match(text)
     if m and "。" not in text and len(text) < 60:
         return m
-    return None
+    return CAPTION_LOOSE.match(text) if loose else None
 
 
-def load_plain(path: Path, text: str, fmt: str) -> Doc:
+_EXH_NO = r"(?:[IVXL]+\b|[A-Z]?\d+[a-z]?)"
+EXHIBIT_REF = re.compile(
+    rf"\b(Tables?|Tabs?\.|Figures?|Figs?\.|Exhibits?)\s*({_EXH_NO}(?:\s*(?:,\s*and|,|and|&|–|-|to|through)\s*{_EXH_NO})*)"
+    r"|(表|图)\s*([A-Z]?\d+)(?:\s*[-–至和、]\s*([A-Z]?\d+))?")
+
+
+# A one-letter word followed by the rest of the word in capitals is how pdftotext renders
+# small caps: "R EFERENCES", "A BSTRACT", "1 I NTRODUCTION".
+SMALL_CAPS = re.compile(r"\b([A-Z]) ([A-Z]{2,})\b")
+SMALL_WORDS = {"OF", "THE", "AND", "FOR", "IN", "ON", "TO", "A", "AN", "WITH", "BY", "AI", "LLM", "FROM", "VS"}
+
+
+def _join_small_caps(s: str) -> str:
+    if not SMALL_CAPS.search(s) or re.search(r"[a-z]", s) or len(s) > 90:
+        return s
+    rest = [w for w in re.findall(r"[A-Z]{2,}", SMALL_CAPS.sub(" ", s)) if w not in SMALL_WORDS]
+    joined = SMALL_CAPS.sub(r"\1\2", s)
+    # "TYPE A PERSONALITY" is ordinary capitals; "DATA AVAILABILITY S TATEMENT" is a heading only when joined
+    return joined if not rest or statement_heading(joined) and not statement_heading(s) else s
+
+
+def _strip_running(text: str) -> str:
+    """Drop running headers and footers (the same line at the top or bottom of three or more
+    pages), page numbers, and review line numbers. A bare number anywhere else stays: it is
+    a table cell."""
+    pages = [p.split("\n") for p in text.split("\f")]
+    edges: list[tuple[list[int], list[int]]] = []
+    seen: Counter = Counter()
+
+    def norm(s: str) -> str:
+        return re.sub(r"\d+", "#", s.strip())
+
+    def repeats(s: str) -> bool:
+        """Can ``s`` be a running header? "37(4), 1569–1614." is the end of a reference."""
+        return bool(re.search(r"[^\W\d_]{3}", s)) and not caption_match(s)
+    for p in pages:
+        full = [k for k, ln in enumerate(p) if ln.strip()]
+        edges.append((full[:2], full[-3:]))
+        for key in {norm(p[k]) for k in full[:2] + full[-3:] if repeats(p[k])}:
+            seen[key] += 1
+    number = re.compile(r"\s*(?:[-–—]\s*)?(?:page\s+)?(\d{1,3})(?:\s*[-–—]|\s+of\s+\d+)?\s*$", re.I)
+    offsets: Counter = Counter()
+    for i, p in enumerate(pages):
+        for side, ks in enumerate(edges[i]):
+            for k in ks:
+                m = number.match(p[k])
+                if m:
+                    offsets[(side, int(m.group(1)) - i)] += 1
+    best = {side: max(((c, off) for (s, off), c in offsets.items() if s == side), default=(0, 0)) for side in (0, 1)}
+    n = sum(1 for e in edges if e[0])
+    for i, p in enumerate(pages):
+        for side, ks in enumerate(edges[i]):
+            for k in ks:
+                m = number.match(p[k])
+                count, off = best[side]
+                if (m and int(m.group(1)) - i == off and (count >= 3 or count >= 0.5 * n)
+                        and (side or count >= 3)) or (seen[norm(p[k])] >= 3 and repeats(p[k])):
+                    p[k] = ""
+        # review line numbers: a run of consecutive integers, each alone on its line
+        nums = [(k, int(ln)) for k, ln in enumerate(p) if re.fullmatch(r"\s*\d{1,4}\s*", ln)]
+        run: list[int] = []
+        prev = None
+        for k, v in nums + [(-1, -10)]:
+            if prev is not None and v == prev + 1:
+                run.append(k)
+            else:
+                if len(run) >= 5:
+                    for r in run:
+                        p[r] = ""
+                run = [k]
+            prev = v
+    return "\f".join("\n".join(p) for p in pages)
+
+
+NUM_CELL = re.compile(r"[(（\[]?[-−–+]?\s*[<>]?\$?\d[\d,]*(?:\.\d+)?%?[)）\]]?[*∗†‡]{0,3}|[(（\[]?[-−–+]?\.\d+[)）\]]?[*∗]{0,3}|[-–—✓✗×]")
+
+
+def _is_cells(s: str) -> bool:
+    """A physical line made of table cells: mostly numbers, no sentence."""
+    toks = s.split()
+    hits = sum(1 for t in toks if NUM_CELL.fullmatch(t))
+    if not hits or re.search(r"(?:19|20)\d{2}[a-z]?\)", s):
+        return False
+    if hits == len(toks):
+        return True
+    return hits >= 2 and hits >= 0.5 * len(toks) and not re.search(r"[a-z][.,;:]$", s)
+
+
+def load_plain(path: Path, text: str, fmt: str, title_lines: int = 0) -> Doc:
     """PDF/plain text: rebuild paragraphs, since pdftotext breaks every visual line."""
     doc = Doc(path=path, fmt=fmt, loc_unit="page" if fmt == "pdf" else "line")
     # pdftotext emits decomposed accents ("Gonza\u0301lez"), which break name matching.
-    text = unicodedata.normalize("NFC", text)
+    text = unicodedata.normalize("NFC", re.sub("\u0131(?=[\u0300-\u036f])", "i", text))  # LaTeX puts accents on a dotless i
+    if fmt == "pdf":
+        text = _strip_running(text)
+    text = "\n".join(_join_small_caps(ln) if "\f" not in ln else ln for ln in text.split("\n"))
     text = _join_split_headings(text)
     page = 1
     buf: list[str] = []
-    buf_no = 0
+    buf_no = buf_end = 0
+    mode = "text"        # text | table | note: what the open paragraph holds
+    in_note = False      # after a line that holds only a footnote marker
+    stamp = 0
+    runin = False
+    first_block = True
 
     def flush() -> None:
-        nonlocal buf
+        nonlocal buf, mode
         if buf:
             joined = ""
             for part in buf:
@@ -610,59 +1923,185 @@ def load_plain(path: Path, text: str, fmt: str) -> Doc:
                     joined += part
                 else:
                     joined = (joined + " " + part).strip()
-            kind = "caption" if caption_match(joined) else "text"
-            doc.lines.append(Line(buf_no, joined, kind=kind))
+            kind = "caption" if mode == "text" and caption_match(joined) else mode
+            doc.lines.append(Line(buf_no, joined, kind=kind, end=buf_end))
         buf = []
+        mode = "text"
 
-    for i, line in enumerate(text.split("\n"), 1):  # not splitlines(): it eats the \f page breaks
+    def one(s: str, no: int) -> None:
+        nonlocal buf_no, buf_end
+        flush()
+        buf_no = buf_end = no
+        buf.append(s)
+        flush()
+
+    rows = text.split("\n")  # not splitlines(): it eats the \f page breaks
+    caption_nos = Counter((m.group(1)[:3].lower(), m.group(2), m.group(3)) for m in map(caption_match, rows) if m)
+    for i, line in enumerate(rows, 1):
         if "\f" in line:
             page += line.count("\f")
-            line = line.replace("\f", "")
+            line = _join_small_caps(line.replace("\f", ""))
+            in_note = False
         s = line.strip()
         no = page if fmt == "pdf" else i
-        if not s:
-            flush()
+        if fmt == "pdf" and no == 1 and re.match(r"arXiv:\d{4}\.\d{4,5}v\d+\b", s):
+            stamp = 4  # the stamp arXiv prints in the margin, sometimes one word per line
+        stamp = max(0, stamp - 1)
+        if stamp and re.match(rf"arXiv:|\[[a-z-]+(?:\.[A-Za-z-]+)?\]|\d{{1,2}}$|(?:\d{{1,2}}\s+)?{MONTHS}\s+\d{{4}}$", s, re.I):
             continue
-        if fmt == "pdf" and re.fullmatch(r"\d{1,3}|page \d+( of \d+)?", s, re.I):
-            continue  # running page numbers
+        if not s:
+            if buf and is_refs_h_current(doc) and not re.search(r"[.)\d]$|https?:\S*$", buf[-1]):
+                continue  # an entry that runs over a page break
+            if buf and is_refs_h_current(doc) and re.search(r"https?:\S*[^.\s]$", buf[-1]) and re.match(
+                    r"[/a-z%]", next((r.strip() for r in rows[i:] if r.strip()), "")):
+                continue  # so does its URL
+            flush()
+            first_block = first_block and not doc.lines
+            continue
         core = heading_core(s)
+        any_heading = any(ln.heading for ln in doc.lines)
+        in_refs = is_refs_h_current(doc)
+        open_par = bool(buf) and mode == "text" and buf_end == no and len(" ".join(buf).split()) >= 6 \
+            and not re.search(r"[.!?:。！？：”\"\]）)]$", buf[-1])
+        if not any_heading:
+            rest = runin_abstract(s)
+            if rest is not None:
+                flush()
+                doc.lines.append(Line(no, "Abstract", heading=1))
+                buf, buf_no, buf_end, runin = [rest], no, no, True
+                continue
+        if not in_refs and any_heading and re.match(r"\[1\]\s+\S", s) and _numbered_list_ahead(rows, i):
+            flush()  # RevTeX and others print the list without a heading
+            in_note, in_refs = False, True
+            doc.lines.append(Line(no, "References", heading=1))
+            if fmt == "pdf" and doc.ref_start_page is None:
+                doc.ref_start_page = page
         numbered = (re.match(r"^((?:1?\d)(\.\d+)*\.?|[IVX]+\.|[A-H](\.\d+)*\.?)\s+[A-Z][^.!?,]{2,60}$", s)
                     and not re.match(r"^0", s))
+        if numbered and not any_heading and re.match(r"[A-H]\s", s):
+            numbered = None  # a title, "A Theory of …": no paper starts with Appendix A
+        if numbered and in_refs and not _closes_refs(buf, s, rows, i):
+            numbered = None
         fragment = re.search(r"[,;)]\.?$", s) or s[:1].islower()  # "Appendix Section IA.C)." is prose
-        stmt_head = (len(s) < 50 and not re.search(r"[.,;:]$", s)
-                     and any(re.fullmatch(f"(?:{p})(?:\\s+statement|\\s+disclosures?)?", core, re.I)
-                             for k, p in STATEMENT_PATTERNS.items()
-                             if k not in {"jel_codes", "keywords", "reporting_guideline", "trial_registration"}))
+        known = KNOWN_HEADINGS.match(core) and len(s) < 60
+        if known and re.match(r"appendi", core, re.I):
+            # "Appendix B.2. We then turn to", "Appendix A and the data …" are wrapped prose
+            tail = re.sub(r"^appendi(?:x|ces)(?:\s+[A-Z0-9]{1,3}\b(?:\.\d+)*)?\s*[.:—–-]?\s*", "", core, flags=re.I)
+            if open_par or re.match(r"[a-z]", tail) or re.search(r"[.;,]\s+\S|[.□∎]$", tail) or s.endswith(".") \
+                    or re.match(r"(?:We|The|This|It|In|As|For|Our|These|To|Table|Figure|Section)\b(?=(?:\s+\S+){3})", tail):
+                known = None
+        stmt_head = len(s) < 50 and not re.search(r"[.,;:]$", s) and statement_heading(s)
+        if stmt_head and open_par:
+            stmt_head = False
         cn_head = re.fullmatch(r"(?:[一二三四五六七八九十]+、|（[一二三四五六七八九十]+）)[^。，；]{1,28}", s)
-        if cn_head or (not fragment and ((KNOWN_HEADINGS.match(core) and len(s) < 60) or stmt_head
-                             or re.fullmatch(r"(key points|trial registration|data sharing statement)", core, re.I)
-                             or (numbered and len(s) < 70))):
+        if cn_head or (not fragment and (known or stmt_head or (numbered and len(s) < 70))):
             flush()
+            in_note = False
             level = 2 if re.match(r"^(\d+|[A-H])\.\d+|^（", s) else 1
             doc.lines.append(Line(no, s, heading=level))
             if is_refs_h(s) and fmt == "pdf" and doc.ref_start_page is None:
                 doc.ref_start_page = page
             continue
-        if not any(ln.heading for ln in doc.lines) or KW_LINE.match(s) or JEL_LINE.match(s):
-            flush()  # front matter and keyword/JEL lines stay one line each
-            buf_no = no
-            buf.append(s)
-            flush()
+        if not any_heading:
+            if first_block and doc.lines and len(doc.lines) == 1 and _continues_title(doc, s, title_lines):
+                doc.lines[0].text += " " + s  # a wrapped title
+                doc.lines[0].marks.append((0, no))
+                continue
+            one(s, no)  # front matter lines stay one line each
             continue
-        if caption_match(s) and len(s) < 160:
-            flush()  # a caption is its own line; the description that follows is not part of it
-            buf_no = no
+        if KW_LINE.match(s) or JEL_LINE.match(s):
+            flush()
+            buf_no = buf_end = no
             buf.append(s)
-            flush()
             continue
-        if _starts_reference(doc, buf, s):
+        if buf and (KW_LINE.match(buf[0]) or JEL_THEN_KW.match(buf[0])):
+            # a keyword list wraps: the next line belongs to it when it looks like list items
+            if re.search(r"[,;，；、]$", buf[-1]) or (re.search(r"[,;，；、]", s) and not re.search(r"[.。]\s|\b(?:we|is|are|the)\b", s, re.I)) \
+                    or (len(s.split()) <= 4 and not re.match(r"[A-Z]\w+ [A-Z]", s) and not re.search(r"\d", s)):
+                buf.append(s)
+                buf_end = no
+                continue
             flush()
+        elif buf and JEL_LINE.match(buf[0]):
+            flush()
+        if not in_refs and re.fullmatch(r"[∗*†‡§¶]{1,3}|\d", s) and not _body_started(doc):
+            flush()
+            if not s.isdigit():
+                in_note = True  # pdftotext puts a footnote marker on its own line
+                continue
+        # "… in the final column of | Table 2. The estimates …" is a wrapped sentence
+        led_in = open_par and buf and re.search(r"(?:\b(?:in|see|and|or|of|from|to|by|with|than|that|as|for|on|both|our|the|also|appendix|online|"
+                                        r"supplementary)|[,(])$", buf[-1], re.I)
+        cm = caption_match(s)
+        if led_in and cm and (re.match(r"\s*[:：|]", s[cm.end(3):]) or caption_nos[cm.group(1)[:3].lower(), cm.group(2), cm.group(3)] < 2):
+            led_in = None  # "Table 2:" is a caption after any line, and so is the only line that can be Table 2's caption
+        if cm and len(s) < 160 and not led_in:
+            one(s, no)  # a caption is its own line; the description that follows is not part of it
+            continue
+        cells = fmt == "pdf" and not in_refs and _is_cells(s)
+        if cells and mode == "text" and open_par:  # one line of a paragraph may hold mostly numbers
+            cells = _is_cells(next((x.strip() for x in rows[i: i + 3] if x.strip()), ""))
+        want = "note" if in_note else ("table" if cells else "text")
+        if buf and want != mode:
+            flush()
+        if in_refs and buf and starts_entry(buf, s, _ahead(rows, i)):
+            flush()
+        if not in_refs and buf and want == mode == "text" and re.search(r"[.!?)]$", buf[-1]):
+            label = re.match(r"([A-Z][^.:]{2,60})[.:](?:\s+[A-Z]|$)", s)
+            if label and statement_names(label.group(1)):
+                flush()  # "Funding. …" right below "Data availability. …"
         if not buf:
-            buf_no = no
+            buf_no, mode = no, want
         buf.append(s)
+        buf_end = no
     flush()
+    if fmt == "pdf":
+        _absorb_table_labels(doc)
     _guess_front(doc)
+    close_abstract(doc, runin)
     return doc
+
+
+def _body_started(doc: Doc) -> bool:
+    return any(ln.heading and not is_abstract_h(ln.text) for ln in doc.lines)
+
+
+def _continues_title(doc: Doc, s: str, title_lines: int) -> bool:
+    """Is ``s`` the next line of a wrapped title? By type size when the PDF gives it
+    (``title_lines``); otherwise only when the title so far cannot end where it does."""
+    prev = doc.lines[0]
+    if title_lines:
+        return len(prev.marks) + 1 < title_lines
+    if front_evidence(s) or front_noise(s):
+        return False
+    return bool(re.search(r"(?:\b(?:a|an|the|of|and|in|on|for|to|with|from|by|at|or|between|under|using|its|their)|[-:–—,])$",
+                          prev.text, re.I) or s[:1].islower())
+
+
+def _absorb_table_labels(doc: Doc) -> None:
+    """After a table caption, short label lines between rows of numbers are row and column
+    headings, not prose."""
+    lines = doc.lines
+    k = 0
+    while k < len(lines):
+        ln = lines[k]
+        m = caption_match(ln.text) if not ln.heading else None
+        k += 1
+        if not (m and exhibit_series(m.group(1)) == "Table"):
+            continue
+        run: list[Line] = []
+        while k < len(lines) and not lines[k].heading and not caption_match(lines[k].text) and len(run) < 600:
+            t = lines[k].text
+            if lines[k].kind == "table" or (len(t.split()) <= 8 and not re.search(r"[.!?。]$", t) and not NOTE_LINE.match(t)):
+                run.append(lines[k])
+                k += 1
+            else:
+                break
+        while run and run[-1].kind != "table" and not re.search(r"\d", run[-1].text):
+            run.pop()
+        if any(re.search(r"\d", x.text) for x in run):
+            for x in run:
+                x.kind = "table"
 
 
 def _join_split_headings(text: str) -> str:
@@ -674,14 +2113,14 @@ def _join_split_headings(text: str) -> str:
     i = 0
     while i < len(lines):
         cur = lines[i]
-        if re.fullmatch(r"\s*(\d{1,2}(\.\d{1,2})*|[A-H](\.\d{1,2})*)\s*", cur) and "\f" not in cur:
+        if re.fullmatch(r"\f?[^\S\f]*(\d{1,2}(\.\d{1,2})*|[A-H](\.\d{1,2})*)\s*", cur) and (cur[:1] != "\f" or not cur.strip().isdigit()):
             j = i + 1
             while j < len(lines) and not lines[j].strip() and "\f" not in lines[j]:
                 j += 1
             nxt = lines[j] if j < len(lines) else ""
             if (nxt and "\f" not in nxt and len(nxt.strip()) < 60 and re.match(r"\s*[A-Z]", nxt)
-                    and not re.search(r"[.,;:]\s*$", nxt)):
-                out.append(f"{cur.strip()} {nxt.strip()}")
+                    and not re.search(r"[.,;:]\s*$", nxt) and not caption_match(nxt) and not cur.strip().startswith("0")):
+                out.append(("\f" if cur[0] == "\f" else "") + f"{cur.strip()} {nxt.strip()}")
                 i = j + 1
                 continue
         out.append(cur)
@@ -689,20 +2128,133 @@ def _join_split_headings(text: str) -> str:
     return "\n".join(out)
 
 
-def _starts_reference(doc: Doc, buf: list[str], s: str) -> bool:
-    """In a PDF reference list, does line ``s`` begin a new entry? The buffered entry must
-    already carry a year. A new entry starts with an author ("Surname, I." / "Surname, Given"
-    / AMA "Surname IK," / a Chinese name / a number), or follows a line that closed an entry
-    with a period (corporate authors such as "SPRINT Research Group.")."""
-    if not (doc.lines and buf and is_refs_h_current(doc) and re.search(r"(19|20)\d{2}", " ".join(buf))):
+YEAR = re.compile(r"(?<!\d)((?:19|20)\d{2})(?!\d)")
+
+
+def ref_years(text: str) -> list[str]:
+    """Years an entry carries. arXiv identifiers ("2005.14165") are not years."""
+    text = re.sub(r"(?:arxiv\s*[:.]?\s*(?:preprint\s*)?(?:arxiv\s*:?\s*)?|abs/)?(?<!\d)\d{4}\.\d{4,5}(?:v\d+)?", " ", text, flags=re.I)
+    text = re.sub(r"\b10\.\d{4,9}/\S+|https?://\S+", " ", text)
+    return list(dict.fromkeys(YEAR.findall(text)))
+
+
+# "Jane M. Foster", given name first, as ACL-style lists print it
+GIVEN_FIRST = (r"[A-ZÀ-Þ][a-zà-ÿ'’][\w'’\-]*(?:\s+(?:[A-ZÀ-Þ]\.?|[A-ZÀ-Þ][\w'’\-]+|van|von|de|der|den|da|di|la|le|del|dos))+")
+
+
+_YEAR_END = re.compile(r"(?:19|20)\d{2}[a-z]?")
+
+
+def _names_then_year(text: str) -> int:
+    """Index after the year when ``text`` is author names closed by a year, else 0. Read token by
+    token: one regex over 40 authors with initials has exponentially many ways to fail."""
+    token = re.compile(rf"{SURNAME}|[A-ZÀ-Þ]\b|(?:and|et al|\d+ others|eds?|of|for|the|van|von|de|der|den|da|di|la|le|del|dos)\b|[&,.;()\s\-–]")
+    k = 0
+    while True:
+        m = _YEAR_END.match(text, k)
+        if m and k:
+            return m.end()
+        m = token.match(text, k)
+        if not m:
+            return 0
+        k = m.end()
+
+
+def _ends_in_doi(buf: list[str]) -> bool:
+    """Does the entry read so far stop on a complete DOI? No full stop follows one, and it may
+    be wrapped: "doi:|10.1111/j.1468-2354.2012.00706.x", "10.1111/|ecin.12396", "10.1287/mnsc.2014|.1967"."""
+    return bool(re.search(r"\b10\.\d{4,9}/(?:\S*(?:(?<=[/._-])\n|\n(?=[/._-])))?\S*[\w)]$", "\n".join(buf[-2:]).rstrip()[-600:]))
+
+
+def starts_entry(buf: list[str], s: str, ahead: str = "") -> bool:
+    """In a reference list whose entries wrap, does line ``s`` begin a new entry? ``buf`` is
+    the entry read so far and ``ahead`` the lines after ``s``. Entry openings:
+
+    * a number, "Surname, I." / "Surname, Given" / AMA "Surname IK," / a Chinese name, once
+      the buffered entry carries a year and does not stop in mid-phrase;
+    * author names closed by a year ("Jane Foster and Bob Lee. 2009.", "Autor, D. (2013)"),
+      which open an entry even when the one before has no year;
+    * a corporate author ("SPRINT Research Group.") after an entry that ended in its page
+      numbers. A capital after a period alone is not enough: that is also how a wrapped
+      title, journal or "In Proceedings of" line starts.
+    """
+    if not buf:
         return False
-    if re.match(rf"^(\[\d+\]|\d+\.\s|{SURNAME},\s+(?:[A-ZÀ-Þ]\.|[A-ZÀ-Þ][a-zà-ÿ]+)|"
-                rf"{SURNAME}\s+[A-Z]{{1,3}}[,.]\s|[一-鿿]{{2,4}}[，,.、（(])", s):
+    if re.match(r"^\[\d+\]\s*\S", s) or re.match(r"\[[A-Z][^\[\]]{1,80}(?:19|20)\d{2}[a-z]?\]\s", f"{s} {ahead}"):
+        return True  # "[12] …", "[Haavelmo, 1944] …"
+    last = buf[-1].rstrip()
+    doi = _ends_in_doi(buf)
+    unfinished = not doi and re.search(r"(?:[,;:&(\-–]|\b(?:and|in|of|the|for|by|on|to|with|from|a|an|eds?|vol|pp|no|at)\.?|\b[A-Z]\.,?)$", last) \
+        and not re.search(r"\d[a-z]?\)?\.?$", last)
+    if unfinished:
+        return False
+    if not ref_years(" ".join(buf)) and re.fullmatch(r"[^.\d()]+,\s(?:19|20)\d{2}[a-z]?\.(?:\s(?:ISBN|ISSN|doi|URL|MR)\b.*)?", s, re.I):
+        return False  # "Springer, Cham, 2015." closes "… In P. Benner, editor, …, pages 319–348."
+    joined = f"{s} {ahead}"
+    if re.match(rf"^{SURNAME}(?:,\s|\s+(?:and|&)\s)(?!\(?\d)", joined) and re.match(r"[).,:]", joined[_names_then_year(joined) or len(joined):]):
+        return doi or bool(re.search(r"[.)\d/]$|https?:\S*$", last))
+    closed = doi or re.search(r"[.)\]\d/”\"]$|https?:\S*$", last)
+    names = rf"(?:[A-ZÀ-Þ]\.?\s+)?{GIVEN_FIRST}"
+    if closed and re.match(rf"^{names}(?:,\s*(?:and\s+)?{names}|\s+(?:and|&)\s+{names}|,?\s+et al)*\.\s+(?:19|20)\d{{2}}[a-z]?\.", joined):
+        return True
+    if not ref_years(" ".join(buf)):
+        return False
+    if closed and re.match(rf"^{GIVEN_FIRST},\s+{GIVEN_FIRST}(?:,|\s+and\b|$)", s):
+        return True  # "Shirong Ma, Yinghui Li, Rongyi Sun, …"
+    if closed and re.match(r"^[A-ZÀ-Þ][\w'’-]+(?:\s[A-ZÀ-Þ][\w'’-]+){1,2},\s+(?:[A-ZÀ-Þ]\.-?\s?)+(?:,|\band\b|&|\()", s):
+        return True  # "García Serrador, A., …", "De Graeve, F. and …"
+    if re.match(rf"^(\d{{1,3}}\.\s|{SURNAME},\s+(?:[A-ZÀ-Þ]\.{'|[A-ZÀ-Þ][a-zà-ÿ]+' if closed else ''})|"
+                rf"{SURNAME}\s+[A-Z]{{1,3}}[,.]\s|[一-鿿]{{2,4}}[，,.、（(：])", s):
         return True
     # "Borkan, D., … (2019)." then the title on the next line: the entry is not finished yet
-    if re.search(r"\((19|20)\d{2}[a-z]?\)\.?$", buf[-1].rstrip()):
+    names_only = re.sub(r"(?<=[a-z])- (?=[a-z])", "", " ".join(buf))
+    end = _names_then_year(names_only)
+    if end and re.fullmatch(r"\)?\.?", names_only[end:]):
         return False
-    return bool(re.match(r"[A-Z]", s) and buf[-1].rstrip().endswith("."))
+    if closed and re.match(rf"[A-Z][\w&-]*(?:\s[A-Z][\w&-]*){{0,4}},\s+(?:{SURNAME},\s+[A-ZÀ-Þ]\.|{GIVEN_FIRST},)", s):
+        return True  # "NLLB Team, Costa-jussà, M. R., …"
+    if closed and not re.match(r"[^.(]*\b(?:Press|University)\b", s) and re.match(r"[A-Z][\w&.-]*(?:\s[A-Z][\w&-]*){0,4}(?:\.\s+(?:19|20)\d{2}[a-z]?\.\s|\s\((?:19|20)\d{2}[a-z]?\)[.:,])", s):
+        return True  # "OpenAI. 2024. …", "International Monetary Fund (2026): …"
+    if closed and re.match(r"[A-Z][\w&.-]*(?:\s(?:[A-Z][\w&-]*|of|for|and|the)){0,6}\.\s\((?:19|20)\d{2}[a-z]?(?:,[^()]{1,20})?\)\.(?:\s|$)", s):
+        return True  # "Korea Baseball Organization. (2026). …"
+    if re.match(r"(?:In|Proceedings|Journal|Review|arXiv|URL|Available|Retrieved|Accessed|Advances|Technical|Working|"
+                r"PMLR|Association|Springer|Cambridge|Oxford|MIT|University|Press|NBER|Unpublished|Ph\.?D|Mimeo|Preprint|"
+                r"International|Transactions|Conference|Volume|Vol|DOI)\b", s):
+        return False
+    k = len(buf) - 1
+    while k and len(buf[k].split()) == 1:
+        k -= 1  # a URL may run over several lines
+    url = doi or re.search(r"https?:\S*$", buf[k])
+    return bool(re.match(r"[A-Z]", s) and (url or re.search(r"[\d)][a-z]?\.$", last)))
+
+
+def _closes_refs(buf: list[str], s: str, rows: list[str], i: int) -> bool:
+    """Inside a reference list, is a lettered or numbered line a real section heading? Not when
+    the entry above it is open, and not when more references follow within a few lines ("A
+    Theory of Trade and …" is the wrapped title of an entry)."""
+    if buf and not ((_ends_in_doi(buf) or re.search(r"[.\d)/]$", buf[-1])) and (ref_years(" ".join(buf)) or "://" in buf[-1])):
+        return False
+    after = [r.strip() for r in rows[i: i + 60] if r.strip()][:12]
+    entry = re.compile(rf"(?:\[\d+\]|{SURNAME},\s+(?:[A-ZÀ-Þ]\.|[A-ZÀ-Þ][a-zà-ÿ]+)|{SURNAME}\s+[A-Z]{{1,3}}[,.]\s)")
+    near = sum(1 for k, r in enumerate(after) if entry.match(r) and ref_years(" ".join(after[k: k + 4])))
+    if near:
+        return False
+    # The last entry of the list: a wrapped title line is followed by its journal, pages or year.
+    return not (buf and re.search(r"(?:19|20)\d{2}[a-z]?\)?\.$", buf[-1]) and after
+                and re.search(r"\d\s*[–-]\s*\d|\b(?:19|20)\d{2}\b", " ".join(after[:2])) and len(after) <= 3)
+
+
+def _numbered_list_ahead(rows: list[str], i: int) -> bool:
+    """Does the "[1] …" on 1-based row ``i`` open a bibliography? Entries 2 to 5 follow, each on a row of its
+    own, and nearly all of them carry a year; the steps of a procedure do not."""
+    starts = [i - 1]
+    for k in range(i, min(len(rows), i + 60)):
+        if rows[k].strip().startswith(f"[{len(starts) + 1}] "):
+            starts.append(k)
+            if len(starts) == 6:
+                break
+    texts = [" ".join(rows[a:b]) for a, b in zip(starts, starts[1:])]
+    return len(texts) >= 4 and sum(1 for t in texts if ref_years(t)) >= len(texts) - 1
 
 
 def is_refs_h_current(doc: Doc) -> bool:
@@ -721,7 +2273,7 @@ def _guess_front(doc: Doc) -> None:
         head = head[1:]
     for ln in head:
         ln.kind = "front"
-    doc.front = "\n".join(ln.text for ln in head)
+    doc.front = "\n".join(ln.text for ln in head if not KW_LINE.match(ln.text) and not JEL_LINE.match(ln.text))
     if doc.lines and doc.title and doc.lines[0].text == doc.title:
         doc.lines = doc.lines[1:]  # the title is not body text
 
@@ -747,7 +2299,7 @@ def sections(doc: Doc) -> list[Section]:
     out = [Section("", 0, [])]
     for ln in doc.lines:
         if ln.heading == 9:
-            out.append(Section("(after abstract)", 1, []))
+            out.append(Section(ln.text or "(after abstract)", 1, []))
             continue
         if ln.heading:
             out.append(Section(ln.text, ln.heading, []))
@@ -759,31 +2311,65 @@ def sections(doc: Doc) -> list[Section]:
 NOTE_LINE = re.compile(r"^\s*(notes?|sources?|注|说明|资料来源|数据来源)\s*[:：.]", re.I)
 # First-page footnotes (thanks, affiliations) that pdftotext places before the Introduction.
 FOOTNOTE_LEAD = re.compile(r"^\s*[∗†‡§¶*]")
-KW_LINE = re.compile(r"^\s*(key\s?words?|index terms|关\s*键\s*词)\s*[:：.]?", re.I)
-JEL_LINE = re.compile(r"^\s*(JEL\b[^:：]{0,25}|JEL\s*分类号)\s*[:：]?", re.I)
+KW_LINE = re.compile(r"^\s*(?:[\[【]\s*(?:key\s?words?(?: and phrases)?|index terms|关\s*键\s*词)\s*[\]】]\s*[:：]?|"
+                     r"(?:key\s?words(?: and phrases)?|index terms|关\s*键\s*词)\s*[:：.—–]?|(?:some\s+key\s?words|key\s?word)\s*[:：.])", re.I)
+JEL_LINE = re.compile(r"^\s*[\[【]?\s*(JEL\b[^:：\]】]{0,25}|JEL\s*分类号)\s*[\]】]?\s*[:：]?", re.I)
+# "JEL: C21, J31. Keywords: mover designs, firm effects"
+JEL_THEN_KW = re.compile(r"^\s*[\[【]?\s*JEL\b.{0,120}?[\s.;。；](?=(?:key\s?words?|关\s*键\s*词)\s*[:：])", re.I)
+_ABS_LABEL = (r"importance|objectives?|background|purpose|aims?|context|rationale|question|design|setting|participants|patients|"
+              r"interventions?|exposures?|methods?|methodology|main outcomes?(?: and measures)?|measurements?|results|findings|"
+              r"conclusions?(?: and relevance)?|interpretation|discussion|trial registration|funding|"
+              r"problem definition|managerial implications|academic/practical relevance|methodology/results|"
+              r"design/methodology/approach|originality/value|research limitations/implications|practical implications|"
+              r"significance|目的|方法|结果|结论|背景|意义")
+# "Objective: …", "**Background.** …", "DESIGN, SETTING, AND PARTICIPANTS Cohort …"
+ABSTRACT_LABEL = re.compile(rf"\s*(?:{_ABS_LABEL})(?:\s*(?:,|and|&|/|,\s*and)\s*(?:{_ABS_LABEL}))*\s*[:：.]", re.I)
+
+
+def abstract_lines(secs: list[Section]) -> tuple[list[Line], str]:
+    """The abstract's paragraphs. Sub-headings under Abstract ("### Importance") are part of
+    it and come back as "Importance: " labels."""
+    for i, s in enumerate(secs):
+        if not is_abstract_h(s.heading):
+            continue
+        found = list(s.lines)
+        for sub in secs[i + 1:]:
+            nested = sub.level > s.level and sub.heading != "(after abstract)"
+            label = re.fullmatch(rf"(?:{_ABS_LABEL})(?:\s*(?:,|and|&|/|,\s*and)\s*(?:{_ABS_LABEL}))*", heading_core(sub.heading), re.I)
+            if not (nested and label):
+                break
+            first = True
+            for ln in sub.lines:
+                found.append(replace(ln, text=(f"{heading_core(sub.heading)}: " if first else "") + ln.text, prose="", marks=[]))
+                first = False
+        return [ln for ln in found if not KW_LINE.match(ln.text) and not JEL_LINE.match(ln.text)
+                and ln.kind not in {"front", "note"} and not FOOTNOTE_LEAD.match(ln.text)
+                and not ln.text.strip().isdigit()], s.where
+    return [], ""
 
 
 def abstract_text(doc: Doc, secs: list[Section]) -> tuple[str, str]:
-    for s in secs:
-        if is_abstract_h(s.heading):
-            body = [ln.text for ln in s.lines if not KW_LINE.match(ln.text) and not JEL_LINE.match(ln.text)
-                    and ln.kind != "front" and not FOOTNOTE_LEAD.match(ln.text)]
-            return "\n".join(body).strip(), s.where
-    return "", ""
+    found, where = abstract_lines(secs)
+    return "\n".join(ln.words for ln in found).strip(), where
 
 
 def main_body(secs: list[Section]) -> list[Section]:
     """Sections that count as main text: after the abstract, before references/appendix."""
     out, started, stopped = [], False, False
     has_abstract = any(is_abstract_h(s.heading) for s in secs)
+    nested = 0  # level of the Abstract heading while its sub-headings run
     for s in secs:
         if is_abstract_h(s.heading):
-            started = True
+            started, nested = True, s.level
             continue
         if not started and has_abstract:
             continue
         if not s.heading and not s.lines:
             continue
+        if nested and s.level > nested and s.heading != "(after abstract)" \
+                and re.match(rf"(?:{_ABS_LABEL})\b", heading_core(s.heading), re.I):
+            continue
+        nested = 0
         if is_refs_h(s.heading) or is_appendix_h(s.heading):
             stopped = True
         if stopped:
@@ -797,30 +2383,60 @@ def main_body(secs: list[Section]) -> list[Section]:
 
 # ----------------------------------------------------------------------------- statements
 
+# How each statement's label reads, matched against a whole heading or run-in label, so that
+# "3. Bank Funding Costs" is not a funding statement and "Statistical significance" is not a
+# significance statement. "statement/declaration/disclosure (of)" may be added on either side.
+_AI = (r"(?:generative\s+)?(?:gen\s?ai|ai|artificial intelligence|llms?|large language models?|chatgpt)"
+       r"(?:[- ](?:assisted|generated|based))?")
+_AI_WORDS = (rf"(?:{_AI}|generative|the|of|in|on|and|or|for|to|use|usage|used|using|disclosure|statement|declaration|assistance|"
+             r"assisted|considerations?|technolog(?:y|ies)|tools?|writing|editing|preparation|manuscript|research|process|this|paper|work|"
+             r"article|content|scientific|academic|policy|transparency|by|authors?|about|regarding)")
+_DATA_WORDS = (r"(?:data(?:sets?)?|codes?|software|materials?|scripts?|programs?|replication|package|files?|artifacts?|availability|"
+               r"available|accessibility|access|sharing|transparency|openness|open|science|methods|research|"
+               r"supporting|resources?|provenance|and|of|the|for|to|plan|policy|statements?|declarations?)")
+# "Code and data": the two together are what a replication section is called
+_DATA_CODE = (r"(?=.*\bdata\b)(?=.*\bcodes?\b)(?:data|codes?)(?:,\s*(?:data|codes?|software|materials?))?,?\s+(?:and|&)\s+"
+              r"(?:data|codes?|software|materials?)")
+_WRAP = r"(?:(?:statements?|declarations?|disclosures?|acknowledge?ments?)\s+(?:on|of|about|regarding|for)\s+(?:the\s+|any\s+)?)?(?:%s)" \
+        r"(?:\s+(?:statements?|disclosures?|declarations?|acknowledge?ments?|information|details?|numbers?|section|note))*"
+_AVAIL = r"(?=.*(?:availab|access|sharing|transparency|openness|replication))"
 STATEMENT_PATTERNS = {
-    "data_availability": r"data (availability|access|sharing)|availability of data|data and (code|materials) availability|replication (package|files|materials)|数据(可得性|获取|可用性|共享)|数据与代码",
-    "code_availability": r"code availability|code (and data )?(is |are )?available|software availability|replication (package|code)|代码(获取|可得|共享|公开)|数据与代码",
-    "conflict_of_interest": r"conflicts? of interest|competing interests?|declaration of interests?|conflict of interest disclosures?|financial disclosures?|disclosure statement|利益冲突",
-    "funding": r"funding|financial support|grant support|基金项目|资助",
-    "ethics_approval": r"ethic(s|al) (approval|statement|review|considerations)|institutional review board|\bIRB\b|伦理(审查|批准)",
-    "informed_consent": r"informed consent|知情同意",
-    "ai_use_disclosure": r"(use of|statement on|disclosure of) (generative )?(ai|artificial intelligence|large language models?)|\bai (use |usage )?(disclosure|statement)|ai[- ]assisted|llm (use|usage)|generative ai|人工智能(工具)?使用",
-    "author_contributions": r"author contributions?|credit authorship|作者贡献",
-    "trial_registration": r"trial registration|clinicaltrials\.gov|\bNCT\d{8}\b|ISRCTN|ChiCTR",
-    "reporting_guideline": r"\b(CONSORT|STROBE|PRISMA|STARD|TRIPOD|ARRIVE|SPIRIT|CHEERS|SQUIRE)\b",
-    "limitations": r"^limitations?\b|局限",
-    "broader_impact": r"(broader|societal) impacts?|impact statement",
-    "reproducibility_checklist": r"reproducibility checklist|paper checklist|responsible nlp checklist",
-    "significance_statement": r"significance( statement)?$",
-    "acknowledgments": r"acknowledg(e)?ments?|致\s*谢",
-    "disclosure_statement": r"disclosure statement|disclosures?$|conflicts? of interest|competing interests?|利益冲突",
-    "jel_codes": r"\bJEL\b",
-    "keywords": r"key\s?words?|index terms|关\s*键\s*词",
-    "highlights": r"^highlights",
-    "key_points": r"^key points",
-    "lay_summary": r"lay summary|plain language summary",
-    "graphical_abstract": r"graphical abstract",
+    "data_availability": rf"(?!replication$)(?=.*\b(?:data|materials|replication|transparency and openness|open science))"
+                         rf"{_AVAIL}{_DATA_WORDS}(?:[\s,/&-]+{_DATA_WORDS})*|{_DATA_CODE}|open practices(?:\s+statement)?|(?:数据|资料)(?:与代码)?(?:可得性|获取|可用性|共享|说明|声明|公开).{{0,6}}|数据与代码.{{0,6}}",
+    "code_availability": rf"(?!replication$)(?=.*\b(?:codes?|software|scripts?|programs?|replication|transparency and openness|open science))"
+                         rf"{_AVAIL}{_DATA_WORDS}(?:[\s,/&-]+{_DATA_WORDS})*|{_DATA_CODE}|代码(?:获取|可得|共享|公开).{{0,6}}|数据与代码.{{0,6}}",
+    "conflict_of_interest": _WRAP % (r"(?:potential\s+|financial\s+)?(?:conflicts?[\s-]+of[\s-]+interests?|conflicting\s+interests?|"
+                                     r"compet(?:ing|ition of)\s+(?:financial\s+)?interests?|interests?)|financial disclosures?")
+                            + r"|disclosures?|disclosure statement|.{0,4}利益冲突.{0,6}",
+    "funding": _WRAP % (r"(?:sources?\s+of\s+)?(?:research\s+)?funding(?:\s+sources?)?(?:\s*/\s*support)?|funding\s+and\s+support|"
+                        r"(?:role\s+of\s+)?(?:the\s+)?(?:study\s+)?fund(?:ing\s+sources?|ers?)(?:\s*/\s*sponsors?)?|financial support|grant support|sources?\s+of\s+support|"
+                        r"financial disclosure") + r"|基金项目|(?:基金|项目)资助|资助(?:信息|声明|项目)?",
+    "ethics_approval": _WRAP % (r"(?:human\s+)?ethic(?:s|al)(?:\s+(?:(?:committee\s+)?approval|review|considerations?|compliance|clearance|oversight|standards))?"
+                                r"|(?:institutional review board|irb)(?:\s+(?:approval|review))?|human subjects(?:\s+(?:approval|protection))?|research ethics|compliance with ethical standards"
+                                ) + r"|伦理(?:审查|批准|声明).{0,6}",
+    "informed_consent": _WRAP % r"(?:informed\s+)?consent(?:\s+to\s+(?:participate|publish|publication))?|consent for publication"
+                        + r"|informed consent|知情同意.{0,6}",
+    "ai_use_disclosure": rf"(?=.*\b(?:{_AI})\b)(?=.*(?:\b(?:use|usage|used|using|disclosure|statement|declaration|assistance|policy)\b|assisted))"
+                         rf"{_AI_WORDS}(?:[\s,/-]+{_AI_WORDS})*|generative ai|人工智能(?:工具)?使用.{{0,6}}",
+    "author_contributions": _WRAP % (r"authors?(?:['’]s?)?\s+contributions?|contributors?(?:\s+roles?)?|contributorship|credit(?:\s+author(?:ship)?)?"
+                                     r"(?:\s+contributions?)?|contributions?\s+of\s+(?:the\s+)?authors") + r"|作者贡献.{0,4}",
+    "trial_registration": r"(?:clinical\s+)?trial\s+registration(?:\s+(?:number|information))?|registration",
+    "reporting_guideline": r"reporting (?:guidelines?|standards?|checklist)",
+    "limitations": r"(?:study\s+)?limitations?(?:\s+(?:of|to)\s+(?!prior|existing|previous|current|past|the literature).{1,40})?|(?:研究)?局限(?:性)?.{0,8}|研究不足.{0,8}",
+    "broader_impact": r"(?:(?:broader|societal|social|potential)\s+)*impacts?(?:\s+statement)|(?:potential\s+)?(?:broader|societal)\s+(?:societal\s+)?impacts?(?:\s+(?:statement|concerns?))?",
+    "reproducibility_checklist": r"(?:\w+\s+)?(?:reproducibility|paper|responsible nlp)(?:\s+(?:paper|research))?\s+checklist",
+    "significance_statement": r"(?:public\s+)?significance statement|statement of significance|significance",
+    "acknowledgments": r"acknowledge?ments?|致\s*谢",
+    "disclosure_statement": _WRAP % r"disclosures?|(?:potential\s+|financial\s+)?conflicts?[\s-]+of[\s-]+interests?|competing\s+interests?|interests?"
+                            + r"|disclosure statement|.{0,4}利益冲突.{0,6}",
+    "jel_codes": r"JEL(?:\s*(?:classification|codes?|numbers?|分类号?|class))*",
+    "keywords": r"key\s?words?(?: and phrases)?|index terms|关\s*键\s*词",
+    "highlights": r"(?:research\s+)?highlights",
+    "key_points": r"key points.{0,20}",
+    "lay_summary": r"(?:lay|plain[- ]language)\s+summary",
+    "graphical_abstract": r"graphical abstract|toc graphic",
 }
+STATEMENT_RE = {k: re.compile(rf"(?:{p})", re.I) for k, p in STATEMENT_PATTERNS.items()}
 STATEMENT_LABEL = {
     "data_availability": "Data availability statement",
     "code_availability": "Code availability statement",
@@ -846,44 +2462,166 @@ STATEMENT_LABEL = {
     "graphical_abstract": "Graphical abstract",
 }
 # Statements whose presence is judged anywhere in the text, not only in a heading or lead.
-ANYWHERE = {"trial_registration", "reporting_guideline", "jel_codes"}
+# Guideline names are matched in capitals: "patients arrive" does not name ARRIVE.
+ANYWHERE = {
+    "trial_registration": re.compile(r"trial registration|clinicaltrials\.gov|\bNCT\d{8}\b|ISRCTN|ChiCTR", re.I),
+    "reporting_guideline": re.compile(r"\b(?:CONSORT|STROBE|PRISMA|STARD|TRIPOD|ARRIVE|SPIRIT|CHEERS|SQUIRE|COREQ|MOOSE|JARS|MARS)\b"),
+    "jel_codes": re.compile(r"(?<![A-Za-z])JEL(?![A-Za-z])"),
+    # "The authors declare no competing interests." is the statement, with or without a label
+    "conflict_of_interest": re.compile(
+        r"\b(?:we|I|authors?)\s+(?:\w+\s+){0,3}(?:declares?|reports?|ha(?:ve|s)|disclose[sd]?|states?)\b[^.]{0,60}"
+        r"\b(?:no|any|not have|the following)\b[^.]{0,40}\b(?:competing|conflicting|conflicts?\s+of)\b[^.]{0,25}\binterests?\b|"
+        r"\bno\s+(?:competing|conflicting|conflicts?\s+of)\b[^.]{0,25}\binterests?\s+(?:to\s+(?:declare|report|disclose)|(?:is|are|were)\s+declared)\b|"
+        r"作者.{0,12}(?:不存在|无|没有).{0,12}利益冲突", re.I),
+}
+ANYWHERE["disclosure_statement"] = ANYWHERE["conflict_of_interest"]
+
+
+# The statement's content in a sentence with no label: too much for a FAIL, too little to pass.
+_WHERE = r"(?:https?://|\bdoi\b|\bupon (?:\w+ )?request|\bon request|repositor|zenodo|dataverse|\bosf\b|github|icpsr|figshare|dryad)"
+IN_PROSE = {
+    "data_availability": re.compile(rf"\bdata(?:sets?)?\b[^.]{{0,80}}\b(?:available|accessible|deposited|archived|obtained)\b[^.]{{0,60}}{_WHERE}", re.I),
+    "code_availability": re.compile(rf"\b(?:code|scripts?|programs?|software)\b[^.]{{0,80}}\b(?:available|accessible|deposited|archived)\b[^.]{{0,60}}{_WHERE}", re.I),
+    "ethics_approval": re.compile(r"\bapprov\w+\b[^.]{0,100}(?:\bIRB\b|\b(?:review|ethics) (?:board|committee))|"
+                                  r"(?:\bIRB\b|\b(?:review|ethics) (?:board|committee))[^.]{0,100}\b(?:approv|exempt)", re.I),
+    "informed_consent": re.compile(r"\b(?:gave|provided|obtained|signed)\b[^.]{0,30}\bconsent\b|\bconsent\b[^.]{0,40}\b(?:obtained|given|waived|provided)\b", re.I),
+    "funding": re.compile(r"\b(?:work|research|study|paper|project|authors?|we)\b[^.]{0,40}\b(?:supported|funded|funding|financial support)\b[^.]{0,20}\b(?:by|from)\b", re.I),
+    "ai_use_disclosure": re.compile(r"\b(?:we|authors?)\s+(?:\w+\s+){0,2}used\b[^.]{0,40}(?:ChatGPT|Claude|Gemini|Copilot|generative AI|large language model|\bLLMs?)\b[^.]{0,60}"
+                                    r"\b(?:edit|writ|polish|grammar|proofread|draft|language)", re.I),
+}
+
+
+def _statement_core(label: str) -> str:
+    """A heading without its number, "A.2" or "Appendix B:" prefix and closing parenthesis."""
+    core = re.sub(r"\s*\([^()]*\)$", "", heading_core(label))
+    return re.sub(r"^(?:(?i:appendix)\s+)?[A-Z]?(?:\.?\d+)*\s*[.:)—–-]?\s+(?=[A-Z])", "", core)
+
+
+def _label_pieces(label: str) -> list[str]:
+    """'Conflicts of Interest and Funding' -> the parts joined by and, &, comma or slash."""
+    return [p for p in re.split(r"\s*(?:,|/|&|;|\band\b|与|和|及)\s*", label) if p]
+
+
+def statement_names(label: str) -> set[str]:
+    """The statements a heading or run-in label announces (empty for an ordinary heading)."""
+    core = _statement_core(label)
+    if not core or len(core) > 120:
+        return set()
+    hit = {k for k, p in STATEMENT_RE.items() if p.fullmatch(core)}
+    if hit:
+        return hit
+    pieces = _label_pieces(core)
+    if len(pieces) < 2:
+        return set()
+    got = [{k for k, p in STATEMENT_RE.items() if p.fullmatch(x)} for x in pieces]
+    if all(got):
+        return set().union(*got)
+    # "Discussion and Limitations", "Acknowledgments and Disclosure of Funding", but not "Interests and
+    # Politics" or "Data Access and Market Power"
+    plain = {"limitations", "acknowledgments", "broader_impact", "ethics_approval"}
+    return {k for g, x in zip(got, pieces) for k in g if k in plain or (
+        k in {"conflict_of_interest", "data_availability"} and re.search(r"conflict|compet|declar|disclos|statement|availab|shar", x, re.I))}
+
+
+def statement_heading(label: str) -> bool:
+    """Is the whole heading a statement (so its section is not main text)?"""
+    core = _statement_core(label)
+    if not core or len(core) >= 90:
+        return False
+    skip = {"keywords", "jel_codes", "reporting_guideline"}
+
+    def one(x: str) -> bool:
+        return any(p.fullmatch(x) for k, p in STATEMENT_RE.items() if k not in skip)
+    return one(core) or all(one(x) for x in _label_pieces(core) or [""])
+
+
+# Headings that are a statement when short and an ordinary section when long.
+_EITHER = re.compile(rf"interests?|registration|significance|disclosures?|{_DATA_CODE}", re.I)
+
+
+def statement_section(heading: str, secs: list[Section]) -> bool:
+    """Is this section a statement, which word and page limits leave out? 2,000 words under
+    "Data and Code" or "Disclosure" are main text."""
+    if not statement_heading(heading):
+        return False
+    return not _EITHER.fullmatch(heading_core(heading)) \
+        or sum(count_words(s.text) for s in secs if s.heading == heading) <= 150
 
 
 def has_statement(doc: Doc, name: str) -> bool:
     if name == "structured_abstract":
         return True  # tested by ABS-STRUCTURE
-    pat = re.compile(STATEMENT_PATTERNS.get(name, re.escape(name)), re.I | re.M)
+    pat = STATEMENT_RE.get(name) or re.compile(re.escape(name), re.I)
+    anywhere = ANYWHERE.get(name)
+
+    def names_it(label: str) -> bool:
+        return name in statement_names(label) or bool(pat.fullmatch(heading_core(label)))
     for ln in doc.lines:
-        if ln.heading and pat.search(heading_core(ln.text)):
+        if ln.heading and names_it(ln.text):
             return True
-        lead = re.split(r"[:：.。]", ln.text, maxsplit=1)[0] if ln.text else ""
-        if len(lead) <= 80 and pat.search(lead) and (":" in ln.text[:90] or "：" in ln.text[:90]):
+        if not ln.text:
+            continue
+        # A run-in label: bold or italic, or a short phrase closed by a colon or a period
+        if ln.lead and len(ln.lead) <= 120 and names_it(ln.lead):
             return True
-        if name in ANYWHERE and pat.search(ln.text):
+        m = re.match(r"\s*[\[【]?([^:：.。\]】]{2,90})[\]】:：.。]", ln.text)
+        if m and names_it(m.group(1)):
             return True
-    if name in ANYWHERE and pat.search(doc.front):
-        return True
-    return False
+        if name == "keywords" and JEL_THEN_KW.match(ln.text):
+            return True
+        if name in {"keywords", "jel_codes"} and (KW_LINE if name == "keywords" else JEL_LINE).match(ln.text):
+            return True
+        # a structured abstract carries "Funding: …" inside its paragraph
+        if name in {"funding", "trial_registration"} and re.search(
+                r"[.。]\s+%s\s*[:：.]" % ("Funding" if name == "funding" else "Trial registration"), ln.text, re.I):
+            return True
+        if anywhere and anywhere.search(ln.text):
+            return True
+    return bool(anywhere and anywhere.search(doc.front))
 
 
 # ----------------------------------------------------------------------------- citations
 
 _L = r"[^\W\d_\u3400-\u9fff\uf900-\ufaff]"  # any non-CJK letter, so D'Haultfœuille and Pérez are surnames
-SURNAME = rf"(?:(?:van|von|de|der|den|da|di|du|le|la|del|Mc|O')\s?)?[A-ZÀ-ÖØ-Þ](?:{_L}|['’\-])+"
+# "van den Bosch", "de la Cruz", "d’Aspremont" open an entry and close a citation like "Bosch" does
+SURNAME = rf"(?:\b(?:van|von|de)\s(?:den|der|de|la|las|los)\s|\b(?:van|von|de|der|den|da|di|du|le|la|del|Mc|O')\s?|\bd['’])?[A-ZÀ-ÖØ-Þ](?:{_L}|['’\-])+"
 NARRATIVE = re.compile(
     rf"({SURNAME})(?:\s+et\s+al\.?|\s+(?:and|&)\s+{SURNAME}|,\s+{SURNAME},?\s+(?:and|&)\s+{SURNAME})?"
-    r"(?:’s|'s)?\s+\(((?:19|20)\d{2}[a-z]?)(?:[,;][^)]*)?\)")
+    r"(?:’s|'s)?\s+\(((?:19|20)\d{2}[a-z]?)(?:(?:[,;]|\s+(?:and|&)\s+(?:19|20)\d{2})[^)]*)?\)")
 PAREN_ITEM = re.compile(
     rf"({SURNAME})(?:\s+et\s+al\.?|\s+(?:and|&)\s+{SURNAME}|,\s+{SURNAME},?\s+(?:and|&)\s+{SURNAME})?,?\s+((?:19|20)\d{{2}}[a-z]?)")
+# "Jha and Wolak, 2019a,b, 2023": the further years of the same authors
+MORE_YEARS = re.compile(r"(?:\s*,\s*[a-z]\b)*(?:\s*,\s*(?:and\s+)?|\s+and\s+|\s*&\s*)((?:19|20)\d{2}[a-z]?)(?=\s*(?:[,;)\]]|and\b|&|$))")
+# natbib's square option: "[Haavelmo, 1944, Pearl, 2009]", "Kasy [2016]"; not the law report "Jones v Bank [2019] EWCA Civ 12"
+SQUARE = re.compile(r"\[([^\[\]]*?(?:19|20)\d{2}[a-z]?[^\[\]]*)\](?!\s+(?:\d+\s+)?(?:[A-Z]{2,}|Ch|All ER)\b[A-Za-z\s]{0,8}\d)")
 CN_NARRATIVE = re.compile(r"([\u4e00-\u9fff]{2,4}?)(?:等|和[\u4e00-\u9fff]{2,4}|与[\u4e00-\u9fff]{2,4})?（((?:19|20)\d{2}[a-z]?)）")
 CN_PAREN_ITEM = re.compile(r"([\u4e00-\u9fff]{2,4}?)(?:等|和[\u4e00-\u9fff]{2,4}|与[\u4e00-\u9fff]{2,4})?[，,]\s*((?:19|20)\d{2}[a-z]?)")
 NOT_NAMES = {
+    "jan", "feb", "mar", "apr", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec",
     "january", "february", "march", "april", "may", "june", "july", "august", "september",
     "october", "november", "december", "table", "figure", "section", "appendix", "in", "since",
     "during", "by", "from", "until", "after", "before", "as", "of", "the", "and", "see", "eg", "ie",
     "e.g", "i.e", "cf", "fall", "spring", "summer", "winter", "fy", "q", "wave", "cohort",
     "year", "years", "through", "to", "between", "census", "survey", "act", "law", "panel",
+    "online", "accessed", "retrieved", "updated", "revised", "version", "available",
 }
+# "Similarly, Neumark and Simpson (2015)": the word before the first comma opens the sentence.
+OPENERS = {
+    "however", "similarly", "moreover", "furthermore", "additionally", "recently", "also", "finally", "first", "second",
+    "third", "lastly", "thus", "hence", "therefore", "consequently", "likewise", "conversely", "nevertheless",
+    "nonetheless", "instead", "meanwhile", "still", "indeed", "specifically", "notably", "importantly", "interestingly",
+    "relatedly", "accordingly", "alternatively", "historically", "theoretically", "empirically", "methodologically",
+    "subsequently", "next", "then", "later", "earlier", "previously", "here", "overall", "today", "again", "besides",
+    "elsewhere", "following", "yet", "so", "but", "and", "for", "to", "while", "although", "whereas", "with", "like",
+}
+MONTHS = r"\b(?:jan|feb|mar|apr|may|june?|july?|aug|sept?|oct|nov|dec)[a-z]*"
+# Followed by a year these date an event or an observation; a FAIL needs more than "China (2015)".
+NOT_AUTHORS = re.compile(
+    r"[IVX]{2,}|Medicare|Medicaid|Brexit|Olympics|Africa|Asia|Europe|America|Argentina|Australia|Austria|Bangladesh|Belgium|Brazil|"
+    r"Britain|Canada|Chile|China|Colombia|Denmark|Egypt|Ethiopia|Finland|France|Germany|Ghana|Greece|Hungary|India|Indonesia|Iran|Iraq|"
+    r"Ireland|Italy|Japan|Kenya|Korea|Malaysia|Mexico|Nepal|Netherlands|Nigeria|Norway|Pakistan|Peru|Philippines|Poland|Portugal|"
+    r"Romania|Russia|Rwanda|Singapore|Spain|Sweden|Switzerland|Taiwan|Tanzania|Thailand|Turkey|Uganda|UK|Ukraine|US|USA|Vietnam|"
+    r"Zambia|Zealand|Zimbabwe")
 CN_NOT_NAMES = {"本文", "我们", "截至", "自从", "年份", "样本", "数据", "研究", "以及"}
 
 
@@ -892,40 +2630,85 @@ class Cite:
     name: str
     year: str
     line: int
+    second: str = ""     # the next author, when the first "author" may be a sentence opener
+    where: str = ""      # "footnote 2"
+    weak: bool = False   # a bare "(Word 2013)": a citation only in papers that cite this way
+    square: bool = False  # in square brackets: likewise
+    quoted: bool = False  # inside “…”: a work cited only there needs no entry of its own
+
+
+def _cite(m: re.Match, line: int, paren: bool = False) -> Cite | None:
+    """A Cite from a NARRATIVE or PAREN_ITEM match, or None when it names no author."""
+    first = m.group(1)
+    second = re.match(rf"{re.escape(first)},\s+({SURNAME})", m.group(0))
+    first = re.sub(r"['’]s$", "", first)  # "Roll’s (1988)"
+    low = first.lower().strip(".")
+    if second and (low in OPENERS or low in NOT_NAMES or low.endswith("ly")):
+        first, second = second.group(1), None
+        low = first.lower().strip(".")
+    if low in NOT_NAMES or low in OPENERS:
+        return None
+    if re.search(rf"(?:{MONTHS})\.?\s*[-–/]\s*$", m.string[: m.start()], re.I):
+        return None  # "Jan–Mar 2019"
+    weak = paren and bool(re.fullmatch(rf"{SURNAME}\s+\d{{4}}[a-z]?", m.group(0)))
+    return Cite(first, m.group(2), line, second=second.group(1) if second else "", weak=weak)
+
+
+def _stray_prose(text: str) -> bool:
+    """A footnote printed on the page where the reference list starts lands inside the list;
+    unlike an entry it cites several works."""
+    return len(re.findall(rf"[(\[][^()\[\]]*{SURNAME}[^()\[\]]*,?\s(?:19|20)\d{{2}}[a-z]?[)\]]", text)) >= 2
 
 
 def text_citations(doc: Doc, secs: list[Section]) -> list[Cite]:
     out: list[Cite] = []
     for s in secs:
-        if is_refs_h(s.heading):
-            continue
-        for ln in s.lines:
-            if ln.kind in {"front", "ref"}:
+        for n, ln in enumerate(s.lines):
+            if ln.kind in {"front", "ref"} or (is_refs_h(s.heading) and not _stray_prose(ln.text)):
                 continue
             t = ln.text
+            if doc.fmt == "pdf" and n + 1 < len(s.lines) and re.search(r"\([^()]{0,300}$", t):
+                rest = re.match(r"[^()]{0,300}\)", s.lines[n + 1].text)
+                t += " " + rest.group(0) if rest else ""  # "(Smith, 2019; Lee | and Foster, 2020)" over a page break
+
+            def add(m: re.Match | None, base: int = 0, paren: bool = False, square: bool = False) -> bool:
+                c = _cite(m, ln.at(base + m.start()), paren) if m else None
+                if c:
+                    c.where, c.square = ln.where, square
+                    before = m.string[: m.start()] if not base else t[:base]
+                    c.quoted = "“" in re.split("”", before[-400:])[-1]
+                    out.append(c)
+                    ym = MORE_YEARS.match(m.string, m.end(2))
+                    if ym and square and not paren and re.fullmatch(SURNAME, m.string[m.start(): m.start(2) - 1].strip()):
+                        c.weak = True  # "Sample [1990, 2000]" may be an interval
+                    while ym:
+                        out.append(replace(c, year=ym.group(1)))
+                        ym = MORE_YEARS.match(m.string, ym.end())
+                return bool(c)
             # English citations inside Chinese text use full-width punctuation: "（Beck et al.，2018）"
             t_latin = (t.replace("（", " (").replace("）", ")").replace("，", ", ").replace("；", "; "))
-            for m in NARRATIVE.finditer(t_latin):
-                if m.group(1).lower().strip(".") not in NOT_NAMES:
-                    out.append(Cite(m.group(1), m.group(2), ln.no))
-            for pm in re.finditer(r"\(([^()]*?(?:19|20)\d{2}[a-z]?[^()]*)\)", t_latin):
-                inner = pm.group(1)
-                for part in re.split(r";", inner):
-                    im = PAREN_ITEM.search(part)
-                    if im and im.group(1).lower().strip(".") not in NOT_NAMES:
-                        out.append(Cite(im.group(1), im.group(2), ln.no))
+            for m in NARRATIVE.finditer(SQUARE.sub(r"(\1)", t_latin)):
+                add(m, square=t_latin[m.start(2) - 1] == "[")
+            for pm in SQUARE.finditer(t_latin):
+                for part in pm.group(1).split(";"):
+                    for im in PAREN_ITEM.finditer(part):
+                        add(im, pm.start(), paren=True, square=True)
+            for pm in re.finditer(r"\(((?:[^()]|\([^()]{0,40}\)){1,1500})\)", t_latin):
+                if not YEAR.search(pm.group(1)):
+                    continue
+                for part in re.split(r";", pm.group(1)):
+                    for im in PAREN_ITEM.finditer(part):
+                        add(im, pm.start(), paren=True)
             for m in CN_NARRATIVE.finditer(t):
                 if m.group(1) not in CN_NOT_NAMES:
-                    out.append(Cite(m.group(1), m.group(2), ln.no))
+                    out.append(Cite(m.group(1), m.group(2), ln.at(m.start()), where=ln.where))
             for pm in re.finditer(r"（([^（）]*?(?:19|20)\d{2}[^（）]*)）", t):
                 for part in re.split(r"[；;]", pm.group(1)):
                     im = CN_PAREN_ITEM.search(part)
                     if im and im.group(1) not in CN_NOT_NAMES:
-                        out.append(Cite(im.group(1), im.group(2), ln.no))
+                        out.append(Cite(im.group(1), im.group(2), ln.at(pm.start()), where=ln.where))
                     else:
-                        em = PAREN_ITEM.search(part)
-                        if em and em.group(1).lower() not in NOT_NAMES:
-                            out.append(Cite(em.group(1), em.group(2), ln.no))
+                        add(PAREN_ITEM.search(part), pm.start(), paren=True)
     # dedupe identical (name, year, line)
     seen, uniq = set(), []
     for c in out:
@@ -942,55 +2725,179 @@ class Ref:
     line: int
     name: str
     year: str
+    years: list[str] = field(default_factory=list)  # every year in the entry; ``year`` is the likeliest
+    number: int = 0                                 # printed entry number, 0 when there is none
 
 
-def reference_entries(doc: Doc, secs: list[Section]) -> list[Ref]:
+def reference_entries(doc: Doc, secs: list[Section], undated: bool = False) -> list[Ref]:
     """One entry per reference line. Markdown/LaTeX/Word already give one paragraph per
     entry, and the PDF/text loader splits the wrapped list into entries itself
-    (``_starts_reference``), so no second, cruder split happens here."""
+    (``starts_entry``), so no second, cruder split happens here. Entries without a year are
+    left out unless ``undated`` or the list is numbered: a website or dataset is an entry too."""
     entries: list[Ref] = []
     for s in secs:
         if is_refs_h(s.heading):
-            entries.extend(_mk_ref([ln]) for ln in s.lines)
-    return [e for e in entries if e.year]
+            entries.extend(_mk_ref([ln]) for ln in s.lines if ln.kind not in {"table", "caption", "note"}
+                           and not caption_match(ln.text) and not NOTE_LINE.match(ln.text) and not _stray_prose(ln.text))
+    numbered = sum(1 for e in entries if e.number) >= max(2, 0.6 * len(entries))
+    if numbered:
+        return [e for e in entries if e.number or e.year]
+    return [e for e in entries if e.year or (undated and len(e.text.split()) >= 4)]
 
 
 def _mk_ref(buf: list[Line]) -> Ref:
     text = " ".join(b.text for b in buf).strip()
-    text = re.sub(r"^\s*(\[\d+\]|\d+\.)\s*", "", text)
-    text = re.sub(r"^\s*[-*]\s+", "", text)
-    ym = re.search(r"\b((?:19|20)\d{2})[a-z]?\b", text)
+    nm = re.match(r"^\s*(?:\[(\d{1,3})\]|(\d{1,3})\.(?!\d))\s*", text)
+    number = int(nm.group(1) or nm.group(2)) if nm else 0
+    text = text[nm.end():] if nm else text
+    text = re.sub(r"^\s*[-*]\s+|^\s*\[[A-Z][^\[\]]{1,80}(?:19|20)\d{2}[a-z]?\]\s+", "", text)
+    years = ref_years(text)
+    # "(2015)" or "2015." right after the authors is the year; otherwise the last one is
+    ym = re.search(r"\(((?:19|20)\d{2})[a-z]?(?:,[^()]*)?\)", text) or re.match(r"[^\d]{1,200}?[.,，]\s*((?:19|20)\d{2})[a-z]?[.,:：，。]", text)
+    year = ym.group(1) if ym and ym.group(1) in years else (years[-1] if years else "")
     if CJK.match(text):
         nm = re.match(r"([\u4e00-\u9fff]{2,4})", text)
         name = nm.group(1) if nm else ""
     else:
-        nm = re.match(rf"((?:(?:van|von|de|der|den|da|di|du|le|la|del)\s)?[A-ZÀ-ÖØ-Þ](?:{_L}|['’\-])+)", text)
+        nm = re.match(rf"({SURNAME})", text)
         name = nm.group(1) if nm else ""
-    return Ref(text, buf[0].no, name, ym.group(1) if ym else "")
+    return Ref(text, buf[0].no, name, year, years, number)
+
+
+# "[12]", "[3, 5–7]", "[see 26, Section 3.2]", "[11, pp. 5, 10–11]", but not the interval "[12, T]"
+NUMERIC = re.compile(
+    r"\[(?:(?i:see(?:\s+also)?|cf\.?|e\.g\.),?\s+)*(\d+(?:\s*[-–,]\s*\d+)*)"
+    r"(?:,\s*(?:(?i:Sections?|Secs?|Subsections?|Chapters?|Chaps?|Ch|Theorems?|Thms?|Lemmas?|Lem|Propositions?|Props?|Corollar(?:y|ies)|Cor|"
+    r"Definitions?|Defs?|Assumptions?|Remarks?|Examples?|Equations?|Eqs?|Tables?|Tab|Figures?|Figs?|Algorithms?|Alg|Appendix|App|"
+    r"Parts?|Pages?|pp?|Volume|Vol)\b\.?\s*[\dA-Z(]|§+\s*\d)[^\[\]]*)?\]")
 
 
 def numeric_citations(doc: Doc, secs: list[Section]) -> list[tuple[int, int]]:
     out = []
+    listed = max((r.number for r in reference_entries(doc, secs)), default=0)
     for s in secs:
         if is_refs_h(s.heading):
             continue
         for ln in s.lines:
-            for m in re.finditer(r"\[(\d+(?:\s*[-–,]\s*\d+)*)\]", ln.text):
-                for part in m.group(1).split(","):
-                    if re.search(r"[-–]", part):
-                        a, b = re.split(r"\s*[-–]\s*", part.strip())[:2]
-                        out.extend((k, ln.no) for k in range(int(a), int(b) + 1) if int(b) - int(a) < 50)
-                    elif part.strip().isdigit():
-                        out.append((int(part.strip()), ln.no))
-    return out
+            # table cells such as "[60, 78] [72, 90]" are ranges when the list is shorter than that
+            cells = ln.kind == "table" and re.fullmatch(r"(?:\[\s*\d+\s*[,–-]\s*\d+\s*\][∗*†‡]*\s*)+", ln.text)
+            if cells and listed and any(int(x) > listed for x in re.findall(r"\d+", ln.text)):
+                continue
+            for m in NUMERIC.finditer(ln.text):
+                # "[0, 10]" and "95% CI [12, 34]" are intervals
+                if re.match(r"0\s*[-–,]", m.group(1)) or re.fullmatch(r"\d+\s*[-–,]\s*\d+", m.group(1)) and re.search(
+                        r"(?:∈|\b(?:CIs?|intervals?|ranges?|IQR|bounds?))(?:\s*(?:of|:|=|,))?\s*$", ln.text[: m.start()], re.I):
+                    continue
+                # "+56 [43, 70]": a signed estimate inside its own interval
+                est = re.search(r"(?<!\S)[(（]?\+\s?(\d+(?:\.\d+)?)\s?%?\s*$", ln.text[: m.start()])
+                pair = re.fullmatch(r"(\d+)\s*[-–,]\s*(\d+)", m.group(1))
+                if est and pair and int(pair.group(1)) <= float(est.group(1)) <= int(pair.group(2)):
+                    continue
+                # no list has 1,900 entries: "[2019] EWCA" and "[1990, 2000]" are years
+                out += [(k, ln.at(m.start())) for k in _number_list(m.group(1)) if k < 1900]
+    return out or list(doc.super_cites)
+
+
+# ----------------------------------------------------------------------------- front matter
+
+_STOP_NAME = re.compile(
+    r"\b(?:paper|draft|article|manuscript|version|evidence|panel|data|report|title|page|submission|preliminary|working|"
+    r"research|review|full|regular|original|study|analysis|effects?|impact|theory|model|learning|policy|markets?|"
+    r"anonymous|anonymized|blinded?|abstract|supplementary|appendix|online|preprint|confidential|new|the|for|from|of|in|on|"
+    r"with|using|under|affiliation|address|email|authors?|names?|january|february|march|april|may|june|july|august|"
+    r"september|october|november|december|spring|summer|fall|winter|economics|econometrics|evidence)\b", re.I)
+_PERSON = re.compile(r"(?:[A-ZÀ-Þ]\.\s?-?)*(?:[A-ZÀ-Þ][\w'’\-]+|[A-ZÀ-Þ]\.)(?:\s+(?:[A-ZÀ-Þ]\.?|[A-ZÀ-Þ][\w'’\-]+|van|von|de|der|den|da|di|"
+                     r"la|le|del|dos|bin|al)){1,5}")
+_AFFIL = re.compile(r"universit|institut|college|\bschool\b|department|\bdept\b|laborator|\bacademy\b|\bhospital\b|"
+                    r"federal reserve|\bbank of\b|大学|研究院|研究所|学院|\bMIT\b|\bNBER\b|\bCEPR\b|\bIZA\b", re.I)
+# (the lookbehind keeps one 100,000-character word from being tried from every one of its letters)
+_EMAIL = re.compile(r"(?<![\w.+-])[\w.+-]+@[\w-]+(?:\.[\w-]+)+|\{[^{}@]+\}@[\w.-]+")
+_ANON = re.compile(r"anonym|匿名|(?:names?|details?|authors?|affiliations?|information)\b[^.]{0,30}\b(?:withheld|omitted|removed|"
+                   r"suppressed|hidden|redacted|blinded)|\bblind(?:ed)?\b|under review|(?:paper|submission|manuscript)\s*"
+                   r"(?:id|#|no\.?|number|\d)|\bpaper\s*#?\s*\d+|^\W*(?:redacted|withheld|removed|omitted)\W*$", re.I)
+
+
+def front_evidence(line: str) -> str:
+    """What a front-matter line reveals: 'email', 'affiliation', 'name' or ''."""
+    m = _EMAIL.search(line)
+    if m and not re.search(r"anonym|\banon\b|example\.(?:com|org)$|@domain\.|@email\.", m.group(0), re.I):
+        return "email"
+    if _ANON.search(line):
+        return ""
+    if _AFFIL.search(line) and len(line) < 200:
+        return "affiliation"
+    bare = re.sub(r"^\s*(?:by\s+|(?i:authors?)\s*[:：]\s*|作者\s*[:：]\s*)|[∗*†‡§¶#⋆]|\b\d(?:,\d)*\b|(?<=[a-z\u4e00-\u9fff])\d(?:,\s?\d)*|\([^)]*\)|\b(?:Ph\.?D|M\.?D|MPH|MSc|MS|Jr|Sr)\b\.?", "", line).strip(" ,;")
+    parts = [p.strip(" .,") if len(p) > 3 else p for p in re.split(r"\s*(?:,|;|&|\band\b|、|，)\s*", bare) if p.strip()]
+    if parts and _PERSON.fullmatch(parts[0]) and not any(_STOP_NAME.search(p) for p in parts) \
+            and all(_PERSON.fullmatch(p) or re.fullmatch(r"[A-ZÀ-Þ][\w.'’-]+", p) for p in parts):
+        return "name"
+    if re.fullmatch(r"[\u4e00-\u9fff]{2,3}(?:\s+[\u4e00-\u9fff]{2,3})+", bare):
+        return "name"  # "王小明 张三"
+    if parts and len(line) <= 30 and all(re.fullmatch(r"[\u4e00-\u9fff]{2,4}|[\u4e00-\u9fff]\s+[\u4e00-\u9fff]{1,2}", p.strip()) for p in parts):
+        return "name"
+    return ""
+
+
+def front_noise(line: str) -> bool:
+    """Title-page lines that identify nobody: dates, counts, keywords, manuscript numbers."""
+    return bool(
+        _ANON.search(line) or KW_LINE.match(line) or JEL_LINE.match(line)
+        or re.fullmatch(r"(?:(?:first|this|current)\s+(?:draft|version)\s*:?\s*|date[d:]*\s*|draft\s*(?:of)?\s*:?\s*|last (?:updated|revised)\s*:?\s*)?"
+                        rf"(?:{MONTHS}\.?\s*\d{{0,2}},?\s*\d{{4}}|\d{{1,2}}\s+{MONTHS}\.?,?\s*\d{{4}}|\d{{4}}[-/年.]\d{{1,2}}(?:[-/月.]\d{{0,2}}日?)?|\d{{4}}年?)\.?",
+                        line.strip(), re.I)
+        or re.match(r"\s*(?:word count|total words?|words?\s*:|number of (?:words|tables|figures|pages)|manuscript\b|tables?\s*:|figures?\s*:|"
+                    r"running (?:head|title)|short title|article type|corresponding author:?\s*$|affiliations?\s*$|address(?:es)?\s*$|"
+                    r"e-?mails?\s*$|preliminary|draft|working paper|do not (?:cite|circulate)|published as|proceedings of|字数|投稿)", line, re.I)
+        or not re.search(r"[^\W\d_]{2,}", line))
+
+
+# ----------------------------------------------------------------------------- placeholders
+
+PLACEHOLDER = re.compile(r"\bTODO\b|\bFIXME\b|\bTBD\b|\?\?|\[citation needed\]|\[(?:CITATION|REF|CITE)\]|"
+                         r"\\todo\b|Error! Reference source not found|\[\?\]|lorem ipsum|\bINSERT (?:HERE|CITATION|REF)|"
+                         r"待补充|待定(?!系数|参数|函数|常数|乘子)|此处补充", re.I)
+XX = re.compile(r"(?<![A-Za-z0-9])([Xx]{2,})(?:\.([Xx]+))?(?![A-Za-z0-9])")
+XX_UNIT = re.compile(r"\s*(?:\\?%|percent|per cent|percentage|pp\b|points?\b|basis points|million|billion|thousand|years?\b|months?\b|"
+                     r"observations|firms|countries|participants|respondents|times\b|个百分点)", re.I)
+
+
+def placeholder_xx(text: str, m: re.Match) -> str:
+    """Severity of an "XX" in the prose: FAIL where a number or word is plainly missing, FLAG
+    where it may be something else, '' for a Roman numeral, a karyotype or a matrix product."""
+    before, after = text[max(0, m.start() - 80): m.start()], text[m.end(): m.end() + 80]
+    tok = m.group(1)
+    if XX_UNIT.match(after) or re.search(r"\b(?:tables?|figures?|sections?|equations?|pages?|p\.|appendix)\s*$", before, re.I):
+        return "FAIL"
+    if tok.islower() or tok != tok.upper():
+        return ""  # "(xx)" numbers a step
+    if re.match(r"\s*(?:-?\s*(?:st|nd|rd|th)?\s*centur|chromosom|genotyp|karyotyp|females?\b|males?\b|individuals|embryos?|"
+                r"women|cells|mice|sex|olympi|siècle|secolo|siglo|worlds?\b)|\s*(?:/|and|or|vs\.?|versus|–|-)\s*(?:XY|XO|XXY)\b|\s*[⊤′'’ᵀ^]|\s*T\b",
+                after, re.I):
+        return ""
+    if re.search(r"(?:\b(?:chapter|part|volume|vol\.|title|book|annex|article|louis|pope\s+\w+|no\.|XY|XO)(?:\s+(?:and|or|vs\.?))?|/)\s*$",
+                 before, re.I):
+        return ""
+    if len(tok) >= 3 or re.search(r"(?:\b(?:by|of|about|around|approximately|roughly|nearly|with|is|are|was|at|to|from|than|"
+                                  r"only|over|cite|see|in|using)|[=~≈<>(\[$])\s*$", before, re.I):
+        return "FAIL"
+    return "FLAG"
 
 
 # ----------------------------------------------------------------------------- checks
 
+# A rule whose own note limits it to a track, a stage or another document.
+SCOPED_LIMIT = re.compile(r"\btrack only\b|\bapplies only to\b|\bonly for\b|encouraged but not required|not required at submission", re.I)
+ELSEWHERE = re.compile(r"separate (?:editable )?(?:file|title page)|cover letter|when (?:generative )?AI was used|if AI was used|"
+                       r"in a portal field|entered during submission|(?:confirmed|disclosed|entered|declared)\b[^.;]{0,30}\bin the (?:submission )?system", re.I)
+
+
+IDENTIFIER = re.compile(r"https?://\S+|\bwww\.\S+|\b10\.\d{4,9}/\S+|\barXiv[:\s]\s*\S+", re.I)
+
+
 class Checker:
     def __init__(self, doc: Doc, rules: dict, venue: str, blind: bool | None, online: bool):
         self.doc, self.rules, self.venue, self.online = doc, rules, venue, online
-        mode = (rules.get("review_mode") or {}).get("value")
+        mode = self.rule("review_mode")
         self.blind = blind if blind is not None else (mode in {"double-blind", "triple-blind"})
         self.blind_known = blind is not None or mode is not None
         self.secs = sections(doc)
@@ -1005,20 +2912,37 @@ class Checker:
         self.findings.append(Finding(check, severity, message, where, owner_of(check), statement))
 
     def loc(self, no: int) -> str:
-        return f"{self.doc.loc_unit} {no}" if no else ""
+        if not no:
+            return ""
+        origins = self.doc.origins
+        if len({f for f, _ in origins}) > 1 and no <= len(origins):
+            return "{} line {}".format(*origins[no - 1])  # a multi-file LaTeX project
+        return f"{self.doc.loc_unit} {no}"
+
+    def at(self, ln: Line, pos: int = 0) -> str:
+        return ln.where or self.loc(ln.at(pos))
 
     def rule(self, key: str):
         r = self.rules.get(key)
         return r.get("value") if isinstance(r, dict) else None
 
+    def note(self, key: str) -> str:
+        r = self.rules.get(key)
+        return (r.get("note") or "") if isinstance(r, dict) else ""
+
     def sev(self, key: str) -> str:
         """FAIL for a hard limit; FLAG when the venue words it as a guideline ("about",
-        "preferably no more than") and the rules block marks it ``"soft": true``."""
+        "preferably no more than") and the rules block marks it ``"soft": true``, or when the
+        rule's note limits it to one track or stage."""
         r = self.rules.get(key)
-        return "FLAG" if isinstance(r, dict) and r.get("soft") else "FAIL"
+        return "FLAG" if isinstance(r, dict) and (r.get("soft") or SCOPED_LIMIT.search(self.note(key))) else "FAIL"
 
     def soft_note(self, key: str) -> str:
-        return " (a guideline, not a hard cap)" if self.sev(key) == "FLAG" else ""
+        if self.sev(key) != "FLAG":
+            return ""
+        if (self.rules.get(key) or {}).get("soft"):
+            return " (a guideline, not a hard cap)"
+        return f" (it may not apply to this paper — the venue rule says: {self.note(key)[:220]})"
 
     def run(self) -> None:
         for fn in (self.lengths, self.abstract_structure, self.keywords, self.anonymity,
@@ -1033,6 +2957,7 @@ class Checker:
         if self.doc.missing_inputs:
             names = ", ".join(dict.fromkeys(self.doc.missing_inputs))
             self.not_checked.append(f"content of \\input/\\include files not found: {names}")
+        self.not_checked += self.doc.unread
 
     # Rules preflight tests. Anything else with a value is either a portal reminder or is
     # listed as not checked — a rule in the block must never pass silently.
@@ -1051,6 +2976,8 @@ class Checker:
         "language": "Language",
     }
 
+    appendix_note = "It was excluded from the word and exhibit counts above."
+
     def venue_reminders(self) -> None:
         for key, label in self.REMINDER.items():
             val = self.rule(key)
@@ -1060,16 +2987,21 @@ class Checker:
         has_refs = any(ln.heading and is_refs_h(ln.text) for ln in self.doc.lines)
         app = next((ln for ln in self.doc.lines if ln.heading and is_appendix_h(ln.text)), None)
         if app and has_refs and any(self.rule(k) for k in ("main_text_words_max", "main_text_pages_max", "total_words_max")):
-            self.add("LEN-APPENDIX", "INFO", f"An appendix ('{app.text[:40]}') is bound into this file. It was excluded from "
-                     "the counts above; check whether the venue counts in-file appendices or wants them uploaded "
-                     "separately.", self.loc(app.no))
+            self.add("LEN-APPENDIX", "INFO", f"An appendix ('{app.text[:40]}') is bound into this file. {self.appendix_note} "
+                     "Check whether the venue counts in-file appendices or wants them uploaded separately.", self.loc(app.no))
 
     def unimplemented(self) -> None:
+        unknown = []
         for key, rule in self.rules.items():
-            if key in self.TESTED or key in self.REMINDER or not isinstance(rule, dict):
-                continue
-            if rule.get("value") is not None:
+            if not isinstance(rule, dict):
+                self.not_checked.append(f"venue rule {key} (malformed: expected {{\"value\": …}}, got {str(rule)[:40]})")
+            elif rule.get("value") is None:
+                unknown.append(key)
+            elif key not in self.TESTED and key not in self.REMINDER:
                 self.not_checked.append(f"venue rule {key} = {rule['value']} (preflight does not test it yet)")
+        if unknown:
+            self.not_checked.append("unknown in the venue rules, so not tested (confirm on the venue's site): "
+                                    + ", ".join(sorted(unknown)))
 
     def reference_count(self) -> None:
         cap = self.rule("references_max")
@@ -1080,7 +3012,7 @@ class Checker:
             n = (len(self.doc.bib_keys) if not self.doc.metadata.get("bib_files")
                  else len({k for k, _ in self.doc.cite_keys if k in self.doc.bib_keys}))
         else:
-            n = len(reference_entries(self.doc, self.secs))
+            n = len(reference_entries(self.doc, self.secs, undated=True))
         if not n:
             self.not_checked.append(f"reference count ≤ {cap} (no reference list found)")
             return
@@ -1097,20 +3029,21 @@ class Checker:
         self.checked.append("no significance asterisks")
         if self.doc.fmt in {"md", "tex", "txt"}:
             raw = (self.doc.source if self.doc.fmt == "tex"
-                   else self.doc.path.read_text(encoding="utf-8", errors="replace")).replace("\\*", "*")
+                   else read_text(self.doc.path)).replace("\\*", "*")
             rows = [(i, l) for i, l in enumerate(raw.splitlines(), 1)
                     if l.lstrip().startswith("|") or "&" in l or self.doc.fmt == "txt"]
         else:
             rows = [(ln.no, ln.text) for ln in self.doc.lines]
-        pat = re.compile(r"[-−]?\d*\.\d+\)?\s*(?:\$?\^\{?\s*)?(?:[*∗]{1,3}|\\ast)")
+        # 0.042***, 0.042$^{***}$, 12$^{**}$, 0.042\sym{***} (esttab), \textsuperscript{***}, \tnote{***}
+        pat = re.compile(r"(?:(?<!\d)\d*\.\d+|(?<![\w.])\d+)\)?\s*\}?\s*(?:\$?\s*\^\s*\{?\s*|\\(?:sym|textsuperscript|tnote|tss?|star)\s*\{\s*\$?\^?\{?)?"
+                         r"(?:[*∗⋆]{1,3}|\\ast|\\star)(?![*\w])")
         hits = [(i, l) for i, l in rows if pat.search(l)]
         if hits:
             self.add("EXH-STARS", "FLAG" if policy == "prohibited" else "INFO",
                      f"Significance asterisks in {len(hits)} table row(s) (first: '{hits[0][1].strip()[:70]}'); the venue "
                      f"{'does not allow' if policy == 'prohibited' else 'discourages'} them — report standard errors or "
                      "confidence intervals instead.",
-                     (f"line {hits[0][0]} of the source with \\input files expanded" if self.doc.fmt == "tex"
-                      else self.loc(hits[0][0])))
+                     self.loc(hits[0][0]))
 
     # ---- lengths
     def lengths(self) -> None:
@@ -1121,6 +3054,12 @@ class Checker:
         lim_w, lim_c = self.rule("abstract_words_max"), self.rule("abstract_chars_max")
         if not abstract:
             self.add("LEN-ABSTRACT", "FLAG", "No abstract found (looked for an 'Abstract' / '摘要' heading or environment).")
+        elif (lim_c and cjk or lim_w) and self._abstract_open(lim_c if lim_c and cjk else lim_w, bool(lim_c and cjk)):
+            self.add("LEN-ABSTRACT", "FLAG", "Cannot tell where the abstract ends: several unlabelled paragraphs follow its "
+                     f"heading with no Keywords line or section heading after them (the first paragraph alone is {count_words(abstract_lines(self.secs)[0][0].words)} "
+                     f"words; the limit is {lim_c if lim_c and cjk else lim_w}). Add a heading to the introduction and rerun.", where)
+            del self.stats["abstract_words"], self.stats["abstract_chars"]
+            self.not_checked.append("abstract length (its end could not be determined)")
         elif lim_c and cjk:
             n = count_chars(abstract)
             self.checked.append(f"abstract ≤ {lim_c} 字")
@@ -1129,14 +3068,19 @@ class Checker:
         elif lim_w:
             n = count_words(abstract)
             self.checked.append(f"abstract ≤ {lim_w} words")
-            if n > lim_w:
+            if n > lim_w and count_spaced(abstract) <= lim_w:
+                self.add("LEN-ABSTRACT", "FLAG", f"Abstract is {n} words, or {count_spaced(abstract)} as a word processor counts them; "
+                         f"the venue limit is {lim_w}.", where)
+            elif n > lim_w:
                 self.add("LEN-ABSTRACT", self.sev("abstract_words_max"), f"Abstract is {n} words; the venue limit is {lim_w}{self.soft_note('abstract_words_max')}.", where)
         else:
-            self.not_checked.append("abstract length (no limit in the venue rules)")
+            self.not_checked.append("abstract length (no limit in the venue rules)" if lim_w is None and lim_c is None else
+                                    f"abstract length (the venue states it in {'字' if lim_c else 'words'}; this abstract is in another script)")
 
         body = main_body(self.secs)
-        body_text = "\n".join(ln.text for s in body for ln in s.lines if ln.kind in {"text"}
-                              and not NOTE_LINE.match(ln.text) and not self._is_statement_heading(s.heading))
+        body_text = "\n".join(ln.words for s in body for ln in s.lines if ln.kind in {"text"}
+                              and not NOTE_LINE.match(ln.text) and not KW_LINE.match(ln.text) and not JEL_LINE.match(ln.text)
+                              and not statement_section(s.heading, body))
         words = count_words(body_text)
         chars = count_chars(body_text)
         self.stats.update(main_text_words=words, main_text_chars=chars)
@@ -1149,17 +3093,24 @@ class Checker:
             lim = lim - wpe * n_ex
             self.stats["word_cap_after_exhibits"] = lim
         exmax = self.rule("exhibits_max")
-        if exmax:
+        # The text cites tables or figures but no caption was recognised: 0 is not a count.
+        blind_count = not n_ex and self.doc.fmt != "tex" and any(
+            EXHIBIT_REF.search(ln.text) for sec in body for ln in sec.lines if ln.kind == "text")
+        if blind_count and (exmax or wpe):
+            self.not_checked.append("number of exhibits (the text cites tables or figures but no caption was recognised)")
+        elif exmax:
             self.checked.append(f"≤ {exmax} main-text exhibits")
             if n_ex > exmax:
-                self.add("LEN-EXHIBITS", "FAIL", f"{n_ex} tables/figures in the main text; the venue allows at most {exmax}. "
-                         "Move the rest to the appendix or supplement.")
-        if lim:
+                self.add("LEN-EXHIBITS", self.sev("exhibits_max"), f"{n_ex} tables/figures in the main text; the venue allows at "
+                         f"most {exmax}{self.soft_note('exhibits_max')}. Move the rest to the appendix or supplement.")
+        if lim and not words and self.doc.lines:
+            self.not_checked.append(f"main text ≤ {lim} words (no main-text section was recognised)")
+        elif lim:
             self.checked.append(f"main text ≤ {lim} words" + (f" ({self.rule('main_text_words_max')} − {wpe} × {n_ex} exhibits)"
                                                              if wpe else ""))
             if words > lim:
                 self.add("LEN-WORDS", self.sev("main_text_words_max"), f"Main text is ~{words} words (abstract, tables, captions, "
-                         f"references, appendix and statements excluded); the venue limit is {lim}.")
+                         f"references, appendix and statements excluded); the venue limit is {lim}{self.soft_note('main_text_words_max')}.")
             elif words > 0.95 * lim:
                 self.add("LEN-WORDS", "FLAG", f"Main text is ~{words} words, within 5% of the {lim}-word limit; "
                          "the venue's own counting rule may differ.")
@@ -1170,24 +3121,27 @@ class Checker:
                 self.add("LEN-WORDS", self.sev("main_text_chars_max"), f"Main text is ~{chars} 字; the venue limit is {limc}{self.soft_note('main_text_chars_max')}.")
         total = self.rule("total_words_max")
         if total:
-            all_words = count_words("\n".join(ln.text for ln in self.doc.lines))
-            self.checked.append(f"total ≤ {total} words")
-            if all_words > total:
-                self.add("LEN-WORDS", "FAIL", f"Manuscript is ~{all_words} words in total; the venue limit is {total}.")
+            all_words = count_words("\n".join(ln.words for ln in self.doc.lines))
+            cited = {k for k, _ in self.doc.cite_keys}
+            printed = [t for k, t in self.doc.bib_text.items() if k in cited or self.doc.nocite_all]
+            bib_words = count_words("\n".join(printed))
+            unread = self.doc.fmt == "tex" and cited and not self.doc.bib_keys
+            if unread:
+                self.not_checked.append(f"total ≤ {total} words (the reference list could not be read; the rest is ~{all_words} words)")
+            else:
+                self.checked.append(f"total ≤ {total} words")
+            if all_words + bib_words > total:
+                # the reference list is estimated from the .bib fields, so a narrow excess is not certain
+                sure = all_words > total or all_words + bib_words > 1.05 * total
+                self.add("LEN-WORDS", self.sev("total_words_max") if sure else "FLAG",
+                         f"Manuscript is ~{all_words + bib_words} words in total"
+                         + (f" (including ~{bib_words} in the reference list, estimated from the bibliography file)" if bib_words else "")
+                         + f"; the venue limit is {total}{self.soft_note('total_words_max')}.")
 
         pages = self.rule("main_text_pages_max")
         if pages:
-            incl_refs = bool(self.rule("page_limit_includes_references"))
             if self.doc.pages:
-                main_pages = self.doc.pages
-                if not incl_refs and self.doc.ref_start_page:
-                    main_pages = self.doc.ref_start_page
-                self.stats["pages"] = self.doc.pages
-                self.stats["main_text_pages"] = main_pages
-                self.checked.append(f"main text ≤ {pages} pages")
-                if main_pages > pages:
-                    self.add("LEN-PAGES", "FAIL", f"Main text runs to page {main_pages} "
-                             f"({'including' if incl_refs else 'before'} references); the venue limit is {pages} pages.")
+                self._page_limit(pages)
             else:
                 wpp = 850 if self._two_column() else 400
                 est = round(words / wpp, 1)
@@ -1197,6 +3151,8 @@ class Checker:
                 if est > 1.25 * pages:
                     self.add("LEN-PAGES", "FLAG", f"Estimated ~{est} pages of main text against a {pages}-page limit. "
                              "Compile to PDF and rerun for an exact count.")
+        if not self.doc.title and (self.rule("title_words_max") or self.rule("title_chars_max")):
+            self.not_checked.append("title length (no title found)")
         tw = self.rule("title_words_max")
         if tw and count_words(self.doc.title) > tw:
             self.add("LEN-TITLE", self.sev("title_words_max"), f"Title is {count_words(self.doc.title)} words; the limit is {tw}{self.soft_note('title_words_max')}.")
@@ -1204,51 +3160,169 @@ class Checker:
         if tc and len(self.doc.title) > tc:
             self.add("LEN-TITLE", self.sev("title_chars_max"), f"Title is {len(self.doc.title)} characters; the limit is {tc}{self.soft_note('title_chars_max')}.")
 
+    def _abstract_open(self, limit: int, chars: bool) -> bool:
+        """Several unlabelled paragraphs under "Abstract", all of them together over the limit,
+        and no introduction heading: the later ones are probably body text."""
+        found, _ = abstract_lines(self.secs)
+        count = count_chars if chars else count_words
+        if len(found) < 2 or count("\n".join(ln.words for ln in found)) <= limit:
+            return False
+        if any(ABSTRACT_LABEL.match(ln.text) for ln in found) or any(is_intro_h(s.heading) for s in self.secs):
+            return False
+        k = next(i for i, s in enumerate(self.secs) if is_abstract_h(s.heading))
+        return not (k + 1 < len(self.secs) and self.secs[k + 1].heading == "(after abstract)")
+
+    def _page_limit(self, pages: int) -> None:
+        """Compare the page the counted text ends on with the limit. The References heading at
+        the top of page N+1 does not make an N-page paper N+1 pages long."""
+        doc, total = self.doc, self.doc.pages
+        incl_refs = bool(self.rule("page_limit_includes_references"))
+        self.stats["pages"] = total
+        over, note = self.sev("main_text_pages_max"), self.soft_note("main_text_pages_max")
+        page_note = self.note("main_text_pages_max") + " " + self.note("supplement_policy")
+        if incl_refs:
+            last = total
+            app = next((ln for ln in doc.lines if ln.heading and is_online_appendix_h(ln.text)), None)
+            if app:
+                shared = any(ln.no == app.no or ln.end == app.no for ln in doc.lines[: next(
+                    k for k, x in enumerate(doc.lines) if x is app)] if not ln.heading)
+                last = max(1, app.no if shared else app.no - 1)
+                self.appendix_note = "It was excluded from the counts above."
+            else:
+                self.appendix_note = "It is excluded from the word and exhibit counts, but its pages are counted."
+            self.stats["main_text_pages"] = last
+            self.checked.append(f"main text ≤ {pages} pages")
+            if last > pages:
+                self.add("LEN-PAGES", over, f"Main text runs to page {last} (including references); the venue limit is {pages} pages{note}.")
+            elif total > pages and app and not re.search(
+                    r"(?:internet|online|web|supplement\w*|appendi\w+)[^.;]{0,80}(?:not count|exclu|separate|does not|outside|uncounted|no limit)|"
+                    r"(?:exclu\w+|not count\w*|outside)[^.;]{0,60}(?:internet|online|web|supplement|appendi)", page_note, re.I):
+                self.add("LEN-PAGES", "FLAG", f"The paper is {last} pages without the '{app.text[:40]}' and {total} with it; the venue limit "
+                         f"is {pages} pages. Check whether the venue counts a bundled online appendix.", self.loc(app.no))
+            return
+        refs = next((k for k, ln in enumerate(doc.lines) if ln.heading and is_refs_h(ln.text)), None)
+        stop = refs if refs is not None else next((k for k, ln in enumerate(doc.lines) if ln.heading and is_appendix_h(ln.text)), None)
+        if stop is None:
+            self.not_checked.append(f"main text ≤ {pages} pages (no References heading found, so the end of the main text is unknown; "
+                                    f"the file has {total} pages)")
+            if total > pages:
+                self.add("LEN-PAGES", "FLAG", f"The file has {total} pages against a {pages}-page limit, but no References heading was "
+                         "found, so preflight cannot tell where the main text ends. Check by hand.")
+            return
+        counted = exempt = 0
+        names: list[str] = []
+        cut = min([stop] + [k for k, ln in enumerate(doc.lines) if ln.heading and is_appendix_h(ln.text)])
+        section = ""
+        for ln in doc.lines[:cut]:
+            if ln.heading:
+                section = ln.text
+                continue
+            if len(re.findall(r"[^\W\d_]{2,}|[\u4e00-\u9fff]", ln.text)) < 3 and ln.kind == "text":
+                continue  # a stray symbol or number, not text
+            page = max(ln.no, ln.end)
+            if statement_section(section, self.secs):
+                exempt = max(exempt, page)
+                if page > pages and section not in names:
+                    names.append(section)
+            else:
+                counted = max(counted, page)
+        counted = counted or doc.lines[stop].no
+        self.stats["main_text_pages"] = counted
+        self.checked.append(f"main text ≤ {pages} pages")
+        if counted > pages:
+            self.add("LEN-PAGES", over, f"Main text runs to page {counted} (before references); the venue limit is {pages} pages{note}.")
+        elif exempt > pages:
+            notes = page_note + " " + self.note("required_statements")
+            clear = all(self._uncounted(n, notes) for n in names)
+            self.add("LEN-PAGES", "INFO" if clear else "FLAG", f"The main text ends on page {counted}, within the {pages}-page limit; "
+                     f"{', '.join(repr(heading_core(n)) for n in names)} run(s) to page {exempt}. "
+                     + ("The venue rules leave such sections out of the count." if clear else
+                        "Check that the venue does not count such sections."))
+
+    @staticmethod
+    def _uncounted(section: str, notes: str) -> bool:
+        """Do the rule notes say this statement section is outside the page count?"""
+        core = heading_core(section).lower()
+        words = {"limitation": "limitation", "acknowledg": "acknowledg", "impact": "impact", "ethic": "ethic", "ai": "ai ",
+                 "llm": "ai ", "data": "data availability", "reproducib": "reproducib"}
+        key = next((v for k, v in words.items() if k in core), core)
+        if key == "acknowledg":
+            return True  # never main text; at blind venues ANON-ACK reports it
+        out = r"(?:not count|uncounted|outside|exclud|exempt|do(?:es)? not count|unlimited|not toward)"
+        return any(key.strip() in c.lower() and re.search(out, c, re.I) and not re.search(r"counted toward|count inside", c, re.I)
+                   for c in re.split(r"[;.]\s", notes))
+
     def _main_exhibits(self) -> int:
-        """Distinct tables + figures before the references/appendix (appendix series excluded)."""
-        stop = next((ln.no for ln in self.doc.lines if ln.heading and (is_refs_h(ln.text) or is_appendix_h(ln.text))),
-                    None)
-        if self.doc.fmt == "tex":
-            return sum(1 for t in self.doc.tex_tables if stop is None or t["line"] < stop)
+        """Distinct tables + figures that are not in an appendix. Exhibits placed after the
+        reference list, as manuscripts often do, count until an appendix or another section."""
+        doc = self.doc
+        end = len(doc.lines)
+        refs = False
+        for k, ln in enumerate(doc.lines):
+            if not ln.heading or ln.heading == 9:
+                continue
+            if is_appendix_h(ln.text):
+                end = k
+                break
+            if is_refs_h(ln.text):
+                refs = True
+            elif refs and not (statement_heading(ln.text) or caption_match(ln.text) or re.fullmatch(
+                    r"(?:(?:main|list of)\s+)?(?:tables?|figures?|exhibits?|illustrations?)(?:\s*(?:and|&)\s*(?:tables?|figures?))?"
+                    r"(?:\s+(?:legends?|captions?|titles?))?|(?:figure|table)\s+(?:legends?|captions?)|图表?|表格?|附表|附图|图表.{0,4}",
+                    heading_core(ln.text), re.I)):
+                end = k
+                break
+        if doc.fmt == "tex":
+            stop = doc.lines[end].no if end < len(doc.lines) else 10 ** 9
+            if doc.appendix_series:
+                stop = min(stop, doc.appendix_series)
+            return sum(1 for t in doc.tex_tables if t["line"] < stop)
         seen = set()
-        for s in main_body(self.secs):
-            for ln in s.lines:
-                m = caption_match(ln.text)
-                if m and not m.group(2):
-                    series = {"Fig.": "Figure", "表": "Table", "图": "Figure"}.get(m.group(1), m.group(1))
-                    seen.add((series, exhibit_number(m.group(3))))
-        return len(seen)
+        for ln in doc.lines[:end]:
+            m = caption_match(ln.text, loose=ln.kind == "caption")
+            if m and not m.group(2) and len(ln.text) < 400:
+                seen.add((exhibit_series(m.group(1)), exhibit_number(m.group(3))))
+        figures = any(s == "Figure" for s, _ in seen)
+        return len(seen) + (0 if figures else doc.images)
 
     def _two_column(self) -> bool:
         if self.doc.fmt != "tex":
             return False
-        head = self.doc.path.read_text(encoding="utf-8", errors="replace")[:4000]
+        head = read_text(self.doc.path)[:4000]
         return bool(re.search(r"twocolumn|\{icml|\{acl|\{neurips|\{iclr|cvpr|aaai|ieeeconf|IEEEtran|sigconf|acmart", head))
-
-    def _is_statement_heading(self, h: str) -> bool:
-        core = heading_core(h)
-        return any(re.search(p, core, re.I) for k, p in STATEMENT_PATTERNS.items()
-                   if k not in {"keywords", "jel_codes", "reporting_guideline"}) and len(core) < 60
 
     # ---- abstract structure
     def abstract_structure(self) -> None:
         fmt = self.rule("abstract_format")
         required = "structured_abstract" in (self.rule("required_statements") or [])
+        found, where = abstract_lines(self.secs)
+        labels = set()
+        for ln in found:
+            if ln.lead and re.match(rf"(?:{_ABS_LABEL})\b", ln.lead, re.I):
+                labels.add(ln.lead.lower().strip(" .:"))
+            # labels inside a paragraph: "… word. Methods: …", and capitals without punctuation
+            for m in re.finditer(rf"(?:^|(?<=[.。;；])\s*|\n)\s*((?:{_ABS_LABEL})(?:\s*(?:,\s*and|,|and|&|/)\s*(?:{_ABS_LABEL}))*)\s*[:：.]", ln.text, re.I):
+                labels.add(m.group(1).lower())
+            for m in re.finditer(rf"(?:^|(?<=[.。])\s+)((?:{_ABS_LABEL.upper()})(?:,?\s+(?:AND\s+)?(?:{_ABS_LABEL.upper()}))*)\s+(?=[A-Z][a-z])", ln.text):
+                labels.add(m.group(1).lower())
+        if fmt == "unstructured" and found:
+            self.checked.append("unstructured abstract")
+            if len(labels) >= 3:
+                self.add("ABS-STRUCTURE", "FLAG", f"The venue wants an unstructured abstract, but this one has labelled parts "
+                         f"({', '.join(sorted(labels)[:4])}).", where)
         if fmt != "structured" and not required:
             return
-        abstract, where = abstract_text(self.doc, self.secs)
-        heads = re.findall(r"(?:^|\n|\.\s)\s*(importance|objectives?|background|purpose|aims?|design|setting|participants|"
-                           r"interventions?|exposures?|methods?|main outcomes?(?: and measures)?|results|findings|"
-                           r"conclusions?(?: and relevance)?|interpretation|trial registration|funding)\s*[:：]",
-                           abstract, re.I)
+        if not found:
+            self.not_checked.append("structured abstract (no abstract found)")
+            return
+        first = found[0].text.strip()
         self.checked.append("structured abstract")
-        first = abstract.strip()[:80]
-        opens_labelled = re.match(r"(importance|objectives?|background|purpose|aims?|context|introduction|design|"
-                                  r"rationale|question)\s*[:：]", first, re.I)
-        if len(set(h.lower() for h in heads)) >= 3 and not opens_labelled:
+        opens = ABSTRACT_LABEL.match(first) or (found[0].lead and re.match(rf"(?:{_ABS_LABEL})\b", found[0].lead, re.I)) \
+            or re.match(rf"(?:{_ABS_LABEL.upper()})\b", first)
+        if len(labels) >= 3 and not opens:
             self.add("ABS-STRUCTURE", "FLAG", "The structured abstract opens with unlabelled text "
                      f"('{first[:50]}…'); the venue's headings (e.g. Importance/Objective/Design…) should start it.", where)
-        if len(set(h.lower() for h in heads)) < 3:
+        if len(labels) < 3:
             self.add("ABS-STRUCTURE", "FAIL", "The venue requires a structured abstract, but fewer than three labelled "
                      "parts (e.g. Objective: / Methods: / Results: / Conclusions:) were found.", where)
 
@@ -1260,9 +3334,18 @@ class Checker:
             m = next((x for x in self.doc.front.splitlines() if KW_LINE.match(x)), None)
             line = Line(0, m) if m else None
         if line is None:
-            return  # absence is STMT-MISSING's job when the venue requires keywords
-        kw_text = re.split(r"\bJEL\b|JEL\s*分类号", KW_LINE.sub("", line.text))[0]
+            line = next((replace(ln, text=JEL_THEN_KW.sub("", ln.text)) for ln in self.doc.lines if JEL_THEN_KW.match(ln.text)), None)
+        if line is None:
+            # absence is STMT-MISSING's job when the venue requires keywords
+            if kmin or kmax:
+                self.not_checked.append("keyword count (no Keywords line found)")
+            return
+        kw_text = re.split(r"(?<![A-Za-z])JEL(?![A-Za-z])", KW_LINE.sub("", line.text))[0]
         items = [x for x in re.split(r"[;,，；、]", kw_text) if x.strip(" .。")]
+        if len(items) == 1 and is_cjk(kw_text):  # "数字经济　企业创新　融资约束"
+            wide = r"\u3000|\s{2,}"
+            items = re.split(wide if re.search(wide, kw_text.strip()) else r"\s+", kw_text.strip())
+            items = [x for x in items if x.strip(" .。")]
         self.stats["keywords"] = len(items)
         if kmin and len(items) < kmin:
             self.add("KW-COUNT", "FLAG", f"{len(items)} keywords; the venue asks for at least {kmin}.", self.loc(line.no))
@@ -1272,6 +3355,42 @@ class Checker:
             self.checked.append("keyword count")
 
     # ---- anonymity
+    ACK = re.compile(
+        r"\b(?:we|I|the (?:co-?)?authors?) (?:(?:also|sincerely|gratefully|especially|deeply|warmly|are|am|would like to|wish to|very|most|particularly)\s+)*"
+        r"(?:thank(?!\s+you)|(?:grateful|indebted|thankful) to|acknowledge\s+(?:the\s+)?(?:\w+\s+){0,3}(?:support|funding|comments|assistance|help))\b"
+        r"|\b(?:grateful|indebted) to\b.{0,150}\bfor\b.{0,60}\b(?:comments|suggestions|discussions?|feedback|advice|support|help|assistance)\b"
+        r"|\b[Tt]hanks (?:are due )?to\b.{0,150}\bfor\b.{0,40}\b(?:comments|suggestions|discussions?|feedback|advice)\b"
+        r"|\b(?:grants?|awards?)\s+(?:nos?\.?|numbers?|#)\s*:?\s*(?=[A-Z0-9/-]*\d)[A-Z0-9/-]{3,}"
+        r"|\b(?:work|research|study|paper|project|authors?|results)\s+(?:was|were|is|are|has been|have been|has received|have received|received)\s+"
+        r"(?:\w+\s+){0,3}(?:supported|funded|financed|funding|support)\s+(?:in part\s+)?(?:by|from|through)\s+(?:an?\s+|the\s+)?"
+        r"(?!(?:Tables?|Figures?|Sections?|Appendix)\b)(?-i:[A-Z])"
+        r"|\b(?:support|funding|assistance)\b.{0,120}\b(?:is|are)\s+(?:\w+\s+)?(?:gratefully\s+)?acknowledged\b"
+        r"|\bsupported (?:in part )?by\b.{0,80}\bgrants?\s+(?=[A-Z-]*\d)[A-Z0-9-]{3,}"
+        r"|\bbased (?:up)?on work (?:partially )?supported by\b|^(?:funded|supported) by (?-i:the |an? )?(?-i:[A-Z])[^.,]{0,120}\.?$"
+        r"|\b(?:work|research|study|paper|project|we|I)\s+(?:has\s+|have\s+)?(?:\w+ly\s+)?benefit(?:t?ed)\s+from\b[^.]{0,80}\b(?:comments|suggestions|discussions?|feedback)\b"
+        r"|(?:作者|本文|我们|笔者|谨|特此|衷心).{0,8}感谢|感谢.{0,40}(?:审稿|评审|意见|建议|资助|支持|帮助|评论)"
+        r"|(?:国家|教育部|省|市).{0,4}(?:自然|社会|社科|自科|人文).{0,6}(?:基金|项目).{0,30}(?:资助|批准号|[（(]\s*[A-Z\d]{6,})|基金项目\s*[:：]", re.I)
+    SELFCITE = re.compile(
+        r"\bour\s+(?:own\s+)?(?:previous|prior|earlier|recent|past|companion)\s+"
+        r"(?P<noun>work|papers?|study|studies|results?|analysis|findings)\b"
+        r"|\bwe\s+(?:previously|earlier)\s+(?:showed|proposed|introduced|developed|found|reported)\b"
+        r"|本文作者(?:此前|先前)|我们(?:在)?(?:此前|先前|之前|前期|以往|早期)(?:的)?(?:研究|工作|论文)", re.I)
+    LINK = re.compile(r"https?://(?:www\.)?(?:github\.com|gitlab\.com|bitbucket\.org|huggingface\.co|osf\.io|[\w-]+\.github\.io|"
+                      r"sites\.google\.com|[\w.-]+\.(?:edu|ac\.[a-z]{2})/~?[\w.-]+)[^\s)>\]，。；]*", re.I)
+    OURS = re.compile(r"\bour\s+(?:\w+\s+){0,3}(?:code|implementation|repositor\w+|repo|models?|package|library|benchmark|website|project page|"
+                      r"software|scripts|weights|checkpoints|framework|toolkit|appendix|materials)\b|"
+                      r"\bour\s+(?:data|dataset|data set|corpus)\w*\s+(?:is|are|will be|and code)\b[^.]{0,30}\b(?:available|released|hosted|shared)\b|"
+                      r"\bwe\s+(?:\w+\s+)?(?:release|provide|make|share|publish|open-source|host|post|deposit)\b|"
+                      r"\b(?:code|implementation|scripts?|materials|package|data)\s+(?:is|are|will be|can be)\s+(?:\w+\s+){0,3}"
+                      r"(?:available|released|found|hosted|provided)\b|"
+                      # "Code, configuration files and results are available", "Code for this paper is available", not "Code for BERT is"
+                      r"(?:^|[.:]\s)\s*(?:(?:all|the|full|complete)\s+)?(?:(?:source|analysis|replication|simulation)\s+)?(?:code|scripts|replication (?:files|materials|package))\b"
+                      r"(?:,?\s(?!(?:for|of|from|by|in|on)\s(?!\s*(?:this|these|all|every|each|the (?:paper|analys[ei]s|experiments|simulations|results))\b)|"
+                      r"(?:is|are|will|can)\b)[\w-]+){1,12},?\s(?:is|are|will be|can be)\s+(?:\w+\s+){0,3}"
+                      r"(?:available|released|found|hosted|provided)\b|\bcode(?: and (?:\w+ ){0,2}\w+)?\s*:\s*$|implementation is|本文代码|本文的?数据", re.I)
+    THEIRS = re.compile(r"\b(?:their|whose)\b|\bauthors?['’]|\w['’]s?\s+(?:\w+\s+){0,2}(?:code|data|implementation|package|website|repository)|et al\.|"
+                        r"⟨cite⟩|\((?:19|20)\d{2}[a-z]?\)|\b(?:developed|provided|maintained|released|published) by\b", re.I)
+
     def anonymity(self) -> None:
         if not self.blind:
             mode = self.rule("review_mode")
@@ -1283,73 +3402,167 @@ class Checker:
                 self.not_checked.append("anonymization (review mode unknown — pass --blind if the venue is double-blind)")
             return
         self.checked.append("anonymization (double-blind)")
-        front = self.doc.front.strip()
-        if front and not re.search(r"anonymous|anonymized|匿名|blind", front, re.I):
-            lines = [x.strip() for x in front.splitlines() if x.strip()]
-            who = (next((x for x in lines if re.search(r"@|universit|institut|college|school|department|大学|研究院|学院", x, re.I)), None)
-                   or next((x for x in lines if re.fullmatch(r"[A-Z][a-zà-ÿ'’\-]+(?:\s+[A-Z]\.?)*(?:\s+[A-Z][a-zà-ÿ'’\-]+)+[∗*†‡§¶\d,\s]*", x)), None)
-                   or (lines[-1] if lines else front))
-            self.add("ANON-AUTHOR", "FAIL", f"Author block is not anonymized: '{who[:90]}'. Double-blind review requires "
-                     "removing names, affiliations and emails.", "front matter")
-        emails = [(m.group(0), ln.no) for ln in self.doc.lines
-                  for m in re.finditer(r"[\w.+-]+@[\w-]+\.[\w.-]+", ln.text)
-                  if not re.search(r"anonymous|example\.(com|org)", m.group(0), re.I)]
-        if emails and not (front and not re.search(r"anonymous", front, re.I)):
-            e, no = emails[0]
-            self.add("ANON-AUTHOR", "FAIL", f"Email address '{e}' identifies an author.", self.loc(no))
-        selfcite = re.compile(
-            r"\b(?:in|as in|see|following|extends?|extending|building on|builds on)?\s*our\s+(?:own\s+)?"
-            r"(?:previous|prior|earlier|recent|past|companion)\s+(?:work|paper|study|studies|results?|analysis|findings)"
-            r"|\bwe\s+(?:previously|earlier)\s+(?:showed|proposed|introduced|developed|found|reported)"
-            r"|本文作者(?:此前|先前)|我们(?:在)?(?:此前|先前|之前|前期|以往|早期)(?:的)?(?:研究|工作|论文)", re.I)
+        self._author_block()
+        self._self_citation()
+        self._acknowledgments()
+        self._own_links()
+        self._file_metadata()
+
+    def _author_block(self) -> None:
+        doc = self.doc
+        front = [x.strip() for x in doc.front.splitlines() if x.strip() and not self.ACK.search(x)]
+        declared = any(_ANON.search(x) for x in front)  # the block says it is anonymous
+        found = {}
+        for x in front:
+            found.setdefault(front_evidence(x), x)
+        who = found.get("email") or found.get("affiliation") or found.get("name")
+        if doc.hides_authors:
+            if who:
+                self.add("ANON-AUTHOR", "INFO", f"The source names an author ('{who[:60]}'), but {doc.hides_authors} removes the author "
+                         "block from the compiled PDF. Upload the PDF, or anonymize the source too if you must upload it.", "front matter")
+        elif who:
+            certain = not declared or found.get("email") or found.get("affiliation")
+            self.add("ANON-AUTHOR", "FAIL" if certain else "FLAG", f"Author block is not anonymized: '{who[:90]}'. Double-blind "
+                     "review requires removing names, affiliations and emails.", "front matter")
+        else:
+            other = [x for x in front if not front_noise(x)]
+            if other and not declared:
+                self.add("ANON-AUTHOR", "FAIL" if doc.fmt == "tex" else "FLAG",
+                         f"Author block is not anonymized: '{other[0][:90]}'. Double-blind review requires removing names, "
+                         "affiliations and emails." if doc.fmt == "tex" else
+                         f"Check the title page: '{other[0][:90]}' sits between the title and the abstract and is not marked anonymous.",
+                         "front matter")
+        if who and not doc.hides_authors:
+            return
+        for ln in doc.lines:
+            m = _EMAIL.search(ln.text) if ln.kind != "front" else None
+            if m and front_evidence(m.group(0)) == "email":
+                self.add("ANON-AUTHOR", "FAIL", f"Email address '{m.group(0)}' identifies an author.", self.at(ln, m.start()))
+                return
+
+    def _self_citation(self) -> None:
+        maybe = None
         for ln in self.doc.lines:
-            if ln.kind == "front":
+            if ln.kind in {"front", "ref"}:
                 continue
-            m = selfcite.search(ln.text)
-            if m:
-                self.add("ANON-SELFCITE", "FAIL", f"Self-revealing citation: '…{ln.text[max(0, m.start() - 20): m.end() + 40]}…'. "
-                         "Cite your own work in the third person.", self.loc(ln.no))
-                break
-        ack_head = next((ln for ln in self.doc.lines if ln.heading
-                         and re.search(STATEMENT_PATTERNS["acknowledgments"], heading_core(ln.text), re.I)), None)
-        ack_text = next((ln for ln in self.doc.lines if ln.kind != "front" and re.search(
-            r"\bwe (?:thank|are grateful|gratefully acknowledge)|\bgrateful to\b|\bthanks? (?:are due )?to\b.*\bfor\b|"
-            r"\b(?:grant|award)\s+(?:no\.?|number|#)\s*[A-Z0-9-]{3,}|国家自然科学基金|感谢", ln.text, re.I)), None)
-        thanks = self.doc.fmt == "tex" and re.search(r"\\thanks\{", self.doc.source)
-        hit = ack_head or ack_text
-        if hit or thanks:
-            where = self.loc(hit.no) if hit else "\\thanks{}"
-            self.add("ANON-ACK", "FAIL", "Acknowledgments / funding / thanks present in a double-blind submission; "
-                     "remove them until the camera-ready version.", where)
-        for ln in self.doc.lines:
-            for m in re.finditer(r"https?://(?:www\.)?(github\.com|gitlab\.com|bitbucket\.org|huggingface\.co|osf\.io|"
-                                 r"sites\.google\.com|[\w.-]+\.(?:edu|ac\.[a-z]{2})/~?[\w.-]+)/?([\w.-]*)[^\s)]*", ln.text):
-                url = m.group(0).rstrip(".,;:")
-                if re.search(r"anonym", url, re.I):
+            for m in self.SELFCITE.finditer(ln.text):
+                after = ln.text[m.end(): m.end() + 80]
+                if re.match(r"\s*(?:\(|in |from |of |on )?\s*(?:the\s+)?(?:Tables?|Figures?|Figs?\.|Sections?|Appendix|Panel|Columns?|Equations?|"
+                            r"Theorems?|Propositions?|Lemmas?|Corollary|§|subsection|previous)\b", after, re.I):
+                    continue  # "our earlier results in Table 2" are this paper's
+                msg = f"'…{ln.text[max(0, m.start() - 20): m.end() + 40]}…'. Cite your own work in the third person."
+                # "our earlier results" may mean an earlier section of this paper
+                unclear = (m.group("noun") or "").lower() in {"result", "results", "analysis", "findings"} or m.group(0).lower().startswith("we ")
+                if unclear and not re.search(r"⟨cite⟩|\b(?:19|20)\d{2}[a-z]?\b|\[\d+", re.split(r"(?<=[.!?])\s", after)[0]):
+                    if re.search(r"\bin (?:Section|Table|Figure|Appendix)\b", after):
+                        continue
+                    maybe = maybe or (msg, self.at(ln, m.start()))
                     continue
-                ours = re.search(r"\b(our|we release|we provide|we make|code (?:is|will be) (?:available|released)|"
-                                 r"available at|implementation is|本文代码)", ln.text, re.I)
-                self.add("ANON-URL", "FAIL" if ours else "FLAG",
-                         f"Non-anonymous link {url}" + (" presented as the authors' own code/data; use an anonymized "
-                         "mirror (e.g. anonymous.4open.science)." if ours else " — confirm it is not your own repository."),
-                         self.loc(ln.no))
-        for key in ("author", "creator", "lastModifiedBy"):
-            val = self.doc.metadata.get(key)
-            if val and not re.search(r"anonym|latex|tex|word|pdf|acrobat|microsoft|quartz|skia|cairo|chrome|overleaf",
-                                     val, re.I):
-                self.add("ANON-META", "FAIL", f"File metadata field '{key}' = '{val}' identifies an author; "
-                         "clear document properties before upload.", "file metadata")
+                self.add("ANON-SELFCITE", "FAIL", f"Self-revealing citation: {msg}", self.at(ln, m.start()))
+                return
+        if maybe:
+            self.add("ANON-SELFCITE", "FLAG", f"If this refers to another paper, it reveals the authors: {maybe[0]}", maybe[1])
+
+    def _acknowledgments(self) -> None:
+        doc = self.doc
+        where = dropped = ""  # dropped: the class leaves this acknowledgment out of the PDF
+        for s in self.secs:
+            if s.heading and "acknowledgments" in statement_names(s.heading):
+                body = s.text.strip()
+                if not statement_heading(s.heading) and not re.search(r"acknowledge?ments\b|致\s*谢", s.heading, re.I) and not self.ACK.search(body):
+                    continue  # "Domain, acknowledgement and durability"
+                if len(body) < 300 and re.search(r"withheld|omitted|removed|redacted|anonym|blind(?:ed)? (?:for|review)|suppressed|匿名", body, re.I):
+                    continue  # "[Omitted for review]"
+                head = next((ln for ln in doc.lines if ln.heading and ln.text == s.heading), None)
+                if head and head.no in doc.hidden_acks:
+                    dropped = dropped or self.loc(head.no)
+                    continue
+                where = self.loc(head.no) if head else "acknowledgments"
                 break
+        if not where:
+            for ln in doc.lines:
+                m = self.ACK.search(ln.text) if ln.kind != "ref" else None
+                if m and ln.at(m.start()) in doc.hidden_acks:
+                    dropped = dropped or self.at(ln, m.start())
+                elif m:
+                    where = self.at(ln, m.start())
+                    break
+        if not where:
+            note = "front matter" if self.ACK.search(doc.front) else ""
+            if not note and doc.fmt == "tex" and re.search(r"\\(?:thanks|titlenote|authornote)\s*\{\s*[^\s}]", doc.source):
+                note = "\\thanks{}"
+            if doc.hides_authors:
+                dropped = dropped or note
+            else:
+                where = note
+        if where or dropped:
+            sure = not doc.hides_authors.startswith("informs")  # its handling of \\ACKNOWLEDGMENT differs between versions
+            self.add("ANON-ACK", "FAIL" if where else "INFO" if sure else "FLAG", "Acknowledgments / funding / thanks present in a double-blind submission; "
+                     + ("remove them until the camera-ready version." if where else
+                        f"{doc.hides_authors} should drop them from the compiled PDF — check it."), where or dropped)
+
+    def _own_links(self) -> None:
+        doc = self.doc
+        seen = set()
+
+        def report(url: str, where: str, sentence: str, ref: bool) -> None:
+            url = url.rstrip(".,;:'\"")
+            key = re.sub(r"^https?://(?:www\.)?|/$", "", url.lower())
+            if key in seen or re.search(r"anonym", url, re.I):
+                return
+            seen.add(key)
+            ours = not ref and self.OURS.search(sentence) and not self.THEIRS.search(sentence)
+            self.add("ANON-URL", "FAIL" if ours else "FLAG",
+                     f"Non-anonymous link {url}" + (" presented as the authors' own code/data; use an anonymized "
+                     "mirror (e.g. anonymous.4open.science)." if ours else " — confirm it is not your own repository."), where)
+        for ln in doc.lines:
+            for m in self.LINK.finditer(ln.text):
+                before = ln.text[max(0, m.start() - 2000): m.start()]
+                parts = re.split(r"(?<=[.!?])\s+|(?<=[。；！？])", before)
+                sentence = parts[-1]
+                if len(re.findall(r"[A-Za-z]{2,}", sentence)) < 4 and len(parts) > 1:
+                    sentence = parts[-2] + " " + sentence  # "Our code is public. See https://…"
+                if not re.search(r"[.!?]$", m.group(0)):  # the link may close its sentence
+                    sentence += " " + re.split(r"(?<=[.!?])\s|[。；]", ln.text[m.end(): m.end() + 2000])[0]
+                report(m.group(0), self.at(ln, m.start()), sentence, ln.kind == "ref")
+        for url, no, context in doc.links:  # link targets that are not printed in the text
+            if self.LINK.fullmatch(url):
+                report(url, self.loc(no), context, False)
+
+    def _file_metadata(self) -> None:
+        # a PDF "creator" is the program that made the file, not a person
+        for key in ("author",) if self.doc.fmt == "pdf" else ("author", "creator", "lastModifiedBy"):
+            val = (self.doc.metadata.get(key) or "").strip()
+            if not val or re.search(r"anonym|匿名|https?://|\b(?:la|xe|lua|pdf)?tex\b|\b(?:latex|word|pdf|acrobat|microsoft|quartz|skia|cairo|"
+                                    r"chrome|overleaf|pandoc|libreoffice|writer|wps|google docs|python-docx|un-named|unknown|reviewer|author)\b|"
+                                    r"微软用户|windows\s*用户|作者", val, re.I) \
+                    or re.fullmatch(r"(?:administrators?|admin|users?|guest|owner|lenovo|dell|hp|asus|acer|apple|pc|office|home|\W*)", val, re.I):
+                continue
+            self.add("ANON-META", "FAIL", f"File metadata field '{key}' = '{val}' identifies an author; "
+                     "clear document properties before upload.", "file metadata")
+            break
 
     # ---- required statements
+    STATEMENT_WORD = {"ai_use_disclosure": r"\bAI\b", "conflict_of_interest": r"interest|COI|conflict", "funding": r"fund",
+                      "ethics_approval": r"ethic|IRB", "informed_consent": r"consent", "trial_registration": r"trial_registration|registration",
+                      "data_availability": r"data"}
+
+    def _rule_clause(self, name: str) -> str:
+        """The part of the venue's note that speaks about this statement."""
+        note = self.note("required_statements")
+        word = self.STATEMENT_WORD.get(name) or re.escape(name.split("_")[0])
+        clauses = re.split(r"[;.]\s+", note)
+        if re.match(r"on the separate title page", clauses[0]) and name not in {"keywords", "jel_codes", "highlights"}:
+            return clauses[0]  # JM, JMR: covers every statement
+        return next((c for c in clauses if re.search(word, c, re.I)), "")
+
     def statements(self) -> None:
         for name in self.rule("separate_upload_statements") or []:
             self.reminders.append(f"{STATEMENT_LABEL.get(name, name)}: required as a separate upload or form field, "
                                   "not inside the manuscript" + (" (keep it out of the anonymized file)" if self.blind else ""))
         for name in self.rule("conditional_statements") or []:
             if not has_statement(self.doc, name):
-                note = (self.rules.get("conditional_statements") or {}).get("note", "")
-                self.reminders.append(f"{STATEMENT_LABEL.get(name, name)}: required only in some cases — {note[:160]}")
+                self.reminders.append(f"{STATEMENT_LABEL.get(name, name)}: required only in some cases — {self.note('conditional_statements')[:160]}")
         req = list(self.rule("required_statements") or [])
         if self.rule("jel_codes_required") and "jel_codes" not in req:
             req.append("jel_codes")
@@ -1361,19 +3574,32 @@ class Checker:
             else:
                 self.not_checked.append("required statements (none listed in the venue rules)")
             return
+        trial = re.search(r"\btrials?\b|randomi[sz]ed|随机", self.doc.title + " " + abstract_text(self.doc, self.secs)[0], re.I)
         for name in req:
             if name == "structured_abstract":
                 continue
             if name in {"acknowledgments"} and self.blind:
                 continue  # never demand acknowledgments in a blind submission
-            if name == "reproducibility_checklist" and not has_statement(self.doc, name):
+            if has_statement(self.doc, name):
+                continue
+            label, clause = STATEMENT_LABEL.get(name, name), self._rule_clause(name)
+            if name == "reproducibility_checklist":
                 # Usually filed on the submission form (ARR, NeurIPS-style OpenReview forms),
                 # so its absence from the PDF is not evidence it is missing.
                 self.add("STMT-MISSING", "INFO", "No reproducibility/paper checklist in this file — confirm it is "
                          "completed on the submission form or appended after the references.", statement=name)
-                continue
-            if not has_statement(self.doc, name):
-                self.add("STMT-MISSING", "FAIL", f"{STATEMENT_LABEL.get(name, name)} is required by the venue but was not "
+            elif not trial and (name == "trial_registration" or re.search(r"appl(?:y|ies) to clinical trials", clause)):
+                self.add("STMT-MISSING", "INFO", f"{label}: not found. The venue asks for it when the study is a clinical trial"
+                         + (f" ({clause[:160]})." if clause else "."), statement=name)
+            elif ELSEWHERE.search(clause):
+                self.add("STMT-MISSING", "INFO", f"{label}: not in this file. The venue takes it elsewhere or only in some cases: "
+                         f"{clause[:200]}. Confirm it is ready.", statement=name)
+            elif said := next((m for ln in self.doc.lines if ln.kind != "ref" and name in IN_PROSE
+                               for m in [IN_PROSE[name].search(ln.text)] if m), None):
+                self.add("STMT-MISSING", "FLAG", f"{label} is required by the venue; no heading or labelled paragraph was found, but the "
+                         f"text says '…{said.group(0)[:120]}…'. Check whether the venue wants it as a labelled statement.", statement=name)
+            else:
+                self.add("STMT-MISSING", "FAIL", f"{label} is required by the venue but was not "
                          "found (looked for a heading or a labelled paragraph).", statement=name)
         self.checked.append(f"required statements: {', '.join(req)}")
 
@@ -1388,79 +3614,132 @@ class Checker:
                     self.add("REF-MISSING", "FAIL", f"Unresolved citation rendered as '?': '…{m.group(0)}…' — a cited "
                              "key has no bibliography entry.", self.loc(ln.no))
         if doc.fmt == "tex" and (doc.cite_keys or doc.bib_keys):
-            if not doc.bib_keys:
-                self.not_checked.append("citation ↔ bibliography (no \\bibitem and no readable .bib — pass --bib refs.bib)")
-                return
-            cited = {k for k, _ in doc.cite_keys}
-            missing = [(k, ln) for k, ln in doc.cite_keys if k not in doc.bib_keys]
-            seen = set()
-            for k, ln in missing:
-                if k in seen:
-                    continue
-                seen.add(k)
-                self.add("REF-MISSING", "FAIL", f"\\cite{{{k}}} has no bibliography entry (renders as [?]).", self.loc(ln))
-            if not doc.nocite_all and not doc.metadata.get("bib_files"):
-                for k, ln in doc.bib_keys.items():
-                    if k not in cited:
-                        self.add("REF-UNCITED", "FLAG", f"Bibliography entry '{k}' is never cited.", self.loc(ln))
-            self.checked.append("citations ↔ bibliography")
+            self._cite_keys()
             return
         refs = reference_entries(doc, self.secs)
         if not refs:
             self.not_checked.append("citations ↔ reference list (no reference list found)")
             return
-        nums = numeric_citations(doc, self.secs)
-        if nums and len(nums) >= 3 and not text_citations(doc, self.secs):
-            n = len(refs)
-            for k, ln in nums:
-                if k > n:
-                    self.add("REF-MISSING", "FAIL", f"Citation [{k}] but the reference list has {n} entries.", self.loc(ln))
+        self.stats["references"] = len(refs)
+        nums = [(k, no) for k, no in numeric_citations(doc, self.secs) if k]
+        cites = text_citations(doc, self.secs)
+        numbered = sum(1 for r in refs if r.number) >= 0.6 * len(refs)
+        if len(nums) >= 3 and (not cites or numbered and len({k for k, _ in nums}) > len(cites)):
+            printed = {r.number or i: r for i, r in enumerate(refs, 1)}
+            for k, ln in dict(reversed(nums)).items():
+                if k not in printed:
+                    self.add("REF-MISSING", "FAIL", f"Citation [{k}] but the reference list has {len(refs)} entries"
+                             + ("." if k > max(printed) else f" and none is numbered {k}."), self.loc(ln))
             used = {k for k, _ in nums}
-            for i, r in enumerate(refs, 1):
-                if i not in used:
-                    self.add("REF-UNCITED", "FLAG", f"Reference [{i}] is never cited: {r.text[:80]}", self.loc(r.line))
+            self.stats["in_text_citations"] = len(nums)
+            uncited = [(i, r) for i, r in printed.items() if i not in used]
+            if self._mostly_unread(len(uncited), len(refs)):
+                return
+            for i, r in uncited:
+                self.add("REF-UNCITED", "FLAG", f"Reference [{i}] is never cited: {r.text[:80]}", self.loc(r.line))
             self.checked.append("numbered citations ↔ reference list")
             return
-        cites = text_citations(doc, self.secs)
-        index = {}
-        for r in refs:
-            index.setdefault((norm_name(r.name), r.year), r)
-        names_by_year = {}
-        for r in refs:
-            names_by_year.setdefault(r.year, set()).add(norm_name(r.name))
+        if not cites:
+            # Every entry looking uncited means the citations were not recognised
+            self.not_checked.append(f"citations ↔ reference list ({len(refs)} references, but no citations in a form preflight reads)")
+            return
+        self._author_years(refs, cites)
+
+    def _cite_keys(self) -> None:
+        doc = self.doc
+        lost = ", ".join(dict.fromkeys(doc.unread_bibs))
+        if not doc.bib_keys:
+            self.not_checked.append("citation ↔ bibliography (no \\bibitem and no readable .bib"
+                                    + (f": {lost} not found" if lost else "") + " — pass --bib refs.bib)")
+            return
+        cited = {k for k, _ in doc.cite_keys}
+        # BibTeX finds an entry whatever the case of its key; \bibitem and biblatex keys are matched as written
+        folded = {k.lower() for k in doc.bib_text} if doc.metadata.get("bib_files") else set()
+        missing = {k: ln for k, ln in reversed(doc.cite_keys) if k not in doc.bib_keys and k.lower() not in folded}
+        if missing and lost:
+            names = sorted(missing)
+            self.not_checked.append(f"{len(names)} cited key(s) not in the bibliography files that were read, e.g. {', '.join(names[:4])} "
+                                    f"(not found: {lost})")
+        else:
+            for k, ln in sorted(missing.items(), key=lambda kv: kv[1]):
+                self.add("REF-MISSING", "FAIL", f"\\cite{{{k}}} has no bibliography entry (renders as [?]).", self.loc(ln))
+        if not doc.nocite_all and not doc.metadata.get("bib_files"):
+            for k, ln in doc.bib_keys.items():
+                if k not in cited:
+                    self.add("REF-UNCITED", "FLAG", f"Bibliography entry '{k}' is never cited.", self.loc(ln))
+        self.checked.append("citations ↔ bibliography")
+
+    def _mostly_unread(self, uncited: int, refs: int) -> bool:
+        """Most entries looking uncited means that most citations are in a form this tool does
+        not read (superscripts in a PDF, "[Haa44]"), not that the list is padded."""
+        if refs < 5 or uncited <= refs / 2:
+            return False
+        self.not_checked.append(f"citations ↔ reference list (only {refs - uncited} of {refs} references are matched by a citation in a form preflight reads)")
+        return True
+
+    def _author_years(self, refs: list[Ref], cites: list[Cite]) -> None:
+        index = {(norm_name(r.name), y) for r in refs for y in r.years}
+        heads = [(norm_name(r.text[:150]), r) for r in refs]
+
+        words = {}
+        for head, r in heads:
+            w = [norm_name(x) for x in r.text[:150].split()]
+            words[id(r)] = {"".join(w[k: k + n]) for n in (1, 2, 3) for k in range(len(w))}
+
+        def named(n: str, head: str, r: Ref) -> bool:
+            """A short surname must be a whole word of the entry: "Hu" is in "Huang", "Ai" in "Aiyagari"."""
+            return bool(n) and (n in head if len(n) > 5 or CJK.search(n) else n in words[id(r)])
+
+        def listed(name: str, year: str) -> bool:
+            """By first author and year, or a surname anywhere in the entry's author list."""
+            n = norm_name(name)
+            return bool(n) and ((n, year) in index or any(year in r.years and named(n, head, r) for head, r in heads))
         # A CJK narrative cite can capture leading characters ("遵循江艇（2022）"): resolve it
         # to a same-year reference whose author name it ends with.
         for c in cites:
-            if CJK.match(c.name) and (norm_name(c.name), c.year[:4]) not in index:
-                for r in refs:
-                    if r.year == c.year[:4] and r.name and CJK.match(r.name) and c.name.endswith(r.name):
-                        c.name = r.name
-                        break
+            y = c.year[:4]
+            if CJK.match(c.name) and not listed(c.name, y):
+                c.name = next((r.name for r in refs if y in r.years and r.name and CJK.match(r.name) and c.name.endswith(r.name)), c.name)
+            if c.second and not listed(c.name, y) and listed(c.second, y):
+                c.name = c.second
+        unlisted = [c for c in cites if not listed(c.name, c.year[:4])]
+        # "(Census 2013)" has the shape of a citation; it is one only where the paper cites that way
+        bare = any(c.weak and listed(c.name, c.year[:4]) for c in cites)
+        square = any(c.square and listed(c.name, c.year[:4]) for c in cites)
+        cited = [(norm_name(c.name), c.year[:4]) for c in cites]
+        uncited = []
+        for head, r in heads:
+            names = [(n, y) for n, y in cited if named(n, head, r)]
+            if r.years and not any(y in r.years for _, y in names):
+                uncited.append((r, bool(names)))
+        unread = self._mostly_unread(len(uncited), len(refs))
+        loose = "\n".join(ln.text for ln in self.doc.lines if ln.kind == "text")
+
+        def elsewhere(c: Cite) -> bool:
+            """Does an entry for it exist where the reader did not expect one: in a list outside the
+            references ("Bassier, I., … (2022), “…”"), or run together with the entry above it
+            ("… at the time. NASA Earthdata. Suomi NPP recovers …, 2022")?"""
+            name = re.escape(c.name)
+            return bool(re.search(rf"\b{name},\s+[A-ZÀ-Þ]\.[^\n“”\"]{{0,200}}?\({c.year[:4]}[a-z]?\)[.,:]", loose) or any(
+                re.search(rf"[.)]\s(?:(?:[A-Z][\w&-]*|of|for|and|the)\s){{0,6}}{name}\.\s.{{0,300}}?\b{c.year[:4]}\b", r.text) for r in refs))
         seen = set()
-        for c in cites:
+        for c in unlisted:
             key = (norm_name(c.name), c.year[:4])
-            if key in index or key in seen:
-                continue
-            # tolerate a cite whose surname appears anywhere in a same-year entry (co-author first)
-            if any(c.name.lower() in r.text.lower()[:120] and r.year == c.year[:4] for r in refs):
+            if key in seen:
                 continue
             seen.add(key)
-            self.add("REF-MISSING", "FAIL", f"'{c.name} ({c.year})' is cited but has no reference-list entry.", self.loc(c.line))
-        cited = {(norm_name(c.name), c.year[:4]) for c in cites}
-        cited_names = {norm_name(c.name) for c in cites}
-        for r in refs:
-            k = (norm_name(r.name), r.year)
-            if k in cited:
-                continue
-            if any(norm_name(c.name) in norm_name(r.text[:150]) and c.year[:4] == r.year for c in cites):
-                continue
-            if not r.name or norm_name(r.name) not in cited_names and not any(
-                    norm_name(c.name) and norm_name(c.name) in norm_name(r.text[:150]) for c in cites):
-                self.add("REF-UNCITED", "FLAG", f"Reference never cited in the text: {r.text[:90]}", self.loc(r.line))
-            elif r.name:
-                self.add("REF-UNCITED", "FLAG", f"Reference never cited with this year: {r.text[:90]}", self.loc(r.line))
-        self.stats["references"] = len(refs)
+            if c.weak and not bare or c.square and not square or NOT_AUTHORS.fullmatch(c.name):
+                self.add("REF-MISSING", "INFO", f"'({c.name} {c.year})' is not in the reference list; add it if it is a citation.",
+                         c.where or self.loc(c.line))
+            else:
+                self.add("REF-MISSING", "FLAG" if unread or c.quoted or elsewhere(c) else "FAIL",
+                         f"'{c.name} ({c.year})' is cited but has no reference-list entry"
+                         + (" of its own." if elsewhere(c) else " (inside a quotation)." if c.quoted else "."), c.where or self.loc(c.line))
         self.stats["in_text_citations"] = len(cites)
+        if unread:
+            return
+        for r, named in uncited:
+            self.add("REF-UNCITED", "FLAG", f"Reference never cited {'with this year' if named else 'in the text'}: {r.text[:90]}", self.loc(r.line))
         self.checked.append("author-year citations ↔ reference list")
 
     def online_refs(self) -> None:
@@ -1511,35 +3790,23 @@ class Checker:
     def exhibits(self) -> None:
         doc = self.doc
         if doc.fmt == "tex":
-            refd = {k for k, _ in doc.refs}
-            for t in doc.tex_tables:
-                if t["label"] and t["label"] not in refd:
-                    self.add("EXH-UNREFERENCED", "FLAG", f"{t['kind'].title()} '{t['label']}' is never referenced in the text.",
-                             self.loc(t["line"]))
-                if t["kind"] == "table":
-                    self._se_note(t["text"], self.loc(t["line"]), t["label"] or "table")
-            src = doc.source
-            # \setcounter{table}{0} restarts numbering for an appendix series (A1, A2, …) —
-            # standard practice. Only a manual offset breaks consecutive numbering.
-            for m in re.finditer(r"\\(?:addtocounter\{(table|figure)\}\{[^}]*\}|setcounter\{(table|figure)\}\{\s*[1-9][^}]*\})", src):
-                kind = m.group(1) or m.group(2)
-                self.add("EXH-NUMBERING", "FLAG", f"\\{m.group(0)[1:]} changes the {kind} counter by hand, so "
-                         f"{kind}s will not be numbered consecutively.", self.loc(src[: m.start()].count("\n") + 1))
-            for k, ln in doc.refs:
-                if k not in doc.labels:
-                    self.add("LEFTOVER-MARKER", "FAIL", f"\\ref{{{k}}} points to an undefined label (renders as ??).", self.loc(ln))
-            self.checked.append("exhibits referenced; table notes")
+            self._tex_exhibits()
             return
-        ref = re.compile(r"\b(Tables?|Figures?|Figs?\.|Exhibits?)\s+((?:[IVXL]+\b|[A-Z]?\d+[a-z]?)(?:\s*(?:,|and|&|–|-|to)\s*(?:[IVXL]+\b|[A-Z]?\d+[a-z]?))*)"
-                         r"|(表|图)\s*([A-Z]?\d+)(?:\s*[-–至和、]\s*([A-Z]?\d+))?")
         defs: dict[tuple[str, str], list[tuple[int, int]]] = {}
+        texts: dict[tuple[str, str, int], list[str]] = {}
         cap_lines = set()
         for idx, ln in enumerate(doc.lines):
-            m = caption_match(ln.text)
+            m = caption_match(ln.text, loose=ln.kind == "caption")
             if m and (ln.kind == "caption" or len(ln.text) < 220):
-                series = {"Fig.": "Figure", "表": "Table", "图": "Figure"}.get(m.group(1), m.group(1))
-                defs.setdefault((series, m.group(2)), []).append((exhibit_number(m.group(3)), ln.no))
+                key = (exhibit_series(m.group(1)), m.group(2), exhibit_number(m.group(3)))
                 cap_lines.add(idx)
+                text = re.sub(r"\W+", "", ln.text).lower()
+                # a table continued on the next page, or a caption repeated in the list of figures
+                if re.search(r"\bcont(?:inued|['’]?d|\.)|续表|（续）", ln.text, re.I) and key in texts \
+                        or any(text.startswith(t) or t.startswith(text) for t in texts.get(key, [])):
+                    continue
+                texts.setdefault(key, []).append(text)
+                defs.setdefault(key[:2], []).append((key[2], ln.no))
         if not defs:
             self.not_checked.append("table/figure numbering (no captions found)")
             return
@@ -1547,22 +3814,22 @@ class Checker:
         for idx, ln in enumerate(doc.lines):
             if idx in cap_lines:
                 continue
-            for m in ref.finditer(ln.text):
+            for m in EXHIBIT_REF.finditer(ln.text):
                 if m.group(1):
-                    series = "Figure" if m.group(1).lower().startswith("fig") else ("Exhibit" if m.group(1).lower().startswith("exh") else "Table")
+                    series = exhibit_series(m.group(1).rstrip("s").capitalize()) if m.group(1)[0].lower() != "f" else "Figure"
                     nums = re.findall(r"([A-Z]?)(\d+)", m.group(2))
                     nums += [("", str(exhibit_number(r))) for r in re.findall(r"\b([IVXL]+)\b", m.group(2))]
-                    span = re.search(r"([A-Z]?)(\d+)\s*(?:–|-|to)\s*([A-Z]?)(\d+)", m.group(2))
-                    if span and int(span.group(4)) - int(span.group(2)) < 30:
-                        nums += [(span.group(1), str(k)) for k in range(int(span.group(2)), int(span.group(4)) + 1)]
+                    for a in re.finditer(r"([A-Z]?)(\d+)\s*(?:–|-|to|through)\s*[A-Z]?(\d+)", m.group(2)):
+                        if int(a.group(3)) - int(a.group(2)) < 30:
+                            nums += [(a.group(1), str(k)) for k in range(int(a.group(2)), int(a.group(3)) + 1)]
                 else:
                     series = "Table" if m.group(3) == "表" else "Figure"
-                    nums = [re.match(r"([A-Z]?)(\d+)", m.group(4)).groups()]
+                    nums = [re.match(r"([A-Z]?)(\d+)", m.group(4), re.I).groups()]
                     if m.group(5):
                         a, b = int(re.sub(r"\D", "", m.group(4))), int(re.sub(r"\D", "", m.group(5)))
-                        nums += [("", str(k)) for k in range(a, b + 1)]
+                        nums += [(nums[0][0], str(k)) for k in range(a, min(b, a + 30) + 1)]
                 for prefix, n in nums:
-                    used.add((series, prefix, int(n)))
+                    used.add((series, prefix.upper(), int(n)))
         for (series, prefix), items in sorted(defs.items()):
             nums = [n for n, _ in items]
             expected = list(range(1, len(nums) + 1))
@@ -1578,25 +3845,59 @@ class Checker:
         # table notes (md/docx/pdf): the block from a Table caption to the next caption/heading
         lines = doc.lines
         for idx in sorted(cap_lines):
-            m = caption_match(lines[idx].text)
-            if not m or m.group(1) not in {"Table", "表", "Exhibit"}:
+            m = caption_match(lines[idx].text, loose=lines[idx].kind == "caption")
+            if not m or exhibit_series(m.group(1)) == "Figure":
                 continue
             block = []
             k = idx
             for k in range(idx, min(len(lines), idx + 400)):  # PDF tables come out one cell per line
                 ln = lines[k]
-                if k != idx and (ln.heading or caption_match(ln.text)):
+                if k != idx and (ln.heading or k in cap_lines):
                     break
                 block.append(ln.text)
                 if ln.kind == "text" and k != idx and re.match(r"^\s*(notes?|注|说明)\s*[:：.]", ln.text, re.I):
                     # a note broken by a PDF page break continues in lowercase
-                    for nxt in lines[k + 1: k + 3]:
-                        if nxt.heading or caption_match(nxt.text) or not nxt.text[:1].islower():
+                    for j in range(k + 1, min(len(lines), k + 3)):
+                        nxt = lines[j]
+                        if nxt.heading or j in cap_lines or not nxt.text[:1].islower():
                             break
                         block.append(nxt.text)
                     break
             self._se_note("\n".join(block), self.loc(lines[idx].no), f"Table {m.group(2)}{m.group(3)}")
         self.checked.append("exhibit numbering and cross-references; table notes")
+
+    def _tex_exhibits(self) -> None:
+        doc = self.doc
+        refd = {k for k, _ in doc.refs}
+        for a, b in doc.ref_ranges:  # "Tables \ref{a}--\ref{b}" covers the floats between them
+            span = [n for n, t in enumerate(doc.tex_tables) if a in t["labels"] or b in t["labels"]]
+            if len(span) == 2:
+                refd |= {k for t in doc.tex_tables[span[0]: span[1]] if t["kind"] == doc.tex_tables[span[0]]["kind"] for k in t["labels"]}
+        for t in doc.tex_tables:
+            if t["label"] and not refd & set(t["labels"]):
+                self.add("EXH-UNREFERENCED", "FLAG", f"{t['kind'].title()} '{t['label']}' is never referenced in the text.",
+                         self.loc(t["line"]))
+            if t["kind"] == "table":
+                self._se_note(t["text"], self.loc(t["line"]), t["label"] or "table")
+        src = doc.source
+        # \setcounter{table}{0} restarts numbering for an appendix series (A1, A2, …) —
+        # standard practice. Only a manual offset breaks consecutive numbering.
+        for m in re.finditer(r"\\(?:addtocounter\{(table|figure)\}\{[^}]*\}|setcounter\{(table|figure)\}\{\s*[1-9][^}]*\})", src):
+            kind = m.group(1) or m.group(2)
+            self.add("EXH-NUMBERING", "FLAG", f"\\{m.group(0)[1:]} changes the {kind} counter by hand, so "
+                     f"{kind}s will not be numbered consecutively.", self.loc(src[: m.start()].count("\n") + 1))
+        undefined = [(k, ln) for k, ln in doc.refs if k not in doc.labels]
+        if undefined and doc.unread_labels:
+            self.not_checked.append(f"{len(undefined)} \\ref target(s) that may be defined in {', '.join(dict.fromkeys(doc.unread_labels))} "
+                                    "(\\externaldocument not found)")
+            undefined = []
+        for k, ln in undefined:
+            if doc.missing_inputs:
+                self.add("LEFTOVER-MARKER", "FLAG", f"\\ref{{{k}}} has no label in the files that were read; {doc.missing_inputs[0]} "
+                         "was not found and may define it.", self.loc(ln))
+            else:
+                self.add("LEFTOVER-MARKER", "FAIL", f"\\ref{{{k}}} points to an undefined label (renders as ??).", self.loc(ln))
+        self.checked.append("exhibits referenced; table notes")
 
     @staticmethod
     def _se_row(row: str) -> bool:
@@ -1627,9 +3928,7 @@ class Checker:
 
     # ---- numbers
     def numbers(self) -> None:
-        abstract, _ = abstract_text(self.doc, self.secs)
-        claim_lines = [("abstract", ln) for s in self.secs if is_abstract_h(s.heading) for ln in s.lines
-                       if not KW_LINE.match(ln.text) and not JEL_LINE.match(ln.text)]
+        claim_lines = [("abstract", ln) for ln in abstract_lines(self.secs)[0]]
         # The introduction includes its own sub-headings (\paragraph{Related literature.},
         # "1.1 Contribution") up to the next heading at the same or a higher level.
         start = next((k for k, s in enumerate(self.secs) if is_intro_h(s.heading)), None)
@@ -1638,7 +3937,7 @@ class Checker:
             for s in self.secs[start:]:
                 if s is not self.secs[start] and s.level <= level:
                     break
-                claim_lines += [("introduction", ln) for ln in s.lines]
+                claim_lines += [("introduction", ln) for ln in s.lines if ln.kind == "text"]
         if not claim_lines:
             return
         claim_ids = {id(ln) for _, ln in claim_lines}
@@ -1668,15 +3967,26 @@ class Checker:
         num_re = re.compile(r"(?<![\w.\-/])(\d{1,3}(?:,\d{3})+|\d+)?(\.\d+)?\s*(%|percentage points?|percent|pp\b|个百分点)?")
         flagged = 0
         for zone, ln in claim_lines:
-            sentences = re.split(r"(?<=[。；！？])|(?<=[.!?;])\s+", ln.text)
+            # the digits of a DOI, URL or arXiv number are not results
+            claim = IDENTIFIER.sub(lambda m: re.sub(r"\d", "x", m.group(0)), ln.text)
+            sentences = re.split(r"(?<=[。；！？])|(?<=[.!?;])\s+", claim)
+            offset = 0
             for si, sent in enumerate(sentences):
-                if re.search(r"⟨cite⟩|\b(?:19|20)\d{2}[a-z]?\)|（(?:19|20)\d{2}）|et al\.", sent):
+                offset = max(offset, claim.find(sent, offset))
+                if re.search(r"⟨cite⟩|\b(?:19|20)\d{2}[a-z]?[)\]]|（(?:19|20)\d{2}）|et al\.", sent):
                     continue  # numbers attributed to other papers
+                compares = bool(comparative.search(sent))
+                # "Figure 1 plots monthly visitors. Visits fell by 51.7 percent" — the number is
+                # likely printed in the figure. Only when the figure is cited in this or the
+                # previous sentence and no table is.
+                window = " ".join(sentences[max(0, si - 1): si + 1])
+                in_fig = (re.search(r"\b(Figure|Fig\.)\s*[A-Z]?\d|图\s*\d", window)
+                          and not re.search(r"\bTables?\s*[A-Z]?\d|表\s*\d", window))
                 for m in num_re.finditer(sent):
                     whole, frac, unit = m.group(1), m.group(2), m.group(3)
                     if not frac and not unit:
                         continue
-                    if re.search(r"[<>≤≥=]\s*$", sent[: m.start()]):
+                    if re.search(r"[<>≤≥=]\s*$", sent[max(0, m.start() - 20): m.start()]):
                         continue  # thresholds such as "P < .001" or "n = 1,240" are not results
                     if not whole and not frac:
                         continue
@@ -1690,23 +4000,17 @@ class Checker:
                     d = len(frac) - 1 if frac else 0
                     if self._in_pool(v, d, pool):
                         continue
-                    if comparative.search(sent):
+                    if compares:
                         if (round(v, d), d) in diffs:
                             continue
                         if unit and unit.strip() in {"%", "percent"} and self._in_pool(v, d, rels, scale=False):
                             continue
                     flagged += 1
-                    # "Figure 1 plots monthly visitors. Visits fell by 51.7 percent" — the number is
-                    # likely printed in the figure. Only when the figure is cited in this or the
-                    # previous sentence and no table is.
-                    window = " ".join(sentences[max(0, si - 1): si + 1])
-                    in_fig = (re.search(r"\b(Figure|Fig\.)\s*[A-Z]?\d|图\s*\d", window)
-                              and not re.search(r"\bTables?\s*[A-Z]?\d|表\s*\d", window))
                     self.add("NUM-MISMATCH", "INFO" if in_fig else "FLAG", f"'{m.group(0).strip()}' in the {zone} does not appear in any table "
                              f"or in the body text (also tried ×100, ÷100, rounding, and — for comparisons — differences within a table)"
                              + (" — the paragraph cites a figure, so it may be printed in the image" if in_fig else "")
-                             + f". Sentence: '{sent[:120]}'",
-                             self.loc(ln.no))
+                             + f". Sentence: '{ln.text[offset: offset + min(len(sent), 120)]}'",
+                             self.at(ln, offset + m.start()))
         self.checked.append("abstract/introduction numbers traceable to the body or tables")
 
     @staticmethod
@@ -1754,43 +4058,87 @@ class Checker:
 
     # ---- leftovers
     def leftovers(self) -> None:
-        pat = re.compile(r"\bTODO\b|\bFIXME\b|\bTBD\b|\bXX+\b|\?\?|\[citation needed\]|\[(?:CITATION|REF|CITE)\]|"
-                         r"\\todo\b|Error! Reference source not found|\[\?\]|lorem ipsum|\bINSERT (?:HERE|CITATION|REF)|"
-                         r"待补充|待定|此处补充", re.I)
-        for ln in self.doc.lines:
-            m = pat.search(ln.text)
-            if m:
-                self.add("LEFTOVER-MARKER", "FAIL", f"Placeholder left in the text: '…{ln.text[max(0, m.start() - 30): m.end() + 30]}…'",
-                         self.loc(ln.no))
-        if self.doc.fmt == "tex":
-            src = self.doc.source
+        doc = self.doc
+        for ln in doc.lines:
+            seen = set()  # one finding per source line
+
+            def leftover(text: str, m: re.Match, sev: str) -> None:
+                where = self.at(ln, m.start())
+                if where in seen:
+                    return
+                seen.add(where)
+                self.add("LEFTOVER-MARKER", sev, ("Placeholder left in the text" if sev == "FAIL" else "Possible placeholder")
+                         + f": '…{text[max(0, m.start() - 30): m.end() + 30]}…'", where)
+            for m in PLACEHOLDER.finditer(ln.text):
+                leftover(ln.text, m, "FAIL")
+            if ln.kind in {"math", "ref"}:
+                continue
+            for m in XX.finditer(ln.words):
+                before, after = ln.words[max(0, m.start() - 20): m.start()], ln.words[m.end(): m.end() + 80]
+                if doc.fmt == "pdf" and not XX_UNIT.match(after) and (
+                        re.search(r"(?:^|\s)X\s*$", before) or re.match(r"\s*X(?:\s|$)", after)):
+                    continue  # pdftotext prints a summation sign as X and two of them as XX
+                sev = placeholder_xx(ln.words, m)
+                if sev and (ln.prose or ln.kind == "table") and len(ln.words) < 200 and ln.words.strip(" |&") == m.group(0):
+                    sev = "FAIL"
+                if sev:
+                    leftover(ln.words, m, sev)
+        if doc.fmt == "tex":
+            src = doc.source
             for m in re.finditer(r"\\todo(?:\[[^\]]*\])?\{", src):
                 self.add("LEFTOVER-MARKER", "FAIL", "\\todo{} command left in the source.", self.loc(src[: m.start()].count("\n") + 1))
-            stmt = [(c, ln) for c, ln in self.doc.comments if re.search(
+            unanswered = [m.start() for m in re.finditer(r"\\(?:answer|justification)TODO(?![a-zA-Z])(?!\s*\}\s*(?:\[\d\]\s*)?\{)", src)]
+            if unanswered:
+                self.add("LEFTOVER-MARKER", "FAIL", f"{len(unanswered)} checklist answer(s) or justification(s) still say \\answerTODO / "
+                         "\\justificationTODO.", self.loc(src[: unanswered[0]].count("\n") + 1))
+            stmt = [(c, ln) for c, ln in doc.comments if re.search(
                 r"\\section\*?\{[^}]*(declaration|competing|interest|disclosure|\bAI\b|funding|acknowledg|data avail|ethic)",
                 c, re.I)]
             if stmt:
                 self.add("STMT-MISSING", "INFO", f"Commented-out statement section(s) in the source, e.g. '{stmt[0][0][:60]}' — "
                          "if the venue needs it, restore it; if not, delete it before uploading source.", self.loc(stmt[0][1]))
-            bad = [(c, ln) for c, ln in self.doc.comments if re.search(r"TODO|FIXME|XXX|reviewer|referee|hack", c, re.I)]
+            bad = [(c, ln) for c, ln in doc.comments if re.search(r"TODO|FIXME|XXX|reviewer|referee|hack", c, re.I)]
             if bad:
                 self.add("LEFTOVER-MARKER", "INFO", f"{len(bad)} LaTeX comment(s) contain notes such as '{bad[0][0][:50]}'. "
                          "They do not render, but they ship in an arXiv/source upload.", self.loc(bad[0][1]))
-        if self.doc.tracked:
-            self.add("LEFTOVER-TRACKED", "FAIL", f"{self.doc.tracked} tracked change(s) remain — accept or reject all changes.")
-        if self.doc.fmt in {"docx", "md"} and self.doc.comments:
-            self.add("LEFTOVER-TRACKED", "FAIL", f"{len(self.doc.comments)} reviewer comment(s) remain in the file "
-                     f"(first: '{self.doc.comments[0][0][:60]}').")
+        if doc.tracked:
+            self.add("LEFTOVER-TRACKED", "FAIL", f"{doc.tracked} tracked change(s) remain — accept or reject all changes.")
+        if doc.reformatted:
+            self.add("LEFTOVER-TRACKED", "FLAG", f"{doc.reformatted} tracked formatting change(s) remain — accept or reject all changes.")
+        if doc.fmt in {"docx", "md"} and doc.comments:
+            self.add("LEFTOVER-TRACKED", "FAIL", f"{len(doc.comments)} reviewer comment(s) remain in the file "
+                     f"(first: '{doc.comments[0][0][:60]}').")
+        if doc.annotations:
+            self.add("LEFTOVER-TRACKED", "FAIL", f"{len(doc.annotations)} PDF comment(s) remain in the file "
+                     f"(first: '{doc.annotations[0][:60]}').")
         self.checked.append("placeholders, tracked changes, comments")
 
 
 # ----------------------------------------------------------------------------- venue rules
 
 def load_rules_db(path: Path | None) -> dict:
-    for cand in ([path] if path else []) + list(RULES_CANDIDATES):
+    for cand in [path] if path else RULES_CANDIDATES:
         if cand and cand.exists():
-            return json.loads(cand.read_text(encoding="utf-8")).get("venues", {})
+            db = _read_json(cand).get("venues", {})
+            if not isinstance(db, dict):
+                raise ValueError(f"{cand}: 'venues' is not an object")
+            return db
+    if path:
+        raise ValueError(f"{path} not found")
     return {}
+
+
+def _read_json(path: Path) -> dict:
+    """A JSON object from ``path``; ValueError with a one-line reason otherwise."""
+    try:
+        data = json.loads(read_text(path))
+    except OSError as exc:
+        raise ValueError(f"cannot read {path}: {exc.strerror or exc}") from None
+    except json.JSONDecodeError as exc:
+        raise ValueError(f"{path} is not valid JSON: {exc}") from None
+    if not isinstance(data, dict):
+        raise ValueError(f"{path} must hold a JSON object, not a {type(data).__name__}")
+    return data
 
 
 def _key(s: str) -> str:
@@ -1799,34 +4147,64 @@ def _key(s: str) -> str:
 
 
 def resolve_venue(db: dict, name: str) -> tuple[str, dict] | None:
+    """The venue with exactly this name or alias; "经济研究 (Economic Research Journal)" answers
+    to either name. A partial match is never used: "管理科学" is inside another journal's
+    name, and rules of the wrong venue are worse than none."""
     want = _key(name)
-    for pack, entry in db.items():
-        if any(_key(a) == want for a in entry.get("aliases", [])):
-            return pack, entry
-    hits = [(pack, e) for pack, e in db.items() if any(want and want in _key(a) for a in e.get("aliases", []))]
-    return hits[0] if len(hits) == 1 else None
+    if not want:
+        return None
+    named = lambda form: [(pack, e) for pack, e in db.items() if any(_key(form(a)) == want for a in e.get("aliases", []))]
+    exact = named(lambda a: a)
+    if exact:
+        return exact[0]
+    chinese = named(lambda a: re.sub(r"\s*\([A-Z][^()]*\)$", "", a) if CJK.search(a) else "")
+    return chinese[0] if len(chinese) == 1 else None
+
+
+def similar_venues(db: dict, name: str) -> list[str]:
+    want = _key(name)
+    return [e.get("venue", p) for p, e in db.items() if want and any(want in _key(a) for a in e.get("aliases", []))]
 
 
 # ----------------------------------------------------------------------------- report
 
+# Findings that name one citation, exhibit, number or link: two of them are different problems.
+_ONE_ITEM = {"REF-MISSING", "REF-UNCITED", "REF-UNRESOLVED", "EXH-UNREFERENCED", "EXH-SE-NOTE", "NUM-MISMATCH", "ANON-URL"}
+
+
 def _finding_key(f: dict) -> tuple:
-    """Identity of a finding across two runs: check + statement + message with numbers and
-    quoted excerpts blanked, since a revision moves line numbers and changes counts."""
-    msg = re.sub(r"'[^']*'|\[[^\]]*\]|\d[\d,.]*", "#", f.get("message", ""))
+    """Identity of a finding across two runs. A revision moves line numbers and changes counts
+    and excerpts, so those are blanked; the item a finding names is kept."""
+    msg = f.get("message", "")
+    if f.get("check") in _ONE_ITEM:
+        msg = re.sub(r"Sentence: .*|^Reference \[\d+\]|the reference list has \d+ entries", "", msg, flags=re.S)
+    else:
+        named = " ".join(re.findall(r"\\ref\{[^}]*\}", msg))
+        msg = re.sub(r"'[^']*'|\[[^\]]*\]|\d[\d,.]*", "#", msg) + named
     return (f.get("check"), f.get("statement", ""), msg)
 
 
 def compare(prev: dict, findings: list[Finding]) -> dict:
     """Stage 5 of the pipeline: what the revision resolved, left open, or introduced."""
-    old = [f for f in prev.get("findings", []) if f.get("severity") in {"FAIL", "FLAG"}]
+    old = [f for f in prev.get("findings", []) if isinstance(f, dict) and f.get("severity") in {"FAIL", "FLAG"}]
     new = [asdict(f) for f in findings if f.severity in {"FAIL", "FLAG"}]
-    old_keys = {_finding_key(f) for f in old}
-    new_keys = {_finding_key(f) for f in new}
+    pairs: list[tuple[int, int]] = []
+    # an unchanged message first, so that of two placeholders the right one is called resolved
+    for key in (lambda f: (f.get("check"), f.get("statement", ""), f.get("message")), _finding_key):
+        left = [i for i in range(len(old)) if i not in {a for a, _ in pairs}]
+        for j, f in enumerate(new):
+            if j in {b for _, b in pairs}:
+                continue
+            i = next((i for i in left if key(old[i]) == key(f)), None)
+            if i is not None:
+                left.remove(i)
+                pairs.append((i, j))
+    was, now = {a for a, _ in pairs}, {b for _, b in pairs}
     return {
         "previous_verdict": prev.get("verdict"),
-        "resolved": [f for f in old if _finding_key(f) not in new_keys],
-        "still_open": [f for f in new if _finding_key(f) in old_keys],
-        "new": [f for f in new if _finding_key(f) not in old_keys],
+        "resolved": [f for i, f in enumerate(old) if i not in was],
+        "still_open": [f for j, f in enumerate(new) if j in now],
+        "new": [f for j, f in enumerate(new) if j not in now],
     }
 
 
@@ -1902,7 +4280,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--list-venues", action="store_true", help="list venues with machine-readable rules")
     args = ap.parse_args(argv)
 
-    db = load_rules_db(Path(args.rules) if args.rules else None)
+    try:
+        db = load_rules_db(Path(args.rules) if args.rules else None)
+    except ValueError as exc:
+        print(f"preflight: --rules: {exc}", file=sys.stderr)
+        return 2
     if args.list_venues:
         for pack, e in sorted(db.items(), key=lambda kv: kv[1]["venue"].lower()):
             print(f"{e['venue']:<55} {pack:<50} verified {e['verified']}  ({len(e['rules'])} rules)")
@@ -1916,7 +4298,13 @@ def main(argv: list[str] | None = None) -> int:
         return 2
     entry, pack = None, ""
     if args.rules_block:
-        block = json.loads(Path(args.rules_block).read_text(encoding="utf-8"))
+        try:
+            block = _read_json(Path(args.rules_block))
+            if not isinstance(block.get("rules"), dict):
+                raise ValueError(f"{args.rules_block} has no \"rules\" object")
+        except ValueError as exc:
+            print(f"preflight: --rules-block: {exc}", file=sys.stderr)
+            return 2
         entry = {"venue": block.get("venue", "custom"), "verified": block.get("verified", "?"),
                  "source_map": args.rules_block, "rules": block.get("rules", {})}
     elif args.venue:
@@ -1924,11 +4312,12 @@ def main(argv: list[str] | None = None) -> int:
         if hit:
             pack, entry = hit
         else:
+            near = similar_venues(db, args.venue)
             print(f"preflight: no machine-readable rules for '{args.venue}' — universal checks only "
-                  "(see --list-venues)", file=sys.stderr)
+                  + (f"(did you mean: {'; '.join(near[:5])}?)" if near else "(see --list-venues)"), file=sys.stderr)
     try:
         doc = load(path, Path(args.bib) if args.bib else None)
-    except (zipfile.BadZipFile, ET.ParseError, KeyError, OSError) as exc:
+    except (UnreadableFile, zipfile.BadZipFile, ET.ParseError, KeyError, OSError) as exc:
         print(f"preflight: could not read {path}: {exc}", file=sys.stderr)
         return 2
     ck = Checker(doc, (entry or {}).get("rules", {}), args.venue or "", args.blind, args.online)
@@ -1936,9 +4325,9 @@ def main(argv: list[str] | None = None) -> int:
     diff = None
     if args.compare:
         try:
-            diff = compare(json.loads(Path(args.compare).read_text(encoding="utf-8")), ck.findings)
-        except (OSError, json.JSONDecodeError) as exc:
-            print(f"preflight: could not read --compare file: {exc}", file=sys.stderr)
+            diff = compare(_read_json(Path(args.compare)), ck.findings)
+        except ValueError as exc:
+            print(f"preflight: --compare: {exc}", file=sys.stderr)
             return 2
     if args.json:
         print(json.dumps({

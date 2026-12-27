@@ -1,6 +1,6 @@
 ---
 name: rss-submission
-description: Use when auditing an RSS (Robotics: Science and Systems) submission for OpenReview readiness — the RSS 2027 two-stage cascade (5+1-page Extended Abstract, then an 8-page-excluding-references final paper), double-blind compliance, PDF self-containment, the no-links-until-camera-ready rule, the hallucinated-citation desk reject, and dual-submission exposure.
+description: "Use when auditing an RSS (Robotics: Science and Systems) submission for OpenReview readiness — the RSS 2027 two-stage cascade (5+1-page Extended Abstract, then an 8-page-excluding-references final paper), double-blind compliance, PDF self-containment, the no-links-until-camera-ready rule, the hallucinated-citation desk reject, and dual-submission exposure."
 ---
 
 # RSS Submission

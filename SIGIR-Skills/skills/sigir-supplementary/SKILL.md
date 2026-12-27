@@ -1,15 +1,15 @@
 ---
 name: sigir-supplementary
-description: Use when deciding what goes inside a SIGIR paper's page budget versus the cited repository — SIGIR counts appendices inside the 9-page (full) and 4-page (short) limits with only references free, so overflow material must be re-homed into run files, repository docs, or cut, without hiding review-critical evidence outside the paper.
+description: Use when deciding what goes inside a SIGIR paper's page budget versus the cited repository — SIGIR counts appendices inside the 9-page (full) and 4-page (short) limits with only references and the generative-AI disclosure free, so overflow material must be re-homed into run files, repository docs, or cut, without hiding review-critical evidence outside the paper.
 ---
 
 # SIGIR Supplementary
 
 SIGIR has no appendix escape hatch. The SIGIR 2027 full-paper call (verified
-2026-11-24, same wording as 2025) caps papers at 9 pages **including figures, tables,
-proofs, appendixes, and acknowledgments — any content except references**, and any
-content after page 9 is a desk-rejection trigger; the 2026 pages stated 9/4 pages
-(full/short) excluding references. There is no separate
+2026-12-27) caps papers at 9 pages **including figures, tables, proofs, appendices and
+acknowledgements**; the short-paper call caps them at 4 under the same rules. Only references
+and the required generative-AI disclosure are free, and other content after the last allowed
+page is a desk-rejection trigger. There is no separate
 supplementary upload in the NeurIPS sense on the verified track pages. Overflow
 therefore has exactly three destinations: compression, the cited repository, or the
 bin. This skill is the triage protocol.
@@ -103,7 +103,10 @@ submitted to the wrong track; re-route rather than compress soundness away.
 ## Pre-submission checklist
 
 - [ ] Page count within budget with acknowledgments space reserved (camera-ready
-      restores them inside the same budget unless the track says otherwise — 待核实).
+      restores them; SIGIR 2027 adds one page after acceptance: 10 for full, 5 for short, 7 for
+      Resource papers).
+- [ ] Generative-AI disclosure written as its own section (tool + purpose); it is outside the page
+      count, but the full-paper desk-reject list does not repeat that exemption, so keep it short.
 - [ ] No review-critical evidence lives only in the repository.
 - [ ] Repository PAPER_MAP matches the submitted section numbering.
 - [ ] References complete and untrimmed; no content in bibliography notes.

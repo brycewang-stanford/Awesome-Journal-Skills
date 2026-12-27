@@ -17,6 +17,7 @@ Before editing any pack, the two files that actually gate work are
 | `ROADMAP-2026-08.md` | Current-month plan (window 2026-07-08 → 08-08): quality-saturation finish, measured expansion, fact-debt paydown, governance de-burden. |
 | `ACCEPTANCE-2026-08.md` | Current-month acceptance report (numbers re-verified against the working tree). |
 | `QUALITY-LANE-2026-09.md` | Forward quality-traction plan after the static scorecard saturated, **plus the 2026-08-23 revision** that retired its "no new scorecard dimensions" rule and split the tool into a pass/fail conformance gate and a ranking-only backlog score. The constraints that still bind — no auto-committing self-measuring apparatus, no behavioural eval in CI, the backlog score is not a target — are restated there. Read before touching `tools/quality_scorecard.py`. |
+| `ACCEPTANCE-2026-12.md` | Repository-wide fact check of 2026-12-27: scope, corrections, what the evidence does not cover, what is carried forward. |
 | `ACCEPTANCE-2026-11.md` | Pre-submission polishing week (v1.2.0): plan vs delivered, facts corrected, what is carried forward. |
 | `CLAIMS.md` | Active multi-agent claims board. Claim a lane here before editing; commit with targeted `git add <path>`. |
 | `RELEASE-NOTES-v1.1.0.md` | Bilingual draft release notes awaiting an owner-run tag. |

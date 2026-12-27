@@ -39,7 +39,9 @@ reporting specifics to the official page.
 - Morphology, phonology, syntax, and semantics studies that engage broad questions of
   linguistic structure and explanation.
 - Methodological and foundational articles about how linguistic analysis should proceed.
-- Review articles that synthesize and critically advance a theoretical debate.
+- Squibs and Notes and Discussion pieces, and overview papers for the Looking Back, Moving
+  Forward section (proposals welcome). Review articles are invited: offer one to the Reviews
+  Editor rather than submitting it unsolicited.
 
 ## Method & evidence bar
 
@@ -58,11 +60,11 @@ reporting specifics to the official page.
 
 ## Structure & house style
 
-- Full-length theoretical article with a sustained argument (and, where offered, review
-  articles); re-check current length limits and article types on the live guide.
+- Full-length theoretical article with a sustained argument, at most 15,000 words, or a squib or
+  discussion note of at most 4,000; both limits include references, footnotes, and appendices.
 - Citation follows the journal's current Cambridge author-date style with a reference list.
-- Double-blind review: anonymize the manuscript (self-citations and acknowledgements)
-  per current policy.
+- Double-anonymous review: omit names, affiliations, acknowledgements, and funding from the
+  manuscript; self-citations may stay but are discussed in the third person.
 - Numbered examples with aligned interlinear glosses, translations, and sources, in the
   journal's format; IPA for phonetic transcription.
 - Tables, figures, and any formal notation meet the journal's specifications and are
@@ -73,9 +75,17 @@ reporting specifics to the official page.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the CUP / LAGB anchors, then cite
   the current Journal of Linguistics page you checked.
-- Search the live site for "Journal of Linguistics instructions for authors" and follow
-  the current Cambridge version.
-- Re-check article types (articles, review articles), length limits, and the abstract requirement.
+- Official author guidelines: https://www.cambridge.org/core/journals/journal-of-linguistics/information/author-instructions/preparing-your-materials
+  (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Double-anonymous peer review; abstract of about 200 words plus keywords for research articles.
+  - Research articles are published gold open access only. The listed article processing charge is
+    GBP 2,610 / USD 3,655 plus any tax; institutional agreements, waivers, and discounts may cover it,
+    so check eligibility before submitting.
+  - Only one paper by a given author or co-author is considered at a time.
+  - A competing-interest declaration on the title page, ORCID for the corresponding author, and a
+    declaration of AI use that generates text or images or analyses data.
+- Re-check article types, length limits, and the current charge on the live pages.
 - Confirm the Cambridge citation style and anonymization for double-blind review.
 - Re-check the example/glossing format and figure/table specifications.
 - Re-check any data-availability, elicitation ethics, and AI-use/competing-interest disclosures.
@@ -101,7 +111,7 @@ reporting specifics to the official page.
 ## Re-routing decision
 
 - Discipline-wide result, including experimental/sociolinguistic → `language` (LSA).
-- Generative syntax and its interfaces, or a short squib → `linguistic-inquiry`.
+- Generative syntax and its interfaces, including generative squibs → `linguistic-inquiry`.
 - Theoretical syntax/morphology with deep cross-linguistic empirical grounding → `natural-language-and-linguistic-theory`.
 - Philosophy of language / foundations argued philosophically → `the-philosophical-review` (generically).
 - Broad theory-of-language framing in the humanities → `critical-inquiry` (generically).

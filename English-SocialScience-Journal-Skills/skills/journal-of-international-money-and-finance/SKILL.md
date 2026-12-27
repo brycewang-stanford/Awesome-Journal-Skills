@@ -7,7 +7,7 @@ description: Use when targeting Journal of International Money and Finance (JIMF
 
 ## Journal positioning
 
-The Journal of International Money and Finance is an Elsevier journal and a leading specialist outlet for international finance and open-economy questions: exchange rates, capital flows, international monetary policy, currency markets, and cross-border financial linkages. It sits in the strong field tier and is the natural home for serious open-economy finance work that need not have top-3 general-finance reach. The readership is international-finance and open-economy macro-finance researchers.
+The Journal of International Money and Finance is an Elsevier journal and a leading specialist outlet for international finance and open-economy questions: exchange rates, capital flows, international monetary policy, currency markets, and cross-border financial linkages. The journal describes its fields as international monetary economics, international finance, and the overlap between the two. It sits in the strong field tier and is the natural home for serious open-economy finance work that need not have top-3 general-finance reach. The readership is international-finance and open-economy macro-finance researchers.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Elsevier / JIMF site and the editorial submission system.
 
@@ -22,7 +22,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Exchange-rate determination, currency markets, forward and carry-trade dynamics, and FX intervention.
 - International capital flows, capital controls, sudden stops, and global financial cycles.
-- International monetary policy, spillovers, transmission, and central-bank interactions across borders.
+- International monetary and fiscal policy, spillovers, transmission, and central-bank interactions across borders.
 - Open-economy finance: international portfolio choice, sovereign risk, cross-border banking, and global imbalances.
 
 ## Method & evidence bar
@@ -36,14 +36,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the international-finance question, the mechanism, the identification or model, and the headline magnitude early.
 - Distinguish the contribution from the nearest international-finance papers explicitly; "no one has run this for country set Y" is not a contribution.
-- JIMF uses an unstructured abstract and JEL codes; an online appendix carries robustness and secondary results.
+- JIMF caps the abstract at 250 words and requires highlights; the official pages read do not state a JEL-code requirement. An online appendix carries robustness and secondary results.
 - Exhibits report economic magnitudes (not only t-stats); the central result should be readable from one table or figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of International Money and Finance guide for authors" and follow the current Elsevier version.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and the disclosure policy (data sources, conflicts, prior circulation).
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-international-money-and-finance/publish/guide-for-authors (verified 2026-11-24 in the depth pack; the live page refuses automated reads, so it was read by search rendering).
+- Verified essentials, as of 2026-11-24 unless noted:
+  - Single-anonymized review, typically with at least two reviewers.
+  - Abstract of at most 250 words; 1-7 keywords (search rendering of 2026-12-27); 3-5 highlights of at most 85 characters each, required. Main-text length limits were not verified.
+  - Declare AI use, if any, in a section before the references.
+  - Optional open access USD 3,360 before tax. No submission fee was found for regular papers, but this is not confirmed; at least one special issue has charged one.
+  - Revision deadlines from the journal home (archive snapshot of 2025-08-25): six months for a major revision, three for a minor one; later revisions count as resubmissions.
+- For the full workflow install `jimf-skills`.
+- Re-check any submission fee and the disclosure policy (data sources, conflicts, prior circulation) on the live guide.
 - Re-check the current data/code and online-appendix requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 

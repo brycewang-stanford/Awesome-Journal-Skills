@@ -1,32 +1,34 @@
 ---
 name: mw-replication
-description: Use when assembling the data-and-code replication package required by 《管理世界》 after conditional acceptance, drafting the README in Chinese, or auditing a deposit before editorial-office submission. Implements 《管理世界》"数据可获得性政策" (effective 2023, updated 2025), with explicit handling for CSMAR / Wind / 国泰安 等受限商业数据库 and Chinese government micro-data. 本技能服务于《管理世界》(Management World, MW)。
+description: Use when preparing a data-and-code replication package for a 《管理世界》 paper, drafting its README in Chinese, or answering a data request from the editorial office or a reader. The journal's published rule covers research data on request only; the full package is recommended practice, not a stated requirement. Gives explicit handling for CSMAR / Wind / 国泰安 等受限商业数据库 and Chinese government micro-data. 本技能服务于《管理世界》(Management World, MW)。
 ---
 
 # 复现包构建（mw-replication）
 
 ## 概述
 
-《管理世界》自 2023 年起执行**数据与代码可获得性政策**（Data and Code Availability Policy），所有实证、模拟、实验类录用稿件，必须在录用后向编辑部提交**数据与代码包**，并接受编辑部的**可重复性核查**。核查不通过将延迟刊发，且会被记入作者档案。
+**官网写明的只有一条**（投稿须知第七条，http://www.mwm.net.cn/Web/Instruction ，2026-12-27 直读）：审稿过程中编辑部索取研究数据，作者应提供；发表后读者索取，作者也应配合提供；有合理原因无法提供的，应详细说明获取这些数据的途径。
 
-这个 skill 的目标：让你提交的复现包**一次过编辑部审核**，不返工。
+官网**没有**公布强制存档数据与代码、提交期限或可重复性核查的政策（本 skill 此前写的「2023 年起执行、2025 年更新」查无官方原文，已撤下）。若编辑部在录用通知中另有要求，以通知为准。
+
+下面的复现包是**推荐做法**：让你在编辑部或读者索取数据时能马上给出，也便于自查。
 
 ## 触发时机
 
-- 收到《管理世界》R&R 或条件录用，编辑部要求 30 天内提交复现材料
+- 编辑部在审稿中或录用时索取数据 / 代码
 - 项目启动日就开始写 README（强烈推荐，事后补成本至少 5 倍）
-- 编辑部数据核查报告退回，要求补充材料
-- 准备投稿前自检（《管理世界》明确允许投稿时一并提交，可加快后续审核）
+- 发表后读者来信索取数据
+- 准备投稿前自检
 
-## 《管理世界》政策三大支柱
+## 复现包三大支柱（推荐做法）
 
 1. **数据存档** —— 实证、模拟、实验所用的全部数据；不可公开的数据须有**完整溯源说明**
 2. **代码存档** —— 能复现论文中**每一个**数字、表格、图形的代码
 3. **README 说明书** —— 一份让独立复现者能跑通整套流程的中文文档（英文亦可，但中文为佳）
 
-存档位置：**《管理世界》数据与代码托管平台**（编辑部统一管理；可访问链接由编辑部在录用通知中提供）。**不接受** "数据可向作者索取" 之类的表述。
+存档位置：官网未指定托管平台；编辑部如有要求，按其通知提交，否则自行保存并可另放公开仓库。
 
-## 与 AER 政策的关键差异（对中文期刊作者最重要）
+## 与 AER 复现包的关键差异（对中文期刊作者最重要）
 
 | 维度          | AER（AEA）                              | 《管理世界》                                      |
 |---------------|----------------------------------------|---------------------------------------------|
@@ -34,8 +36,8 @@ description: Use when assembling the data-and-code replication package required 
 | 主流软件       | Stata + R + Python 并重                  | Stata 占 90%+，R/Python 需额外说明环境       |
 | 受限商业数据   | 较少（FRED/IPUMS 多为公开）              | CSMAR / Wind / RESSET / 国泰安 占多数，**几乎不能公开重分发** |
 | 变量构造       | 多用现成宏观/微观库                       | 大量**手工构造**变量（政策事件、政商关系、城市等级、专利分类）→ 必须附**变量构造说明书** |
-| 托管平台       | openICPSR                              | 《管理世界》自建平台 + 部分作者补充 GitHub      |
-| 复现核查时点   | 录用后、刊发前（强制）                    | 录用后；编辑部核查 + 部分稿件抽查              |
+| 托管平台       | openICPSR                              | 官网未指定；作者自行选择      |
+| 复现核查时点   | 录用后、刊发前（强制）                    | 官网未规定；审稿中编辑部可索取数据              |
 
 > **底层逻辑**：AER 模板可以借鉴，但**不能照搬**。中文期刊的核心痛点是「商业数据库受限 + 手工变量多」，必须用「数据获取路径文档 + 变量构造说明书」补齐。
 
@@ -116,7 +118,7 @@ Stata 外部包：reghdfe 6.12, ftools 2.49, did 1.3.1, csdid 1.7
 6. 与论文正文核对：见 docs/论文-表图清单.xlsx。
 ```
 
-### 7. 表图复现对照表（必交付）
+### 7. 表图复现对照表（强烈推荐）
 
 | 论文位置  | 脚本文件          | 起始行 | 输出文件                          |
 |-------|---------------|----|------------------------------|
@@ -150,14 +152,14 @@ Stata 外部包：reghdfe 6.12, ftools 2.49, did 1.3.1, csdid 1.7
 - 避免 `set more off` 等显示设置在共享脚本里
 - 高维固定效应一律 `reghdfe`，不要 `xtreg, fe` 配 `i.year i.firm`
 - 注释用中文也可以，但**确保 UTF-8 编码**，否则跨平台乱码
-- 谨慎使用中文文件名 —— 编辑部审核机器多为 Windows 中文环境，但跨平台兼容性差；**建议代码文件用英文 / 数字命名**，数据文件可中文
+- 谨慎使用中文文件名 —— 跨平台兼容性差；**建议代码文件用英文 / 数字命名**，数据文件可中文
 
 ### R / Python（辅助）
 - R：用 `renv::snapshot()` 锁版本
 - Python：`requirements.txt` 用 `==` 锁版本
 - 任何 ML 流程必须 `set.seed()` / `numpy.random.default_rng(seed=...)`
 
-## 编辑部实际核查什么
+## 自查时核对什么（非官方核查清单）
 
 1. **README 是否齐全、是否符合模板？**
 2. **总脚本能否在一台干净的机器上从零跑通？**
@@ -165,9 +167,7 @@ Stata 外部包：reghdfe 6.12, ftools 2.49, did 1.3.1, csdid 1.7
 4. **每一份数据是否有来源说明？**
 5. **受限数据是否有完整溯源 + 替代获取路径？**
 
-任一项不过 → 退回修改，最多两轮；两轮仍不过 → 撤稿。
-
-常见被打回的失败模式（编辑部反馈高频项）：
+常见失败模式：
 - 写死的绝对路径（`E:/师姐论文/`）
 - Stata 包没装就直接调用
 - 主回归的样本量与论文不一致（中间数据筛选未存档）
@@ -227,10 +227,10 @@ Stata 外部包：reghdfe 6.12, ftools 2.49, did 1.3.1, csdid 1.7
 
 ## 反模式
 
-- 等收到录用通知才开始整理 —— 编辑部 30 天死线压力大
+- 等编辑部或读者索取时才开始整理 —— 事后补成本高
 - README 写成"给自己看的笔记"，而不是"给陌生复现者的指南"
-- "数据可向作者索取" —— 直接被退
-- 把脚本输出表手工改完粘贴到 Word，再说"代码就这样" —— 编辑部一跑就对不上
+- 只写"数据可向作者索取"，却说不清获取途径 —— 官网要求无法提供时详细说明途径
+- 把脚本输出表手工改完粘贴到 Word，再说"代码就这样" —— 别人一跑就对不上
 - 用 Stata 16 跑、README 写 Stata 18，反之亦然
 - 只交主回归代码，不交稳健性 / 机制 / 异质性 —— 那些也都在论文里，都要能复现
 - 用中文路径或中文文件名，跨平台跑直接报错

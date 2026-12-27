@@ -47,19 +47,27 @@ Spectrum author instructions.
 
 ## Structure & house style
 
-- Scholarly article with a sustained analytical argument; defer exact length expectations and article types to the live guide.
-- Chicago notes-and-bibliography style with full footnotes; re-check the current form on the live guide.
+- Scholarly article with a sustained analytical argument; see the verified length range below.
+- Chicago author-date documentation (not notes-and-bibliography), with footnotes rather than endnotes.
 - Music examples, analytical graphs, and notation are central: prepare clean, accurate examples and graphics to specification, and secure reproduction permissions for musical examples and figures — this is often the rate-limiting step.
-- Double-blind review: anonymize the manuscript, examples, and graphics (self-citations and acknowledgements) per current policy.
+- Blind review: anonymize the manuscript, examples, and graphics (self-citations and acknowledgements) per current policy.
 - Foreign-language sources are quoted and translated per policy; any audio or supplementary media follow the journal's specifications.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the Society for Music Theory / Oxford University Press anchors, then cite the current Music Theory Spectrum page you checked.
-- Search the live site for "Music Theory Spectrum submission guidelines" and follow the current version.
+- Official author guidelines: https://academic.oup.com/mts/pages/General_Instructions (the live page
+  refuses automated reads; read 2026-12-27 in the archive snapshot of 2024-11-13, and a search
+  rendering of the page on 2026-12-27 agreed on length, abstract, review and style).
+- Verified essentials, as of those reads:
+  - 5,000-10,000 words, with examples, tables and artwork only as necessary; abstract of 25-100 words.
+  - Blind review: identify yourself only in the accompanying cover letter.
+  - Chicago author-date documentation (16th edition, chapter 16), footnotes not endnotes; submit a single
+    PDF with all examples labeled and captioned.
+  - Optional open access for a charge (USD 3,940 in the 2024 snapshot; re-check); no charge otherwise.
 - Re-check article types, length expectations, and the abstract requirement.
 - Re-check music-example and analytical-graph preparation and specifications, and reproduction permissions for musical examples, figures, and any audio/supplementary media.
-- Confirm Chicago notes-and-bibliography form and anonymization (including examples and graphics) for double-blind review.
+- Confirm Chicago author-date form and anonymization (including examples and graphics) for blind review.
 - Re-check translation policy for non-English sources and AI-use/competing-interest disclosure.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -70,7 +78,7 @@ Spectrum author instructions.
 - [ ] Scores, editions, and any documentary sources are handled accurately.
 - [ ] Engagement with the relevant music-theoretical scholarship is current and fair.
 - [ ] Music examples and graphs are accurate and to specification, and reproduction permissions are secured or planned.
-- [ ] The manuscript, examples, and graphics are anonymized and follow Chicago notes-and-bibliography style.
+- [ ] The manuscript, examples, and graphics are anonymized and follow Chicago author-date style.
 
 ## Common desk-reject triggers
 
@@ -97,6 +105,6 @@ Spectrum author instructions.
 [Argument] <the analytical or theoretical claim in one line — what it generalizes>
 [Analysis/examples] <do the notated examples + analytical method clear the journal's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <length / Chicago style / music-example & graph specs & permissions / anonymization / translation>
+[Official items to re-check] <length / Chicago author-date style / music-example & graph specs & permissions / anonymization / translation>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

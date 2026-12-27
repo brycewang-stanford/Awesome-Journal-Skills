@@ -71,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://kr.org/
+- Official call, newest edition: https://kr.org/KR2027/call_main_track.html (KR 2027, the 24th, Buenos Aires, September 21-24, 2027; preliminary call, read 2026-12-27). Title and abstract are due April 23, 2027 and papers April 28, 2027, AoE; notification June 30, 2027.
+- Verified for KR 2027 so far:
+  - An author response period (June 15-18, 2027), and in-person presentation by an author of each accepted paper.
+  - Two special thematic tracks beside the main track: "KR meets Machine Learning and Explanation" and "KR in the Wild".
+  - The preliminary call gives no page limit, anonymity rule, or template yet.
+- KR 2026 baseline (https://kr.org/KR2026/call_main_track.html): double-blind; regular papers up to 9 pages and short papers up to 4, including figures and appendices but excluding references and acknowledgements.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: the KR 2027 preliminary call does not name a submission portal yet.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

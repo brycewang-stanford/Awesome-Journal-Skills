@@ -70,8 +70,8 @@ author instructions and data policy.
   agronomic or ecological motivation.
 - Figures should be quantitative and load-bearing: flux time series, diurnal/seasonal
   composites, energy-balance closure, and model–observation comparisons with uncertainty.
-- A highlights list and a structured or graphical abstract are commonly expected — re-check
-  current requirements on the live guide.
+- A highlights file is required and a graphical abstract is optional; the abstract is a plain
+  (not structured) summary. Re-check on the live guide.
 - Methods and data-availability statements must let a reader reproduce the flux processing
   and central result.
 
@@ -80,8 +80,22 @@ author instructions and data policy.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite the
   current Agricultural and Forest Meteorology page you checked.
-- Search the live site for "Agricultural and Forest Meteorology guide for authors" and
-  follow the current Elsevier version.
+- Official author guidelines: <https://www.sciencedirect.com/journal/agricultural-and-forest-meteorology/publish/guide-for-authors>
+  (the live page refused automated reading on 2026-12-27, so the items below come from search renderings
+  of that page on that date, plus an archive snapshot of 2023-12-13 where marked).
+- Verified essentials, as of 2026-12-27; confirm each on the live page:
+  - Article types: research papers, review papers, and letters. Letters: at most 6 pages or 3,000 words,
+    with at most 4 display items. No total length limit was seen for research papers.
+  - Title: 20 words. Abstract: the guide shows two limits, 300 words under article types and 250 words in
+    its general section; staying within 250 satisfies both.
+  - Highlights are required at submission: 3-5 bullets, at most 85 characters each, in a separate file.
+    The 2023 snapshot agrees; graphical abstract was optional there.
+  - Single-anonymized review, typically at least two reviewers (2023 snapshot agrees).
+    Work must clearly advance knowledge of land-atmosphere interactions or propose novel methods to study them.
+  - The letter limits, title length and abstract limits were seen only in search renderings.
+  - Hybrid journal: optional open access costs USD 3,750 / EUR 3,420 / GBP 3,000 before tax on
+    Elsevier's price list of 2 December 2026
+    (<https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx>).
 - Re-check article types, highlights/abstract format, and word/figure expectations.
 - Confirm the data-availability/research-data policy and any flux-network data-citation
   expectations.

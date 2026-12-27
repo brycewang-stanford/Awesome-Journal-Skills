@@ -7,7 +7,7 @@ description: Use when targeting Annals of Mathematics (Ann. of Math.) or decidin
 
 ## Journal positioning
 
-Annals of Mathematics, published by Princeton University and the Institute for Advanced Study, is widely regarded as the most prestigious journal in pure mathematics. It publishes only results that are genuinely exceptional in significance and depth — theorems that solve long-standing open problems, introduce fundamentally new methods that reshape a field, or deliver a result whose importance extends well beyond its immediate area. The bar for acceptance is correspondingly severe: excellent mathematics that is merely interesting or technically difficult is not sufficient. Refereeing is slow and exacting; a paper may be under review for one to two years or longer.
+Annals of Mathematics, published bimonthly by the Department of Mathematics of Princeton University with the cooperation of the Institute for Advanced Study, is widely regarded as the most prestigious journal in pure mathematics. It publishes only results that are genuinely exceptional in significance and depth — theorems that solve long-standing open problems, introduce fundamentally new methods that reshape a field, or deliver a result whose importance extends well beyond its immediate area. The bar for acceptance is correspondingly severe: excellent mathematics that is merely interesting or technically difficult is not sufficient. Refereeing is exacting; the official pages state no review time, so plan for a long one.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Annals of Mathematics site (annals.math.princeton.edu) and confirm submission procedures.
 
@@ -32,26 +32,32 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Significance is judged by the editorial board's assessment of mathematical importance, not by citation counts, applications, or the fame of the problem alone.
 - Novelty of technique matters: a proof that introduces a powerful new idea even while solving a known result may be preferred over a brute-force argument for a harder result.
 - Exposition quality is part of the bar: arguments should be presented with clarity and mathematical precision so that expert referees can verify correctness; obscure or unnecessarily compressed proofs slow review and raise doubts.
-- MSC (Mathematics Subject Classification) codes must be assigned correctly; this signals scope and assists in referee assignment.
+- MSC (Mathematics Subject Classification) codes are good practice for signalling scope; the official guidelines do not mention them.
 - arXiv posting is standard practice for Annals submissions; most papers appear on arXiv before or contemporaneously with submission.
 
 ## Structure & house style
 
 - There is no imposed structural template beyond mathematical convention: introduction (setting context, stating results, outlining the proof strategy), preliminary material, core proof sections, and optionally an appendix for technical lemmas.
 - The introduction is critical: it should state the main result precisely (not just informally), explain its significance in terms accessible to a broad mathematical audience, and sketch the key ideas of the proof — this is read by the editorial board before a referee is assigned.
-- LaTeX is standard; Annals uses its own style file — re-check current formatting requirements on the submission site.
+- LaTeX is encouraged; the Annals class `aomart` (on CTAN) is optional. The submission itself is a PDF, in English, French, or German.
 - References must be complete and correctly formatted; cross-references to recent arXiv preprints should include stable identifiers.
-- Length is determined by mathematical necessity; there is no page limit as such, but unnecessarily long papers attract scrutiny; concise, complete arguments are valued.
+- Length is determined by mathematical necessity; the guidelines state no page limit, but unnecessarily long papers attract scrutiny; concise, complete arguments are valued.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Check the current submission instructions at annals.math.princeton.edu; submission is by email or through the indicated system — re-verify the current procedure.
-- Assign MSC primary and secondary classification codes.
+- Official submission guidelines: https://annals.math.princeton.edu/submission-guidelines (verified 2026-12-27 in the depth pack's source map).
+- Verified essentials, as of that date:
+  - Submit a PDF online through MSP EditFlow (https://ef.msp.org/submit/annals); email is not the route for new papers. The portal carried a notice that the office is closed until 4 January 2027.
+  - Every manuscript must include an "AI USE DECLARATION"; describe and locate any idea or proof an AI tool contributed.
+  - Self-contained abstract of about 200 words or less, with no reference to the bibliography; a paper not in English also needs an English abstract.
+  - References complete with article titles and page ranges, all cited in the text. The review (blinding) model is not stated.
+- For the full workflow install `annals-of-mathematics-skills`.
+- Assign MSC primary and secondary codes (good practice; not a stated requirement).
 - Post to arXiv (or confirm prior posting) with the arXiv identifier ready to include in correspondence.
-- Prepare a cover letter that states the main result, its significance, and an honest assessment of who the appropriate referees are (and who should be excluded due to conflicts).
+- If you add a cover letter (the guidelines do not mention one), state the main result, its significance, and an honest assessment of who the appropriate referees are (and who should be excluded due to conflicts).
 - Confirm that all co-authors have approved the submission.
-- There is no APC; confirm no fee is required under current editorial arrangements.
+- There are no article publishing charges (APCs); the guidelines do not mention a submission fee.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -61,7 +67,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The introduction states the main result precisely, explains its significance, and outlines the key proof ideas.
 - [ ] The paper is posted or ready to post on arXiv with correct MSC codes.
 - [ ] An honest assessment has been made: is this result truly at the Annals significance level, or would `inventiones-mathematicae` or `journal-of-the-american-mathematical-society` be a more appropriate first submission?
-- [ ] Formatting uses the current Annals style file and references are complete.
+- [ ] The PDF includes the AI USE DECLARATION and a compliant abstract, and references are complete.
 
 ## Common desk-reject triggers
 
@@ -83,6 +89,6 @@ Excellent mathematics at a slightly narrower or more specialized level → `inve
 [Topic tags] <2–3 MSC areas>
 [Method/evidence] <is the main theorem fully proved, novel in technique, and of exceptional significance?>
 [Top risk] <the single most likely reason for rejection — usually significance level>
-[Official items to re-check] <submission procedure / MSC codes / arXiv posting / cover letter / style file>
+[Official items to re-check] <EditFlow portal / AI USE DECLARATION / abstract / references / arXiv posting>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

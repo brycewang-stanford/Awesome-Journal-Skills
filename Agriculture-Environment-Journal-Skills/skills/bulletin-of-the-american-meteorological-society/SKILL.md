@@ -12,8 +12,8 @@ broad-interest content addressed to the entire atmospheric, oceanic, and hydrolo
 community: major review and synthesis articles, overviews of field campaigns and large
 research programs, and community pieces such as essays, meeting and workshop summaries, and
 policy- or education-relevant commentary. It is best understood as a **review and community
-venue**, not a home for narrow primary research — much of its substantive content is
-commissioned or developed in dialogue with editors, and every article must speak across
+venue**, not a home for narrow primary research — most article types need an accepted
+proposal before a full manuscript is submitted, and every article must speak across
 sub-disciplines rather than to one specialist group. A focused original-research result, no
 matter how solid, generally belongs in a topical AMS research journal instead. This skill is
 a **fit / venue-selection / re-framing** tool. It does not replace the journal's current
@@ -28,8 +28,8 @@ definitions.
   broad synthesis or routed to a topical research journal.
 - The author is choosing between BAMS and a specialized AMS journal such as
   `journal-of-climate` for a climate-science manuscript.
-- The author needs BAMS's broad-audience-significance expectations and its
-  commissioned/community character.
+- The author needs BAMS's broad-audience-significance expectations and its proposal-first
+  process.
 
 ## Scope & topic fit
 
@@ -57,8 +57,8 @@ definitions.
   supported, not the article's sole reason for existing.
 - Community, essay, and policy pieces must be evidence-aware and even-handed, distinguishing
   established findings from opinion.
-- Because content is frequently commissioned or scoped with editors, early contact about fit
-  and article type is often appropriate — re-check current practice on the live guide.
+- Search renderings of the BAMS guide say a proposal is required before a full manuscript for
+  most article types and that full articles sent without one are returned; confirm on the live page.
 
 ## Structure & house style
 
@@ -70,8 +70,8 @@ definitions.
   explicit.
 - Figures should communicate broadly (schematics, maps, observing-network and campaign
   diagrams, synthesis figures) rather than serve only specialist analysis.
-- A capsule summary / accessible abstract and clear plain-language framing are characteristic
-  of BAMS — re-check current requirements on the live guide.
+- A short capsule (20-30 words) is specific to BAMS, and Articles also carry a Significance
+  Statement in plain language.
 - Data, software, and campaign-resource availability should be documented so the community
   can use what the article describes.
 
@@ -80,12 +80,23 @@ definitions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the AMS anchors, then cite the current
   BAMS page you checked.
-- Search the live site for "BAMS author guidelines" / "AMS authors" and follow the current
-  AMS version.
+- Official author guidelines: <https://www.ametsoc.org/ams/publications/journals/bulletin-of-the-american-meteorological-society-bams/writing-for-bams/>
+  (the AMS site refused automated reading on 2026-12-27, so the items below were seen only in search
+  renderings on that date unless marked "archive").
+- Essentials, as of 2026-12-27; confirm each on the live page:
+  - Proposal first, through BAMS Editorial Manager: an abstract of at most 250 words plus a cover letter of
+    at most 250 words. Meeting Summaries, Comments and corrigenda are exempt.
+  - Articles: about 4,500 words is the norm; more must be justified in the proposal, and 7,500 words
+    (excluding abstract and references) is the maximum without special permission.
+  - Essays: under 5,000 words. Meeting Summaries: under 3,000 words, within six months of the meeting.
+  - Capsule: 20-30 words.
+  - Archive (AMS formatting page, snapshot of 2026-03-02,
+    <https://www.ametsoc.org/ams/publications/author-information/formatting-and-manuscript-components/>):
+    abstract at most 250 words; Significance Statement of up to 120 words required for BAMS Articles.
+  - BAMS has its own page charges, separate from the other AMS journals; the amounts were not verified.
 - Re-check article types (review, campaign/program overview, essay, meeting summary, etc.),
   the capsule-summary requirement, and length expectations for the chosen type.
-- Confirm whether a pre-submission inquiry or editor scoping is expected for commissioned or
-  large-synthesis content.
+- Confirm that the proposal has been accepted, or that the chosen article type is exempt.
 - Confirm AMS data-availability, software, and campaign-resource documentation expectations.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure, and
   open-access options.
@@ -99,7 +110,7 @@ definitions.
 - [ ] A review's literature coverage is comprehensive, balanced, and current.
 - [ ] A campaign/program article documents objectives, design, and community resources made available.
 - [ ] Writing is accessible, with jargon defined and the community "so what" explicit.
-- [ ] The right article type is chosen and any editor-scoping/pre-inquiry step is addressed.
+- [ ] The right article type is chosen and its proposal is accepted (or the type is exempt).
 
 ## Common desk-reject triggers
 
@@ -108,7 +119,7 @@ definitions.
 - A field-campaign article with no clear community resource, data plan, or broad rationale.
 - An essay or commentary that is opinion-heavy and not evidence-aware or balanced.
 - Specialist framing and undefined jargon that exclude the broad readership.
-- Wrong article type or ignored expectation of editor scoping for commissioned content.
+- Wrong article type, or a full article submitted without the required proposal.
 
 ## Re-routing decision
 
@@ -126,7 +137,7 @@ definitions.
 [Article type] <review / synthesis / campaign-overview / program / essay / summary>
 [Community significance] <why it matters across the whole community, not one specialty>
 [Synthesis/breadth] <does coverage + accessibility + community resource clear the BAMS bar?>
-[Commissioning note] <is editor scoping or a pre-submission inquiry advisable?>
+[Proposal status] <accepted / to be written / article type exempt>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <article type / capsule summary / scoping / data policy / disclosures>
 [Re-route suggestion] <if narrow research, a topical research venue>

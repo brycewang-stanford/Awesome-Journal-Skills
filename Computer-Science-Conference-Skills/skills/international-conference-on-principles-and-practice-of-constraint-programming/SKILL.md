@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: constraint programming, combinatorial optimization, propagation, search, and modeling languages.
 - Distinctive fingerprint for reviewer calibration: constraint, programming, combinatorial, optimization, propagation, search, modeling, languages, venue-specific, contribution, constraints, cp-conference.
-- Official anchor domain: cp-conference.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: a4cp.org (Association for Constraint Programming). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -71,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://cp-conference.org/
+- Official call, newest edition: https://cp2026.a4cp.org/cfp.html (CP 2026, the 32nd, Lisbon, July 20-23, 2026, part of FLoC 2026; read 2026-12-27). That edition has met. The Association for Constraint Programming's series page, https://www.a4cp.org/events/cp-conference-series, still lists the next CP as "to be announced".
+- Verified for CP 2026, a baseline only:
+  - Full papers up to 15 pages and short papers up to 8, excluding references and appendices, in LIPIcs format; marked appendices up to 6 pages (full) or 3 (short); abstract at most 150 words.
+  - Two tracks, technical and application; each paper goes to one track.
+  - Double-blind with a single rebuttal; proceedings published in LIPIcs.
+  - AI-generated text is prohibited except as part of the experimental setup; editing or polishing author-written text is allowed.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: CP 2026 used HotCRP, chosen to fit FLoC 2026; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

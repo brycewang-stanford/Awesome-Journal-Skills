@@ -16,7 +16,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names ISRR / International Symposium on Robotics Research as the target venue.
 - A manuscript in robotics research needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, author-identification (single-blind), artifact, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat ISRR as a robotics research venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: robotics research, foundational robot algorithms, embodied intelligence, and emerging directions.
-- Distinctive fingerprint for reviewer calibration: robotics, foundational, robot, algorithms, embodied, intelligence, emerging, directions, venue-specific, contribution, isrr-robotics.
-- Official anchor domain: www.isrr-robotics.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: robotics, foundational, robot, algorithms, embodied, intelligence, emerging, directions, venue-specific, contribution.
+- Official anchor domain: ifrr.org (which links the site of each edition). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -65,16 +65,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - Lead with the robot task and system constraint before the algorithmic component.
-- Use video or supplementary material only as allowed by the current anonymous-review policy.
+- Fit everything into the paper: the 2026 call allowed one optional video and no supplementary text.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.isrr-robotics.org/
+- Newest published call: https://isrr2026.su.domains/call-for-papers/ and https://isrr2026.su.domains/paper-submission/ (read 2026-12-27). Series page of the International Foundation of Robotics Research (IFRR), which styles it the International Symposium **of** Robotics Research: http://ifrr.org/isrr. The older `isrr-robotics.org` address did not respond.
+- **Not annual:** recent editions fell in 2019, 2022, 2024, and 2026. ISRR 2026 (Malacca, November 16-20, 2026) has met; papers closed May 31, 2026, and IFRR listed no later edition on 2026-12-27. The bullets below are **2026** rules.
+- **Length and format:** up to 16 pages including references, in Springer format; no supplementary text; one optional video. Proceedings appear in Springer SPAR.
+- **Review is single-blind;** preprints are allowed. About 40 papers are presented, some by personal invitation, and attendance is limited.
+- The call asks for authoritative reviews of established areas as well as papers on new areas and pioneering work.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: PaperCept in 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -83,7 +87,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at ISRR, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle robotics research papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper satisfies the current official template, single-blind author block, ethics, artifact, and rebuttal requirements.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -91,7 +95,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Simulation-only evidence for a claim about real robots.
 - No clear task distribution, few trials, or missing failure analysis.
 - A learning curve without robot-specific insight or system integration.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- Formatting, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving ISRR reviewers too little technical or empirical substance.
 
 ## Re-routing decision

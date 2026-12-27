@@ -1,6 +1,6 @@
 ---
 name: natural-language-and-linguistic-theory
-description: Use when targeting Natural Language & Linguistic Theory (Springer) or deciding whether a theoretical-syntax/morphology manuscript fits this venue. Encodes the journal's fit in formal analysis grounded in rich cross-linguistic data, the empirical-grounding bar, house style, glossing and double-blind norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Natural Language & Linguistic Theory (Springer) or deciding whether a theoretical syntax, morphology, phonology, or semantics manuscript fits this venue. Encodes the journal's fit in formal analysis grounded in rich cross-linguistic data, the empirical-grounding bar, house style, glossing and double-blind norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Natural Language & Linguistic Theory (natural-language-and-linguistic-theory)
@@ -8,7 +8,7 @@ description: Use when targeting Natural Language & Linguistic Theory (Springer) 
 ## Journal positioning
 
 Natural Language & Linguistic Theory (NLLT), published by Springer, is a leading venue
-for theoretical linguistics — especially syntax and morphology — distinguished by its
+for theoretical linguistics — syntax, morphology, phonology, and semantics — distinguished by its
 insistence that **formal analyses be tested against rich, often cross-linguistic
 empirical data**. Its defining expectation is a theoretical proposal that is both
 formally explicit and **deeply grounded in careful language description**: the analysis
@@ -21,8 +21,8 @@ reporting specifics to the official page.
 
 ## When to trigger
 
-- The author names NLLT for a theoretical syntax or morphology article grounded in
-  detailed language data.
+- The author names NLLT for a theoretical article in syntax, morphology, phonology, or semantics
+  grounded in detailed language data.
 - A formal proposal must be strengthened with richer, more representative cross-linguistic
   empirical support.
 - The author is choosing between NLLT and a more formalism-focused or generalist venue.
@@ -38,7 +38,7 @@ reporting specifics to the official page.
   theoretical consequences.
 - Comparative and microcomparative studies where dialect or language variation tests a
   theoretical proposal.
-- Interface work (syntax–semantics, morphology–phonology) where the empirical base is
+- Theoretical phonology and semantics, and interface work (syntax–semantics, morphology–phonology), where the empirical base is
   central to the argument.
 
 ## Method & evidence bar
@@ -58,8 +58,8 @@ reporting specifics to the official page.
 
 ## Structure & house style
 
-- Full-length theoretical article with detailed data sections and a sustained formal
-  argument; re-check current length limits and article types on the live guide.
+- Full-length theoretical article with detailed data sections and a sustained formal argument, or a short
+  article (squib) making one focused empirical and theoretical contribution.
 - Citation follows the journal's current Springer author-date style with a reference list;
   formal notation is defined and consistent.
 - Double-blind review: anonymize the manuscript (self-citations and acknowledgements)
@@ -74,8 +74,20 @@ reporting specifics to the official page.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Springer anchors, then cite the
   current NLLT page you checked.
-- Search the live site for "Natural Language Linguistic Theory submission guidelines" and
-  follow the current Springer version.
+- Official author guidelines: https://link.springer.com/journal/11049/submission-guidelines (the live
+  page returned a server error on 2026-12-27; read that day in the archive snapshot of 2026-01-08, and a
+  search rendering agreed on length).
+- Verified essentials, as of that snapshot:
+  - Suggested maximum of 40 single-spaced manuscript pages for full-length articles, 15 for short articles
+    (squibs); longer manuscripts "are unlikely to be reviewed expeditiously".
+  - Double-blind review; at least two referees. Author details stay out of the manuscript; the page is under
+    revision and says some go in the submission interface instead of a separate title page. Abstract of
+    150-250 words, 4-6 keywords.
+  - Information on how the language data were collected is required, and flagged for the editors in
+    "additional information" at submission; without it the manuscript is returned before review.
+  - Leipzig glossing is required, with additions noted in a footnote. Competing interests and author
+    contributions go in the submission interface; editable source files (.docx or LaTeX) at every round.
+  - LLM use beyond copy editing is documented in the manuscript (Methods section or a suitable alternative).
 - Re-check article types, length limits, and the abstract requirement.
 - Confirm the Springer citation/notation style and anonymization for double-blind review.
 - Re-check the example/glossing format, data sourcing/attribution, and any fieldwork
@@ -87,7 +99,7 @@ reporting specifics to the official page.
 
 - [ ] The formal proposal is grounded in detailed, representative language data, not asserted on sparse examples.
 - [ ] Cross-linguistic or microcomparative data genuinely test the proposal.
-- [ ] Theoretical consequences for syntax/morphology are stated explicitly.
+- [ ] Theoretical consequences for grammatical theory are stated explicitly.
 - [ ] Derivations or feature systems are shown and predictions are falsifiable.
 - [ ] Numbered examples carry Leipzig-style glosses, translations, and proper sources.
 - [ ] The manuscript is anonymized and follows the current Springer style.
@@ -113,7 +125,7 @@ reporting specifics to the official page.
 ```text
 [Fit] High / Medium / Low (one-line reason)
 [Target] Natural Language & Linguistic Theory
-[Area] <syntax / morphology / interface>
+[Area] <syntax / morphology / phonology / semantics / interface>
 [Claim] <the formal proposal in one line>
 [Data/framework] <does the cross-linguistic empirical grounding clear NLLT's data bar?>
 [Top risk] <the single most likely reason for rejection>

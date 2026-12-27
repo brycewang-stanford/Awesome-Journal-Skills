@@ -52,7 +52,7 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 | `auditing-research` | 《审计研究》 |
 | `bulletin-of-chinese-academy-of-sciences` | 《中国科学院院刊》 |
 | `business-management-journal` | 《经济管理》 |
-| `china-accounting-review` | 《会计评论》 |
+| `china-accounting-review` | 《中国会计评论》 |
 | `china-economic-quarterly` | 《经济学（季刊）》 |
 | `china-economic-studies` | 《中国经济问题》 |
 | `china-industrial-economics` | 《中国工业经济》 |
@@ -151,4 +151,4 @@ Every skill returns a fit verdict, method/evidence requirements, desk-reject ris
 
 ## Source Discipline
 
-Editorial rules change. The bundled [`resources/source-basis.md`](resources/source-basis.md) records the source policy used for this expansion, and [`resources/official-source-map.md`](resources/official-source-map.md) gives one official-source starting query per journal. Before final submission, always verify the live official 投稿须知 / 征稿简则 / 作者指南.
+Editorial rules change. The bundled [`resources/source-basis.md`](resources/source-basis.md) records the source policy used for this expansion, and [`resources/official-source-map.md`](resources/official-source-map.md) lists each journal's official author page and how it was last read (live, archive, search, or not at all). Before final submission, always verify the live official 投稿须知 / 征稿简则 / 作者指南.

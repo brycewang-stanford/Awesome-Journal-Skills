@@ -36,7 +36,7 @@ Nature Ecology & Evolution is Springer Nature's primary specialist journal for r
 
 ## Structure & house style
 
-- Articles are the primary format; Letters (shorter) exist — re-check current article-type options and their distinct length limits.
+- Articles are the primary format; Brief Communications and Registered Reports (two-stage review) are the other original-research types. There is no Letter format.
 - The title should convey the conceptual advance, not merely the system studied; "Evidence for X mechanism driving Y in Z" outperforms "Ecology of Z."
 - The abstract should make the conceptual advance accessible to a non-specialist ecologist or evolutionary biologist; avoid jargon-heavy system descriptions.
 - A Nature Reporting Summary (Life Sciences or similar) and a data availability statement are required.
@@ -46,8 +46,12 @@ Nature Ecology & Evolution is Springer Nature's primary specialist journal for r
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Ecology & Evolution author guidelines" and follow the current Springer Nature version.
-- Re-check article-type definitions and word/figure limits for Articles vs. Letters; confirm which types are currently accepting unsolicited submissions.
+- Official author guidelines: https://www.nature.com/natecolevol/submission-guidelines (hub) and https://www.nature.com/natecolevol/content (content types). nature.com returned HTTP 503 on 2026-12-27, so the content-types page was read that day as an archive snapshot of 2026-07-09.
+- Verified essentials, as of that snapshot:
+  - Article: main text up to 3,500 words (excluding abstract, Methods, references, and legends), including an unheaded introduction of about 500 words; unreferenced abstract up to 200 words; up to 6 display items plus 10 Extended Data items; about 50 references.
+  - Brief Communication: 1,000–1,500 words, abstract of 3 sentences up to 100 words, title up to 10 words or 90 characters, up to 2 display items.
+  - Hybrid journal: subscription route or gold open access. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850. A separate 2027 list exists but could not be opened, so check https://www.nature.com/natecolevol/submission-guidelines/publishing-options for the current figure. Reviews and other non-primary types are subscription-only.
+  - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22; https://www.nature.com/nature-portfolio/editorial-policies/ai, snapshot 2026-12-03): every original-research paper needs a data availability statement, and a code availability statement if custom code is central; a Reporting Summary is required; AI use beyond light language polishing or formatting help must be disclosed (extensive copy editing or writing support counts).
 - Re-check data and code availability requirements and supported repositories; confirm deposition expectations for sequence data, occurrence data, and phylogenetic trees.
 - Re-check the Reporting Summary format, competing-interests and funding disclosure, and AI-use policy.
 - Confirm preprint policy (bioRxiv/EcoEvoRxiv posting is generally compatible); re-check embargo and media-relations requirements for high-profile submissions.

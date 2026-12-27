@@ -6,7 +6,9 @@ description: Use when organizing ACM RecSys supporting material under the venue'
 # RecSys Supplementary
 
 Use this when deciding where each piece of supporting material goes. RecSys is unusual: it does
-**not** invite a separate anonymous supplement file the way OpenReview venues do. Instead the
+**not** invite a separate anonymous supplement file the way OpenReview venues do. The 2027 Main
+Track call (read 2026-12-27) encourages supplementary material as **links in the body of the paper to
+anonymous repositories**, and says reviewers are not required to examine it. The
 appendix **counts inside** the content-page budget, and executable or bulky material lives in the
 **anonymous repository** linked from the paper. That constraint drives every placement decision.
 

@@ -9,13 +9,15 @@ description: Use when targeting ACM Conference on Computer-Supported Cooperative
 
 ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW) is a top computer-science conference venue for collaboration systems, online communities, social platforms, moderation, organizations, and cooperative work. It rewards a social-computing paper with empirical depth and design implications for cooperative systems. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
+**Submission is now through a journal.** From CSCW 2027 there is no conference paper deadline: to present, a paper must be accepted by PACM HCI (CSCW track) or by ACM ToCHI if it meets the CSCW scope criteria.
+
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
 ## When to trigger
 
 - The author names CSCW / ACM Conference on Computer-Supported Cooperative Work and Social Computing as the target venue.
 - A manuscript in collaboration systems needs a conference-fit read before being formatted or submitted.
-- The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
+- The paper must be re-framed from another field's journal style or arXiv style for PACM HCI/CSCW reviewers.
 - The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
@@ -53,8 +55,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
-- Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
+- For papers with a technical method, compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
+- Where a method or model is the contribution, report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
 - Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
 - For CSCW, the evidence must support the venue-specific signature: a social-computing paper with empirical depth and design implications for cooperative systems.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
@@ -62,16 +64,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; reviewers punish overclaiming and hidden cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://cscw.acm.org/
+- Official submission page: https://cscw.acm.org/2027/submit/ (CSCW 2027, Philadelphia, October 16-20, 2027; rules verified 2026-11-24 in the CSCW depth pack's source map).
+- Verified as of that date:
+  - Rolling submission to PACM HCI/CSCW with no deadline; a paper accepted before the program is set is invited to CSCW 2027, later ones to the following year.
+  - Anonymous review; five tracks: Design/Theory, Mixed Methods, Qualitative, Quantitative, Systems.
+  - From the CSCW 2026 call and an archived copy of the rolling call (2026-07-30), not confirmed on the live track page: single-column `acmsmall`; no page limit, but papers under 5,000 or over 12,000 words get extra scrutiny; LLM text beyond editing must be marked; a rejected paper waits at least four months before resubmission.
+- For the full workflow install `cscw-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current ACM PCS/Precision Conference author guide and contribution-type policy.
+- Confirm the review workflow and portal: the rolling call (archived copy of 2026-07-30) named Manuscript Central, https://mc.manuscriptcentral.com/pacmhci; PCS served the last fixed cycle (May 2025). Check the PACM HCI CSCW track page.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -93,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses CSCW's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses CSCW's bar, compare against `acm-chi-conference-on-human-factors-in-computing-systems` / `acm-conference-on-fairness-accountability-and-transparency` / `acm-conference-on-designing-interactive-systems` / `aaai-conference-on-human-computation-and-crowdsourcing`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

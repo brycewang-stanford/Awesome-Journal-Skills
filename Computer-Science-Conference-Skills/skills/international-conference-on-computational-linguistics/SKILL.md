@@ -39,17 +39,17 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in computational
   linguistics and the author can say why COLING reviewers are the primary audience, not merely
   a convenient deadline.
-- Closest roster neighbors to compare before final routing: `ieee-international-symposium-on-
-  mixed-and-augmented-reality` (ISMAR), `ieee-conference-on-virtual-reality-and-3d-user-
-  interfaces` (IEEE VR), `ieee-international-conference-on-acoustics-speech-and-signal-
-  processing` (ICASSP), `acm-sigir-conference-on-human-information-interaction-and-retrieval`
-  (CHIIR). Break ties by contribution type, evidence shape, reviewer community, and the
+- Closest roster neighbors to compare before final routing: `annual-meeting-of-the-association-
+  for-computational-linguistics` (ACL), `conference-on-empirical-methods-in-natural-language-
+  processing` (EMNLP), `north-american-chapter-of-the-association-for-computational-
+  linguistics` (NAACL), `joint-international-conference-on-computational-linguistics-language-
+  resources-and-evaluation` (LREC / LREC-COLING). Break ties by contribution type, evidence shape, reviewer community, and the
   current official CFP for the edition you are targeting.
 
 ## COLING-specific routing detail
 
 - Prefer COLING when the contribution is computational linguistics: language analysis, resources, multilingual NLP, syntax/semantics, generation, evaluation, or linguistically informed models.
-- Route computer animation to SCA/graphics venues, speech to INTERSPEECH/SLT, and broad empirical NLP to ACL/EMNLP/NAACL when those communities are the primary audience.
+- Route computer animation to SCA/graphics venues, speech to INTERSPEECH or IEEE ASLI, and broad empirical NLP to ACL/EMNLP/NAACL when those communities are the primary audience.
 - COLING evidence should include linguistic motivation, dataset or annotation quality, multilingual or phenomenon coverage when claimed, and error analysis tied to language behavior.
 
 ## Method & evidence bar
@@ -70,9 +70,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue record: https://aclanthology.org/venues/coling/, and from it the current edition's own conference site.
+- Official call, newest edition: https://2027.coling-iccl.org/calls/main_conference_papers/ (COLING 2027, the 32nd, Macau, May 9-14, 2027; read 2026-12-27). It is closed to new papers: the last eligible ARR cycle closed October 12, 2026 and commitment closed December 23, 2026. Past proceedings: https://aclanthology.org/venues/coling/.
+- The conference describes itself as biennial, but recent spacing is irregular (2022, 2024 jointly with LREC, 2025, 2027); do not assume a yearly deadline.
+- Verified for the COLING 2027 main conference only:
+  - Long papers up to 8 pages and short papers up to 4 (main body only), with unlimited references and appendix.
+  - A limitations section after the conclusion and before the references is mandatory; an ethics section is optional.
+  - Special theme "NLP for Linguistics", selectable only when committing to COLING, not at ARR submission.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: ARR/START/ACL Rolling Review or the current ACL-family submission portal, plus ACLPUB formatting when applicable.
+- Confirm the review workflow and portal: COLING 2027 takes main-conference papers only through ACL Rolling Review (ARR), then a commitment on OpenReview; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -94,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses COLING's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses COLING's bar, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `european-chapter-of-the-association-for-computational-linguistics`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

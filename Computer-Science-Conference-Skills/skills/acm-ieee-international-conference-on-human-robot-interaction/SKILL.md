@@ -54,7 +54,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   can be judged without a human-study contribution.
 - **HRI vs RO-MAN:** choose HRI for archival HRI research that advances interaction theory,
   evaluation methods, or technical HRI systems; choose RO-MAN when the contribution is more
-  communication-centric, applied, or late-breaking within robot-human interaction.
+  communication-centric or applied. Late-breaking work also has a home at HRI itself, in its
+  Late-Breaking Reports track.
 - **HRI vs ICRA/IROS/RSS:** choose HRI when user evidence and interaction framing are central;
   choose the broader robotics venues when the paper's novelty is robotics hardware, planning,
   perception, control, or system performance independent of human-facing evaluation.
@@ -77,9 +78,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://humanrobotinteraction.org/
+- Official full-papers call, HRI 2027 (22nd edition, Santa Clara, March 8-12, 2027): https://humanrobotinteraction.org/2027/full-papers/ (read for the HRI depth pack, whose source map was verified 2026-12-27).
+- Verified essentials, HRI 2027, as of that date:
+  - The full-paper deadline has passed (abstract September 11, paper September 18, 2026). HRI 2028 is announced for Sapporo, March 13-17, 2028, but no 2028 call, deadline or format is published.
+  - Five full-paper tracks, each with its own subcommittee: User Studies, Technical, Design, Theory and Methods, Systems.
+  - Up to 8 pages excluding references, ACM `sigconf` double column; no appendices in the main document; longer papers are desk-rejected.
+  - Double-blind, with a text-only rebuttal of up to 5000 characters; studies with human participants need an ethical approval statement, or an explanation of why no review was conducted.
+- For the full workflow install `hri-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Portal: PCS (`new.precisionconference.com`) for HRI 2027; confirm it again when the HRI 2028 call opens.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

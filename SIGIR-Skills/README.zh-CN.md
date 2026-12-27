@@ -6,9 +6,9 @@ Information Retrieval）** 投稿的 12 个 agent skills。SIGIR 是搜索、排
 
 1. **多轨道投稿体系，而非单一 CFP。** SIGIR 2027 设有 Full、Short、Resource、
    Reproducibility and Replicability、Demonstration、Perspectives、SIRIP/industry、
-   tutorial、workshop、Doctoral Colloquium 等轨道，规则分散在各轨道页面；Resource 与
-   Demonstration 轨道采用**单盲**评审。把贡献路由到正确轨道是第一优先决策。
-2. **没有附录逃生舱。** 长文 9 页（2027 短文页数尚未公布；2026 为 4 页），仅参考文献不计页——附录计入正文页数，
+   Low Resource Environments、tutorial、workshop、Doctoral Colloquium 等轨道，规则分散在
+   各轨道页面；Resource、Demonstration 与 Industry 轨道采用**单盲**评审。把贡献路由到正确轨道是第一优先决策。
+2. **没有附录逃生舱。** SIGIR 2027 长文 9 页、短文 4 页，仅参考文献与必需的生成式 AI 使用声明不计页——附录计入正文页数，
    放不下的内容只能进论文引用的代码仓库，或者删掉。
 3. **TREC 血统的评价文化。** 审稿人先审 protocol 再看创新性：测试集选择、baseline 调参
    对称性、指标 cutoff 纪律、逐 topic 配对显著性检验；"significantly" 在 IR 写作中是
@@ -16,9 +16,9 @@ Information Retrieval）** 投稿的 12 个 agent skills。SIGIR 是搜索、排
 4. **ACM 出版管线。** 录用论文经 e-rights 与 TAPS 进入 ACM Digital Library
    （SIGIR 2025 卷：DOI 10.1145/3726302），CCS concepts 与元数据会伴随论文终身。
 
-官方依据于 **2026-11-24 重新核验**：SIGIR 2027 官网（第 50 届，2027 年 7 月 19-24 日，
-美国加州圣何塞）的首页、轨道总览、Full Paper / Resource / Reproducibility and
-Replicability / Perspectives / Demonstration 征稿页与组委会页面；2026-07-08 核验的
+官方依据于 **2026-12-27 重新核验**：SIGIR 2027 官网（第 50 届，2027 年 7 月 19-24 日，
+美国加州圣何塞）的首页、重要日期页、全部轨道征稿页（Short、Industry、Low Resource
+Environments 为 11 月之后新发布）、政策页、卫星会场政策与主席页面；2026-07-08 核验的
 SIGIR 2026（墨尔本）页面作为历史保留。精确来源与全部 待核实 条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
@@ -26,21 +26,22 @@ SIGIR 2026（墨尔本）页面作为历史保留。精确来源与全部 待核
 
 | 事实 | SIGIR 2027 取值 | 变动性 |
 |---|---|---|
-| 届次 | 第 50 届，2027-07-19 至 24，美国加州圣何塞（线下；签证受阻者可申请天津卫星会场） | 每届 |
+| 届次 | 第 50 届，2027-07-19 至 24，美国加州圣何塞（线下；无法赴美者可选天津卫星会场，名额有限） | 每届 |
 | 长文 | ≤ 9 页（参考文献除外；附录计入页数）；双盲；评审阶段即须 CCS concepts 与关键词；录用后 +1 页 | 每周期 |
 | 长文日期 | 摘要 1/14 → 全文 1/21 → 通知 4/5 → camera-ready 与作者注册 4/30（2027，AoE） | 每周期 |
-| 短文 | 征稿 TBA（2026 为 ≤ 4 页，参考文献除外） | 每周期 |
+| 短文 | ≤ 4 页（参考文献除外；录用后 5 页）；双盲；摘要 1/30 → 全文 2/4 → 通知 4/19 → camera-ready 5/14（作者注册仍为 4/30；2027，AoE） | 每周期 |
+| Industry（SIRIP） | 论文 ≤ 10 页、报告提案 2-4 页、panel 提案 1-2 页（参考文献除外）；**单盲**；论文摘要 1/14 → 全部材料 1/21 → 通知 4/5（2027，AoE） | 每周期 |
 | Resource 轨道 | ≤ 6 页 + 参考文献；**单盲**；EasyChair；摘要 2/4 → 全文 2/11 → 通知 4/5；无 rebuttal | 每周期 |
 | Reproducibility and Replicability | 更名后的轨道；≤ 9 页 + 参考文献；双盲；日期同 Resource | 每周期 |
-| 模板 | ACM `sigconf`（长文用 `anonymous=true`）/ Word Interim | 每周期 |
-| 审稿义务 | 每篇投稿指定一位作者担任审稿人（不同投稿须不同作者） | 每周期 |
-| 平台 | 长文 OpenReview；Resource、R&R、Perspectives 用 EasyChair | 每周期 |
-| 政策 | ACM 署名与 AI 政策；摘要截止后作者名单冻结；禁止并行投稿（含 SIGIR 其他轨道）；代码链接须匿名；新设 Integrity and Robustness 主席 | 每周期 |
+| 模板 | ACM `sigconf`（长文与短文用 `anonymous=true`）/ Word Interim | 每周期 |
+| 审稿义务 | 长文每篇提名一位合格作者（审 5 篇），同一人至多被提名两次；无合格人选者可能进入抽签 | 每周期 |
+| 平台 | 长文与短文 OpenReview；其余轨道 EasyChair | 每周期 |
+| 政策 | 允许 arXiv 预印本；生成式 AI 的使用须在专门段落声明且不计页数；摘要截止后作者名单冻结；禁止并行投稿（含 SIGIR 其他轨道）；代码链接须匿名；新设 Integrity and Robustness 主席 | 每周期 |
 | 主席 | 大会主席 Yi Zhang、Yi Fang、Chenyan Xiong；程序主席 Mounia Lalmas、Qiaozhu Mei、Mark Sanderson | 每届 |
 | 出版 | ACM DL，经 e-rights + TAPS | 每年 |
 
-短文与 SIRIP/industry 征稿、SIGIR 2027 预印本/匿名政策、长文是否有 rebuttal、费用等在
-2026-11-24 尚未公布，已在来源图中标注 待核实，不作断言。
+长文与短文是否有 rebuttal、APC 金额与注册费在 2026-12-27 仍未说明，已在来源图中标注 待核实，
+不作断言。
 
 ## Skills 一览
 
@@ -119,8 +120,11 @@ SIGIR 2026（墨尔本）页面作为历史保留。精确来源与全部 待核
 3. **裸用 "significantly"**：没有配对检验与多重比较校正就使用该词，是这个社区
    最容易识别的信誉漏洞。
 4. **baseline 调参不对称**：SIGIR 最常见的致命审稿意见；调参预算要对称并写进论文。
-5. **数据集与方法论文跨轨道双投**：2026 政策明令禁止，2027 征稿（Resource 页）同样禁止，投稿前先分配好每个贡献的归属。
-6. **忘记 PC 提名义务**：长文每篇需提名一位作者进 PC，临截稿再找人选是自造危机。
+5. **数据集与方法论文跨轨道双投**：SIGIR 2027 政策页明令禁止，违者 desk reject，投稿前先分配好每个贡献的归属。
+6. **忘记 PC 提名义务**：长文每篇需提名一位有相关发表记录的作者进 PC，同一人至多两次，临截稿
+   再找人选是自造危机。
+7. **太晚注册 OpenReview**：新账号审批最长约两周，所有作者须在摘要截止前（长文 1/14、短文 1/30）
+   备妥完整档案。
 
 ## 安装
 
@@ -136,9 +140,9 @@ claude plugin install sigir-skills
 
 - 本包提供投稿策略、结构与证据建议，不是 CFP 本身：任何与当届轨道页面冲突之处，
   以官方页面为准。
-- 所有具体事实核验于 2026-11-24（SIGIR 2027），且按"周期锚点"措辞。SIGIR 在 2025→2026
+- 所有具体事实核验于 2026-12-27（SIGIR 2027），且按"周期锚点"措辞。SIGIR 在 2025→2026
   之间重组过轨道（Resource & Reproducibility 拆分），2027 又将后者更名，未来同样可能变化。
-- 标注 待核实 的条目（截稿日、rebuttal、费用、主席、camera-ready 页数）在向作者陈述
+- 标注 待核实 的条目（rebuttal、费用、部分轨道的 camera-ready 页数）在向作者陈述
   之前必须在线核实。
 - 包内文字不应粘贴进论文；worked example 是刻意虚构的，exemplar library 记录的是
   定位模式而非可复用文句。

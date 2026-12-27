@@ -91,7 +91,7 @@ self-check question before claiming your paper is "IJCAI-shaped." Model your own
   Verified: `ijcai.org/proceedings/2021/593` (IJCAI 2021 proceedings page).
   - **Why it is an exemplar:** a model of the IJCAI **Survey Track** — a mature area, an expert team, and a
     structured synthesis of resources and methods that orients the whole subfield. Consider this shape only
-    for established topics (`ijcai-topic-selection`: Survey Track for mature areas with established expertise).
+    for established topics (`ijcai-topic-selection`: the IJCAI 2027 call lists no Survey Track).
   - **Self-check:** is your area mature enough, and your team established enough, that a survey *organizes*
     the field rather than just lists papers?
 

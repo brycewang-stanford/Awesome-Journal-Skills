@@ -36,7 +36,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- The manuscript is a full Article (not a Letter in the PRL sense); Nature Physics articles are typically self-contained but concise.
+- The Article is the one format for primary research (not a Letter in the PRL sense): self-contained but concise.
+- Topical headings are allowed (under 60 characters), but generic ones such as "Introduction", "Results", and "Discussion" are to be avoided, and a concluding paragraph that only repeats the conclusions is not permitted.
 - The abstract must be unstructured, jargon-minimal, and communicate the conceptual advance to a physicist from any subfield within the current abstract length limit.
 - An introductory paragraph or two must frame the broader physics question before describing the experiment or theory; editors and referees judge fit from the abstract and introduction alone in triage.
 - Methods are typically placed at the end of the article or in an online-only Methods section; the main text develops the physics narrative.
@@ -46,12 +47,17 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Physics author guidelines" and follow the current Springer Nature version.
-- Re-check article-type options (Article, Letter legacy, Review, Perspective), current word/figure limits for each type, and abstract format.
-- Re-check Nature Portfolio data availability, code availability, and reporting summary requirements; these are mandatory and must accompany the manuscript.
+- Official author guidelines: https://www.nature.com/nphys/submission-guidelines (hub) and https://www.nature.com/nphys/content (content types and limits). nature.com returned HTTP 503 on 2026-12-27, so the pages below were read that day as archive snapshots.
+- Verified essentials (content types, snapshot 2026-10-01):
+  - Article: main text up to 3,000 words excluding abstract, Methods, references, and captions; unreferenced abstract up to 200 words; up to 6 display items and 10 Extended Data items; Methods up to 3,000 additional words; up to 50 references; captions under 350 words.
+  - Peer review: double-anonymized review is optional at submission (hub, snapshot 2026-05-18); authors can opt in to transparent peer review before acceptance (https://www.nature.com/nphys/editorial-policies/peer-review, snapshot 2026-12-21).
+  - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22): every original-research paper needs a data availability statement, plus a code availability statement when custom code is central; in the physical sciences a Reporting Summary is required only in specific areas (solar cells, claims of lasing); life-science work always needs one.
+  - Fees: hybrid. Primary research can go by the subscription route or gold open access with an APC (https://www.nature.com/nphys/our-publishing-models, snapshot 2025-04-07); Reviews and other non-primary types are subscription-only. The current APC amount was not verified; see https://www.nature.com/nphys/submission-guidelines/publishing-options.
+- Re-check article-type options (Article for research; Review and Perspective for synthesis), current word/figure limits for each type, and abstract format.
+- Re-check Nature Portfolio data and code availability requirements, and whether your topic (solar cells, claims of lasing, life-science work) triggers the reporting summary.
 - Re-check Nature Portfolio competing-interests, ethics, and AI-use disclosure policies.
 - Confirm the preprint policy (Nature Physics permits arXiv preprints; re-check current embargo rules for embargoed work).
-- Confirm open-access options and APC if choosing OA publication; hybrid or full-OA routes exist.
+- Confirm open-access options and APC if choosing OA publication; the journal is hybrid, not fully OA.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -59,7 +65,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The conceptual advance can be stated in one sentence to a physicist outside the subfield, without technical jargon.
 - [ ] The abstract and introduction frame the physics question and advance, not the experimental apparatus or the author's prior work.
 - [ ] The result is complete and self-contained; a companion longer paper is not needed to make the physics case.
-- [ ] Extended Data, Supplementary Information, data/code availability, and the reporting summary are all prepared.
+- [ ] Extended Data, Supplementary Information, data/code availability, and any reporting summary your topic requires are prepared.
 - [ ] The framing positions the result against the current conceptual frontier, not merely the previous measurement.
 
 ## Common desk-reject triggers
@@ -67,7 +73,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Results of significant subfield quality but without a conceptual advance communicable to physicists outside the specialty; these are redirected without review.
 - An introduction or abstract written in dense subfield notation or jargon that Nature Physics editors cannot assess in triage.
 - Incremental improvements to a previously published result without a new physical picture emerging.
-- Missing data availability statement, reporting summary, or competing-interests disclosure — Nature Portfolio requires these before editorial consideration.
+- Missing data availability statement or competing-interests disclosure, or a missing reporting summary where the topic requires one.
 - Methodology papers or technique demonstrations without a physics discovery framing.
 
 ## Re-routing decision

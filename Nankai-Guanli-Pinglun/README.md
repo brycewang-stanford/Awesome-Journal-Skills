@@ -8,13 +8,13 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 工商管理 |
-| **主办/出版** | 南开大学（商学院）主办 |
+| **主办/出版** | 教育部主管 · 南开大学主办 |
 | **创刊** | 1998 |
 | **ISSN** | 1008-3448 · CN 12-1288/F |
-| **周期** | 双月刊 |
+| **周期** | 月刊（2025 年起；此前为双月刊，2024 年出 9 期） |
 | **收录/地位** | CSSCI · 北大中文核心 |
-| **官网** | [nbr.nankai.edu.cn](http://nbr.nankai.edu.cn/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [nbr.nankai.edu.cn](https://nbr.nankai.edu.cn/nkglpl/home) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`nankai-business-review`](../Chinese-SocialScience-Journal-Skills/skills/nankai-business-review/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

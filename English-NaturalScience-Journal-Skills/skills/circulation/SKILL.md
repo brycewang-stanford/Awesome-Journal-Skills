@@ -40,15 +40,23 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Original research uses a structured abstract (Background / Methods / Results / Conclusions); the Results and Conclusions must contain quantitative effect sizes with confidence intervals.
 - The introduction should frame the gap relative to the current AHA/ACC guideline landscape, not merely prior literature; make explicit what the new result changes for practice or guidelines.
 - AHA scientific statements and focused updates follow a committee-driven format; contact the editorial office before preparing these — cold unsolicited statements are not accepted.
-- Figures must meet AHA graphical standards (vector formats preferred); central illustration or graphical abstract is standard for high-visibility articles.
+- Figures must meet AHA graphical standards (vector formats preferred); re-check whether a graphical abstract is wanted (no such requirement was found for Circulation).
+- Original research carries a "Clinical Perspective" section inside the manuscript after the abstract, answering "What is new?" and "What are the clinical implications?" in 2-3 bullets and no more than 100 words each.
 - Supplemental material should be kept to genuinely supplementary data; core results belong in the main manuscript.
 - Reporting guidelines checklists (CONSORT, STROBE, PRISMA, etc.) must be completed and uploaded as submission documents.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Circulation author instructions" on the AHA Journals site and follow the current version, not a cached or third-party copy.
-- Re-check article-type classification (Original Research, Scientific Statement, Research Letter, Clinical Perspective), as length and format limits differ by type.
+- Official author guidelines: https://www.ahajournals.org/circ/author-instructions (ahajournals.org refuses automated reads; read 2026-12-27 as an archive snapshot of 2025-08-02). Limits come from search renderings of https://www.ahajournals.org/circ/article-types and https://www.ahajournals.org/circ/manuscript-preparation.
+- Verified essentials, as of those versions:
+  - Original Research: no more than 4,000 words (excluding title page, abstract, references, tables, and figure legends), 50 references, and 6 figures/tables. Research Letter: 800 words, 5 references, 1 figure or table, no abstract.
+  - These limits are tighter than an archived 2022 version of the same page (5,000 words, 8 figures/tables), so ignore older copies.
+  - Structured abstract: the article-types page says 300 words, the manuscript-preparation page 350. Write to 300.
+  - A first Original Research submission need not follow journal format; other article types must meet their limits from the start. The editors do not answer presubmission inquiries for Original Research, but do for State of the Art and Frame of Reference pieces.
+  - A clinical trial must be registered before patient enrollment or it will not be considered. Papers that do well in review may get a separate statistical review.
+  - Hybrid; the AHA lists a USD 5,400 article charge for its hybrid journals under either CC BY or CC BY-NC-ND, a 20% discount for AHA members, and no author fee under copyright transfer (search rendering of https://www.ahajournals.org/open-access-information).
+- Re-check article-type classification on the live page ("Clinical Perspective" is a section within an original-research paper, not an article type).
 - Confirm trial or study registration (ClinicalTrials.gov or equivalent), ethics/IRB/consent documentation, and the data-sharing/availability statement.
 - Verify the applicable reporting guideline and upload the completed checklist (CONSORT, STROBE, PRISMA, ARRIVE, TRIPOD, or equivalent).
 - Confirm competing-interests, funding disclosures, and AHA conflict-of-interest policy compliance for all authors.
@@ -62,7 +70,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The framing positions the paper against landmark Circulation-published trials or statements in this disease area.
 - [ ] The applicable reporting guideline checklist is complete, and registration/consent documents are ready for upload.
 - [ ] Human translational relevance is explicitly demonstrated, not implied, for any mechanistic paper.
-- [ ] Central illustration or graphical abstract is prepared per AHA graphical standards.
+- [ ] The Clinical Perspective section ("What is new?" / "What are the clinical implications?") is drafted within its word limits.
 
 ## Common desk-reject triggers
 
@@ -77,7 +85,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - A cardiovascular RCT or clinical trial primarily relevant to ACC device/intervention guidelines → `journal-of-the-american-college-of-cardiology` (JACC), which has a stronger interventional cardiology and device culture.
 - A European-led multinational trial aligned with ESC guidelines → `european-heart-journal` (EHJ), the ESC flagship.
 - A cardiovascular mechanism study with strong molecular biology (genetic mouse models, single-cell genomics) but limited clinical translation → `nature-medicine` or `journal-of-clinical-investigation`.
-- A general cardiology clinical trial not clearing Circulation's significance bar → JACC Cardiovascular Interventions, JACC Heart Failure, or Circulation subspecialty journals (Heart Rhythm, Circulation: Heart Failure).
+- A general cardiology clinical trial not clearing Circulation's significance bar → JACC Cardiovascular Interventions, JACC Heart Failure, or the AHA subspecialty journals (Circulation: Arrhythmia and Electrophysiology, Circulation: Heart Failure).
 
 ## Output format
 

@@ -15,19 +15,31 @@ before advising.
 - **De-anonymize completely (if you submitted double-blind):** restore the author block,
   affiliations, ORCIDs, acknowledgements, funding, and the real **system, tool, and repository
   names** the anonymization hid.
-- **Apply the final format:** the VGTC / TVCG-conference template within the page budget (9 pages of
-  content + up to 2 reference/acknowledgement pages), with the camera-ready allowances the
+- **Apply the final format:** the TVCG Journal Track template within the page budget (9 pages of
+  content + up to 2 further pages for references, Supplemental Materials Index, figure credits,
+  acknowledgements, and the optional author contribution statement), with the camera-ready allowances the
   acceptance letter states.
 - **Complete TVCG journal metadata:** title/abstract, author order, ORCIDs, IEEE keywords / index
   terms, and the DOI-bearing citation once assigned. Journal metadata errors are harder to fix after
   publication than conference ones.
 - **Integrate the second-round required changes** faithfully — without strengthening claims beyond
   what the reviewers evaluated.
+- **Restore the sections hidden at review (VIS 2027):** acknowledgements — including the **AI-use
+  statement IEEE requires there** if AI was used beyond editing; VIS suggests "AI was used in the
+  creation of this paper, see the Supplemental materials for more information." — and, if you want one,
+  the author contribution statement (human authors only; a 2027 pilot). Both must fit the two extra
+  pages.
+- **Human-participant papers:** the IRB/ethics approval or exemption and the consent statement are
+  checked on every accepted paper; replace the anonymized wording with the real board and number.
+- **Decide on review publishing:** a checkbox at final submission; reviews appear on OSF only if every
+  reviewer agrees too.
 - **Permanentize open materials:** replace every anonymized code/data/video link with a public,
   licensed, archival location (OSF, Zenodo, a tagged release), and make the paper point at it.
-- **Complete the Open Practices form** (preprint, preregistration, open data/code, supplemental
-  disclosures) that accepted authors fill in at camera-ready.
-- **Confirm presentation obligations;** at least one author presents at the conference.
+- **Work through the Open Practices checklist:** Plan S compliance if your funder requires it, plus
+  the recommended open-access preprint and long-term archive for supplemental material. The VIS 2027
+  page does not ask about preregistration; cite yours in the paper.
+- **Confirm presentation obligations;** one author registers as a speaker and presents (Chicago, 7-12
+  November 2027). The guidelines leave the presentation modality to be finalized closer to the date.
 
 ## De-anonymization sweep
 
@@ -43,9 +55,10 @@ before advising.
 ## TVCG production checks
 
 ```text
-[Template]   VGTC / TVCG-conference template, current revision; no manual margin/font edits
+[Template]   TVCG Journal Track template, current release; no manual margin/font edits
 [Metadata]   title, abstract, authors+ORCID, IEEE keywords/index terms entered and matching PDF
-[References] complete, consistent; DOIs where available; within the 2-page reference allowance
+[References] complete, consistent; hyperlinked DOI on every entry that has one (required in 2027);
+             paper within 11 pages overall
 [Figures]    vector where possible; readable in print and grayscale; CVD-safe palettes; captions self-contained
 [Rights]     IEEE copyright/eCF form completed; correct rights statement on the first page
 [Links]      every open-materials and video link resolves from a logged-out browser
@@ -70,8 +83,8 @@ archive must be the exact, runnable version the paper describes.
 
 ## Hedged logistics
 
-- Page allowances, metadata fields, the IEEE rights-form mechanics, and exact camera-ready dates
-  change each cycle; confirm against the decision email and current TVCG instructions rather than a
+- The VIS 2027 camera-ready copy is due **8 August 2027, 23:59 AoE**. Page
+  allowances, metadata fields, and IEEE rights-form mechanics change each cycle; confirm against the decision email and current TVCG instructions rather than a
   prior year.
 
 ## Output format

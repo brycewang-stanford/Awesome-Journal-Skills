@@ -74,7 +74,23 @@ the live Environment International submission guidance.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite the
   current Environment International page you checked.
-- Search the live site for "Environment International guide for authors" and follow the current Elsevier version.
+- Official author guidelines: <https://www.sciencedirect.com/journal/environment-international/publish/guide-for-authors>
+  (the live page refused automated reading on 2026-12-27, so the items below come from search renderings
+  of Elsevier pages on that date, plus an archive snapshot of 2024-01-22 where marked).
+- Verified essentials, as of 2026-12-27; confirm each on the live page:
+  - Research Papers: no word limit seen. Short Communications: about 3,000 words excluding references, with
+    at most 3 figures and tables and 15 references (the 2024 snapshot has the word count only).
+  - Abstract: at most 250 words in the current rendering; the 2024 snapshot said 300, with no limit for
+    systematic reviews.
+  - Systematic reviews and evidence maps have their own guidance notes and need a completed PRISMA 2020 or
+    ROSES form. Narrative reviews: list at least 5 of the corresponding author's relevant papers in the
+    cover letter.
+  - From the 2024 snapshot only: single-anonymized review; highlights mandatory; graphical abstract mandatory
+    for research papers, reviews and short communications, but it may be supplied at revision; contact the
+    Editors-in-Chief about a review topic before writing it.
+  - Fully open access: USD 5,030 / EUR 4,590 / GBP 4,030 before tax on
+    Elsevier's price list of 2 December 2026
+    (<https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx>).
 - Re-check article types, length, abstract, and graphical-abstract/highlights requirements.
 - Confirm reporting-guideline expectations (e.g., epidemiology checklists) and ethics/consent statements for human data.
 - Re-check data-availability, code, and any biomonitoring/cohort data-sharing expectations.
@@ -101,7 +117,7 @@ the live Environment International submission guidance.
 
 ## Re-routing decision
 
-- Public-health/policy framing and NIEHS-style remit dominant → `environmental-health-perspectives`.
+- Public-health/policy framing dominant → `environmental-health-perspectives`.
 - Contaminant sources/fate/ecological impact rather than human health → `environmental-pollution`.
 - Dietary-contaminant chemistry is the contribution → `food-chemistry`.
 - Broad sustainability/solutions framing → `nature-sustainability`.

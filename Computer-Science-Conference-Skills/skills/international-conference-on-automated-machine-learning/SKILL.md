@@ -40,8 +40,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   and the author can say why AutoML Conference reviewers are the primary audience, not merely
   a convenient deadline.
 - Closest roster neighbors to compare before final routing: `conference-on-machine-learning-and-
-  systems` (MLSys), `conference-on-lifelong-learning-agents` (CoLLAs), `conference-on-health-
-  inference-and-learning` (CHIL), `machine-learning-for-health` (ML4H). Break ties by
+  systems` (MLSys), `conference-on-lifelong-learning-agents` (CoLLAs), `international-
+  conference-on-machine-learning` (ICML). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   automl.cc.
 
@@ -75,9 +75,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://automl.cc/
+- Newest official call: https://2026.automl.cc/call-for-papers/ (read 2026-12-27); https://automl.cc/ still redirects to the 2026 site, and no 2027 call was found.
+- Verified for AutoML 2026 only (Ljubljana, September 28 - October 1, 2026, now past; papers were due May 14):
+  - Two archival tracks on equal footing: Methods, and ABCD (applications, benchmarks, challenges, datasets). Proceedings appear in PMLR.
+  - Up to 9 pages, excluding references, the submission checklist and supplemental material; one extra page at camera-ready.
+  - Methods is double-blind; ABCD is single-blind by default, with double-blind optional.
+  - **No rebuttal phase**; authors can appeal a rejection. Every submission also gets a reproducibility review, so code is requested with the paper.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: OpenReview for AutoML 2026, one group per track. Accepted papers and their anonymous reviews become public.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

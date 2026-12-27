@@ -39,18 +39,23 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - No imposed structural template beyond mathematical convention: introduction (context, precise statement of results, proof strategy), preliminaries, core proof sections, optional appendices.
 - The introduction should state main results precisely, explain significance to a broad mathematical audience, and outline key proof ideas — read first by referees and the editorial board.
-- LaTeX is standard; Duke University Press formatting conventions apply — re-check the current style file and reference style on the submission site.
+- LaTeX is standard: the journal asks for 11-point `amsart` (or equivalent) on US letter paper with default margins, without geometry-type packages, so that submission lengths can be compared.
 - References must be complete and correctly formatted; preprint citations should carry stable arXiv identifiers.
-- Length is set by mathematical necessity; there is no fixed page limit, but unnecessary length attracts scrutiny — concise, complete arguments are valued.
+- Length is set by mathematical necessity; the author instructions state no page limit, but unnecessary length attracts scrutiny — concise, complete arguments are valued.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Check the current Duke Mathematical Journal submission instructions on the Duke University Press site and re-verify the submission system and procedure.
-- Assign MSC primary and secondary classification codes.
+- Official author instructions: https://www.dukeupress.edu/duke-mathematical-journal#ForAuthors (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Submit a PDF through EditFlow at https://ef.msp.org/submit/duke.
+  - Abstract of at most 300 words, preferably inside the paper (French-language papers need English and French versions); running head of at most 50 characters; alt text for every figure.
+  - Read the journal's AI policy; it carries a disclosure requirement.
+  - No article processing charges; color is free online, with a fee only for essential color in print.
+- Assign 2020 MSC codes and mark primary and secondary.
 - Post to arXiv (or confirm prior posting) with the identifier ready for correspondence.
-- Prepare a cover letter stating the main result, its significance, and suggested/excluded referees with conflicts noted.
-- Confirm all co-authors have approved the submission and re-check any current fee/open-access arrangements.
+- A cover letter is not on the journal's list of submission items; if you add one, keep it to the main result, its significance, and any referee conflicts.
+- Confirm all co-authors have approved the submission.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -82,6 +87,6 @@ Result of exceptional, field-reshaping significance → `annals-of-mathematics`.
 [Topic tags] <2–3 MSC areas>
 [Method/evidence] <is the main result fully proved, novel, and of major significance?>
 [Top risk] <the single most likely reason for rejection — usually significance level>
-[Official items to re-check] <submission procedure / MSC codes / arXiv posting / cover letter / style file>
+[Official items to re-check] <EditFlow submission / MSC codes / abstract limit / amsart format / AI policy / alt text>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -1,6 +1,6 @@
 ---
 name: cjms-empirical-validation
-description: Use when designing the real-data validation of a 《中国管理科学》 (Chinese Journal of Management Science) manuscript — forecasting and financial-engineering strands: data provenance, rolling out-of-sample tests, benchmark batteries, and significance of improvement. Validates methods on data; simulation-based studies belong to cjms-numerical-experiments.
+description: "Use when designing the real-data validation of a 《中国管理科学》 (Chinese Journal of Management Science) manuscript — forecasting and financial-engineering strands: data provenance, rolling out-of-sample tests, benchmark batteries, and significance of improvement. Validates methods on data; simulation-based studies belong to cjms-numerical-experiments."
 ---
 
 # 实证与数据检验（cjms-empirical-validation）
@@ -53,6 +53,7 @@ description: Use when designing the real-data validation of a 《中国管理科
 ## 自检清单
 
 - [ ] 数据来源/频率/区间/缺失处理可复现，关键变量有描述统计
+- [ ] 直接支撑结论的数据能否共享已判断清楚：本刊要求投稿即附数据可用性声明，录用阶段提交数据（见 `cjms-submission`）；购买的 Wind/CSMAR 等数据先查授权条款，不能共享的在声明中写原因
 - [ ] 样本外方案预先声明，滚动细节（窗长、步长、再估计）完整
 - [ ] 基准电池三层齐全，含最强近敌
 - [ ] 改进的统计显著性（DM/MCS 或子区间一致性）已报告

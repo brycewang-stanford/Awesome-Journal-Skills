@@ -38,8 +38,9 @@ submitting, re-check the live Environmental Pollution submission guidance.
   biomagnification, and toxicity.
 - Ecotoxicology and ecological impact of contamination at organism, population, community, or
   ecosystem level, with mechanistic or effect evidence.
-- Human-exposure-relevant contamination when the environmental contamination process is
-  central (the health endpoint is supportive, not the whole study).
+- Human exposure to pollutants and the resulting health risks, including epidemiological and
+  toxicological evidence: this is a named section of the journal's scope, provided pollution stays at
+  the center of the study.
 - Remediation, mitigation, and pollution-control studies when contaminant behavior and
   effectiveness are quantitatively demonstrated.
 
@@ -68,14 +69,25 @@ submitting, re-check the live Environmental Pollution submission guidance.
   with QA/QC, dose-response, fate/transport results, effect endpoints), with method validation in SI.
 - Methods, data, and QA/QC must support reproducibility; follow the journal's data-availability
   expectations and any contamination-control reporting (notably for microplastics).
-- Graphical abstract and highlights are expected; re-check current specifications on the live guide.
+- Graphical abstract and highlights are both mandatory at submission; re-check current specifications on the live guide.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite the
   current Environmental Pollution page you checked.
-- Search the live site for "Environmental Pollution guide for authors" and follow the current Elsevier version.
+- Official author guidelines: https://www.sciencedirect.com/journal/environmental-pollution/publish/guide-for-authors (read 2026-12-27 through
+  search renderings of the page, because ScienceDirect refuses automated reads). A second check the same day
+  confirmed the scope and the APC but could not reopen the guide, so confirm the
+  guide's limits below on the live page.
+- Verified essentials, as of that date:
+  - Review: single anonymized, normally at least two reviewers after an editor screen.
+  - Research papers: at most 8,000 words including abstract, figures, and tables but not references;
+    small tables/figures count as 300 words each, large ones 600 or more; at most nine display items
+    in the main text. Short Communications: 3,000 words.
+  - Abstract: the guide states both 250 and 300 words in different places; stay within 250. Highlights
+    (3-5 bullets, 85 characters each) and a graphical abstract are both mandatory at submission.
+  - Fees: hybrid; optional open-access APC USD 4,120 excluding tax (Elsevier price list dated 2026-12-02).
 - Re-check article types, length, abstract, and graphical-abstract/highlights requirements.
 - Confirm QA/QC and contamination-control reporting expectations (e.g., blanks, recovery, microplastics protocols).
 - Re-check data-availability, raw-data deposition, and supplementary-data policy.
@@ -98,7 +110,7 @@ submitting, re-check the live Environmental Pollution submission guidance.
 - Ecotoxicology at unrealistic concentrations or without proper controls or dose-response.
 - Impact claims from correlation alone, with no mechanism or controlled comparison.
 - Single-site, single-time-point sampling presented as a general contamination conclusion.
-- Scope mismatch: a human-health epidemiology paper, or a pure analytical-method or remediation-engineering paper, with no pollution-impact contribution.
+- Scope mismatch: a health study in which pollution is not central, or a pure analytical-method or lab-only remediation paper with no pollution insight or field relevance.
 
 ## Re-routing decision
 

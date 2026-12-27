@@ -76,8 +76,19 @@ live Diabetologia author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and EASD/Springer
   anchors, then cite the current Diabetologia page you checked.
-- Search the live site for "Diabetologia EASD instructions for authors" and follow the
-  current version.
+- Official author guidelines: https://diabetologia-journal.org/for-authors-and-reviewers/instructions-to-authors/
+  (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Original article: 4,000 words, 50 references; Short communication: 1,500 words, about 10
+    references. Structured abstract (Aims/hypothesis, Methods, Results, Conclusions/interpretation)
+    with no word limit. Length and formatting rules are not enforced at first submission, but
+    overlength papers must be shortened later.
+  - Research in context (under 200 words) is required for original articles, short communications,
+    systematic reviews, and meta-analyses.
+  - Every submission needs the completed reporting checklist for its study type (the journal has its
+    own preclinical and human-islet checklists); AI use is disclosed in the manuscript and the cover letter.
+  - No submission fee or page charge; open access is optional. Presubmission enquiries are
+    not considered, and unsolicited narrative reviews are not routinely considered.
 - Re-check article types, abstract structure and research-in-context format, and
   word/figure/reference limits.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/ARRIVE),

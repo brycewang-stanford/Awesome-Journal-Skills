@@ -39,9 +39,11 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in recommender
   systems and the author can say why RecSys reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-symposium-on-user-interface-
-  software-and-technology` (UIST), `acm-symposium-on-operating-systems-principles` (SOSP).
-  Break ties by contribution type, evidence shape, reviewer community, and the current
+- Closest roster neighbors to compare before final routing:
+  `acm-sigir-conference-on-research-and-development-in-information-retrieval` (SIGIR),
+  `acm-international-conference-on-web-search-and-data-mining` (WSDM),
+  `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (KDD),
+  `acm-conference-on-intelligent-user-interfaces` (IUI). Break ties by contribution type, evidence shape, reviewer community, and the current
   official CFP from recsys.acm.org.
 
 ## RecSys-specific routing detail
@@ -52,15 +54,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Build the artifact or prototype far enough that the core design can be measured under realistic workloads.
-- Use appropriate baselines, sensitivity analyses, and workload characterization; systems reviewers look for hidden bottlenecks.
-- Separate engineering effort from research contribution: name the abstraction, mechanism, or tradeoff.
+- Match evidence to the claim: the 2027 call accepts theoretical analysis, simulation studies, offline evaluations, A/B tests, or controlled user experiments.
+- Tune baselines as carefully as the proposed method, and state the data split and candidate set so leakage can be checked.
+- Describe methods and procedures in enough detail for reproduction; the paper must be self-contained.
 - For RecSys, the evidence must support the venue-specific signature: a recommender paper with offline metrics, user or platform context, and leakage-aware evaluation.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- Start from a systems pain point and show why existing abstractions fail.
+- Start from a recommendation problem and show why existing approaches fail on it.
 - Use evaluation sections that answer research questions, not a tour of every benchmark run.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
@@ -68,9 +70,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://recsys.acm.org/
+- Official call for papers: https://recsys.acm.org/recsys27/call/ (21st RecSys, Honolulu, August 23-27, 2027; read 2026-12-27).
+- Verified for the RecSys 2027 Main Track only:
+  - Abstracts due April 1 and papers April 8, 2027 (AoE). The full ordered author list freezes at the abstract deadline.
+  - Long papers up to 8 pages, short papers up to 4, in two-column ACM `sigconf`; everything except references counts, appendices included.
+  - Mutually anonymous on EasyChair, at least three PC reviewers; a clarification of up to 500 characters may point out factual errors or misconceptions in the reviews but add no new material. Each submission must name one qualified co-author as a potential reviewer, or request an exemption if none qualifies.
+  - Human-subjects papers need a statement on regulatory review; AI used in the research goes in the methods section; one author presents in person. Without ACM Open coverage the APC is USD 500 (ACM/SIG members) or 750 (non-members).
+- For the full workflow install `recsys-skills`; its source map was last verified 2026-11-23, before this call appeared, so the 2027 call above wins where they differ.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the review workflow and portal: RecSys 2027 uses EasyChair; the Reproducibility, Industry, and other track rules for 2027 were not checked here.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -84,15 +92,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Toy implementation or microbenchmark-only evidence for a systems claim.
-- No comparison to mature systems or no explanation of deployment constraints.
-- Performance gains with unclear workload representativeness.
+- Out of scope, incomplete, or too little evidence for the main claims (named in the 2027 call).
+- Any content beyond the page limit other than references, or an altered template.
+- Undeclared conflicts with PC or SPC members, or repository links that reveal the authors.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving RecSys reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses RecSys's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses RecSys's bar, compare against `acm-sigir-conference-on-research-and-development-in-information-retrieval` / `acm-international-conference-on-web-search-and-data-mining` / `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` / `acm-conference-on-intelligent-user-interfaces`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

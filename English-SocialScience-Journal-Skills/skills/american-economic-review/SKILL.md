@@ -11,7 +11,7 @@ AER is the flagship general-interest journal of the American Economic Associatio
 
 A full lifecycle pack for AER ships separately as `AER-skills` (the `aer-*` skills). This profile is the quick fit / venue-selection layer; route into `aer-workflow` for step-by-step drafting and submission.
 
-This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site or the editorial-manager submission system.
+This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site or the ScholarOne submission system.
 
 ## When to trigger
 
@@ -38,14 +38,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction must, in its first pages, state the question, the contribution, the approach, and the headline result — and say explicitly why a non-specialist should care.
 - Make the marginal contribution non-overlapping: separate the theory/identification advance from the empirical finding from the policy reading.
-- AER uses an unstructured abstract, JEL codes, and a tightly disciplined main text with online appendices for everything secondary.
+- The abstract is capped at 100 words, and the AEA Style Guide (optional at submission, required once accepted) wants standard errors in parentheses and no significance asterisks. Keep the main text tightly disciplined; it must be self-contained, with nonessential material in a Supplemental Appendix.
 - Exhibits are expected to be self-contained and publication-clean; the headline result should be legible from one table or figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "American Economic Review submission guidelines" and the AEA "Data and Code Availability Policy" and follow the current versions.
-- Re-check submission fee, formatting, abstract/JEL requirements, anonymization expectations, and figure/table standards on the editorial-manager system.
+- Official author guidelines: https://www.aeaweb.org/journals/aer/submissions (read 2026-12-27).
+- Data and code policy: https://www.aeaweb.org/journals/data/data-code-policy.
+- Verified essentials, as of that date:
+  - Every manuscript must be anonymized, because the AEA is running a three-year trial of author-anonymized review: title and abstract on page 1, with names, affiliations, and acknowledgements in a separate "title page" PDF. The editorial-policy page still describes single-blind review.
+  - Abstract at most 100 words. Strongly recommended maximum of 40 pages at 11-point or 45 pages at 12-point (1.5 spacing, 1-inch margins), including figures, tables, references, and appendices.
+  - Submission fee: AEA members USD 200 / 100 / 0, nonmembers USD 300 / 200 / 0 (high- / middle- / low-income country), with 50 percent refunded if rejected without review; USD 15 per typeset page on publication.
+  - A Disclosure Statement PDF from each author, or the paper is not reviewed. AI use is described at submission; field experiments need an AEA RCT Registry number.
+- For the full workflow install `aer-skills`.
+- Re-check the fee tier, anonymization rules, and exhibit standards. The AEA pages read do not mention JEL codes; the ScholarOne form may still ask for them. AER does not review papers it has already rejected.
 - Re-check the current data/code deposit and verification workflow (openICPSR / AEA Data Editor) — this is enforced before acceptance.
 - If the live official instructions conflict with this skill, the official instructions win.
 

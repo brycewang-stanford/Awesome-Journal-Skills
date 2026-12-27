@@ -19,9 +19,14 @@ is that VIS gives repairable papers a genuine revise-and-review cycle within the
   **Area Paper Chairs**; **Overall Paper Chairs** keep decisions consistent across areas.
 - Each paper gets **at least three reviewers**: a **primary** and a **secondary** (both program
   committee members) plus **one external** expert invited by the secondary. Since VIS 2025 the
-  primary may also invite an optional **junior reviewer** (renamed from "student reviewer" in 2026)
-  — a fourth, advisory voice, not a replacement. In 2026 authors may suggest 1-3 external
-  reviewers, which the secondary may consider but is not bound by.
+  primary may also invite an optional **junior reviewer** — a fourth, advisory voice, not a
+  replacement. Authors may suggest 1-3 external reviewers, which the secondary may consider but is
+  not bound by, and VIS 2027 encourages each paper to volunteer one of its own authors as a reviewer
+  for other papers.
+- **Desk rejection** comes before review: out of scope, language too poor to follow, off-format,
+  obviously below standard, or — new in 2027 — missing a substantial number of DOIs.
+- Reviewers may not put a submission through a **public AI platform**; the VIS 2027 review
+  instructions count cloud-hosted LLMs as public even with a paid subscription.
 - Reviewers weigh scientific quality and novelty, potential impact, whether the evidence supports
   the claims, appropriateness of methodology, and the soundness of the research process. Approved
   reviews are published only if **the authors opt in at camera-ready and every reviewer on the
@@ -33,17 +38,24 @@ is that VIS gives repairable papers a genuine revise-and-review cycle within the
 
 ```text
 Phase 1: submission -> reviews -> reviewer discussion -> first-round decision
-         decisions: Accept  |  Conditional Accept (revise)  |  Reject
+         decisions: usually Conditional Accept (revise)  |  Reject
+         (a plain Accept at this stage is not the normal outcome)
 Phase 2 (only for Conditional Accept): revised paper + summary of changes ->
-         re-review by the SAME reviewers against the required changes ->
+         the PRIMARY checks the required changes (secondary consulted if in doubt) ->
          final Accept / Reject
 ```
 
 A **conditional accept** is not a soft accept — the second round is real, and only papers that
 actually make the required changes are accepted. Treat it like a journal major-revision with a hard
-window: in VIS 2026 the first-round notification came on **6 June 2026**, the second-round paper was
-due **1 July 2026**, and final notification followed on **15 July 2026** — under four weeks to
-revise. Double-blind applies only to the first cycle; the second-round version is single-blind.
+window. Who checks it: the VIS 2027 review instructions say that in most cases the **primary** decides
+alone whether the revision is acceptable, discussing with the secondary when in doubt; they also call
+rejection at this stage relatively rare. Write the summary of changes for that one reader. In VIS 2027
+the first-round notification is **6 June 2027**, the second-round paper is due
+**1 July 2027** (23:59 AoE), and final notification follows on **15 July 2027** — under four weeks to
+revise. The review instructions call it a *minor revision*: reviewers are told to ask for changes
+that fit about four weeks. The published VIS 2027 calendar — reviewing 5 April - 8 May, reviewer
+discussion 9-15 May, decisions 16 May - 6 June, second-round reviewing 2-14 July — contains **no
+author response before the first-round decision**. Double-blind applies only to the first cycle; the second-round version is single-blind.
 
 ## Reading a first-round decision
 
@@ -84,10 +96,11 @@ skimmed.
 ## Where author leverage actually exists
 
 ```text
-[Before submission]  primary-area + keyword choice -> Area Chair + reviewer pool   (largest lever)
-[First-round reviews] factual corrections, clarifying misreadings, pointing to evidence already present
-[Conditional accept]  the strongest lever: a revised paper + summary-of-changes re-read by the
-                      same reviewers against the required changes
+[Before submission]  primary-area + descriptor choice -> Area Chair + reviewer pool   (largest lever)
+[First round]        none scheduled in VIS 2027: no author response before the decision, so the
+                      submitted paper must pre-empt the misreadings itself
+[Conditional accept]  the strongest lever: a revised paper + summary-of-changes checked by the
+                      primary reviewer against the required changes
 [After reject]        no appeal; reroute to a sibling venue or the TVCG journal track
 ```
 
@@ -111,7 +124,7 @@ changes as the scored contract for phase two.
   revision window like a deadline.
 - **Treating the response as a debate** — the reviewer discussion decides; your revised paper, not
   your prose, carries the argument.
-- **Assuming a CVPR-style single rebuttal** — VIS's revision round is a full re-review, not a
+- **Assuming a CVPR-style single rebuttal** — VIS's revision round checks a revised paper, not a
   one-shot reply.
 - **Projecting a pre-unification track model** — one area-routed process, not three conferences.
 

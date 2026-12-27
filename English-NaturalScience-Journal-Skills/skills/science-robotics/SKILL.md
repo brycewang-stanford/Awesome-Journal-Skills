@@ -40,7 +40,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - AAAS format: Research Article format with abstract, introduction, results, discussion, materials and methods; re-check current Science Robotics specific requirements.
 - The abstract and introduction must establish broad significance: what barrier in robotics or in the broader science/society this work removes.
-- The structured abstract (if required by current instructions) should be drafted; check current AAAS requirements for this venue.
+- Research Articles run Abstract, Introduction, Results, Discussion, Materials and Methods. Word (.docx) is the preferred format; a LaTeX template exists for papers that cannot be converted.
 - Video supplementary material is expected for experimental results; the editorial office reviews video evidence alongside text claims.
 - Main text figures should demonstrate the system in action; schematics, performance plots, and comparison tables should be integrated logically.
 - Supplementary Materials carry extended methods, fabrication protocols, additional experimental data, and video captions.
@@ -48,9 +48,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live AAAS site for "Science Robotics information for authors" and follow the current version.
-- Re-check article type (Research Article, Review, Research Resource, Focus, Perspective), length, and figure limits.
-- Prepare supplementary video(s) meeting current format and size requirements; include video captions.
+- Official author guidelines: https://www.science.org/content/page/science-robotics-information-authors (the live site refuses automated reads; read 2026-12-27 from the archive snapshot of 2025-05-23).
+- Verified essentials, as of that snapshot (over a year old, so confirm them live):
+  - Research Article: up to 8,000 words excluding references, up to 8 figures, tables, and/or movies; title up to 125 characters.
+  - Abstract: one paragraph, up to 250 words and ideally closer to 200, plus a one-sentence summary. This comes from an older page (https://www.science.org/content/page/scirobotics-instructions-research-articles, archive snapshot of 2021-10-22), which also gives a 100-character title limit, so confirm both limits live.
+  - Reviews, Viewpoints, and Research Resources are by editor invitation; send a presubmission inquiry for a Review or Viewpoint. Focus articles are capped at 1,000 words.
+  - Papers sent out get at least two outside referees, whose identities are not released.
+  - Video: mp4 preferred (h.264 .mov accepted), captions required; auxiliary files limited to 10 files and 25 MB in total.
+  - Fees: not stated on the pages read.
+- AI use, Science family policy (https://www.science.org/content/page/science-journals-editorial-policies, read 2026-12-27 from the archive snapshot of 2026-03-03): AI tools cannot be authors; declare use in the cover letter and in the methods or acknowledgments section; AI-generated images and other multimedia need explicit editor permission. That page links separate AI usage guidelines, not read; check them.
 - Confirm data availability statement and any requirements for hardware design files or code.
 - Complete AAAS ethics, competing-interest, and author-contribution disclosures.
 - Check AI-use disclosure requirements.
@@ -68,7 +74,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Common desk-reject triggers
 
 - Incremental improvement on an existing robotic system without a novel capability or conceptual advance.
-- Primary evidence from simulation alone, with no physical demonstration or compelling argument for why physical results are unnecessary.
+- Primary evidence from simulation alone, with no physical demonstration or compelling argument for why physical results are unnecessary (theoretical advances and software are within the stated scope, but need that argument).
 - Performance claims not supported by repeated trials and statistical characterization.
 - Missing or low-quality supplementary video for experimental claims.
 - Narrow technical robotics contribution without articulated broader significance beyond the immediate sub-community.

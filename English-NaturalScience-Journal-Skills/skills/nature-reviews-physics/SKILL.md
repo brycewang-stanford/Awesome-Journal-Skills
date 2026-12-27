@@ -39,16 +39,21 @@ Nature Reviews Physics is a Springer Nature review journal publishing authoritat
 - Nature Reviews articles follow a commissioned house structure with editor-developed display items; length and section format are set in consultation with the editors.
 - Writing must be accessible across physics: jargon is defined, and each section builds intuition before technical detail.
 - Display items (schematics, conceptual figures, summary boxes, tables) are central and professionally redrawn by the journal's art team from author sketches.
-- Abstracts and key-point summaries orient a broad reader quickly; an outlook/future-directions section is expected.
+- An unstructured abstract and 4–6 key points (required for Reviews at this title) orient a broad reader quickly; an outlook/future-directions section is expected.
 - Citations are comprehensive but curated to the most important and current literature, not exhaustive.
 - The narrative argues a clear organizing thesis about the field's structure and trajectory.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Reviews Physics for authors" and follow the current Springer Nature version.
+- Official author guidelines: https://www.nature.com/natrevphys/for-authors, with https://www.nature.com/natrevphys/for-authors/preparing-your-submission (types, proposals, publishing model) and https://www.nature.com/natrevphys/content (limits). nature.com returned HTTP 503 on 2026-12-27, so the pages below were read that day as archive snapshots.
+- Verified essentials (content types, snapshot 2024-03-04, the newest usable one; preparing-your-submission, snapshot 2025-04-08):
+  - Review: about 5,000–6,000 words, typically 7 display items, up to 150 references. Perspective: up to 4,500 words, 5 display items, about 100 references. Roadmap: about 6,000–8,000 words, 7 display items, up to 100 references, written by a panel of experts. Technical Review: about 5,000–6,000 words, 8 display items, 150 references (the newer family format guide linked below caps Technical Reviews at 7 display items, so confirm with the editor). Expert Recommendation: 1,500–2,000 words. Comment: up to 1,300 words.
+  - Route: most content is commissioned, but proposals are welcome, sent through the online submission system as a synopsis with a 200-word abstract, a brief description of the main sections, key references, and the author list with affiliations. Nature Reviews titles do not publish original research, case studies, meta-analyses, or systematic reviews.
+  - Key points: 4–6 bullets of up to 30 words, required for Reviews in Nat. Rev. Phys. (https://www.nature.com/documents/natrev-articleformatguide-review.pdf, snapshot 2026-11-05).
+  - Fees: subscription route only, with no immediate gold open access option and no publication fee.
 - Re-check the presubmission-enquiry / proposal process and whether the intended article type is commissioned or accepts unsolicited proposals.
-- Re-check article-type definitions (Review, Perspective, Roadmap, Comment), display-item conventions, and length expectations.
+- Re-check article-type definitions (Review, Perspective, Roadmap, Technical Review, Expert Recommendation, Comment), display-item conventions, and length expectations.
 - Re-check competing-interests, funding, and AI-use disclosure requirements, and figure-permission/redrawing policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 

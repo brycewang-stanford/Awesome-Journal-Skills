@@ -38,7 +38,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- Science Signaling uses Science-family formats: Research Articles and shorter Research Resources/Reports, plus commissioned Reviews — re-check current article types and limits on the live site.
+- Primary research appears as Research Articles or as Research Resources, which the editors select from Research Article submissions for nonhypothesis-driven work (validated tools, techniques, databases, data sets). Reviews and Focuses are mostly solicited; Viewpoints and Protocols are no longer published.
 - The abstract and introduction must state the signaling question and the advance concisely for a broad cell-biology readership; mechanism, not phenomenology, is foregrounded.
 - Figures must carry mechanism: pathway diagrams, quantified perturbation experiments, and network/dynamics panels; each panel must justify its inclusion.
 - Methods and supplementary data (additional validations, full datasets, model details) are provided as Supplementary Materials; the main text develops the mechanistic argument.
@@ -48,7 +48,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Science Signaling author guidelines" and follow the current AAAS version, including article-type word/figure limits.
+- Official author guidelines: https://www.science.org/content/page/science-signaling-information-authors (the live site refuses automated reads; read 2026-12-27 from the archive snapshot of 2025-07-02) and https://www.science.org/content/page/signaling-instructions-research-articles-initial-submission (archive snapshot of 2023-01-23).
+- Verified essentials, as of those snapshots (old, so confirm them live):
+  - Abstract up to 250 words, no citations; title up to 135 characters; one-sentence summary required. No main-text word or figure limit appears on the pages read.
+  - Every data panel needs its N in the legend; quantified data need at least 3 independent biological replicates.
+  - No presubmission inquiries: submit the full manuscript. Editors and the Board of Reviewing Editors screen before external review.
+  - Fees: figure processing fees, for both color and black-and-white figures, are charged for Research Articles; the amount is not given. There is no charge for evaluation (2023 snapshot).
+- AI use, Science family policy (https://www.science.org/content/page/science-journals-editorial-policies, read 2026-12-27 from the archive snapshot of 2026-03-03): AI tools cannot be authors; declare use in the cover letter and in the methods or acknowledgments section; AI-generated images and other multimedia need explicit editor permission. That page links separate AI usage guidelines, not read; check them.
 - Re-check data-availability and code-availability requirements; confirm accepted repositories (GEO/PRIDE/etc.) and model/code deposition expectations.
 - Re-check reagent, antibody-validation, and statistics-reporting requirements (Science family checklists).
 - Re-check competing-interests, funding, ethics/IRB/IACUC approvals, and AI-use disclosure; confirm preprint policy (bioRxiv posting is generally compatible).

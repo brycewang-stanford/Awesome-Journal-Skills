@@ -11,7 +11,7 @@
 
 [English](README.md) | 简体中文
 
-面向 **《经济学(季刊)》(China Economic Quarterly, CEQ)** 投稿的 agent skill 集合——北京大学中国经济研究中心（CCER，今国家发展研究院 NSD）主办，是国内**最贴近国际主流经济学范式**的中文刊（2001 年创办；自 2021 年起全年六期；ISSN 2095-1086；CN 11-6010/F）。
+面向 **《经济学(季刊)》(China Economic Quarterly, CEQ)** 投稿的 agent skill 集合——教育部主管、北京大学主办，由北京大学中国经济研究中心（CCER，今国家发展研究院 NSD）创办，是国内**最贴近国际主流经济学范式**的中文刊（2001 年创刊；双月刊，2021 年起全年六期；ISSN 2095-1086；CN 11-6010/F）。
 
 本包**有观点**：不是通用计量工具箱，而是围绕该刊的核心门槛——**可信识别 + 国际可对话优先于一切**——专门构建。CEQ 是国内经济学刊中**对方法规范性要求最高、对政策口号容忍度最低**的一家。
 
@@ -33,6 +33,7 @@ CEQ 的约束与同门经济学刊（经济研究 / 中国工业经济 / 金融�
 | 图表 | 图优于表（事件研究/bin-scatter） | 只放表会低估设计价值 |
 | 摘要 | 英文摘要 ≤ 100 词，须让 field 同行读懂 | 很多读者只读英文摘要+图 |
 | 引用 | 正文作者—年份**页内夹注**、3 个 JEL 号 | 脚注式引用不合体例 |
+| AI 披露 | 须填写官网 AI 工具使用情况说明表（2026-03-26） | 独立表格，编委会和审稿人可见，不随文发表；提交时点与渠道官网未写 |
 
 ---
 
@@ -75,4 +76,4 @@ mkdir -p ~/.codex/skills && cp -R skills/ceq-* ~/.codex/skills/
 
 ---
 
-> 编辑政策与刊期会变（刊名虽为"季刊"，但自 2021 年起全年六期）。请把这些 skill 当作有观点的启发式，而非官方政策——投稿前务必对照 [nsd.pku.edu.cn/cbw/jjxjk](https://www.nsd.pku.edu.cn/cbw/jjxjk/index.htm) 最新《投稿须知》与 [`resources/journal-profile.md`](resources/journal-profile.md) 核实。
+> 编辑政策与刊期会变（刊名虽为"季刊"，现为双月刊，2021 年起全年六期）。请把这些 skill 当作有观点的启发式，而非官方政策——投稿前务必对照 [nsd.pku.edu.cn/cbw/jjxjk](https://www.nsd.pku.edu.cn/cbw/jjxjk/index.htm) 最新《投稿须知》与 [`resources/journal-profile.md`](resources/journal-profile.md) 核实。

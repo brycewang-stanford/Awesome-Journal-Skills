@@ -79,11 +79,23 @@ submission guidance.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Nature Portfolio anchors, then
   cite the current Communications Earth & Environment page you checked.
-- Search the live site for "Communications Earth & Environment submission guidelines" and
-  follow the current version.
+- Official author guidelines: <https://www.nature.com/commsenv/submit/submission-guidelines>; limits by
+  type: <https://www.nature.com/commsenv/submit/content-types> (nature.com returned an error to automated
+  reading on 2026-12-27, so the items below come from search renderings of these pages on that date).
+- Essentials, as of 2026-12-27, seen only in search renderings unless marked; confirm each on the live page:
+  - Articles: about 5,000 words of main text recommended, excluding Methods; up to 10 figures or tables;
+    about 70 references; title of 15 words or fewer. The Article abstract limit was unclear in the
+    renderings (150 words, or a range of 150-250), so aim for 150 and check.
+  - A Data Availability section is required.
+  - Transparent peer review: reviewer comments and author rebuttals are published with each paper
+    (Nature Portfolio's peer-review policy, <https://www.nature.com/neuro/editorial-policies/peer-review>,
+    archive snapshot of 2025-10-27, names this journal as applying it to all published articles).
+    Reviewers are named only if they agree.
+  - Open access, with a charge on acceptance: the journal's fees page showed GBP 2,890 / USD 3,690 /
+    EUR 3,190 before tax; an older page on the same site shows less.
 - Re-check article types, abstract/format expectations, the reporting summary, and the
   data/code-availability policy.
-- Confirm open-access terms, licensing, and any transparent-peer-review options.
+- Confirm open-access terms and licensing, and tell co-authors that review reports are published.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions
   win.

@@ -5,7 +5,7 @@ description: Use when drafting a COLT (Conference on Learning Theory) rebuttal a
 
 # COLT Author Response
 
-Use this after COLT reviews arrive. The COLT 2027 CFP (checked 2026-11-23) states that
+Use this after COLT reviews arrive. The COLT 2027 CFP (checked 2026-12-27) states that
 initial reviews are sent to authors before final decisions and that authors get an
 opportunity to address issues raised — a rebuttal phase expected March 29 to April 2,
 2027 (COLT 2026 ran it through CMT: reviews April 3, responses due April 10).
@@ -78,6 +78,12 @@ R_T = O(D sqrt(T log K)) in Theorem 2 itself rather than in the proof.
 
 Four sentences, one display, an exact pointer, one concrete promised edit — the whole
 anatomy of a COLT rebuttal thread.
+
+## If a reviewer questions your AI usage section
+
+COLT 2027 asks authors to declare LLM use and says acceptance decisions will not be based on
+its extent. Answer such a comment with facts (which step, which model, how a human checked
+it), then return to the mathematics: responsibility for the proof is yours either way.
 
 ## Rebuttal anti-patterns theorists punish
 

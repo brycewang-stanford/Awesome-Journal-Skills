@@ -70,8 +70,8 @@ Management author instructions and data policy.
 - Figures and tables should be quantitative and load-bearing: stand/structure data,
   treatment contrasts, disturbance or recovery trajectories, and model–observation
   comparisons.
-- A highlights list and a structured or graphical abstract are commonly expected — re-check
-  current requirements on the live guide.
+- A highlights list is required; a graphical abstract is optional. Re-check current
+  requirements on the live guide.
 - Study-area description, sampling design, and data-availability statements must let a
   reader assess representativeness and reproduce the core analysis.
 
@@ -80,8 +80,22 @@ Management author instructions and data policy.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite the
   current Forest Ecology and Management page you checked.
-- Search the live site for "Forest Ecology and Management guide for authors" and follow the
-  current Elsevier version.
+- Official author guidelines: https://www.sciencedirect.com/journal/forest-ecology-and-management/publish/guide-for-authors (read 2026-12-27 through
+  search renderings of the page, because ScienceDirect refuses automated reads). A second check the same day
+  confirmed the scope, the three review formats, and the APC but could not reopen the guide, so confirm the
+  guide's limits below on the live page.
+- Verified essentials, as of that date:
+  - Review: single anonymized, normally at least two reviewers after an editor screen.
+  - No limit on word count or number of figures for regular papers, but concise writing is requested;
+    double-spaced with consecutive line numbers.
+  - Abstract at most 250 words; highlights (3-5 bullets, 85 characters each) required as a separate
+    file; a graphical abstract is optional.
+  - Reviews come as regular, Mini, or Tamm Reviews; the journal page asks authors to discuss any review
+    with an editor first, and the guide describes Tamm Reviews as invited. The journal also takes
+    Perspectives and Correspondence.
+  - Fees: hybrid; optional open-access APC USD 3,380 excluding tax (Elsevier price list dated 2026-12-02).
+- The journal page (https://shop.elsevier.com/journals/forest-ecology-and-management/0378-1127, read
+  2026-12-27) asks for clear ecology-management links and a population of interest beyond single sites.
 - Re-check article types, highlights/abstract format, and word/figure expectations.
 - Confirm the data-availability/research-data policy and any field-permit or protected-area
   approvals needed for sampling.

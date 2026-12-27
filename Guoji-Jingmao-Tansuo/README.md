@@ -12,9 +12,9 @@
 | **创刊** | 1985 |
 | **ISSN** | 1002-0594 · CN 44-1302/F |
 | **周期** | 月刊 |
-| **收录/地位** | CSSCI（含扩展版）· 北大中文核心 |
-| **官网** | [gjjmts.cn](http://gjjmts.cn/) |
-| **核验日期** | 2026-06-17 |
+| **收录/地位** | CSSCI · 北大中文核心 |
+| **官网** | [gjts.cbpt.cnki.net](https://gjts.cbpt.cnki.net/) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`international-economics-and-trade-research`](../Chinese-SocialScience-Journal-Skills/skills/international-economics-and-trade-research/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

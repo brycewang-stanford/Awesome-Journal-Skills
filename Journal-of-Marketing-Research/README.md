@@ -14,7 +14,7 @@
 | **Frequency** | Bimonthly |
 | **Standing** | FT50 · UTD24 |
 | **Official** | [ama.org](https://www.ama.org/journal-of-marketing-research/) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-marketing-research`](../English-SocialScience-Journal-Skills/skills/journal-of-marketing-research/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

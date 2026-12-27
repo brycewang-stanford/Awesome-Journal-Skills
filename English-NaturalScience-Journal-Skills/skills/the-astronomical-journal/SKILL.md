@@ -7,7 +7,7 @@ description: Use when targeting The Astronomical Journal (AJ) or deciding whethe
 
 ## Journal positioning
 
-AJ is published by IOP Publishing on behalf of the American Astronomical Society (AAS) and is, with The Astrophysical Journal (ApJ), one of the two AAS research journals. Its defining character is an observational and data-centric scope that is broader on the empirical side than its sister ApJ: AJ is the natural home for surveys, catalogs, instrumentation and observing-technique papers, solar-system studies, and exoplanet detection and characterization — work where the measurement, the data product, and the methodology are the primary contribution. Where ApJ leans toward astrophysical interpretation and theory, AJ leans toward the observations and the data themselves, though the two overlap substantially. AJ rewards careful, well-calibrated measurements with complete documentation of methods and uncertainties, and shares the AAS journals' strong norms on machine-readable data tables and open data. Readership is the international astronomy community via the AAS journals. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AAS/AJ site.
+AJ is published by IOP Publishing on behalf of the American Astronomical Society (AAS) and is one of five refereed AAS journals, with The Astrophysical Journal (ApJ), its Letters (ApJL) and Supplement Series (ApJS), and The Planetary Science Journal (PSJ). Its defining character is an observational and data-centric scope that is broader on the empirical side than its sister ApJ: AJ is the natural home for surveys, catalogs, instrumentation and observing-technique papers, solar-system studies, and exoplanet detection and characterization — work where the measurement, the data product, and the methodology are the primary contribution. Where ApJ leans toward astrophysical interpretation and theory, AJ leans toward the observations and the data themselves, though the two overlap substantially. AJ rewards careful, well-calibrated measurements with complete documentation of methods and uncertainties, and shares the AAS journals' strong norms on machine-readable data tables and open data. Readership is the international astronomy community via the AAS journals. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AAS/AJ site.
 
 ## When to trigger
 
@@ -36,17 +36,21 @@ AJ is published by IOP Publishing on behalf of the American Astronomical Society
 
 ## Structure & house style
 
-- AJ uses the AAS AASTeX LaTeX class (`aastex`); manuscripts follow standard structure (Introduction, Observations/Data, Methods/Reduction, Results, Discussion, Conclusions) with appendices for technical material.
-- There is no rigid hard length limit, but papers should be appropriately concise; the AAS publishes a single combined article type rather than a separate Letters format.
+- The AAS AASTeX LaTeX class (`aastex`) is strongly encouraged, and Word is also accepted; manuscripts follow standard structure (Introduction, Observations/Data, Methods/Reduction, Results, Discussion, Conclusions) with appendices for technical material.
+- No main-text limit is stated for AJ, but charges rise with length. AJ has no Letters section; short, high-impact AAS results go to ApJL.
 - Data tables intended for community use must be supplied as machine-readable tables in AASTeX format; figures should be quantitatively clear with labeled axes and uncertainties.
 - Open-data and software-citation norms apply: cite software and data with DOIs, and deposit data in archives such as Zenodo or mission/survey archives.
 - References follow the AAS/AASTeX style with full bibliographic data and ADS/DOI links where available.
-- Abstracts are unstructured and should state the data/measurement, the method, and the result concisely.
+- Abstracts are a single unstructured paragraph and should state the data/measurement, the method, and the result concisely.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "The Astronomical Journal author guidelines" / "AAS journals instructions for authors" and follow the current AAS/IOP version.
+- Official author guidelines: https://journals.aas.org/manuscript-preparation/ (the live site refuses automated reads; read 2026-12-27 from the archive snapshot of 2026-11-04). Scope and review policy: https://iopscience.iop.org/journal/1538-3881/page/about-the-journal (read live 2026-12-27).
+- Verified essentials, as of those dates:
+  - Abstract up to 250 words; running title up to 44 characters; line numbers required at submission and revision; LLM use must be acknowledged and cited.
+  - Usually one reviewer; dual-anonymous review is available if the authors ask for it.
+  - Fully open access, CC BY 4.0, authors keep copyright. 2026 charges: USD 1,425 (up to 30 digital quanta), 3,162 (31-50), 5,581 (51-100), with a listed long-article surcharge of 250 above 100. One quantum is 350 words, one figure, one table, or one data component (https://journals.aas.org/article-charges-and-copyright/, snapshot of 2026-12-20).
 - Re-check the AASTeX class and current formatting, machine-readable-table requirements, and figure/data conventions.
 - Re-check the open-access / article-charge (publication-fee) terms and the AAS data and software policies.
 - Re-check competing-interests, funding, and AI-use disclosure; confirm preprint (arXiv) policy and software/data DOI-citation requirements.
@@ -57,7 +61,7 @@ AJ is published by IOP Publishing on behalf of the American Astronomical Society
 - [ ] One sentence — the measurement, data product, or technique this paper contributes and who will use it.
 - [ ] Reduction, calibration, and uncertainties are documented completely enough to reproduce the result.
 - [ ] Samples, completeness, selection effects, and (for detections) significance and false-positive assessment are addressed.
-- [ ] The manuscript uses AASTeX with machine-readable tables for community-use data.
+- [ ] The manuscript uses AASTeX (or the AAS Word template) with machine-readable tables for community-use data.
 - [ ] Data and software are deposited and cited with DOIs per AAS open-data norms.
 - [ ] The paper is positioned against recent AJ / ApJ / A&A observations and data products on this question.
 
@@ -72,6 +76,7 @@ AJ is published by IOP Publishing on behalf of the American Astronomical Society
 ## Re-routing decision
 
 - The core contribution is astrophysical theory, modeling, or interpretation rather than the data themselves: `the-astrophysical-journal`.
+- Planetary-science result aimed at planetary scientists: consider the sister Planetary Science Journal (AAS; dual-anonymous review by default) and check its scope page.
 - European-flagship framing or a paper better matched to EDP Sciences norms and the A&A Letters section: `astronomy-and-astrophysics`.
 - RAS-community, theory- or simulation-heavy astrophysics: `monthly-notices-of-the-royal-astronomical-society`.
 - High-impact, broad-audience astronomy result for a Nature-family venue: `nature-astronomy`.

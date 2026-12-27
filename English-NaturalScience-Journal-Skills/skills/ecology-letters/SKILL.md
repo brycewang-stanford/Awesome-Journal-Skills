@@ -31,24 +31,28 @@ Ecology Letters is a Wiley journal published in association with the Centre Nati
 - Quantitative rigor is expected: appropriate statistical models, multi-model inference where relevant, effect sizes and confidence intervals not just p-values, and sensitivity analysis for key assumptions.
 - Multi-system or cross-taxa evidence strengthens claims of generality; single-system studies must make a strong theoretical argument for why the result is general.
 - Theory papers must be mathematically rigorous; purely verbal theory is generally insufficient unless the conceptual advance is exceptionally clear.
-- Data and code must be deposited in a public repository (Dryad, Zenodo, or equivalent); code used for analyses should be reproducible.
+- Data and code must be in a public repository (Dryad, Zenodo, or equivalent) and accessible to editors and reviewers at submission; a data editor checks them, and manuscripts whose results cannot be reproduced are rejected.
 - Meta-analyses must follow current best-practice reporting (PRISMA-EcoEvo or equivalent): search strategy, inclusion criteria, heterogeneity assessment, and bias evaluation.
 
 ## Structure & house style
 
-- Ecology Letters enforces strict length limits — manuscript word counts and figure limits are lower than most ecology journals; re-check current limits on the live site.
-- Letters (the primary article type) have no distinct Methods section in the main text by design; Methods are provided as Supporting Information, allowing the main text to develop the scientific argument without procedural interruption.
+- Ecology Letters sets strict length limits: a Letter is at most 5,000 main-text words and 6 figures, tables, or text boxes. Perspective, Synthesis, and Method papers need an invitation or an approved proposal (at most 300 words) before submission.
+- Letters (the primary article type) require separate Introduction, Material and methods, Results, and Discussion sections in the main text; the Methods must give enough detail for all procedures to be repeated and count toward the word limit.
 - The writing must be dense and idea-driven from the first paragraph; background is minimal because the readership is expert; the gap and the advance are stated immediately.
 - Figures must be efficient: each figure carries a single key result; multi-panel composites are accepted but must each panel justify its inclusion.
-- Supporting Information carries all methods, additional analyses, sensitivity tests, and supplementary figures; the main text must stand alone conceptually.
-- Abstracts are unstructured and must convey the full conceptual contribution in a short paragraph.
+- Supporting Information carries additional analyses, sensitivity tests, and supplementary figures; the main text, including its Methods, must stand alone.
+- Abstracts are unstructured and must convey the full conceptual contribution in at most 150 words for a Letter.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Ecology Letters author guidelines" and follow the current Wiley version.
-- Re-check the strict word limit and figure limit for Letters and any other article types; confirm current Supporting Information conventions and Methods-in-SI policy.
-- Re-check data-availability and code-availability requirements; confirm accepted repositories and data-archiving expectations.
+- Official author guidelines: https://onlinelibrary.wiley.com/page/journal/14610248/homepage/forauthors.html (live page refuses automated reads; read 2026-12-27 from the archive snapshot of 2024-11-09, itself marked "Last updated: January 2024", so re-check every limit live).
+- Verified essentials, as of that snapshot:
+  - Letter and Method: 5,000 words, 6 display items, 150-word abstract. Perspective and Synthesis: 7,500 words, 10 display items, 200-word abstract. Viewpoint: 2,000 words. Technical Note: 800 words. Main-text counts exclude abstract, references, and legends.
+  - Initial submission needs a cover letter with a novelty statement, PDFs of your own recent cited papers, and a title page with authorship and data accessibility statements (repository DOIs for data and code).
+  - Letters may be submitted in *Nature*, *Science*, or *PNAS* format at first submission (say so on the title page); journal format is needed at revision, along with a graphical abstract.
+  - Transparent peer review pilot: reports and decision letters are linked from accepted papers unless authors opt out at submission.
+  - Hybrid journal: no charge to publish unless you choose open access.
 - Re-check competing-interests, funding, and AI-use disclosure requirements; confirm preprint policy (EcoEvoRxiv/bioRxiv posting is generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -56,18 +60,18 @@ Ecology Letters is a Wiley journal published in association with the Centre Nati
 
 - [ ] One sentence — the central ecological idea advanced by this paper and why it matters across systems.
 - [ ] The paper fits within the current word and figure limits without cutting substance; if not, a longer-format journal is more appropriate.
-- [ ] Methods are fully documented in Supporting Information and are reproducible from the SI alone.
+- [ ] Methods are fully documented in the main text and repeatable from it and the cited references.
 - [ ] The conceptual advance is stated in the abstract and the opening paragraph without requiring system-specific background.
-- [ ] Data and code are deposited in a public repository; accession details are ready.
+- [ ] Data and code are deposited in a public repository; DOIs are ready for the initial submission.
 - [ ] The paper is positioned against recent Ecology Letters / Nature Ecology & Evolution literature on this theoretical question.
 
 ## Common desk-reject triggers
 
 - A comprehensive field study that reports site-specific or species-specific findings without a general ecological principle or theoretical interpretation.
-- A paper that exceeds the word or figure limit without requesting an exemption, or whose methods occupy the main text in a way inconsistent with the SI-methods convention.
+- A paper that exceeds the word or display-item limit, or a Perspective, Synthesis, or Method paper sent without an invitation or approved proposal.
 - A purely descriptive biodiversity inventory, species-distribution model, or ecological survey without a conceptual advance.
 - A theory paper that is mathematically incomplete or that does not test predictions against data.
-- A meta-analysis that synthesizes a literature without advancing an ecological theory or resolving a conceptual debate.
+- A meta-analysis (usually a Synthesis, which needs a proposal first) that synthesizes a literature without advancing an ecological theory or resolving a conceptual debate.
 
 ## Re-routing decision
 
@@ -84,6 +88,6 @@ Ecology Letters is a Wiley journal published in association with the Centre Nati
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is there a single clear conceptual advance, and does the evidence — quantitative rigor, multi-system if needed — defend it concisely?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <word/figure limit / Methods-in-SI convention / data-code deposition / disclosure / preprint policy>
+[Official items to re-check] <word/display-item limit / novelty statement / data-code deposition at submission / disclosure / preprint policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

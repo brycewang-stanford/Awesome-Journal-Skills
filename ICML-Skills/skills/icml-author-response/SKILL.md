@@ -14,7 +14,8 @@ ICML 2027 author instructions state that authors can respond after initial revie
 see those responses after the response period, and that reviewers and authors then have a further
 communication round; the 2027 reviewer instructions frame this as three rounds (rebuttal, reviewer
 follow-up, author follow-up), each limited to 5,000 characters, so the rebuttal has to lead with the
-AC's decision issue. Responses must remain anonymous and should not contain
+AC's decision issue. The 2027 reviewer timeline (tentative) puts this discussion on April 7-13, 2027
+(AoE), a short window, so prepare likely answers before it opens. Responses must remain anonymous and should not contain
 non-anonymized URLs, personal websites, or shortened URLs. Reviewer instructions tell reviewers to
 explain whether the rebuttal changed their final recommendation.
 

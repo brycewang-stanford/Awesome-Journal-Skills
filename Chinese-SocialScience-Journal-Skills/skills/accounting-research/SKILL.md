@@ -41,13 +41,16 @@ description: Use when targeting 《会计研究》(Accounting Research) — the 
 ## 路由防误投
 
 - 本刊快速定位属于“会计审计”通道；只有当稿件的核心贡献满足“会计确认、审计监督、披露、内控或资本市场会计问题必须是核心贡献”时，才把 《会计研究》 作为首选。
-- 相近 profile 先比较：`accounting-and-economics-research`（《会计与经济研究》） / `asia-pacific-economic-review`（《亚太经济》） / `auditing-and-economics-research`（《审计与经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`accounting-and-economics-research`（《会计与经济研究》） / `auditing-and-economics-research`（《审计与经济研究》） / `china-accounting-review`（《中国会计评论》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是企业财务数据或控制变量，转向金融、产业或综合经管刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 检索“《会计研究》 投稿须知 / 征稿简则 / 作者指南”，以官网、主办单位页面、采编系统或期刊官方 CNKI 页面为准
+- 官方投稿须知：<https://www.asc.net.cn/AccountingResearch/MagazineProfile.aspx?type=tgzn>（2026-12-27 直读，与本仓库深度包来源表一致）
+- 截至该日已核实：双向匿名审稿，上传文件泄露作者身份将直接退稿；中文摘要 200–300 字、关键词 3–8 个、全文一般不低于 16000 字；署名作者不超过 4 位、资助课题不超过 3 个
+- 2024-03-01 起终审时须提交原始数据、代码和附件，录用后公开；未通过初审、复审或终审的稿件不再接受二次投稿。投稿须知未写明是否收费
+- 完整投稿流程请安装 `accounting-research-skills`
 - 核对是否要求匿名正文、作者信息页、基金信息单列、摘要/关键词/JEL 或中图分类号、图表/参考文献格式
 - 核对是否有数据、程序、补充材料、版权协议、不收费声明或特殊栏目要求
 - 若本 skill 与最新官方要求冲突，以官方要求为准

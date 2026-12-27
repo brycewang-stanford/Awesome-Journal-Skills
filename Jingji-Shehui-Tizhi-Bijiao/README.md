@@ -8,13 +8,13 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 经济学 |
-| **主办/出版** | 中央党史和文献研究院主管 · 中央编译出版社出版 |
+| **主办/出版** | 中央党史和文献研究院主管 · 中央编译出版社有限责任公司主办 |
 | **创刊** | 1985 |
 | **ISSN** | 1003-3947 · CN 11-1591/F |
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 · AMI |
-| **官网** | [dswxyjy.org.cn](https://www.dswxyjy.org.cn/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [dswxyjy.org.cn](https://www.dswxyjy.org.cn/GB/427245/427263/) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`comparative-economic-and-social-systems`](../Chinese-SocialScience-Journal-Skills/skills/comparative-economic-and-social-systems/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

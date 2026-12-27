@@ -33,6 +33,7 @@ description: Use when a 《经济学(季刊)》 (China Economic Quarterly, CEQ) 
 ## 易踩坑
 
 - 用 TWFE 事件研究图当"平行趋势成立"——其前置系数本身被污染
+- 写"通过了平行趋势检验"——编辑部 2025-06-27 说明认为该假设无法直接检验，建议写"未拒绝事前趋势平行的假设"，小标题用"事前趋势检验"（https://nsd.pku.edu.cn/xzyj/cbw/jjxjk/xwsd/541717.htm ）
 - 把 not-yet-treated 与 already-treated 混作对照而不说明
 - 连续处理直接套 Callaway–Sant'Anna（其默认针对二元吸收处理）
 - 只报现代估计量的点估计，不报其聚合方式与对照组定义
@@ -73,7 +74,7 @@ description: Use when a 《经济学(季刊)》 (China Economic Quarterly, CEQ) 
    "坏比较"（already-treated 作对照）权重占 31% → 不可忽视
 ② 现代估计量交叉验证：
    TWFE 事件研究：前置系数 t=-3..-1 显著为负（疑似偏误污染）
-   Callaway–Sant'Anna：前置 [-0.01,0.02] 跨 0（平行趋势可视）
+   Callaway–Sant'Anna：前置 [-0.01,0.02] 跨 0（未拒绝事前趋势平行）
    Sun–Abraham：与 CS 一致，处理后 t=+2 约 +0.08
 ③ 事件研究图：用 CS/SA 系数画，前置近零、处理后单调
 ④ 对照报告：TWFE β=+0.045，CS β=+0.079

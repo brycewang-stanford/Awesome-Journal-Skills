@@ -10,12 +10,12 @@
 > 取证方式：erj.ajcass.com 是 JS 单页应用（直接 curl 只得空壳 HTML），本轮改读该页面自身调用的公开接口
 > `api.ajcass.com/api/SiteWebApi/GetContentInfo`（JournalID 201803050001）取回各栏目正文，逐字核对；
 > 体例范本为官网所挂 3 张图片，已逐页目读。本轮直接读到的官方页面：
-> 「投稿注意事项」https://erj.ajcass.com/detail?id=157467&channelId=11782 （落款《经济研究》编辑部 2024年11月）、
-> 「《经济研究》稿件体例要求」https://erj.ajcass.com/detail?id=158633&channelId=12815 、
-> 「参考文献索引及附录体例说明」https://erj.ajcass.com/detail?id=158632&channelId=12816 、
-> 「《经济研究》编辑委员会」https://erj.ajcass.com/detail?id=158613&channelId=11781 、
-> 「《经济研究》编辑部人员」https://erj.ajcass.com/detail?id=158634&channelId=12814 、
-> 「《经济研究》介绍」https://erj.ajcass.com/detail?id=157466&channelId=11780 ；
+> 「投稿注意事项」https://erj.ajcass.com/#/detail?id=157467&channelId=11782 （落款《经济研究》编辑部 2024年11月）、
+> 「《经济研究》稿件体例要求」https://erj.ajcass.com/#/detail?id=158633&channelId=12815 、
+> 「参考文献索引及附录体例说明」https://erj.ajcass.com/#/detail?id=158632&channelId=12816 、
+> 「《经济研究》编辑委员会」https://erj.ajcass.com/#/detail?id=158613&channelId=11781 、
+> 「《经济研究》编辑部人员」https://erj.ajcass.com/#/detail?id=158634&channelId=12814 、
+> 「《经济研究》介绍」https://erj.ajcass.com/#/detail?id=157466&channelId=11780 ；
 > CSSN 官文（见第〇节）亦于 2026-11-23 重新全文加载。**本轮发现并已改正：主编已由黄群慧变为李雪松；
 > 英文梗概「4400 字符（含空格）左右」现有官方原文依据；「10 年内不发表」只针对「拟一稿多发」。**
 >
@@ -39,21 +39,21 @@ https://www.cssn.cn/dkzgxp/zgxp_xpq/xpq_zx/202405/t20240516_5751619.shtml
 | --- | --- | --- | --- | --- |
 | 1 | 刊物身份 | ISSN 0577-9154；CN 11-1081/F；月刊；1955 年创刊；中国社会科学院经济研究所主办 | 万方/CNKI 刊名页检索 + 编辑部主页 | VERIFIED |
 | 2 | 收录 | CSSCI 来源刊、北大中文核心、AMI 顶级、武大 RCCSE 核心、国家社科基金资助期刊；邮发代号 2-251。（**无** CSCD——该索引为科技类，社科刊不适用，勿写） | CNKI/万方刊名页 + NCPSSD | VERIFIED |
-| 3 | 主编（EIC） | **李雪松**；副主编 龚云、邓曲恒；编辑部负责人 谢谦。（**2026-11-23 改正**：此前记为黄群慧，已不在官网编委会页的主编位置） | 官网「《经济研究》编辑委员会」https://erj.ajcass.com/detail?id=158613&channelId=11781 与「《经济研究》编辑部人员」https://erj.ajcass.com/detail?id=158634&channelId=12814 逐字一致 | VERIFIED 2026-11-23（官网直读） |
+| 3 | 主编（EIC） | **李雪松**；副主编 龚云、邓曲恒；编辑部负责人 谢谦。（**2026-11-23 改正**：此前记为黄群慧，已不在官网编委会页的主编位置） | 官网「《经济研究》编辑委员会」https://erj.ajcass.com/#/detail?id=158613&channelId=11781 与「《经济研究》编辑部人员」https://erj.ajcass.com/#/detail?id=158634&channelId=12814 逐字一致 | VERIFIED 2026-11-23（官网直读） |
 | 4 | 中文内容提要 | 「一般约 **300 个汉字符**，主要面向国内读者」（「一般约」——是常规篇幅，不是写明的硬上限） | CSSN 官文（逐字）+ 官网「投稿注意事项」第 7 条逐字相同 | VERIFIED 2026-11-23 |
-| 5 | 英文梗概（Summary） | 2017 年第 1 期起以「英文梗概」取代旧式英文摘要，须含 **五要素**：①研究背景与意义 ②研究主题与思路 ③研究方法、理论依据、经验数据及来源 ④主要结论及政策建议 ⑤重要创新与贡献；并须附**中文对照**（仅供编辑校对，不刊出）。**篇幅：「稿件须附 4400 字符（含空格）左右的英文梗概（summuary）及其中文参照」**；中文对照的字数官方未规定 | CSSN 官文 + 官网「投稿注意事项」第 7 条（https://erj.ajcass.com/detail?id=157467&channelId=11782，逐字） | VERIFIED 2026-11-23 |
+| 5 | 英文梗概（Summary） | 2017 年第 1 期起以「英文梗概」取代旧式英文摘要，须含 **五要素**：①研究背景与意义 ②研究主题与思路 ③研究方法、理论依据、经验数据及来源 ④主要结论及政策建议 ⑤重要创新与贡献；并须附**中文对照**（仅供编辑校对，不刊出）。**篇幅：「稿件须附 4400 字符（含空格）左右的英文梗概（summuary）及其中文参照」**；中文对照的字数官方未规定 | CSSN 官文 + 官网「投稿注意事项」第 7 条（https://erj.ajcass.com/#/detail?id=157467&channelId=11782，逐字） | VERIFIED 2026-11-23 |
 | 6 | 署名作者 | **不得超过 5 位** | CSSN 官文（逐字「署名作者不得超过五位」） | VERIFIED |
 | 7 | 通讯作者 | **必须确认一位且仅一位**通讯作者（未明确者以第一作者为通讯作者） | CSSN 官文 | VERIFIED |
 | 8 | 署名单位 | 每位作者署名单位 **不得超过 2 个** | CSSN 官文 | VERIFIED |
 | 9 | 署名资助课题 | 每位作者署名资助课题 **不得超过 2 个**；总资助课题数 ≤ 作者数 + 2 | CSSN 官文 | VERIFIED |
 | 10 | 匿名（双盲） | 投审稿系统含「匿名审稿人审稿」环节；作者姓名、排序、单位、资助等信息须置于**独立页**；投稿时稿件（含中英文主副标题、中文内容提要、英文梗概及其中文参照、中英文关键词、正文、附录）须「已完全经过匿名化处理，即稿件中各处（**包括电子版文件属性**）均不得出现与作者个人、单位或课题等有关的信息」，不满足者「编辑部可直接退稿」 | CSSN 官文 + 官网「投稿注意事项」第 1(1)(5) 条 | VERIFIED 2026-11-23（作者匿名 + 审稿人匿名 = 双向匿名；官网原文用「匿名审稿」「匿名化处理」，未写「双向」二字） |
 | 11 | 信息变更 | 录用前仅可变更一次，须提交签字书面说明 | CSSN 官文 | VERIFIED |
-| 12 | 参考文献体例 | **著者-出版年制（author-year），非顺序编码制**。正文引用「不作注释(无论是脚注还是尾注)」，在引用处加括号注明作者姓名、出版年份（不注月份）、必要时页码，如（李四，1989，第34页）；同一作者同年多篇加 a/b/c；同处多篇用分号，如（张三，1987；李四，1990）；外文原文注原文人名（一般只注姓），如（David，1985，p.55）。文末参考文献**中文（含中译）全部在前、外文在后**，各按姓氏拼音首字母 / 字母排序；官方文末格式为「作者，年份：《文献名》，《刊物名》第x期。」，如「张三，1989：《论市场》，《经济研究》第8期。」 | 官网「参考文献索引及附录体例说明」https://erj.ajcass.com/detail?id=158632&channelId=12816 （逐字）+ CSSN 官文（要求引用「真实完整确切」） | VERIFIED 2026-11-23（**改正**：此前本表把文末格式写作「林毅夫（2007），《……》」的「作者（年份），」式，官网 house 格式为「作者，年份：」式；本包 skill 与模板一直用的是官方式，无需改动） |
+| 12 | 参考文献体例 | **著者-出版年制（author-year），非顺序编码制**。正文引用「不作注释(无论是脚注还是尾注)」，在引用处加括号注明作者姓名、出版年份（不注月份）、必要时页码，如（李四，1989，第34页）；同一作者同年多篇加 a/b/c；同处多篇用分号，如（张三，1987；李四，1990）；外文原文注原文人名（一般只注姓），如（David，1985，p.55）。文末参考文献**中文（含中译）全部在前、外文在后**，各按姓氏拼音首字母 / 字母排序；官方文末格式为「作者，年份：《文献名》，《刊物名》第x期。」，如「张三，1989：《论市场》，《经济研究》第8期。」 | 官网「参考文献索引及附录体例说明」https://erj.ajcass.com/#/detail?id=158632&channelId=12816 （逐字）+ CSSN 官文（要求引用「真实完整确切」） | VERIFIED 2026-11-23（**改正**：此前本表把文末格式写作「林毅夫（2007），《……》」的「作者（年份），」式，官网 house 格式为「作者，年份：」式；本包 skill 与模板一直用的是官方式，无需改动） |
 | 13 | 投审稿入口 | https://erj.ajcass.com/Admin/user/login （官网称「本刊投审稿系统…唯一网址」，「其他网址均与本系统无关」；含「立即注册」自助注册、算术验证码）。官文旧镜像 `jjyj.ajcass.org` 已停用 | 官网「投稿注意事项」第 1 条 + 2026-11-23 入口页加载成功 | VERIFIED 2026-11-23 |
 | 14 | 纸质稿 | 2018-10-01 起不再接收纸质稿，仅线上投稿 | 编辑部公告（二手转引） | VERIFIED（二手） |
 | 15 | 费用 | **不收审稿费、不收版面费（¥0）** | 多源一致（fabiaoji 等）+ 符合社科院系刊政策 | 二手一致；**2026-11-23 通读官网各栏目，均无收费/免费声明**，故仍未取得官方原文（见「需复核」） |
 | 16 | 学术规范 / 一稿多投 | **故意抄袭或造假**：「已发表的，本刊将声明撤消，未发表的，本刊将中止评审流程」；**「拟一稿多发」**（上传已发表的相仿稿件、相仿稿件他处发表未即时说明等四种情形）：「本刊将在**十年内**不发表其作品」 | 官网「投稿注意事项」第 4、8 条 + CSSN 官文 | VERIFIED 2026-11-23（**改正**：此前写成「抄袭、造假、一稿多投 → 10 年内不予发表」，混淆了两类处理） |
-| 17 | 参考文献逐字范例 | 官方体例范本（图片）文末示例：中文 `樊纲、关志雄、姚枝仲，2006：《国际贸易结构分析：贸易品的技术分布》，《经济研究》第8期。`；外文 `Amiti, M., O. Itskhoki, and J. Konings, 2014, "Importers, Exporters, and Exchange Rate Disconnect", American Economic Review, 104(7), 1942—1978.`（姓全写、名缩写；期刊名斜体；页码范围用长横线；参考文献不标序号、每条前空 2 格）。正文引用：两位外文作者写 `Ravallian & Chen（2001）`、文末用 and；三位及以上写 `Wang et al.（2013）`、文末列全；中文两位作者「倪***和王***（2020）」、三位以上「倪**等（2020）」 | 官网「《经济研究》稿件体例要求」https://erj.ajcass.com/detail?id=158633&channelId=12815 （3 页范本图片，2026-11-23 目读） | VERIFIED 2026-11-23（以经研自有范本取代此前借用的同系刊《劳动经济研究》样例） |
+| 17 | 参考文献逐字范例 | 官方体例范本（图片）文末示例：中文 `樊纲、关志雄、姚枝仲，2006：《国际贸易结构分析：贸易品的技术分布》，《经济研究》第8期。`；外文 `Amiti, M., O. Itskhoki, and J. Konings, 2014, "Importers, Exporters, and Exchange Rate Disconnect", American Economic Review, 104(7), 1942—1978.`（姓全写、名缩写；期刊名斜体；页码范围用长横线；参考文献不标序号、每条前空 2 格）。正文引用：两位外文作者写 `Ravallian & Chen（2001）`、文末用 and；三位及以上写 `Wang et al.（2013）`、文末列全；中文两位作者「倪***和王***（2020）」、三位以上「倪**等（2020）」 | 官网「《经济研究》稿件体例要求」https://erj.ajcass.com/#/detail?id=158633&channelId=12815 （3 页范本图片，2026-11-23 目读） | VERIFIED 2026-11-23（以经研自有范本取代此前借用的同系刊《劳动经济研究》样例） |
 | 18 | 稿件文件格式 | 「稿件须是 **DOC 或 DOCX** 格式」，不满足者编辑部可直接退稿 | 官网「投稿注意事项」第 1(5) 条 | VERIFIED 2026-11-23 |
 | 19 | 扩展资料（附录 + 数据 + 代码） | 「自 **2025 年第 1 期**起」，编辑部在官网、微信公众号和中国知网发布所发表论文的扩展资料；**在编辑部通知拟发表后**，作者提交一个压缩包：①附录文件（Word，「论文标题－附加材料（附录）」）②数据文件（与统计软件匹配的数据文件或 Excel，附图表对应说明）③软件代码文件（以②为直接操作对象、生成发表版图表）④权利人限制或著作权主张说明（如有）。**初次投稿时不要求提交** | 官网「投稿注意事项」第 4 条 | VERIFIED 2026-11-23 |
 | 20 | 稿件构件 | 投稿稿件含「中英文主副标题、中文内容提要、英文梗概及其中文参照、中英文关键词、正文、附录等」；体例范本含「内容摘要」「关键词」两项，**未见 JEL 分类号、中图分类号、文献标识码**；作者信息、基金项目、致谢在范本中以 \* 号脚注呈现（投稿时置于独立页） | 官网「投稿注意事项」第 1(5) 条 + 「稿件体例要求」范本 | VERIFIED 2026-11-23（关键词个数官方未写，范本示例为 4 个） |
@@ -135,18 +135,18 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
   "rules": {
     "abstract_chars_max": {
       "value": 300,
-      "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+      "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
       "note": "中文内容提要「一般约300个汉字符」——official typical length, not a stated hard cap; the separate English Summary is ~4400 characters incl. spaces",
       "soft": true
     },
     "review_mode": {
       "value": "double-blind",
-      "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+      "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
       "note": "manuscript must be fully anonymised (incl. file properties) and is reviewed by anonymous referees; the site says 匿名审稿 without the word 双向"
     },
     "keywords_required": {
       "value": true,
-      "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+      "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
       "note": "中英文关键词 listed among required manuscript parts; no count stated (template shows 4)"
     },
     "keywords_min": {
@@ -167,25 +167,25 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     },
     "file_format": {
       "value": "DOC or DOCX",
-      "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782"
+      "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782"
     },
     "portal": {
       "value": "https://erj.ajcass.com/Admin/user/login (the only official submission system)",
-      "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782"
+      "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782"
     },
     "reference_style": {
       "value": "author-year in-text (作者，年份，页码); end list Chinese first then foreign, by pinyin/alphabet; e.g. 张三，1989：《论市场》，《经济研究》第8期。",
-      "source": "https://erj.ajcass.com/detail?id=158632&channelId=12816"
+      "source": "https://erj.ajcass.com/#/detail?id=158632&channelId=12816"
     },
     "data_code_policy": {
       "value": "Since 2025 issue 1: after the acceptance-to-publish notice, authors submit appendix, data files and code that generate the published tables/figures (plus any rights-restriction statement); published on the journal site, WeChat and CNKI. Not required at initial submission.",
-      "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782"
+      "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782"
     },
     "required_statements": {
       "value": [
         "keywords"
       ],
-      "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+      "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
       "note": "author names/order/affiliations/funding go on a separate page (≤5 authors, ≤2 affiliations and ≤2 grants each); English Summary (~4400 chars, five elements) plus its Chinese mirror is also required"
     },
     "submission_fee": {
@@ -194,7 +194,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     },
     "language": {
       "value": "Chinese (original work written in Chinese, with English Summary)",
-      "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782"
+      "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782"
     }
   }
 }

@@ -81,8 +81,24 @@ re-check the live The Lancet Diabetes & Endocrinology author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and Lancet
   anchors, then cite the current The Lancet Diabetes & Endocrinology page you checked.
-- Search the live site for "The Lancet Diabetes Endocrinology information for authors"
-  and follow the current version.
+- Official author guidelines:
+  https://www.thelancet.com/pb-assets/Lancet/authors/tlde-info-for-authors.pdf (edition
+  of August 2026; publisher PDF read 2026-12-27, because the HTML author pages returned
+  HTTP 403).
+- Verified essentials, as of that date:
+  - Articles: up to 3500 words (4500 for randomised trials; manuscript text only) with
+    30 references; semistructured summary up to 250 words in five paragraphs
+    (Background, Methods, Findings, Interpretation, Funding); a Research in context
+    panel without references.
+  - Reviews: 4500 words, up to 100 references, 150-word unstructured summary.
+    Single-anonymised review: in-house assessment, then at least two peer reviewers and
+    a statistician.
+  - Trials: CONSORT 2025, prospective registration, and a full protocol (with the
+    statistical analysis plan if there is one). Observational studies: STROBE, submitted
+    with their protocols. If AI tools helped prepare the manuscript (beyond basic
+    grammar or spelling checks), an AI declaration goes at the end of it.
+  - Submission is free. Hybrid journal: open access options are for research Articles
+    whose funders require open access; the PDF does not state the charge.
 - Re-check article types, structured-summary and Research in context format, and
   word/reference/figure limits.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/STARD),

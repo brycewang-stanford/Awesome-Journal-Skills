@@ -7,7 +7,7 @@ description: Use when targeting Annual Review of Astronomy and Astrophysics (ARA
 
 ## Journal positioning
 
-The Annual Review of Astronomy and Astrophysics (ARA&A) is published by Annual Reviews, and it is among the highest-impact venues in the astronomical sciences. Its defining character is that it publishes only invited, comprehensive, critical reviews — never primary research. An ARA&A article is the field's authoritative synthesis of a subject: it surveys what is known, weighs the evidence, resolves or sharpens disagreements, and orients the community toward open questions. Authors are typically commissioned by the editorial committee, and a topic earns a review when it is mature enough to synthesize yet active enough to need orientation. Readership is the entire astronomy and astrophysics community, including graduate students who treat these articles as canonical entry points. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official guidelines. Before proposing or submitting, re-check the live author instructions on the Annual Reviews site and confirm the invitation/commissioning process.
+The Annual Review of Astronomy and Astrophysics (ARA&A) is published by Annual Reviews, and it is a leading review venue in the astronomical sciences. Its defining character is that it publishes only invited, comprehensive, critical reviews — never primary research. An ARA&A article is the field's authoritative synthesis of a subject: it surveys what is known, weighs the evidence, resolves or sharpens disagreements, and orients the community toward open questions. Authors are typically commissioned by the editorial committee, and a topic earns a review when it is mature enough to synthesize yet active enough to need orientation. Readership is the entire astronomy and astrophysics community, including graduate students who treat these articles as canonical entry points. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official guidelines. Before proposing or submitting, re-check the live author instructions on the Annual Reviews site and confirm the invitation/commissioning process.
 
 ## When to trigger
 
@@ -36,7 +36,7 @@ The Annual Review of Astronomy and Astrophysics (ARA&A) is published by Annual R
 
 ## Structure & house style
 
-- ARA&A articles are long, comprehensive, and structured around the logic of the subject; re-check current length, figure, and reference expectations on the live Annual Reviews site.
+- ARA&A articles are long, comprehensive, and structured around the logic of the subject; the editors assign each article's length (figures and tables included) in the invitation letter.
 - The writing is authoritative and pedagogical: accessible to non-specialist astronomers and students while remaining rigorous for experts.
 - Figures are often original syntheses — compiled, re-plotted, or schematic — designed to convey the state of the field; permissions for reproduced figures must be handled per Annual Reviews policy.
 - A clear narrative arc is expected: framing the subject, surveying the evidence, resolving tensions, and closing with open questions and outlook.
@@ -46,9 +46,14 @@ The Annual Review of Astronomy and Astrophysics (ARA&A) is published by Annual R
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Annual Review of Astronomy and Astrophysics information for authors" and follow the current Annual Reviews version.
+- Official author pages: https://www.annualreviews.org/page/authors/general-information, and for uninvited authors https://www.annualreviews.org/page/authors/author-instructions/unsolicited-authors (the site refused automated reads; read 2026-12-27 from archive snapshots of 2026-12-22 and 2026-11-20). Abstract, keyword, and list limits come from the submission checklist: https://www.annualreviews.org/pb-assets/authors%20assets/manuscript_submission_checklist.pdf
+- Verified essentials, as of those snapshots:
+  - Articles are written on invitation from the Editorial Committee; unsolicited articles are not considered. Proposals are: email a title, author list, links to CVs, an abstract of about 150 words, and why the topic needs a review (no attachments). Committees meet once a year, so feedback can take nearly a year.
+  - Abstract of at most 225 words including 3–5 bullet points of findings (an ARA&A exception to the usual 150). Up to 6 keywords. Length and maximum references are set individually (invitation letter / Production Editor). Summary Points and Future Issues (up to 8 each) are optional.
+  - AI must not replace the authors in producing the first outline or draft; any AI use in the preparation must be noted in the Acknowledgments (https://www.annualreviews.org/page/authors/editorial-policies). Disclose financial interests at submission; every author signs a disclosure form after acceptance.
+  - No author fees; open access through Subscribe to Open.
 - Confirm the invited/commissioned status and any editorial-committee process; ARA&A does not operate as an open primary-research submission venue.
-- Re-check current length, figure, and reference expectations, and figure-permission and reproduction requirements.
+- Confirm the assigned length and reference maximum, and figure-permission and reproduction requirements.
 - Re-check competing-interests, funding, AI-use, and copyright/licensing policies specific to Annual Reviews.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -9,8 +9,8 @@ description: Use when targeting Laser & Photonics Reviews or deciding whether a 
 
 Laser & Photonics Reviews is a Wiley journal for laser physics and photonics with a
 distinct **review-leaning identity**: it publishes authoritative, critical reviews
-that synthesize a field and set its agenda, alongside selected high-quality original
-research of broad photonics interest. The defining expectation differs from a
+that synthesize a field and set its agenda, alongside original Research Articles, which
+authors submit unsolicited, and Perspectives. The defining expectation differs from a
 primary-research-first venue: a review must do more than catalogue the literature — it
 must organize, critique, and frame open problems with the authority of someone shaping
 the field; an original-research submission must be of review-worthy significance and
@@ -65,8 +65,8 @@ site.
 
 ## Structure & house style
 
-- The journal publishes Reviews and original Research; match the article type to the
-  contribution and re-check current types and length on the live guide.
+- The journal publishes Reviews, original Research Articles, and Perspectives; match the
+  article type to the contribution.
 - A review is organized around a thesis and a framework, with a strong introduction
   that states why the synthesis is needed now and a forward-looking outlook section.
 - Comparative tables and trend/landscape figures are load-bearing in reviews; they must
@@ -81,8 +81,17 @@ site.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Wiley anchors, then cite the
   current Laser & Photonics Reviews author-guidelines page you checked.
-- Search the live site for "Laser Photonics Reviews author guidelines" and follow the
-  current Wiley submission system.
+- Official author guidelines: <https://onlinelibrary.wiley.com/page/journal/18638899/homepage/author-guidelines>
+  (Wiley refused automated reading and no usable archive copy was found; the items below
+  come only from a search rendering of that page on 2026-12-27, and a second check could not
+  open the page, so treat every figure as unconfirmed until you see it on the live page).
+- What the rendering showed:
+  - Research Articles: unsolicited original work, typically 3,000-8,000 words and 3-8
+    display items. Reviews: typically 10,000-20,000 words and 5-15 display items; they are
+    meant to be selective and critical, not exhaustive. Perspectives: any length, but concise.
+  - Abstract up to 200 words and 3-7 keywords for all three types.
+  - Single-anonymous review, normally at least two referees; a data availability statement
+    is required, including for reviews; open access is optional and carries a charge.
 - Re-check article types (Review vs. Research vs. Perspective), length/figure
   expectations, and any pre-submission inquiry or proposal step for reviews.
 - Confirm figure-reuse permission and copyright requirements for redrawn or reproduced

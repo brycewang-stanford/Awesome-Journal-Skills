@@ -7,7 +7,7 @@ description: Use when targeting Journal of Management (JOM, SAGE) or deciding wh
 
 ## Journal positioning
 
-Journal of Management (JOM), published by SAGE, is a broad, top-tier outlet for management and organizational research and a member of the FT50. It spans the full management field — organizational behavior, human resource management, strategy, entrepreneurship, and organizational theory — and is known for publishing strong empirical studies as well as high-impact meta-analyses and reviews. JOM rewards a clear theoretical contribution backed by rigorous, well-identified empirics; it is broad in topic but demanding in execution. The audience is management scholars across subfields, so the contribution should travel beyond a single specialty.
+Journal of Management (JOM), published by SAGE for the Southern Management Association, is a broad, top-tier outlet for management and organizational research and a member of the FT50. It spans the full management field — organizational behavior, human resource management, strategy, entrepreneurship, and organizational theory — and is known for publishing strong empirical studies as well as high-impact meta-analyses and reviews. JOM rewards a clear theoretical contribution backed by rigorous, well-identified empirics; it is broad in topic but demanding in execution. The audience is management scholars across subfields, so the contribution should travel beyond a single specialty.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the SAGE / JOM site and the submission system.
 
@@ -37,13 +37,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The front end frames a theoretical gap and develops hypotheses with explicit logic.
 - A strong JOM paper states a theoretical contribution that generalizes across management, plus bounded practical implications.
 - Reviews/meta-analyses lead with a synthesizing framework and a research agenda, not just pooled effects.
-- Expect theory-method-results-discussion flow; APA-style writing and clear exhibits.
+- Expect theory-method-results-discussion flow and clear exhibits; references follow JOM's own Style Guide (an author-date format, not APA), and notes go in a FOOTNOTES section after the references.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Management submission guidelines / SAGE author guidelines" and follow the current version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style (APA), and any structured-abstract or article-type rules (e.g., review vs. empirical).
+- Official author guidelines: https://journals.sagepub.com/author-instructions/JOM and the JOM Style Guide PDF, https://journals.sagepub.com/pb-assets/cmscontent/JOM/JOM_Style_Guide_revised_2024-1705959439.pdf (facts below from the Journal of Management depth pack's source map, verified 2026-11-24; the instructions page refuses automated reads and was read by search rendering plus an archive snapshot of 2025-07-07, the PDFs live).
+- Verified essentials, as of that date:
+  - Double-blind review; Microsoft Word main document without a title page or acknowledgements.
+  - 50-page limit including references, notes, tables, figures, and print appendices; title up to 15 words and abstract up to 250 words, both entered in portal fields. No online supplement is allowed at first submission.
+  - Quantitative papers report standard errors and precise p values, not significance stars; any data overlap goes in an anonymized data transparency table; AI use is disclosed in the Methods section.
+  - Studies using online data collection or digital recruitment describe their protections against bots and inattentive respondents under the heading "Data Integrity Safeguards", in both the cover letter and the Methods section (search rendering of the instructions page, 2026-12-27).
+  - Submission fee: none is mentioned on the pages read, but this was not confirmed.
+- For the full workflow install `journal-of-management-skills`.
+- Re-check the page, title, and abstract limits, anonymization, the JOM Style Guide reference format, and any article-type rules (e.g., review vs. empirical).
 - Re-check current open-science, data-availability, transparency, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -77,6 +84,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is the theoretical contribution + method/meta-analytic rigor at JOM's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / length / APA / article type / open-science>
+[Official items to re-check] <submission system / length / JOM Style Guide / article type / open-science>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

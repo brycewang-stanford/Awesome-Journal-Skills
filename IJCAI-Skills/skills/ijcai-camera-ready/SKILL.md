@@ -22,7 +22,11 @@ registration page, copyright instructions, and presentation rules before advisin
 - Arrange registration and in-person presentation. IJCAI 2027 requires at least one
   accepted-paper author to attend in Kyoto or Hengqin and present orally and as a poster;
   papers not presented are excluded from the proceedings unless an exception is approved.
-  Camera-ready is due May 7, 2027.
+  Camera-ready is due May 7, 2027 for the main track; AI4Science May 24, AI for Social Good
+  May 28, AI and Health and AI, the Arts and Creativity June 1, 2027 (23:59 AoE).
+- Keep the Use of AI statement in the final version, switch line numbers off, and look up the
+  final page allowance in the acceptance notification and at proceedings.ijcai.org/info (the site's
+  certificate had expired when checked on 2026-12-27) rather than assuming 7+2.
 - Release code/data only after checking anonymity no longer matters, licenses are valid, and
   promised artifacts are ready.
 

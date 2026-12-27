@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: accessible computing, assistive technology, disability studies, inclusive design, and user-centered evaluation.
 - Distinctive fingerprint for reviewer calibration: accessible, computing, assistive, technology, disability, studies, inclusive, design, user-centered, evaluation, venue-specific, contribution, accessibility, assets.
-- Official anchor domain: assets.acm.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: www.sigaccess.org/assets, with one site per edition (`assets26.sigaccess.org`, `assets27.sigaccess.org`). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,11 +43,11 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   mobile-human-computer-interaction` (MobileHCI), `acm-international-conference-on-tangible-
   embedded-and-embodied-interaction` (TEI), `acm-symposium-on-virtual-reality-software-and-
   technology` (VRST). Break ties by contribution type, evidence shape, reviewer community, and
-  the current official CFP from assets.acm.org.
+  the current official CFP from the edition's sigaccess.org site.
 
 ## What distinguishes this venue from its closest siblings
 
-- **What ASSETS is.** The **ACM SIGACCESS** Conference on **Computers and Accessibility** — assistive technology and computing for people with disabilities.
+- **What ASSETS is.** The **ACM SIGACCESS** Conference on **Computers and Accessibility** — assistive technology and computing for people with disabilities and older adults.
 - **vs TEI.** TEI is about tangible/embodied interaction generally; bring accessibility-centered work here regardless of modality.
 - **vs UbiComp/CHI.** UbiComp is pervasive/sensing and CHI the broad HCI flagship; ASSETS is defined by its **accessibility** community and review lens, not by technique.
 
@@ -75,9 +75,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://assets.acm.org/
+- Official pages: https://assets27.sigaccess.org/ (next edition) and the newest published call, https://assets26.sigaccess.org/technical_papers.html (both read 2026-12-27).
+- **Edition status:** ASSETS 2027 is the 29th edition, October 24-27, 2027, Tokyo; no 2027 call or deadline is posted. The bullets below are **ASSETS 2026** rules (its deadline was April 22, 2026).
+- **Accessible PDF is a gate:** submissions that are not accessible are desk-rejected, at review time as well as in the final version, so allow hours for tagging and alt text.
+- **Length is counted in words, not pages:** most accepted technical papers run 7,500-10,000 words (a guide, not a cap), while short papers should be limited to 4,000-5,000, both excluding references; single-column ACM "manuscript" template.
+- **Review:** fully anonymous for technical papers, with a rebuttal window of about a week. The 2026 APC was $250 (ACM/SIG member) or $350 (non-member) outside ACM Open; the 2027 rate was not read on an ASSETS page.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current ACM PCS/Precision Conference author guide and contribution-type policy.
+- Confirm the portal: ACM PCS (Precision Conference), ASSETS technical paper track in 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: wireless, mobile, IoT, sensing, RF, and network security/privacy.
 - Distinctive fingerprint for reviewer calibration: wireless, mobile, sensing, network, security, privacy, venue-specific, contribution, wisec.
-- Official anchor domain: wisec.acm.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor: https://www.sigsac.org/wisec/ (ACM SIGSAC series page, links each edition; `wisec.acm.org` did not answer on 2026-12-27). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -71,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://wisec.acm.org/
+- Official call for papers, WiSec 2027 (20th edition, Singapore, 29 June - 2 July 2027): https://ntu-dtc.github.io/wisec2027/call-for-papers/ (read 2026-12-27; site linked from the ACM SIGSAC series page).
+- Verified essentials, WiSec 2027, as of that date:
+  - Two submission cycles with firm deadlines: 30 November 2026 (closed) and 15 February 2027 AoE (notification 12 April 2027). A paper rejected in the first cycle may go to the second only if invited; uninvited resubmissions are rejected without review.
+  - Full papers: at most 10 pages in ACM `sigconf` double column, excluding bibliography and well-marked appendices, and 12 pages in total. Short papers: up to 6 pages all included. SoK papers ("SoK:" title prefix): 10 pages plus bibliography/appendices, 15 in total.
+  - Double-blind review; submissions are also reviewed for research ethics and can be rejected on that ground alone.
+  - Open access: no APC for ACM Open institutions, otherwise an APC unless waived (the call quotes $250 for ACM/SIG members and $350 for non-members, but other 2027 ACM calls such as HRI and TEI quote $500 and $750, so confirm the rate with ACM).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Portal: HotCRP, one site per cycle; the second-cycle link was still "to be updated" in the call on 2026-12-27.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses WiSec's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses WiSec's bar, compare against `network-and-distributed-system-security-symposium` / `acm-asia-conference-on-computer-and-communications-security` / `annual-computer-security-applications-conference` / `privacy-enhancing-technologies-symposium` / `acm-mobicom`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

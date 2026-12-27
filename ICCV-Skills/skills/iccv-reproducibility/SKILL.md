@@ -109,7 +109,8 @@ future "failed to reproduce" issues into calibration checks.
 ## Reverify each cycle
 
 - Whether 2027 introduces any reproducibility checklist, compute form, or
-  code-submission expectation (none verified for 2025).
+  code-submission expectation (none verified for 2025; the ICCV 2027 call names none, and
+  its Author Guidelines were not yet available on 2026-12-27).
 - Benchmark version churn since the last cycle — two years is long in dataset
   time (`iccv-experiments` covers the drift audit).
 - Current supplement constraints that bound how much recipe detail ships.

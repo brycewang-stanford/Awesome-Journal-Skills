@@ -8,13 +8,13 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 农业经济学 |
-| **主办/出版** | 中国农业经济学会、中国农业科学院农业经济与发展研究所主办 |
+| **主办/出版** | 农业农村部主管 · 中国农业经济学会、中国农业科学院农业经济与发展研究所主办 |
 | **创刊** | 1980 |
 | **ISSN** | 1000-6389 · CN 11-1323/F |
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 · CSCD |
-| **官网** | [njwt.cbpt.cnki.net](http://njwt.cbpt.cnki.net/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [iaecn.cbpt.cnki.net](https://iaecn.cbpt.cnki.net/portal) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`issues-in-agricultural-economy`](../Chinese-SocialScience-Journal-Skills/skills/issues-in-agricultural-economy/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

@@ -16,7 +16,7 @@ management/databases 三个社区共用一个会场的 ACM 会议。本包围绕
 3. **有后果的 EasyChair 表单。** 每个 track 都要求提名一位作者担任审稿人（漏填即
    明文 desk reject）、要求申报任何公开的非匿名版本（arXiv 版本瞒报、或与投稿标题/摘要
    相同，都有 desk reject 风险），并且 PDF 中必须包含 **GenAI Usage Disclosure** 一节，覆盖研究、代码、
-   数据与写作全流程——会方保留自动合规检查的权利。
+   数据与写作全流程。
 4. **信息家族日历里的秋季档。** 5 月摘要/全文关口、8 月 7 日通知、8 月 23 日
    camera-ready（同日为作者注册截止）、11 月开会——这让 CIKM 成为 SIGIR 一月关口或
    KDD 二月关口之后工作成熟时的自然下一站，也给录用作者留下 16 天的 ACM e-rights/TAPS 冲刺。
@@ -25,8 +25,8 @@ management/databases 三个社区共用一个会场的 ACM 会议。本包围绕
 7-11 日，意大利罗马，站点位于罗马 Sapienza 大学域名下）、五个 track 的征稿页、
 important-dates 与 submission-policies 页、CIKM '25 的 ACM DL 论文集记录（DOI
 10.1145/3746252）、dblp 的 CIKM 索引，以及 SIGIR/SIGWEB 主办方页面。若干官方域名
-在 2026-07-08 只能通过搜索渲染读取（网关拦截了直接抓取）；**2026-11-24** 已通过直接抓取
-**重新核验** CIKM 2026 的日程、各 track 征稿页、政策页与主席页，并据此更正了 camera-ready
+在 2026-07-08 只能通过搜索渲染读取（网关拦截了直接抓取）；**2026-11-24** 与
+**2026-12-27** 已通过直接抓取**重新核验** CIKM 2026 的日程、各 track 征稿页、政策页与主席页，11 月那次据此更正了 camera-ready
 日期、Applied track 截止日期与各 track 的评审方式；访问方式说明、完整来源清单与所有
 待核实条目见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
@@ -48,8 +48,10 @@ important-dates 与 submission-policies 页、CIKM '25 的 ACM DL 论文集记�
 | 参会 | 线下参会，至少一位作者 8-23 前注册；仅特殊情况可由代讲人报告；不接受预录视频 | 每周期 |
 | 出版 | ACM Digital Library（e-rights + TAPS）；2026 起开放获取（非 ACM Open 机构需付 APC，2026 补贴价 250/350 美元） | 每年 |
 
-截至 2026-11-24，CIKM 2026（罗马）已闭幕。CIKM 系列主页已宣布 **CIKM 2027 在澳大利亚悉尼**
-举办，但日期、官网与 CFP 均未公布；本包规则仍以 2026 届为标注清楚的先验。camera-ready
+**CIKM 2027（2026-12-27 核查）：已宣布，尚无征稿。** 地点为**澳大利亚悉尼**，但会期说法不一：承办方的
+预告页（[cikm2027.org](https://cikm2027.org/)，注明 "Full website coming soon"）写 2027 年 11 月 1-5 日，
+ACM SIGWEB 日历写 2027 年 10 月 25-29 日。投稿截止日、track 设置、页数上限与投稿平台均未公布，因此本包规则
+仍以 2026 届为标注清楚的先验。camera-ready
 页数放宽、费用金额与 2027 细节仍标注待核实而非断言。
 
 ## Skills
@@ -119,7 +121,7 @@ important-dates 与 submission-policies 页、CIKM '25 的 ACM DL 论文集记�
 | 你的处境 | 先用 | 再用 |
 |---|---|---|
 | 判断一篇边界论文投哪里 | `cikm-topic-selection` | `cikm-workflow` 算日历账 |
-| 手上有 CIKM 2026 在审稿件（当前周期） | `cikm-workflow` 模式 A | `cikm-camera-ready` 预备 + `cikm-author-response` 台账 |
+| 手上有在审稿件（截至 2026-12-27 无开放周期） | `cikm-workflow` 模式 A | `cikm-camera-ready` 预备 + `cikm-author-response` 台账 |
 | 为下一届起草 | `cikm-writing-style` + worked example | `cikm-experiments`、`cikm-related-work` |
 | 距离 deadline 一周 | `cikm-submission` | `cikm-supplementary` 做拆分决策 |
 | 做 resource 或 demo | `cikm-artifact-evaluation` | `cikm-submission` 查该 track 页数卡 |

@@ -1,24 +1,23 @@
 ---
 name: the-english-historical-review
-description: Use when targeting The English Historical Review (EHR) or deciding whether a British, European, or world history manuscript fits this venue. Encodes the journal's fit, its archival and empirical-rigor bar, primary-source and historiographical expectations, Chicago house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting The English Historical Review (EHR) or deciding whether a British, European, or world history manuscript fits this venue. Encodes the journal's fit, its archival and empirical-rigor bar, primary-source and historiographical expectations, EHR's own footnote house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # The English Historical Review (the-english-historical-review)
 
 ## Journal positioning
 
-The English Historical Review (EHR), published by Oxford University Press, is one of
-the oldest journals of historical scholarship and publishes research across British,
-European, and world history over a very wide chronological range — from the early
-medieval to the modern. Its defining expectation is **archival and empirical rigor**:
-an article should rest on a thorough, critically handled command of the primary record
-and contribute a precise, well-evidenced advance to historical knowledge, with its
-significance located accurately within the existing scholarship. EHR prizes exactness,
-documentary control, and an argument that the sources can fully sustain; sweeping
-interpretive claims that outrun the evidence, or essays light on primary research, are
-poor fits. This skill is a **fit / venue-selection / re-framing** aid. It does not
-replace the journal's current submission guidelines. Before submitting, re-check the
-live English Historical Review author instructions and style guide.
+The English Historical Review (EHR), published by Oxford University Press, is one of the
+oldest journals of historical scholarship and publishes research across British, European,
+and world history over a very wide chronological range — from about 400 CE to the present.
+Its defining expectation is **archival and empirical rigor**: an article should rest on a
+thorough, critically handled command of the primary record and contribute a precise,
+well-evidenced advance to historical knowledge, with its significance located accurately
+within the existing scholarship. EHR prizes exactness, documentary control, and an argument
+that the sources can fully sustain; sweeping interpretive claims that outrun the evidence,
+or essays light on primary research, are poor fits. This skill is a **fit / venue-selection
+/ re-framing** aid. It does not replace the journal's current submission guidelines. Before
+submitting, re-check the live English Historical Review author instructions and style guide.
 
 ## When to trigger
 
@@ -60,10 +59,12 @@ live English Historical Review author instructions and style guide.
 
 ## Structure & house style
 
-- Long-form scholarly article with a disciplined argument; defer exact word limits and
-  article types to the live guide.
-- Chicago notes-and-bibliography style with full footnotes; manuscript and archival
-  citations follow the journal's form, including repository, collection, and folio detail.
+- Long-form scholarly article with a disciplined argument; articles should not normally
+  exceed 15,000 words, and Notes and Documents 7,500, including footnotes; EHR does not use
+  subheadings.
+- References are footnotes in EHR's own house style, based on the Oxford Style Manual with
+  UK spelling, not Chicago; books are cited with place but not publisher. Following it in
+  detail is not required until acceptance.
 - Double-blind review: anonymize the manuscript — self-identifying citations and
   acknowledgements — per current policy.
 - Prose is precise and evidence-led; non-English and pre-modern sources are quoted and
@@ -76,10 +77,20 @@ live English Historical Review author instructions and style guide.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the OUP anchors, then cite the
   current English Historical Review page you checked.
-- Search the live site for "English Historical Review submission guidelines" and follow
-  the current version.
-- Re-check article types (articles, notes/documents where offered), word limits, the
-  Chicago footnote form, and the abstract requirement.
+- Official author guidelines: https://academic.oup.com/ehr/pages/General_Instructions (read
+  2026-12-27, with the style-sheet PDF it links to).
+- Verified essentials, as of that date:
+  - Articles normally at most 15,000 words including footnotes; Notes and Documents at most 7,500
+    (style sheet); abstract of 200-250 words.
+  - Double-anonymized peer review: leave author names out of the main text. Submit through
+    ScholarOne or by email to the editorial office, the latter with a separate title page.
+    Unsolicited reviews and Review Articles are not normally accepted.
+  - Alt text is required for all images, and funding sources (or their absence) must be stated.
+  - The open-access charge listed is GBP 2,808; Read and Publish agreements may cover it. The page
+    states no AI policy; OUP's general journal policy asks authors to disclose generative-AI use in
+    both the cover letter and the acknowledgements.
+- Re-check article types (articles, Notes and Documents), word limits, EHR's footnote form,
+  and the abstract length.
 - Confirm anonymization requirements for double-blind review.
 - Re-check image/plate permissions and specifications, and the
   translation/transcription policy for non-English and manuscript sources.
@@ -95,7 +106,7 @@ live English Historical Review author instructions and style guide.
 - [ ] Conclusions are proportioned strictly to the evidence, and uncertainty is acknowledged.
 - [ ] Documentary detail (dating, attribution, transcription) meets a high standard where load-bearing.
 - [ ] The manuscript is anonymized for double-blind review per current policy.
-- [ ] Chicago footnotes, any abstract, and translations/transcriptions are handled.
+- [ ] Footnotes, the 200-250-word abstract, and translations/transcriptions are handled.
 
 ## Common desk-reject triggers
 
@@ -122,6 +133,6 @@ live English Historical Review author instructions and style guide.
 [Argument] <the precise advance in one line — what it establishes or corrects>
 [Sources/historiography] <does the archival command + exact positioning clear EHR's rigor bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <word limit / Chicago style / anonymization / plate permissions / translation-transcription>
+[Official items to re-check] <word limit / EHR house style / anonymization / plate permissions / translation-transcription>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

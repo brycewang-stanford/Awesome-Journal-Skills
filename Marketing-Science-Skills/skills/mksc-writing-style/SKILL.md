@@ -63,7 +63,7 @@ Treat this skill as an executable review pass, not a prose hint. First lock the 
 【Notation】minimal, consistent, just-in-time?
 【Citations/format】INFORMS author-year; double-spaced 11–12pt; Word/LaTeX
 【Abstract/keywords】≤200 words; 3–6 keywords
-【Length】regular ≤ ~40 pages (all in) / Frontiers ≤6,000 words total
+【Length】regular ≤ ~40 pages (all in) / Practice Paper ≤25 pages (all in) / Frontiers ≤6,000 words total
 【Blinding】intact?
 【Next step】mksc-submission
 ```

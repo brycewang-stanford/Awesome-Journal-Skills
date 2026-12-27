@@ -11,8 +11,9 @@
 | **Publisher** | Oxford University Press (for the Royal Economic Society) |
 | **Founded** | 1998 |
 | **ISSN** | 1368-4221 (print) · 1368-423X (online) |
+| **Frequency** | 3 issues/year |
 | **Official** | [academic.oup.com](https://academic.oup.com/ectj) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`the-econometrics-journal`](../English-SocialScience-Journal-Skills/skills/the-econometrics-journal/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

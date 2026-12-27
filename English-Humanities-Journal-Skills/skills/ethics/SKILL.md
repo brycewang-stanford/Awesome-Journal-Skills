@@ -1,6 +1,6 @@
 ---
 name: ethics
-description: Use when targeting Ethics or deciding whether a moral, political, or legal philosophy manuscript fits this venue. Encodes the journal's fit across theoretical and applied moral philosophy, the normative-argument and originality bar, dialectical-engagement expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Ethics or deciding whether a moral, political, or legal philosophy manuscript fits this venue. Encodes the journal's fit across theoretical and applied moral philosophy, the normative-argument and originality bar, dialectical-engagement expectations, house style and triple-anonymous review norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Ethics (ethics)
@@ -59,14 +59,13 @@ submitting, re-check the live Ethics author instructions.
 
 ## Structure & house style
 
-- Full-length article in moral/political/legal philosophy with a sustained normative argument;
-  re-check current length expectations and article types on the live guide.
+- Full-length article in moral/political/legal philosophy with a sustained normative argument,
+  under 15,000 words including notes; the editors generally prefer 5,000-12,000.
 - Thesis and roadmap appear early; sections build the argument step by step; objections-and-replies
   are integral, not appended.
-- Citation follows the journal's current style; footnotes carry qualifications and secondary
-  dialectic.
-- Double-blind review: anonymize the manuscript (self-citations and acknowledgements) per current
-  policy.
+- Footnotes, not endnotes, in Chicago style; they carry qualifications and secondary dialectic.
+- Triple-anonymous review (editors, associate editors, and referees do not see author identity):
+  remove or neutralize identifying self-references, and drop references to unpublished manuscripts.
 - Prose is precise and argument-driven; normative commitments are made explicit rather than smuggled in.
 
 ## Official-submission checklist
@@ -74,13 +73,18 @@ submitting, re-check the live Ethics author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the press/society anchors, then cite the
   current Ethics page you checked.
-- Search the live site for "Ethics journal submission guidelines" (University of Chicago Press)
-  and follow the current version.
-- Re-check article types (full articles, discussion/review pieces), length expectations, and the
-  abstract requirement.
-- Confirm the citation/style format and anonymization for double-blind review.
-- Re-check the journal's policy on prior presentation/preprints, simultaneous submission, and
-  AI-use disclosure.
+- Official author guidelines: https://www.journals.uchicago.edu/journals/et/instruct (the live page
+  refused automated access on 2026-12-27; read as an archive snapshot of 2024-09-01, so re-check
+  every number).
+- Verified essentials, as of that snapshot:
+  - Original Articles under 15,000 words and Discussions under 6,000, both including notes and
+    references; abstract under 250 words at submission (100 or less in the final version).
+  - Discussions address articles published in Ethics within the previous five volumes, and only
+    from 90 days after publication. Uncommissioned book reviews and review essays are not accepted.
+  - Not under consideration elsewhere; no resubmission of a rejected paper without an invitation;
+    authors are asked not to post the manuscript online before or during submission.
+- Re-check article types, limits, and anonymization, plus any AI-use policy (the 2024 snapshot
+  states none).
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -94,7 +98,8 @@ submitting, re-check the live Ethics author instructions.
 
 ## Common desk-reject triggers
 
-- A restatement or small variation on a familiar normative position with no original advance.
+- A restatement or small variation on a familiar normative position with no original advance, or a
+  paper that primarily criticizes extant views.
 - Applied or case-driven work with no contribution at the level of moral theory.
 - An argument that ignores or only gestures at the strongest rival positions.
 - Imprecise normative theses, undefined key terms, or an opaque argument structure.

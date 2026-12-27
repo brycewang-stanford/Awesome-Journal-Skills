@@ -15,7 +15,7 @@
       "name": "iclr-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve ICLR-specific skills for ML conference submission strategy, grounded in official ICLR 2026 CFP, Author Guide, Reviewer Guide, Code of Ethics, Code of Conduct, and LLM-use policy.",
+      "description": "Twelve ICLR-specific skills for ML conference submission strategy, grounded in official ICLR 2027 CFP, author and reviewer guidelines, Code of Ethics, Code of Conduct, and AI policy.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

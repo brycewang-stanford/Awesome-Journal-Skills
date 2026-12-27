@@ -54,8 +54,9 @@ submitting, re-check the live Geology / GSA author instructions and data policy.
   reference materials, calibration, sensitivity) as longer venues, reported efficiently.
 - Alternative interpretations must be acknowledged and the preferred one justified, even in
   short form.
-- Supporting data, analytical detail, and code belong in a GSA data repository / supplement
-  with a persistent identifier so the compact main text remains reproducible.
+- New data must be archived in a trusted open repository with a persistent identifier; analytical detail
+  belongs in supplemental material so the compact main text remains reproducible. GSA posts supplemental files of accepted
+  papers to its Figshare repository, where each receives a DOI.
 
 ## Structure & house style
 
@@ -65,8 +66,8 @@ submitting, re-check the live Geology / GSA author instructions and data policy.
   format and the reader.
 - Figures must be few, self-explanatory, and decisive; each one must earn its place in the
   tight budget.
-- Methods and extended data move to the GSA data repository / supplemental material, with the
-  main text carrying only the load-bearing evidence.
+- Extended methods and data move to supplemental material (posted on GSA's Figshare
+  repository after acceptance), with the main text carrying only the load-bearing evidence.
 - A data-availability statement and repository deposition are expected; the supplement must
   support reproducibility of the compact result.
 
@@ -75,12 +76,26 @@ submitting, re-check the live Geology / GSA author instructions and data policy.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the GSA/Geology anchors, then cite the
   current Geology page you checked.
-- Search the live site for "Geology GSA author guidelines" and follow the current GSA
-  version.
+- Official author guidelines, read 2026-12-27:
+  https://www.geosociety.org/publications/journals/geology (scope, article types, sizing) and
+  https://www.geosociety.org/publications/author-information/preparing-your-manuscript; fees are at
+  https://www.geosociety.org/publications/author-information/publication-fees.
+  Submit at https://geology.msubmit.net.
+- Verified essentials, as of that date:
+  - Hard size limits: 18,500 characters with spaces (title, authors, affiliations, abstract, main text,
+    acknowledgments, and figure captions; the reference list is not counted), 35 references, and 4 figures
+    and tables combined. Abstract at most 250 words.
+  - Review: single anonymized or open, as each reviewer prefers; author names stay on the manuscript.
+  - Required: a cover letter arguing innovation, timeliness, and broad interest and listing related recent
+    papers; at least three suggested reviewers; each author's contributions; location data for samples.
+  - Fees: USD 1,750 per paper (USD 1,550 for GSA members), with waivers available on application; Gold
+    Open Access USD 2,800 (members USD 2,300) replaces that charge.
 - Re-check the **strict length, figure, and reference limits** and the abstract/format
   expectations specific to short letters.
-- Confirm the **GSA data-repository / supplemental-material policy** and deposit supporting
-  data with a persistent identifier.
+- Follow the **GSA data policy** (https://www.geosociety.org/publications/policies/data-policy, read
+  2026-12-27): authors must permanently archive new data used in the paper in a trusted, open repository
+  with persistent identifiers. Newly acquired data shown only in graphs must also be supplied as
+  supplemental material.
 - Re-check competing-interests, funding, author-contribution, AI-use disclosure, and
   open-access terms.
 - If the live official instructions conflict with this skill, the official instructions
@@ -92,7 +107,7 @@ submitting, re-check the live Geology / GSA author instructions and data policy.
 - [ ] The science genuinely fits the short-letter length without over-reaching.
 - [ ] Methods, data, and uncertainty remain defensible within the compressed format.
 - [ ] Figures are few, decisive, and self-explanatory.
-- [ ] Extended methods/data are in the GSA repository/supplement with an identifier.
+- [ ] New data are archived in a trusted repository with an identifier; extended methods are in the supplement.
 - [ ] Alternative interpretations are acknowledged and the preferred one justified.
 
 ## Common desk-reject triggers
@@ -102,7 +117,7 @@ submitting, re-check the live Geology / GSA author instructions and data policy.
 - A paper that genuinely requires full article length and is crammed into the limit.
 - Brevity used to hide thin evidence, missing uncertainty, or unaddressed alternatives.
 - Overstated significance not supported by the compact dataset.
-- Missing GSA data-repository deposition where required.
+- New data not archived, or shown only in graphs with no supplemental data supplied.
 
 ## Re-routing decision
 
@@ -121,6 +136,6 @@ submitting, re-check the live Geology / GSA author instructions and data policy.
 [Broad significance] <why a wide geoscience audience should care, in one line>
 [Fits-the-format] <can the result stand within the short-letter limit without over-reach?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <length/figure limits / GSA data repository / disclosures>
+[Official items to re-check] <length/figure limits / GSA data policy and supplement / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

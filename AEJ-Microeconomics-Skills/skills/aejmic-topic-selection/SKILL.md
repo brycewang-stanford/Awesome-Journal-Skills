@@ -1,6 +1,6 @@
 ---
 name: aejmic-topic-selection
-description: Use when deciding whether a microeconomics project fits the American Economic Journal: Microeconomics (AEJ: Micro) rather than JET, GEB, Theoretical Economics, Econometrica, or AEJ: Applied. Tests scope and broad-interest fit; it does not develop the model (see aejmic-theory-model).
+description: "Use when deciding whether a microeconomics project fits the American Economic Journal: Microeconomics (AEJ: Micro) rather than JET, GEB, Theoretical Economics, Econometrica, or AEJ: Applied. Tests scope and broad-interest fit; it does not develop the model (see aejmic-theory-model)."
 ---
 
 # Topic Selection & Scope Fit (aejmic-topic-selection)

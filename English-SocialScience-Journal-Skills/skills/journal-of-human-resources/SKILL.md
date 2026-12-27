@@ -7,7 +7,7 @@ description: Use when targeting Journal of Human Resources (JHR) or deciding whe
 
 ## Journal positioning
 
-JHR is a leading field journal for applied microeconomics on human capital and well-being — labor, education, health, and welfare/poverty — with a strong taste for microdata and credible, policy-relevant identification. It rewards careful empirical work that answers a question people care about with a research design the reader can trust. The readership is applied micro and labor/education/health economists, so the paper must combine a substantive question with state-of-the-art causal inference.
+JHR is a leading field journal for applied microeconomics on human capital and well-being — labor, education, health, and welfare/poverty — with a strong taste for microdata and credible, policy-relevant identification. It rewards careful empirical work that answers a question people care about with a research design the reader can trust. Despite its name, JHR does not consider management or personnel ("HR") research. The readership is applied micro and labor/education/health economists, so the paper must combine a substantive question with state-of-the-art causal inference.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the journal/University of Wisconsin Press site and the editorial submission system.
 
@@ -23,6 +23,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Labor economics: employment, wages, human capital, family, immigration, discrimination.
 - Education: schooling, returns, interventions, teacher/school effects, early childhood.
 - Health economics and health behaviors, especially with a human-capital or well-being angle.
+- Development, discrimination, and retirement, which the journal's editorial policies also name as fields it covers.
 - Welfare, poverty, inequality, and the evaluation of social programs and transfers.
 
 ## Method & evidence bar
@@ -36,15 +37,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the question, the data, the identification strategy, and the headline estimate early, and says why the answer matters for policy or human capital.
 - Position against the relevant applied-micro literature; "no one has estimated X for group Y" is not a contribution without a design or conceptual advance.
-- Uses an unstructured abstract and JEL codes; an online appendix carries robustness, heterogeneity, and data detail.
+- Draft the abstract to 100 words and have JEL codes ready: both are title-page requirements for accepted manuscripts, though not stated for initial submission. An online appendix carries robustness, heterogeneity, and data detail.
 - Exhibits should report interpretable magnitudes and clear identification (e.g., event-study plots, balance tables), not only point estimates.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Human Resources submission guidelines / instructions for authors" and follow the current version.
-- Re-check submission fee, formatting, abstract/JEL requirements, anonymization, and figure/table standards on the submission system.
-- Re-check the current data and code availability / replication policy and any deposit requirement.
+- Official author guidelines: https://jhr.uwpress.org/content/authors (verified 2026-11-24 in the depth pack), with the Editorial Policies PDF: https://journals.uwpress.wisc.edu/PDFs/JHR-Editorial-Policies.pdf (September 2024).
+- Verified essentials, as of 2026-11-24:
+  - Single-anonymous review: reviewers see author names.
+  - At most 40 pages including references, tables, and figures (12-point, 1.5 spacing), or 50 pages if double-spaced; overflow goes in an online appendix.
+  - Fee USD 175, nonrefundable, also for out-of-scope papers; no fee for invited revisions.
+  - A disclosure statement for each author and a data availability statement go before the body, with a data-archive plan in a footnote. Request any replication-policy exemption at initial submission.
+- For the full workflow install `jhr-skills`.
+- Re-check the fee (the older policies PDF still says USD 150) and the deposit rules on the day you submit.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -61,6 +67,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - "First to study X for population Y" with no design or conceptual advance.
 - Outdated methods (naive TWFE on staggered policy, weak IV, cosmetic RDD).
 - Significance reported without magnitude, mechanism, or policy interpretation.
+- Management or personnel research: outside the journal's scope, and the fee is not returned (try `human-resource-management`).
 
 ## Re-routing decision
 

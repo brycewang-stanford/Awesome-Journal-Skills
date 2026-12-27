@@ -63,9 +63,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conf.researchr.org/series/fse
+- Official research-papers call, FSE 2027 (35th edition, Shenzhen, July 12-16, 2027): https://conf.researchr.org/track/fse-2027/fse-2027-papers (read for the FSE depth pack, whose source map was verified 2026-11-24; series page https://conf.researchr.org/series/fse). Name history: before 2018 the series ran as FSE and ESEC/FSE in alternating years, the 2018-2023 editions listed on the series page are ESEC/FSE, and it has been FSE again since 2024.
+- Verified essentials, FSE 2027, as of that date:
+  - The single research deadline has passed (October 2, 2026, extended to October 3 AoE); author response ran December 14-18, 2026; initial notification January 22, 2027, major revisions due March 5, final notification March 31. No public FSE 2028 page was found.
+  - Research papers are published as journal articles in PACMSE. At most 18 pages plus 4 of references in the single-column `acmsmall` format (20 plus 4 for a major revision); a Data Availability section after the Conclusion is required and not counted.
+  - "Heavy" double-anonymous review; decisions are accept, reject or major revision, and clearly negative papers can be rejected early.
+  - Open access: no APC with an ACM Open co-author, otherwise $500 (ACM/SIG member) or $750 unless waived.
+- For the full workflow install `fse-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Portal: HotCRP for FSE 2027 (`fse2027.hotcrp.com`); confirm it again when the next call opens.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

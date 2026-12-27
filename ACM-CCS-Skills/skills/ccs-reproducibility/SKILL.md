@@ -7,7 +7,8 @@ description: Use when strengthening ACM CCS reproducibility evidence, including 
 
 Use this before submission and again before the artifact-evaluation deadline. Reopen the
 current CFP and call for artifacts to confirm what availability statement and packaging CCS
-expects this cycle.
+expects this cycle. For CCS 2027, artifacts behind the registered anonymous URL are due January 18,
+2027 (first cycle) or April 22, 2027 (second cycle), 11:59 PM AoE, and must not change after that.
 
 ## Evidence map
 
@@ -19,6 +20,8 @@ expects this cycle.
   adaptive attacker used, so the cost-versus-security tradeoff can be rechecked.
 - For measurements, document the vantage point, the collection window, the sampling frame,
   known blind spots, and the ground-truth validation.
+- When AI was used in the research in ways that bear on the conclusions, including to produce
+  artifacts, describe that use in the methods section (CCS 2027).
 - When artifacts cannot be shared — licensing, responsible disclosure, subject safety, or
   premature-release risk — say so explicitly and offer partial, synthetic, or redacted
   artifacts that still let a reader assess the methodology.

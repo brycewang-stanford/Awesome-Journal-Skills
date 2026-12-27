@@ -39,9 +39,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in model-driven
   engineering and the author can say why MODELS reviewers are the primary audience, not merely
   a convenient deadline.
-- Closest roster neighbors to compare before final routing: `international-symposium-on-
-  research-in-attacks-intrusions-and-defenses` (RAID), `ieee-international-requirements-
-  engineering-conference` (RE), `ieee-international-conference-on-data-engineering` (ICDE).
+- Closest roster neighbors to compare before final routing: `international-conference-on-software-engineering` (ICSE),
+  `ieee-acm-international-conference-on-automated-software-engineering` (ASE),
+  `ieee-international-requirements-engineering-conference` (RE).
   Break ties by contribution type, evidence shape, reviewer community, and the current
   official CFP from conf.researchr.org.
 
@@ -59,25 +59,30 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
-- Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
-- Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
+- Validate results by formal proof, rigorous demonstration (case study, simulation), or empirical evaluation (controlled experiment, survey); the MODELS 2027 Foundations Track asks for one of these.
+- State explicitly what is novel compared with prior modeling work; the call names this as a submission requirement.
+- For the Practice Track, describe the context of the MBE application, its efficacy (ideally against alternatives) and the lessons learned; negative results need a discussion of causes.
 - For MODELS, the evidence must support the venue-specific signature: a modeling paper where language semantics, tooling, and engineering use case are all credible.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Frame the contribution as a reusable modeling idea: language, semantics, transformation, method, tool, or empirical finding.
+- Separate main claims from exploratory results, and avoid overclaiming beyond the validation.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conf.researchr.org/series/models
+- Official research-papers call, MODELS 2027 (Budapest, 26 September - 1 October 2027): https://conf.researchr.org/track/models-2027/models-2027-research-papers (read 2026-12-27; series page https://conf.researchr.org/series/models).
+- Verified essentials, MODELS 2027, as of that date:
+  - Abstract March 12, paper March 19, 2027 (AoE, no extensions); author responses May 19-21 (offered only to submissions with enough support to be potentially accepted); notification June 11, 2027.
+  - Two tracks: Foundations (double-anonymous review) and Practice (single-anonymous, authors named).
+  - Both tracks: at most 10 pages of main text including figures, tables and appendices, plus 2 pages of references only. Extra pages cannot be bought. For Foundations papers the limit applies to the final non-anonymous version, so leave room for the author block.
+  - IEEE two-column conference format; the proceedings are published by IEEE (support comes from ACM SIGSOFT and IEEE TCSE). Artifact evaluation is optional, after acceptance.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Portal: EasyChair for MODELS 2027 (`easychair.org/conferences/?conf=models2027`).
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -91,15 +96,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Leaderboard-only novelty with weak explanation of why the method works.
-- Unclear data contamination, missing baselines, or evaluation that cannot be reproduced.
-- Claims about safety, fairness, health, or society without matching evidence and limitations.
+- A modeling language, transformation or tool presented without validation or a clear statement of novelty.
+- Exceeding the page limit or violating the IEEE format, which the call desk-rejects without review.
+- Hallucinated references or content, which MODELS 2027 says it actively screens for.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving MODELS reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses MODELS's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses MODELS's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `ieee-international-requirements-engineering-conference`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

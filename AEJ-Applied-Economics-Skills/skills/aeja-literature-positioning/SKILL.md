@@ -1,6 +1,6 @@
 ---
 name: aeja-literature-positioning
-description: Use when the marginal contribution of an American Economic Journal: Applied Economics (AEJ: Applied) manuscript is fuzzy or undersold and must be staked precisely against prior applied-micro work. Positions the contribution; it does not fix the identification (aeja-identification) or the prose (aeja-writing-style).
+description: "Use when the marginal contribution of an American Economic Journal: Applied Economics (AEJ: Applied) manuscript is fuzzy or undersold and must be staked precisely against prior applied-micro work. Positions the contribution; it does not fix the identification (aeja-identification) or the prose (aeja-writing-style)."
 ---
 
 # Literature Positioning (aeja-literature-positioning)

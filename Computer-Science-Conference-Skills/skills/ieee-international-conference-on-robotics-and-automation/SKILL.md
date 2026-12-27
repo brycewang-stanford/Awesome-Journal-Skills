@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: robotics, automation, manipulation, perception, planning, control, and embodied AI systems.
 - Distinctive fingerprint for reviewer calibration: robotics, automation, manipulation, perception, planning, control, embodied, venue-specific, contribution, flagship, ieee-ras.
-- Official anchor domain: www.ieee-ras.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: 2027.ieee-icra.org for the 2027 edition (`YYYY.ieee-icra.org` each year); www.ieee-ras.org for the series. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -42,13 +42,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Closest roster neighbors to compare before final routing: `ieee-rsj-international-conference-
   on-intelligent-robots-and-systems` (IROS), `robotics-science-and-systems` (RSS). Break ties
   by contribution type, evidence shape, reviewer community, and the current official CFP from
-  www.ieee-ras.org.
+  2027.ieee-icra.org.
 
 ## What distinguishes this venue from its closest siblings
 
-- **Sponsorship & cadence.** Sole flagship of the **IEEE Robotics & Automation Society (RAS)**, held annually — distinct from **IROS**, which is **co-sponsored by IEEE RAS and the Robotics Society of Japan (RSJ)** (the "IEEE/RSJ" in its name).
+- **Sponsorship & cadence.** A flagship of the **IEEE Robotics & Automation Society (RAS)**, held annually (RAS counts three flagship conferences, CASE among them) — distinct from **IROS**, which is **co-sponsored by IEEE RAS and the Robotics Society of Japan (RSJ)** (the "IEEE/RSJ" in its name).
 - **Center of gravity.** Broad automation / manipulation / planning / control across the full robotics stack; the single most prestige-dense robotics deadline.
-- **vs RSS.** RSS is single-track and foundations/algorithmic-model forward; route model-and-theory results there and integrated hardware/system results here. Confirm the current cycle on www.ieee-ras.org.
+- **vs RSS.** RSS is single-track and foundations/algorithmic-model forward; route model-and-theory results there and integrated hardware/system results here. Confirm the current cycle on the year site.
 
 ## ICRA-specific routing detail
 
@@ -74,9 +74,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra
+- Official call: https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/ (depth-pack source map, verified 2026-12-27); series page: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/
+- Verified essentials for ICRA 2027 (Seoul, May 24-28, 2027), as of 2026-12-27; submission closed on September 16, 2026 and no ICRA 2028 call was found:
+  - 8 pages for the complete paper, references and acknowledgment included, with no appendix allowance; longer papers are returned without review.
+  - Double-anonymous review. The published timeline shows no rebuttal stage.
+  - Optional video (at most 180 seconds and 20 MB) only with the initial submission.
+  - AI-generated content is disclosed in the acknowledgments; at least three RAS keywords are selected in the portal.
+- For the full workflow install `icra-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: PaperPlaza (ras.papercept.net). Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

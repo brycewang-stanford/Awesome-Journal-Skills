@@ -17,7 +17,7 @@ same deliverable as the stamp artifact (de-anonymized, permanently archived).
 | Mechanism | What it certifies | What earns it |
 |---|---|---|
 | TVCG Replicability Stamp (GRSI) | An independent volunteer reproduced the paper's results from your code/data | A public repository + a single documented build/run path that regenerates the key figures/results |
-| Open Practices disclosures | Transparent reporting of open code, data, preprints, preregistration | Filling the camera-ready Open Practices form honestly and posting the materials |
+| Open Practices disclosures | VIS 2027: Plan S compliance (required), an open-access preprint and long-term archiving of supplemental material (both recommended); preregistration is not on the page | Completing the camera-ready checklist honestly and posting the materials |
 
 Unlike a graded badge ladder, the stamp is **binary**: an evaluator either reproduces your results
 or does not. The failure mode is therefore always "it did not build/run on their machine," never

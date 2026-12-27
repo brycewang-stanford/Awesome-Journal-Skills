@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/journal-JOM-0b3d62)](https://www.ascm.org/making-an-impact/research/journal-operations-management/jom/)
-[![Index](https://img.shields.io/badge/index-FT50-1f6feb)](https://en.wikipedia.org/wiki/Journal_of_Operations_Management)
+[![Index](https://img.shields.io/badge/index-FT50-1f6feb)](https://www.jom-hub.com/home)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 English | [简体中文](README.zh-CN.md)

@@ -1,6 +1,6 @@
 ---
 name: ieee-transactions-on-signal-processing
-description: Use when targeting IEEE Transactions on Signal Processing or deciding whether a signal-processing methods manuscript fits this venue. Encodes the journal's fit, the algorithm-plus-analysis bar, the baseline-and-guarantee expectation, the regular-paper-vs-correspondence framing, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting IEEE Transactions on Signal Processing or deciding whether a signal-processing methods manuscript fits this venue. Encodes the journal's fit, the algorithm-plus-analysis bar, the baseline-and-guarantee expectation, the regular-paper format, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # IEEE Transactions on Signal Processing (ieee-transactions-on-signal-processing)
@@ -61,9 +61,10 @@ Processing author information and submission system.
 
 ## Structure & house style
 
-- IEEE format; the journal publishes full **Regular Papers** and shorter
-  **Correspondence** items — match the article type to the contribution and re-check
-  current definitions on the live guide.
+- IEEE format; the journal publishes full **Regular Papers** and **Overview Articles**
+  (contact the Editor-in-Chief first; a white paper must be approved). The only
+  Correspondence type is the 2-page **Comment Correspondence** on a published paper; it
+  is not an outlet for short original results. Re-check definitions on the live guide.
 - The signal model and problem statement come early and precisely; the proposed method
   and its analysis are the core, with derivations in-text or in appendices.
 - The introduction motivates the SP gap, not an application novelty; relate the method
@@ -76,9 +77,16 @@ Processing author information and submission system.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center anchors,
   then cite the current Signal Processing page you checked.
-- Search the live site for "IEEE Transactions on Signal Processing information for
-  authors" and follow the current submission-system version.
-- Re-check article types (Regular Paper vs. Correspondence), length/overlength policy,
+- Official author guidelines (shared by the Signal Processing Society transactions):
+  https://signalprocessingsociety.org/publications-resources/information-authors (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Single-anonymized review; submission through the IEEE Author Portal, with an EDICS category required.
+  - Regular Papers: at most 13 double-column pages at submission including references and appendices, 16
+    when revised; supplemental text over 6 pages needs Editor-in-Chief approval. Abstract of 150 to 250 words.
+  - Mandatory charge of $220 for each published page beyond ten.
+  - A paper rejected by any journal or conference must be submitted with the earlier reviews quoted and
+    answered. After a journal rejection, other than for scope, only one resubmission is allowed. Sharing code and data is encouraged, not required.
+- Re-check article types (Regular Paper vs. Overview Article), length/overlength policy,
   and the IEEE template.
 - Confirm reproducibility expectations: code/data availability and reproducible-research
   practices for any empirical claims.
@@ -121,7 +129,7 @@ Processing author information and submission system.
 [Method + analysis] <algorithm and the guarantee/analysis that anchors it>
 [Baselines] <are competitors correct, current, and matched?>
 [Top risk] <the single most likely reason for rejection>
-[Article type] Regular Paper / Correspondence
+[Article type] Regular Paper / Overview Article / Comment Correspondence
 [Official items to re-check] <article type / length / reproducibility / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

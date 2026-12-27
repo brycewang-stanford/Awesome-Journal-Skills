@@ -1,15 +1,15 @@
 ---
 name: aer-insights
-description: Use when targeting AER: Insights or deciding whether a short-format economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: "Use when targeting AER: Insights or deciding whether a short-format economics manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics."
 ---
 
 # AER: Insights (aer-insights)
 
 ## Journal positioning
 
-AER: Insights is the American Economic Association's short-format, general-interest journal. It publishes a single crisp, important idea — one well-identified result or one sharp theoretical point — executed cleanly and concisely, for the same discipline-wide readership as AER. The editorial culture is built around focus and speed: a tight paper that makes one point convincingly, with a faster-turnaround ethos, not a full omnibus paper padded to short length.
+AER: Insights is the American Economic Association's short-format, general-interest journal. It publishes a single crisp, important idea — one well-identified result or one sharp theoretical point — executed cleanly and concisely, for the same discipline-wide readership as AER. The editorial culture is built around focus and speed: a tight paper that makes one point convincingly, with a faster process (after review the first decision is reject or conditional accept, with no traditional revise-and-resubmit), not a full omnibus paper padded to short length.
 
-This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the editorial-manager submission system.
+This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the ScholarOne submission system.
 
 ## When to trigger
 
@@ -34,16 +34,23 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- The paper is short by design: a compact introduction, the single result, the minimal supporting analysis, and a brief discussion — built around one figure or table.
+- The paper is short by design: a compact introduction, the single result, the minimal supporting analysis, and a brief discussion — ideally built around one figure or table (five exhibits is the maximum).
 - The introduction states the one point, why it is general-interest, and why it is convincing, with no padding.
-- AER: Insights enforces a short length limit and uses an unstructured abstract and JEL codes; keep the main text disciplined and push only essential secondary material to an appendix.
+- AER: Insights enforces a word cap, an exhibit cap, and a 100-word abstract; the AEA Style Guide (optional at submission, required once accepted) allows no significance asterisks in tables; keep the main text disciplined and push only essential secondary material to an appendix.
 - Exhibits should make the single result legible at a glance; the whole paper is organized around that exhibit.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "AER: Insights submission guidelines" and the AEA "Data and Code Availability Policy," and follow the current versions.
-- Re-check the current length limit, submission fee, formatting, abstract/JEL, and anonymization on the editorial-manager system — the length cap is the defining constraint, so confirm it.
+- Official author guidelines: https://www.aeaweb.org/journals/aeri/submissions (read 2026-11-23, as recorded in the depth pack's source map).
+- Data and code policy: https://www.aeaweb.org/journals/data/data-code-policy.
+- Verified essentials, as of that date:
+  - Every manuscript must be anonymized, because the AEA is running a three-year trial of author-anonymized review: title and abstract on page 1, with names, affiliations, and acknowledgements in a separate "title page" PDF. The editorial-policy page still describes single-blind review.
+  - Length: 7,000 words with no exhibits, minus 200 words per exhibit, and at most five exhibits of one page each. Papers over the cap are returned without review, and a word-count PDF is required. Abstract at most 100 words.
+  - Submission fee: AEA members USD 200 / 100 / 0, nonmembers USD 300 / 200 / 0 (high- / middle- / low-income country), with 50 percent refunded if rejected without review; USD 15 per typeset page on publication.
+  - A Disclosure Statement PDF from each author, or the paper is not reviewed. AI use is described at submission; field experiments need an AEA RCT Registry number.
+- For the full workflow install `aer-insights-skills`.
+- Re-check the word and exhibit caps, fee tier, and anonymization rules; the length cap is the defining constraint. The AEA pages read do not mention JEL codes; the ScholarOne form may still ask for them.
 - Re-check the current data/code deposit and verification workflow (openICPSR / AEA Data Editor) — enforced before acceptance.
 - If the live official instructions conflict with this skill, the official instructions win.
 

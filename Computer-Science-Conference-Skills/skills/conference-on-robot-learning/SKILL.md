@@ -77,9 +77,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.corl.org/
+- Official author instructions: https://www.corl.org/contributions/instruction-for-authors (CoRL 2026, read 2026-12-27). CoRL 2026 (Austin, November 9-12, 2026) has met; www.corl.org still showed only CoRL 2026 on that date.
+- Verified essentials, CoRL 2026, as of that date:
+  - Double-blind on OpenReview; submissions without a robotics focus are returned without review. After decisions, accepted papers and their reviews are made public.
+  - 8 pages of main text, including a Limitations section, which the call says all submissions should have; references, acknowledgments and an optional appendix are not counted; 9 pages at camera-ready.
+  - One-page anonymous PDF rebuttal on the official template, without links. Papers in which no reviewer or area chair reaches weak accept can be rejected without a rebuttal.
+  - Every submission names an author who will review for CoRL, unless none is qualified or all are exempt; missing this can mean desk rejection.
+  - Generative-AI use is disclosed in the submission form; papers with nonexistent citations are desk-rejected. Proceedings appear in PMLR.
+- For the full workflow install `corl-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

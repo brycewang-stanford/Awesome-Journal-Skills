@@ -76,9 +76,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://mobilehci.acm.org/
+- Official paper submission page, MobileHCI 2027 (Limassol, Cyprus, September 20-23, 2027): https://mobilehci.acm.org/2027/submission/ (read 2026-12-27).
+- Verified essentials, MobileHCI 2027, as of that date:
+  - Abstract February 10, paper February 17, 2027 (AoE); first notification April 15, revised submission May 13, final notification June 17, 2027.
+  - Papers are published in the journal PACM HCI (PACMHCI), so decisions are accept, minor revision, major revision or reject, followed by a revision cycle.
+  - 5,000-8,000 words encouraged; under 5,000 counts as a short paper, and over 12,000 is desk-rejected unless the length is justified. References and appendix do not count. Abstract of 150 words or less.
+  - Fully anonymized, including supplements and links, with your own prior work cited in the third person; generative-AI use must be disclosed. Open access: no APC for ACM Open institutions, otherwise $500 (ACM/SIG member) or $750 unless waived.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current ACM PCS/Precision Conference author guide and contribution-type policy.
+- Portal: PCS, society SIGCHI, conference "MobileHCI 2027", track "MobileHCI 2027 papers"; single-column ACM manuscript template.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -1,35 +1,42 @@
 ---
 name: sigcomm-review-process
-description: Use when explaining or planning around ACM SIGCOMM peer review — double-blind HotCRP reviewing, SIGCOMM 2027's collaborative reviewing with a single consensus review and no rebuttal or one-shot revision, the three decisions (conference accept with shepherd, CCR accept, reject), reciprocal reviewers, the general-accessibility test, and how the SIGCOMM 2026 early-reject/rebuttal/one-shot pipeline differed.
+description: Use when explaining or planning around ACM SIGCOMM peer review — double-blind HotCRP reviewing, SIGCOMM 2027's collaborative reviewing with a single consensus review and no author response period, shepherded minor revisions into PACMNET, the journal-only option for major revisions, reciprocal reviewers, the general-accessibility test, and how the SIGCOMM 2026 early-reject/rebuttal/one-shot pipeline differed.
 ---
 
 # SIGCOMM Review Process
 
 Use this to reason about review-stage strategy. Reopen the current CFP and submission page
 before making process claims; the mechanisms below are the SIGCOMM 2027 rendering
-(re-verified 2026-11-24), and SIGCOMM changes its review model between editions — 2027 changed
-it substantially.
+(re-verified 2026-12-27). SIGCOMM changes its review model between editions, and the 2027 CFP
+itself was revised after 2026-11-24: an earlier text offered acceptance into CCR, the current one
+does not.
 
-## SIGCOMM 2027: collaborative reviewing, three decisions, no reply window
+## SIGCOMM 2027: collaborative reviewing, shepherded revisions, no reply window
 
-- **Collaborative reviewing.** The reviewers of a paper are in conversation from the start,
+- **Collaborative reviewing.** At least three non-conflicted PC members review each paper, in
+  conversation from the start,
   asking each other questions and airing disagreements before anyone commits to a verdict.
   After the PC decides, they write **one relatively short consensus review** — closer to a PC
   summary than a set of detailed individual reviews.
-- **No rebuttals or one-shot revisions.** Nothing the author writes after submission changes
-  the decision; the paper has to answer the predictable objections itself.
+- **No author response period.** Nothing the author writes between submission and decision
+  changes the outcome; the paper has to answer the predictable objections itself. Authors do
+  interact with a shepherd during the revision period.
 - **Reciprocal reviewers.** Each submission names an author willing to review (normally a PhD
   holder); these external reviewers widen the pool and may be asked to review as many papers
   as their own submissions.
 - **General accessibility is a criterion.** The PC will reject papers whose motivation or
   approach most SIGCOMM attendees would not understand.
-- **Three decisions:**
-  - **Accepted into the SIGCOMM conference** — every such paper gets a shepherd, owes a video,
-    and is presented in person at a small-scale discussion session; a subset is also chosen for
-    a plenary talk (chosen to spark discussion, explicitly not a quality tier).
-  - **Accepted into CCR** — rejected from the conference but offered publication as a regular
-    Computer Communication Review research article; authors may decline and resubmit elsewhere.
-  - **Rejected** from both.
+- **What can come back:**
+  - **Minor revision → acceptance in PACMNET.** A PC shepherd oversees the revision and must
+    approve it; the paper appears in the PACMNET SIGCOMM issue (official publication date
+    July 18th, 2027) and its authors are invited to present. They may decline; if they accept
+    they owe a video and an in-person discussion session. A small subset also gets a plenary talk
+    (chosen to spark discussion, explicitly not a quality tier).
+  - **Major revision → journal-only option.** For papers the PC supports but that need major
+    changes: also shepherded, published in a journal, and not presented at the conference. The
+    CFP says talks with "a top journal" are under way and expects details in January 2027; until
+    then the journal, terms and timetable are 待核实.
+  - **Reject.** Rejected papers are treated as permanently confidential.
 
 ## SIGCOMM 2026 (history): the layered pipeline
 
@@ -67,8 +74,8 @@ exact subarea, so a missing state-of-the-art baseline is caught rather than skim
   not at all.
 - **Consensus review:** read it as the PC's decision rationale; one unresolved
   evaluation-realism point outweighs several style notes when planning the next submission.
-- **CCR offer:** a real publication decision, not a consolation prize — weigh it against a
-  resubmission elsewhere.
+- **Journal-only offer:** a real publication decision, not a consolation prize — weigh it against
+  a resubmission elsewhere once the journal and its terms are announced.
 - **Shepherding:** the shepherd is an ally who signs off the final version, including appendix
   necessity — engage early through HotCRP comments rather than surfacing surprises at the
   camera-ready deadline.
@@ -78,8 +85,8 @@ exact subarea, so a missing state-of-the-art baseline is caught rather than skim
 ## Output format
 
 ```text
-[Current stage] submitted / under collaborative review / decision / CCR choice / camera-ready
-[Outcome class] conference accept (shepherd) / CCR accept / reject — 2026 model: early reject / rebuttal / one-shot revision
+[Current stage] submitted / under collaborative review / decision / shepherded revision / journal-only choice / final version
+[Outcome class] minor revision into PACMNET (shepherd) / major revision, journal-only / reject — 2026 model: early reject / rebuttal / one-shot revision
 [Decision actors] <reviewers / discussion / shepherd / chairs>
 [Likely leverage] <contribution / evaluation realism / baselines / measurement / clarity>
 [Forbidden moves] <identity leak / new unsupported results / dodging the issue list>

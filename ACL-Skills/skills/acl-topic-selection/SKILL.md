@@ -41,7 +41,11 @@ at *commitment* time, which gives topic strategy an unusual second chance.
 
 Because commitment is decoupled, "ACL vs EMNLP" is often not a submission-time
 decision: submit to ARR when ready, then commit to the conference whose window
-and bar the finished package fits.
+and bar the finished package fits. For ACL 2027 the limits are fixed: last ARR
+submission January 4, 2027, commitment by March 15, 2027 (AoE).
+
+ARR and ACL 2027 have dropped the separate "LLM agents for NLP" track; agent papers
+remain welcome under the track that matches their contribution to language processing.
 
 ## Long or short
 

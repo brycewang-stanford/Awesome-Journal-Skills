@@ -6,8 +6,8 @@ description: Use when designing the experimental program for an ICCV paper again
 # ICCV Experiments
 
 An ICCV experimental program is built under a fixed, unrepeatable date: the
-early-March deadline of an odd year (March 7 in 2025, with supplement due the
-same day). The program design problem is therefore *sequencing under a
+early-March deadline of an odd year (ICCV 2027: paper **March 11, 2027 AoE**, declared
+fixed; supplement March 18). The program design problem is therefore *sequencing under a
 deadline*, on top of the usual question of what evidence convinces a vision
 reviewer. Both are handled here.
 
@@ -60,7 +60,7 @@ Structure the ablation grid so every row flips one switch, and include the two
 rows that distinguish a mechanism from a lucky configuration: the *transplant*
 (your module inserted into a baseline — does the gain travel?) and the
 *sensitivity sweep* (is the headline number a plateau or a spike?). Rows argued
-from in the text belong in the body; the full grid goes to the same-day
+from in the text belong in the body; the full grid goes to the
 supplement. If the core ablation shows the mechanism is not doing the work, that
 is an October discovery you want in November — which is why it runs first (see
 sequencing below).
@@ -88,10 +88,11 @@ per week*:
    the cheap rows.
 3. **Breadth pass** (January): second domain, transfer, robustness suite —
    whatever supports the claim's outer scope.
-4. **Freeze margin** (mid-February): the main table freezes ~2–3 weeks out; the
-   deadline is same-day for the supplement, so late results have no legal
-   landing zone except the rebuttal — and reviewers may not request major new
-   experiments anyway.
+4. **Freeze margin** (mid-February): the main table freezes ~2–3 weeks out. In ICCV 2027
+   the supplement closes a week after the paper (March 18 AoE), which leaves room to
+   finish secondary tables, but nothing the paper itself claims can wait for it. After
+   that only the rebuttal remains, and in 2025 reviewers were told not to request
+   significant new experiments.
 5. **Rebuttal reserve**: hold 10–20% of compute for May; the most common
    winnable rebuttal item is a small matched re-run reported as a mini-table
    (`iccv-author-response`).
@@ -114,9 +115,10 @@ checklist fills itself.
 
 ## Reverify each cycle
 
-- The 2027 deadline chain — sequencing above is calendar-shaped and the calendar
-  is 待核实 until posted.
-- Whether supplements stay same-day (changes step 4).
+- The live Dates page (2027 chain checked 2026-12-27: paper March 11, supplement
+  March 18, rebuttal May 5-12, all AoE).
+- The contemporaneous-work date (January 11, 2027 for ICCV 2027), which decides which new
+  baselines reviewers can fairly expect.
 - Evaluation-server rules and submission budgets on your benchmarks.
 - Any new ethics/human-data documentation the 2027 forms may require.
 

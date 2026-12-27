@@ -69,9 +69,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://kdd.org/
+- Official call: https://kdd2027.kdd.org/research-track-call-for-papers/ (read 2026-12-27); series home: https://kdd.org/
+- Verified essentials, as of 2026-12-27:
+  - KDD 2027 (August 1-5, 2027, San Jose) has two submission cycles. Cycle 1 closed in July 2026; Cycle 2 is abstract January 18, 2027, paper January 25, 2027 (AoE), rebuttal March 22 - April 4, notification May 3.
+  - Research, Applied Data Science, Datasets and Benchmarks, and AI for Sciences full papers: 8 content pages in ACM `sigconf`, then references and an optional appendix without a page limit.
+  - Research Track is double-blind; the other three tracks are single-blind. A paper goes to one track only, with no transfers.
+  - Applied Data Science papers must quantify post-launch performance or are desk-rejected, apart from narrow exceptions listed in the ADS call (https://kdd2027.kdd.org/applied-data-science-ads-track-call-for-papers/). Per-author caps in Cycle 2: Research 5 (1 for an author with no earlier top-tier paper), ADS 5, AI for Sciences 4, Datasets and Benchmarks 2.
+- For the full workflow install `kdd-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: OpenReview, one group per track and cycle; complete profiles for all authors, author list frozen at the abstract deadline, and a link-free rebuttal. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

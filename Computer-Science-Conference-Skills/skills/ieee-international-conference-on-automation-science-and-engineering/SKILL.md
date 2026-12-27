@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: automation science, manufacturing, logistics, cyber-physical systems, scheduling, and industrial robotics.
 - Distinctive fingerprint for reviewer calibration: automation, manufacturing, logistics, cyber-physical, scheduling, industrial, robotics, venue-specific, contribution, ieee-ras.
-- Official anchor domain: www.ieee-ras.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: 2027.ieeecase.org for the 2027 edition; www.ieee-ras.org for the series. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,11 +43,11 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   on-human-robot-interaction` (HRI), `ieee-international-conference-on-robot-and-human-
   interactive-communication` (RO-MAN), `international-symposium-on-robotics-research` (ISRR),
   `international-symposium-on-experimental-robotics` (ISER). Break ties by contribution type,
-  evidence shape, reviewer community, and the current official CFP from www.ieee-ras.org.
+  evidence shape, reviewer community, and the current official CFP from 2027.ieeecase.org.
 
 ## What distinguishes this venue from its closest siblings
 
-- **What CASE is.** The **IEEE RAS** flagship for **automation science & engineering** — manufacturing, scheduling, logistics, planning, and automation systems with an industrial/operations slant.
+- **What CASE is.** The **IEEE RAS** flagship (one of three the society counts) for **automation science & engineering** — manufacturing, scheduling, logistics, planning, and automation systems with an industrial/operations slant.
 - **vs RO-MAN.** RO-MAN is about **robot–human interactive communication** (social/cognitive HRI), a different reviewer community; do not route automation-systems work there.
 - **vs ICRA/IROS.** Send general manipulation/perception/control to ICRA/IROS; reserve CASE for automation-systems and applied-engineering contributions.
 
@@ -68,14 +68,18 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - Lead with the robot task and system constraint before the algorithmic component.
-- Use video or supplementary material only as allowed by the current anonymous-review policy.
+- Use video or supplementary material only as the current call allows; the review mode for CASE 2027 was not verified.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/case
+- Official pages: https://2027.ieeecase.org/ (its Contributing menu holds the Call for Papers) and the series page https://www.ieee-ras.org/conferences-workshops/fully-sponsored/case/. Both refuse automated reads; read 2026-12-27 through a Wayback snapshot of the series page (2026-11-01) and search renderings of the official pages.
+- Verified essentials, as of that date:
+  - Next edition: CASE 2027, the 23rd, Linz, Austria, August 23-27, 2027. Special-session proposals are due January 15, 2027; regular and special-session papers March 1, 2027.
+  - CASE 2027 page limits, review mode and fees were not verified. The CASE 2026 call (https://2026.ieeecase.org/call-for-papers/) set 6 pages including references, up to 2 more at an extra charge, and returned papers over 8 pages without review; work-in-progress and industry presentation-only papers had 4 pages.
+  - Accepted T-ASE papers can also be presented at CASE; check the transfer window in the call.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.

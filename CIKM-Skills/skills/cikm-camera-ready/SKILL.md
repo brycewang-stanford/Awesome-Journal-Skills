@@ -6,7 +6,7 @@ description: Use when turning an accepted CIKM paper into its ACM proceedings ve
 # CIKM Camera Ready
 
 CIKM 2026 notified on August 7 and collected camera-ready on August 23 — a sixteen-day
-window that also closed author registration (source map, re-verified 2026-11-24). Because CIKM publishes through ACM's Digital Library
+window that also closed author registration (source map, re-verified 2026-12-27). Because CIKM publishes through ACM's Digital Library
 (the CIKM '25 volume is DOI 10.1145/3746252), that window contains not just editing
 but ACM's production machinery: e-rights completion, then source upload through TAPS,
 whose validation rejects malformed LaTeX. Start the clock at notification, not when
@@ -113,14 +113,15 @@ Teams that handle this transparently keep the baseline-citation afterlife
 
 ## Rome logistics strand (parallel, not sequential)
 
-Registration, visa lead time for Italy/Schengen, and presentation format run in
-parallel with production. CIKM 2026 required at least one author to register by the
+Registration, visa lead time (Italy/Schengen for 2026; Australia for CIKM 2027), and
+presentation format run in parallel with production. CIKM 2026 required at least one author to register by the
 August 23 author-registration deadline (listing the papers they present) and to
 present **in person** — no pre-recorded videos or remote talks, a proxy presenter only
 in exceptional circumstances, and unpresented papers risk removal from the
 proceedings. ACM is Open Access from 2026: check whether an author's institution is in
 ACM Open, otherwise budget the APC (2026 subsidy USD 250 for ACM/SIG members, USD 350
-for non-members) unless a waiver applies. Assign the logistics strand to a different
+for non-members, stated for conferences scheduled for 2026 only — the CIKM 2027 price
+is not published) unless a waiver applies. Assign the logistics strand to a different
 author than the TAPS strand; the sixteen days do not fit both jobs for one person.
 
 ## Output format

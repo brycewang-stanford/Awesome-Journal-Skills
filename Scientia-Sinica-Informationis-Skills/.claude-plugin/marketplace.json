@@ -15,7 +15,7 @@
       "name": "ssi-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "面向《中国科学：信息科学》(SCIENTIA SINICA Informationis, SSI) 的 12 个中文技能，覆盖国家级大信息学科旗舰的投稿、审稿、修回与录用全流程，事实以官网 scis.scichina.com 与 CNKI/万方双源核实（2026-07-09），未确认项标注待核实。",
+      "description": "面向《中国科学：信息科学》(SCIENTIA SINICA Informationis, SSI) 的 12 个中文技能，覆盖国家级大信息学科旗舰的投稿、审稿、修回与录用全流程，事实以官网 scis.scichina.com 与 CNKI/万方双源核实，未确认项标注待核实。",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

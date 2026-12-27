@@ -39,14 +39,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in theory
   flagship and the author can say why FOCS reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `international-conference-on-very-
-  large-data-bases` (VLDB), `acm-symposium-on-theory-of-computing` (STOC). Break ties by
+- Closest roster neighbors to compare before final routing: `acm-symposium-on-
+  theory-of-computing` (STOC), `conference-on-learning-theory` (COLT). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   focs.computer.org.
 
 ## What distinguishes this venue from its closest siblings
 
-- **Sponsorship & season.** **IEEE Computer Society** (TC on Mathematical Foundations of Computing), held each **autumn**; sister to **STOC** (**ACM SIGACT**, **spring**).
+- **Sponsorship & season.** **IEEE Computer Society** (TC on Mathematical Foundations of Computing), normally held in **autumn** (FOCS 2025 met in December); sister to **STOC** (**ACM SIGACT**, **spring**).
 - **Scope is near-identical to STOC.** Differentiate by **deadline/cycle and program committee**, not by topic or prestige.
 - **vs SODA/CCC/ITCS.** Route algorithms-heavy work to SODA, complexity-specific work to CCC, and conceptual/early theory to ITCS when the general theory venues are not the best fit.
 
@@ -58,25 +58,31 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- For systems/data papers, use realistic workloads, data sizes, and baselines; for theory papers, give exact statements and complete proofs.
-- Explain the data model, assumptions, complexity, and implementation details at the level reviewers can audit.
-- Connect the result to a durable database, algorithmic, or theoretical problem rather than a one-off benchmark.
+- Give exact statements and complete proofs, so that the main claims can be fully verified from the submission.
+- Explain the model of computation, assumptions, and complexity bounds at the level reviewers can audit.
+- Connect the result to a durable algorithmic or theoretical problem rather than a one-off variant.
 - For FOCS, the evidence must support the venue-specific signature: a theory paper with sharp result, proof novelty, and foundations-level importance.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- Lead with the formal or systems problem and the new capability the paper creates.
-- Use figures or examples to make the model clear before dense proof or system detail.
+- Lead with the formal problem and the new capability the paper creates.
+- Use figures or examples to make the model clear before dense proof detail.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://focs.computer.org/
+- Newest official call: https://focs.computer.org/2026/call-for-papers-2/ (FOCS 2026; read 2026-12-27)
+- Verified for FOCS 2026 only (67th edition, New York, November 8-11, 2026, now past):
+  - No page limit, and the full version is encouraged; the committee is only guaranteed to read the abstract, the references and the first ten pages after the title page. Proofs must let the main claims be fully verified.
+  - Single column, 11-point or larger, at least 1-inch margins, letter paper.
+  - Double-blind; posting the full version on arXiv, ECCC or IACR ePrint is encouraged. Substantive generative-AI use goes in an "AI Disclosure" statement at the end of the paper.
+- FOCS 2027 is announced for San Diego, November 8-11, 2027 (FOCS 2026 business-meeting slides, https://tc.computer.org/tcmf/2026/11/15/focs-2026-business-meeting-slides/), but no 2027 site or call existed as of 2026-12-27; do not carry over the 2026 deadline of April 1.
+- For the full workflow install `focs-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: HotCRP for FOCS 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -90,15 +96,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Benchmark gains with no explanation of why the method generalizes.
 - Theory result whose significance is unclear outside a narrow variant.
-- Missing implementation details or proof gaps in the central claim.
+- Proof gaps in the central claim.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving FOCS reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses FOCS's bar, compare against `acm-sigmod-international-conference-on-management-of-data` / `international-conference-on-very-large-data-bases` / `ieee-international-conference-on-data-engineering` / `acm-symposium-on-theory-of-computing`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses FOCS's bar, compare against `acm-symposium-on-theory-of-computing` / `conference-on-learning-theory` / `acm-ieee-symposium-on-logic-in-computer-science`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

@@ -7,7 +7,7 @@ description: Use when targeting ACM International Joint Conference on Pervasive 
 
 ## Conference positioning
 
-ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp) is a top computer-science conference venue for pervasive computing, sensing, mobile/wearable systems, context awareness, and real-world deployments. It rewards a ubiquitous-computing paper with deployed sensing evidence or field-valid interaction data. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp) is a top computer-science conference venue for pervasive computing, sensing, mobile/wearable systems, context awareness, and real-world deployments. It rewards a ubiquitous-computing paper with deployed sensing evidence or field-valid interaction data. **Full papers are not submitted to the conference:** they go to the journal PACM IMWUT (*Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies*), and UbiComp / ISWC invites published IMWUT papers for presentation. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -48,7 +48,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What UbiComp is.** The **ACM** joint conference on **Pervasive and Ubiquitous Computing** (with ISWC); sensing, wearables, and context-aware systems, with papers in **PACM IMWUT**.
+- **What UbiComp is.** The **ACM** joint conference on **Pervasive and Ubiquitous Computing**, formed by merging the Pervasive and UbiComp conferences and co-located with ISWC (wearable computing) since 2013; sensing, wearables, and context-aware systems, with full papers in **PACM IMWUT**.
 - **vs ASSETS.** ASSETS is accessibility-specific; route sensing/pervasive-systems work here and disability-focused work there.
 - **vs TEI/CHI.** TEI is tangible/embodied interaction and CHI the broad HCI flagship; choose UbiComp when ubiquitous sensing/inference is the core.
 
@@ -76,9 +76,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.ubicomp.org/
+- Official pages: https://www.ubicomp.org/ubicomp-iswc-2027/ (read 2026-12-27) and IMWUT author guidelines https://dl.acm.org/journal/imwut/author-guidelines (the ACM site refuses automated reads; archive snapshot of 2025-08-09 used).
+- **Edition status:** UbiComp / ISWC 2027 is October 3-7, 2027, Seoul. Its Call for Participation page returned a server error that day, so no 2027 track rules were read; the home page lists workshop and tutorial dates as "to be announced".
+- **How full papers get in (2026 pages, read 2026-12-27):** the UbiComp / ISWC 2026 main track was IMWUT 2025 Issue 4 plus 2026 Issues 1-3; authors of papers published in *ACM Transactions on Internet of Things* were also invited to present. The ISWC 2026 call gives IMWUT three submission deadlines a year (February 1, May 1, November 1) and four issues (March, June, September, December).
+- **IMWUT essentials (2025-08-09 snapshot; reopen before use):** double-blind; no page or word limit, with about 8,000-10,000 words (13-16 pages) excluding references and figures considered appropriate; abstract 150-200 words; "ACM Large" template; a paper previously rejected by IMWUT must include the earlier reviews and a summary of changes, or it may be desk-rejected.
+- **ISWC Notes and Briefs** are the conference's own short-paper tracks: at most 6 and 3 pages, excluding references, in 2026 (deadline May 24, 2026).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current ACM PCS/Precision Conference author guide and contribution-type policy.
+- Confirm the portal: the conference tracks (ISWC Notes/Briefs, workshops, posters, demos) used ACM PCS in 2026; IMWUT full papers follow the journal's own instructions at https://dl.acm.org/journal/imwut.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

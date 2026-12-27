@@ -7,7 +7,7 @@ description: Use when targeting Journal of Applied Econometrics (JAE) or decidin
 
 ## Journal positioning
 
-JAE is a leading outlet for applied econometrics — econometric methods brought to bear on substantive economic questions, with a strong tradition of data-rich, replicable empirical work. It maintains a data archive, and replicability is part of its identity. It rewards papers that either apply existing methods in a careful, illuminating way or develop a method that is demonstrably useful in a real application; it is methods-in-application, not pure econometric theory. The readership is applied econometricians, so both the method and the empirical payoff must be convincing.
+JAE is a leading outlet for applied econometrics — econometric methods brought to bear on substantive economic questions, with a strong tradition of data-rich, replicable empirical work. It maintains a data archive (hosted by ZBW since 2022) and publishes Replication Articles, and replicability is part of its identity. It rewards papers that either apply existing methods in a careful, illuminating way or develop a method that is demonstrably useful in a real application; it is methods-in-application, not pure econometric theory. The readership is applied econometricians, so both the method and the empirical payoff must be convincing.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the journal/Wiley site and the editorial submission system.
 
@@ -36,14 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the economic question, the econometric approach, why that method is needed, and the headline finding early.
 - Make clear whether the contribution is the method, the application, or both, and position against the relevant applied-econometrics literature.
-- Uses an unstructured abstract and JEL codes; an appendix and the data archive carry derivations, robustness, and replication materials.
+- Uses a summary of at most 100 words and up to six keywords; an online appendix and the data archive carry derivations, robustness, and replication materials.
 - Exhibits report estimates with proper inference and interpretable magnitudes; specification and robustness tables are expected.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Applied Econometrics submission guidelines / author guidelines" and follow the current Wiley version, and note the JAE Data Archive requirements.
-- Re-check formatting, abstract/JEL requirements, anonymization, and figure/table standards on the submission system.
+- Official author guidelines: https://onlinelibrary.wiley.com/page/journal/10991255/homepage/forauthors.html (verified 2026-11-24, read through a search rendering of the page, because Wiley blocks automated reads).
+- Verified essentials, as of that date:
+  - Review is single-blind, so the manuscript does not need to be anonymized.
+  - At most 35 pages, double-spaced, 12-point, excluding online appendices; submissions over 50 pages are rejected automatically. A summary of at most 100 words and up to six keywords.
+  - Accepted papers must deposit all non-confidential data in the JAE Data Archive, now at ZBW (https://journaldata.zbw.eu/journals/jae; its deposit instructions could not be read). The instructions on the original archive site, replaced in late 2022, ask for a plain-text readme and, for confidential data, a description of how others can apply for access (http://qed.econ.queensu.ca/jae/author-instructions.html).
+  - Submit a PDF through Editorial Express (editorialexpress.com/jae). The submission form has no fee step. An author may have at most three papers under review at once.
+- For the full workflow install `jape-skills`.
+- Re-check formatting, page and summary limits, and figure/table standards; whether JEL codes are required was not verified.
 - Re-check the current data and code deposit policy and the JAE Data Archive submission workflow (a permanent, replication-focused feature of this journal).
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: pattern recognition, document analysis, biometrics, computer vision, machine learning, and signal patterns.
 - Distinctive fingerprint for reviewer calibration: pattern, recognition, document, analysis, biometrics, vision, machine, learning, signal, patterns, venue-specific, contribution, icpr2026.
-- Official anchor domain: www.icpr2026.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchors: iapr.org (society) and the edition site, icpr2027.com for the virtual 2027 edition. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -45,7 +45,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## What distinguishes this venue from its closest siblings
 
 - **What ICPR is.** The **IAPR** International Conference on **Pattern Recognition** — broad pattern recognition (vision, signals, structural PR).
-- **vs CVPR/ICCV/ECCV.** Those are the IEEE/CVF vision flagships; ICPR is the IAPR general pattern-recognition venue, broader than vision alone.
+- **vs CVPR/ICCV/ECCV.** CVPR and ICCV are the IEEE/CVF vision flagships and ECCV is the ECVA-managed one; ICPR is the IAPR general pattern-recognition venue, broader than vision alone.
 - **vs ICML.** ICML is general ML; ICPR centers recognition tasks and IAPR community.
 
 ## ICPR-specific routing detail
@@ -72,9 +72,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.icpr2026.org/
+- Official author instructions, newest edition: https://www.icpr2027.com/web/instructions_authors (ICPRv 2027, the 29th ICPR and the first fully virtual one, October 4-6 and 14-15, 2027; read 2026-12-27). Tentative deadlines: paper registration March 1, 2027, paper submission March 8, 2027.
+- IAPR runs this virtual edition between its flagship in-person conferences: ICPR 2026 (28th, Lyon, https://icpr2026.org/) and ICPR 2028 (30th, Sydney).
+- Verified for ICPRv 2027 only:
+  - Long papers up to 15 pages and short papers up to 8, Springer LNCS format, excluding references; both appear in the proceedings.
+  - Double-blind, with a provisional rebuttal. (An IAPR newsletter call from July 2026 said single-blind; the conference site now says double-blind.)
+  - A mandatory self-review and LLM-usage section at the end of the same PDF, outside the page limit; without it a paper may be desk-rejected. The site conflicts on its length: the author instructions and submission page say 2 pages, while the call and a note in the same instructions say exactly 1. Follow the current template.
+- ICPR 2026 differed: single-blind, and 15 pages including references. Do not carry its rules into 2027.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: ICPR 2026 and ICPRv 2027 both use Microsoft CMT; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

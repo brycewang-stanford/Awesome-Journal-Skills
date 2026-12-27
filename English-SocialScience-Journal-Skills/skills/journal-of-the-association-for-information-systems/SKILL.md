@@ -7,16 +7,16 @@ description: Use when targeting Journal of the Association for Information Syste
 
 ## Journal positioning
 
-The Journal of the Association for Information Systems (JAIS) is the flagship journal of the Association for Information Systems (AIS) and a member of the AIS Senior Scholars' Basket of eight. It is known for theory-rich, methodologically broad IS scholarship: it welcomes conceptual and theory-development papers as well as empirical work across behavioral, economic, design-science, and qualitative traditions. JAIS is a natural home for ambitious theoretical contributions and methodological pluralism in IS. The readership is the global AIS research community.
+The Journal of the Association for Information Systems (JAIS) is the flagship journal of the Association for Information Systems (AIS) and one of the eleven journals on the AIS Senior Scholars' List of Premier Journals (the former "Basket of eight", expanded in 2023; https://aisnet.org/research/seniorscholarsbasket/, read 2026-12-27). It is known for theory-rich, methodologically broad IS scholarship: it welcomes conceptual and theory-development papers as well as empirical work across behavioral, economic, design-science, and qualitative traditions. JAIS is a natural home for ambitious theoretical contributions and methodological pluralism in IS. The readership is the global AIS research community.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JAIS / AIS site and the editorial submission system.
 
 ## When to trigger
 
-- The author names JAIS (or the AIS flagship / Senior Scholars' Basket) as the venue.
+- The author names JAIS (or the AIS flagship / Senior Scholars' List) as the venue.
 - A theory-development, conceptual, or methodologically diverse IS paper needs the association's flagship home.
 - An empirical or design IS paper with a strong theoretical ambition needs a pluralistic outlet.
-- The author needs JAIS's desk-reject risks and a credible Basket / INFORMS alternative list before submitting.
+- The author needs JAIS's desk-reject risks and a credible AIS-list / INFORMS alternative list before submitting.
 
 ## Scope & topic fit
 
@@ -42,9 +42,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of the Association for Information Systems author guidelines / submission guidelines" and follow the current AIS/publisher version, including any genre/department statements.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, and reference style.
-- Re-check the current open-science, data/code availability, and disclosure/ethics policies.
+- Official author guidelines: https://aisel.aisnet.org/jais/authorinfo.html (read 2026-11-24, as recorded in the depth pack's source map).
+- Verified essentials, as of that date:
+  - Double-blind review; APA 7th edition references; at least one author must be an AIS member.
+  - More than 65 pages including everything is not sent out for review; research, theory, literature-review and foundational papers over 15,000 words may be returned for shortening. Research Perspectives run about 10,000 words, Policy and Impact articles 5,000-7,000.
+  - Required cover letter: manuscript category, word count, 2-3 potential Senior Editors plus conflicted ones, related work and prior JAIS history. It must not suggest reviewers.
+  - A Generative AI transparency document goes on a separate page of the cover letter for every new and revised submission.
+- For the full workflow install `jais-skills`.
+- Not stated on the pages read: abstract word limit, keyword count, and any publication charge.
+- Re-check the manuscript-category descriptions and the data policy (SEM papers supply the full correlation or covariance matrix).
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -77,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics + genre: conceptual/empirical/DSR>
 [Method/evidence] <is the IS theoretical contribution at JAIS's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / genre statement / blinding / open-science / data-code>
+[Official items to re-check] <manuscript category / 65-page cap / cover letter and AI document / AIS membership / data policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

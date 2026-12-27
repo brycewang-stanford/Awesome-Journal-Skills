@@ -41,15 +41,20 @@ Geometry & Topology, published by Mathematical Sciences Publishers (MSP), is a t
 - Exposition must be high quality: precise definitions, consistent notation, and proofs organized so the reader grasps the structure before the technical detail; figures are encouraged where geometry aids understanding.
 - Long arguments may be modularized into lemmas and propositions; routine verifications or auxiliary computations may go to appendices.
 - Theorem statements should be self-contained and quotable, with unambiguous hypotheses and conclusions.
-- LaTeX is expected; MSP has specific style and production conventions to follow.
+- Submissions are uploaded as PDF; prepare the source following MSP's LaTeX instructions for authors, and do not use the public class file `gtpart.cls`, which the journal says is out of date.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Geometry & Topology MSP submission guidelines" and follow the current MSP version.
+- Official author guidelines: https://msp.org/gt/about/journal/submissions.html (read 2026-12-27; journal policies and peer-review pages on the same site read the same day).
+- Verified essentials, as of that date:
+  - Single-anonymized review; an editor can reject quickly before full refereeing. Authors suggest a handling editor and disclose any direct connection to one.
+  - Abstract of about 150 words or fewer, self-contained, with no bibliography references; keywords and at least one MSC code required. No page limit is stated.
+  - Any AI use beyond grammatical proofreading must be acknowledged in the manuscript, and authors are asked at submission whether referees may use AI on the paper.
+  - No author fees; articles from 2023–2026 are open access under Subscribe to Open. The arXiv number, if any, is needed at acceptance.
 - Re-check the submission procedure, file-format and LaTeX/MSP style requirements, and editor-handling conventions.
 - Re-check MSC classification requirements and the journal's expectations on exposition, figures, and length.
-- Re-check authorship, competing-interests, and any AI-use disclosure requirements; confirm arXiv/preprint posting policy and documentation expectations for computer-assisted proofs.
+- Re-check authorship, competing-interests, and AI-acknowledgement requirements; confirm documentation expectations for computer-assisted proofs.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

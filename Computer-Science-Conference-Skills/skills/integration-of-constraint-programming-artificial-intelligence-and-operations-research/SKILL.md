@@ -40,9 +40,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   optimization and the author can say why CPAIOR reviewers are the primary audience, not
   merely a convenient deadline.
 - Closest roster neighbors to compare before final routing: `international-conference-on-
-  autonomous-agents-and-multiagent-systems` (AAMAS), `international-conference-on-principles-
-  and-practice-of-constraint-programming` (CP), `aaai-acm-conference-on-ai-ethics-and-society`
-  (AIES), `acm-conference-on-fairness-accountability-and-transparency` (FAccT). Break ties by
+  principles-and-practice-of-constraint-programming` (CP), `international-conference-on-
+  automated-planning-and-scheduling` (ICAPS), `international-conference-on-theory-and-
+  applications-of-satisfiability-testing` (SAT). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   cpaior.org.
 
@@ -70,9 +70,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://cpaior.org/
+- Official call: https://sites.google.com/view/cpaior2027/call-for-papers (read 2026-12-27); series home: https://cpaior.org/
+- Verified for CPAIOR 2027 only (24th edition, Toulouse, June 1-4, 2027):
+  - The regular-paper deadline has passed (extended to December 14, 2026). Extended abstracts of one to two pages, for posters and not formally published, are open until March 25, 2027.
+  - Long papers up to 15 pages and short papers up to 8, both excluding references; Springer LNCS format and proceedings.
+  - **Single-blind**: author names are visible to reviewers. There is a rebuttal phase (January 26-29, 2027).
+  - Single-area CP, AI or OR papers are welcome if relevant to the other communities, as are application and experience reports. Generative AI cannot be a co-author or a cited source.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Portal: OpenReview for CPAIOR 2027, with submissions and reviews kept private. No supplementary files can be uploaded, but the paper may link to them. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -94,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses CPAIOR's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses CPAIOR's bar, compare against `international-conference-on-principles-and-practice-of-constraint-programming` / `international-conference-on-automated-planning-and-scheduling` / `aaai-conference-on-artificial-intelligence` / `international-joint-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

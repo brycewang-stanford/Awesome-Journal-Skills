@@ -36,20 +36,25 @@ ACS Catalysis is a high-impact American Chemical Society journal devoted to prim
 
 ## Structure & house style
 
-- Standard primary-research format (Introduction, Results and Discussion, Conclusions, Experimental/Methods) with a Supporting Information file carrying full procedures, spectra, and supplementary data.
+- Standard primary-research format (Introduction, Results and Discussion, Conclusions, Methods). Articles must carry a separate Methods section in the main text, not only in the Supporting Information; Letters may summarise methods but must give them in full in the SI.
+- Titles and abstracts may not contain "New", "Novel", or "First"; superlatives such as "excellent" or "outstanding" are discouraged unless rigorously supported.
 - A clear table-of-contents/abstract graphic is required and should communicate the catalytic advance at a glance.
 - Figures should integrate performance with characterization and mechanism; schemes for reactions and proposed cycles are expected where relevant.
 - The Introduction must position the work against the catalysis literature and state the specific advance; Results must foreground evidence, not narrative.
 - Methods/Experimental must be reproducible: catalyst synthesis, reaction conditions, instrument parameters, and quantification methods fully specified.
-- Article types include full Articles and Letters/Communications; re-check current length, figure, and Letter-format limits on the live site.
+- Article types are Letters, Articles, Perspectives, Reviews, Viewpoints, Accounts (tributes to a researcher's career, by invitation or proposal), and Correspondence/Rebuttal.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current ACS Catalysis page you checked.
-- Search the live site for "ACS Catalysis author guidelines" and follow the current ACS version.
-- Re-check article-type definitions and current word/figure limits, Letter vs Article criteria, and Supporting Information conventions.
+- Official author guidelines: https://researcher-resources.acs.org/publish/author_guidelines?coden=accacs (read 2026-12-27; page dated 2026-12-18).
+- Verified essentials, as of that date:
+  - Letters: 2,000 words or the equivalent, 4–5 figures, abstract under 100 words. Articles: no word cap stated, abstract typically up to 300 words. Reviews: at most 40 pages (about 65,000 characters).
+  - 5–8 keywords; TOC graphic required (3.33 × 1.87 in.).
+  - Cover letter must argue fit and key advance, confirm no prior or parallel publication, note any preprint, and name at least four possible reviewers with no mentoring link or collaboration in the past five years. A paper previously rejected here needs its manuscript number and a point-by-point response.
+  - The originally submitted version may be on a preprint server; do not post revised versions while the paper is under consideration or after acceptance. AI use for text or images disclosed in the Acknowledgments (fuller detail in Methods for substantial use).
 - Re-check ACS data-availability, characterization-data (e.g., NMR/crystallographic), and reproducibility-reporting requirements for the relevant catalysis subfield.
-- Re-check competing-interests, funding, ORCID, and AI-use disclosure requirements; confirm ChemRxiv preprint policy.
+- Re-check competing-interests, funding, and ORCID requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -58,7 +63,7 @@ ACS Catalysis is a high-impact American Chemical Society journal devoted to prim
 - [ ] Performance, characterization, and mechanism are all present and mutually reinforcing, with appropriate controls and benchmarks.
 - [ ] Activity/selectivity metrics are correctly normalized and, for electro-/photocatalysis, reported with standardized parameters.
 - [ ] Catalyst state and active site are established by suitable (ideally in situ/operando) characterization.
-- [ ] Stability/reproducibility data and full experimental detail are in the SI for independent reproduction.
+- [ ] A separate Methods section sits in the main text (Articles), and stability/reproducibility data and any extended experimental detail are in the SI for independent reproduction.
 - [ ] The work is positioned against recent ACS Catalysis / Nature Catalysis literature on the same reaction or catalyst class.
 
 ## Common desk-reject triggers
@@ -73,7 +78,7 @@ ACS Catalysis is a high-impact American Chemical Society journal devoted to prim
 
 - Higher-impact, conceptually transformative catalysis with broad significance: `nature-catalysis`.
 - Broad-chemistry primary research where catalysis is one facet of a wider advance: `journal-of-the-american-chemical-society`.
-- Authoritative catalysis review rather than primary research: `chemical-reviews` or `chemical-society-reviews`.
+- Authoritative review reaching beyond catalysis specialists: `chemical-reviews` or `chemical-society-reviews` (ACS Catalysis itself also publishes catalysis Reviews and Perspectives).
 - Energy-device-centric electro-/photocatalysis where the system, not the catalyst mechanism, is the contribution: `energy-and-environmental-science` or `joule`.
 
 ## Output format

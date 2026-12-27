@@ -1,6 +1,6 @@
 ---
 name: auditing-and-economics-research
-description: Use when targeting 《审计与经济研究》(Auditing and Economics Research — 南京审计大学主办、专家匿名审稿、不收审稿费/版面费的审计经济双月刊) or deciding whether a Chinese auditing/accounting/econ manuscript fits this venue. Encodes the journal's fit, framing, anonymous-review house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《审计与经济研究》(Auditing and Economics Research — 南京审计大学主办、江苏省教育厅主管、专家匿名审稿、不收审稿费的审计经济双月刊) or deciding whether a Chinese auditing/accounting/econ manuscript fits this venue. Encodes the journal's fit, framing, anonymous-review house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《审计与经济研究》投稿（auditing-and-economics-research）
@@ -18,13 +18,15 @@ description: Use when targeting 《审计与经济研究》(Auditing and Economi
 - 需要把一篇通用中文经管稿改写成《审计与经济研究》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27；以官网最新《投稿须知》为准）
 
-- **主办**：南京审计大学；审计/经济学术**双月刊**。
-- **审稿/费用**：采用**专家匿名审稿**（正文中请勿出现作者姓名等身份信息）；明确**不收审稿费、版面费**，并对录用稿件支付稿酬。
-- **篇幅**：稿件字数一般**不少于 10000 字**（以官网最新稿约为准）。
-- **审稿周期**：约 **1–3 个月**（投稿经验值，以编辑部实际为准）。
-- **参考文献**：按正文出现先后用阿拉伯数字**顺序编码**，于正文右上角标注“[序号]”（上标）；**注释采用页下脚注**，阿拉伯数字编序。
+- **主管/主办**：江苏省教育厅主管、南京审计大学主办；1985 年创刊，**双月刊**，CN 32-1317/F。
+- **审稿/费用**：采用**专家匿名审稿**（正文中请勿出现作者姓名等身份信息）；投稿须知明确**不收取审稿费**；版面费与稿酬在该须知中未写明，**待核实**。
+- **篇幅**：稿件字数**不少于 10000 字**；题名一般不超过 20 字。
+- **摘要/关键词**：摘要一般 **200 字左右**，不以“本文”“作者”作主语；关键词 **4–6 个**；摘要、关键词、题目、单位须译成英文。
+- **审稿周期**：3 个月内不得另投；满 **3 个月**未收到处理意见可自行处理。非采用稿件不告知审稿意见。
+- **数据/代码**：自 **2027 年第 1 期**起，实证类来稿进入终审后须在一周内提交数据、程序代码、日志与 README，无法复现则终止评审；涉密、专有授权或无法脱敏的数据可申请豁免，但只豁免原始数据，仍须提交清洗说明、全套代码、日志与实证截图。
+- **参考文献**：按正文出现先后用阿拉伯数字**顺序编码**，于正文右上角标注“[序号]”（上标）；**注释采用脚注**。
 - **投稿/官网**：通过官方采编系统投稿，正文匿名、作者信息单列，以官网最新页面为准。
 
 ## 选题偏好
@@ -48,14 +50,16 @@ description: Use when targeting 《审计与经济研究》(Auditing and Economi
 ## 路由防误投
 
 - 本刊快速定位属于“会计审计”通道；只有当稿件的核心贡献满足“会计确认、审计监督、披露、内控或资本市场会计问题必须是核心贡献”时，才把 《审计与经济研究》 作为首选。
-- 相近 profile 先比较：`accounting-research`（《会计研究》） / `asia-pacific-economic-review`（《亚太经济》） / `auditing-research`（《审计研究》） / `bulletin-of-chinese-academy-of-sciences`（《中国科学院院刊》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`auditing-research`（《审计研究》） / `accounting-research`（《会计研究》） / `accounting-and-economics-research`（《会计与经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是企业财务数据或控制变量，转向金融、产业或综合经管刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
-- 检索“《审计与经济研究》 投稿须知 / 征稿简则 / 作者指南”，以官网/采编系统最新页面为准；不要沿用二手代投网站格式。
-- 核对：正文匿名要求、篇幅（约不少于 10000 字）、顺序编码参考文献 + 页下脚注、摘要关键词格式、基金/作者信息单列、数据/程序材料、不收费声明。
+- 官方投稿须知：<http://xbbjb.nau.edu.cn/sjyjjyj/site/menu/20100522140618001>（2026-12-27 直读）；投稿入口 <http://xbbjb.nau.edu.cn/sjyjjyj/ch/index.aspx>，不接受纸质投稿。
+- 截至该日已核实：专家匿名审稿，作者信息另建文档作为附件上传；不少于 10000 字、摘要 200 字左右、关键词 4–6 个；不收审稿费。
+- 数据与程序代码公告（2026-11-02 发布，2027 年第 1 期起执行）：<http://xbbjb.nau.edu.cn/sjyjjyj/site/menu/20261104115414001>。
+- 核对：正文匿名要求、篇幅（约不少于 10000 字）、顺序编码参考文献 + 页下脚注、摘要关键词格式、基金/作者信息单列、数据/程序材料、是否收取版面费（须知未写明）。
 - 再次确认审稿系统入口与最新格式（上面数值可能随官网更新而变化）。
 - 若本 skill 与最新官方要求冲突，以官方要求为准。
 

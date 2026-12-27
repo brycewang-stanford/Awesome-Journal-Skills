@@ -1,6 +1,6 @@
 ---
 name: aejmac-topic-selection
-description: Use when deciding whether a macro paper fits the American Economic Journal: Macroeconomics (AEJ: Macro) rather than AER, J. Monetary Economics, RED, or AEJ: Applied. Tests the broad-interest macro bar and venue fit; it does not write the paper or fix identification.
+description: "Use when deciding whether a macro paper fits the American Economic Journal: Macroeconomics (AEJ: Macro) rather than AER, J. Monetary Economics, RED, or AEJ: Applied. Tests the broad-interest macro bar and venue fit; it does not write the paper or fix identification."
 ---
 
 # Topic Selection & Venue Fit (aejmac-topic-selection)

@@ -46,8 +46,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **Host rotation.** Held **across rotating Asian cities** in **November/December** under **ACM SIGGRAPH**.
-- **Publication model.** Accepted technical papers become a **special late-year issue of *ACM Transactions on Graphics* (TOG)**, mirroring the summer SIGGRAPH issue; Journal + Conference tracks.
+- **Host rotation.** Held **across rotating Asia-Pacific cities** (Kuala Lumpur 2026, Tokyo 2027; Sydney hosted in 2023) in **November/December** under **ACM SIGGRAPH**.
+- **Publication model.** Journal Papers form the SIGGRAPH Asia issue of ***ACM Transactions on Graphics* (TOG)**, mirroring the summer SIGGRAPH issue; Conference Papers appear in the SIGGRAPH Asia Conference Proceedings. The 2026 call let authors choose Journal-only or dual-track submission.
 - **vs SIGGRAPH (North America).** Same family and acceptance bar, different hemisphere and season — route by **where and when**, not prestige.
 
 ## SIGGRAPH Asia-specific routing detail
@@ -58,7 +58,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use current vision baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
+- Use current graphics baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
 - Keep the anonymous submission self-contained; external material should follow the current-cycle policy exactly.
 - For generated or foundation-model outputs, show robustness, data provenance, and evaluation beyond cherry-picked visuals.
 - For SIGGRAPH Asia, the evidence must support the venue-specific signature: a graphics paper with flagship-level novelty and reproducible visual evidence.
@@ -74,9 +74,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://asia.siggraph.org/
+- Newest published call: https://asia.siggraph.org/2026/submissions/technical-papers/ (read 2026-12-27). Series page: https://asia.siggraph.org/
+- **Edition status:** SIGGRAPH Asia 2026 (Kuala Lumpur, December 1-4, 2026) has met; its paper deadline was May 12, 2026. SIGGRAPH Asia 2027 returns to Tokyo (November 30-December 3, 2027); no 2027 Technical Papers call was found. The bullets below are **2026** rules.
+- **Length:** Journal-only submissions had no limit; dual-track submissions at most 7 pages excluding references, plus at most two figures-only pages. SIGGRAPH 2027 has since moved to a single track with a nine-page Conference cap, so do not assume the 2026 rule carries over.
+- **Review and format:** double-blind, four full reviews, 1,000-word plain-text rebuttal; `acmtog` double-column; generative-AI use that creates new content must be disclosed; one author presents in person.
+- `siggraph-skills` covers the shared SIGGRAPH / TOG workflow.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: Linklings in 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -98,7 +102,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses SIGGRAPH Asia's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses SIGGRAPH Asia's bar, compare against `acm-siggraph` / `eurographics` / `pacific-graphics` / `acm-siggraph-symposium-on-interactive-3d-graphics-and-games` (or `computer-vision-and-pattern-recognition` when recognition benchmarks carry the claim). Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

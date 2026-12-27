@@ -1,13 +1,13 @@
 ---
 name: journal-of-management-sciences-china
-description: Use when targeting 《管理科学学报》(Journal of Management Sciences in China) — the NSFC-flagship for quantitative / mathematical management science (operations research, decision analysis, mathematical finance, behavioral operations, system modeling). Apply when a paper needs rigorous models, proofs, or algorithms — NOT empirical-survey or case work (that is 管理世界 / 南开管理评论).
+description: Use when targeting 《管理科学学报》(Journal of Management Sciences in China) — the NSFC-flagship for quantitative / mathematical management science (operations research, decision analysis, mathematical finance, behavioral operations, system modeling). Apply when a paper needs rigorous models, proofs, or algorithms; the official scope also lists econometric, organization/behavior, accounting and applied-case papers, but policy-narrative or survey-only work usually fits 管理世界 / 南开管理评论 better.
 ---
 
 # 《管理科学学报》投稿（journal-of-management-sciences-china）
 
 ## 期刊定位
 
-国家自然科学基金委管理学部认定的**数理/定量管理科学**顶刊。它与《管理世界》是两条路：《管理世界》偏经验实证与案例，本刊偏**模型、证明、算法、优化**。核心标识是**数理严谨性**——运筹优化、决策理论、数理金融、行为运作、系统建模、供应链与博弈。一篇问卷-SEM 或纯案例文，多半不对口。
+国家自然科学基金委员会管理科学部与天津大学共同主办的**数理/定量管理科学**顶刊，月刊，编辑部设在天津大学。它与《管理世界》是两条路：《管理世界》偏经验实证与案例，本刊偏**模型、证明、算法、优化**。核心标识是**数理严谨性**——运筹优化、决策理论、数理金融、行为运作、系统建模、供应链与博弈。官网刊文范围其实更宽：除优化与运作外，还列有组织与行为科学、会计与公司金融、战略创新创业、计量模型与经济分析，并设“应用案例”栏目；但缺少方法或理论贡献的问卷-SEM、纯描述案例仍多半不对口。
 
 ## 触发时机
 
@@ -42,16 +42,18 @@ description: Use when targeting 《管理科学学报》(Journal of Management S
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《管理科学学报》 作为首选。
-- 相近 profile 先比较：`journal-of-macro-quality-research`（《宏观质量研究》） / `journal-of-management`（《管理学刊》） / `journal-of-public-management`（《公共管理学报》） / `journal-of-quantitative-technological-economics`（《数量经济技术经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“管理科学与工商管理”通道；稿件的核心贡献是管理科学模型、算法、证明或行为实验加模型时最对口；规范的计量、行为或会计金融稿在官网范围内，但须有明确的管理科学贡献。
+- 相近 profile 先比较：`chinese-journal-of-management-science`（《中国管理科学》） / `systems-engineering-theory-and-practice`（《系统工程理论与实践》） / `journal-of-industrial-engineering-and-engineering-management`（《管理工程学报》） / `management-science-cn`（《管理科学》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 检索“《管理科学学报》 投稿须知 / 征稿简则 / 作者指南”，以官网、主办单位页面、采编系统或期刊官方 CNKI 页面为准
-- 核对是否要求匿名正文、作者信息页、基金信息单列、摘要/关键词/JEL 或中图分类号、图表/参考文献格式
-- 核对是否有数据、程序、补充材料、版权协议、不收费声明或特殊栏目要求
+- 官方投稿指南：https://jmsc.tju.edu.cn/jmsc/site/menu/20070624153255001?id=20070624153255001 （2026-12-27 直接读取，与深度包来源表一致）；刊文范围：https://jmsc.tju.edu.cn/jmsc/site/menu/20070624153321001?id=20070624153321001 。
+- 截至该日已核实：双盲审稿，至少两位匿名审稿人；上传稿须去除中英文作者、单位和基金信息。
+- 全文以不超过 **8000 字**为宜，有价值的综述可放宽至 12000 字（含图表）；摘要不超过 300 字，关键词 3–8 个；Word 或 PDF 格式。长证明须据此精简。
+- 鼓励（不强制）提供原始数据和代码；投稿指南写刊用后按规定付酬，未见版面费条款，也未提 JEL 与 AI 政策，向编辑部确认。
+- 唯一官网为 jmsc.tju.edu.cn，从未授权第三方代投或收费发表；冒名诈骗多发。完整投稿流程请安装 `journal-of-management-sciences-in-china-skills`。
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检
@@ -65,7 +67,7 @@ description: Use when targeting 《管理科学学报》(Journal of Management S
 
 ## 高频拒稿雷区
 
-- 把问卷-SEM 或纯案例投到数理刊（学科不匹配）
+- 把缺少方法或理论贡献的问卷-SEM、描述性案例投来
 - 有模型无证明，或命题表述含糊
 - 算法无复杂度/收敛分析，数值实验单薄
 - 假设不合理或与建模目标脱节
@@ -82,7 +84,7 @@ description: Use when targeting 《管理科学学报》(Journal of Management S
 
 ```
 【匹配度】高 / 中 / 低
-【产出类型】模型+定理 / 算法 / 行为实验+模型 / 仅实证（不匹配）
+【产出类型】模型+定理 / 算法 / 行为实验+模型 / 仅实证（须论证管理科学贡献）
 【严谨性】假设显式 □ 证明完整 □ 复杂度/收敛 □
 【数值验证】充分 / 单薄
 【方法贡献】<一句话：新在何处>

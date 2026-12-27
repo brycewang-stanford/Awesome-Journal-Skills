@@ -8,13 +8,13 @@
 | At a glance | |
 |---|---|
 | **Field** | Management / organization theory |
-| **Publisher** | SAGE (for the Johnson Graduate School of Management, Cornell) |
+| **Publisher** | SAGE (for the Cornell SC Johnson College of Business) |
 | **Founded** | 1956 |
 | **ISSN** | 0001-8392 (print) · 1930-3815 (online) |
 | **Frequency** | Quarterly |
 | **Standing** | FT50 · UTD24 |
 | **Official** | [journals.sagepub.com](https://journals.sagepub.com/home/asq) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`administrative-science-quarterly`](../English-SocialScience-Journal-Skills/skills/administrative-science-quarterly/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

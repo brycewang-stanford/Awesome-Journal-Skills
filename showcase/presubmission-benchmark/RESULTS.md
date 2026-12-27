@@ -8,7 +8,8 @@ in effect), six clean controls. See [README.md](README.md) for the design and it
 | Stage | Measure | Result |
 |---|---|---|
 | 0 · Preflight (deterministic) | Mechanical defects caught | **45 / 47 (95.7%)**. The 2 misses are documented known limits (below) |
-| 0 · Preflight | False alarms on clean controls | **0 FAIL · 0 FLAG** across all 6 (one INFO reminder on ACL), in source, PDF and Word form |
+| 0 · Preflight | False alarms on clean controls | **0 FAIL · 0 FLAG** across all 6 (one INFO reminder on ACL), in source, PDF and Word form. These are synthetic papers; on real ones see the next row |
+| 0 · Preflight | False FAILs on 12 unseen real preprints (2026-12-27) | **3 of 45 FAILs**, in 2 of 12 papers. The v1.2.0 checker: 137 of 185, in 11 of 12 ([details](#stage-0-on-real-preprints-added-2026-12-27)) |
 | 0 · Preflight | Verdict separation | **6 / 6** clean copies GO, **6 / 6** seeded copies NO-GO |
 | 2 · Referee panel (inline) | Planted substantive flaws kept as a *major* concern | **23 / 24 (95.8%)** |
 | 2 · Referee panel | Planted substantive flaws raised at any severity | **24 / 24** |
@@ -23,9 +24,13 @@ in effect), six clean controls. See [README.md](README.md) for the design and it
 | `acl-nlp` | .tex | ACL-Skills | 7 / 8 | M7 NUM-MISMATCH (known) | 0 FAIL · 0 FLAG | GO → NO-GO |
 | `erj-cn-did` | .md (Chinese) | Economic-Research-Journal-Skills | 7 / 8 | M8 NUM-MISMATCH (known) | 0 FAIL · 0 FLAG | GO → NO-GO |
 | `icml-ml-method` | .tex | ICML-Skills | 8 / 8 | — | 0 FAIL · 0 FLAG | GO → NO-GO |
-| `jama-rct` | .md | JAMA-Skills | 8 / 8 | — | 0 FAIL · 0 FLAG | GO → NO-GO |
+| `jama-rct` | .md | JAMA-Skills | 8 / 8 [^m3] | — | 0 FAIL · 0 FLAG | GO → NO-GO |
 | `jf-corporate-did` | .md | Journal-of-Finance-Skills | 8 / 8 | — | 0 FAIL · 0 FLAG | GO → NO-GO |
 | `qje-labor-iv` | .tex | Quarterly-Journal-of-Economics-Skills | 7 / 7 | — | 0 FAIL · 0 FLAG | GO → NO-GO |
+
+[^m3]: Since 2026-12-27, defect M3 deletes the conflict-of-interest section. It used to
+    delete the data sharing statement, which JAMA collects outside the manuscript, so the
+    fixture was testing a rule that does not exist. The score is unchanged.
 
 **The two known misses** are the same limitation twice. A wrong headline number that
 coincides with a real number elsewhere in the paper is invisible to a context-free
@@ -93,6 +98,46 @@ The first PDF run, before these fixes, gave 43/47 caught and 165 false alarms on
 clean papers. Most came from one Chinese PDF in which no section heading was
 recognised. The per-format script is not committed, because it needs pandoc and a TeX
 installation, and CI is stdlib only. Its result is recorded here.
+
+## Stage 0 on real preprints (added 2026-12-27)
+
+The zero-false-alarm figure above holds for six synthetic papers written alongside the
+checker. On real arXiv papers the v1.2.0 checker raised many false FAILs, so it was
+reworked and then measured on papers it had never seen. Every FAIL was read by hand
+against the manuscript and the venue's rule. "True" means the preprint as it stands
+breaks the stated rule.
+
+| Round | Papers (runs) | v1.2.0: false / all FAILs | Reworked: false / all FAILs | Papers with a false FAIL, v1.2.0 → reworked |
+|---|---|---|---|---|
+| 1, before the last round of fixes | 14 (28) | 142 / 202 | 53 / 113 | 9 → 6 of 14 |
+| **2, the committed version** | **12 (24)** | **137 / 185** | **3 / 45** | **11 → 2 of 12** |
+
+- Each run is one paper as LaTeX source or as PDF. Both versions used the same rules file.
+- The causes found in round 1 were fixed, so its papers no longer count as unseen. Round 2
+  was measured on the committed `tools/preflight.py` (sha256 `dc1c5ea1…`), with no
+  change to the tool and no paper replaced after the results were read.
+- Round 2 took the first eligible paper per subject stratum submitted from 2026-12-01,
+  with the target venue assigned before the run: arXiv 2612.00902, 02095, 00886, 01559,
+  01659, 00715, 02069, 00597, 00583, 00589, 00791 and 00683.
+- A few causes repeat many times: 93 of the v1.2.0 false FAILs in round 2 are undefined
+  `\ref` reports. The per-paper rate is the better guide.
+- One further FAIL in round 2, the same in both versions, is debatable and counted as
+  neither true nor false.
+
+**The three false FAILs left** are all missing-reference reports on PDFs: a grant name
+read as a citation ("Dipartimenti di Eccellenza 2023"), a hyphenated surname split across
+lines, and a corporate author reduced to its last word. They are not fixed here, because
+the measured version would then no longer be the committed one.
+
+**What the rework costs.** A link to a code repository in a blind manuscript is now a FLAG
+("confirm it is not your own repository") where v1.2.0 gave a FAIL. In round 2 that
+downgraded five findings that were right: the links were the authors' own. In one paper, a funding statement
+in a blind manuscript was not reported.
+
+**Limits.** Twelve papers, labelled by one reader who knew which version produced each
+finding. FLAGs were not graded, and missed defects were not searched for systematically.
+A separate test in round 1 planted a wrong headline number in 11 papers; two were missed,
+because comparative wording lets a number match the difference between any two table cells.
 
 ## Fixture revision v2 (2026-11-24)
 

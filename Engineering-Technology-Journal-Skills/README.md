@@ -38,12 +38,15 @@ This is the engineering sibling of [`English-NaturalScience-Journal-Skills`](../
    checklist. Before submitting, open the journal's current author instructions
    (see `resources/official-source-map.md`) — the live page always wins.
 
-## Design rules (shared with the sibling bundles)
+## Design rules
 
-- **No volatile facts.** No impact factors, acceptance rates, ISSNs, exact limits,
-  APC amounts, or editor names — those live on the official page and change.
+- **Volatile facts are dated and linked.** Length limits and fees appear with the official
+  link and the date read (or the archive-copy date), and a profile says when the live
+  page could not be opened. Confirm every number before submitting.
+- **No rankings data.** No impact factors, ISSNs, editor names, or numerical acceptance
+  rates.
 - **No fabricated citations.** Literatures are referred to generically.
-- **Stable conventions only.** Durable structural facts (the IEEE double-column
+- **Fit advice rests on stable conventions.** Durable structural facts (the IEEE double-column
   format and article-type system, the IFAC affiliation of Automatica, the
   review/tutorial character of the Progress-in / Proceedings titles, standard
   data/code/reproducibility expectations) are used where they help fit.

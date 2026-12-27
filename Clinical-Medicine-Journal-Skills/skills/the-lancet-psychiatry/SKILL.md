@@ -83,8 +83,27 @@ author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and Lancet
   anchors, then cite the current The Lancet Psychiatry page you checked.
-- Search the live site for "The Lancet Psychiatry information for authors" and follow the
-  current version.
+- Official author guidelines: https://www.thelancet.com/lanpsy/information-for-authors.
+  The publisher's old PDF address now only points there, and the page returned HTTP 403,
+  so the items below come from the March 2026 edition of the PDF, read 2026-12-27 as an
+  archive snapshot of 2026-03-25:
+  https://web.archive.org/web/20260325072949/https://www.thelancet.com/pb-assets/Lancet/authors/tlp-info-for-authors-1774273053150.pdf.
+  Confirm them on the live page.
+- Verified essentials, as of that edition:
+  - Articles: up to 3500 words (4500 for randomised trials; manuscript text only) with
+    30 references; semistructured summary up to 300 words in five paragraphs headed
+    Background, Methods, Outcomes, Interpretation, Funding (Outcomes, where sibling
+    titles use Findings); a Research in context panel.
+  - Studies with a single primary outcome based on a measurement instrument (eg, PHQ-9)
+    need a Methods subsection titled "Choice of primary measure". Authors are asked to
+    state what involvement people with lived experience had, including in the abstract.
+  - CONSORT 2025 plus full protocol for trials; the 24-item registration dataset must be
+    public before the first participant is recruited. STROBE plus protocol for
+    observational studies. An AI declaration if AI tools helped prepare the manuscript
+    (beyond basic grammar or spelling checks). Single-anonymised review: in-house assessment,
+    then at least two peer reviewers and a statistician.
+  - Submission is free. Hybrid journal: open access options are for research Articles
+    whose funders require open access.
 - Re-check article types, structured-summary and Research in context format, and
   word/reference/figure limits.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA),

@@ -15,7 +15,7 @@
       "name": "vis-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve IEEE VIS-specific skills for the IEEE Visualization Conference and its journal-integrated IEEE TVCG publication model, grounded in the IEEE VIS 2026 call, ieeevis.org, IEEE Xplore/TVCG, the Precision Conference System, and dblp.",
+      "description": "Twelve IEEE VIS-specific skills for the IEEE Visualization Conference and its journal-integrated IEEE TVCG publication model, grounded in the IEEE VIS 2027 call, ieeevis.org, IEEE Xplore/TVCG, the Precision Conference System, and dblp.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

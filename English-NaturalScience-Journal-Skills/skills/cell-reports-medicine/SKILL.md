@@ -38,16 +38,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- Cell Press article formats apply (Article and shorter Report types, plus front-matter) — re-check current article types and limits on the live site.
+- Cell Press article formats apply (Article and shorter Report, plus Reviews, Perspectives, Commentaries, Previews, and Spotlights) — re-check current article types and limits on the live site.
 - The abstract and introduction must state the clinical/translational question and the advance concisely for a broad biomedical readership, with patient relevance explicit early.
 - Figures must integrate clinical and mechanistic evidence: cohort/clinical panels alongside functional or molecular validation; each panel must justify its inclusion.
-- A STAR Methods (or current Cell Press methods format) section is expected, with complete reagent, cohort, and statistical detail enabling reproduction; supplementary materials carry additional data.
+- A STAR Methods section is required in the final files, with complete reagent, cohort, and statistical detail enabling reproduction; supplementary materials carry additional data.
 - Key Resources and reporting-standard tables are expected; the writing is dense and significance-driven.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Cell Reports Medicine author guidelines" and follow the current Cell Press version, including article-type limits and STAR Methods format.
+- Official author guidelines: https://www.cell.com/cell-reports-medicine/information-for-authors (cell.com refuses automated reads; read 2026-12-27 as an archive snapshot of 2025-07-16 and a search rendering of the article-types page).
+- Verified essentials (also in the Final File Requirements PDF (URL time stamp 2025-12-19), https://www.cell.com/pb-assets/journals/EM/MasterFFCs/XCRMFFC-1766175481937.pdf, read directly 2026-12-27):
+  - Article: no more than 7,000 words and 7 figures/tables. Report: no more than 4,000 words and 4 figures/tables. STAR Methods and references are excluded from the count.
+  - Summary: one paragraph, 150 words or fewer. Final files add 3-4 Highlights (85 characters each), an eTOC blurb (50 words or fewer), and a graphical abstract.
+  - The formatting rules, STAR Methods layout included, need not be met at first submission. Presubmission inquiries are answered in 2-5 business days.
+  - Fully open access: article publishing charge listed at USD 5,790 before tax (search rendering of https://www.cell.com/open-access, which also places the journal in a geographical pricing pilot, so your price may differ).
 - Re-check data-availability and code-availability requirements; confirm accepted repositories (GEO/SRA/PRIDE; dbGaP/EGA for controlled-access human data) and code deposition.
 - Re-check clinical-trial registration, CONSORT/STROBE reporting, ethics/IRB/IACUC approvals, and informed-consent statements.
 - Re-check reagent/antibody validation, statistics reporting, competing-interests, funding, and AI-use disclosure; confirm preprint policy (medRxiv/bioRxiv posting is generally compatible) and open-access/APC terms.

@@ -10,13 +10,11 @@ packaging the author-optional double-blind PCS submission with its supplemental 
 materials; navigating the **two-phase review** with its **conditional-accept second round**; and
 delivering the TVCG camera-ready plus a Graphics Replicability Stamp.
 
-Official basis **re-verified 2026-11-24**: the IEEE VIS 2026 Call for Full Papers, Paper Submission
-Guidelines, Review Instructions, Area Model, Short Papers and Open Practices pages, the VIS 2026
-welcome page and OPC blog were re-read directly on ieeevis.org (they were 403 from the July build
-environment and had then been read via search-engine renderings); the IEEE VGTC/TVCG template and
-the Graphics Replicability Stamp Initiative complete the base. IEEE VIS 2026 (Boston, 9-13 November
-2026) has met; **IEEE VIS 2027** is announced for Chicago but its call is not yet published, so the
-2026 rules stay as the latest published edition. The full trail, including everything still marked
+Official basis **re-verified 2026-12-27**: the **IEEE VIS 2027** (Chicago, 7-12 November 2027) Call
+for Papers, Paper Submission Guidelines, Area Model, Reviewer Expertise Descriptors, Review
+Instructions, Short Papers and Open Practices pages and the organizing-committee page were read
+directly on ieeevis.org, plus the IEEE VGTC/TVCG template page. **Next deadline: the mandatory
+abstract, 21 March 2027, 23:59 AoE.** The full trail, including everything still marked
 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -25,7 +23,7 @@ the Graphics Replicability Stamp Initiative complete the base. IEEE VIS 2026 (Bo
 
 ## What makes VIS different from its siblings
 
-These venue mechanics, verified for the 2026 cycle, drive most of the advice in the skills — and most
+These venue mechanics, verified for the 2027 cycle, drive most of the advice in the skills — and most
 of the mistakes made by authors arriving from CHI, from a vision/ML venue, or from graphics:
 
 - **Papers are journal articles.** VIS full papers publish in **IEEE TVCG**, the field's top journal.
@@ -35,9 +33,10 @@ of the mistakes made by authors arriving from CHI, from a vision/ML venue, or fr
   accept**: selected papers enter a full revision-and-review cycle and are accepted only if they make
   the required changes — a journal-style revise-and-review, not a one-shot rebuttal.
 - **The Precision Conference System (PCS), under VGTC.** Submission runs through PCS (society VGTC →
-  VIS 2026 → Full Papers), not HotCRP, OpenReview, or CMT.
-- **The IEEE VGTC/TVCG template and the 9+2 budget.** Papers use the VGTC document class: **up to 9
-  pages of content plus up to 2 pages of references and acknowledgements**. This is not `acmart` and
+  VIS 2027 → Full Papers), not HotCRP, OpenReview, or CMT.
+- **The IEEE VGTC/TVCG template and the 9+2 budget.** Papers use the TVCG Journal Track template: **up
+  to 9 pages of content plus up to 2 further pages** (references, Supplemental Materials Index, figure
+  credits; acknowledgements after review). This is not `acmart` and
   not a generic two-column IEEEtran habit.
 - **Six areas, area-routed.** Since the 2021 unification of SciVis, InfoVis, and VAST, VIS routes each
   paper by a **primary area** — Theoretical & Empirical, Applications, Systems & Rendering,
@@ -45,9 +44,14 @@ of the mistakes made by authors arriving from CHI, from a vision/ML venue, or fr
   Chairs.
 - **Author-optional double-blind.** Anonymizing is recommended but not mandatory — unusual among the
   flagships and a per-cycle choice authors must make deliberately.
+- **New in 2027.** DOIs are required on every reference that has one (many missing = possible desk
+  reject); a Supplemental Materials Index; an optional author contribution statement; "keywords" became
+  reviewer expertise descriptors; and AI-made figures, videos or research contributions must be
+  disclosed at review, in the supplemental materials.
 - **A supplemental-video and open-practices culture.** Reviewers routinely watch the video; the
   **Graphics Replicability Stamp** (GRSI / TVCG Replicability Stamp) and the Open Practices program
-  reward shared, reproducible code and data, with preregistration valued for studies.
+  reward shared, reproducible code and data. (Preregistration is good practice for studies, but the
+  2027 Open Practices page does not list it.)
 
 ## Skills
 
@@ -60,9 +64,9 @@ of the mistakes made by authors arriving from CHI, from a vision/ML venue, or fr
 | [`vis-experiments`](skills/vis-experiments/SKILL.md) | Match evidence to the contribution type: perceptual and controlled studies with power and effect sizes, CVD-safe encodings, benchmarks, and design-study validation. |
 | [`vis-reproducibility`](skills/vis-reproducibility/SKILL.md) | Build the open-practices story: an honest open-materials statement, preregistration for studies, provenance, and a runnable archive. |
 | [`vis-supplementary`](skills/vis-supplementary/SKILL.md) | Split content between the reviewed 9 pages and the supplement — including the first-class video — by decision-criticality. |
-| [`vis-submission`](skills/vis-submission/SKILL.md) | Final PCS audit: the abstract-then-paper deadlines, the VGTC template and 9+2 budget, the optional double-blind sweep, open materials, desk-risk triage. |
+| [`vis-submission`](skills/vis-submission/SKILL.md) | Final PCS audit: the abstract-then-paper deadlines, the TVCG template and 9+2 budget, required DOIs, AI-use disclosure, the optional double-blind sweep, open materials, desk-risk triage. |
 | [`vis-review-process`](skills/vis-review-process/SKILL.md) | Model the pipeline — six-area routing, primary/secondary/external/junior reviewers, the two-phase conditional-accept second round — and where author leverage exists. |
-| [`vis-author-response`](skills/vis-author-response/SKILL.md) | Write both turns: the first-round engagement and the conditional-accept summary-of-changes that maps every required change to a tracked edit. |
+| [`vis-author-response`](skills/vis-author-response/SKILL.md) | Write the conditional-accept summary-of-changes that maps every required change to a tracked edit, plus first-round comments if a cycle allows them (VIS 2027 schedules none). |
 | [`vis-artifact-evaluation`](skills/vis-artifact-evaluation/SKILL.md) | Convert the accepted paper's package into a Graphics Replicability Stamp via an independent volunteer's reproduction, plus Open Practices disclosures. |
 | [`vis-camera-ready`](skills/vis-camera-ready/SKILL.md) | De-anonymize, complete TVCG journal metadata, permanentize open-materials links, and pass IEEE production checks. |
 
@@ -70,7 +74,7 @@ of the mistakes made by authors arriving from CHI, from a vision/ML venue, or fr
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen sources with URLs and access dates; the edition-status paragraph; verified 2026 facts; the access-method note; the explicit 待核实 list; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Seventeen numbered source rows with URLs and access dates; the edition-status paragraph; verified 2027 facts; what changed since 2026; the access-method note; the explicit 待核实 list; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified IEEE VIS / TVCG papers across five contribution types — Test-of-Time honorees — with self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional uncertainty-encoding study's abstract and introduction rebuilt to the VIS arc, before → after. |
@@ -127,34 +131,35 @@ VIS-Skills/
    positioning.
 4. **Deadline weeks** — submit the abstract with final authors before its cutoff, then `vis-submission`
    end to end on the final PDF and the supplemental package.
-5. **After submission** — `vis-review-process` to calibrate, `vis-author-response` for the first round
-   and any conditional-accept revision, then `vis-artifact-evaluation` and `vis-camera-ready` — or the
+5. **After submission** — `vis-review-process` to calibrate, `vis-author-response` for any
+   conditional-accept revision, then `vis-artifact-evaluation` and `vis-camera-ready` — or the
    routing table in `vis-topic-selection` if the decision goes the other way.
 
-## 2026-cycle anchor facts (historical snapshot, not permanent rules)
+## 2027-cycle anchor facts (cycle snapshot, not permanent rules)
 
-- IEEE VIS 2026 was held in **Boston, Massachusetts, USA**, **9-13 November 2026** (official welcome
-  page). Abstract deadline **21 March 2026**, full paper **31 March 2026**, supplemental **7 April
-  2026**, first-round notification **6 June 2026**, second-round paper **1 July 2026**, final
-  notification **15 July 2026**, camera-ready **8 August 2026** (all 23:59 AoE). IEEE VIS 2027 is
-  announced for **Chicago, Illinois, USA**; its call is not yet published (checked 2026-11-24).
+- IEEE VIS 2027 is in **Chicago, Illinois, USA**, **7-12 November 2027**. Abstract (mandatory)
+  **21 March 2027**, full paper **31 March 2027**, supplemental **7 April 2027**, first-round
+  notification **6 June 2027**, second-round paper **1 July 2027**, final notification **15 July
+  2027**, camera-ready **8 August 2027** (all 23:59 AoE; checked 2026-12-27). The author list must be
+  complete at the abstract deadline. IEEE VIS 2026 (Boston, 9-13 November 2026) has met.
 - Publication: **IEEE TVCG**, journal-integrated. Submission: **PCS** under **VGTC**. Review:
   **two-phase, author-optional double-blind**, with a **conditional-accept second round**. Reviewers:
   **primary + secondary + one external** (plus an optional **junior** reviewer the primary may
   invite). Template: **IEEE VGTC/TVCG**, **9+2** pages. Short papers: **4+1** pages, VGTC conference
-  format, IEEE Xplore proceedings (not TVCG).
+  format, IEEE Xplore proceedings (not TVCG); 2027 deadline **30 April 2027**, 23:59 AoE, which the
+  official page still labels *preliminary*.
 
 ## Fact discipline
 
 This pack separates three classes of statement, and the skills are written to keep them
 distinguishable:
 
-1. **Verified 2026 facts** — carry dates/budgets and trace to a numbered source in the source map
+1. **Verified 2027 facts** — carry dates/budgets and trace to a numbered source in the source map
    (e.g., the TVCG publication, the 9+2 budget, the two-phase review, the six-area model).
-2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the full Area
-   Paper Chair roster).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the IEEE VIS 2027 dates,
-   page budget and AI-use guidelines, none of which are published yet).
+2. **Reported or preliminary facts** — labeled as such (e.g., the VIS 2027 short-paper dates, which
+   the official page calls preliminary).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., VIS 2027 registration fees,
+   presentation modality and poster dates).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it against
 the live official pages.

@@ -62,7 +62,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://neurips.cc/
+- Official call and handbook: https://neurips.cc/Conferences/2026/CallForPapers and https://neurips.cc/Conferences/2026/MainTrackHandbook (re-read 2026-12-27; the `neurips-skills` source map has more detail).
+- **NeurIPS 2026 (Sydney, December 6-12, with Atlanta and Paris satellites) has met.** The 2027 edition was listed only as "Europe", with no dates or call; use the 2026 rules as a baseline, not as the 2027 rules.
+- **Length:** 9 content pages including figures and tables; references, appendices, and the checklist are extra; one more page at camera-ready. Official LaTeX style only.
+- **Review:** double-blind on OpenReview, including supplementary and linked material; author responses of up to 10,000 characters per review.
+- **Required statement:** the NeurIPS paper checklist; a missing checklist is a desk rejection. The Main, Evaluations & Datasets, and Position Paper tracks have separate calls and cannot be switched after submission.
+- For the full workflow install `neurips-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Confirm the review workflow and portal: OpenReview and the current-year official author guide.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.

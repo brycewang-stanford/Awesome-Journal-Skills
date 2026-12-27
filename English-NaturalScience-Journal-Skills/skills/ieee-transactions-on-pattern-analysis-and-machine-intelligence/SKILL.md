@@ -39,20 +39,25 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - IEEE double-column format; re-check current TPAMI formatting requirements and length limits.
-- Abstract is unstructured; index terms (IEEE taxonomy) are required.
+- Abstract of 100–200 words with no mathematical expressions or references; keywords are chosen from the ACM taxonomy offered in ScholarOne.
 - Introduction must clearly state the problem, existing limitations, the paper's technical contribution, and the extent of the evaluation.
 - A prior-work section that is thorough, fair, and analytically positioned — not a laundry list — is expected given the archival nature.
 - Experimental section should be organized by benchmark or research question, not by ablation type; make it easy to find the comparison a reviewer will want.
-- Supplementary material can carry additional experiments; main text should contain all central results.
-- For conference extensions, a section explicitly describing what is new relative to the conference version is required.
+- Supplementary material can carry additional experiments, and appendices must be uploaded as separate supplemental files; main text should contain all central results.
+- For conference extensions, cite the earlier paper, clearly indicate how the submission offers substantively novel contributions beyond it, supply a copy, and give a brief description of the differences.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live IEEE site for "TPAMI information for authors" and follow the current IEEE Computer Society version.
+- Official author guidelines: https://www.computer.org/csdl/journal/tp/write-for-us/15083 (TPAMI's own page is script-rendered and could not be read). Verified instead on the IEEE Computer Society author guidelines that cover its journals, https://www.computer.org/publications/author-resources (read 2026-12-27 as the archive snapshot of 2026-12-18), and the IEEE APC page, https://open.ieee.org/for-authors/article-processing-charges/ (read 2026-12-27).
+- Verified essentials, as of those dates:
+  - Single-anonymous review by default; double-anonymous review can be requested at submission with a reason, at the editor in chief's discretion.
+  - 12 pages allowed for a regular paper before overlength charges of $220 per page, assessed after final layout; page limits include abstract, references, and biographies. TPAMI's submission-length cap and its survey and short-paper limits were not verified.
+  - IEEE template required; hybrid journal, with optional open access at $2,800 for papers submitted in 2026 and $2,995 for papers submitted in 2027.
+  - Conference extensions: no numeric "percent new material" threshold for TPAMI was found on the pages read; check the TPAMI page.
 - Re-check page/length limits and double-column formatting requirements.
 - Confirm IEEE Open Access options and check the current policy on conference-to-journal extensions.
-- Prepare index terms using IEEE taxonomy.
+- Select keywords from the ACM taxonomy in ScholarOne (at least three recommended).
 - Include code availability statement; check IEEE data-sharing and software-licensing requirements.
 - Complete IEEE conflict-of-interest and author-contribution disclosures.
 - Check AI-use disclosure requirements.
@@ -65,7 +70,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] All baselines are contemporaneous and fairly compared; ablations isolate each design decision.
 - [ ] Code is released or committed to release; all training and evaluation details are reproducible.
 - [ ] If a conference extension, the new content is substantial and explicitly documented.
-- [ ] IEEE formatting, index terms, and length comply with current instructions.
+- [ ] IEEE formatting, keywords, and length comply with current instructions.
 
 ## Common desk-reject triggers
 
@@ -87,6 +92,6 @@ Papers with broad ML significance beyond CV/pattern-recognition methods → `jou
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the archival completeness and evaluation rigor clear the TPAMI bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <length / format / IEEE index terms / code availability / extension policy / disclosures>
+[Official items to re-check] <length / format / ACM-taxonomy keywords / code availability / extension policy / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

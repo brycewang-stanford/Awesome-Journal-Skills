@@ -1,9 +1,11 @@
 ---
 name: starsem-conference-on-computational-semantics
-description: Use when targeting StarSem Conference on Computational Semantics (*SEM) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computational semantics.
+description: Use when targeting StarSem Conference on Computational Semantics (*SEM, officially the Joint Conference on Lexical and Computational Semantics) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computational semantics.
 ---
 
 # StarSem Conference on Computational Semantics (*SEM)
+
+Official name: Joint Conference on Lexical and Computational Semantics (*SEM).
 
 ## Conference positioning
 
@@ -32,7 +34,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: semantics, meaning representation, semantic parsing, inference, and evaluation of meaning.
 - Distinctive fingerprint for reviewer calibration: semantics, meaning, representation, semantic, parsing, inference, evaluation, venue-specific, contribution, computational, starsem.
-- Official anchor domain: starsem.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor: the edition site, https://starsem-2027.github.io/ for 2027. Do not use starsem.org: on 2026-12-27 it looked like a repurposed site, mixing a *SEM 2019 page with blog posts and unrelated repair-service links, and its home page had no link to the current edition. Quote annual rules only after opening the edition site and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -42,12 +44,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Closest roster neighbors to compare before final routing: `sigdial-conference-on-discourse-
   and-dialogue` (SIGDIAL), `joint-international-conference-on-computational-linguistics-
   language-resources-and-evaluation` (LREC-COLING), `interspeech` (INTERSPEECH), `ieee-
-  automatic-speech-recognition-and-understanding-workshop` (ASRU). Break ties by contribution
-  type, evidence shape, reviewer community, and the current official CFP from starsem.org.
+  automatic-speech-recognition-and-understanding-workshop` (IEEE ASLI, formerly ASRU). Break ties by contribution
+  type, evidence shape, reviewer community, and the current official CFP from the edition site.
 
 ## What distinguishes this venue from its closest siblings
 
-- **What *SEM is.** The **Joint Conference on Lexical and Computational Semantics** (ACL **SIGLEX + SIGSEM**) — meaning representation, word-sense and semantic-role work, semantic parsing, and entailment.
+- **What *SEM is.** The **Joint Conference on Lexical and Computational Semantics** (launched by ACL **SIGLEX + SIGSEM**; the 2027 edition is organized and sponsored by SIGLEX) — meaning representation, word-sense and semantic-role work, semantic parsing, and entailment.
 - **vs INLG.** INLG (SIGGEN) is **generation**; route semantics/meaning-analysis contributions here and text-production work there.
 - **vs ACL/EMNLP.** The flagship ACL-family venues also take semantics; choose *SEM when the lexical/computational-semantics community is the primary audience.
 
@@ -75,9 +77,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://starsem.org/
+- Official call for papers: https://starsem-2027.github.io/calls/ (*SEM 2027, 16th edition, a one-day conference co-located with ACL 2027 in Kyoto, August 18 or 19, 2027; read 2026-12-27).
+- Verified for *SEM 2027:
+  - Direct submission deadline April 12, 2027 (AoE); commitment of already reviewed ARR papers by **March 19, 2027**; notification May 22, 2027.
+  - Long papers up to 8 pages of content and short up to 4, plus unlimited references; one extra page if accepted. Reviewers need not check appendices.
+  - A **Limitations section is mandatory**; an ethics statement is encouraged. Both go after the conclusion, outside the page limit.
+  - No anonymity period is required, following ACL and ARR policy; the call does not spell out the review-anonymity rules, so check the ARR formatting requirements it links. Work under review elsewhere is allowed if declared at submission. The form asks for the predominant research-question type, and reviewers assess potential lasting impact.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: ARR/START/ACL Rolling Review or the current ACL-family submission portal, plus ACLPUB formatting when applicable.
+- Confirm the review workflow and portal: *SEM 2027 takes direct submissions through OpenReview (link not yet posted on 2026-12-27) in the ARR format, plus ARR commitments.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -43,15 +43,16 @@ guidance and submission system.
 - Industrial informatics and the industrial IoT: real-time communication,
   edge/embedded computation, digital twins, and Industry 4.0 system integration.
 - Fault diagnosis, prognosis, and condition monitoring of drives, machines, and
-  power-electronic systems, with measured or realistically emulated fault data.
+  power-electronic systems, with measured fault data. Fault diagnosis of purely
+  mechanical systems such as bearings is officially out of scope.
 - Computational intelligence (learning, fuzzy, evolutionary methods) deployed in
   an industrial control/diagnosis loop, evaluated against an industrial baseline.
 
 ## Method & evidence bar
 
-- **Experimental validation is expected**: a hardware prototype, test bench, or
-  dSPACE/FPGA real-time implementation; simulation-only papers are a weak fit
-  unless the contribution is explicitly a modeling/design framework with a strong rationale.
+- **Experimental validation is mandatory**: a hardware prototype, test bench, or
+  dSPACE/FPGA real-time implementation. The journal states that "a proper experimental
+  verification is mandatory", so do not plan a simulation-only submission.
 - Report the experimental setup completely: machine/converter ratings, switching
   frequency, controller hardware, sampling rate, and sensing, so results are reproducible.
 - Benchmark against an established industrial method under matched operating
@@ -64,8 +65,9 @@ guidance and submission system.
 
 ## Structure & house style
 
-- IEEE double-column format; TIE publishes full **Papers** and shorter
-  contributions — match the article type to the contribution and re-check current
+- IEEE double-column format; TIE publishes **Regular Papers**, **Letters**, and
+  **State-of-the-Art/Survey Papers** (the last only with special permission from the
+  Editor-in-Chief). It no longer publishes Special Sections. Re-check current
   definitions and length policy on the live guide.
 - The introduction motivates an industrial need and the gap in existing practice,
   then states the contribution; survey-style introductions without a sharp gap are discouraged.
@@ -81,8 +83,17 @@ guidance and submission system.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center
   anchors, then cite the current TIE-specific page you checked.
-- Search the live site for "IEEE Transactions on Industrial Electronics information
-  for authors" and follow the current ScholarOne/IEEE version.
+- Official author guidelines: https://www.ieee-ies.org/pubs/transactions-on-industrial-electronics
+  and https://www.ieee-ies.org/pubs/transactions-on-industrial-electronics/information-for-authors
+  (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Single-blind review; submission through ScholarOne (https://mc.manuscriptcentral.com/tie-ieee).
+    Every listed author's primary e-mail must be institutional or the paper is not reviewed.
+  - Regular papers submitted since 12 October 2026: 10 pages maximum at submission, 14 in the final
+    version. Letters: 4 pages at submission, 6 final. Limits are strictly enforced.
+  - Overlength: $250 per page ($200 for IES members) from page 11 (regular papers) or page 5 (Letters).
+  - Check the out-of-scope list before submitting:
+    https://www.ieee-ies.org/pubs/transactions-on-industrial-electronics/out-of-scope-topics
 - Re-check article types, page/length limits and any overlength/mandatory-page
   policy, and the IEEE double-column template.
 - Confirm experimental-data, reproducibility, and any video/supplementary-material expectations.
@@ -102,7 +113,10 @@ guidance and submission system.
 
 ## Common desk-reject triggers
 
-- Pure-theory or simulation-only paper with no experimental validation and no compelling reason.
+- Pure-theory or simulation-only paper with no experimental validation.
+- A topic on the official out-of-scope list, likely to be rejected without review: e.g. computer vision,
+  image processing, pattern recognition, bearing-only fault diagnosis, antennas/RF, biomedical
+  engineering, classical power and distribution systems, battery physics, wind-speed prediction.
 - A converter-topology or power-stage study with no system-level industrial application framing.
 - Incremental tweak to a known control/diagnosis scheme with marginal, unbenchmarked gains.
 - A machine-learning paper using an industrial dataset as a label, with no deployment or industrial loop.
@@ -125,7 +139,7 @@ guidance and submission system.
 [Application] <the industrial problem and the advance in one line>
 [Method/evidence] <does the experimental validation clear TIE's hardware + benchmark bar?>
 [Top risk] <the single most likely reason for rejection>
-[Article type] Paper / shorter contribution
+[Article type] Regular Paper / Letter / Survey (EIC permission)
 [Official items to re-check] <article type / length / template / experimental-data / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

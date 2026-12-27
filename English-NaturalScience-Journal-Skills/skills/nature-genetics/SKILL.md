@@ -16,7 +16,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The author names Nature Genetics as the target venue.
 - A GWAS, multi-ancestry genomics, or large-scale sequencing study is assessing whether its scale and biological interpretation meet the bar.
 - A functional genomics study (CRISPR screens, eQTL mapping, chromatin architecture, regulatory element dissection) needs to assess its significance level.
-- The author is choosing between Nature Genetics, Nature Human Genetics, American Journal of Human Genetics, or a disease-specific journal.
+- The author is choosing between Nature Genetics, American Journal of Human Genetics, or a disease-specific journal.
 
 ## Scope & topic fit
 
@@ -40,7 +40,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Nature Portfolio format: unstructured abstract (re-check the current length limit); main text with no mandatory STAR Methods equivalent, but Methods section must be complete and well-organized.
 - Extended Data figures (up to 10 typically; re-check current limit) carry additional analyses; Supplementary Information carries large tables, code, and extended methods.
-- Nature reporting summary required (all Nature Portfolio research journals); covers study design, statistics, data sharing, and field-specific reporting.
+- Nature reporting summary required for life-science research; covers study design, statistics, data sharing, and field-specific reporting.
 - Titles should be informative and accessible to a broad genetics audience; avoid highly technical jargon.
 - The introduction establishes the genetic question and its significance; the contribution is stated explicitly and distinguished from previous GWAS or functional genomics studies.
 - Data/code availability statement required; summary statistics should be deposited to GWAS Catalog or equivalent.
@@ -48,8 +48,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search "Nature Genetics author information" on the Nature Portfolio site and follow the current version.
-- Re-check article types (Article vs. Brief Communication vs. Letter — format names may have changed; re-check), length and figure limits, and Extended Data policy.
+- Official author guidelines: https://www.nature.com/ng/submission-guidelines (hub) and https://www.nature.com/ng/content (content types). nature.com returned HTTP 503 on 2026-12-27, so the content-types page was read that day as an archive snapshot of 2026-11-25.
+- Verified essentials, as of that snapshot:
+  - Article: main text up to 4,000 words (excluding abstract, Methods, references, and legends); unreferenced abstract up to 150 words; up to 8 display items; about 50 references.
+  - Letter: up to 2,000 words after a referenced opening paragraph of up to 150 words, 6 display items. Analysis: up to 3,000 words, 6 display items. Brief Communication: 1,000–1,500 words including abstract, references, and legends, 2 display items. Technical Report (an influential new technique): Article-like, 5–8 display items.
+  - Hybrid journal: subscription route or gold open access. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850. A separate 2027 list exists but could not be opened, so check https://www.nature.com/ng/submission-guidelines/publishing-options for the current figure. Reviews and other non-primary types are subscription-only.
+  - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22; https://www.nature.com/nature-portfolio/editorial-policies/ai, snapshot 2026-12-03): every original-research paper needs a data availability statement, and a code availability statement if custom code is central; a Reporting Summary is required; AI use beyond light language polishing or formatting help must be disclosed (extensive copy editing or writing support counts).
+- Re-check the Extended Data limit, which the content-types page does not give.
 - Confirm Nature reporting summary requirements and any genetics-specific checklists (e.g., ARRIVE for animal studies, human-subjects consent).
 - Re-check data availability requirements: GWAS Catalog deposition, SRA/dbGaP for raw sequencing, code on GitHub/Zenodo.
 - Verify competing-interests, funding, and AI-use disclosure requirements.
@@ -70,7 +75,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - A single-ancestry GWAS that identifies loci already known or trivially close to known signals, with no functional interpretation.
 - Functional genomics study (chromatin, eQTL) without a clear genetic question or disease connection and insufficient scale for Nature Genetics significance.
-- Computational genomics tool paper where the primary advance is the method, not the biological discovery — better suited to `nature-methods` or `genome-biology`.
+- Computational genomics tool paper with only an incremental method advance — an influential new technique can go in as a Technical Report; otherwise `nature-methods` or `genome-biology`.
 - Clinical genetics study (variant classification, population prevalence of a Mendelian condition) below the discovery significance threshold — better suited to American Journal of Human Genetics or Genetics in Medicine.
 - Analyses with inflated genomic signals (lambda inflation unaddressed), inadequate multiple-testing correction, or missing replication in independent cohorts.
 
@@ -78,7 +83,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Strong genetic discovery in a specific disease area with clinical implications → `nature-medicine` (if translational impact is primary) or a disease-specific journal.
 - Excellent functional genomics or gene-regulation study → `nature-cell-biology` (if cell biology is primary) or `molecular-cell` (if molecular mechanism dominates).
-- Large-scale genomics below Nature Genetics significance → `nature-communications`, `genome-biology`, or `plos-genetics`.
+- Large-scale genomics below Nature Genetics significance → `nature-communications`, `genome-biology`, or PLOS Genetics.
 - Methods-first genomics tool with biological application → `nature-methods` or `genome-biology`.
 
 ## Output format

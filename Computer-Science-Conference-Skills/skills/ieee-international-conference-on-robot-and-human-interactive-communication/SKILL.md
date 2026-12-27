@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: robot-human communication, social behavior, assistive robotics, interaction design, and evaluation.
 - Distinctive fingerprint for reviewer calibration: robot-human, communication, social, behavior, assistive, robotics, interaction, design, evaluation, venue-specific, contribution, human-robot, ieee-ras.
-- Official anchor domain: www.ieee-ras.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: ro-man2027.ca for the 2027 edition (each edition has its own site). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,11 +43,11 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   (RSS), `acm-ieee-international-conference-on-human-robot-interaction` (HRI), `ieee-
   international-conference-on-automation-science-and-engineering` (CASE), `international-
   symposium-on-robotics-research` (ISRR). Break ties by contribution type, evidence shape,
-  reviewer community, and the current official CFP from www.ieee-ras.org.
+  reviewer community, and the current official CFP from ro-man2027.ca.
 
 ## What distinguishes this venue from its closest siblings
 
-- **What RO-MAN is.** The **IEEE** symposium on **Robot and Human Interactive Communication** — social and cognitive human–robot interaction, dialogue, trust, and interaction studies.
+- **What RO-MAN is.** The **IEEE** International Conference on **Robot and Human Interactive Communication** (36th edition in 2027) — social and cognitive human–robot interaction, dialogue, trust, and interaction studies.
 - **vs CASE.** CASE is industrial **automation science & engineering** — an entirely different audience; route interaction studies here, automation-systems work there.
 - **vs ACM/IEEE HRI.** HRI is the other major HRI venue; differentiate by community and cycle, and send pure perception/control to ICRA/IROS.
 
@@ -75,9 +75,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://ro-man2026.org/
+- Official call: https://ro-man2027.ca/call-for-papers/ . The site refuses automated reads; read 2026-12-27 through a search rendering of the call and a Wayback snapshot of the home page (2026-12-24).
+- Verified essentials for RO-MAN 2027 (University of Waterloo, Canada, August 23-27, 2027, hybrid), as of that date:
+  - Regular and special-session papers are due March 5, 2027, with no extension; notification May 7. Late-breaking reports are due June 1.
+  - Review is now double-anonymized, and a paper that breaks anonymity is desk rejected. RO-MAN 2026 was single-blind, so do not reuse 2026 advice about author names.
+  - Initial submission 6-8 pages including references; final version 6 pages, plus up to 2 at $100 each.
+  - The call points to separate guidelines on anonymization and on large language models; their text was not read.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: PaperCept, with at least two reviewers per paper. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -99,7 +104,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses RO-MAN's bar, compare against `ieee-international-conference-on-robotics-and-automation` / `ieee-rsj-international-conference-on-intelligent-robots-and-systems` / `robotics-science-and-systems` / `conference-on-robot-learning`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses RO-MAN's bar, compare against `ieee-international-conference-on-robotics-and-automation` / `ieee-rsj-international-conference-on-intelligent-robots-and-systems` / `robotics-science-and-systems` / `acm-ieee-international-conference-on-human-robot-interaction`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

@@ -1,6 +1,6 @@
 ---
 name: aejmic-writing-style
-description: Use when prose buries the result or the abstract/intro do not land for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript. Applies AEA house style and the theory-paper intro arc; it does not produce the result (see aejmic-theory-model) or build exhibits (see aejmic-tables-figures).
+description: "Use when prose buries the result or the abstract/intro do not land for an American Economic Journal: Microeconomics (AEJ: Micro) manuscript. Applies AEA house style and the theory-paper intro arc; it does not produce the result (see aejmic-theory-model) or build exhibits (see aejmic-tables-figures)."
 ---
 
 # Writing Style & the AEJ: Micro Intro Arc (aejmic-writing-style)

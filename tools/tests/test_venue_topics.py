@@ -319,6 +319,27 @@ class TestIssnVeto(unittest.TestCase):
         found = {**self.CROSSREF, "issns": []}
         self.assertIsNone(self.veto({"region": "international"}, found, {"1002-7246"}))
 
+    BORROWED = {"provider": "crossref", "key": "1003-2053", "issns": ["1003-2053"],
+                "name": "Studies in Science of Science", "rule": "crossref-issn",
+                "publisher": "Future Research Domain", "works": 13}
+
+    def test_a_publisher_that_borrows_issns_is_refused_though_the_issn_matches(self):
+        # The real case: 《科学学研究》 is 1003-2053, and Crossref holds English articles
+        # under that number from a publisher that is not the journal's.
+        refusal = self.veto({"region": "china"}, self.BORROWED, {"1003-2053"})
+        self.assertIn("Future Research Domain", refusal)
+
+    def test_the_stated_issn_shortcut_does_not_skip_the_veto(self):
+        venue = {"venue_id": "x", "display_name": "Studies in Science of Science",
+                 "region": "china", "venue_type": "journal"}
+        with unittest.mock.patch.object(fvt, "stated_issns", lambda v: {"1003-2053"}), \
+                unittest.mock.patch.object(fvt, "crossref_by_issn",
+                                           lambda i: dict(self.BORROWED)), \
+                unittest.mock.patch.object(fvt, "crossref_journal", lambda n, t: None), \
+                unittest.mock.patch.object(fvt, "dblp_conference", lambda n, v: None):
+            found = fvt.resolve_one(venue, set(), use_openalex=False)
+        self.assertEqual(found["provider"], fvt.REFUSED)
+
 
 class TestStatedIssns(unittest.TestCase):
     def test_the_three_shapes_the_packs_write(self):
@@ -339,6 +360,12 @@ class TestStatedIssns(unittest.TestCase):
 
     def test_a_missing_file_is_not_an_error(self):
         self.assertEqual(fvt._issns_in(Path("/nonexistent/x.md")), set())
+
+
+class TestCleanTitle(unittest.TestCase):
+    def test_a_title_escaped_twice_leaves_no_entity_names_behind(self):
+        self.assertEqual(fvt.clean_title("China&amp;rsquo;s <i>firms</i>"),
+                         "China\u2019s firms")
 
 
 class TestDeriveTopics(unittest.TestCase):
@@ -407,8 +434,8 @@ class TestRenderPostings(unittest.TestCase):
         rendered = fvt.render_postings({"a": ["x"], "b": ["y"]}, self.VENUES, 0, 2,
                                        {"a": "0022-1082", "b": "conf/sigcomm",
                                         "c": "unused"})
-        self.assertIn("#built\ta\t0022-1082\n", rendered)
-        self.assertIn("#built\tb\tconf/sigcomm\n", rendered)
+        self.assertIn("#built\ta\t0022-1082\t0\n", rendered)
+        self.assertIn("#built\tb\tconf/sigcomm\t1\n", rendered)
         # `c` has no vocabulary in this build, so it has no provenance line either.
         self.assertNotIn("#built\tc", rendered)
 
@@ -430,6 +457,39 @@ class TestRenderPostings(unittest.TestCase):
             path.write_text(rendered, encoding="utf-8")
             self.assertEqual(fvt.read_built_from(path), {})
             self.assertEqual(fvt.read_postings(self.VENUES, path), {"a": ["x"]})
+
+    def test_a_venue_inserted_into_the_index_does_not_shift_the_vocabularies(self):
+        # Rows number the index the file was built against. Read against a longer index
+        # they used to give each venue its neighbour's subjects, silently.
+        import tempfile
+        rendered = fvt.render_postings({"b": ["bees"], "c": ["cats"]}, self.VENUES, 0, 2,
+                                       {"b": "1", "c": "2"})
+        longer = [{"venue_id": v} for v in ("a", "aa", "b", "c")]
+        shorter = [{"venue_id": v} for v in ("a", "c")]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "topics.tsv"
+            path.write_text(rendered, encoding="utf-8")
+            self.assertEqual(fvt.read_postings(longer, path),
+                             {"b": ["bees"], "c": ["cats"]})
+            self.assertEqual(fvt.read_postings(shorter, path), {"c": ["cats"]})
+
+    def test_a_file_that_does_not_record_its_rows_is_refused_once_the_index_moves(self):
+        import tempfile
+        rendered = fvt.render_postings({"b": ["bees"]}, self.VENUES, 0, 1)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "topics.tsv"
+            path.write_text(rendered, encoding="utf-8")
+            with self.assertRaises(ValueError):
+                fvt.read_postings(self.VENUES[:2], path)
+
+    def test_reading_the_cache_alone_requests_nothing(self):
+        with unittest.mock.patch.object(fvt.urllib.request, "urlopen",
+                                        side_effect=AssertionError("network")):
+            corpus, read, _ = fvt.cached_corpus(
+                ["x"], {"x": {"provider": "crossref", "key": "0000-0000",
+                              "issns": ["0000-0000"]}}, set())
+        self.assertEqual((corpus, read), ({}, 0))
+        self.assertFalse(fvt._CACHE_ONLY)
 
     def test_a_ranked_vocabulary_survives_the_round_trip_in_order(self):
         import tempfile

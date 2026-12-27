@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: parallel and distributed computing, cloud/HPC systems, scheduling, workflows, and data-intensive computing.
 - Distinctive fingerprint for reviewer calibration: parallel, distributed, computing, cloud, scheduling, workflows, data-intensive, venue-specific, contribution, hpdc.
-- Official anchor domain: www.hpdc.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domains: www.hpdc.org and hpdc.sci.utah.edu (series site and the 2027 edition). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -71,9 +71,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.hpdc.org/
+- Official call: https://hpdc.sci.utah.edu/2027/calls-cfp.html (read 2026-12-27; https://www.hpdc.org/ did not respond that day). HPDC 2027 is the 36th edition, June 7-10, 2027, Atlanta, within FCRC 2027.
+- **Dates (AoE):** abstract registration January 11, 2027; paper January 18, 2027 (firm); notification March 30, 2027.
+- **Length and format:** at most 11 pages excluding references, ACM `sigconf`, strictly enforced; title, abstract, and introduction must fit within the first two pages, because the PC may screen fit on those alone if submission volume is high. The introduction must argue relevance to the HPDC community. Optional anonymous Artifact Description appendix of up to two pages.
+- **Review:** dual-anonymous, with **no rebuttal phase**. The last line of the title states the paper type: Regular, or Tools, Data, and Operational Experience.
+- Generative-AI use must be disclosed under ACM policy; the author list is frozen after acceptance. ACM Open covers the APC for participating institutions; otherwise the 2027 rate is $500 (ACM/SIG member) or $750 (non-member).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the portal: HotCRP, linked from the call.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses HPDC's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses HPDC's bar, compare against `international-conference-for-high-performance-computing-networking-storage-and-analysis` / `acm-sigplan-symposium-on-principles-and-practice-of-parallel-programming` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

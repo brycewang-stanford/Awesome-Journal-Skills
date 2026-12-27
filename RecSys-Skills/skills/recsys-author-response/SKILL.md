@@ -1,18 +1,17 @@
 ---
 name: recsys-author-response
-description: Use when drafting an ACM RecSys rebuttal during the author-response window, covering the short narrative RecSys allows, anonymity, anchoring answers to submitted evidence and the anonymous repository, the recurring objections about untuned baselines, leakage, and offline-online gaps, and Senior-PC-focused clarification.
+description: Use when drafting an ACM RecSys rebuttal or author clarification during the author-response window, covering the 500-character factual correction RecSys allows, anonymity, anchoring answers to submitted evidence and the anonymous repository, the recurring objections about untuned baselines, leakage, and offline-online gaps, and Senior-PC-focused clarification.
 ---
 
 # RecSys Author Response
 
-Use this after RecSys reviews are released and the rebuttal window opens. RecSys runs a brief
-author-response phase (2026: June 4-9) in which authors add a short narrative to clarify
-misconceptions. In 2026 the rebuttal was capped at **500 characters** and limited to indicating
-factual errors or misconceptions in the reviews — revision suggestions, new material, or
-point-by-point responses disqualified it (re-verified 2026-11-23). Reopen the current
-instructions before drafting — the length and mechanics are cycle-specific and the phase is
-short. Under a 500-character cap, the drafting pattern below collapses to one or two sentences:
-the correction plus its evidence anchor.
+Use this after RecSys reviews are released. RecSys 2027 calls the phase the **author clarification
+period: May 13–20, 2027** (AoE). Authors may submit one short **anonymous clarification of up to 500
+characters** that points out factual errors or misconceptions in the reviews. It **cannot introduce
+new material or proposed revisions**; clarifications that do so are not considered in the
+discussion (2027 Main Track call, read 2026-12-27; the 2026 rebuttal had the same cap and purpose).
+Further instructions arrive with the reviews, so reopen them before drafting. 500 characters is
+about three sentences in total, not per reviewer: the correction plus its evidence anchor.
 
 ## Triage
 
@@ -22,54 +21,52 @@ the correction plus its evidence anchor.
   anonymous repository. The rebuttal clarifies; it does not add a new experiment the reviewers
   cannot see.
 - Keep the reply anonymous: no institution, platform, deployed-system name, or repository owner.
-- Correct factual misreadings first, then address requested comparisons, tuning details, or
-  uncertainty that the paper already supports.
+- Correct factual misreadings only. A requested comparison or tuning detail belongs here only when
+  the review wrongly says the paper lacks it.
+- Do not concede with a promised fix: a proposed revision puts the whole clarification at risk.
 - Do not paste new result tables the reviewers had no chance to vet; point to what exists.
 
 ## Drafting pattern
 
-1. State the decision-critical correction or concession in the first line.
+1. State the decision-critical correction in the first line.
 2. Point to the exact submitted evidence (table, figure, appendix section, repository path).
 3. Explain the recommendation consequence — what it means for the ranking claim or deployment.
-4. Promise a camera-ready wording fix only where it adds no unsupported new claim.
+4. Stop. Do not add a promised camera-ready change, and count characters including spaces.
 
 ## Recommender-reviewer pushback patterns
 
 | Pushback | What it signals | RecSys-ready fix |
 |---|---|---|
 | "Were the baselines tuned as hard as your method?" | The reviewer read the 2019 reproducibility literature | Point to the equal-budget tuning grid in the appendix and the per-baseline selected settings; never wave it off as "standard config" |
-| "This is a random split on sequential data" | Suspected temporal leakage | Confirm the temporal/leave-one-last protocol and where it is stated, or concede and scope the claim |
-| "Offline nDCG gains may not deploy" | The offline-online gap objection | Anchor to the off-policy estimate, the simulator, or an A/B result; if you have none, scope the claim to offline |
-| "Metrics look sampled, not full-ranking" | Sampled-metric distortion suspected | State whether ranking is over the full item set and the cutoff, or report the full-ranking number |
-| "Missing the obvious matrix-factorization baseline" | A weak-comparison gap | Anchor to the appendix comparison, or concede a camera-ready addition |
+| "This is a random split on sequential data" | Suspected temporal leakage | Confirm the temporal/leave-one-last protocol and where it is stated; if the split really was random, there is no factual error to correct |
+| "Offline nDCG gains may not deploy" | The offline-online gap objection | Anchor to the off-policy estimate, the simulator, or an A/B result; if the paper already scopes the claim to offline, quote where |
+| "Metrics look sampled, not full-ranking" | Sampled-metric distortion suspected | State whether ranking is over the full item set and the cutoff, citing where the paper says so; do not add a new number |
+| "Missing the obvious matrix-factorization baseline" | A weak-comparison gap | Anchor to the appendix comparison if it exists; otherwise spend the characters elsewhere |
 
 ## Response micro-example
 
-Reviewer objection: the Recall@20 gain probably vanishes against a properly tuned baseline.
-Reply skeleton:
+Reviewer claim: the baselines were left on default settings, so the Recall@20 gain is not credible.
+The submission says otherwise, so this is a factual error. Clarification (218 characters):
 
-1. Concede the concern is the right one to raise.
-2. Point to Appendix C, where every baseline is tuned on the same grid with the same budget, and
-   the selected hyperparameters are listed.
-3. Note the gain persists after tuning (Table 1) and the ablation (Table 2) isolates the
-   mechanism.
-4. Offer one camera-ready sentence making the equal-budget protocol explicit in the main text.
+> R2 states that baselines used default settings. This is a misreading: Appendix C lists the shared
+> grid, the equal trial budget, and the selected values for every baseline. All Table 1 results use
+> those tuned baselines.
 
-## Rebuttal calibration
+## Clarification calibration
 
-- One decision-critical point per reviewer beats an exhaustive line-by-line reply; the Senior PC
-  reads for whether the central evaluation objection was actually resolved.
-- Reply early — RecSys rebuttal windows are short and a precise early narrative outweighs a late
-  comprehensive one.
-- Length and formatting norms vary by cycle; recheck the current author-response instructions
-  before sending.
+- One or two decision-critical corrections are all 500 characters hold; pick the misreading the
+  Senior PC most needs corrected.
+- Submit by May 20, 2027 AoE; the window is one week.
+- If the reviews contain no factual error, a clarification is optional; do not fill it with thanks
+  or promises.
+- Mechanics vary by cycle; recheck the instructions sent with the reviews.
 
 ## Output format
 
 ```text
 [Priority issue] <reviewer concern>
 [Decision dimension] correctness / novelty / evaluation validity / reproducibility / fit
-[Draft response] <RecSys-ready anonymous narrative>
+[Draft clarification] <anonymous text, character count <= 500>
 [Evidence anchor] <table / figure / appendix / repository path>
-[Forbidden content removed] <identity leaks, unseen new results, unsupported claims>
+[Forbidden content removed] <identity leaks, new material, proposed revisions, unsupported claims>
 ```

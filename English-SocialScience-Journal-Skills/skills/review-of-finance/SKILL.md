@@ -7,7 +7,7 @@ description: Use when targeting Review of Finance or deciding whether a finance 
 
 ## Journal positioning
 
-Review of Finance is the flagship journal of the European Finance Association and the leading European top-tier finance journal, broad and rigorous across the major subfields. It sits just below the finance "top-3" (JF/JFE/RFS) in the elite tier: it wants serious, well-identified contributions to asset pricing, corporate finance, banking, and microstructure, and is a natural home for excellent work that is one notch narrower than a top-3 paper. The readership is international and spans the whole finance profession.
+Review of Finance is the official journal of the European Finance Association, published by Oxford University Press, and the leading European top-tier finance journal, broad and rigorous across the major subfields. It sits just below the finance "top-3" (JF/JFE/RFS) in the elite tier: it wants serious, well-identified contributions to asset pricing, corporate finance, banking, and microstructure, and is a natural home for excellent work that is one notch narrower than a top-3 paper. The readership is international and spans the whole finance profession.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the EFA / Review of Finance / Oxford site and the editorial submission system.
 
@@ -36,15 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the question, the economic mechanism, the identification, and the headline magnitude early, and explains why it matters for finance.
 - Distinguish the contribution from the nearest top-3 and Review of Finance papers explicitly; "no one has tested X" is not a contribution.
-- Review of Finance uses an unstructured abstract and JEL codes; an Internet Appendix carries robustness and secondary results.
+- Review of Finance wants a short abstract and a self-contained paper; an Internet Appendix carries robustness and secondary results.
 - Exhibits report economic magnitudes (not only t-stats); the central result should be readable from one table.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Review of Finance submission guidelines" and follow the current EFA/Oxford version.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and the disclosure policy (data sources, conflicts, prior circulation).
-- Re-check the current data/code and Internet Appendix requirements and any replication expectations.
+- Official author guidelines: https://revfin.org/for-authors/manuscript-guidelines/; fees: https://revfin.org/submission-fees-categories/ (both read 2026-12-27).
+- Verified essentials, as of that date:
+  - Double-blind review; at most 60 pages including appendices, references, figures, and tables ("an extreme upper limit, not a target"). The Internet Appendix is not counted.
+  - Abstract of at most 150 words; PDF, 12-point, at least 1.5 line spacing. JEL codes and keywords are not mentioned.
+  - Fee EUR 350 (EUR 300 if the submitting author is an EFA member) per regular submission or resubmission; Fast-Track EUR 900. Since November 1, 2026 a desk rejection with comments is not refunded; without comments, EUR 100 is kept.
+  - A cover letter is normally unnecessary, but it must disclose a prior rejection, any AI use (also acknowledged in the paper), and any code-sharing exception request. Online publication waits for the replication code.
+- For the full workflow install `rof-skills`.
+- Re-check fees and refunds, the AI policy, and the code-sharing policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -53,7 +58,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is stated as mechanism / identification / new measurement, not as a significant coefficient.
 - [ ] The introduction positions the paper against the most recent top-3 and Review of Finance work on this question.
 - [ ] Inference is robust to current standards (clustering, multiple testing, out-of-sample, placebo).
-- [ ] Disclosure, data sources, and the Internet Appendix are ready.
+- [ ] Anonymization, required disclosures, data sources, and the Internet Appendix are ready.
 
 ## Common desk-reject triggers
 
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the identification / mechanism clear the elite-finance bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / fee / disclosure / Internet Appendix / data>
+[Official items to re-check] <submission system / fee and refund / page limit / AI disclosure / code sharing>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -1,6 +1,6 @@
 ---
 name: aejmic-rebuttal
-description: Use when drafting the response letter and revision plan after an American Economic Journal: Microeconomics (AEJ: Micro) R&R. Structures the reply to theory referees (correctness, generality, exposition) and editor; it does not re-derive the result (see aejmic-theory-model).
+description: "Use when drafting the response letter and revision plan after an American Economic Journal: Microeconomics (AEJ: Micro) R&R. Structures the reply to theory referees (correctness, generality, exposition) and editor; it does not re-derive the result (see aejmic-theory-model)."
 ---
 
 # R&R Rebuttal & Response Letter (aejmic-rebuttal)

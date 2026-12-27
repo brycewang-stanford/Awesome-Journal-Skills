@@ -31,24 +31,23 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat ECAI as the European broad-AI venue with EurAI community orientation. It is appropriate for general AI work across reasoning, agents, planning, knowledge, and learning, especially when the European AI audience and cross-area conversation are natural.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: broad European AI research across reasoning, learning, agents, planning, and applications.
-- Distinctive fingerprint for reviewer calibration: broad, european, across, reasoning, learning, agents, planning, applications, venue-specific, contribution, regional, flagship, ecai2026.
-- Official anchor domain: ecai2026.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: broad, european, across, reasoning, learning, agents, planning, applications, venue-specific, contribution, regional, flagship, eurai, ecai.
+- Official anchor domain: ecai2027.org (the site changes each edition; https://www.eurai.org/ecai is the standing EurAI page). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
 - Use this profile only when the manuscript's central contribution is genuinely in AI/ML
   regional flagship and the author can say why ECAI reviewers are the primary audience, not
   merely a convenient deadline.
-- Closest roster neighbors to compare before final routing: `aaai-acm-conference-on-ai-ethics-
-  and-society` (AIES), `acm-conference-on-fairness-accountability-and-transparency` (FAccT),
-  `medical-image-computing-and-computer-assisted-intervention` (MICCAI), `conference-on-
-  computational-natural-language-learning` (CoNLL). Break ties by contribution type, evidence
-  shape, reviewer community, and the current official CFP from ecai2026.org.
+- Closest roster neighbors to compare before final routing: `international-joint-conference-on-
+  artificial-intelligence` (IJCAI) and `aaai-conference-on-artificial-intelligence` (AAAI),
+  the other broad-AI conferences. Break ties by contribution type, evidence shape, reviewer
+  community, and the current official CFP from ecai2027.org.
 
 ## What distinguishes this venue from its closest siblings
 
 - **What ECAI is.** The **European Conference on AI** (EurAI) — the **European** generalist AI conference.
-- **vs AAAI / IJCAI.** AAAI is North-American and IJCAI global; ECAI is the European counterpart of the same broad-AI scope — route by region and cycle.
+- **vs AAAI / IJCAI.** Same broad-AI scope; ECAI is the EurAI conference — route by community and cycle. In some years ECAI is held jointly with IJCAI (2018, 2022, 2026; https://www.eurai.org/ecai/history); submit through the joint call then.
 - **Routing.** Method-specific results fit NeurIPS/ICML/CVPR/ACL; ECAI rewards general-AI contributions framed for a European audience.
 
 ## Method & evidence bar
@@ -69,9 +68,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://ecai2026.org/
+- Official call: https://ecai2027.org/calls/main-track.html (ECAI 2027 main track, read 2026-12-27). ECAI 2026 was held jointly as IJCAI-ECAI 2026 (https://2026.ijcai.org/); ECAI 2027 is standalone again.
+- Verified essentials, ECAI 2027 (30th edition, Athens, October 2-7, 2027), as of that date:
+  - Mandatory abstract by April 26, full paper by April 30, 2027 (AoE); the author list is final at the abstract deadline. The submission site opens February 14, 2027; the LaTeX template was not yet published.
+  - Double-blind, two phases: Phase 1 rejections (June 11) get no author response; responses run June 26-30, final notification July 16.
+  - At most 7 pages of main text plus 2 pages for references and an optional ethics statement; overlength papers may be rejected without review. Per person, at most 5 submissions as co-author and 3 as lead author.
+  - One qualified reciprocal reviewer per paper where one exists; papers rejected at another double-blind archival conference in the previous 12 months must attach a cover letter, the previous reviews and an anonymized copy of the previous submission; in-person presentation. Proceedings are open access, publisher to be announced.
+- For the full workflow install `ecai-skills`; its source map is dated 2026-11-23, before this call appeared, and its April 14, 2027 paper deadline is superseded.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -93,7 +97,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ECAI's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ECAI's bar, compare against `international-joint-conference-on-artificial-intelligence` / `aaai-conference-on-artificial-intelligence` / `neural-information-processing-systems` / `international-conference-on-machine-learning`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

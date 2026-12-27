@@ -13,21 +13,25 @@ COLT 在结构上与大型实证类 ML 会议差异很大，本包围绕这些�
   checklist、也没有实验要求；论文凭定理被录用，替代 artifact review 的是审稿人对
   证明的逐行核验。
 - **单一 PDF、附录不限页。** COLT 2027 CFP 允许正文 12 页 PMLR 格式（references 及
-  Ethics / AI statement 等特殊小节不计），
+  Ethics 与 AI statement 等特殊小节不计），
   references 与 appendix 不限页数，全部装进同一个 PDF——因此附录架构本身是一等
   写作问题。
 - **双匿名 + 知情 Area Chair。** 审稿人看不到作者姓名，但 AC 知道；在 rebuttal
   期间，AC 可应审稿人请求、在其认为必要时向该审稿人披露作者身份。
+- **COLT 2027 CFP 新增规则（2026-12-22 修订）。** 允许使用 LLM，但任何使用都要在
+  "AI usage" 小节中声明；若投稿量超出评审能力，将追溯设置每位作者的投稿上限（预计
+  3 至 5 篇），超出部分随机移除；正在 STOC 2027 审稿中的论文经适当改进后可以投 COLT；
+  评审高度重视论证与行文质量。
 - **单一 AoE 截稿，迄今用 CMT。** COLT 2027（第 40 届，2027-06-28 至 07-02，东京）
   只有一个截稿日：2027-01-29 AoE。2025 与 2026 两个周期均通过 Microsoft CMT（而非
   OpenReview）投稿；2027 CFP 的投稿说明仍写"coming soon"，投稿系统请以官网为准。
 - **Open problems 传统。** COLT 在正式 proceedings 中发表简短、可引用的
   open-problem 短文；提出一个参数化精确的好问题本身就是被认可的贡献形式。
 
-官方依据：COLT 2027 Call for Papers 与主页，已于 2026-11-23 直接加载官网复核
-（re-verified 2026-11-23）；COLT 2026 页面作为历史锚点保留；PMLR 卷页（v247 = COLT
+官方依据：COLT 2027 Call for Papers 与主页，已于 2026-12-27 直接加载官网复核
+（re-verified 2026-12-27）；COLT 2026 页面作为历史锚点保留；PMLR 卷页（v247 = COLT
 2024、v291 = COLT 2025）于 2026-07-08 经搜索摘录核验。无法钉死的信息——包括 CFP
-标注为"coming soon"的 2027 LLM 政策与投稿系统——一律标注 待核实，绝不硬写。完整来源表见
+标注为"coming soon"的 2027 投稿系统与 style 文件——一律标注 待核实，绝不硬写。完整来源表见
 `resources/official-source-map.md`。
 
 ## Skills
@@ -35,7 +39,7 @@ COLT 在结构上与大型实证类 ML 会议差异很大，本包围绕这些�
 投稿流水线：
 
 - `colt-submission`：核查 CMT 就绪、12 页 PMLR 正文、单 PDF 组装、双匿名格式、
-  parallel-submission 禁令，以及 AoE 截稿前一周的有序检查。
+  AI usage 小节、投稿上限、parallel-submission 禁令及 STOC 2027 例外，以及 AoE 截稿前一周的有序检查。
 - `colt-supplementary`：设计 PDF 内不限页的证明附录——正文/附录切分、restatable
   环境的定理复述、引理排序、便于审稿人核验的结构。
 - `colt-workflow`：从唯一截稿日倒排项目日历，设置定理冻结与独立证明核验里程碑，
@@ -105,11 +109,11 @@ COLT-Skills/
 
 ## 事实纪律
 
-- 本包中以事实口吻陈述的内容均对照官方来源核验（COLT 2027 CFP 于 2026-11-23 复读）；
-  尚未发布的信息——2027 届 LLM 政策、投稿系统与 style 包、camera-ready 日期、
+- 本包中以事实口吻陈述的内容均对照官方来源核验（COLT 2027 CFP 于 2026-12-27 复读）；
+  尚未发布的信息——2027 届投稿系统与 style 包、camera-ready 日期、
   open problems 征稿、注册规则、PMLR 卷号——在技能文本与来源表中一律标注 待核实。
-- COLT 每届随新 CFP 重新发布全部规则。请把 2026 事实当作历史锚点：任何涉及
-  deadline 的行动前，务必重开 learningtheory.org 与当年 CFP，冲突处以官方现行
+- COLT 每届随新 CFP 重新发布全部规则。请把 2026 事实当作历史锚点：CFP 也可能在周期中途修订
+  （2027 CFP 于 2026-12-22 修订过）。任何涉及 deadline 的行动前，务必重开 learningtheory.org 与当年 CFP，冲突处以官方现行
   文本为准。
 - 示例论文逐篇匹配到 PMLR 卷页；exemplars 库同时记录了被排除的条目，以及导致
   venue 张冠李戴的 PMLR 卷号陷阱。
@@ -134,7 +138,14 @@ COLT-Skills/
 - **附录会被审吗？** 附录在同一 PDF 内、属于被审记录；审稿人是否细读取决于正文
   的 proof overview 是否说服了他们。见 `colt-supplementary`。
 - **可以同时投期刊吗？** 2026 与 2027 规则均明确禁止：COLT 在审期间不得投期刊，与
-  proceedings 会议的实质重叠平行投稿同样被禁。见 `colt-submission`。
+  proceedings 会议的实质重叠平行投稿同样被禁。COLT 2027 唯一的例外是 STOC 2027：正在
+  STOC 审稿中的论文经适当改进后可投 COLT，若被 STOC 录用则从 COLT 评审中移除；但 STOC
+  自己的 CFP 仍不允许同时投稿，使用前请向两边程序委员会确认。见 `colt-submission`。
+- **用了 LLM 要声明吗？** COLT 2027 要求在 "AI usage" 小节声明任何 LLM 使用：用途、是否
+  提供了重要想法或证明、所用模型以及提示方式概述；该小节不计入 12 页，使用程度不影响
+  录用决定。见 `colt-submission`。
+- **一个人最多投几篇？** COLT 2027 的上限尚未确定，主席预计为 3 至 5 篇，且会追溯执行、
+  随机移除超额论文。你与所有合作者都不超过上限时，论文一定会被评审。
 - **审稿人知道我是谁吗？** 默认不知道（双匿名），但 AC 知道，且在 rebuttal 期间
   可应审稿人请求向其披露。见 `colt-review-process`。
 - **Open problem 短文值得写吗？** 若问题能完全形式化、易方向已证明、且能说清

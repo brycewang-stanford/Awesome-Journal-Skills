@@ -7,7 +7,7 @@ description: Use before submitting to score a manuscript against a specific venu
 
 Desk rejection is the modal outcome at a strong venue, it arrives before any referee
 reads the paper, and it costs weeks for reasons that are almost always documented in
-advance. This repository already carries those reasons — **456 of 743 indexed venues
+advance. This repository already carries those reasons — **over 450 of the indexed venues
 (61%) publish an explicit desk-reject section in their pack** — but nothing turned
 them into a check a paper could be scored against.
 

@@ -49,25 +49,31 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use task-appropriate baselines, multiple datasets or languages when the claim is broad, and error analysis that explains model behavior.
-- For LLM work, control for data leakage, prompt sensitivity, evaluation contamination, and human-evaluation reliability.
-- For resources, document annotation, licensing, demographics, quality control, and intended use.
+- Evaluate on real collections, repositories, or user communities, and use more than one when the claim is broad; compare with the current practice of the library or archive as well as with recent methods.
+- For metadata extraction, linking, or enrichment, report precision and recall against expert-made records and analyze errors by document type, period, or language.
+- For LLM or generative-AI components, check invented or altered metadata, test-data leakage, and the effect on provenance; the JCDL 2026 call wants AI used in the research described in the methods section.
+- For released collections, document selection, digitization quality, rights and licensing, and the preservation plan.
 - For JCDL, the evidence must support the venue-specific signature: a digital-library paper with collection, metadata, access, or preservation contribution.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- State the language phenomenon, task, or system behavior before the model name.
-- Connect examples to measured errors; reviewers dislike anecdotal examples presented as evidence.
+- State the collection, user need, or digital-library task before the model or system name.
+- Show sample records or searches next to the measured error they illustrate.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.jcdl.org/
+- Official call for papers, JCDL 2026 (Dallas, October 13-16, 2026; latest published call): https://2026.jcdl.org/call-for-papers/ (read 2026-12-27; series page https://www.jcdl.org/).
+- Edition status: JCDL 2026 has met, and no JCDL 2027 call, host or date was announced; on 2026-12-27 the series page was still soliciting proposals to host 2027 and later. Timing moves a lot (December in 2024 and 2025, October in 2026), so do not project deadlines.
+- Verified essentials, JCDL 2026, as of that date:
+  - Full research papers up to 10 pages and short papers up to 4 pages, both excluding references, in the ACM two-column `sigconf` format.
+  - Double-blind review; reproducibility is considered, and a brief reproducibility statement is encouraged.
+  - AI used in the research must be described in the methods section; the author list is frozen at the submission deadline.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Portal: EasyChair for JCDL 2026; confirm it again when the next call opens.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -81,15 +87,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Evaluation that is only a prompt table or cherry-picked generation examples.
-- Missing dataset documentation, licensing, or annotation reliability.
-- Claims of general language understanding from narrow English-only benchmarks.
+- A generic model paper that uses a document collection only as test data, with no collection, metadata, access, or preservation contribution.
+- A collection or tool described without rights, licensing, or sustainability information.
+- General claims about digital libraries drawn from a single narrow collection.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving JCDL reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses JCDL's bar, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `european-chapter-of-the-association-for-computational-linguistics`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses JCDL's bar, compare against `acm-sigir-conference-on-research-and-development-in-information-retrieval` / `european-conference-on-information-retrieval` / `acm-international-conference-on-information-and-knowledge-management` / `international-semantic-web-conference` / `acm-sigir-conference-on-human-information-interaction-and-retrieval`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

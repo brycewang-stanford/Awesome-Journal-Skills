@@ -6,11 +6,12 @@ description: Use when drafting KDD rebuttals on OpenReview, where authors answer
 # KDD Author Response
 
 Use this when KDD reviews land. The structural facts that shape every rebuttal here:
-authors get a chance to respond to **each review**; the area chair reads the responses
+authors get a chance to respond to **each review** (in KDD 2027 Cycle 2, Datasets and
+Benchmarks instead allows **one response per paper**, addressing all reviewers); the area chair reads the responses
 plus the reviewer discussion and recommends; the PC chairs decide; and the decision
-space includes **Resubmit**, not just accept/reject. Confirm the current cycle's exact
-rebuttal window and length limits on OpenReview before drafting — mechanics move
-between cycles.
+space includes **Resubmit** (Research and ADS; AI for Sciences has none), not just
+accept/reject. The KDD 2027 Cycle 2 rebuttal period is **March 22 - April 4, 2027** (AoE);
+length limits are not in the CFPs, so confirm them on OpenReview before drafting.
 
 ## The no-links constraint
 
@@ -67,8 +68,11 @@ noted concerns to be addressed and rewards papers that address them.
   line of the next cycle's mandatory one-page change summary.
 - Ask for actionability: if a reviewer's objection is vague, a polite request to name
   the missing experiment gives the resubmission a concrete target.
+- Know the cost of the alternative: a Cycle 2 Reject, or a withdrawal after reviews are out,
+  means a 12-month wait before KDD, and withdrawal closes when the rebuttal period ends.
 - Never burn the thread. The resubmission declares the previous forum id, so hostile
-  rebuttal text travels with the paper into the next cycle.
+  rebuttal text travels with the paper into the next cycle, and
+  for accepted papers the reviews and discussion are made public on OpenReview.
 
 ## Tone calibration for this venue
 
@@ -119,6 +123,6 @@ submitted evidence or a bounded commitment.
 [Per-reviewer bins] R1: <bin>, R2: <bin>, R3: <bin>
 [Decision-critical point] <the one objection the AC will weigh>
 [Evidence anchors] <section/table/line coordinates only - no links>
-[Concessions recorded] <items that feed a Cycle-2 change summary>
+[Concessions recorded] <items that feed the next cycle's change summary>
 [Forbidden content check] links: none / identity: clean / unbacked promises: none
 ```

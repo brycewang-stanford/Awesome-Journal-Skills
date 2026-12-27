@@ -12,9 +12,9 @@
 | **Founded** | 1994 |
 | **ISSN** | 0929-1199 (print) · 1872-6313 (online) |
 | **Frequency** | Bimonthly |
-| **Standing** | SSCI |
+| **Standing** | SSCI (2025 list) |
 | **Official** | [sciencedirect.com](https://www.sciencedirect.com/journal/journal-of-corporate-finance) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-corporate-finance`](../English-SocialScience-Journal-Skills/skills/journal-of-corporate-finance/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

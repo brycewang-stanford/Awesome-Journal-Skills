@@ -1,6 +1,6 @@
 ---
 name: aeri-tables-figures
-description: Use when building or trimming the exhibits of an American Economic Review: Insights (AER: Insights) short-format manuscript to the hard five-exhibit budget, one page each, no significance asterisks. Designs the minimum exhibit set; it does not run the analysis behind them.
+description: "Use when building or trimming the exhibits of an American Economic Review: Insights (AER: Insights) short-format manuscript to the hard five-exhibit budget, one page each, no significance asterisks. Designs the minimum exhibit set; it does not run the analysis behind them."
 ---
 
 # Tables & Figures — Five-Exhibit Budget (aeri-tables-figures)

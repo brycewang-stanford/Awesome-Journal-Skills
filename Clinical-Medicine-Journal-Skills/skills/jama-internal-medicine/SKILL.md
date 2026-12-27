@@ -45,7 +45,7 @@ re-check the live JAMA Internal Medicine author instructions.
 
 - Studies must be adequately powered with prespecified, patient-centered primary
   outcomes; surrogate-only endpoints need strong justification.
-- The applicable reporting guideline must be followed and its checklist supplied:
+- The applicable reporting guideline must be followed:
   CONSORT for trials, STROBE for observational studies, PRISMA for systematic reviews.
 - Trials require prospective registration; the trial-registration number and a
   protocol/statistical-analysis plan are expected.
@@ -70,8 +70,26 @@ re-check the live JAMA Internal Medicine author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the ICMJE and JAMA Network
   anchors, then cite the current JAMA Internal Medicine page you checked.
-- Search the live site for "JAMA Internal Medicine instructions for authors" and follow
-  the current version.
+- Official author guidelines:
+  https://jamanetwork.com/journals/jamainternalmedicine/pages/instructions-for-authors
+  (read 2026-12-27 in the archive snapshot of 2026-12-18; the live site refuses
+  automated reads).
+- Verified essentials, as of that snapshot. Original Investigation: 3000 words of text,
+  at most 5 tables/figures, structured abstract up to 350 words, Key Points of 75-100
+  words. Research Letter: 800 words, 10 references, 2 small tables/figures, no abstract
+  or Key Points. There is no Brief Report category; venue-specific formats include
+  Challenges in Clinical Electrocardiography, Teachable Moment, and Inside Story.
+- Review is single-anonymized. Causal language (including "effect" and "efficacy") is
+  reserved for randomized trials; every other design, including meta-analyses of trials,
+  must report associations.
+- Trials need registration, the full protocol with statistical analysis plan, and a
+  completed checklist (CONSORT, or TREND if nonrandomized); systematic reviews and
+  meta-analyses need a completed PRISMA checklist (MOOSE for meta-analyses of
+  observational studies). For other designs the guide says to follow the EQUATOR
+  guideline without asking for a checklist upload. All research needs a Data Sharing
+  Statement. Observational data older than 5 years at submission get lower
+  priority unless justified.
+- Fees: none for the public-access option; optional open access costs US$6000.
 - Re-check article types and word/reference/table limits, structured-abstract and Key
   Points format, and the JAMA Network statistical-reporting requirements.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA), data-sharing

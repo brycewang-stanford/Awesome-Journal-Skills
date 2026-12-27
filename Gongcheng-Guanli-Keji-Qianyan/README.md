@@ -10,11 +10,11 @@
 | **学科** | 管理学 |
 | **主办/出版** | 教育部主管 · 合肥工业大学主办 |
 | **创刊** | 1982 |
-| **ISSN** | 1003-5192 · CN 34-1013/N |
+| **ISSN** | 2097-0145 · CN 34-1336/N（原《预测》：ISSN 1003-5192） |
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
 | **官网** | [yuce.cbpt.cnki.net（原《预测》）](https://yuce.cbpt.cnki.net/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`frontiers-of-engineering-management-science-and-technology`](../Chinese-SocialScience-Journal-Skills/skills/frontiers-of-engineering-management-science-and-technology/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

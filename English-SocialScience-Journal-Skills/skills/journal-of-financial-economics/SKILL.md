@@ -36,15 +36,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the question, the economic mechanism, the identification or model, and the headline magnitude early, and explains why it matters for finance broadly.
 - Distinguish the contribution from the nearest JF/JFE/RFS papers explicitly; "no one has tested X" is not a contribution.
-- JFE uses an unstructured abstract and JEL codes; an Internet Appendix carries robustness, derivations, and secondary results.
+- JFE caps the abstract at 100 words; its submissions page does not state a JEL-code requirement. An online appendix, attached to the end of the anonymous manuscript PDF, carries robustness, derivations, and secondary results.
 - Exhibits report economic magnitudes (not only t-stats); the central result should be readable from one table or one figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Financial Economics guide for authors" and follow the current Elsevier/JFE version.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and the disclosure policy (data sources, conflicts, prior circulation).
-- Re-check the current data/code and Internet Appendix requirements and any replication expectations.
+- Official submission page: https://www.jfinec.com/submissions (verified 2026-11-23 in the depth pack); data and code policy: https://www.jfinec.com/data-and-code-sharing-policy.
+- Verified essentials, as of 2026-11-23:
+  - The manuscript PDF must be anonymous; a separate title-page PDF carries names and acknowledgments. Abstract of at most 100 words.
+  - One separate PDF gathers a conflict-of-interest statement for every author, even with nothing to disclose. Do not upload anything as "Supplementary Material".
+  - Fee USD 850; USD 400 refunded on desk rejection (at most four per author per year); no fee for a revise-and-resubmit.
+  - Request a data/code exemption in the initial cover letter. No page limit is stated.
+- For the full workflow install `jfe-skills`.
+- Re-check the fee and the disclosure wording on the day you submit.
+- Re-check the current data/code and online-appendix requirements and any replication expectations.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

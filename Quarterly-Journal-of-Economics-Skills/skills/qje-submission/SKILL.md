@@ -1,6 +1,6 @@
 ---
 name: qje-submission
-description: Use when running the final pre-submission preflight for the Quarterly Journal of Economics (QJE) via Editorial Express — single-PDF format, first-page author/word-count/abstract/JEL rules, author-date references, the no-fee policy, and supplementary files. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for the Quarterly Journal of Economics (QJE) via Editorial Express — single-PDF format, first-page author/word-count/abstract/JEL rules, author-date references, the submission fee that starts in January 2027, and supplementary files. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (qje-submission)
@@ -12,14 +12,20 @@ description: Use when running the final pre-submission preflight for the Quarter
 - Confirming the single-PDF format, first-page requirements (names, word count, ≤250-word abstract, JEL codes), and author-date style are QJE-compliant
 - Checking declarations and supplementary-materials requirements
 
-## Process facts (official OUP instructions re-checked 2026-11-23; re-confirm specifics on the official page)
+## Process facts (official OUP instructions re-checked 2026-12-27; re-confirm specifics on the official page)
 
 - QJE is published by **Oxford University Press** and **edited at Harvard University's Department of Economics** — the oldest English-language economics journal (founded **1886**) and one of the top-5. Source: academic.oup.com/qje; Wikipedia.
 - Submission is through **Editorial Express** at `editorialexpress.com/qje` — the same Express platform used by several econ journals, *not* OUP's ScholarOne. Admin contact: `qje_admin@editorialexpress.com`.
-- **There is no submission fee.** The official instructions, policies, and portal pages state none; this is unusual among top-5 journals (AER, JPE, REStud all charge); do not budget for one. QJE is hybrid open access, so an optional OA charge applies only *after* acceptance if you choose it.
+- **Submission fee: starts January 2027.** The official Instructions to Authors (read 2026-12-27) say: "Effective January 2027, submission to the QJE requires payment of a submission fee."
+  - **Before January 2027:** no submission fee is stated on the official pages.
+  - **From January 2027:** the standard fee is **$200**. It is **$100** if *all* authors are affiliated to institutions in middle-income or low-income countries, and **free** if *all* are in low-income countries (World Bank definitions; the page links to the qualifying-country list). One author at an institution outside those countries means $200.
+  - **Payment is a separate step** from the Editorial Express upload, on the payment site linked from the Instructions to Authors. Editors do not consider a submission until the fee has been received.
+  - **Nonrefundable**, also for desk rejections.
+  - **Not stated:** the exact day in January, whether resubmissions pay, and any other waiver. Re-read the page on the day you submit, or ask the admin contact above.
+- QJE is hybrid open access, so an optional OA charge applies only *after* acceptance if you choose it.
 - **Initial submission is a single PDF** containing the full manuscript, tables, figures, and appendices. **No Word files, no LaTeX source, no separate figure files** at this stage — source files are requested only after acceptance. Supplementary material may go in separate PDFs.
 - **The manuscript is not anonymized.** The official instructions say the first page "must give the title of the article, contributor names," the corresponding author's full address and email, and the **total word count**; the title page carries the abstract (**no more than 250 words**, JEL codes at its end); funding and acknowledgments go in the first footnote (asterisk on the title). The instructions do not describe blind review.
-- The editorial team — **five Editors, all at Harvard** (Robert J. Barro, Lawrence F. Katz, Nathan Nunn, Andrei Shleifer, and Stefanie Stantcheva, masthead re-verified 2026-06-22; re-check before submitting) — makes **fast desk decisions (roughly two weeks)**, the quickest among the top-5 flagships, so a clean, complete submission is part of clearing the first screen. (Acceptance runs ~1-4%; desk-reject ~60%+.)
+- The editorial team — **five Editors, four at Harvard and Nathan Nunn at the University of British Columbia** (Robert J. Barro, Lawrence F. Katz, Nathan Nunn, Andrei Shleifer, and Stefanie Stantcheva, masthead re-verified 2026-12-27; re-check before submitting) — makes **fast desk decisions (roughly two weeks)**, the quickest among the top-5 flagships, so a clean, complete submission is part of clearing the first screen. (Acceptance runs ~1-4%; desk-reject ~60%+.)
 
 ## Preflight checklist
 
@@ -51,6 +57,7 @@ description: Use when running the final pre-submission preflight for the Quarter
 - [ ] Conflicts disclosed at submission (financial interests, connections, funding, relationships, direct competition) per the QJE Journal Policies page
 - [ ] Funding and data-source disclosures prepared
 - [ ] Confirmed the paper is not under review elsewhere
+- [ ] Submission fee: if submitting from January 2027 on, tier determined from *all* authors' institutions and fee paid on the separate payment site
 
 ### Final content sanity
 
@@ -85,7 +92,7 @@ it lists as *not checked* still needs the manual items below.
 - Uploading a Word file or separate figure files at initial submission (QJE wants one PDF)
 - Mixed/inconsistent reference styles instead of clean author-date
 - Stripping author names, contact details, or the word count from the first page as if QJE were double-blind (the instructions require them)
-- Budgeting for a submission fee that does not exist at QJE
+- Relying on the old "QJE has no submission fee" advice for a submission from January 2027 on, or uploading the PDF and leaving the separate fee payment undone (editors will not consider it)
 - A defensive, multi-page cover letter instead of a tight pitch the editors can read in two weeks
 - Submitting a thin appendix to a journal that expects an extensive one
 
@@ -97,6 +104,7 @@ it lists as *not checked* still needs the manual items below.
 【First page】names, contact, word count, abstract ≤250 + JEL codes? [Y/N]
 【Files staged】PDF / cover letter / referees? [Y/N each]
 【Declarations】conflict disclosure / funding footnote prepared? [Y/N]
+【Fee】submitting from January 2027 on? tier $200 / $100 / free; paid on the separate site? [Y/N]
 【Content sanity】abstract states finding; identification complete? [Y/N]
 【Next step】await ~2-week desk decision → qje-rebuttal on R&R
 ```

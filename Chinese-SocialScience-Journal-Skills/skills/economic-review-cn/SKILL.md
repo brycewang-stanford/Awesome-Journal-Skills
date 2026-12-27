@@ -1,6 +1,6 @@
 ---
 name: economic-review-cn
-description: Use when targeting 《经济评论》(Economic Review — 武汉大学主办的综合性经济学双月刊, 1980 年创刊, 不收版面费) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《经济评论》(Economic Review — 教育部主管、武汉大学主办的综合性经济学双月刊, 1980 年创刊, 不收版面费) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《经济评论》投稿（economic-review-cn）
@@ -11,15 +11,15 @@ description: Use when targeting 《经济评论》(Economic Review — 武汉大
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27；以官网最新《投稿指南》为准）
 
 - **主办**：武汉大学；综合性经济学双月刊，1980 年创刊；CSSCI 来源期刊。
-- **费用**：版面费为 **0 元/篇**（以官网最新为准）。
-- **审稿周期**：一般约 **3–6 个月**（以采编系统反馈为准）。
-- **摘要**：中文摘要用第三人称撰写，含目的、方法、结果、结论，**150 字左右**为宜。
-- **关键词**：一般 **3–6 个**。
-- **参考文献**：按 GB/T 7714《文后参考文献著录规则》，采用**顺序编码制**著录。
-- **投稿方式**：官网采编系统 **jer.whu.edu.cn**。
+- **费用**：**不收取版面费、审稿费等任何费用**。
+- **审稿周期**：官网问答称一般**不超过 3 个月**（初审约 1 个月，外审约 1 个月）。
+- **摘要**：中文摘要 **300 字左右**，另附英文标题、摘要和 JEL 分类号。
+- **关键词**：**3–5 个**。
+- **参考文献**：不用顺序编码制；按作者姓氏拼音/字母为序统一编号，**中文在前、外文在后**，著录含作者、年份、题名、刊名与期号，外文参照 American Economic Review 格式；注释用脚注。
+- **投稿方式**：官网 **jer.whu.edu.cn** 的“作者中心”，不接受纸质和邮箱投稿。
 
 ## 触发时机
 
@@ -56,8 +56,13 @@ description: Use when targeting 《经济评论》(Economic Review — 武汉大
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
 - 核对官网/采编系统的匿名、摘要、关键词、JEL/中图分类号和参考文献要求
-- 确认是否需要数据、程序或补充材料
-- 检索“《经济评论》 投稿须知 / 征稿简则 / 作者指南”，以最新页面为准；不要沿用二手代投网站格式
+- 官方投稿指南：http://jer.whu.edu.cn/bwjl/2014-01-16/288.html （文末日期 2025.9.18；2026-12-27 读取）。
+- 截至该日已核实：
+  - 上传稿中不得出现作者姓名、单位、基金项目等信息（匿名外审）。
+  - 摘要约 300 字、关键词 3–5 个、须有 JEL 分类号；指南未规定正文字数。
+  - 须提供论文附加材料（原始数据、程序代码、附件等），随正文在知网和官网发布。
+  - 不收任何费用；投稿即视为同意版权转让。
+- 不要沿用二手代投网站格式
 - 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 

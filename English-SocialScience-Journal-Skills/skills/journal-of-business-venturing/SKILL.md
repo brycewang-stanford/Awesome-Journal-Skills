@@ -42,8 +42,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Business Venturing submission guidelines / Elsevier guide for authors" and follow the current version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style, and data/code availability expectations.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors (verified 2026-11-24 through a search rendering, because the live page blocks automated reads).
+- Verified essentials, as of that date:
+  - Review is double-anonymized, with a separate title page.
+  - Abstract of at most 250 words; 1-7 keywords; 3-5 highlights of at most 85 characters each are required. No main-text length limit was found.
+  - Declare generative-AI use in manuscript preparation. A competing-interest declaration, a CRediT statement, and depositing data or explaining why it cannot be shared were also required when last read on 2026-06-20.
+  - The subscription route has no publication fee; optional open access costs US$4,210 before tax (journal home page, archived 2026-10-20). Submit through Editorial Manager (https://www.editorialmanager.com/jbv/); the similar `/jbvi/` address belongs to Journal of Business Venturing Insights.
+- For the full workflow install `jbv-skills`.
+- Re-check whether a length limit has been added, and the abstract, highlights, anonymization, and data-availability rules. References could be in any consistent style at submission when last read on 2026-06-20.
 - Re-check current open-science, data-availability, and AI-use disclosure policies, and any article-type rules.
 - If the live official instructions conflict with this skill, the official instructions win.
 

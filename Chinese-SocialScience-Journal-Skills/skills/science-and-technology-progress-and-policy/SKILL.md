@@ -1,13 +1,13 @@
 ---
 name: science-and-technology-progress-and-policy
-description: Use when targeting 《科技进步与对策》(Science and Technology Progress and Policy — 湖北省科技信息研究院主办的科技创新政策半月刊, 1984 年创刊, 官网 kjjb.org 唯一在线投稿) or deciding whether a Chinese innovation-policy manuscript fits this venue. Encodes the journal's fit, framing, online-only submission house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《科技进步与对策》(Science and Technology Progress and Policy — 湖北省科技信息研究院主办的科技创新政策半月刊, 1984 年创刊, 官网 kjjb.org 唯一在线投稿, 双盲评审, 录用后收文章处理费) or deciding whether a Chinese innovation-policy manuscript fits this venue. Encodes the journal's fit, framing, online-only submission house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《科技进步与对策》投稿（science-and-technology-progress-and-policy）
 
 ## 期刊定位
 
-《科技进步与对策》由**湖北省科学技术厅主管，湖北省科技信息研究院主办**，**1984 年**创刊，出版较密（半月刊体量、栏目多）。它实践导向强，覆盖**科技进步、产业创新、区域创新、企业研发、知识产权、成果转化、科技金融**等，适合创新管理与政策评估类研究。相对偏理论的《科学学研究》，本刊更看重**问题贴近实践、对策可操作**，但仍要求方法规范、证据扎实。
+《科技进步与对策》由**湖北省科学技术厅主管，湖北省科技信息研究院主办**，**1984 年**创刊，**半月刊**（ISSN 1001-7348，CN 42-1224/G3），CSSCI 来源期刊、北大核心，官网全文开放获取。它实践导向强，覆盖**科技进步、产业创新、区域创新、企业研发、知识产权、成果转化、科技金融**等，适合创新管理与政策评估类研究。相对偏理论的《科学学研究》，本刊更看重**问题贴近实践、对策可操作**，但仍要求方法规范、证据扎实。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -18,13 +18,14 @@ description: Use when targeting 《科技进步与对策》(Science and Technolo
 - 需要把一篇通用中文经管稿改写成《科技进步与对策》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，注明“未核到”者除外；以官网最新《投稿须知》为准）
 
 - **主管/主办**：湖北省科学技术厅主管；湖北省科技信息研究院主办；**1984 年**创刊。
-- **投稿方式**：**唯一投稿渠道为官网在线投稿**（官网 www.kjjb.org），登录注册后获取稿件编号；不接受其他渠道代投。
-- **篇幅**：正文约 **5000 字左右**（明显偏长请注明）；按学术论文格式附摘要、关键词、参考文献等。
-- **费用**：编辑部公布**收取版面费与审稿费**（具体金额以官网最新通知为准，勿照搬二手网站数字）。
-- **审稿周期**：作者反馈约 **1–3 个月**（初审、外审约 1–1.5 个月、终审）——以官网最新通知为准。
+- **投稿方式**：**唯一投稿渠道为官网在线投稿**（官网 www.kjjb.org），登录注册后获取稿件编号；不接受邮箱投稿，未委托任何个人或机构组稿。
+- **篇幅/格式**：投稿须知和格式规范未规定正文字数；中文关键词一般 **3–5 个**，题目一般不超过 20 字，作者一般不超过 5 人；另附长英文摘要，以不超过 **700 单词**为宜。
+- **参考文献**：顺序编码，正文用上角标 [ ]。
+- **费用**：**不收投稿费和审稿费**；录用后收文章处理费（APC）**600 元/版，最高不超过 10000 元**。
+- **审稿**：**双盲同行评议**，每篇原则上至少两名外审专家；初审 1 周内完成（2026-03 投稿须知；审稿流程页写 1–2 周），同行评议一般 1 个月，再由定稿会终审。
 - 上述数值与流程以官网最新《投稿须知》为准。
 
 ## 选题偏好
@@ -47,16 +48,17 @@ description: Use when targeting 《科技进步与对策》(Science and Technolo
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《科技进步与对策》 作为首选。
-- 相近 profile 先比较：`review-of-political-economy`（《政治经济学评论》） / `rural-economy`（《农村经济》） / `science-of-science-and-management-of-st`（《科学学与科学技术管理》） / `science-research-management`（《科研管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
-- 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
+- 本刊快速定位属于“科技管理与创新政策”通道；只有当稿件的核心贡献落在科技管理、区域发展、产业技术、企业创新、科技政策、知识科学、评价预见或科技人才时，才把 《科技进步与对策》 作为首选。
+- 相近 profile 先比较：`science-research-management`（《科研管理》） / `soft-science`（《软科学》） / `science-of-science-and-management-of-st`（《科学学与科学技术管理》） / `china-soft-science`（《中国软科学》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 常见误投：若只是与科技创新无关的宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
-- 检索“《科技进步与对策》 投稿须知 / 来稿须知 / 征稿简则”，以官网（kjjb.org）最新页面为准；不要沿用二手代投网站格式。
-- 核对：仅官网在线投稿、稿件编号、摘要/关键词/参考文献格式、版面费与审稿费、基金/作者信息、查重与版权协议。
-- 再次确认审稿周期与官网入口（上面数值可能随官网更新而变化）。
+- 官方投稿须知（2026-03-23 版）：<https://www.kjjb.org/CN/column/column7.shtml>；格式规范 <https://www.kjjb.org/CN/column/column8.shtml>；审稿流程 <https://www.kjjb.org/CN/column/column9.shtml>；AIGC 声明 <https://www.kjjb.org/CN/column/column23.shtml>（均 2026-12-27 直读）。
+- 截至该日已核实：上面“关键事实”各项；进入二审的稿件做查重，文字重复率一般不超过 10%。
+- 论文内容不得由 AI 生成；用 AI 辅助检索、分析或润色的，须在文后说明工具、版本和用途并提供对话记录。
+- 付款只认投稿须知所列单位对公账户，谨防假冒网站和个人账号；撤稿可能按处理阶段收取编辑服务费。
 - 若本 skill 与最新官方要求冲突，以官方要求为准。
 
 ## 投稿前自检

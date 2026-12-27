@@ -1,6 +1,6 @@
 ---
 name: vis-author-response
-description: Use when drafting IEEE VIS author responses across the two-phase review, covering the first-round reviewer discussion, and — distinctively — the conditional-accept second-round revision with its summary-of-changes that maps every required change to a concrete edit and is re-read by the same primary, secondary, and external reviewers under the IEEE TVCG process.
+description: Use when drafting IEEE VIS author responses across the two-phase review, covering the first-round reviewer discussion, and — distinctively — the conditional-accept second-round revision with its summary-of-changes that maps every required change to a concrete edit and is checked in the second round chiefly by the primary reviewer, with the secondary consulted on doubts, under the IEEE TVCG process.
 ---
 
 # VIS Author Response
@@ -8,8 +8,8 @@ description: Use when drafting IEEE VIS author responses across the two-phase re
 Use this after IEEE VIS reviews are released. VIS has **two distinct speaking turns**, and
 conflating them is a common mistake: a first-round engagement with the reviewer discussion, and — if
 you receive a **conditional accept** — a full **second-round revision** with a **summary of
-changes** accompanying a revised paper that the original reviewers re-read against the required
-changes. This is a journal-style revise-and-review, not a one-shot CVPR rebuttal.
+changes** accompanying a revised paper that the primary reviewer checks against the required
+changes (VIS 2027: usually the primary alone, consulting the secondary when in doubt). This is a journal-style revise-and-review, not a one-shot CVPR rebuttal.
 
 ## Triage (both turns)
 
@@ -23,8 +23,11 @@ changes. This is a journal-style revise-and-review, not a one-shot CVPR rebuttal
 
 ## Turn 1 — the first-round engagement
 
-VIS's first phase includes a **reviewer discussion**. Your first-round comments (where the cycle
-allows author input before the decision) should be short and decision-focused: concede what is true,
+VIS's first phase includes a **reviewer discussion**, but the published VIS 2027 calendar has **no
+author-response step before the first-round decision** (reviewing 5 April - 8 May, reviewer discussion
+9-15 May, notification 6 June 2027). Plan on Turn 2 being your only scheduled turn, and use this
+section only if the chairs contact you or a later cycle opens a window. Any such comments should be
+short and decision-focused: concede what is true,
 correct what is misread, and point to exactly where the answer already lives in the paper or the
 supplemental video/code. Do not smuggle in new results the reviewers cannot verify. The goal is to
 move the paper from "reject" toward "conditional accept" by removing correctable misunderstandings.
@@ -32,7 +35,9 @@ move the paper from "reject" toward "conditional accept" by removing correctable
 ## Turn 2 — the conditional-accept revision (the distinctive VIS move)
 
 A conditional accept comes with a list of **required changes**. The revision is judged on whether
-you met them. The **summary of changes** is a change ledger: for every required change, either make
+you met them. For VIS 2027 the decision arrives 6 June, the revised paper is due **1 July 2027, 23:59
+AoE**, and the final decision follows on 15 July. The revision is **single-blind**, whatever you chose
+in the first round. The **summary of changes** is a change ledger: for every required change, either make
 it and show where, or justify declining it with a reason.
 
 ```text

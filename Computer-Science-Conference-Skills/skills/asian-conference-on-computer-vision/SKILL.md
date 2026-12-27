@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat ACCV as a computer vision regional flagship venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: computer vision methods and applications with strong Asia-Pacific community visibility.
-- Distinctive fingerprint for reviewer calibration: vision, methods, applications, strong, asia-pacific, community, visibility, venue-specific, contribution, regional, flagship, accv-conf.
-- Official anchor domain: accv-conf.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: vision, methods, applications, strong, asia-pacific, community, visibility, venue-specific, contribution, regional, flagship, accv.
+- Official anchor domain: accv2026.org (latest edition; the older accv-conf.org address did not answer on 2026-12-27). Quote annual rules only after opening the current edition's site and author guidelines.
 
 ## Close-neighbor routing guardrail
 
@@ -43,7 +43,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   vision` (ECCV), `winter-conference-on-applications-of-computer-vision` (WACV), `british-
   machine-vision-conference` (BMVC), `international-conference-on-3d-vision` (3DV). Break ties
   by contribution type, evidence shape, reviewer community, and the current official CFP from
-  accv-conf.org.
+  the current edition's site.
 
 ## What distinguishes this venue from its closest siblings
 
@@ -75,9 +75,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://accv-conf.org/
+- Official author guidelines: https://accv2026.org/submissions/author-guidelines/ (rules below checked against its December 15, 2026 Wayback Machine copy, because the live site can refuse automated reads). ACCV is biennial: ACCV 2026, the 18th edition, met in Osaka, December 14-18, 2026. No page for the following edition was found, so there is no open ACCV deadline to plan around.
+- Verified essentials for ACCV 2026 (registration July 3, paper July 5, supplement July 8, 2026):
+  - Length: 14 pages in Springer LNCS style including figures and tables, plus unlimited reference-only pages; no extra page at camera-ready.
+  - Review: double-blind on OpenReview; an optional one-page rebuttal PDF; the author list cannot change between submission and camera-ready.
+  - LLMs must not generate the submission or replace the authors' own contribution; limited language editing or formatting help is allowed. A submission generated or substantially produced by an LLM may be desk-rejected.
+  - Accepted papers appear in CVF Open Access and in Springer LNCS post-conference proceedings; at least one author must register and the paper must be presented in person.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current CVF/ECCV/CMT/OpenReview author kit and anonymity policy.
+- Confirm the review workflow and portal: OpenReview in 2026 (`afcv.org/ACCV/2026/Conference`); re-check for the next edition.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

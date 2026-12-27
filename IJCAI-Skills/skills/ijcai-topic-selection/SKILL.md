@@ -1,6 +1,6 @@
 ---
 name: ijcai-topic-selection
-description: Use when deciding whether an AI project is a strong IJCAI or IJCAI-ECAI fit, comparing main track versus special tracks, Survey Track, AIJ/JAIR expedited-publication potential, or alternative AI venues such as NeurIPS, ICML, ICLR, AAAI, AISTATS, UAI, COLT, KDD, CVPR, ACL, or ICRA.
+description: Use when deciding whether an AI project is a strong IJCAI or IJCAI-ECAI fit, comparing main track versus special tracks, survey papers, AIJ/JAIR expedited-publication potential, or alternative AI venues such as NeurIPS, ICML, ICLR, AAAI, AISTATS, UAI, COLT, KDD, CVPR, ACL, or ICRA.
 ---
 
 # IJCAI Topic Selection
@@ -14,11 +14,14 @@ previously unpublished AI results with broad relevance to the AI community.
   cross-disciplinary AI boundary rather than only reporting an application result.
 - Prefer IJCAI when the contribution is broadly AI-facing, technically complete in a compact
   format, and can survive a two-phase review process with limited response leverage.
-- Consider special tracks for human-centered AI, AI for social good, AI4Tech, AI and health,
-  or AI and robotics when the venue-specific framing is stronger than a general main-track
-  frame.
-- Consider the Survey Track only for mature areas and author teams with established topic
-  expertise.
+- Consider the four IJCAI 2027 special tracks (AI4Science; AI and Health; AI, the Arts and
+  Creativity; AI for Social Good) when the venue-specific framing is stronger than a general main-track
+  frame. They have no author response and need no reciprocal reviewer; AI4Science and AI and
+  Health state that out-of-scope papers cannot be transferred to the main track. AI for Social
+  Good requires documented collaboration with stakeholders and domain experts in the main text and
+  rejects papers without it.
+- The IJCAI 2027 CFP lists no Survey Track (earlier editions had one). Route a survey elsewhere
+  unless a separate call appears.
 - Route elsewhere if the contribution is primarily ML theory, representation learning,
   computer vision, NLP, robotics, HCI, systems, or data mining and a specialist venue has a
   clearer audience.
@@ -35,9 +38,9 @@ a clearer audience elsewhere. Route by where the strongest reviewers and framing
 | Cross-cutting AI idea (search, KR, planning, multi-agent) readable across subfields | Yes, main track | — |
 | Deep ML theory or representation learning | Sometimes | NeurIPS, ICML, COLT |
 | Heavy CV or NLP system | Rarely the best home | CVPR, ACL |
-| Mature area survey by established authors | Survey Track | Journal survey |
+| Mature area survey by established authors | No Survey Track listed for 2027 | Journal survey |
 | Polished, complete result wanting fast journal route | Main track plus AIJ/JAIR ecosystem | — |
-| Social-good or human-centered AI framing | Special track | Domain venue |
+| Social-good, health, science or arts framing | Matching 2027 special track | Domain venue |
 
 ## Worked vignette: a game-theory mechanism
 
@@ -54,14 +57,14 @@ instead. Decide by which reviewer pool best judges the central claim.
   or route to a domain venue.
 - "Too specialized for a broad PC." Either broaden the framing for IJCAI breadth or choose the
   specialist venue with a clearer audience.
-- "Survey from a junior team." Reserve the Survey Track for mature areas and established topic
-  expertise.
+- "This is a survey." The main track wants original results, and the 2027 call lists no Survey
+  Track; choose a journal or another venue.
 
 ## Output format
 
 ```text
 [Fit] strong IJCAI / possible IJCAI / better elsewhere
-[Best track] main / special / survey / other venue
+[Best track] main / special / other venue
 [Contribution sentence] <one sentence>
 [Top rejection risk] <novelty/clarity/evidence/policy/scope>
 [Next action] <experiment, framing, related work, or venue switch>

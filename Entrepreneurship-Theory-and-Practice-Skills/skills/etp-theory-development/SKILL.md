@@ -1,7 +1,6 @@
 ---
 name: etp-theory-development
-description: Use when building the theoretical argument for an Entrepreneurship Theory and Practice (ETP) manuscript — constructing an explicitly entrepreneurial mechanism (opportunity, effectuation, bricolage, identity, socioemotional wealth) and choosing the theorizing mode.
-Builds the argument; it does not pick the question (etp-topic-selection) or run the analysis (etp-data-analysis).
+description: Use when building the theoretical argument for an Entrepreneurship Theory and Practice (ETP) manuscript — constructing an explicitly entrepreneurial mechanism (opportunity, effectuation, bricolage, identity, socioemotional wealth) and choosing the theorizing mode. Builds the argument; it does not pick the question (etp-topic-selection) or run the analysis (etp-data-analysis).
 ---
 
 # Theory Development (etp-theory-development)

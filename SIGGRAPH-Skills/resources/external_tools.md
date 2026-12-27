@@ -1,21 +1,22 @@
 # External Tools - ACM SIGGRAPH Technical Papers
 
-Access date: 2026-07-09; links re-checked 2026-11-24 (siggraph.org conference sites fetch directly; `dl.acm.org` still blocks automated fetches).
+Access date: 2026-07-09; SIGGRAPH 2027 links re-checked 2026-12-27 (the `s2027`, `s2026` and `asia` siggraph.org sites fetch directly; `dl.acm.org`, `acm.org` and the siggraph.org author-instructions page block automated fetches).
 
 Use these surfaces after reopening the current SIGGRAPH cycle pages. SIGGRAPH mechanics — the two
-annual cycles, the page budget, the rebuttal length, the dual-track boundary, the acmart revision —
-are decided per edition, and the `s2026.siggraph.org` / `asia.siggraph.org` / `dl.acm.org` gateway
-may block direct fetches (read via search renderings and cross-check ACM DL and dblp). Do not
+annual cycles, the page rule, the rebuttal length, the track model, the acmart revision — are decided
+per edition. Do not
 confuse the ACM SIGGRAPH conference with unrelated uses of the word "graph."
 
 ## Official workflow
 
-- SIGGRAPH 2026 Technical Papers: https://s2026.siggraph.org/program/technical-papers/
-- SIGGRAPH 2026 Technical Papers submissions FAQ: https://s2026.siggraph.org/technical-papers-submissions-faq/
-- SIGGRAPH 2026 reviewer instructions & ethics (review model, rebuttal, decisions): https://s2026.siggraph.org/technical-papers-reviewer-instructions-ethics/
-- SIGGRAPH 2026 Technical Papers anonymity policy: https://s2026.siggraph.org/anonymity-policy/
+- **SIGGRAPH 2027 Technical Papers call** (form 21 Jan, paper 28 Jan, upload 29 Jan 2027, 22:00 UTC): https://s2027.siggraph.org/program/technical-papers/
+- SIGGRAPH 2027 Technical Papers submissions FAQ: https://s2027.siggraph.org/technical-papers-submissions-faq/
+- SIGGRAPH 2027 reviewer instructions & ethics: https://s2027.siggraph.org/technical-papers-reviewer-instructions-ethics/
+- SIGGRAPH 2027 Technical Papers anonymity policy (embargo from 14 Jan 2027): https://s2027.siggraph.org/anonymity-policy/
+- SIGGRAPH 2027 English Review Service (optional; for the best chance of a review, complete the submission by 5 Jan 2027): https://s2027.siggraph.org/english-review-service-for-submissions/
 - SIGGRAPH Asia 2026 Technical Papers (Kuala Lumpur, 1-4 Dec 2026; submissions closed): https://asia.siggraph.org/2026/submissions/technical-papers/
-- SIGGRAPH 2027 Technical Papers (next target; deadlines 21 / 28 / 29 Jan 2027 posted, full call pending as of 2026-11-24): https://s2027.siggraph.org/program/technical-papers/
+- SIGGRAPH Asia 2027 announcement (Tokyo, 30 Nov - 3 Dec 2027; no Technical Papers call as of 2026-12-27): https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/
+- SIGGRAPH 2026 Technical Papers (historical): https://s2026.siggraph.org/program/technical-papers/
 - ACM SIGGRAPH author instructions (acmart, representative image, supplemental): https://www.siggraph.org/preparing-your-content/author-instructions/
 - ACM Transactions on Graphics journal home: https://dl.acm.org/journal/tog
 - ACM TOG author guidelines (rolling direct submission via ScholarOne): https://dl.acm.org/journal/tog/author-guidelines
@@ -25,7 +26,7 @@ confuse the ACM SIGGRAPH conference with unrelated uses of the word "graph."
 
 ## Cross-check surfaces (when the gateway blocks the primary page)
 
-- ACM DL TOG tables of contents — SIGGRAPH 2026 = **Vol. 45, Issue 4**; SIGGRAPH Asia appears as a
+- ACM DL TOG tables of contents — SIGGRAPH 2026 = **Vol. 45, Issue 4**, SIGGRAPH 2027 = Vol. 46, Issue 4; SIGGRAPH Asia appears as a
   separate issue in the same volume year.
 - dblp ACM Transactions on Graphics stream: https://dblp.org/db/journals/tog/index.html
 - dblp SIGGRAPH proceedings series (pre-TOG editions and exemplar verification).
@@ -34,10 +35,11 @@ confuse the ACM SIGGRAPH conference with unrelated uses of the word "graph."
 
 ## Author-side checks
 
-- Linklings profile, conflicts, co-author list, topic areas, and the **submission-form** step that
-  locks authors before the paper-upload deadline.
-- ACM `acmart` (>= 2.16) compliance, the current Conference-track page budget (<= 7 pages excluding
-  references and up to two figures-only pages), embedded fonts, and the paper ID on every page.
+- Linklings profile, conflicts, co-author list, topic areas, the **submission-form** step that locks
+  authors before the paper deadline, and every co-author's **review commitment** (SIGGRAPH 2027: by 29
+  Jan 2027, 22:00 UTC).
+- ACM `acmart` (>= 2.21) compliance, the 9-page line for Conference eligibility (excluding references;
+  no limit otherwise), no appendix in the PDF, embedded fonts, and the paper ID on every page.
 - The supplemental package: representative image, results **video** (rights cleared on every
   frame), comparison gallery, code/data, appendix.
 - Rebuttal readiness: the <= 1000-word, **text-only** author response (no images/video/URLs).
@@ -48,8 +50,8 @@ confuse the ACM SIGGRAPH conference with unrelated uses of the word "graph."
 
 - Do not infer the deadline: SIGGRAPH (North America, ~January) and SIGGRAPH Asia (~May) are
   separate cycles. Confirm which one and its exact **UTC** cutoff on the live submissions FAQ.
-- Do not assume the page budget, acmart revision, rebuttal length, dual-track availability, or
-  anonymity-policy window carry over between editions — the 2026 call is **double-blind** (anonymous
-  `acmart` option, no acknowledgements, anonymous supplemental); confirm the 2027 call when it posts.
+- Do not assume the page rule, acmart revision, rebuttal length, track model, or anonymity-policy window
+  carry over between editions — SIGGRAPH 2027 dropped the dual-track choice, the 7-page cap and the
+  figures-only pages of 2026. Do not apply the 2027 rule to SIGGRAPH Asia 2027 before its call posts.
 - If pages disagree, treat the newest technical-papers call, the submissions FAQ, or a direct
   Technical Papers Chair announcement as controlling, and record the conflict.

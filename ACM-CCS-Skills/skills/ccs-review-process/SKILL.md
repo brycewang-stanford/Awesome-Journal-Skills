@@ -12,12 +12,21 @@ site, the reviewer guidelines if posted, and the ethics policy before making pro
 
 - CCS runs two review cycles per year on HotCRP, each with abstract registration, full-paper
   submission, review, a rebuttal window, and notification.
+- CCS 2027 adds **R0 triage**: shortly after the full-paper deadline, Associate Track Chairs and
+  Track Chairs reject papers that are clearly immature (very hard to understand, unclear
+  contribution, missing or inadequate evaluation, unsupported conclusions). Doubtful cases go to
+  regular review. Authors get a short meta-review, possibly together with the R1 notifications on
+  March 3, 2027 (first cycle) or June 2, 2027 (second cycle).
 - Reviewers assess threat-model soundness, novelty, technical correctness, evidence quality,
   ethics and responsible disclosure, and significance to the security community.
-- Decisions are not binary: CCS 2026 used accept, minor revision (authors revise for the same
-  cycle under a shepherd or check), and reject. A first-cycle reject cannot return that year.
+- Decisions are not binary: CCS 2027 uses accept (possibly shepherded), minor revision (revised and
+  re-evaluated in the same cycle), and reject. A first-cycle reject cannot return that year.
 - An ethics or disclosure concern can sink an otherwise strong paper; the ethics reviewer's
   view carries weight independent of technical scores.
+- Reviewers may not give submissions to any LLM system; AI may only polish the prose of their own
+  review (CCS 2027).
+- After the full-paper stage, withdrawal needs exceptional circumstances and Program Chair
+  approval (CCS 2027).
 - Accepted papers publish in the ACM Digital Library proceedings, so camera-ready and metadata
   compliance matter as much as the initial decision.
 
@@ -54,7 +63,7 @@ site, the reviewer guidelines if posted, and the ethics policy before making pro
 ## Output format
 
 ```text
-[Current stage] submitted / reviews / rebuttal / decision / revision / camera-ready
+[Current stage] submitted / R0 triage / reviews / rebuttal / decision / revision / camera-ready
 [Decision actors] <reviewers / ethics reviewer / meta-reviewer / chairs>
 [Likely leverage] <threat model / novelty / evidence / ethics>
 [Forbidden moves] <identity leak / new unsupported results / ignoring the shepherd>

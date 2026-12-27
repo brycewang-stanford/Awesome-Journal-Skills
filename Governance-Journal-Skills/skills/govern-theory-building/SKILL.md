@@ -1,6 +1,6 @@
 ---
 name: govern-theory-building
-description: Use when building the argument and theoretical contribution of a Governance: An International Journal of Policy, Administration, and Institutions manuscript — to theories of the state, institutions, the policy process, bureaucracy, governance networks, and accountability, with portability across cases and disciplined concept formation. Builds the argument; it does not test it.
+description: "Use when building the argument and theoretical contribution of a Governance: An International Journal of Policy, Administration, and Institutions manuscript — to theories of the state, institutions, the policy process, bureaucracy, governance networks, and accountability, with portability across cases and disciplined concept formation. Builds the argument; it does not test it."
 ---
 
 # Theory Building (govern-theory-building)

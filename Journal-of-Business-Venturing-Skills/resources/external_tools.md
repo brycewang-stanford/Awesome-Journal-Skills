@@ -67,7 +67,7 @@ JBV allows flexible reference formatting at first submission if each reference i
 
 ## 4. Submission & Process
 
-- **Submission portal**: Elsevier **Editorial Manager** (editorialmanager.com/jbvi) — verify the current link on the official ScienceDirect JBV page.
+- **Submission portal**: Elsevier **Editorial Manager** (editorialmanager.com/jbv; the ScienceDirect submit button enters through submit.elsevier.com/JBV). The code `jbvi` is a different journal, *Journal of Business Venturing Insights* — verify the current link on the official ScienceDirect JBV page.
 - **Co-submission**: Data in Brief / MethodsX artifacts can be attached on the "Attach files" page in Editorial Manager.
 - **Anonymization**: prepare a separate title page and an anonymized manuscript (no author names, affiliations, or acknowledgements; third-person self-citation).
 - **Declarations**: include a declaration of competing interest, CRediT author-contribution statement, and generative-AI disclosure statement if AI tools were used.

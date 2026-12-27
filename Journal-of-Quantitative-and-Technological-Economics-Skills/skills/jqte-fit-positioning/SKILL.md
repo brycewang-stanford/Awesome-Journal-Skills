@@ -1,6 +1,6 @@
 ---
 name: jqte-fit-positioning
-description: Use to judge whether a manuscript fits 《数量经济技术经济研究》 (JQTE) and to decide how to frame its contribution — measurement, forecasting, or method-application versus clean causal inference — before investing in revision. The most common save: stopping a strong measurement paper from being dressed up as a weak causal study, and routing genuinely clean-causal work elsewhere.
+description: "Use when judging whether a manuscript fits 《数量经济技术经济研究》 (JQTE) and deciding how to frame its contribution — measurement, forecasting, or method-application versus clean causal inference — before investing in revision. The most common save: stopping a strong measurement paper from being dressed up as a weak causal study, and routing genuinely clean-causal work elsewhere."
 ---
 
 # 匹配度与贡献定位（jqte-fit-positioning）

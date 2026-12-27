@@ -7,7 +7,7 @@ description: Use when strengthening the reproducibility of a COLT (Conference on
 
 At COLT, reproducibility means a competent reader can *re-derive* every claim from the
 PDF alone. There is no reproducibility checklist form in the COLT 2027 CFP (checked
-2026-11-23) — the venue enforces the property the hard way, through referees who
+2026-12-27) — the venue enforces the property the hard way, through referees who
 attempt the re-derivation during review. This skill is the pre-submission audit that
 makes that attempt succeed.
 
@@ -100,7 +100,8 @@ into a reject.
 3. Verify proofs in dependency order, marking each line verified/unverified; the
    `colt-artifact-evaluation` skill's ledger format works here.
 4. Re-check every external citation against the cited source's actual hypotheses —
-   allocate real time; this is where careful papers die.
+   allocate real time; this is where careful papers die. Do the same for any step a language
+   model supplied, and record it for the "AI usage" section COLT 2027 asks for.
 5. Reconcile body sketches against appendix proofs: a sketch that describes an older
    proof strategy than the appendix executes reads as a gap to a referee.
 

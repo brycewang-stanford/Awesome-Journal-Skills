@@ -39,17 +39,22 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - STAR Methods is mandatory; key resources table covers antibodies, mouse strains, software, metabolites/reagents.
-- Structured abstract with an "in brief" or "highlights" box; the title is declarative and states the physiological mechanism or disease connection.
+- The abstract is an unstructured one-paragraph "Summary"; Highlights and an eTOC blurb are added at final submission. The title is declarative and states the physiological mechanism or disease connection.
 - Figures should build a coherent physiological narrative: establish the in vivo phenotype, determine the tissue/cell of action, identify the molecular mechanism, confirm with epistasis or rescue.
-- Graphical abstract standard for Cell Press; source data for all quantitative figures required.
+- Graphical abstract and a Data S1 file holding the raw, unprocessed data behind the figures are part of the final-file package.
 - Translational framing in the introduction and discussion must be specific: name the disease context, not just "metabolic syndrome."
 - Data and code availability statement required; statistical methods including treatment of sex and replication must be explicit.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search "Cell Metabolism author information" on the Cell Press site and follow the current version.
-- Re-check article types (Article, Short Article, Resource), length and figure limits, and supplemental policy.
+- Official author guidelines: https://www.cell.com/cell-metabolism/information-for-authors (cell.com refuses automated reads; read 2026-12-27 as archive snapshots of 2025-06-11 and 2025-08-05).
+- Verified essentials (article-types snapshot 2025-08-05, plus the journal's Final File Requirements PDF (URL time stamp 2024-12-04) at https://www.cell.com/pb-assets/journals/EM/MasterFFCs/CMETFFC-1733346011333.pdf, read directly 2026-12-27):
+  - Research Article, Resource, Technology, and Clinical and Translational Report: under 7,000 words and no more than 7 figures/tables. Short Article: under 4,000 words and no more than 4. Figure legends count; STAR Methods and references do not.
+  - Summary: one paragraph, 150 words or fewer. Final files add 3-4 Highlights (85 characters each), an eTOC blurb (50 words or fewer), a graphical abstract, and Data S1.
+  - First submission needs no set format, but the declaration of interests form is required. Review is single-anonymous, the Cell Press standard.
+  - Fees: no publication fee on the subscription route, but color figures cost USD 1,000 for the first and USD 275 for each further one (waived for open access). Open access was listed at USD 10,400 (search rendering of https://www.cell.com/open-access).
+- Re-check these limits on the live article-types page, and the supplemental policy.
 - Confirm STAR Methods and key resources table requirements for the current submission cycle.
 - Re-check animal ethics approval, sex-as-biological-variable reporting, and ARRIVE guidelines compliance.
 - Verify competing-interests, funding, and AI-use disclosure requirements.
@@ -76,7 +81,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Paradigm-shifting metabolic advance with extremely broad significance → `cell` (if the conceptual reach spans beyond metabolism) or `nature` / `science`.
-- Strong metabolic mechanism but somewhat narrower scope → `nature-metabolism` (Springer Nature; same tier, slightly broader tolerance for translational-only studies).
+- Strong metabolic mechanism but somewhat narrower scope → Nature Metabolism (no profile in this bundle; Springer Nature; same tier, slightly broader tolerance for translational-only studies).
 - Cancer-metabolic mechanism with cancer biology as the primary frame → `cancer-cell` or `molecular-cell`.
 - Solid mechanistic work below the Cell Metabolism significance bar → `elife`, `plos-biology`, or a society journal such as Diabetes or the Journal of Lipid Research.
 

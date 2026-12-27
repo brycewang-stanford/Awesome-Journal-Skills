@@ -1,6 +1,6 @@
 ---
 name: icml-topic-selection
-description: Use when deciding whether a manuscript fits ICML, choosing the main research track versus the ICML Position Papers track or another venue (NeurIPS, ICLR, AISTATS, UAI, COLT, MLSys, TMLR, JMLR), or rerouting an ML paper based on its contribution type, strength of evidence, theory-versus-empirical balance, and interest to the broad ICML machine-learning community. Use before committing effort to an ICML submission.
+description: Use when deciding whether a manuscript fits ICML, choosing the ICML contribution type (including Position Papers, part of the main track since 2027) or another venue (NeurIPS, ICLR, AISTATS, UAI, COLT, MLSys, TMLR, JMLR), or rerouting an ML paper based on its contribution type, strength of evidence, theory-versus-empirical balance, and interest to the broad ICML machine-learning community. Use before committing effort to an ICML submission.
 ---
 
 # ICML Topic Selection
@@ -24,7 +24,7 @@ position argument.
 
 - A domain deployment with little ML novelty.
 - A benchmark win without mechanism or fair baselines.
-- A position or argument paper better suited to the ICML Position Papers track.
+- A position or argument paper better suited to the ICML Position Papers contribution type.
 - A replication, survey, dataset report, or engineering system better matched to another venue.
 - A paper that needs more than appendices or supplement to make the main contribution intelligible.
 
@@ -42,7 +42,7 @@ position argument.
 | --- | --- | --- |
 | New method with theory plus tuned benchmarks | Strong main-track fit | - |
 | Pure learning-theory result, no experiments | Fits if significant | COLT for theory depth |
-| Field-level argument or call for rigor | Reroute | ICML Position Papers track |
+| Field-level argument or call for rigor | Submit as Position Papers contribution type | - |
 | Application with little ML novelty | Weak | Domain venue or applied track |
 | Long result needing more than 8 pages | Reconsider | TMLR or JMLR |
 
@@ -53,7 +53,8 @@ a textbook ICML main-track fit because the ML mechanism, the rate, and the empir
 broad interest. If the same authors instead wrote an essay arguing the community over-relies on
 adaptive methods, that is a Position Papers submission. In ICML 2027 that is a contribution type
 inside the main track (it replaced the separate 2026 position call and OpenReview site), reviewed
-against position-paper criteria; check the current year's CFP and Contribution Types page before
+against position-paper criteria, with a "Position:" title and an "Alternative Views" section required;
+check the current year's CFP and Contribution Types page before
 deciding.
 
 ## Output format

@@ -7,7 +7,7 @@ description: Use when targeting Strategic Management Journal (SMJ) or deciding w
 
 ## Journal positioning
 
-SMJ is the flagship journal of the Strategic Management Society (SMS) and the premier outlet for strategy research — how firms gain and sustain competitive advantage and why some firms outperform others. It draws on the resource-based view, dynamic capabilities, and transaction-cost and agency economics, as well as organizational sociology, but the question is always strategic: firm-level (or business/corporate-level) choices and their performance consequences. SMJ rewards a clear contribution to strategy theory backed by rigorous empirics. The audience is strategy scholars, so a paper must be strategy-central, not an OB or general-management study dressed up with a performance variable.
+SMJ is the flagship journal of the Strategic Management Society (SMS), published by Wiley, and the premier outlet for strategy research — how firms gain and sustain competitive advantage and why some firms outperform others. It draws on the resource-based view, dynamic capabilities, and transaction-cost and agency economics, as well as organizational sociology, but the question is always strategic: firm-level (or business/corporate-level) choices and their performance consequences. SMJ rewards a clear contribution to strategy theory backed by rigorous empirics. The audience is strategy scholars, so a paper must be strategy-central, not an OB or general-management study dressed up with a performance variable.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the SMS / SMJ / Wiley site and the submission system.
 
@@ -37,14 +37,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The front end frames a strategy puzzle and develops hypotheses (or, for inductive work, a grounded model) from explicit theoretical logic.
 - A strong SMJ paper states its contribution to strategy theory and bounds the conditions under which the argument holds.
 - Expect theory-method-results-discussion flow; the discussion cashes in the theoretical contribution and addresses managerial relevance for strategy.
-- SMS also runs sibling outlets (Strategic Entrepreneurship Journal, Strategic Management Review, Global Strategy Journal) — confirm scope fit before submitting.
+- SMS also runs two sibling journals, the Strategic Entrepreneurship Journal and the Global Strategy Journal — confirm scope fit before submitting.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Strategic Management Journal submission guidelines / author guidelines" and follow the current version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style, and data-transparency / replication expectations.
-- Re-check current open-science, data-availability, and AI-use disclosure policies, and whether a sibling SMS journal fits better.
+- Official author guidelines: https://sms.onlinelibrary.wiley.com/hub/journal/10970266/homepage/forauthors.html (refuses automated reads). The rules below come from the journal's author-guidelines PDF, last updated May 23, 2025: https://sms.onlinelibrary.wiley.com/pb-assets/hub-assets/sms/AG/SMJ-Author-Instructions-May-2025-1748220403090.pdf (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Double-blind review; submit through Wiley Research Exchange, with a separate title page.
+  - Research Articles: 40 pages including figures and tables is strongly suggested; short research articles and Commentaries at most 20 pages.
+  - Two abstracts, a research summary and a managerial summary, of at most 125 words each and without citations; exactly 5 keywords; APA (7th ed.) references.
+  - Report standard errors or exact p-values without asterisks; SMJ does not accept papers that refer to significance cutoffs.
+  - The cover letter must answer the journal's three questions, including on other papers from the same database. Generative-AI use is acknowledged in the paper; flag restricted data at submission. No submission fee.
+- For the full workflow install `smj-skills`.
+- Re-check whether a newer version of the PDF is posted, and whether a sibling SMS journal fits better.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -53,7 +59,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The question is strategy-central (firm-level choices and outcomes), not a relabeled OB or general-management study.
 - [ ] Endogeneity and selection in firm choices are addressed by design; measurement of firm constructs is defensible.
 - [ ] Hypotheses (or the inductive model) follow from explicit theoretical logic.
-- [ ] Framing, references, and anonymization match the current SMJ guide.
+- [ ] Both abstracts, references, the cover-letter answers, and anonymization match the current SMJ guide.
 
 ## Common desk-reject triggers
 
@@ -77,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is the strategy-theory contribution + identification at SMJ's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / length / references / endogeneity norms / sibling-journal fit>
+[Official items to re-check] <submission system / length / two abstracts / cover-letter questions / sibling-journal fit>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

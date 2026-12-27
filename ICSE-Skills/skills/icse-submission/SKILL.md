@@ -6,16 +6,17 @@ description: Use when auditing an ICSE research-track submission for HotCRP read
 # ICSE Submission
 
 Run this audit before touching the submit button on the ICSE HotCRP site. Every
-number below was read from the ICSE 2028 Research Track call on 2026-11-24 (direct
+number below was read from the ICSE 2028 Research Track call on 2026-12-27 (direct
 fetch of the official `conf.researchr.org` pages — see
 `resources/official-source-map.md`); treat them as one cycle's snapshot and reopen
-the live call before acting.
+the live call before acting — its dates now differ from this pack's 2026-11-24
+reading (June 24 / July 1 then; June 23 / June 30 now), so they can move again.
 
 ## The 2028-cycle mechanics
 
 - **Two deadlines, both AoE (23:59:59, UTC-12).** The abstract deadline
-  (June 24, 2027) is *mandatory* — no abstract in HotCRP by that date, no paper
-  submission a week later (July 1, 2027). ICSE 2028 has **no bidding phase**:
+  (June 23, 2027) is *mandatory* — no abstract in HotCRP by that date, no paper
+  submission a week later (June 30, 2027). ICSE 2028 has **no bidding phase**:
   assignments are generated automatically from expertise, subject areas and
   conflicts, so a placeholder abstract or a wrong area choice that drifts from
   the final paper quietly damages your reviewer match.
@@ -34,7 +35,8 @@ the live call before acting.
 - **Reference integrity.** Submissions are checked for hallucinated, fabricated
   or unverifiable references; confirmed cases are desk-rejected without review.
 - **Generative AI.** AI cannot be an author; AI-generated content is disclosed
-  in the Acknowledgements; Grammarly-style editing need not be disclosed.
+  in the Acknowledgements; the IEEE text quoted in the call also wants the sections that
+  use AI-generated text to cite the AI system. Grammarly-style editing need not be disclosed.
 - **Human participants.** You declare compliance with the ACM policy on
   research involving human participants when you submit.
 - **Submission site:** a dedicated HotCRP site, "available soon" at check time
@@ -87,8 +89,8 @@ the submission:
 | Main text spills to page 11 | Desk-reject-grade | Cut content or move it to the artifact; the 2 extra pages are references-only |
 | Template tampering (margins, 9.5pt body) | Explicitly named desk-reject ground | Recompile clean; recover space editorially |
 | Identity leak in PDF or supplement | Anonymity violation | Re-anonymize and re-host; check PDF metadata too |
-| Abstract not registered by June 24 | No submission slot exists | Nothing fixes this after AoE — calendar it now |
-| No reciprocal reviewer nominated | Incomplete submission | Agree the nominee with a qualified colleague before June |
+| Abstract not registered by June 23 | No submission slot exists | Nothing fixes this after AoE — calendar it now |
+| No reciprocal reviewer nominated | Incomplete submission | Agree the nominee with a qualified person before June |
 | A cited work cannot be traced | Explicitly named desk-reject ground | Check every reference against DBLP/DOI before upload |
 | No availability statement, no artifact | Scored against verifiability | Add Data Availability section + anonymized package |
 | Same study under review elsewhere | Dual-submission exposure | Withdraw one venue first; verify the current policy wording |
@@ -96,7 +98,7 @@ the submission:
 ## Final-week order of operations
 
 1. Freeze the 10-page body early; references can churn, the body cannot.
-2. Register the abstract well before June 24 with the *real* title, abstract,
+2. Register the abstract well before June 23 with the *real* title, abstract,
    area choice, and reciprocal-reviewer nominee.
 3. Build the anonymized replication package and place its link in the paper.
 4. Run the mechanical anonymity checks on the final PDF, not a draft.
@@ -164,5 +166,5 @@ it lists as *not checked* still needs the manual items below.
 [Anonymity] clean / leaks: <where>
 [Open science] artifact link present? availability statement present?
 [HotCRP] abstract registered, area/topics, reciprocal reviewer, conflicts, coauthors
-[Fix queue] <ordered, with owners and dates before July 1 AoE>
+[Fix queue] <ordered, with owners and dates before June 30 AoE>
 ```

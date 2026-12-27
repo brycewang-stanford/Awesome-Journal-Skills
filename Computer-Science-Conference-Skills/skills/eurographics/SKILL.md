@@ -48,17 +48,17 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - **What Eurographics is.** The annual conference of the **European Association for Computer Graphics (EG)**; archival papers appear in **Computer Graphics Forum (CGF)**.
 - **vs Pacific Graphics.** PG is the **Asia-Pacific** graphics conference (also CGF); route by region and cycle, same CGF pipeline.
-- **vs SIGGRAPH/SIGGRAPH Asia.** Those publish in ACM TOG; Eurographics is the European CGF-track flagship.
+- **vs SIGGRAPH/SIGGRAPH Asia.** Those run two tracks, a journal track in ACM TOG and a conference-proceedings track; Eurographics full papers all go to CGF.
 
 ## Eurographics-specific routing detail
 
 - Prefer Eurographics when the paper targets the European graphics community with a CGF-track graphics contribution in rendering, geometry, simulation, visualization, or visual computing.
-- Route to Pacific Graphics when the same CGF-style contribution fits an Asia-Pacific cycle/community better; route to SIGGRAPH/SIGGRAPH Asia for ACM TOG flagship positioning.
+- Route to Pacific Graphics when the same CGF-style contribution fits an Asia-Pacific cycle/community better; route to SIGGRAPH/SIGGRAPH Asia for their ACM TOG or conference-proceedings tracks.
 - Eurographics evidence should emphasize specialist graphics novelty, comparative visuals, mathematical or system grounding, and clear positioning against recent CGF/EG work.
 
 ## Method & evidence bar
 
-- Use current vision baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
+- Use current graphics baselines, ablations, timings, and visual comparisons that reveal failure modes; the 2027 call says papers with little connection to the computer-graphics literature may be desk-rejected.
 - Keep the anonymous submission self-contained; external material should follow the current-cycle policy exactly.
 - For generated or foundation-model outputs, show robustness, data provenance, and evaluation beyond cherry-picked visuals.
 - For Eurographics, the evidence must support the venue-specific signature: a graphics paper with strong specialist contribution and polished visual demonstrations.
@@ -74,9 +74,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.eg.org/
+- Official call: https://eg2027.isti.cnr.it/call-for-papers/ (Eurographics 2027 full papers, read 2026-12-27); author instructions: https://srmv2.eg.org/COMFy/Conference/EG_2027/Instruction (read the same day).
+- Verified essentials, Eurographics 2027 (48th edition, Lucca, May 10-14, 2027), as of that date:
+  - The full-paper deadline has passed (abstract September 25, paper October 1, 2026). Watch for the 2028 full-paper call; short papers, posters and other tracks have their own calls.
+  - Submission through the Eurographics SRMv2 system; double-blind, five reviews, rebuttal without new results, then a second round for conditionally accepted papers.
+  - No maximum length. The author instructions recommend up to 10 pages in CGF style including images and excluding references, and warn that needlessly long papers can score lower.
+  - Accepted full papers appear in a special issue of Computer Graphics Forum; gold open access costs an extra fee. Any generative-AI use goes in the AI Use Declaration Statement. At least one author must present in person.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -98,7 +102,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses Eurographics's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses Eurographics's bar, compare against `acm-siggraph` / `acm-siggraph-asia` / `pacific-graphics` / `acm-siggraph-eurographics-symposium-on-computer-animation` / `eurovis`; use a vision venue such as `computer-vision-and-pattern-recognition` only when the contribution is recognition or learning on images. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

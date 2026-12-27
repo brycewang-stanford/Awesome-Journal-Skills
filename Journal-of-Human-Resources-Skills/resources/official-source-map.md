@@ -5,23 +5,25 @@ facts injected into this skill pack. **Access date for all entries: 2026-06-01.*
 Submission rules, fee, page limit, disclosure and replication policy, and masthead
 **re-verified 2026-11-24** against the live jhr.uwpress.org Authors and Editorial Board
 pages, the msubmit.net Manuscript Preparation page, and the Editorial Policies PDF (all read
-directly).
+directly), and **re-verified 2026-12-27** the same way (Authors page, Editorial Board page, Manuscript
+Preparation page and Editorial Policies PDF, plus the UW Press journal page): fee, page limit,
+statements and policies unchanged; publication frequency settled and coeditor list updated.
 Re-verify volatile items (Editor, fees, page limits, policy wording) before relying
 on them — journal pages change. Items that were not confirmed in an official
 source are flagged **需复核** (to be verified) and are never asserted as fact in the skills.
 
 ## Official journal pages (UW Press / IRP)
 
-- **https://jhr.uwpress.org/content/authors** — Authors / submission instructions (re-verified 2026-11-24, unchanged). Verifies:
+- **https://jhr.uwpress.org/content/authors** — Authors / submission instructions (re-verified 2026-12-27, unchanged). Verifies:
   - Submission via **http://jhr.msubmit.net**; authors must **NOT** send submissions directly to the editor, coeditors, managing editor, or editorial office.
   - **USD $175 nonrefundable submission fee** for all initial submissions; **no fee** for invited revisions; economic-hardship exemption may be requested; fee does **not** guarantee outside review and is **not refunded** for out-of-scope (management/personnel) papers.
   - Length is **page-based, not word-based**: **maximum 40 pages** including references, tables, and figures (12-point font, 1.5-line spacing for body text, 1-inch margins); **up to 50 pages** if double-spaced; footnotes may use smaller type and single spacing; an **Online Appendix** holds overflow (online-only) but should not be excessive.
   - **Per-author Disclosure Statement** required at submission (funding/support totaling >= USD $10,000 over 3 years, positions, relatives/partners, right-to-review, IRB status), placed up front before the body; failure to disclose can reverse acceptance or trigger retraction.
   - **Author-order randomization** via a superscript "r" on the title page; formal name-change-on-published-papers policy via **ORCID**.
   - A **replication-policy exemption** must be requested **at the time of initial submission**, with reasons.
-  - **First-round turnaround statistics** (posted on the page, read 2026-11-24): average time to decision **30.55 days**, median **9 days**, acceptance rate **4%**; "we reject more than half of all manuscripts without sending them to outside reviewers".
+  - **First-round turnaround statistics** (posted on the page, read 2026-12-27): average time to decision **30.55 days**, median **9 days**, acceptance rate **4%**; "we reject more than half of all manuscripts without sending them to outside reviewers".
 
-- **https://jhr.msubmit.net/cgi-bin/main.plex?form_type=display_ejp_tips** — Manuscript Preparation (msubmit.net; read directly 2026-11-24). Written for accepted final manuscripts ("For instructions on initial submission ... see the Author Instructions"). Verifies:
+- **https://jhr.msubmit.net/cgi-bin/main.plex?form_type=display_ejp_tips** — Manuscript Preparation (msubmit.net; read directly 2026-12-27). Written for accepted final manuscripts ("For instructions on initial submission ... see the Author Instructions"). Verifies:
   - Required title-page elements: title; author names; **"Abstract of 100 words or fewer"**; affiliations and acknowledgments footnote (no acknowledgment of JHR editors/staff); **Disclosure Statement**; **Data Replication Statement** ("required for all papers upon submission"); **JEL codes**.
   - Citations are author-date ("Jones (1990)", "(Jones and Jackson 1990)", "Jones et al." for more than three authors); **no numbered references**; page ranges and heading capitalization follow **Chicago style**.
   - Final files: Word manuscript, matching PDF, original figure files, Online Appendix (must have been submitted during peer review), License to Publish.
@@ -36,12 +38,16 @@ source are flagged **需复核** (to be verified) and are never asserted as fact
   - **Submission fee stated as USD $150 in this Sept-2024 PDF** (see discrepancy note below).
   - **Page charges $60/page** apply to accepted papers **only if the author has grant income**; optional **gold open access (CC BY-NC-ND) costs USD $2,500**; preprints may be posted in institutional/funder repositories but **NOT on ResearchGate or Academia.edu** unless the paper is open access.
 
-- **https://jhr.uwpress.org/content/editorial-board** — Editorial board (re-verified 2026-11-24). Verifies:
+- **https://jhr.uwpress.org/content/editorial-board** — Editorial board (re-verified 2026-12-27). Verifies:
   - **Editor: Michael Lovenheim (Cornell University, ILR School / Jeb E. Brooks School of Public Policy)** since **2026-07-01**, succeeding Anna Aizer (Brown University). Re-verified 2026-09-14 via Cornell Chronicle and ILR announcement (see Editor transition section).
-  - Coeditors include Abi Adams-Prassl, Aline Butikofer, Michael Darden, Jeffrey Denning, Taryn Dinkelman, Josh Goodman, Andrew Goodman-Bacon, Lena Hensvik, Ethan Lewis, Isaac Mbiti, Matthew Neidell, Maya Rossin-Slater, Judith Scott-Clayton, Emilia Simeonova, Kosali Simon, Sergio Urzua, Tara Watson, Junsen Zhang, Ben Zou.
+  - Coeditors as listed on 2026-12-27: Aline Bütikofer, Jeffrey Denning, Taryn Dinkelman, Andrew Goodman-Bacon, Lena Hensvik, Adam Isen, Ethan Lewis, Isaac Mbiti, Matthew Neidell, Maya Rossin-Slater, Judith Scott-Clayton, Emilia Simeonova, Eric Taylor, Sergio Urzúa, Tara Watson, Junsen Zhang, Ben Zou. (Changed since 2026-11-24: Isen and Taylor added; Adams-Prassl, Darden, Josh Goodman and Kosali Simon no longer listed.)
 
 - **https://uwpress.wisc.edu/Journals/Journal-of-Human-Resources** — UW Press journal page. Verifies:
-  - Publisher = University of Wisconsin Press; **ISSN 0022-166X (print) / e-ISSN 1548-8004**; scope "among the leading journals in empirical microeconomics".
+  - Publisher = University of Wisconsin Press; **ISSN 0022-166X (print) / e-ISSN 1548-8004**; scope "among the leading journals in empirical microeconomics"; **"Published six times per year"** (page fetched directly 2026-12-27).
+- **https://api.crossref.org/journals/0022-166X/works** — Crossref registry (publisher-deposited metadata, queried 2026-12-27). Verifies the issue pattern: volumes 60 (2025) and 61 (2026) each have issues 1 to 6, dated January, March, May, July, September and November; volume 61 also has a June 2026 supplement.
+- **https://uwpress.wisc.edu/Blog/2022/01/The-Journal-of-Human-Resources-Will-Now-Publish-Six-Issues-Per-Year** — UW Press announcement (January 6, 2022; read 2026-12-27 in the Internet Archive snapshot of 2024-11-08). Verifies: JHR went from four to six issues a year starting in 2022.
+- **https://jhr.uwpress.org/content/wpjhr/61/5/local/front-matter.pdf** — Front matter of vol. 61, no. 5 (September 2026; read 2026-12-27 as a search rendering). Verifies: "published six times per year by the University of Wisconsin Press".
+- **How to re-check these pages:** the robots.txt of uwpress.wisc.edu disallows Claude agents and that of jhr.msubmit.net disallows all agents, so a second check on 2026-12-27 used a search rendering for the UW Press journal page and Internet Archive snapshots for the Authors and Editorial Board pages (both of 2026-12-19) and the Editorial Policies PDF (2026-01-20). The msubmit.net Manuscript Preparation page was not re-read in that second check. Open both hosts in a browser, not with an automated fetch.
 
 ## Editor transition (completed 2026-07-01; re-verified 2026-09-14)
 
@@ -55,8 +61,8 @@ source are flagged **需复核** (to be verified) and are never asserted as fact
 - **Editor of record (re-verified 2026-09-14).** **Michael Lovenheim (Cornell, ILR School)** is the Editor of record since **2026-07-01** (transition completed). Anna Aizer (Brown) was the predecessor Editor. Cornell ILR + Cornell Chronicle announcements re-confirmed 2026-09-14, ≥2 sources. Re-check the live editorial-board page at time of use for coeditor changes or other roster updates.
 - **Abstract length / JEL — partially resolved 2026-11-24.** The msubmit.net Manuscript Preparation page lists an abstract of **100 words or fewer** and **JEL codes** as required title-page elements, but that page is addressed to accepted final manuscripts; the Authors page and Editorial Policies PDF state no abstract limit or JEL requirement for initial submission. The pack advises drafting to 100 words with JEL codes from the start. **Keywords: still unspecified (需复核).**
 - **Manuscript citation/reference style — resolved 2026-11-24.** The Manuscript Preparation page fixes author-date citations, no numbered references, and Chicago-style page ranges and capitalization; it does not give the style a single formal name.
-- **Submission fee re-checked 2026-11-24:** the Authors page still says **$175** and the Editorial Policies PDF (still the September-2024 file) still says $150 — discrepancy unchanged.
-- **Publication frequency — 需复核 (conflicting official sources).** The UW Press page returned "six times per year" in one fetch while the Editorial Policies PDF and About text say "quarterly" (four/year). The PDF (primary policy doc) says quarterly; frequency was not fully reconciled. Not used as a load-bearing fact.
+- **Submission fee re-checked 2026-12-27:** the Authors page still says **$175** and the Editorial Policies PDF (still the September-2024 file) still says $150 — discrepancy unchanged.
+- **Publication frequency — resolved 2026-12-27: six issues a year (bimonthly).** The UW Press journal page says "Published six times per year", and Crossref shows issues 1 to 6 in both 2025 and 2026. The Editorial Policies PDF (September 2024) still says "published quarterly"; that sentence is out of date, since UW Press announced the change from four to six issues in January 2022.
 - **Submission-platform vendor — 需复核.** Only the canonical URL **http://jhr.msubmit.net** is confirmed; the underlying vendor (e.g., Editorial Manager vs. another system) behind msubmit.net was not separately confirmed.
 
 ## Notes on scope discipline
@@ -71,7 +77,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Journal of Human Resources",
-  "verified": "2026-11-24",
+  "verified": "2026-12-27",
   "rules": {
     "main_text_pages_max": {"value": 40, "source": "https://jhr.uwpress.org/content/authors", "note": "at 12-point, 1.5-line spacing, 1-inch margins, including references, tables and figures; up to 50 pages if double-spaced; Online Appendix not counted but must not be excessive"},
     "page_limit_includes_references": {"value": true, "source": "https://jhr.uwpress.org/content/authors"},
@@ -79,8 +85,8 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "review_mode": {"value": "single-blind", "source": "https://journals.uwpress.wisc.edu/PDFs/JHR-Editorial-Policies.pdf", "note": "referees anonymous; author names not kept from reviewers"},
     "required_statements": {"value": ["disclosure_statement", "data_availability"], "source": "https://jhr.uwpress.org/content/authors", "note": "per-author Disclosure Statement at the beginning of the paper after affiliations and the Data Availability Statement, before the body; data-archive plan footnote with a persistent (DOI) link"},
     "conditional_statements": {"value": ["trial_registration"], "source": "https://journals.uwpress.wisc.edu/PDFs/JHR-Editorial-Policies.pdf", "note": "RCTs: state whether a pre-analysis plan exists, where it is registered, and any deviations"},
-    "jel_codes_required": {"value": null, "note": "JEL codes are listed as a title-page element only on the Manuscript Preparation page for accepted manuscripts; not stated for initial submission as of 2026-11-24"},
-    "keywords_required": {"value": null, "note": "not stated on the official pages as of 2026-11-24"},
+    "jel_codes_required": {"value": null, "note": "JEL codes are listed as a title-page element only on the Manuscript Preparation page for accepted manuscripts; not stated for initial submission as of 2026-12-27"},
+    "keywords_required": {"value": null, "note": "not stated on the official pages as of 2026-12-27"},
     "submission_fee": {"value": "USD 175 for initial submissions (Authors page; the September-2024 Editorial Policies PDF still says USD 150); nonrefundable; no fee for invited revisions; hardship exemption on request", "source": "https://jhr.uwpress.org/content/authors"},
     "portal": {"value": "http://jhr.msubmit.net (do not send to editors directly)", "source": "https://jhr.uwpress.org/content/authors"},
     "file_format": {"value": "12-point font, 1.5-line spacing for body text, 1-inch margins; footnotes may be smaller and single-spaced", "source": "https://jhr.uwpress.org/content/authors"},

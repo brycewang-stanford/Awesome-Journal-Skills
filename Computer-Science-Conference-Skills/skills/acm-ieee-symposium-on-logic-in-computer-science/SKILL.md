@@ -46,7 +46,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What LICS is.** The **ACM/IEEE** Symposium on **Logic in Computer Science** — foundational logic, semantics, type theory, automata.
+- **What LICS is.** The annual Symposium on **Logic in Computer Science** — foundational logic, semantics, type theory, automata.
+- **Publisher change.** Long known as the ACM/IEEE Symposium (the series home page still uses that title and still names ACM SIGLOG and an IEEE Computer Society technical committee as cosponsors), LICS moved its proceedings to **LIPIcs** (Dagstuhl, open access) from LICS 2026. The LICS 2026 site carries an "In cooperation with ACM" logo, and the 2027 call uses "Annual Symposium on Logic in Computer Science".
 - **vs CAV.** CAV is applied/algorithmic verification; LICS is the foundational-logic venue.
 - **vs ICALP / STOC.** ICALP/STOC are broad theory; LICS is logic-focused.
 
@@ -58,25 +59,29 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use real programs, benchmarks, proofs, developer studies, or artifacts matched to the contribution type.
-- For tools, report usability, scalability, false positives/negatives, and reproducible artifact details.
-- For theory, provide precise definitions and complete proofs; for empirical SE, foreground validity threats.
+- Provide precise definitions, complete theorem statements and proofs; put detail that does not fit in a clearly marked appendix, which reviewers read at their discretion.
+- Compare each main theorem with the closest known result and state what is new in the statement or the proof technique.
 - For LICS, the evidence must support the venue-specific signature: a logic paper with rigorous theorem contribution and clear computer-science relevance.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- State the software-engineering or language problem in terms of developer, program, proof, or runtime consequence.
-- Keep examples small but nontrivial, then scale evidence to realistic code or formal benchmarks.
+- Open with a succinct problem statement, a summary of the main results, and their significance for computer science, phrased for the non-specialist (the LICS call asks for this); specialist development follows.
+- Keep examples small but nontrivial, and use them to motivate the definitions.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://lics.siglog.org/
+- Official call for papers, LICS 2027 (42nd edition, Montreal, 21-24 June 2027): https://lics.siglog.org/lics27/cfp.php (read 2026-12-27; series page https://lics.siglog.org/).
+- Verified essentials, LICS 2027, as of that date:
+  - Title and abstract of about 100 words by 14 January 2027, full paper by 21 January 2027 (AoE, firm); author response 25-28 March; notification 15 April 2027.
+  - LIPIcs format, 22 pages excluding references, optional marked appendix. LIPIcs publishes the proceedings open access with no publication charge.
+  - New for 2027: review is **single-blind** (submissions are not anonymous; LICS 2026 was lightweight double-blind). The submitted version must be on arXiv within one week after the deadline. Each person may co-author at most three submissions, and at most one in which no author has previously published at LICS.
+  - Substantive use of generative AI (text, proofs, code, ideas) must be disclosed under a marked heading before the references.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Portal: HotCRP for LICS 2027.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -85,20 +90,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at LICS, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle logic in CS papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper satisfies the current official template, authorship-visibility (single-blind in 2027), arXiv, AI-disclosure, and author-response requirements.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
-- Toy examples with no evidence on real programs or benchmarks.
-- Tool paper without artifact clarity or comparison to current systems.
-- Empirical claims without validity analysis or reproducible data pipeline.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- Proof gaps, or main results that can only be assessed from the appendix.
+- No comparison with related work, or no explanation of relevance to logic and computer science.
+- A tool or empirical paper with no foundational logic contribution.
+- Formatting, dual-submission, submission-cap, arXiv-posting or AI-disclosure violations under the current-year policy.
 - A contribution framed for a neighboring field while giving LICS reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses LICS's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `acm-sigplan-conference-on-programming-language-design-and-implementation`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses LICS's bar, compare against `acm-sigplan-symposium-on-principles-of-programming-languages` / `international-conference-on-computer-aided-verification` / `acm-sigplan-international-conference-on-functional-programming` / `international-conference-on-principles-of-knowledge-representation-and-reasoning` (ICALP has its own depth pack, `icalp-skills`). Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

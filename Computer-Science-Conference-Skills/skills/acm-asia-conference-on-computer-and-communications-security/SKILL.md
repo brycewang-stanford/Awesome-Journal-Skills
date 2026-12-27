@@ -7,20 +7,20 @@ description: Use when targeting ACM Asia Conference on Computer and Communicatio
 
 ## Conference positioning
 
-ACM Asia Conference on Computer and Communications Security (ASIACCS) is a top computer-science conference venue for computer and communications security with Asia-Pacific community focus. It rewards a security paper with strong methods and international relevance in the AsiaCCS cycle. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ACM Asia Conference on Computer and Communications Security (ASIACCS) is a top computer-science conference venue for all real-world aspects of computer and communications security and privacy. "Asia" is part of the series name, not a topical limit: the 2027 call states no regional scope. It rewards a security paper with strong methods and international relevance in the AsiaCCS cycle. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
 ## When to trigger
 
 - The author names ASIACCS / ACM Asia Conference on Computer and Communications Security as the target venue.
-- A manuscript in computer and communications security with Asia-Pacific community focus needs a conference-fit read before being formatted or submitted.
+- A manuscript in computer and communications security needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
 - The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
-- Core fit: computer and communications security with Asia-Pacific community focus.
+- Core fit: real-world security and privacy, including Systematization of Knowledge papers ("SoK:" in the title). The 2027 call discourages purely theoretical cryptography and papers primarily about blockchains or machine learning.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ASIACCS's reviewers, not just why it is interesting to the authors' lab or product context.
 - Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
@@ -30,9 +30,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Reviewer lens: Treat ASIACCS as a security venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
-- Scope vocabulary to use naturally in the abstract and introduction: computer and communications security with Asia-Pacific community focus.
+- Scope vocabulary to use naturally in the abstract and introduction: computer and communications security, privacy, and the specific track topic.
 - Distinctive fingerprint for reviewer calibration: communications, security, asia-pacific, community, focus, venue-specific, contribution, asiaccs.
-- Official anchor domain: asiaccs.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor: the edition site, https://asiaccs2027.cityu.edu.mo/ for 2027 (asiaccs.org did not respond on 2026-12-27). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -71,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://asiaccs.org/
+- Official call for papers: https://asiaccs2027.cityu.edu.mo/call-for-papers/ (22nd ASIACCS, Macau, July 12-16, 2027; read 2026-12-27). Both 2027 paper deadlines have passed (August 21 and December 11, 2026); no 2028 call was found.
+- Verified for ASIACCS 2027 only:
+  - At most 12 pages in unaltered two-column ACM `sigconf`, plus up to 10 pages for bibliography and appendices.
+  - Every paper needs an "Open Science" appendix after the references (half a page at most) with an anonymous artifact link or a stated reason; a missing one is grounds for desk rejection. Papers raising ethical concerns add an "Ethical Considerations" appendix. There is no formal artifact evaluation.
+  - Double-blind on HotCRP, two cycles, early rejection then rebuttal; a first-cycle reject cannot return in the second cycle. ORCIDs are required for all authors by the deadline.
+  - Without ACM Open coverage the 2027 APC is USD 500 (ACM/SIG members) or 750 (non-members).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current security-conference CFP, ethics/disclosure policy, artifact policy, and submission system.
+- Confirm the review workflow and portal: ASIACCS 2027 uses one HotCRP site per cycle and one author-selected track; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -68,8 +68,22 @@ submitting, re-check the live Nature Food submission guidance.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Nature Portfolio anchors, then
   cite the current Nature Food page you checked.
-- Search the live site for "Nature Food submission guidelines" and follow the current
-  version.
+- Official author guidelines: https://www.nature.com/natfood/submission-guidelines and
+  https://www.nature.com/natfood/content. The live site was unavailable to us on 2026-12-27; the points
+  below come from archive snapshots (content types 2024-12-10; submission, anonymization, and publishing-
+  options pages September 2025). Confirm on the live page.
+- Verified essentials, as of those snapshots:
+  - Article: main text up to 3,000 words (excluding abstract, Methods, references, and legends), abstract
+    up to 150 words without references, up to 6 display items, about 50 references recommended. Analysis
+    has the same limits; Resource allows 8 display items; Brief Communication is 1,000-1,500 words in all.
+  - Review: double-anonymized review is optional. Authors who choose it must tick the box at submission,
+    anonymize the manuscript themselves, and put author details in the cover letter.
+  - The cover letter explains the work's importance and its fit to a diverse readership, and discloses
+    related manuscripts. LLM use must be documented in Methods; an LLM cannot be an author.
+  - A systematic, replicable literature analysis may count as original research (Article or Analysis).
+    Reviews and Perspectives are published on the subscription route only.
+  - Fees: hybrid for primary research; the optional gold open-access APC was GBP 9,190 / USD 12,690 /
+    EUR 10,690 in the September 2025 snapshot, so check the current price.
 - Re-check article types, abstract/format expectations, the reporting summary, and the
   data/code-availability policy.
 - Confirm requirements for modeling transparency, life-cycle inventory disclosure, or

@@ -14,9 +14,10 @@ finite-deformation plasticity, and the coupling of plasticity with damage, fract
 and phase transformation. Unlike a broad solid-mechanics journal, IJP is
 plasticity-centric — its center of gravity is a new or improved constitutive
 description of inelastic behavior, formulated rigorously and validated against
-experiment. Papers that report a deformation observation with no constitutive
-contribution, or that apply an off-the-shelf plasticity model to one part with no
-modeling advance, are a weak fit. This skill is a **fit / venue-selection /
+experiment. The journal's stated aims also cover damage and fracture, and welcome
+significant experimental, numerical, or theoretical work that advances understanding of
+plastic behaviour. Papers that only record a deformation observation, or that apply an
+off-the-shelf plasticity model to one part with no advance, are a weak fit. This skill is a **fit / venue-selection /
 re-framing** tool. It does not replace the journal's current official author
 guidelines. Before submitting, re-check the live IJP Guide for Authors.
 
@@ -63,8 +64,8 @@ guidelines. Before submitting, re-check the live IJP Guide for Authors.
 
 ## Structure & house style
 
-- Standard full-length research-article structure; IJP publishes archival modeling
-  papers — re-check article types on the live guide.
+- Standard full-length research-article structure; IJP also takes review articles,
+  research notes, and letters to the editor.
 - The introduction motivates the constitutive gap (what inelastic behavior is not
   captured); the body develops the model, its identification, and its validation.
 - Equations are central and must be self-consistent; use standard finite-deformation
@@ -80,8 +81,17 @@ guidelines. Before submitting, re-check the live IJP Guide for Authors.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then
   cite the current IJP Guide for Authors page you checked.
-- Search the live site for "International Journal of Plasticity guide for authors" and
-  follow the current Elsevier/Editorial Manager version.
+- Official author guidelines: <https://www.sciencedirect.com/journal/international-journal-of-plasticity/publish/guide-for-authors>
+  (automated reading refused; read 2026-12-27 as the archive snapshot of 2026-03-23).
+- Verified essentials, as of that snapshot:
+  - Single-anonymized review, typically at least two reviewers. Types: research papers,
+    review articles, research notes, letters to the editor. No length limit was stated for
+    research papers.
+  - Abstract up to 250 words; 1-7 keywords; highlights required (3-5 bullets of up to 85
+    characters); graphical abstract encouraged.
+  - Research data must be deposited, cited, and linked, or the reason for not sharing
+    stated; a data statement, CRediT roles, and a generative-AI declaration (if used) are
+    required.
 - Re-check article types, length/figure expectations, and the data- and
   code-availability policy (model parameters, implementation, raw test data).
 - Confirm equation/notation formatting and any highlights or graphical-abstract
@@ -93,7 +103,7 @@ guidelines. Before submitting, re-check the live IJP Guide for Authors.
 
 ## Pre-submission self-check
 
-- [ ] The contribution is a constitutive model of inelastic behavior, not a deformation observation or an off-the-shelf application.
+- [ ] The contribution is a constitutive model or a significant advance in understanding plastic behavior, not a bare deformation observation or an off-the-shelf application.
 - [ ] The formulation is thermodynamically and kinematically consistent with explicit internal variables.
 - [ ] The model is validated against experiment across multiple loading paths/conditions, not a single fitted curve.
 - [ ] Parameter identification is transparent and the predictive (not just fitted) evidence is shown.
@@ -104,7 +114,7 @@ guidelines. Before submitting, re-check the live IJP Guide for Authors.
 
 - Applying an existing plasticity model to one component with no constitutive advance.
 - A new model fitted to a single test curve and presented as validated.
-- Experiment-only deformation study with no constitutive modeling contribution.
+- Experiment-only study that records deformation without advancing the understanding of plastic behaviour (the stated aims do welcome significant experimental contributions).
 - Constitutive equations proposed without thermodynamic/kinematic consistency or numerical verification.
 - Scope mismatch: a broad solid-mechanics, materials-processing, or pure structural-FE paper with plasticity only as a label.
 - Better framed as fundamental (non-plasticity) mechanics or a materials/microstructure study.

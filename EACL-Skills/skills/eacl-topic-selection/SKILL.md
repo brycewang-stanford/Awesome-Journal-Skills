@@ -1,6 +1,6 @@
 ---
 name: eacl-topic-selection
-description: Use when deciding whether a project is EACL-shaped or better routed to ACL, EMNLP, NAACL, AACL, TACL, Computational Linguistics, LREC-COLING, COLM, or an ML venue, covering the long-versus-short choice, the accept-Findings calculus, and how EACL's single ARR cycle and irregular cadence affect the routing decision.
+description: Use when deciding whether a project is EACL-shaped or better routed to ACL, EMNLP, NAACL, AACL, TACL, Computational Linguistics, LREC-COLING, COLM, or an ML venue, covering the long-versus-short choice, the accept-Findings calculus, and how EACL's early last-eligible ARR cycle and irregular cadence affect the routing decision.
 ---
 
 # EACL Topic Selection
@@ -36,10 +36,14 @@ Strong EACL fits share a profile:
 
 ## Timing dominates the decision for EACL
 
-- EACL draws from a **single ARR cycle with no fallback** (August 2026 for EACL 2027) and runs on
-  an **irregular cadence**. So routing is not only about fit: if the one cycle does not fit your
-  timeline, a sibling venue with a nearer cycle may be the rational choice even for an
+- EACL has a **last eligible ARR cycle with no later fallback** (August 2026 for EACL 2027, now
+  closed) and runs on an **irregular cadence**. Papers already fully reviewed in an earlier ARR
+  cycle could also commit. So routing is not only about fit: if neither path fits your timeline, a sibling venue with a nearer cycle may be the rational choice even for an
   EACL-shaped paper.
+- As of 2026-12-27, the ARR venue table's only upcoming venue still open to a new submission is ACL
+  2027: final ARR cycle January 4, 2027, commitment March 15, 2027 (both AoE).
+  It also takes papers with complete reviews from an earlier ARR cycle. NAACL 2027 and COLING 2027
+  are past both dates.
 - Conversely, if the cycle fits and the paper is EACL-shaped, the early-spring slot gets your
   result out ahead of the summer/autumn venues.
 
@@ -68,7 +72,7 @@ A short idea padded to long reads as thin; a long idea cut to short reads as inc
 ```text
 [EACL fit] Strong / Marginal / Poor
 [Why] <scope + community + contribution-type reasons>
-[Timing check] <does the single ARR cycle fit? fallback venue if not>
+[Timing check] <last eligible ARR cycle or existing ARR reviews? fallback venue if neither>
 [Better venue if any] <ACL/EMNLP/NAACL/AACL/TACL/CL/LREC-COLING/COLM/ML>
 [Long vs short] <recommendation>
 [Findings stance] <accept / push-for-main / re-route>

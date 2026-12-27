@@ -28,11 +28,11 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat ECIR as a information retrieval venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
+- Reviewer lens: Treat ECIR as an information retrieval venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: IR methods, evaluation, search interaction, recommender systems, and retrieval applications.
-- Distinctive fingerprint for reviewer calibration: methods, evaluation, search, interaction, recommender, retrieval, applications, venue-specific, contribution, information, ecir2026.
-- Official anchor domain: www.ecir2026.eu. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: methods, evaluation, search, interaction, recommender, retrieval, applications, venue-specific, contribution, information, ecir2027.
+- Official anchor domain: www.ecir2027.co.uk (each edition has its own site). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -49,25 +49,30 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use task-appropriate baselines, multiple datasets or languages when the claim is broad, and error analysis that explains model behavior.
-- For LLM work, control for data leakage, prompt sensitivity, evaluation contamination, and human-evaluation reliability.
-- For resources, document annotation, licensing, demographics, quality control, and intended use.
+- Pick the evaluation that fits the ECIR topic: test collections for ranking, temporal or user-based splits for recommendation, and user studies or simulation for search interaction.
+- Tune baselines as carefully as the proposed method, and test whether the difference holds across topics, users, or collections.
+- For LLM-based search, RAG, or agentic workflows, isolate what the retrieval component contributes and rule out test data seen in pretraining.
+- For evaluation research, show how a new metric or benchmark changes conclusions compared with existing measures.
 - For ECIR, the evidence must support the venue-specific signature: a retrieval paper suited to the European IR community and rigorous evaluation culture.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- State the language phenomenon, task, or system behavior before the model name.
-- Connect examples to measured errors; reviewers dislike anecdotal examples presented as evidence.
+- Introduce the search or recommendation problem and its users before the architecture.
+- Fit the argument into the LNCS page limit: appendices count toward it, so the main evaluation table and its analysis belong in the body.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.ecir2026.eu/
+- Official call: https://www.ecir2027.co.uk/call-for-full-papers (ECIR 2027 full papers, read 2026-12-27). The edition list, with a link to each year's site, is on the BCS Information Retrieval Specialist Group page: https://www.bcs.org/membership-and-registrations/member-communities/information-retrieval-specialist-group/conferences-and-events/european-conference-on-information-retrieval/
+- Verified essentials, ECIR 2027 (49th edition, Southampton, UK, 21-25 March 2027), as of that date:
+  - The full-paper deadline has passed (abstract 21 September, paper 5 October, notification 7 December 2026). No ECIR 2028 call was found; the BCS page was still inviting bids to host it.
+  - Full papers: up to 12 pages in Springer LNCS format plus unlimited reference pages. Appendices count toward the 12 and go before the references; over-length papers are desk-rejected.
+  - Double-blind, a first-stage review followed by a discussion led by a meta-reviewer; strong papers not accepted may be invited as findings papers. Submission is through EasyChair, and the author list cannot change after submission.
+  - Proceedings in Springer LNCS; one author must register and present in person. Short, resource, reproducibility, IR-for-Good and demo papers have separate calls.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -81,15 +86,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Evaluation that is only a prompt table or cherry-picked generation examples.
-- Missing dataset documentation, licensing, or annotation reliability.
-- Claims of general language understanding from narrow English-only benchmarks.
+- Ranking or recommendation results reported against old or untuned baselines.
+- Offline metric gains presented as user benefit with no interaction evidence.
+- Over-length papers, including appendices: the ECIR 2027 call desk-rejects them.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving ECIR reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses ECIR's bar, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `european-chapter-of-the-association-for-computational-linguistics`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ECIR's bar, compare against `acm-sigir-conference-on-research-and-development-in-information-retrieval` / `acm-international-conference-on-information-and-knowledge-management` / `acm-sigir-conference-on-human-information-interaction-and-retrieval` / `acm-conference-on-recommender-systems`; use an ACL-family venue only when language modeling is the core contribution. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

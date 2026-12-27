@@ -7,7 +7,7 @@ description: Use when targeting Journal of Labor Economics (JOLE) or deciding wh
 
 ## Journal positioning
 
-The Journal of Labor Economics (JOLE) is a field flagship for labor economics, publishing the most consequential work on wages, employment, human capital, and the transition from education to work. The paper that wins here pairs a real labor question with microdata and a credible identification strategy that other labor economists will trust. The readership is labor economists, so the contribution must advance how the field understands a labor-market mechanism — not simply estimate a familiar parameter in a new dataset.
+The Journal of Labor Economics (JOLE), published by the University of Chicago Press for the Society of Labor Economists (SOLE), is a field flagship for labor economics, publishing the most consequential work on wages, employment, human capital, and the transition from education to work. The paper that wins here pairs a real labor question with microdata and a credible identification strategy that other labor economists will trust. The readership is labor economists, so the contribution must advance how the field understands a labor-market mechanism — not simply estimate a familiar parameter in a new dataset.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the publisher's own site or submission system.
 
@@ -36,15 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the labor question, the identification strategy, the mechanism, and the headline magnitude, and says why it matters for labor economics broadly.
 - Make the contribution explicit against the closest recent labor work; "first to study X with dataset Y" is not a contribution.
-- The journal uses an unstructured abstract and JEL codes; an online appendix carries robustness, additional specifications, and data construction.
+- The title page carries a 100-word abstract; the official pages read do not state a JEL-code requirement. An online appendix carries robustness, additional specifications, and data construction.
 - Exhibits report economic magnitudes and the identifying variation clearly; the central result should be legible from one table or figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Labor Economics submission guidelines / instructions for authors" and follow the current University of Chicago Press / SOLE version, not a third-party broker's copy.
-- Re-check formatting, abstract/JEL codes, reference style, anonymization expectations, the online-appendix policy, and the data & code availability requirements.
-- Re-check the current replication/data-deposit expectation and any society-membership or submission routes on the editorial system.
+- Official author guidelines: https://www.journals.uchicago.edu/journals/jole/instruct (verified 2026-11-24 in the depth pack; the live page refuses automated reads, so it was read by search rendering and an archive snapshot of 2025-06-27).
+- Verified essentials, as of those dates:
+  - Single-blind review: the title page names all authors, and references are not anonymized.
+  - 100-word abstract; articles do not normally exceed 20,000 words, counting each full-page table or figure as 500.
+  - Fee USD 100 for SOLE members, USD 175 for non-members; nonrefundable, even on desk rejection. A cover letter is required.
+  - Attach a statement of direct funding and conflicts of interest; disclose substantive LLM use. Papers reviewed only at top-5 journals may use the Prior Review Process: https://www.journals.uchicago.edu/journals/jole/prior-review.
+- For the full workflow install `jole-skills`.
+- Re-check the data policy (accepted papers deposit data and programs in the JOLE Dataverse; last read 2026-06-20): https://www.journals.uchicago.edu/journals/jole/data-policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the identification on microdata clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / JEL / anonymization / online appendix / replication>
+[Official items to re-check] <submission system / fee / word limit / online appendix / replication>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

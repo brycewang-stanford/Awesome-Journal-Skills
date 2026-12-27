@@ -32,8 +32,14 @@ author policies before giving deadline-ready advice.
   cosmetic re-submission, "thin slicing" one contribution across papers, splitting results by
   method/dataset/domain, and obfuscated or "alternative universe" duplicates. Papers sharing authors
   may be assessed together for novelty.
-- Apply the current AAAI AI-use policy: editing/polishing author-written text may be allowed, but
-  LLM-generated manuscript text, AI authorship, and AI-generated citations are policy risks.
+- Apply the current AAAI-27 AI-use policy (checked 2026-12-27): authors may judiciously use generative
+  AI tools in preparing the manuscript and stay fully responsible for all of it. Document the role of
+  any AI system in the manuscript, as AAAI's publication policy requires; do not list or cite AI
+  systems as authors or sources; and confirm that every reference exists.
+- Do not apply the older AAAI-27 policy page, which banned LLM-generated text outside the experimental
+  analysis. It is no longer linked from the conference menu, but no withdrawal notice was found, so
+  an author unsure how LLM-written text will be judged should ask the workflow chairs. The source map
+  records how the two pages differ. For a later AAAI edition, reopen that edition's own policy.
 
 ## Blocking risks
 
@@ -43,7 +49,7 @@ author policies before giving deadline-ready advice.
 - Author added after the allowed window.
 - Concurrent archival submission.
 - Web pointers to mutable supplementary material.
-- Policy-violating LLM-generated text, hallucinated references, or plagiarism.
+- Undocumented AI use, non-existent references, or plagiarism.
 
 ## Summary-reject screen
 
@@ -66,7 +72,7 @@ submission audit reproducible and to keep late fixes from creating new policy pr
 | Packet item | What to capture | Failure it prevents |
 | --- | --- | --- |
 | Policy snapshot | current conference page, Author Kit, submission instructions, supplementary-material rules, and AI-use policy checked dates | applying a closed cycle's facts to the open one |
-| PDF proof | page count, paper size, style file, checklist placement, font/figure warnings, and metadata scrub result | desk return for formatting or anonymity |
+| PDF proof | page count, paper size, style file, checklist uploaded in its own field, font/figure warnings, and metadata scrub result | desk return for formatting or anonymity |
 | Author ledger | OpenReview profiles, conflicts, subject areas, author-limit count, and author-list freeze status | profile conflict, over-limit author, late author change |
 | Supplement ledger | every appendix, multimedia, code/data ZIP, README, license note, and anonymous link policy decision | mutable web pointer or identity leak |
 | Ethics ledger | dual-submission status, human-subjects/data constraints, AI-use disclosure, plagiarism/citation check | policy reject after submission |
@@ -96,8 +102,8 @@ on a single manual skim; use PDF metadata tools, archive listing, and text searc
 
 A robotics-learning team has 7 strong technical pages but left an acknowledgments line and a GitHub
 URL with their lab name in the supplement. The audit flags anonymity as the highest summary-reject
-risk: the fix order is strip the acknowledgment, replace the link with an anonymous archive, scrub
-ZIP metadata, then re-export and re-run the anonymity sweep before the paper deadline.
+risk: the fix order is strip the acknowledgment, delete the link and put the code in the supplementary ZIP
+(AAAI-27 bars even anonymous repository links), scrub ZIP metadata, then re-export and re-run the anonymity sweep before the paper deadline.
 
 ## Automated preflight (run this first)
 

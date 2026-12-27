@@ -1,25 +1,23 @@
 ---
 name: nankai-economic-studies
-description: Use when targeting 《南开经济研究》(Nankai Economic Studies — 南开大学经济学院主办的综合性经济学双月刊, 1985 年创刊, CSSCI/北大核心, 不收版面费/审稿费) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《南开经济研究》(Nankai Economic Studies — 南开大学经济学院主办的综合性经济学月刊, 1985 年创刊, CSSCI/北大核心, 双向匿名评审) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《南开经济研究》投稿（nankai-economic-studies）
 
 ## 期刊定位
 
-《南开经济研究》由**南开大学经济学院**主办，是综合性**经济学双月刊**，**1985 年**创刊，CSSCI 来源期刊、北大核心。延续南开经济学传统，理论与实证并重，覆盖宏观经济、产业组织、财政金融、国际经济、劳动人口及中国经济转型中的制度与政策问题。重视问题清晰度、文献价值与写作规范。
+《南开经济研究》由**南开大学**主管、**南开大学经济学院**主办，是综合性**经济学月刊**（每月 22 日出版），**1985 年**创刊，CSSCI 来源期刊、北大核心。延续南开经济学传统，理论与实证并重，覆盖宏观经济、产业组织、财政金融、国际经济、劳动人口及中国经济转型中的制度与政策问题。重视问题清晰度、文献价值与写作规范。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，注明“未核到”者除外；以官网最新《投稿须知》为准）
 
-- **主办**：南开大学经济学院；综合性经济学双月刊，1985 年创刊；CSSCI 来源期刊、北大核心。
-- **费用**：版面费、审稿费均为 **0 元**（以官网最新为准）。
-- **审稿周期**：编辑部预计约 **1–3 个月**（部分二手来源给出更长周期，以官网/采编系统反馈为准）。
-- **摘要**：**300 字左右**。
-- **关键词**：**3–5 个**。
-- **标题**：一般**不超过 20 字**。
-- **图表**：图表少而精，表格使用**三线表**。
+- **主办**：南开大学主管、南开大学经济学院主办；综合性经济学月刊，1985 年创刊；CSSCI 来源期刊、北大核心（ISSN 1001-4691，CN 12-1000/F）。
+- **费用**：官网《来稿须知》未写版面费或审稿费，是否收费**未核到**，向编辑部确认。
+- **审稿**：**双向匿名评审**；审稿周期 **3 个月到半年**；不退稿。
+- **摘要/关键词/标题**：须中英文两种方式提供；《来稿须知》未规定摘要字数、关键词个数和标题字数，参照最新一期。
+- **图表**：图（表）随文走、文先图（表）后，标明图（表）题、图例和坐标名称。
 - **投稿方式**：官网采编系统 **nkes.nankai.edu.cn**（E-mail nkes-editor@nankai.edu.cn，022-23508250）。
 
 ## 触发时机
@@ -50,16 +48,16 @@ description: Use when targeting 《南开经济研究》(Nankai Economic Studies
 ## 路由防误投
 
 - 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《南开经济研究》 作为首选。
-- 相近 profile 先比较：`modern-financial-research`（《现代金融研究》） / `nankai-business-review`（《南开管理评论》） / `organization-and-management`（《组织与管理》） / `public-administration-and-policy-review`（《公共管理与政策评论》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`economic-science`（《经济科学》） / `economic-review-cn`（《经济评论》） / `modern-economic-science`（《当代经济科学》） / `economic-theory-and-business-management`（《经济理论与经济管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 核对官网/采编系统的匿名、摘要、关键词、JEL/中图分类号和参考文献要求
-- 确认是否需要数据、程序或补充材料
-- 检索“《南开经济研究》 投稿须知 / 征稿简则 / 作者指南”，以最新页面为准；不要沿用二手代投网站格式
-- 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
+- 官方来稿须知：<https://nkes.nankai.edu.cn/#/FixedBody?ItemId=30>（或从首页点“投稿须知”；页面需启用 JavaScript，2026-12-27 从该页调用的公开接口读取正文，页面未标日期）；期刊简介 <https://journal.nankai.edu.cn/2026/0706/c38387a599801/page.htm>（2026-07-06 版，同日直读）。
+- 截至该日已核实：编排顺序为中文题目、摘要、关键词、正文、参考文献、英文题目、摘要、关键词及 **JEL 分类号**；作者单位、职称、联系方式等另页提供，基金注明名称和编号。
+- 参考文献按顺序编码制，须知所列标准仍为 GB/T 7714—2005；注释用当页脚注（①②）。
+- 须知未提篇幅上下限、数据/程序提交和 AI 使用，投稿前向编辑部确认。
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检

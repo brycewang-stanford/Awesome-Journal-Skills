@@ -10,7 +10,8 @@ description: Use when targeting AIChE Journal or deciding whether a chemical-eng
 AIChE Journal is the flagship archival journal of the American Institute of Chemical
 Engineers, publishing **fundamental, generalizable chemical-engineering science**:
 transport phenomena, thermodynamics, reaction engineering and kinetics, separations,
-interfacial and colloidal phenomena, and process systems engineering. Its center of
+interfacial and colloidal phenomena, process systems engineering, and the bio- and
+materials-related areas of the field. It is published with Wiley. Its center of
 gravity is the principle, not the product — a paper earns space when it advances the
 understanding of a chemical-engineering phenomenon in a way that transfers beyond the
 specific system studied. Application case studies that optimize one process, or
@@ -45,6 +46,8 @@ the Wiley site.
   behavior tied to chemical-engineering phenomena.
 - Process systems engineering: modeling, optimization, control, and design at the
   systems level when the methodological contribution generalizes.
+- Also listed topical areas: biomolecular engineering, bioengineering, biofuels and food;
+  inorganic materials synthesis and processing; soft materials.
 
 ## Method & evidence bar
 
@@ -64,13 +67,14 @@ the Wiley site.
 ## Structure & house style
 
 - Standard research-article structure (introduction, theory/methods, results,
-  discussion); AIChE Journal publishes full archival articles and shorter formats —
-  re-check current article types on the live guide.
+  discussion). Other types include AIChE Letters (short, high-impact), R&D Notes,
+  Perspectives, and Review Articles; contact the editor before writing the last two.
 - The introduction frames the chemical-engineering-science gap and the phenomenon
   being explained, not the application target; the discussion makes the
   generality/validity argument explicit.
-- Equations and dimensionless groups are load-bearing; define all symbols, give a
-  nomenclature section per house style, and keep notation consistent.
+- Equations and dimensionless groups are load-bearing; define all symbols. A Notation
+  section (before Literature Cited) is unnecessary if every symbol is defined in the text.
+  SI units are mandatory.
 - Figures pair model predictions with experimental/simulation data and show error
   bars and regimes of validity; supporting information carries extended derivations
   and full datasets.
@@ -80,10 +84,23 @@ the Wiley site.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Wiley anchors, then cite the
   current AIChE Journal author-guidelines page you checked.
-- Search the live site for "AIChE Journal author guidelines" and follow the current
-  Wiley/submission-system version.
-- Re-check article types, length/figure expectations, and the nomenclature/SI-units
-  formatting conventions.
+- Official author guidelines:
+  https://aiche.onlinelibrary.wiley.com/hub/journal/15475905/homepage/forauthors.html
+  (Wiley refused automated reads on 2026-12-27; read as the archive snapshot of
+  2023-05-21, so treat every number as dated).
+- Essentials in that snapshot (confirm on the live page):
+  - Research Article: under 35 double-spaced pages with figures and tables embedded, or
+    under 40 in total if they are separate files. Reviews: under 50 or 55.
+  - Abstract up to 150 words; title under 120 characters; five keywords and one of nine
+    topical headings; graphical abstract; plain-language summary.
+  - The search rendering of the page on 2026-12-27 still showed the 150-word abstract and
+    the 50/55-page review limits; the other numbers were not reconfirmed.
+  - AIChE Letters: up to ten double-spaced pages, four figures/tables, and a
+    "Significance" section of up to 75 words.
+  - Data availability statement, CRediT roles, a cover letter, and 4-6 suggested
+    reviewers, at least two of them recent AIChE Journal authors.
+  - The review mode (single- or double-anonymized) was not stated there.
+- Re-check article types, length limits, and the submission-system link.
 - Confirm data-availability, supporting-information, and any code/model-sharing
   expectations.
 - Re-check ORCID, competing-interests, funding, author-contribution (CRediT), and

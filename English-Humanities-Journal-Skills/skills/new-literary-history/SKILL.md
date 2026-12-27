@@ -45,9 +45,10 @@ guidelines. Before submitting, re-check the live New Literary History author ins
 
 ## Structure & house style
 
-- Reflective scholarly essay organized around a theoretical question; re-check current length expectations and essay types on the live guide.
+- Reflective scholarly essay organized around a theoretical question; see the verified length range below.
 - The governing question and its stakes are posed early; the essay develops a sustained line of conceptual argument.
-- Citation follows the journal's current humanities style; notes carry qualification and secondary debate.
+- Chicago style with endnotes and no bibliography; the journal does not publish digressive endnotes, so
+  qualification and secondary debate belong in the text or are cut.
 - Double-blind review: anonymize the manuscript (self-citations and acknowledgements) per current policy.
 - Non-English quotations are given with translations per policy; any reproduced material requires permissions.
 - Prose is conceptually precise and addressed to readers across literary fields, not to one specialty.
@@ -55,7 +56,17 @@ guidelines. Before submitting, re-check the live New Literary History author ins
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the JHU Press anchors, then cite the current New Literary History page you checked.
-- Search the live site for "New Literary History submission guidelines" and follow the current version.
+- Official author guidelines: https://newliteraryhistory.org/contact/ (read 2026-12-27); publisher page
+  with the peer-review policy: https://www.press.jhu.edu/journals/new-literary-history (refuses
+  automated reads; archive snapshot of 2024-02-20).
+- Verified essentials, as of those reads:
+  - 6,000-10,000 words, emailed as a Word document (no PDFs): anonymized manuscript including an
+    abstract, plus a separate cover letter.
+  - Chicago style preferred, endnotes rather than a bibliography, and no digressive endnotes.
+  - Double-blind review; the journal reports an acceptance rate of around 5% and gives no reader reports on
+    most submissions.
+  - From the 2024 publisher page only: the editor desk-reviews first, and double submission is discouraged
+    but not prohibited. Re-check both.
 - Re-check essay types, length expectations, and the abstract requirement.
 - Confirm the citation/style format and anonymization for double-blind review.
 - Re-check the translation policy for non-English quotation and any permissions.

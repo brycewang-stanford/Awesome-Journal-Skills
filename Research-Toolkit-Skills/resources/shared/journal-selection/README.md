@@ -14,11 +14,11 @@ ranked, reasoned shortlist across the whole repository. Complements the per-jour
 | [`journal-match.md`](journal-match.md) | The matching methodology: profile the paper (discipline / method / contribution / setting / ambition) → shortlist candidates with `tools/match_venues.py` → score on Fit × acceptance-odds × turnaround × cost/policy × audience → return a reach/match/safe shortlist + a costed resubmission ladder. Reads volatile facts live from each pack's source-map. |
 | [`worked-example.md`](worked-example.md) | One paper through all six steps with the tool output pasted verbatim — including a plausible-looking candidate that is wrong, and a ladder comparison whose probability difference turns out not to survive its own sensitivity band. |
 | [`paper-profile.md`](paper-profile.md) | The five signals, written down **once** in a small YAML block and read by every downstream toolkit skill, so they stop re-deriving the paper and disagreeing about it. |
-| [`venue-index.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/venue-index.tsv) | **Stable** index of **747 venues** — every venue the repository covers, whether as a depth pack or as a profile inside a discipline bundle. Human-readable: 40 scope terms per venue. |
+| [`venue-index.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/venue-index.tsv) | **Stable** index of **758 venues** — every venue the repository covers, whether as a depth pack or as a profile inside a discipline bundle. Human-readable: 40 scope terms per venue. |
 | [`scope-postings.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/scope-postings.tsv) | The retrieval index behind the matcher: the same ranked vocabulary, 900 terms deep, inverted. Generated; not meant to be read. |
 | [`topic-postings.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/topic-postings.tsv) | The **second** retrieval index, in the register a query is actually in: what each venue *publishes about*, derived from the titles of its own articles rather than from prose about how to submit to it. Same shape, same weighting, merged at match time. Generated over the network by [`tools/fetch_venue_topics.py`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/tools/fetch_venue_topics.py); not meant to be read. |
 | [`venue-sources.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/venue-sources.tsv) | Which bibliographic source each venue was resolved to, and by which rule. This one **is** meant to be read: a wrong resolution does not degrade the ranking, it fills a venue's vocabulary with another venue's subjects, so every mapping is a reviewable line with its ISSN or DBLP stream key next to it. |
-| [`ladder.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/ladder.tsv) | **1,524 adjacency edges** for the resubmission ladder: which venues each pack names as siblings or alternatives, with a mention count and a same-discipline flag. Candidate adjacency, not a ranking. |
+| [`ladder.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/ladder.tsv) | **1,555 adjacency edges** for the resubmission ladder: which venues each pack names as siblings or alternatives, with a mention count and a same-discipline flag. Candidate adjacency, not a ranking. |
 | [`discipline-adjacency.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/discipline-adjacency.tsv) | Which disciplines routinely stand in for one another, collapsed from the venue graph. Widens the matcher's discipline prior so a labour paper still reaches general economics. |
 | [`eval/`](eval/README.md) | A 1,738-paper gold set, split into a tuning half and a held-out half, and a harness that scores the candidate-generation step — so an index regression shows up as a failing number rather than a quietly worse recommendation. |
 
@@ -57,12 +57,13 @@ measurement from its rarity among editorial prose.
 
 Three things follow that a reader should hold on to:
 
-- **Not every venue has one.** As committed, the subject vocabulary reaches 597 of the
-  747 venues — 97% of the international journals, 86% of the conference series, and
-  **none** of the 108 Chinese-language journals. That last figure is a measurement, not
-  a shrug: 28 of those journals state an ISSN in their own pack and Crossref's journal
-  endpoint knows none of the 28, because they do not deposit article-level DOIs. Closing
-  that gap means reading the journals' own sites, which is a different tool. Resolution is exact or it does not happen, so
+- **Not every venue has one.** As committed, the subject vocabulary reaches 604 of the
+  758 venues — 96% of the international journals, 86% of the conference series, and only
+  **2** of the 114 Chinese-language journals. That last figure is a measurement, not a
+  shrug: 62 of those journals state an ISSN in their own pack, and on 2026-12-27 Crossref
+  knew three of them. One of the three led to another publisher's articles registered
+  under 《科学学研究》's ISSN, and is refused. Closing that gap means reading the journals'
+  own sites, which is a different tool. Resolution is exact or it does not happen, so
   those venues compete on prose alone against neighbours that have both, which is a
   real asymmetry in the ranking. `tools/match_venues.py` marks such a candidate with `°`
   and says so in a warning rather than letting the gap pass as a fit judgement. On the

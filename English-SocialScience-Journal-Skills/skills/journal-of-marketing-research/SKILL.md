@@ -36,14 +36,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The front end states the substantive question and why the design is the right way to answer it; the contribution is design + insight, not significance.
 - Behavioral papers report a study chain that builds from effect to process to boundary conditions; modeling papers foreground identification and model fit.
-- JMR uses a structured/abstract format and an online/web appendix for additional studies, robustness, and technical detail.
+- JMR uses an unstructured abstract (up to 200 words) and a single Web Appendix for additional studies, robustness, and technical detail.
 - Writing keeps method detail rigorous but legible; the substantive takeaway is never buried under technique.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Marketing Research submission guidelines / manuscript preparation" and follow the current AMA/SAGE version.
-- Re-check abstract format, word/length limits, anonymization, reference style, and the web-appendix / supplementary-materials requirement.
+- Official author guidelines: https://www.ama.org/submission-guidelines-american-marketing-association-journals/ and https://journals.sagepub.com/author-instructions/mrj (facts below from the JMR depth pack's source map, verified 2026-11-23; AMA pages read live, the SAGE page through an undated copy on Sage's China reading platform, sage.cnpereading.com).
+- Verified essentials, as of that date:
+  - Double-anonymized review; separate title page and anonymized main document, through ScholarOne (mc.manuscriptcentral.com/ama_jmr).
+  - 50-page maximum including references, tables, figures, and print appendices; one anonymized Web Appendix PDF is allowed outside the limit.
+  - Unstructured abstract of up to 200 words in the third person; title of no more than 25 words; 3-8 keywords.
+  - Report actual p-values (three digits, no asterisks), standard errors, and effect sizes; a Data Availability Statement is required, replication materials go to JMR's Dataverse at conditional acceptance and are reviewed by a Data Editor, and preregistration is encouraged but not required.
+  - No fee to submit or publish on the subscription route.
+- For the full workflow install `jmr-skills`.
+- Re-check the abstract, page, and keyword limits, anonymization, AMA reference style, and web-appendix rules.
 - Re-check current data/code/materials transparency, pre-registration, ethics/IRB, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 

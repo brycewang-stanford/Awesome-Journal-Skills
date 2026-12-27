@@ -7,9 +7,9 @@ description: Use when targeting Journal of Management Information Systems (JMIS)
 
 ## Journal positioning
 
-The Journal of Management Information Systems (JMIS) is a leading IS journal and a member of the AIS Senior Scholars' Basket of eight, with an emphasis on the *management* of information systems. It publishes broad IS research — behavioral, economic, analytical, and design-oriented — that speaks to how organizations create and capture value from IT: the business value of IT, IS strategy and governance, digital platforms and transformation, and emerging-technology management. Like the other Basket journals it requires a theoretical contribution, with a managerial-relevance orientation. The readership is the IS research and management community.
+The Journal of Management Information Systems (JMIS) is a leading IS journal, published quarterly by Taylor & Francis and included in the AIS Senior Scholars' List of Premier Journals (the former "Basket of Eight", now eleven journals), with an emphasis on the *management* of information systems. It publishes broad IS research — behavioral, economic, analytical, and design-oriented — that speaks to how organizations create and capture value from IT: the business value of IT, IS strategy and governance, digital platforms and transformation, and emerging-technology management. Like the other Basket journals it requires a theoretical contribution, with a managerial-relevance orientation. The readership is the IS research and management community.
 
-This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JMIS / publisher site and the editorial submission system.
+This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JMIS site (submission is by email, not through a portal).
 
 ## When to trigger
 
@@ -42,8 +42,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Management Information Systems author guidelines / submission guidelines" and follow the current publisher version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, and reference style.
+- Official author guidelines: https://jmis-web.org/info-for-contributors (facts below from the JMIS depth pack's source map, verified 2026-11-24 on the live page; the Taylor & Francis instructions page could not be read).
+- Verified essentials, as of that date:
+  - Submit by email to jmis@fdu.edu with the subject line "JMIS Submission", not through a portal: a fully anonymized paper (Word or PDF) plus a separate cover letter with the title page, affiliations, brief biographies, and funding sources.
+  - Double-blind review; complete manuscript of no more than 50 double-spaced pages, with figures and tables at the end of the same file. A separate online appendix is allowed, and survey instruments not in the paper go in a separate anonymized attachment.
+  - Abstract of up to 150 words with no citations, plus key words; alphabetized reference list. The exact house style (numbered list, cited in the text as [9]) is required once a paper is accepted.
+  - Not stated on the page: submission fee, data/code policy, AI-use policy.
+- For the full workflow install `jmis-skills`.
+- Re-check the page and abstract limits, anonymization, and reference style.
 - Re-check the current open-science, data/code availability, and disclosure/ethics policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -77,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is there an IS contribution with managerial relevance at JMIS's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / length / blinding / open-science / data-code>
+[Official items to re-check] <email submission package / length / blinding / open-science / data-code>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

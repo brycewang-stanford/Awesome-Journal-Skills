@@ -16,19 +16,27 @@ and Anthology publication is free and open access.
 
 ## The live edition: ACL 2027
 
-ACL 2027 (65th edition, Kyoto, August 17-22, 2027) published its main-conference
-call on September 29, 2026 (re-verified 2026-11-23):
+ACL 2027 (65th edition, Kyoto, August 17-22, 2027) published its second
+main-conference call on December 10, 2026, now with every date (re-verified
+2026-12-27; all deadlines 11:59 pm UTC-12, AoE):
 
-| Milestone | Date (ACL 2027 call) |
+| Milestone | Date (ACL 2027 call and ARR dates page) |
 |---|---|
-| ARR January 2027 cycle submission | January 4, 2027 (AoE) |
-| Eligible packages | January 2027 cycle or any earlier cycle |
-| Commitment to ACL 2027 | TBA |
-| Acceptance notification / camera-ready | TBA |
+| ARR January 2027 cycle submission | January 4, 2027 |
+| Reviewer registration; service-contributor form and Responsible NLP checklist (48 h) | January 6, 2027 |
+| OpenReview profile with ORCID, every co-author | January 11, 2027 (1 week after submission) |
+| Reviews due | February 6, 2027 |
+| Author response | February 14-18, 2027 |
+| Reviews and meta-reviews available | March 9, 2027 |
+| Eligible packages | January 2027 cycle or an earlier one, with a meta-review at most 6 months old (ARR author guidelines): August 2026, October 2026, January 2027 |
+| **Commitment to ACL 2027** | **March 15, 2027** |
+| Acceptance notification | May 7, 2027 |
+| Withdrawal deadline / camera-ready | May 21, 2027 |
 | Tutorials · workshops · main conference | Aug 17 · Aug 18-19 · Aug 20-22, 2027 |
 
-ARR has not yet published the January 2027 cycle's review, response and
-meta-review dates, so the offsets below come from the previous edition.
+Only six days separate the meta-reviews from the commitment deadline, so agree the
+commit-or-revise rule before March 9. The commitment link was still "not available
+yet" on 2026-12-27.
 
 ## The 2026 rhythm as a worked anchor
 
@@ -49,22 +57,23 @@ ACL 2026 (64th edition, San Diego, July 2-7, 2026) drew from the ARR October
 The commitment table is the part authors get wrong, because it is set by ARR and not by
 the conference: a cycle can only commit to the venues ARR lists against it, so "I will
 aim for ACL" is a decision about *which month to submit to ARR*, often two or three
-cycles ahead. As published on `aclrollingreview.org/dates` (re-verified 2026-11-23):
+cycles ahead. As published on `aclrollingreview.org/dates` (re-verified 2026-12-27):
 
 | Venue | Final ARR submission | Commitment |
 |---|---|---|
 | EMNLP 2026 · AACL 2026 | May 25, 2026 | August 2, 2026 |
 | EACL 2027 | August 3, 2026 | October 11, 2026 |
 | NAACL 2027 · COLING 2027 | October 12, 2026 | December 23, 2026 |
-| **ACL 2027** (Kyoto, Aug 17-22, 2027) | **January 2027** (Jan 4 per the ACL 2027 call) | not yet posted |
+| **ACL 2027** (Kyoto, Aug 17-22, 2027) | **January 4, 2027** | **March 15, 2027** |
 
 Two things follow that a reader working from the 2026 anchor above would get wrong.
-**No 2026 cycle is a first-submission route to ACL 2027** — the October 12 slot, the
-last one on the 2026 calendar, commits to NAACL and COLING (its author response runs
-November 24-30, meta-reviews December 17, cycle end December 20). A package already
-reviewed in an earlier cycle can still be committed to ACL 2027, since the call accepts
-"the January 2027 cycle or an earlier cycle". And ARR lists no 2027 cycle rows yet, so
-a plan that needs the January cycle's author-response window cannot pin it yet.
+**January 4, 2027 is the last submission date that reaches ACL 2027**, so a January paper
+gets one shot: there is no later cycle for a resubmission loop at the same conference. A
+package reviewed in the August or October 2026 cycle can be committed to
+ACL 2027 without resubmitting, since the call accepts the January 2027 cycle "or an
+earlier ARR cycle"; resubmitting it in January and committing the old package are mutually
+exclusive while the cycle is active. ARR lists no cycle after January 2027 yet, so the next
+route for a missed deadline cannot be dated.
 
 Every date here is cycle-volatile, including the ones that are printed: re-read
 `aclrollingreview.org/dates` before committing a team to any of them.
@@ -76,8 +85,8 @@ Every date here is cycle-volatile, including the ones that are printed: re-read
   buys a free resubmission shot at the *same* conference if reviews go badly.
 - A cycle deadline you hit with a rushed paper is worse than the next cycle
   hit with a finished one — reviews persist and follow resubmissions.
-- Mind the response window inside the cycle (a few days, roughly five weeks
-  after submission): the team must be available then, not just at submission.
+- Mind the response window inside the cycle (a few days, roughly six weeks
+  after submission; February 14-18 in the January 2027 cycle): the team must be available then, not just at submission.
 
 ## Backward plan from a cycle deadline
 
@@ -102,8 +111,9 @@ cycle N reviews weak?
 ```
 
 Budget one loop into any plan that matters: the modal strong ACL paper today
-has seen two cycles. Skipping the revision note is a desk reject; a floor
-meta-review score forbids quick resubmission without wholesale revision.
+has seen two cycles. Skipping the revision note is a desk reject; a
+meta-review score of 1.5 bars the next cycle, and a score of 1 bars resubmission
+altogether.
 
 ## Post-decision branches
 

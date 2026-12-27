@@ -8,7 +8,8 @@ description: Use when drafting an ACL author response inside an ACL Rolling Revi
 Use this when ARR reviews land. The response is written inside the review cycle,
 *before* the meta-review is finalized — its primary reader is the area chair who
 will summarize your paper for whatever conference you later commit to. Reopen
-aclrollingreview.org/reviewing for the current cycle's exact window and rules.
+aclrollingreview.org/authors for the rules and aclrollingreview.org/dates for the window:
+in the January 2027 cycle, which feeds ACL 2027, it runs **February 14-18, 2027** (AoE).
 
 ## What the response can actually move
 
@@ -45,9 +46,15 @@ aclrollingreview.org/reviewing for the current cycle's exact window and rules.
 
 ## Rules of the response box
 
+Limits as published in the ARR author guidelines read on 2026-12-27 (that page says it is
+being updated for the sustainable-reviewing policy, so re-check when the window opens): one
+general response plus one response per review, at most 5K characters each, text only.
+**External links are a desk-reject offense.** Small new results are allowed only when a
+reviewer asked for them.
+
 - Stay anonymous: no names, lab hints, grant numbers, or identifying links.
-- Never claim results that are not in the submitted PDF, supplement, or
-  checklist; ARR reviewers can and do check.
+- Outside that exception, never claim results that are not in the submitted PDF,
+  supplement, or checklist; ARR reviewers can and do check.
 - Keep each reviewer reply skimmable — lead with the single sentence you want
   quoted in the meta-review.
 - If a review is deficient (template text, wrong paper, LLM-generated, hostile),
@@ -104,8 +111,11 @@ We thank Reviewer X. Main point first: [one-sentence resolution].
 5. **Day 5**: post early, not at the buzzer — reviewers who will engage in
    discussion tend to do it once, soon after your reply appears.
 
-## If the real answer is "withdraw and revise"
+## If the real answer is "revise and resubmit"
 
+- Do not withdraw the ARR submission to do this. Let the cycle finish, then resubmit with
+  the link and revision note: a paper withdrawn more than 48 hours after the submission
+  deadline must skip the next cycle, and withdrawal also blocks its earlier versions.
 - Skipping the response entirely is a signal too — reviewers note silence
   in discussion, and the package records it. A short, gracious reply that
   acknowledges the substantive points costs little and keeps the record

@@ -8,8 +8,9 @@ description: Use when targeting Trends in Food Science & Technology or deciding 
 ## Journal positioning
 
 Trends in Food Science & Technology is the Elsevier review and synthesis journal for food
-science and technology — critical reviews, trend analyses, and opinion that frame the
-state and direction of a field. Its defining expectation is **critical synthesis, not new
+science and technology, and an official journal of the International Union of Food Science and
+Technology (IUFoST) — critical reviews and commentaries that frame the state and direction of
+a field. Its defining expectation is **critical synthesis, not new
 primary data**: a comprehensive, evaluative account that integrates the existing literature,
 identifies what is settled and what is contested, and points to research gaps and emerging
 directions. A manuscript whose core contribution is original experimental results is the
@@ -37,8 +38,10 @@ guidelines. Before submitting, re-check the live Trends in Food Science & Techno
   framework or research agenda.
 - Systematic or scoping reviews and meta-analyses with a transparent, reproducible search
   and selection protocol.
-- Cross-cutting topics connecting food technology to health, sustainability, or regulation
-  when treated as a synthesis for a broad food-science readership.
+- Cross-cutting topics connecting food technology to nutrition and the health benefits of foods,
+  sustainability, or regulation when treated as a synthesis for a broad food-science readership.
+  Medical/health-orientated papers, plant science, agronomics, plant breeding, veterinary, and non-food applications
+  (drugs, cosmetics, pharmacology) are explicitly not considered.
 - Authoritative tutorials on a maturing technique only when they add critical evaluation, not
   a how-to manual.
 
@@ -48,8 +51,8 @@ guidelines. Before submitting, re-check the live Trends in Food Science & Techno
   balanced treatment of competing evidence rather than a one-sided narrative.
 - For systematic reviews/meta-analyses, the search strategy, databases, inclusion/exclusion
   criteria, and (where relevant) risk-of-bias assessment must be explicit and reproducible.
-- Claims about "trends" need evidence — citation patterns, technological trajectories, or
-  documented adoption — not assertion.
+- Claims about "trends" need evidence — technological trajectories or documented adoption —
+  not assertion. Bibliometric analysis papers are explicitly not considered.
 - The review must add analytical value: critical comparison, a new organizing framework,
   reconciliation of contradictions, and clearly stated research gaps.
 - Original experimental data are not the contribution; small confirmatory data, if present,
@@ -59,25 +62,34 @@ guidelines. Before submitting, re-check the live Trends in Food Science & Techno
 
 ## Structure & house style
 
-- Review/trend-article format with a clear conceptual architecture; re-check current article
-  types and length expectations on the live guide.
+- Accepted types are Reviews (including systematic reviews with a methods section),
+  Commentaries, Conference reports, and Letters to the Editor; give a review a clear conceptual
+  architecture and re-check types and length on the live guide.
 - The introduction must define the scope, justify why a review is needed now, and state the
   organizing question — not open with a primary-study rationale.
 - Use synthesis devices: comparison tables, framework figures, and timelines that integrate
   sources, rather than figures reporting the authors' own raw measurements.
 - A dedicated "future directions / research gaps" treatment is expected, with specific,
   actionable open questions.
-- Graphical abstract and highlights are expected; re-check current specifications on the live guide.
+- Highlights are required; the guide read for this profile does not ask for a graphical
+  abstract. Re-check current specifications on the live guide.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite the
   current Trends in Food Science & Technology page you checked.
-- Search the live site for "Trends in Food Science & Technology guide for authors" and follow the current Elsevier version.
-- Confirm that the manuscript type is a review/trend article and re-check accepted article types and length.
-- For systematic reviews, re-check whether a reporting standard (e.g., a PRISMA-style protocol) is expected.
-- Re-check graphical-abstract/highlights specifications and any pre-submission proposal/abstract step.
+- Official author guidelines: https://www.sciencedirect.com/journal/trends-in-food-science-and-technology/publish/guide-for-authors
+  (read 2026-12-27 as the archive snapshot of 2026-04-11; the publisher refuses automated reads).
+- Verified essentials, as of that snapshot:
+  - Reviews: at most 10,000 words, 7 tables/figures, and 100 references. Commentaries: at most
+    5,000 words, 5 tables/figures, and 50 references. Original research papers are not accepted.
+  - Abstract at most 250 words; 1-7 keywords; highlights of 3-5 bullets, up to 85 characters each.
+  - Single-anonymized review by at least two experts; no more than two corresponding authors.
+  - Data must be deposited and cited, or its absence explained (Elsevier Option C).
+  - Systematic reviews need a methods section, and following a protocol such as PRISMA is highly
+    recommended. Manuscripts that ignore the guide are returned without review.
+- Confirm that the manuscript type is one of the accepted types and re-check length.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure, and open-access terms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -88,7 +100,7 @@ guidelines. Before submitting, re-check the live Trends in Food Science & Techno
 - [ ] Any systematic review reports a transparent, reproducible search and selection protocol.
 - [ ] The review adds a framework, reconciliation, or comparison beyond cataloging sources.
 - [ ] A specific, actionable research-gaps / future-directions section is present.
-- [ ] Highlights and graphical abstract are prepared per the live guide.
+- [ ] Highlights are prepared, and word, table/figure, and reference caps are met.
 
 ## Common desk-reject triggers
 
@@ -96,6 +108,7 @@ guidelines. Before submitting, re-check the live Trends in Food Science & Techno
 - A "review" that merely lists and paraphrases studies without critical evaluation or a framework.
 - Narrow or outdated coverage, or heavy reliance on previous reviews instead of primary sources.
 - Systematic-review claims with an opaque or unreproducible search and selection process.
+- A bibliometric analysis, or a topic on the journal's excluded-subjects list.
 - A vague "future trends" narrative unsupported by evidence of the trajectory.
 - Scope mismatch: a topic too niche or too settled to warrant a broad-audience critical review.
 

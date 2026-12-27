@@ -48,6 +48,14 @@ confirmatory from exploratory findings and blunts the "you fished for that resul
 [Separate]     label confirmatory vs. exploratory results; do not present post-hoc as planned
 ```
 
+## AI use is part of the methods record (VIS 2027)
+
+If AI generated the software you present, the analysis pipeline, or any figure or video, VIS 2027
+requires that to be disclosed **at review**, with the detail in the supplemental materials and a
+mention in the paper when it is integral to the method. Archive the evidence as you go — model and
+version, prompts, agent files, chat logs — because the guidelines ask authors to consider sharing
+these (anonymized) or to say why they cannot.
+
 ## Provenance pinning
 
 ```text

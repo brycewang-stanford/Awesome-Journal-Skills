@@ -51,7 +51,8 @@ does not. Make the contrast explicit for a non-specialist instead of assuming sh
 - "Isn't this the same as your workshop paper?" Fix: clarify the archival delta and confirm no
   substantially similar work is under review elsewhere, satisfying the dual-submission rule.
 - "Citation looks AI-generated." Fix: verify every reference against a real source; AAAI policy bars
-  AI systems as citable scientific sources and hallucinated citations are a credibility risk.
+  AI systems as citable scientific sources, and the current AAAI-27 author policy names non-existent
+  references as a violation subject to sanctions.
 
 ## Worked vignette
 

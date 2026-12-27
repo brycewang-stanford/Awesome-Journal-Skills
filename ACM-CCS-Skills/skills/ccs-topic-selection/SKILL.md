@@ -16,7 +16,7 @@ committee. Decide venue by community and contribution type, never by prestige ra
   mechanism, or a measurement study — aimed at the cross-area SIGSAC community.
 - Route to IEEE S&P (Oakland) when the work suits that PC's taste for foundational or
   systematization framing and the November cycle fits your calendar better. An SoK or survey
-  must go elsewhere: the CCS 2026 call stated that CCS does not accept SoK or survey papers.
+  must go elsewhere: the CCS 2026 and CCS 2027 calls state that CCS does not accept SoK or survey papers.
 - Route to USENIX Security when the contribution is artifact-heavy systems security whose
   evidence lives in a runnable tool and open benchmark.
 - Route to NDSS when the core is network- and distributed-system security (protocols, DNS,
@@ -53,6 +53,7 @@ NDSS becomes plausible; foreground only the privacy harm to users, and PETS fits
   because reviewers grade each against a different evidence bar.
 - Confirm the result fits the 12-page ACM sigconf body; CCS bodies are dense, and a paper
   needing 30 pages of proofs may belong at a journal or a theory venue.
+- Pick one of the 10 CCS 2027 tracks early: it is frozen at the abstract deadline.
 - Scope drifts across cycles; scan the current CFP topic list and recent proceedings before
   final routing.
 

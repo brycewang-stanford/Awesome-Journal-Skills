@@ -1,16 +1,31 @@
 ---
 name: iccv-review-process
-description: Use when reasoning about ICCV's review pipeline and where authors have leverage, covering the March-to-June OpenReview timeline, the every-author-reviews contract and its 2025 desk-reject enforcement, the reviewer LLM prohibition, decision statistics at 24% acceptance, oral and Highlight tiers, and the post-decision Findings outlet.
+description: Use when reasoning about ICCV's review pipeline and where authors have leverage, covering the March-to-June OpenReview timeline, the all-authors reviewer commitment and the 2025 desk-reject enforcement, the reviewer confidentiality and LLM rules, decision statistics at 24% acceptance, oral and Highlight tiers, and the post-decision Findings outlet.
 ---
 
 # ICCV Review Process
 
-This models what happened to a paper inside the ICCV 2025 pipeline — the most
-recent completed cycle, verified 2026-07-08 — and what an author can and cannot
-influence at each stage. The 2027 chairs may restructure any of it (待核实 once
-the Hong Kong cycle posts its pages).
+This models the ICCV pipeline and what an author can and cannot influence at each
+stage. Dates and reviewer commitments are **ICCV 2027** (Call for Papers and Dates page,
+checked 2026-12-27); enforcement outcomes and statistics are **ICCV 2025**, the most
+recent completed cycle. The ICCV 2027 reviewer guidelines are not published yet.
 
-## Pipeline at a glance (2025 anchors)
+## ICCV 2027 pipeline (all AoE)
+
+```text
+Mar 4        paper enrollment closes
+Mar 11       paper due (fixed)
+Mar 18       supplementary materials due
+Mar–May      assignment and reviewing; authors review when invited
+May 5        reviews released to authors
+May 5–12     rebuttal period
+May–Jun      reviewer/AC discussion and meta-review
+Jun 9        final decisions
+Jul 9        camera-ready due
+Oct 3–7      conference, Hong Kong (workshops 3–4, main conference 5–7)
+```
+
+## ICCV 2025 pipeline, for comparison
 
 ```text
 Mar 3        registration closes (abstract, authors, profiles)
@@ -25,8 +40,10 @@ Oct 19–23    conference, Honolulu (workshops 19–20, main program 21–23)
 ```
 
 Between March and May the same lab members are usually on both sides of the
-table, because ICCV 2025 required **every author** to review unless exempted
-(exemptions covered people new to or outside the vision community). Model your
+table. ICCV 2027 authors all commit to serve as reviewers, ACs or SACs **when invited by
+the program chairs**, with exceptions only for truly exceptional circumstances approved in
+advance; ICCV 2025 required **every author** to review unless exempted (exemptions covered
+people new to or outside the vision community). Model your
 own reviewers accordingly: they are authors from the same submission wave, mostly
 competent, uniformly overloaded, and reading your paper between their own
 rebuttal-week anxieties.
@@ -49,14 +66,21 @@ coauthor who "will get to the reviews later" as a risk to every paper you share.
 
 ## The LLM line
 
-Reviewers were prohibited from using LLMs to write reviews — locally or via API —
-and LLM-written reviews were named in the irresponsible-behavior list. For you as
+**ICCV 2027 (call):** reviewers and chairs must not upload any submission, or any part of
+one, to a computing or AI service that saves the content or trains on it. The conference
+itself **will use LLMs in selected parts** of the conference and reviewing process, only
+through services that do not keep submissions beyond the review period or train on them.
+The call does not say whether a reviewer may draft a review with an LLM; wait for the 2027
+reviewer guidelines and assume the 2025 ban until then.
+
+**ICCV 2025:** reviewers were prohibited from using LLMs to write reviews — locally or via
+API — and LLM-written reviews were named in the irresponsible-behavior list. For you as
 an author this cuts two ways:
 
 | Side | Rule | Practical move |
 |---|---|---|
 | Your duty as reviewer-author | No LLM-drafted reviews; no feeding substantial paper content to models | Write reviews yourself; a violation risks your own submissions |
-| Your paper receiving reviews | An LLM-flavored review (generic praise, hallucinated citations, wrong paper details) is a policy violation by the reviewer | Document the evidence and flag it through the official channel (confidential comment / chairs contact), never in the public rebuttal's tone |
+| Your paper receiving reviews | An LLM-flavored review (generic praise, hallucinated citations, wrong paper details) was a policy violation by the reviewer in 2025; check the 2027 rule first | Document the evidence and flag it through the official channel (confidential comment / chairs contact), never in the public rebuttal's tone |
 
 ## What the decision distribution looked like
 
@@ -101,9 +125,9 @@ and the official confidential channels are the entire authorized surface.
 
 ## Reverify each cycle
 
-- Whether every-author enrollment, the exemption categories, and desk-reject
-  enforcement carry into 2027.
-- The rebuttal window's existence and length.
+- The ICCV 2027 reviewer guidelines (404 on 2026-12-27): duty penalties, desk-reject
+  enforcement, and the reviewer LLM rule.
+- The rebuttal length and format (the May 5–12 window is published).
 - Tier definitions (oral/Highlight ratios move with program capacity).
 - Whether Findings runs again, and its relationship to dual-submission rules.
 

@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: empirical NLP, language model evaluation, generation, information extraction, multilingual NLP, and applied language systems.
 - Distinctive fingerprint for reviewer calibration: empirical, language, model, evaluation, generation, information, extraction, multilingual, applied, venue-specific, contribution, flagship, emnlp.
-- Official anchor domain: 2026.emnlp.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domains: 2027.emnlp.org (next edition) and 2026.emnlp.org (latest published call). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,12 +43,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   for-computational-linguistics` (ACL), `north-american-chapter-of-the-association-for-
   computational-linguistics` (NAACL), `european-chapter-of-the-association-for-computational-
   linguistics` (EACL). Break ties by contribution type, evidence shape, reviewer community,
-  and the current official CFP from 2026.emnlp.org.
+  and the current official CFP from 2027.emnlp.org once it is out.
 
 ## EMNLP-specific routing detail
 
 - Prefer EMNLP when the paper is empirical NLP with strong modeling, experiments, datasets, evaluation, or analysis for language processing tasks.
-- Route natural-language learning theory or structured learning focus to CoNLL, resources/evaluation to LREC-COLING, and generation-specific work to INLG when those communities are primary.
+- Route theoretically, cognitively or scientifically motivated language modeling to CoNLL, resources/evaluation to LREC or COLING, and generation-specific work to INLG when those communities are primary.
 - EMNLP evidence should include baselines, data documentation, evaluation design, robustness/error analysis, language coverage, and limits of model behavior.
 
 ## Method & evidence bar
@@ -69,9 +69,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://2026.emnlp.org/
+- Official call: https://2026.emnlp.org/calls/main_conference_papers/ (EMNLP 2026, the latest published call; source map of the EMNLP depth pack, verified 2026-12-27). The EMNLP 2027 page, https://2027.emnlp.org/calls/main_conference_papers/, says the call "will be announced soon".
+- Verified essentials, as of that date:
+  - EMNLP 2027 is set for November 2-7, 2027 (Barceló Maya Riviera); its site gives April 5, 2027 as the ACL Rolling Review (ARR) submission deadline and lists every later date as TBA.
+  - Main-conference papers are submitted to ARR (https://aclrollingreview.org/cfp) on OpenReview and then committed to EMNLP; there is no separate conference submission portal for them.
+  - ARR format: ACL template, 8 content pages (long) or 4 (short), unlimited references, mandatory Limitations section outside the page count, double-blind, no anonymity period, Responsible NLP checklist. EMNLP 2026 gave accepted papers one extra content page.
+  - Since October 2026 ARR guarantees review only to submissions that name a qualified service contributor; the others enter a lottery (https://aclrollingreview.org/sustainable-reviewing-2026).
+- For the full workflow install `emnlp-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: ARR/START/ACL Rolling Review or the current ACL-family submission portal, plus ACLPUB formatting when applicable.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

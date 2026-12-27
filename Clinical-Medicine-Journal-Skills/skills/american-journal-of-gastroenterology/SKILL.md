@@ -36,7 +36,7 @@ The American Journal of Gastroenterology ("the Red Journal") is the flagship jou
 
 ## Structure & house style
 
-- ACG/Wolters Kluwer format with a structured abstract and, where required, a "Study Highlights" / what-is-known/what-is-new summary; re-check current article types and limits on the live guide.
+- ACG/Wolters Kluwer format with a structured abstract and, for original research Articles, a "Study Highlights" section (What Is Known / What Is New Here); re-check current article types and limits on the live guide.
 - The introduction frames a focused, practice-relevant clinical question; the discussion states the management or guideline implication plainly for practicing GI clinicians.
 - Tables/figures follow journal statistical-reporting standards; a CONSORT/STROBE/PRISMA flow diagram is expected where applicable.
 - Supplements carry the protocol, full statistical methods, and additional analyses.
@@ -44,7 +44,12 @@ The American Journal of Gastroenterology ("the Red Journal") is the flagship jou
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and ACG anchors, then cite the current American Journal of Gastroenterology page you checked.
-- Search the live site for "American Journal of Gastroenterology instructions for authors" and follow the current ACG version.
+- Official author guidelines: https://edmgr.ovid.com/ajg/accounts/ifauth.htm (the journal's Editorial Manager instructions; live page refused automated reading on 2026-12-27). The points below come from an archive snapshot of 2023-07-03, so confirm each on the live page. Journal home: https://journals.lww.com/ajg/pages/default.aspx
+- Verified essentials, as of that snapshot:
+  - Article (original research): in general up to 3,000 words excluding abstract, references, and tables (guidance; the editors set no hard page or word limit); structured abstract of up to 250 words (Objectives, Methods, Results, Conclusions). Brief Communication: 1,000 words, 100-word abstract, 15 references, 3 display items.
+  - Study Highlights (What Is Known / What Is New Here) are required for original research Articles only; case reports are no longer considered as correspondence.
+  - No submission, page, or publication fees; optional charge for color in print; open access carries an APC.
+- First submissions are format-free (Word or PDF, all in one file); journal formatting applies from the first revision: https://gi.org/ajg-hassle-free-submissions/ (read 2026-12-27).
 - Re-check article types, word/reference/table limits, structured-abstract and Study Highlights format, and statistical-reporting requirements.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/STARD), data-sharing statement, and protocol/SAP submission.
 - Re-check IRB/ethics and consent, ICMJE authorship and conflict-of-interest disclosure, funding, and AI-use disclosure.

@@ -3,7 +3,7 @@
 
 <a href="../English-SocialScience-Journal-Skills/skills/organization-studies/"><img src="../assets/covers/organization-studies.png" alt="Organization Studies cover" width="150" align="right"></a>
 
-> Publishes theoretical and empirical research on organizations, organizing, and the social and economic relevance of organization studies.
+> Publishes theory-driven empirical research on organizations, organizing, and the social and economic relevance of organization studies.
 
 | At a glance | |
 |---|---|
@@ -12,9 +12,9 @@
 | **Founded** | 1980 |
 | **ISSN** | 0170-8406 (print) · 1741-3044 (online) |
 | **Frequency** | Monthly |
-| **Standing** | FT50 |
+| **Standing** | Removed from the FT50 in the April 2026 list update (listed until then) |
 | **Official** | [journals.sagepub.com](https://journals.sagepub.com/home/OSS) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`organization-studies`](../English-SocialScience-Journal-Skills/skills/organization-studies/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

@@ -28,7 +28,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat SIGIR as a information retrieval flagship venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
+- Reviewer lens: Treat SIGIR as an information retrieval flagship venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: information retrieval, search, ranking, recommendation, evaluation, conversational search, and retrieval-augmented systems.
 - Distinctive fingerprint for reviewer calibration: information, retrieval, search, ranking, recommendation, evaluation, conversational, retrieval-augmented, venue-specific, contribution, flagship, sigir.
@@ -49,25 +49,33 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use task-appropriate baselines, multiple datasets or languages when the claim is broad, and error analysis that explains model behavior.
-- For LLM work, control for data leakage, prompt sensitivity, evaluation contamination, and human-evaluation reliability.
-- For resources, document annotation, licensing, demographics, quality control, and intended use.
+- Compare against tuned, current retrieval or recommendation baselines on established test collections or interaction logs, and report rank-based metrics with significance tests across queries or users.
+- When a foundation model is involved, show that the retrieval or access problem drives the work: the SIGIR 2027 call does not want general model papers that are only evaluated on IR benchmarks. Check for test-collection leakage, and validate LLM relevance judgments against human ones.
+- For retrieval-augmented, conversational, or agentic systems, measure retrieval quality and groundedness separately from the fluency of the answer, and report cost or latency when efficiency is part of the claim.
+- For new test collections, document the corpus, topics or queries, pooling, assessor instructions and agreement, and licensing.
 - For SIGIR, the evidence must support the venue-specific signature: an IR paper with strong ranking baselines, test collections, and measurement validity.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- State the language phenomenon, task, or system behavior before the model name.
-- Connect examples to measured errors; reviewers dislike anecdotal examples presented as evidence.
+- State the information need, task, and collection before the model name.
+- Back example queries with per-query or per-topic analysis that shows where ranking improves and where it fails.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://sigir.org/
+- Official call: https://sigir2027.org/pages/submit-full.html (read 2026-12-27); series home: https://sigir.org/
+- Verified essentials, as of 2026-12-27:
+  - SIGIR 2027 (50th, San Jose, July 2027) full papers: abstract January 14, 2027, paper January 21, 2027 (AoE).
+  - At most 9 pages in two-column ACM `sigconf`, counting figures, tables, proofs, appendices and acknowledgements; references and any required generative-AI disclosure are not counted. CCS concepts and keywords are required.
+  - Short papers: 4 pages plus references, abstract January 30, paper February 4, 2027.
+  - Full, short, Reproducibility and Replicability, and Perspectives papers are double-anonymous; Resource, Demonstration and Industry papers are single-anonymous. Each full paper must nominate one qualified author as a reviewer. The author list freezes at abstract submission and every author needs a complete OpenReview profile. Generative AI used to create content is disclosed in a dedicated section (https://sigir2027.org/pages/policies.html).
+  - The full-paper call mentions no rebuttal phase. Industry papers (up to 10 pages excluding references) are also due as abstracts January 14 and papers January 21, 2027.
+- For the full workflow install `sigir-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: OpenReview for SIGIR 2027 full and short papers; EasyChair for the Resource, Demonstration, Reproducibility and Replicability, Perspectives, and Industry tracks. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -81,15 +89,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Evaluation that is only a prompt table or cherry-picked generation examples.
-- Missing dataset documentation, licensing, or annotation reliability.
-- Claims of general language understanding from narrow English-only benchmarks.
+- Gains over weak or untuned ranking baselines, or average improvements with no significance test.
+- A general language-model paper that only uses IR benchmarks as its test bed.
+- A new test collection without documented relevance judgments, assessor agreement, or licensing.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving SIGIR reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses SIGIR's bar, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `european-chapter-of-the-association-for-computational-linguistics`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses SIGIR's bar, compare against `european-conference-on-information-retrieval` / `acm-international-conference-on-information-and-knowledge-management` / `acm-international-conference-on-web-search-and-data-mining` / `acm-sigir-conference-on-human-information-interaction-and-retrieval`, and `conference-on-empirical-methods-in-natural-language-processing` when the contribution is a language method. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

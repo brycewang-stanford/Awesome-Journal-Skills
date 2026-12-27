@@ -7,16 +7,16 @@ description: Use when targeting MIS Quarterly (MISQ) or deciding whether an info
 
 ## Journal positioning
 
-MIS Quarterly is the premier journal of the information-systems discipline and a member of the AIS Senior Scholars' Basket of eight. It publishes research that contributes to knowledge and theory about the development, use, management, and impact of information systems, across the field's major traditions — behavioral, design-science, and economics-of-IS. The defining test is an *IS contribution*: a paper must advance IS theory or knowledge, not merely apply a method. A pure machine-learning benchmark with no IS-theoretic contribution does not fit. The readership is the global IS research community.
+MIS Quarterly is the premier journal of the information-systems discipline and one of the eleven journals on the AIS Senior Scholars' List of Premier Journals (the former "Basket of eight", expanded in 2023; https://aisnet.org/research/seniorscholarsbasket/, read 2026-12-27). It publishes research that contributes to knowledge and theory about the development, use, management, and impact of information systems, across the field's main research traditions — behavioral, design-science, economics-of-IS, and organizational. The defining test is an *IS contribution*: a paper must advance IS theory or knowledge, not merely apply a method. A pure machine-learning benchmark with no IS-theoretic contribution does not fit. The readership is the global IS research community.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the MISQ / AIS site and the editorial submission system.
 
 ## When to trigger
 
-- The author names MISQ (or the AIS Senior Scholars' Basket) as the target venue.
+- The author names MISQ (or the AIS Senior Scholars' List) as the target venue.
 - A behavioral, design-science, or economics-of-IS paper needs the field's flagship home.
 - An analytics or ML paper using IS data needs re-framing around an IS theoretical contribution — or re-routing if there is none.
-- The author needs MISQ's desk-reject risks and a credible Basket / INFORMS alternative list before submitting.
+- The author needs MISQ's desk-reject risks and a credible AIS-list / INFORMS alternative list before submitting.
 
 ## Scope & topic fit
 
@@ -35,16 +35,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The front end frames an IS problem and an explicit theoretical or design contribution; the "so what for IS" is answered early.
-- Theory development is substantial; methods are transparent; appendices carry instruments, proofs, or design details.
+- Theory development is substantial; methods are transparent; appendices carry instruments, proofs, or design details but count toward the page cap, and supplementary material outside it is discouraged and not reviewed.
 - MISQ values writing quality and a clear arc from theory to evidence to contribution.
 - The discussion states contributions to IS theory and to practice, with boundary conditions.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "MIS Quarterly submission guidelines / author guidelines / editorial statements" and follow the current version, including any research-genre statements (e.g., design science, theory development).
-- Re-check word/length limits, abstract/structured-abstract format, anonymization for double-blind review, and reference style.
-- Re-check the current open-science, data/code availability, and AI-use disclosure policies.
+- Official author guidelines: https://misq.umn.edu/pages/submission_guidelines (the live page refuses automated reads; checked 2026-11-24 as recorded in the depth pack's source map, and again 2026-12-27 against an archive snapshot of 2026-12-16; fee and transparency rules from https://misq.umn.edu/pages/publication_policies).
+- Verified essentials, as of that date:
+  - Page caps count everything (text, tables, figures, references, appendices), and over-length papers are returned: Research Article 55, Research Note 30, Methods Article 55, Theory Development 55, Theory-Generative Research Synthesis 65, Issues and Opinions 30; Research Commentary 30, by invitation.
+  - Double-anonymous review; first page carries title, abstract and 5-10 keywords; APA 7th edition; Times New Roman 12-point, double-spaced.
+  - A Transparency Commitment is uploaded at submission; final acceptance depends on review of the transparency materials.
+  - Submit through ScholarOne; no submission fee.
+- For the full workflow install `misq-skills`.
+- Not found on the pages read: an abstract word limit and a MISQ-specific generative-AI policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics + genre: behavioral/DSR/econ-of-IS>
 [Method/evidence] <is there a genuine IS contribution at MISQ's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / genre statement / blinding / open-science / data-code>
+[Official items to re-check] <submission category and page cap / blinding / Transparency Commitment / data-code>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

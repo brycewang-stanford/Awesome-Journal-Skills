@@ -1,6 +1,6 @@
 ---
 name: govern-writing-style
-description: Use when drafting or polishing a Governance: An International Journal of Policy, Administration, and Institutions manuscript so it reads for a comparative/international public-administration and political-science audience, front-loads the contribution, and fits the caps (≤ 9,000 words excluding citations; ~150-word abstract). Tightens prose and framing; it does not invent content.
+description: "Use when drafting or polishing a Governance: An International Journal of Policy, Administration, and Institutions manuscript so it reads for a comparative/international public-administration and political-science audience, front-loads the contribution, and fits the caps (≤ 9,000 words excluding citations; ~150-word abstract). Tightens prose and framing; it does not invent content."
 ---
 
 # Writing Style (govern-writing-style)

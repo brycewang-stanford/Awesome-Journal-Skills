@@ -12,9 +12,9 @@
 | **Founded** | 1977 |
 | **ISSN** | 0378-4266 (print) · 1872-6372 (online) |
 | **Frequency** | Monthly |
-| **Standing** | SSCI |
+| **Standing** | SSCI (2025 list) |
 | **Official** | [sciencedirect.com](https://www.sciencedirect.com/journal/journal-of-banking-and-finance) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-banking-and-finance`](../English-SocialScience-Journal-Skills/skills/journal-of-banking-and-finance/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

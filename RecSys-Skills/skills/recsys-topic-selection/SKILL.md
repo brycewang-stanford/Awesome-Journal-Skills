@@ -40,9 +40,13 @@ audience.
 
 ## Which RecSys track
 
-- Main long paper: a rounded recommendation contribution with offline (and ideally online)
+Only the 2027 Main Track call is published (read 2026-12-27: abstract April 1, paper April 8, 2027,
+AoE). The other tracks below are as RecSys 2026 ran them; confirm that 2027 repeats them.
+
+- Main long paper (8 pages): a rounded recommendation contribution with offline (and ideally online)
   evidence.
-- Main short / Past-Present-Future: one focused finding, or a reflective/forward-looking position.
+- Main short paper (4 pages): one focused contribution — a novel idea, a targeted finding, or a
+  negative result. The 2026 Past-Present-Future type is not in the 2027 Main Track call.
 - Reproducibility: repeating, refuting, or re-scoping prior results; a dataset or framework.
 - Industry: a deployed system with production constraints and live evidence.
 - Resource / Dataset: a community dataset or software resource with build methodology.
@@ -61,15 +65,16 @@ published rankers, and the Reproducibility track becomes the right home.
   protocol, or the deployment claim. If none exists, the RecSys framing does not.
 - Confirm the evidence can meet the venue's evaluation bar (tuned baselines, leakage-aware split,
   reported variance) — decoration-only benchmarks are a quiet fit failure here.
-- Topic emphasis and the track lineup drift between cycles (2026 dropped LBR, added R&P Notes);
-  scan the current CFP before final routing.
+- Topic emphasis and the track lineup drift between cycles (2026 dropped LBR and added R&P Notes and
+  Past-Present-Future papers; the 2027 Main Track lists only long and short papers); scan the
+  current CFP before final routing.
 
 ## Output format
 
 ```text
 [Fit] strong RecSys / possible RecSys / better elsewhere
 [Best venue] RecSys / SIGIR / KDD / WSDM / TheWebConf / UAI / CHI / ML venue / other
-[RecSys track] main-long / main-short / past-present-future / reproducibility / industry / resource
+[RecSys track] main-long / main-short / reproducibility / industry / resource
 [Contribution sentence] <one sentence>
 [Top rejection risk] <novelty / evaluation validity / scope / fit>
 [Next action] <experiment, framing, or venue switch>

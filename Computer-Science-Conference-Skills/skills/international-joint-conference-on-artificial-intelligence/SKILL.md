@@ -75,9 +75,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.ijcai.org/
+- Official call: https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/ (facts below from the `ijcai-skills` source map, verified 2026-11-23; dates and submission site re-read 2026-12-27). Series page: https://www.ijcai.org/
+- **IJCAI 2027:** 36th edition, Kyoto, August 7-13, 2027, with a satellite event in Hengqin, August 15-17. Abstract January 4, 2027; full paper with appendix January 11, 2027 (AoE).
+- **Length:** 7 body pages including figures and tables, plus up to 2 pages of references; overlength papers are rejected without review.
+- **Review:** double-blind, two phases; weak Phase 1 papers are summarily rejected without an author response. Each main-track submission designates one qualified author as reciprocal reviewer, unless an exemption applies; at most 8 submissions per author; ORCID required.
+- **Fee:** USD 100 per submission unless none of its authors appears on another IJCAI 2027 submission. AI may polish text the authors wrote but not generate the initial text; AI-assisted results, experiments, or analysis must be labelled and described in a Use of AI statement.
+- For the full workflow install `ijcai-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: ChairingTool for 2027, with a separate site for the main track and each special track, linked from https://2027.ijcai.org/ijcai-2027-submission-process/.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

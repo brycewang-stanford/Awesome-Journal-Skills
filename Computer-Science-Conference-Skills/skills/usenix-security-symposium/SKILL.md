@@ -68,9 +68,16 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.usenix.org/conferences/byname/108
+- Official call: https://www.usenix.org/conference/usenixsecurity27/call-for-papers (USENIX Security '27, Denver, August 11-13, 2027; call re-read 2026-12-27).
+- Verified for USENIX Security '27:
+  - Two cycles; Cycle 1 has closed. **Cycle 2: mandatory registration January 19, paper January 26, artifacts January 29, 2027** (AoE). Papers rejected in '27 Cycle 1 may not go to Cycle 2.
+  - Main body up to 13 pages, excluding references and appendices; camera-ready at most 20 pages in total. Double-blind; at most 7 papers per author per cycle.
+  - An **"Open Science" appendix is mandatory**, describing the artifacts and how to access them through anonymous links, or explaining why they cannot be provided. The ethics appendix is strongly encouraged but no longer mandatory.
+  - Every submission must state in the HotCRP form how AI tools were used, if at all.
+  - Outcomes are accept, accept on shepherd approval, or reject; there is no major revision. Replication submissions are not accepted in '27.
+- For the full workflow install `usenix-security-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current security-conference CFP, ethics/disclosure policy, artifact policy, and submission system.
+- Confirm the review workflow and portal: HotCRP, one site per cycle; every author needs an ORCID in the HotCRP profile and must confirm the submission terms.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

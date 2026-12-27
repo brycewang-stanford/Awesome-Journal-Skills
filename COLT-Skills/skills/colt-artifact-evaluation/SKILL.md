@@ -7,7 +7,7 @@ description: Use when deciding what evidence package a COLT (Conference on Learn
 
 First, the honest framing: **COLT has no artifact-evaluation track, no artifact
 badges, and no code-submission requirement.** Nothing of the kind appears in the COLT
-2026 or COLT 2027 Call for Papers or conference pages (2027 call checked 2026-11-23). Do not import
+2026 or COLT 2027 Call for Papers or conference pages (2027 call checked 2026-12-27). Do not import
 NeurIPS/ICML-style artifact checklists into a COLT plan; they answer questions this
 venue does not ask. What replaces artifact review at COLT is the referee's line-by-line
 reading of your proofs — so this skill treats the proof appendix as the artifact and

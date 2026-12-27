@@ -1,6 +1,6 @@
 ---
 name: progress-in-energy-and-combustion-science
-description: Use when targeting Progress in Energy and Combustion Science or deciding whether an energy/combustion review manuscript fits this venue. Encodes the journal's review-only fit, the critical-synthesis-and-authority bar, comprehensiveness rigor, house style, the review-vs-primary-research routing, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Progress in Energy and Combustion Science or deciding whether an energy/combustion review manuscript fits this venue. Encodes the journal's review-only, invitation-only fit and proposal route, the critical-synthesis-and-authority bar, comprehensiveness rigor, house style, the review-vs-primary-research routing, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Progress in Energy and Combustion Science (progress-in-energy-and-combustion-science)
@@ -11,7 +11,9 @@ Progress in Energy and Combustion Science (Elsevier) is a **review journal**: it
 publishes authoritative, comprehensive, critical reviews in energy and combustion
 science, not primary research. Its articles are long, scholarly syntheses that map a
 field, weigh conflicting evidence, expose open problems, and set the agenda for future
-work — frequently invited or proposed in advance. The single most common misfit is a
+work. Reviews are **by invitation of the editors only**; authors with an idea submit a
+proposal form first, not a manuscript. The journal is affiliated with The Combustion
+Institute. The single most common misfit is a
 primary-research manuscript (new experiments or one model) submitted as if it were a
 review; another is a shallow literature survey that catalogs papers without critical
 judgment. A submission succeeds only if its authors can credibly claim field-level
@@ -36,11 +38,16 @@ the Elsevier site and any pre-submission/proposal expectations.
 - Combustion science: chemical kinetics and mechanisms, turbulent and laminar
   combustion, ignition, pollutant formation, soot, and combustion diagnostics.
 - Energy conversion and utilization: fuels (conventional, bio-, hydrogen, e-fuels),
-  engines, gas turbines, and combustion-based power systems.
+  engines, gas turbines, and combustion-based power systems; the current scope also names
+  electrochemistry, thermal-fluid energy systems, storage, and electrification of
+  thermally driven processes.
 - Fundamentals bridging chemistry, transport, and thermodynamics as they govern energy
   and combustion processes.
 - Emerging energy-and-combustion topics where a critical state-of-the-field synthesis
   is timely and absent from the literature.
+- Not the target, per the journal's own scope: work belonging to journals focused on
+  electronics, electrical systems, material science, medical applications, engineering
+  structures, policy, geological science, or market design.
 - Cross-cutting reviews that integrate modeling, experiment, and diagnostics into a
   coherent, judgment-bearing picture.
 
@@ -60,8 +67,8 @@ the Elsevier site and any pre-submission/proposal expectations.
 ## Structure & house style
 
 - Long-form review structure: a framing introduction, a logically organized body that
-  builds an argument across sub-topics, and a forward-looking outlook — re-check
-  current article-type and length expectations on the live guide.
+  builds an argument across sub-topics, and a forward-looking outlook. The only other
+  format is a short Perspective, also by invitation.
 - The scope and boundaries of the review must be stated explicitly and defended; the
   narrative must have a thesis, not just coverage.
 - Comparative tables and synthesis figures are central; original schematics that
@@ -74,10 +81,22 @@ the Elsevier site and any pre-submission/proposal expectations.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite
   the current Progress in Energy and Combustion Science Guide for Authors page you checked.
-- Search the live site for "Progress in Energy and Combustion Science guide for authors"
-  and follow the current Elsevier/Editorial Manager version.
-- Re-check whether a pre-submission proposal or invitation is expected and the article
-  types and length expectations for reviews.
+- Official author guidelines:
+  https://www.sciencedirect.com/journal/progress-in-energy-and-combustion-science/publish/guide-for-authors
+  (ScienceDirect refuses automated reading; checked 2026-12-27 through an archive snapshot of
+  the guide dated 2024-02-22 and one of the journal homepage dated 2026-10-17).
+- Verified essentials, with the date of each source:
+  - Invitation only: complete the proposal form and submit it in Editorial Manager; the
+    editors then invite the full review (homepage, 2026-10-17). The form asks for a
+    one-page abstract, timeliness against existing reviews, twenty key papers, a table of
+    contents, and each author's record:
+    https://legacyfileshare.elsevier.com/em/jpecs-review-proposal.pdf (file dated 2024-08-29).
+  - Length: typically less than 80 pages (homepage, 2026-10-17). The older 2024 guide and
+    form said typically 100 manuscript pages or less excluding references, and that papers
+    should not exceed 150 pages and 300 references under almost all circumstances; plan to
+    the newer figure and ask the editor if you need more.
+  - From the 2024-02-22 guide, so re-check: single-anonymized review; compulsory author
+    contribution statement (200 words in total); no page charges.
 - Confirm figure-permission/reuse requirements, since reviews reproduce or adapt
   published figures.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure
@@ -92,10 +111,11 @@ the Elsevier site and any pre-submission/proposal expectations.
 - [ ] Conflicting results are covered and weighed against evidence, not omitted.
 - [ ] The outlook articulates what is established, contested, and open, with a forward agenda.
 - [ ] Synthesis tables/figures integrate the literature rather than reproducing single studies.
-- [ ] Any pre-submission/proposal expectation and figure-reuse permissions are addressed.
+- [ ] The proposal form has been accepted and an invitation issued, and figure-reuse permissions are addressed.
 
 ## Common desk-reject triggers
 
+- Full manuscript submitted directly, without a proposal and an invitation.
 - Primary-research manuscript (new experiments/one model) dressed as a review.
 - Shallow literature survey that lists studies without critical comparison or judgment.
 - Narrow scope or self-citation-heavy treatment that does not reflect field authority.

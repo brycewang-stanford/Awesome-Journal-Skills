@@ -42,12 +42,11 @@ KGs that cannot ship. The venue-honest pattern:
 ## GenAI disclosure as a reproducibility document
 
 CIKM 2026's mandatory GenAI Usage Disclosure covers code and data, not just prose
-(source map, 2026-07-08). Treat it as part of the methods record: if evaluation
+(source map, re-verified 2026-12-27). Treat it as part of the methods record: if evaluation
 scripts, synthetic data, prompts, or labels were generated with AI assistance, the
 disclosure plus the artifact should together let a reader judge what that implies
 for the result. A disclosure that says "AI used for coding" while the artifact
-contains unexplained generated labels is an inconsistency automated compliance
-checks — which the conference reserves — or reviewers can catch.
+contains unexplained generated labels is an inconsistency reviewers can catch.
 
 ## Environment capture
 

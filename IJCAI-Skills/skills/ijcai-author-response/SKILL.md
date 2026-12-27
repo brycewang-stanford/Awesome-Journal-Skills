@@ -16,7 +16,13 @@ response template before drafting; rebuttal rules are cycle-specific.
   disagreement without a decision-relevant correction.
 - Keep the public PDF response short. IJCAI-ECAI 2026 limited ordinary responses to one
   page using the official response template; IJCAI 2027 (response window March 30 - April 2,
-  2027) has not yet published its response FAQ, so confirm the length and format then.
+  2027, 23:59 AoE) had not published a response FAQ on 2026-12-27, so confirm the length and
+  format then. The CFP says only that responses should be concise and are visible to ACs,
+  SPCs and PCs.
+- The response phase exists for the main track only. All four IJCAI 2027 special tracks state
+  that there is no rebuttal.
+- The bans below and the confidential box come from the 2026 FAQ; treat them as the safe
+  default for 2027 until its own rules appear.
 - Do not upload new code, new links, new experiments, or new results. Clarifying figures or
   examples are acceptable only when they explain material already in the submission.
 - Use the confidential box only for unethical-review concerns; it is not visible to ordinary
@@ -33,7 +39,7 @@ response template before drafting; rebuttal rules are cycle-specific.
 
 ## Triage table: respond or stay silent
 
-The one-page budget forces ruthless selection. The response is not a dialogue, and phase-1
+The one-page budget (2026 rule; 2027 length not yet published) forces ruthless selection. The response is not a dialogue, and phase-1
 summary-reject papers usually get no response, so reserve the page for decision-changing items.
 
 | Reviewer point | Respond? | How |

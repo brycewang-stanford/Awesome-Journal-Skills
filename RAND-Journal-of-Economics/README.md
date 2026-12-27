@@ -8,13 +8,13 @@
 | At a glance | |
 |---|---|
 | **Field** | Industrial organization |
-| **Publisher** | Wiley-Blackwell (for the RAND Corporation) |
-| **Founded** | 1970 |
+| **Publisher** | Wiley (for the RAND Corporation) |
+| **Founded** | 1970 (as *The Bell Journal of Economics and Management Science*) |
 | **ISSN** | 0741-6261 (print) · 1756-2171 (online) |
 | **Frequency** | Quarterly |
 | **Standing** | SSCI |
 | **Official** | [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/journal/17562171) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`rand-journal-of-economics`](../English-SocialScience-Journal-Skills/skills/rand-journal-of-economics/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

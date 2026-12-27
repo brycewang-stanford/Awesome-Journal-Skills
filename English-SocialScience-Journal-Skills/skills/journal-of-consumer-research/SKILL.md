@@ -7,7 +7,7 @@ description: Use when targeting Journal of Consumer Research (JCR) or deciding w
 
 ## Journal positioning
 
-JCR is the premier interdisciplinary outlet for consumer-behavior research and an FT50 venue. It publishes work that builds a theory of consumption, drawing on psychology, sociology, economics, anthropology, and other lenses, judged on the depth and generality of the theoretical contribution. The signature JCR paper offers multi-study process evidence for a consumer-behavior theory — establishing an effect, demonstrating the underlying process (mediation), and bounding it (moderation). Readership is the interdisciplinary consumer-research community across business schools and the social sciences.
+JCR is the premier interdisciplinary outlet for consumer-behavior research and an FT50 venue. It publishes work that builds a theory of consumption, drawing on psychology, sociology, economics, anthropology, and other lenses, judged on the depth and generality of the theoretical contribution. A common experimental JCR paper offers multi-study process evidence for a consumer-behavior theory — establishing an effect, demonstrating the underlying process (mediation), and bounding it (moderation). Readership is the interdisciplinary consumer-research community across business schools and the social sciences.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JCR / Oxford University Press site and the submission system.
 
@@ -22,7 +22,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Substantive consumer phenomena explained by a portable theory: judgment, choice, affect, identity, social influence, well-being, consumption meaning.
 - Multiple lenses welcome: cognitive/social psychology, behavioral decision research, sociology and anthropology of consumption (CCT), and economic approaches.
-- Method-pluralistic: lab/field experiments, surveys, qualitative/ethnographic, and secondary-data designs — unified by theoretical contribution.
+- Method-pluralistic: lab/field experiments, surveys, qualitative/ethnographic, and secondary-data designs — unified by theoretical contribution. JCR publishes empirical, theoretical, and methodological papers and states no preferred method.
+- Two added formats since January 2025: Registered Reports and Brief Commentaries.
 - Questions about why and how consumers think, feel, and behave, framed as theory, not as a single applied finding.
 
 ## Method & evidence bar
@@ -36,14 +37,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The front end develops a theoretical tension or puzzle and the conceptual contribution before any study is reported.
 - A strong JCR paper integrates a study sequence into a coherent theoretical narrative and closes with a general-discussion that states the contribution to consumer theory and (briefly) practice.
-- JCR expects a web/online appendix for additional studies, stimuli, and robustness, and takes openness/transparency seriously.
+- A separate web appendix can carry additional studies, stimuli, and robustness; stimuli, measures, and code are shared, or the availability statement explains why not.
 - Writing is conceptual and accessible across disciplines; the theory, not the method, leads.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Consumer Research submission guidelines / author instructions" and follow the current JCR/OUP version.
-- Re-check abstract format, length, anonymization for masked review, reference style, and the web-appendix / supplementary-materials requirement.
+- Official author guidelines: https://consumerresearcher.com/manuscript-preparation (JCR's own site holds the rules; the OUP page https://academic.oup.com/jcr/pages/General_Instructions links to it). Verified 2026-11-24 in the JCR depth pack's source map.
+- Verified essentials, as of that date:
+  - Double-anonymized review; at most 60 double-spaced pages for the whole document, references and appendixes included (the web appendix is a separate file and does not count); abstract at most 200 words, then 3-6 keywords.
+  - New submissions carry a Consumer Relevance and Contribution Statement (at most 300 words) before the abstract; every submission carries a Data and Materials Availability Statement and a confidential Data Collection Statement entered at Step 6 in ScholarOne.
+  - Generative-AI use beyond language help or literature searching is disclosed at Step 6 and in the manuscript. Preregistration is encouraged for hypothesis-testing experiments, not required.
+  - No submission or page fee is listed.
+- For the full workflow install `jcr-skills`.
+- Re-check abstract format, length, anonymization for masked review, reference style, and the web-appendix rules.
 - Re-check current open-science, pre-registration, data/materials transparency, ethics/IRB, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 

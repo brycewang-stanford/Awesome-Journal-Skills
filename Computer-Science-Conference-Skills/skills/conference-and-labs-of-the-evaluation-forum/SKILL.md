@@ -28,7 +28,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat CLEF as a evaluation forum venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
+- Reviewer lens: Treat CLEF as an evaluation forum venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: IR/NLP evaluation campaigns, shared tasks, multilingual retrieval, and benchmark methodology.
 - Distinctive fingerprint for reviewer calibration: evaluation, campaigns, shared, tasks, multilingual, retrieval, benchmark, methodology, venue-specific, contribution, forum, clef-initiative.
@@ -39,33 +39,41 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in evaluation
   forum and the author can say why CLEF reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-sigir-conference-on-human-
-  information-interaction-and-retrieval` (CHIIR), `acm-ieee-joint-conference-on-digital-
-  libraries` (JCDL), `acm-conference-on-designing-interactive-systems` (DIS), `acm-
-  interactive-surfaces-and-spaces` (ISS). Break ties by contribution type, evidence shape,
-  reviewer community, and the current official CFP from www.clef-initiative.eu.
+- Closest roster neighbors to compare before final routing: `acm-sigir-conference-on-research-and-development-in-
+  information-retrieval` (SIGIR), `european-conference-on-information-retrieval` (ECIR),
+  `text-retrieval-conference` (TREC), `acm-sigir-conference-on-human-information-interaction-
+  and-retrieval` (CHIIR).
+  Break ties by contribution type, evidence shape, reviewer community, and the current
+  official CFP from www.clef-initiative.eu.
 
 ## Method & evidence bar
 
-- Use task-appropriate baselines, multiple datasets or languages when the claim is broad, and error analysis that explains model behavior.
-- For LLM work, control for data leakage, prompt sensitivity, evaluation contamination, and human-evaluation reliability.
-- For resources, document annotation, licensing, demographics, quality control, and intended use.
+- State the hypothesis and the experimental design before the results; the CLEF 2026 call asks for rigorous hypothesis testing, whether the outcome is positive or negative.
+- Use shared-task or evaluation-forum collections, name the lab, year, and runs, and compare with the lab's own baselines and best participant runs.
+- For multilingual or multimodal claims, report each language or modality separately instead of a pooled average.
+- For a new collection or measure, document topics, ground-truth creation, assessor agreement, reuse terms, and how system rankings change.
+- When an LLM produces runs or judgments, disclose prompts and versions and check for contamination from published lab data.
 - For CLEF, the evidence must support the venue-specific signature: a paper whose value comes from benchmark design, shared-task analysis, or rigorous evaluation.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- State the language phenomenon, task, or system behavior before the model name.
-- Connect examples to measured errors; reviewers dislike anecdotal examples presented as evidence.
+- Write the method so that a reader could rerun it without seeing the results; the 2026 review used a methodology version without results.
+- Explain what the shared task teaches about evaluation, not only where the system ranked.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.clef-initiative.eu/
+- Official pages: CLEF 2027 (Bucharest, September 7-10, 2027) dates https://clef2027.clef-initiative.eu/dates/; its call for conference papers was not yet posted, so the latest rules are https://clef2026.clef-initiative.eu/calls/papers/ (all read 2026-12-27).
+- Verified essentials:
+  - CLEF 2027 dates: conference papers May 18, 2027; lab registration November 18, 2026 to April 16, 2027; lab runs April 30; participant papers May 21, 2027.
+  - CLEF 2026 conference papers: long 12 pages, short 6, or "Past, Present, Future" up to 12, plus references, in Springer LNCS format; anonymous; submitted on EasyChair.
+  - CLEF 2026 review was results-blind and in two stages: long and short papers are submitted as a methodology version with no results and as a complete version. Negative results are explicitly welcome.
+  - Lab participants' working notes are a separate route: CEUR-WS proceedings, at least 5 pages in CEURART format, no maximum.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: EasyChair in 2026, with separate tracks for the methodology and experimental versions; re-check when the 2027 call appears.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -79,15 +87,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Evaluation that is only a prompt table or cherry-picked generation examples.
-- Missing dataset documentation, licensing, or annotation reliability.
-- Claims of general language understanding from narrow English-only benchmarks.
+- A lab-participation report sent as a research paper; system descriptions belong in the CEUR-WS working notes.
+- A leaderboard position with no hypothesis, analysis of runs, or lesson about the evaluation.
+- A methodology version that still reveals results, if the two-version review of 2026 is kept.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving CLEF reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses CLEF's bar, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `european-chapter-of-the-association-for-computational-linguistics`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses CLEF's bar, compare against `european-conference-on-information-retrieval` / `acm-sigir-conference-on-research-and-development-in-information-retrieval` / `text-retrieval-conference` / `conference-on-empirical-methods-in-natural-language-processing`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

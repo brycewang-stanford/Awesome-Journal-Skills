@@ -23,7 +23,7 @@ current CFP to confirm this edition's appendix handling.
 ## The appendix-necessity rule changes the calculus
 
 Unlike venues where appendices are a free overflow bin, SIGCOMM's **shepherd approves whether
-each appendix is necessary** at camera-ready. Write appendices you can defend as load-bearing,
+each appendix is necessary** during the post-review revision (2027 CFP, re-verified 2026-12-27). Write appendices you can defend as load-bearing,
 and never park a step the argument depends on where a shepherd might cut it. A safe test: if
 removing an appendix would make a body claim unverifiable, that content probably belongs in
 the body or the artifact, not in a droppable appendix.

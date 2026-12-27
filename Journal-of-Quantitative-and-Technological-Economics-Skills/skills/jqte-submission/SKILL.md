@@ -1,6 +1,6 @@
 ---
 name: jqte-submission
-description: Use for the pre-submission preflight to 《数量经济技术经济研究》 (JQTE) — checking footnote conventions (脚式编排, renumbered per page), title/keyword/abstract format, the ≥1000-character (style sheet: ≥1200) policy section, abstract ≤500 字 / ≤5 keywords / 600–800-word English Summary / ≥2 JEL codes, the post-acceptance data-and-code release, the online submission system (jqte.net), and author-identification rules. Use right before submitting; verify every numeric rule against the journal's current 投稿须知.
+description: "Use when running the pre-submission preflight for 《数量经济技术经济研究》 (JQTE) — checking footnote conventions (脚式编排, renumbered per page), title/keyword/abstract format, the ≥1000-character (style sheet: ≥1200) policy section, abstract ≤500 字 / ≤5 keywords / 600–800-word English Summary / ≥2 JEL codes, the post-acceptance data-and-code release, the online submission system (jqte.net), and author-identification rules. Use right before submitting; verify every numeric rule against the journal's current 投稿须知."
 ---
 
 # 投稿前 preflight（jqte-submission）

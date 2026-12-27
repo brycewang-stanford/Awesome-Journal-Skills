@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Read reviewers as human-centered computing researchers. Contribution type, study design, participant context, ethics, and design implication must line up.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: human-computer interaction, user experience, social computing, accessibility, design, and interactive systems.
-- Distinctive fingerprint for reviewer calibration: human-computer, interaction, user, experience, social, computing, accessibility, design, interactive, venue-specific, contribution, flagship, chi2026.
-- Official anchor domain: chi2026.acm.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: human-computer, interaction, user, experience, social, computing, accessibility, design, interactive, venue-specific, contribution, flagship.
+- Official anchor domain: chi2027.acm.org for the current edition; each year has its own site. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -42,7 +42,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Closest roster neighbors to compare before final routing: `acm-conference-on-computer-
   supported-cooperative-work-and-social-computing` (CSCW), `acm-conference-on-intelligent-
   user-interfaces` (IUI). Break ties by contribution type, evidence shape, reviewer community,
-  and the current official CFP from chi2026.acm.org.
+  and the current official CFP (chi2027.acm.org for 2027).
 
 ## CHI-specific routing detail
 
@@ -68,7 +68,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://chi2026.acm.org/
+- Official Papers call, newest edition: https://chi2027.acm.org/authors/papers/ (CHI 2027, Pittsburgh, May 10-14, 2027; rules verified 2026-11-24 in the CHI depth pack's source map). The September 10, 2026 deadline has passed. CHI 2028 is announced for Cape Town, May 8-12, 2028, with no Papers call yet.
+- Verified for CHI 2027 Papers only:
+  - Length is in words, not pages: 5,000-8,000 encouraged, above 12,000 desk rejected unless strongly justified; abstract 150 words or fewer; single-column ACM template.
+  - Anonymized submission on PCS; authors choose descriptors, not a subcommittee. Desk-reject and assisted desk-reject screening come first. After full review a paper is rejected or gets four weeks to submit a revision with an author response; there is no separate rebuttal, and a major revision can still be rejected.
+  - All authors need ORCIDs, and each submission carries a duty of four completed reviews.
+  - Without ACM Open coverage the 2027 APC is USD 500 (ACM/SIG members) or 750 (non-members).
+- For the full workflow install `chi-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Confirm the review workflow and portal: the current ACM PCS/Precision Conference author guide and contribution-type policy.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.

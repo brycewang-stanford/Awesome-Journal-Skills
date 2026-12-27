@@ -46,10 +46,22 @@ from venue_lib import (
     identity_keys,
     index_digest,
     is_depth_pack,
+    only_acronym_in_common,
     ranking_labels,
     read,
     slugify,
+    venue_long_names,
 )
+
+
+def own_name_clause(description: str) -> str:
+    """The part of a profile description that names the venue itself.
+
+    "Use when targeting 《X》(Journal of X) — a journal of ...; route Y to 《Z》": what
+    follows the dash describes the venue and names its neighbours. Reading on made one
+    journal out of X and Z, and left six sport-science journals out of the index.
+    """
+    return re.split(r"\s+or\s+|\s*[—;；]|\.\s|——", description, maxsplit=1)[0]
 
 
 def depth_title_snippet(pack: Path, display: str) -> str:
@@ -104,7 +116,7 @@ INDEX_KEYWORDS = 40
 
 def collect() -> list[dict]:
     records: list[dict] = []
-    seen: dict[str, str] = {}
+    seen: dict[str, tuple[str, list[str]]] = {}   # identity key -> (owner, long names)
 
     # --- depth packs --------------------------------------------------------
     for plugin in sorted(ROOT.glob("*/.claude-plugin/plugin.json")):
@@ -120,8 +132,10 @@ def collect() -> list[dict]:
         source_map = f"{name}/resources/official-source-map.md"
         scope = depth_scope_text(pack)
         vid = slugify(name.replace("-Skills", ""))
-        for key in identity_keys(depth_title_snippet(pack, display), display, vid):
-            seen[key] = name
+        snippet = depth_title_snippet(pack, display)
+        long_names = venue_long_names(snippet, display)
+        for key in identity_keys(snippet, display, vid):
+            seen[key] = (name, long_names)
         records.append({
             "venue_id": vid,
             "display_name": display,
@@ -156,11 +170,19 @@ def collect() -> list[dict]:
             # scanning it merged distinct journals that merely cite each other.
             h1 = re.search(r"^#\s+.+$", body, re.M)
             title_snippet = "\n".join([
-                display, frontmatter_description(body).split(" or ")[0],
+                display, own_name_clause(frontmatter_description(body)),
                 h1.group(0) if h1 else "",
             ])
             keys = identity_keys(title_snippet, display, slug)
-            if keys & seen.keys():
+            long_names = venue_long_names(title_snippet, display)
+            shared_by_owner: dict[str, set[str]] = {}
+            for key in keys & seen.keys():
+                shared_by_owner.setdefault(seen[key][0], set()).add(key)
+            if any(
+                not only_acronym_in_common(
+                    shared, long_names, seen[next(iter(shared))][1])
+                for shared in shared_by_owner.values()
+            ):
                 dropped += 1
                 continue
             disc = discipline_of(
@@ -169,7 +191,7 @@ def collect() -> list[dict]:
             lane = "interpretive/theory" if disc in NON_EMPIRICAL_DISCIPLINES else "empirical"
             scope = breadth_scope_text(skill)
             for key in keys:
-                seen[key] = bundle_name
+                seen.setdefault(key, (f"{bundle_name}/{slug}", long_names))
             records.append({
                 "venue_id": slug,
                 "display_name": display,

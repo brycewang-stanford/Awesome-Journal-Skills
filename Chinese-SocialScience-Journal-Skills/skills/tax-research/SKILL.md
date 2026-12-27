@@ -1,6 +1,6 @@
 ---
 name: tax-research
-description: Use when targeting 《税务研究》(Taxation Research — 中国税务杂志社主办的税务学术月刊, 在线投约稿系统 tg.ctax.org.cn) or deciding whether a Chinese tax/public-finance manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《税务研究》(Taxation Research — 中国税务杂志社主办的税务学术月刊, 2026 年 12 月起改用知网平台 swxh.cbpt.cnki.net 投稿) or deciding whether a Chinese tax/public-finance manuscript fits this venue. Encodes the journal's fit, framing, the 2026-12 submission-platform change, unverified-limit warnings, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《税务研究》投稿（tax-research）
@@ -18,14 +18,13 @@ description: Use when targeting 《税务研究》(Taxation Research — 中国�
 - 需要把一篇通用中文财税稿改写成《税务研究》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27；以投稿平台最新《投稿指南》为准）
 
-- **主办**：中国税务杂志社；税务学术**月刊**。
-- **投稿方式**：通过中国税务杂志社**投约稿系统**（tg.ctax.org.cn）在线投稿。
-- **内容提要（摘要）**：一般 **300–500 字**（中英文），应体现研究对象、方法、发现与建议等要点。
-- **关键词**：一般 **3–8 个**（中英文）。
-- **注释/参考文献**：文内注释一般采用**页脚注（每页重新编号）**形式，**参考文献附文后**；数据、引文、图表须注明资料来源。
-- **审稿周期**：一般 **3 个月**内未接到用稿通知可自行处理；**版面费**等费用条款**待核实**，以编辑部说明为准。
+- **主管/主办**：国家税务总局主管、中国税务杂志社主办，中国税务学会会刊；税务学术**月刊**（杂志社电子刊网站 <https://mag.ctax.org.cn/Product/Detail?id=11>，2026-12-27 读取）。
+- **投稿方式（已更换）**：原投约稿系统 tg.ctax.org.cn **自 2026 年 12 月 1 日起停用**，旧账号不能登录新系统；现须在 **https://swxh.cbpt.cnki.net** 重新注册投稿。
+- **现行格式要求未核实**：新平台“投稿指南”页在核验日显示“建设中”，篇幅、匿名方式、审稿周期均无现行官方文本可依；平台“下载中心”的“投稿须知”“论文模板”文件打开后只有“这是一篇测试稿件”一句（2026-12-27 下载查看），不要当作现行模板。
+- **旧版参考**（2012 年第 4 期所载《撰稿须知》，<https://mag.ctax.org.cn/Article/Detail?id=52802>，2026-12-27 读取，可能已变）：3000 字及以上来稿附中英文内容提要与 **3–5 个**中英文关键词；文内注释一般用**页脚注（每页重新编号）**，**参考文献附文后**；数据、引文、图表须注明来源。
+- **费用**：杂志社在原投稿系统的投稿须知中声明**不收取投稿费、审稿费、版面费**（搜索结果摘要，该系统现已停用），以新平台说明为准。
 
 ## 选题偏好
 
@@ -48,22 +47,22 @@ description: Use when targeting 《税务研究》(Taxation Research — 中国�
 ## 路由防误投
 
 - 本刊快速定位属于“财政税收”通道；只有当稿件的核心贡献满足“财政、税收、预算、地方债、公共支出或财贸政策必须是主问题”时，才把 《税务研究》 作为首选。
-- 相近 profile 先比较：`studies-of-international-finance`（《国际金融研究》） / `systems-engineering-theory-and-practice`（《系统工程理论与实践》） / `world-economic-papers`（《世界经济文汇》） / `world-economic-studies`（《世界经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`public-finance-research`（《财政研究》） / `finance-and-trade-economics`（《财贸经济》） / `accounting-research`（《会计研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是政策背景，转向产业、公共管理或综合经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
-- 检索“《税务研究》 投稿须知 / 撰稿须知 / 征稿简则”，以官网（shuiwuyanjiu.cn）与投约稿系统最新页面为准；不要沿用二手代投网站格式。
-- 核对：在线投约稿系统入口、内容提要 300–500 字与关键词 3–8 个（中英文）、页脚注 + 文末参考文献、税收政策文件引用与图表资料来源、是否一稿多投声明。
-- 再次确认审稿周期、是否收费与最新格式（上面标“待核实”项可能随官网更新而明确）。
+- 官方投稿平台：<https://swxh.cbpt.cnki.net/portal>（2026-12-27 读取，“投稿指南”页仍为“建设中”，**字数、摘要等限制未核实**）；系统切换通知：<https://www.ctax.org.cn/tygh/>（2026-12-27 读取）。不要沿用二手代投网站格式。
+- 投稿前重新打开平台“投稿指南”栏，核对篇幅、内容提要与关键词、注释与参考文献、匿名要求；仍无内容时致电杂志社服务热线 010-68286647 / 010-68210786。
+- 核对税收政策文件引用、图表资料来源与一稿多投声明。
 - 若本 skill 与最新官方要求冲突，以官方要求为准。
 
 ## 投稿前自检
 
 - [ ] 一句话说明为什么这篇稿件属于《税务研究》的核心读者范围
 - [ ] 引言前 3 段已经出现本刊关心的问题层级、税收机制和主要证据
-- [ ] 内容提要 300–500 字、关键词 3–8 个（中英文）；注释用页脚注、参考文献附文后
+- [ ] 中英文内容提要、关键词、注释与参考文献已按新平台公布的投稿指南复核；已在新平台重新注册账号
 - [ ] 税法/税收政策时点与适用范围核对无误，数据口径与税种清晰
 - [ ] 政策建议从本文证据推出，而不是泛泛口号
 

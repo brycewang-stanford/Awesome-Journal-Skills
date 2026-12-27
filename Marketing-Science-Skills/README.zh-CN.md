@@ -30,7 +30,7 @@
 | 主流体裁       | 结构计量；分析型/博弈论模型                                      | 即便是实证/行为研究也须与正式模型挂钩                         |
 | 识别           | 供需结构、均衡、工具变量、排他性逻辑                            | "只有简约式相关、没有模型"会被视为不对口                      |
 | 分析           | GMM/MLE/SMM 估计、反事实、比较静态                              | 没有模型或政策实验的回归表显得单薄                            |
-| 评审           | **双盲**；常规投稿须严格匿名化                                  | 经济学期刊的单盲习惯在此不适用                                |
+| 评审           | **双盲**；投稿须严格匿名化                                      | 经济学期刊的单盲习惯在此不适用                                |
 | 透明度         | 录用后**强制提交数据 + 估计代码**                               | 从第一天起就准备可复现代码                                    |
 | 体例           | INFORMS 体例；作者–年份引用；LaTeX/Word；约 40 页双倍行距      | 常规稿件约 40 页（含全部内容）；Frontiers 严格限 6,000 词       |
 | 流程           | ScholarOne；Senior Editor / Associate Editor 路由；多轮 R&R    | 首轮直接录用几乎闻所未闻                                      |
@@ -141,8 +141,8 @@ mksc-rebuttal（R&R 答复）
 - **建模核心 + 方法多元** —— 实证或行为类贡献必须与数学/量化模型挂钩；结构与分析型工作占主导。
 - **Frontiers in Marketing Science** —— 更短、类 *Science*、评审更快的 track，全文严格限 **6,000 词**（含全部内容），奖励在某一主维度上的重大贡献。
 - **强制复现存档** —— 录用后须提交数据与估计代码，遵循本刊领先全领域的 Replication and Disclosure Policy。
-- **双盲评审** —— 常规投稿须严格匿名化；仅 Practice/Science-to-Practice track 为单盲。
-- **专门 track** —— Database 论文、Practice Papers/Practice Prize（含 500–1,000 词 Impact Statement）、Science-to-Practice —— 体现 INFORMS 的分析/实践取向。
+- **双盲评审** —— 投稿须严格匿名化；官方指南未列出任何单盲 track（Practice Paper 页面没有提到盲审方式）。
+- **专门 track** —— Database 论文、Practice Papers（最多 25 页双倍行距，另附 500–1,000 词 Impact Statement）—— 体现 INFORMS 的分析/实践取向。
 
 ---
 

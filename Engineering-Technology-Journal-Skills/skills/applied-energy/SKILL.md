@@ -66,8 +66,9 @@ for Authors on the Elsevier site.
 ## Structure & house style
 
 - Standard research-article structure (introduction, methods/model, results,
-  discussion); the journal uses highlights and a graphical abstract — re-check current
-  article types and requirements on the live guide.
+  discussion). Highlights are mandatory; a graphical abstract is optional but encouraged.
+- Beyond research articles the journal lists reviews, technology assessments,
+  bibliographical studies, and perspective papers.
 - The introduction frames the energy-systems gap and the decision/insight at stake, not
   a component novelty; methods state the system boundary, scope, and assumptions
   explicitly.
@@ -81,10 +82,17 @@ for Authors on the Elsevier site.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite
   the current Applied Energy Guide for Authors page you checked.
-- Search the live site for "Applied Energy guide for authors" and follow the current
-  Elsevier/Editorial Manager version.
-- Re-check article types, highlights and graphical-abstract requirements, and
-  length/figure expectations.
+- Official author guidelines: https://www.sciencedirect.com/journal/applied-energy/publish/guide-for-authors
+  (publisher refused automated reads on 2026-12-27; facts below come from the search
+  rendering of that page, 2026-12-27 and the archive snapshot of 2024-02-20).
+- Verified essentials (confirm on the live page before relying on a number):
+  - Current rendering: single-anonymized review, typically at least two reviewers;
+    abstract up to 250 words; highlights mandatory (3-5 bullets, 85 characters each).
+  - Snapshot only: reviews need prior consultation with the editor (extended summary,
+    outline, and CV); at least 3 potential referees; data statement required if the
+    data cannot be shared.
+  - No overall word limit for research articles was found in either source.
+- Re-check article types and length/figure expectations.
 - Confirm data/code-availability expectations and assumption/parameter-reporting norms
   for TEA/LCA and modeling work.
 - Re-check competing-interests, funding, author-contribution (CRediT), and AI-use
@@ -99,7 +107,7 @@ for Authors on the Elsevier site.
 - [ ] Models are transparent and validated/benchmarked; data sources are disclosed.
 - [ ] TEA/LCA results include functional units, cost/emission factors, and uncertainty/sensitivity analysis.
 - [ ] Results are shown to be robust across scenarios against a fair baseline/counterfactual.
-- [ ] Highlights and graphical abstract represent the systems-level advance.
+- [ ] Highlights (and the graphical abstract, if supplied) represent the systems-level advance.
 
 ## Common desk-reject triggers
 

@@ -1,25 +1,25 @@
 ---
 name: south-china-journal-of-economics
-description: Use when targeting 《南方经济》(South China Journal of Economics — 广东省社会科学院/广东经济学会主办的经济学月刊, 匿名审稿、不收版面费) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, anonymous-review/fee-free policy, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《南方经济》(South China Journal of Economics — 广东省社会科学院主办的经济学月刊, 匿名审稿、不收版面费) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, anonymous-review/fee-free policy, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《南方经济》投稿（south-china-journal-of-economics）
 
 ## 期刊定位
 
-《南方经济》由**广东省社会科学院、广东经济学会**主办，是经济学**月刊**，CSSCI 来源期刊。区域开放、产业升级与应用经济研究较对口——粤港澳大湾区、开放经济、区域协同、企业创新、数字经济及宏观财政金融与劳动人口应用研究。实行全程匿名评审，重视识别策略与规范实证。
+《南方经济》由**广东省社会科学院**主办，是经济学**月刊**，CSSCI 来源期刊。区域开放、产业升级与应用经济研究较对口——粤港澳大湾区、开放经济、区域协同、企业创新、数字经济及宏观财政金融与劳动人口应用研究。实行匿名双向评审，重视识别策略与规范实证。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，直读官网 www.nanfangjingji.cn；以官网最新《投稿须知》为准）
 
-- **主办**：广东省社会科学院、广东经济学会；经济学月刊；CSSCI 来源期刊。
-- **审稿模式**：实行**匿名审稿制度**——正文不得出现任何可识别作者身份的信息，作者信息在投稿系统中单列。初审约 **15 天**，通过后进入匿名评审，匿名评审周期一般 **1–3 个月**。
-- **费用**：版面费、审稿费均为 **0 元/篇**（以官网最新为准）。
+- **主管/主办**：广东省社会科学院；经济学月刊；CSSCI 来源期刊；ISSN 1000-6249，CN 44-1068/F。
+- **审稿模式**：**匿名双向评审**——稿件中不得出现任何个人及课题信息，否则退回修改；作者信息在投稿系统中填写。审稿周期官网未写明。
+- **查重**：主编终审后查重，重复率超过 **15%** 即退稿。
+- **费用**：不收取审稿费、版面费等任何费用。
 - **摘要**：中文摘要**约 500 字**，并附约 500 词英文摘要。
-- **关键词**：中英文各 **3–5 个**。
-- **标题**：一般**不超过 20 字**。
-- **投稿方式**：一律采用**网络投稿**（玛格泰克采编系统，以官网入口为准）。
+- **关键词**：中英文各 **3–5 个**；另需中图分类号 1 个、**JEL 分类号 3 个**。
+- **投稿方式**：网上投稿（玛格泰克系统，从官网“作者投稿”进入）；建议上传 doc 格式。海外学者可投未发表的英文稿。
 
 ## 触发时机
 
@@ -55,10 +55,10 @@ description: Use when targeting 《南方经济》(South China Journal of Econom
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 核对官网/采编系统的匿名、摘要、关键词、JEL/中图分类号和参考文献要求
+- 官方投稿须知：http://www.nanfangjingji.cn/CN/column/column3.shtml （2026-12-27 读取，页面标注 2024-03-29 发布）；期刊简介：http://www.nanfangjingji.cn/CN/column/column1.shtml 。不要沿用二手代投网站格式
+- 截至该日已核实：匿名双向评审、中文摘要 500 字左右、英文摘要 500 词左右、中英文关键词各 3–5 个、JEL 分类号 3 个、重复率 15% 以内、不收费
+- 全体作者须签署《作者贡献声明与科研诚信承诺书》（官网首页“下载中心”，另有论文模板）
 - 确认是否需要数据、程序或补充材料
-- 检索“《南方经济》 投稿须知 / 征稿简则 / 作者指南”，以最新页面为准；不要沿用二手代投网站格式
-- 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检

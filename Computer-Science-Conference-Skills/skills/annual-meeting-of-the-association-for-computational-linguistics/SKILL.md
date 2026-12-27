@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: computational linguistics, NLP, language models, semantics, generation, multilinguality, and evaluation.
 - Distinctive fingerprint for reviewer calibration: computational, linguistics, language, models, semantics, generation, multilinguality, evaluation, venue-specific, contribution, flagship, aclweb.
-- Official anchor domain: www.aclweb.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domains: 2027.aclweb.org (the edition) and aclrollingreview.org (submission rules). Quote annual rules only after opening both.
 
 ## Close-neighbor routing guardrail
 
@@ -42,7 +42,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Closest roster neighbors to compare before final routing: `conference-on-empirical-methods-in-
   natural-language-processing` (EMNLP), `north-american-chapter-of-the-association-for-
   computational-linguistics` (NAACL). Break ties by contribution type, evidence shape,
-  reviewer community, and the current official CFP from www.aclweb.org.
+  reviewer community, and the current official CFP from 2027.aclweb.org.
 
 ## Method & evidence bar
 
@@ -62,9 +62,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.aclweb.org/
+- Official call: https://2027.aclweb.org/calls/main/ with the submission rules at https://aclrollingreview.org/cfp (ACL 2027, 65th Annual Meeting, Kyoto, August 17-22, 2027). Both pages re-read 2026-12-27, after the `acl-skills` depth pack's 2026-11-23 check.
+- Verified essentials, as of 2026-12-27:
+  - Route: submit to ACL Rolling Review (January 2027 cycle, deadline January 4, 2027, UTC-12), then commit the reviewed paper to ACL 2027; papers reviewed in an earlier cycle may also be committed. Commitment is due March 15 and notification May 7, 2027. All authors complete reviewer registration by January 6, 2027.
+  - Length: 8 content pages long or 4 short, plus unlimited references; one extra page at camera-ready; official ACL style files, unmodified.
+  - Required: a Limitations section (desk reject if missing) and the Responsible NLP checklist, which also records AI use. Review is double-blind; non-anonymous preprints are allowed.
+  - Since the October 2026 cycle, only a submission that names a qualified service contributor is guaranteed review; the others enter a lottery.
+- For the full workflow install `acl-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: ARR/START/ACL Rolling Review or the current ACL-family submission portal, plus ACLPUB formatting when applicable.
+- Confirm the review workflow and portal: OpenReview, in two steps: ARR for reviews, then commitment to ACL, whose own chairs decide. There is no direct submission to the main conference.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

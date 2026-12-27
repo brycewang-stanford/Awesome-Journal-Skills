@@ -17,7 +17,7 @@ submission-process page because deadlines, file types, and size limits are cycle
   full-paper deadline. IJCAI 2027 lists "Full paper, including appendix" for January 11,
   2027, with no separate later supplement deadline.
 - Respect file type and size rules. IJCAI 2027 allows up to 50MB of supplementary
-  material in PDF or ZIP format (verified 2026-11-23).
+  material in PDF or ZIP format (verified 2026-12-27).
 - Anonymize every file, archive name, directory name, path, metadata field, license header,
   screenshot, notebook output, and URL.
 - Verify that ZIPs open, contain deterministic paths, and do not include cache files, hidden

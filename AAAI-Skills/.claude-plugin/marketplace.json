@@ -15,7 +15,7 @@
       "name": "aaai-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve AAAI-specific skills for AI conference submission strategy, grounded in official AAAI-26 submission instructions, review process, author policies, rebuttal FAQ, supplementary-material rules, and AI-assisted review FAQ.",
+      "description": "Twelve AAAI-specific skills for AI conference submission strategy, grounded in official AAAI-27 submission instructions, review process, author policies, supplementary-material rules, the AAAI-26 rebuttal FAQ, and AI-assisted review FAQ.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

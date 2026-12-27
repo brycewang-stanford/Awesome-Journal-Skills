@@ -7,7 +7,7 @@ description: Use when targeting The ISME Journal (ISME J) or deciding whether a 
 
 ## Journal positioning
 
-The ISME Journal is the flagship journal of the International Society for Microbial Ecology, now published with Oxford University Press (formerly Springer Nature). Its defining character is mechanism in microbial ecology: it publishes work on how microbial communities are structured, how they function, and how they evolve and interact with their environments, across habitats from soils and oceans to host-associated microbiomes. The journal rewards studies that move beyond cataloguing taxa to explaining ecological and evolutionary processes — community assembly, biogeochemical function, microbial interactions, adaptation — typically integrating multi-omics with experiments, modeling, or ecological theory. Pure surveys, descriptive amplicon snapshots, and applied or engineered-system studies without ecological insight are poor fits. Readership is the microbial ecology community spanning environmental microbiology, microbiome science, biogeochemistry, and microbial evolution. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on The ISME Journal OUP site.
+The ISME Journal is the flagship journal of the International Society for Microbial Ecology, now published by Oxford University Press (formerly Springer Nature) and fully open access since January 2024. Its defining character is mechanism in microbial ecology: it publishes work on how microbial communities are structured, how they function, and how they evolve and interact with their environments, across habitats from soils and oceans to host-associated microbiomes. The journal rewards studies that move beyond cataloguing taxa to explaining ecological and evolutionary processes — community assembly, biogeochemical function, microbial interactions, adaptation — typically integrating multi-omics with experiments, modeling, or ecological theory. Pure surveys, descriptive amplicon snapshots, and applied or engineered-system studies without ecological insight are poor fits. Readership is the microbial ecology community spanning environmental microbiology, microbiome science, biogeochemistry, and microbial evolution. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on The ISME Journal OUP site.
 
 ## When to trigger
 
@@ -36,7 +36,7 @@ The ISME Journal is the flagship journal of the International Society for Microb
 
 ## Structure & house style
 
-- ISME J publishes Articles and Brief Communications using standard structure (Abstract, Introduction, Results, Discussion, Methods); re-check current article types and limits on the live site.
+- Research appears as Original Articles, whose sections must run Introduction, Materials and Methods, Results, Discussion (Results and Discussion may be combined), or as Brief Communications, which typically have no section headers. The journal also takes Reviews, Comments, and Hypothesis or Opinion pieces; Winogradsky Reviews and Perspectives are by invitation, though an unsolicited Perspective outline may be sent for consideration.
 - Methods must fully document field/experimental design, wet-lab protocols, sequencing platforms, and the complete bioinformatic workflow with versions and parameters.
 - Figures should foreground the ecological/evolutionary result — function, interaction, or process — rather than raw composition bar charts; multi-omics integration should be visually clear.
 - The Introduction frames the microbial-ecology question and its general significance; the readership spans habitats, so the conceptual stakes must travel beyond one system.
@@ -46,10 +46,14 @@ The ISME Journal is the flagship journal of the International Society for Microb
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "The ISME Journal instructions to authors" and follow the current Oxford University Press version (note the move from Springer Nature).
-- Re-check article types (Article, Brief Communication, etc.) and their word, figure, and reference limits; confirm current abstract conventions.
+- Official author guidelines: https://academic.oup.com/ismej/pages/author-guidelines (read 2026-12-27; older Springer Nature instructions no longer apply).
+- Verified essentials, as of that date:
+  - Single-anonymized review; authors must suggest three reviewers.
+  - Original Article: at most 5,000 words of main text, 8 tables or figures, 100 references. Brief Communication: 1,000 words, 2 tables or figures, 20 references. Both take an unstructured abstract of at most 250 words and 3-10 keywords.
+  - A data availability statement is required, and the data must be available to reviewers during peer review. AI use is disclosed in the cover letter and in the Methods or Acknowledgements.
+  - An open access charge applies to accepted papers; the amount for research articles could not be read, so check the open access charges section of that page.
 - Re-check data-deposition requirements: appropriate sequence archive (NCBI/ENA/DDBJ, MGnify), accession-at-submission expectations, and code-availability policy.
-- Re-check competing-interests, funding, ethics/biosafety, and AI-use disclosure requirements; confirm preprint policy (bioRxiv posting is generally compatible).
+- Re-check competing-interests, funding, ethics/biosafety, and AI-use disclosure requirements; preprints are permitted, and must be updated with the published DOI.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

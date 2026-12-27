@@ -1,6 +1,6 @@
 ---
 name: interspeech-camera-ready
-description: Use when an INTERSPEECH paper is accepted and the camera-ready, registration, and presentation chain begins — de-anonymizing for the ISCA Archive, restoring acknowledgments on the references page, meeting the author-registration requirement for proceedings inclusion, DOI metadata, and oral/poster preparation for the conference week.
+description: Use when an INTERSPEECH paper is accepted and the camera-ready, registration, and presentation chain begins — de-anonymizing for the ISCA Archive, restoring acknowledgments on the two extra pages, meeting the full-registration coverage requirement for proceedings inclusion, DOI metadata, and oral/poster preparation for the conference week.
 ---
 
 # INTERSPEECH Camera-Ready
@@ -17,14 +17,18 @@ author pages; the steps below are the recurring shape.
 ## De-anonymization, done in the right order
 
 1. Restore author names, affiliations, and emails exactly as registered in the
-   submission portal (CMT in 2025–2026) —
+   submission portal (CMT) — the 2027 author list was frozen at the submission deadline, so nobody
+   can be added now, and affiliations are those at camera-ready time —
    the metadata feeds the Archive entry and the DOI record.
-2. Reinstate acknowledgments and funding on the references/acknowledgments page —
-   that is the only page that may hold them, and it still may hold nothing else.
+2. Reinstate acknowledgments and funding. Pages 5–6 (9–10 for Long Papers) may hold only the
+   acknowledgments, the Generative AI Use Disclosure and the references; keep the disclosure.
 3. Convert anonymized self-citations back to first person where it reads naturally.
 4. Replace anonymous demo/repository links with the permanent public ones you
    actually intend to maintain (see `interspeech-artifact-evaluation`).
-5. Re-run the paper kit's PDF checker; camera-ready uploads are validated too.
+5. Switch the kit to camera-ready mode (`\documentclass[cameraready]{Interspeech27}`), add the
+   country to each affiliation, use no company logos, and confirm all fonts are embedded.
+6. Name the co-author who fulfilled the 2027 reviewing duty; the policy requires it at
+   camera-ready, and papers that do not meet the duty are rejected.
 
 ## What may change vs. what may not
 
@@ -32,7 +36,8 @@ author pages; the steps below are the recurring shape.
 |---|---|
 | Fixes promised in the rebuttal | Expected — reviewers' one leverage point |
 | Typos, figure quality, reference completeness | Welcome |
-| Title or author list | Restricted; usually requires chair approval |
+| Author list | Not possible in 2027: frozen at the submission deadline |
+| Title | Not addressed on the 2027 pages; ask the chairs |
 | New experiments that alter claims | Not sanctioned — the accepted content was reviewed |
 | Page count | Same 4 + 2 contract in 2027 (Long Papers 8 + 2) |
 
@@ -40,12 +45,16 @@ author pages; the steps below are the recurring shape.
 
 Interspeech ties proceedings inclusion to registration: **at least one author must
 register (author registration) for the paper to appear in the proceedings and be
-scheduled**, and an author must present it in person (2027 call). For 2026,
-early-bird pricing closed 15 July and standard registration 16 August, and one full
-registration covered up to four papers; the 2027 tiers were not yet published on
-2026-11-24 (待核实). Budget note: Interspeech has no
-article-processing charge — the ISCA Archive is open access — so registration and
-travel are the real costs.
+scheduled**, and an author must present it in person. The 2027 coverage rule changed:
+each accepted paper must be covered by a co-author with a **full registration** (a "light"
+full rate counts). Student and retired rates do not cover a paper — a student covering one
+must pay a full registration. One full registration covers **at most 4 papers**. A no-show
+without reasons accepted by the program chairs is removed from the proceedings and the
+Archive. The 2027 tiers, fees and cutoffs were not yet published on 2026-12-27 (待核实;
+2026 early-bird closed 15 July and standard 16 August).
+Budget note: the 2027 pages mention no
+article-processing charge and the ISCA Archive is open access, so registration and
+travel are the costs to plan for.
 
 ## Metadata hygiene for the Archive
 
@@ -73,10 +82,11 @@ labelled as such in 2027). For São Paulo week (29 August – 2 September 2027):
 ## Release checklist tied to this milestone
 
 ```text
-[ ] Camera-ready PDF uploaded, checker-clean, metadata matched
-[ ] Author registration completed before the early-bird cutoff
+[ ] Camera-ready PDF uploaded, fonts embedded, metadata matched
+[ ] Reviewing co-author named (2027 duty)
+[ ] Full (not student) registration covering the paper completed before the cutoff
 [ ] Demo page and repository made public and linked in the paper
-[ ] Preprint updated/de-anonymized (no anonymity period in 2026; check the 2027 policy)
+[ ] Preprint updated/de-anonymized (no anonymity period in 2026 or 2027); after publication
     (cite the Interspeech version with its 10.21437 DOI once assigned)
 [ ] Presentation mode confirmed; audio fallback prepared
 [ ] Travel/visa started; presenting author named
@@ -86,7 +96,7 @@ labelled as such in 2027). For São Paulo week (29 August – 2 September 2027):
 
 - Restoring authors in the PDF but forgetting the portal metadata (or vice
   versa) — the Archive publishes the mismatch.
-- Acknowledgments spilling past the references page's legal scope, or landing on
+- Acknowledgments spilling past the two extra pages, or landing on
   page 4 and pushing content over the limit.
 - Leaving `anonymous.4open.science`-style review links in the final PDF instead
   of the permanent repository.
@@ -95,15 +105,15 @@ labelled as such in 2027). For São Paulo week (29 August – 2 September 2027):
 - Citing your own paper's arXiv version in follow-ups forever because nobody
   recorded the 10.21437 DOI when it was assigned.
 
-## The two-week sprint, scheduled
+## The one-week sprint, scheduled (2027: 2 June → 9 June)
 
 | Day (from notification) | Task |
 |---|---|
-| 0–2 | Read the meta-review; list promised changes; assign one owner |
-| 3–6 | Apply promised fixes; de-anonymize in the order above |
-| 7–9 | Fresh-eyes proofread; PDF checker; metadata cross-check |
-| 10–12 | Upload; verify the portal's stored copy; register the presenting author |
-| 13–14 | Buffer for the checker rejecting fonts or margins — it happens |
+| 0 | Read the meta-review; list promised changes; assign one owner |
+| 1–3 | Apply promised fixes; de-anonymize in the order above |
+| 4 | Fresh-eyes proofread; font and page check; metadata cross-check |
+| 5 | Upload; verify the portal's stored copy; arrange the covering full registration |
+| 6–7 | Buffer for a rejected or broken upload — it happens |
 
 ## Output format
 
@@ -116,6 +126,6 @@ labelled as such in 2027). For São Paulo week (29 August – 2 September 2027):
 [Next hard date] <date + what it gates>
 ```
 
-The dates in this skill are the Interspeech 2027 chain read on the official call
-(see `resources/official-source-map.md`, re-verified 2026-11-24), with 2026 kept for
+The dates and rules in this skill are the Interspeech 2027 chain read on the official call,
+policy and paper kit (see `resources/official-source-map.md`, re-verified 2026-12-27), with 2026 kept for
 comparison; registration tiers for 2027 are still to be published.

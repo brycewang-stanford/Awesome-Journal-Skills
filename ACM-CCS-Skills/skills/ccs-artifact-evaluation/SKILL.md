@@ -7,7 +7,10 @@ description: Use when packaging ACM CCS artifacts for the artifact-evaluation co
 
 Use this for artifact packaging around CCS. CCS runs an optional artifact-evaluation process
 after acceptance; passing artifacts earn ACM badges that appear on the paper's first page.
-Reopen the current call for artifacts for the exact badge set, submission form, and deadlines.
+Reopen the current call for artifacts for the exact badge set, submission form, and deadlines. The
+CCS 2027 call for artifacts is not out yet (checked 2026-12-27; it will follow paper acceptance),
+so the badge set below is from CCS 2026. This is separate from the artifacts CCS 2027 requires at
+submission time through the anonymous URL in the Open Science appendix (see `ccs-submission`).
 
 ## The ACM badge ladder
 

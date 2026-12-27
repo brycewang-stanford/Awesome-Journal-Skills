@@ -1,13 +1,13 @@
 ---
 name: aaai-supplementary
-description: Use when organizing AAAI supplementary material, including the technical appendix, multimedia appendix, and code/data ZIPs, while respecting that AAAI supplements are due with the paper, treated as immutable after submission, must stay double-blind, and should never hide main-paper-critical evidence from reviewers who skim the appendix.
+description: Use when organizing AAAI supplementary material, including the technical appendix, multimedia appendix, and code/data ZIPs, while respecting that AAAI supplements have their own deadline (three days after the paper in AAAI-27), are treated as immutable after submission, must stay double-blind, and should never hide main-paper-critical evidence from reviewers who skim the appendix.
 ---
 
 # AAAI Supplementary
 
 Use this when deciding what belongs in the main paper, technical appendix, multimedia appendix, or
-code/data ZIP. AAAI supplementary material is due with the paper and should be treated as immutable
-once submitted unless current instructions say otherwise.
+code/data ZIP. AAAI-27 supplementary material was due three days after the paper (2026-07-31, AoE).
+Treat it as immutable once submitted unless current instructions say otherwise.
 
 ## Supplement structure
 

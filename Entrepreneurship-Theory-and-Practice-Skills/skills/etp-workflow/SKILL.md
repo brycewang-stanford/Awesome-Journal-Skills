@@ -1,7 +1,6 @@
 ---
 name: etp-workflow
-description: Use when deciding which etp-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an Entrepreneurship Theory and Practice (ETP) submission.
-Routes — it does not replace — the specialized skills.
+description: Use when deciding which etp-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an Entrepreneurship Theory and Practice (ETP) submission. Routes — it does not replace — the specialized skills.
 ---
 
 # ETP Workflow Router (etp-workflow)

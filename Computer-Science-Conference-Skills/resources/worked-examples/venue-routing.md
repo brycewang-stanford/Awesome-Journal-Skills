@@ -36,8 +36,10 @@ Manuscript: a multilingual corpus plus analysis of model failures.
 Route:
 - ACL/EMNLP/NAACL/EACL depend on whether the contribution is core NLP method,
   empirical analysis, resource construction, or regional/community fit.
-- LREC-COLING may fit language-resource contributions when corpus design and
-  documentation are stronger than model novelty.
+- LREC fits language-resource contributions when corpus design and documentation
+  are stronger than model novelty; COLING fits when the linguistic analysis
+  carries the paper. They met jointly only in 2024 and run separate calls again,
+  so check each one's own next call instead of looking for "LREC-COLING".
 - SIGDIAL/INLG/*SEM fit narrower dialogue, generation, or semantics questions.
 
 ## Case 4: Security System With Human Study

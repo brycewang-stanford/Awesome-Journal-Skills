@@ -60,8 +60,8 @@ live Global Change Biology submission guidance.
 
 ## Structure & house style
 
-- Standard research-article structure; the journal also publishes reviews, syntheses, and
-  shorter formats — re-check current article types and length on the live guide.
+- Standard research-article structure; the journal also publishes Technical Advances, Reviews, Mini
+  Reviews, and Opinion/Perspective pieces — re-check current article types and length on the live guide.
 - The introduction must foreground the global-change driver, the biological question, and the
   knowledge gap, framing the work for a broad global-change readership.
 - Figures should be quantitative and mechanism- or consequence-oriented (response curves,
@@ -74,8 +74,19 @@ live Global Change Biology submission guidance.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Wiley anchors, then cite the
   current Global Change Biology page you checked.
-- Search the live site for "Global Change Biology author guidelines" and follow the current Wiley version.
-- Re-check article types (research, review, synthesis, opinion), length, and abstract expectations.
+- Official author guidelines: https://onlinelibrary.wiley.com/page/journal/13652486/homepage/forauthors.html
+  (taken from the depth pack's source map, verified 2026-12-27; the live page was read there only through
+  a search rendering, alongside Wiley PDFs and an archive snapshot of 2024-11-09).
+- Verified essentials, as of that date:
+  - Review: single anonymized. New submissions go to Wiley Research Exchange, not ScholarOne.
+  - Research Articles up to 8,000 words of main body and Technical Advances 4,000, not counting abstract
+    or references; abstract up to 300 words; 6-10 keywords; free format at first submission.
+  - Required at submission: short answers to set questions (question, findings, novelty, fit, recent
+    papers), at least five suggested reviewers, and conflict-of-interest and CRediT information. The
+    cover letter is optional. Data in a public repository with a DOI is a condition of publication.
+  - No submission fee; optional open-access APC USD 5,020.
+- For the full workflow install `gcb-skills`.
+- Re-check article types, length, and abstract expectations; the Opinion/Perspective categories and caps have been changing.
 - Confirm the data- and code-availability policy and any repository/DOI deposition requirement.
 - For meta-analyses, re-check whether a reporting standard and data-table deposition are expected.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure, and open-access terms.

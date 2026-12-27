@@ -1,13 +1,13 @@
 ---
 name: journal-of-sports-research
-description: Use when targeting 《体育学研究》(Journal of Sports Research, Nanjing Sport Institute) — a CSSCI journal focused on sport social science / sport humanities, valuing disciplined problem framing and substantive theoretical dialogue (sport sociology, governance, policy, history, philosophy). Best for theory-engaged sport social science with rigorous method; route exercise science and applied competitive work to the natural-science / 中国体育科技 venues, and reflective/methodological essays to 《体育与科学》.
+description: Use when targeting 《体育学研究》(Journal of Sports Research, Nanjing Sport Institute) — a CSSCI journal, renamed in 2018 from 南京体育学院学报（社会科学版）, that publishes mainly sport social science / sport humanities, valuing disciplined problem framing and substantive theoretical dialogue (sport sociology, governance, policy, history, philosophy). Best for theory-engaged sport social science with rigorous method; route exercise science and applied competitive work to the natural-science / 中国体育科技 venues, and reflective/methodological essays to 《体育与科学》.
 ---
 
 # 《体育学研究》投稿（journal-of-sports-research）
 
 ## 期刊定位
 
-南京体育学院主办的 CSSCI 体育学刊物，**聚焦体育社会科学 / 体育人文社会学**（体育社会学、治理、政策、史哲）。核心要求是**规范的社会科学问题意识 + 实质理论对话 + 方法严谨**。它偏学理与规范，接纳定量与定性，但共同门槛是"与体育社会科学理论的实质对话"，而非对策汇报或纯描述。
+南京体育学院主办的 CSSCI 体育学刊物（双月刊；原名《南京体育学院学报（社会科学版）》，2018 年更名），**以体育社会科学 / 体育人文社会学为主**（体育社会学、治理、政策、史哲）。办刊宗旨面向整个体育学，专题中偶见运动科学稿（如 2026 年第 5 期青少年专题的跑鞋生物力学研究），但不是主流。核心要求是**规范的社会科学问题意识 + 实质理论对话 + 方法严谨**。它偏学理与规范，接纳定量与定性，但共同门槛是"与体育社会科学理论的实质对话"，而非对策汇报或纯描述。
 
 ## 触发时机
 
@@ -46,7 +46,12 @@ description: Use when targeting 《体育学研究》(Journal of Sports Research
 ## 官方核验清单
 
 - 正式给出投稿格式 / 流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从南京体育学院 / 期刊官网、官方采编系统或官方 CNKI 页面开始核验，并说明核验日期。
-- 检索"《体育学研究》 投稿须知 / 征稿简则 / 作者指南"，以官方页面为准；不要沿用二手代投网站格式
+- 官方投稿须知：<http://ntxb.nipes.cn/tyxyj/njtyxyxbsk/site/menus/20190929094704001>（2026-12-27 读取，页面未标更新日期）。不要沿用二手代投网站格式
+- 截至该日已核实的要点：
+  - 学科专家匿名审稿，文稿中不得出现作者信息；只接受网络采编平台投稿，投稿人须为第一作者或通信作者
+  - 不收取任何形式的版面费、审稿费，并付稿酬
+  - 自投稿起三个月内勿一稿多投；以国家基金项目名义发表的成果不得同时标注多家基金；不刊学位论文节选
+  - 须知未写篇幅和摘要字数，格式见官网“投稿格式”附件（未读取）
 - 核对匿名正文、作者信息页、基金信息、摘要 / 关键词 / 中图分类号、参考文献格式
 - 核对是否需提供调查工具 / 访谈提纲；史学稿核对史料引证规范
 - 若本 skill 与最新官方要求冲突，以官方要求为准

@@ -7,7 +7,7 @@ description: Use when targeting Nature Immunology (Nat Immunol) or deciding whet
 
 ## Journal positioning
 
-Nature Immunology is Springer Nature's premier specialist immunology journal, sitting at the top of the discipline alongside Cell Press's Immunity. It publishes discoveries that shift the conceptual framework of immunology — new mechanisms of immune-cell development, activation, regulation, and effector function, as well as findings that redefine how the immune system intersects with infection, cancer, autoimmunity, and tissue homeostasis. The significance bar is explicitly field-shifting, not merely incremental mechanism; a new co-stimulatory molecule, a new cytokine role, or a new cell subset requires a conceptual storyline that changes how immunologists think about a process broadly. The readership is the full international immunology community; papers that are compelling only to subspecialists rarely pass triage. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer Nature Nature Immunology site.
+Nature Immunology is Springer Nature's premier specialist immunology journal, sitting at the top of the discipline alongside Cell Press's Immunity. It publishes discoveries that shift the conceptual framework of immunology — new mechanisms of immune-cell development, activation, regulation, and effector function, as well as findings that redefine how the immune system intersects with infection, cancer, autoimmunity, and tissue homeostasis. The significance bar is high — the journal prioritizes work giving fundamental and/or translational insight into the immune system — not merely incremental mechanism; a new co-stimulatory molecule, a new cytokine role, or a new cell subset requires a conceptual storyline that changes how immunologists think about a process broadly. The readership is the full international immunology community; papers that are compelling only to subspecialists rarely pass triage. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer Nature Nature Immunology site.
 
 ## When to trigger
 
@@ -36,7 +36,7 @@ Nature Immunology is Springer Nature's premier specialist immunology journal, si
 
 ## Structure & house style
 
-- Articles are the primary format; Letters exist but check current article-type options on the live site.
+- Articles are the primary format; Letters, Resources (large datasets), and Technical Reports (influential new techniques) are the other original-research types.
 - The title should convey a mechanistic discovery, not a cell-type or phenotype: "Mechanism controlling X in Y cells" rather than "Role of gene X in immunity."
 - The abstract must make the conceptual advance accessible to all immunologists — specialists in adaptive and innate immunity alike — within its first two sentences.
 - Extended Data carries mechanistically essential supporting experiments; Supplementary Information holds detailed flow-cytometry gating strategies, secondary analyses, and large dataset files.
@@ -46,8 +46,12 @@ Nature Immunology is Springer Nature's premier specialist immunology journal, si
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Immunology author guidelines" and follow the current Springer Nature version.
-- Re-check article-type and length/figure limits; confirm current Abstract format (unstructured, character-limited).
+- Official author guidelines: https://www.nature.com/ni/submission-guidelines (hub) and https://www.nature.com/ni/content (content types). nature.com returned HTTP 503 on 2026-12-27, so the content-types page was read that day as an archive snapshot of 2024-12-23, the newest readable one (two years old, so re-check every limit).
+- Verified essentials, as of that snapshot:
+  - Article and Resource: main text up to 3,000–4,000 words (excluding abstract, Methods, references, and legends); unreferenced abstract up to 150 words; up to 8 display items; about 50 references.
+  - Letter: up to 2,500 words after a referenced opening paragraph of up to 150 words, 5 display items, about 30 references. Technical Report: Article-like, 5–8 display items.
+  - Hybrid journal: subscription route or gold open access. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850. A separate 2027 list exists but could not be opened, so check https://www.nature.com/ni/submission-guidelines/publishing-options for the current figure. Reviews and other non-primary types are subscription-only.
+  - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22; https://www.nature.com/nature-portfolio/editorial-policies/ai, snapshot 2026-12-03): every original-research paper needs a data availability statement, and a code availability statement if custom code is central; a Reporting Summary is required; AI use beyond light language polishing or formatting help must be disclosed (extensive copy editing or writing support counts).
 - Re-check data-deposition requirements for sequencing data (GEO/SRA) and flow cytometry data; confirm that accession numbers are provided before acceptance.
 - Re-check the Life Sciences Reporting Summary, ARRIVE compliance, ethics/IRB approvals, and materials availability (reagent sharing expectations).
 - Confirm competing-interests and funding disclosures, AI-use policy, and preprint compatibility (bioRxiv posting is generally supported).
@@ -66,7 +70,7 @@ Nature Immunology is Springer Nature's premier specialist immunology journal, si
 
 - A study that is descriptive immunophenotyping without a mechanism — "cell type X is expanded in condition Y" without explaining how or why.
 - Purely in vitro or cell-line-based mechanistic findings without in vivo validation in a physiologically relevant model.
-- A significant technical or methodological advance in immunological tools without a conceptual immunological discovery.
+- A technical or methodological advance submitted as an Article without a conceptual immunological discovery — an influential new technique belongs in the Technical Report format.
 - A clinical immunology or biomarker study without mechanistic grounding in basic immune biology.
 - A finding whose significance is limited to a single autoimmune disease or a single infection model without generalizable immune-biological principle.
 

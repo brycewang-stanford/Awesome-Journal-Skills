@@ -47,8 +47,8 @@ re-check the live Journal of the American Musicological Society author instructi
 
 ## Structure & house style
 
-- Long-form scholarly article with a sustained argument; defer exact length expectations and article types to the live guide.
-- Chicago notes-and-bibliography style with full footnotes; re-check the current form on the live guide.
+- Long-form scholarly article with a sustained argument, 8,000-15,000 words (main text and footnotes) at submission; the lower end is strongly encouraged. Multi-author colloquies are a separate format, proposed by email to the Editor-in-Chief and capped at 15,000 words in total.
+- Chicago Manual of Style (18th ed.) notes with a complete works-cited list as a separate file; footnote citations are given in shortened form throughout.
 - Music examples and notation are central: prepare clean, accurate examples to specification, and secure reproduction permissions for music, figures, and archival images — this is often the rate-limiting step.
 - Double-blind review: anonymize the manuscript, examples, and supplementary materials (self-citations and acknowledgements) per current policy.
 - Foreign-language sources are quoted and translated per policy; audio or supplementary media follow the journal's specifications.
@@ -56,10 +56,15 @@ re-check the live Journal of the American Musicological Society author instructi
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the American Musicological Society / University of California Press anchors, then cite the current Journal of the American Musicological Society page you checked.
-- Search the live site for "Journal of the American Musicological Society submission guidelines" and follow the current version.
-- Re-check article types, length expectations, and the abstract requirement.
+- Official submission page: https://online.ucpress.edu/jams/pages/submit (the live page refused automated access on 2026-12-27; read as an archive snapshot of 2026-08-28). The journal's guidelines are the public document linked from it: https://docs.google.com/document/d/1bT3YmBsalH-In8gv7L404clFT0nwuVkIqdqdXg6b6Oc (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Double-blind review; the author's name appears only in the cover letter. Submit through Scholastica.
+  - 8,000-15,000 words at submission, and no more than 16,000 including bibliography at acceptance; one-paragraph abstract of at most 250 words following RILM guidelines.
+  - Separate files for main text, works cited, and examples/figures (PDF or JPG). Accepted articles need Sibelius, Finale, or MusicXML-capable example files, images of at least 300 dpi (1,200 dpi for line drawings and score facsimiles), and alt text.
+  - Permissions are the author's responsibility and must be complete before production. Authors must follow the University of California Press guidelines on AI tools.
+- Re-check article types, length limits, and the abstract requirement before upload.
 - Re-check music-example preparation and specifications, and reproduction permissions for musical examples, figures, archival images, and any audio/supplementary media.
-- Confirm Chicago notes-and-bibliography form and anonymization (including examples) for double-blind review.
+- Confirm the shortened-footnote plus works-cited form and anonymization (including file names, headers, works cited, and examples) for double-blind review.
 - Re-check translation policy for non-English sources and AI-use/competing-interest disclosure.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -70,7 +75,7 @@ re-check the live Journal of the American Musicological Society author instructi
 - [ ] Archival, documentary, and notational sources are handled accurately and critically.
 - [ ] Engagement with the relevant musicological scholarship is current and fair.
 - [ ] Music examples are accurate and to specification, and reproduction permissions are secured or planned.
-- [ ] The manuscript and examples are anonymized and follow Chicago notes-and-bibliography style.
+- [ ] The manuscript and examples are anonymized and use shortened Chicago footnotes with a complete works-cited list.
 
 ## Common desk-reject triggers
 

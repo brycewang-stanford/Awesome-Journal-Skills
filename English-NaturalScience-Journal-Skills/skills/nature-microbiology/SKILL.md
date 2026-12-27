@@ -7,7 +7,7 @@ description: Use when targeting Nature Microbiology (Nat Microbiol) or deciding 
 
 ## Journal positioning
 
-Nature Microbiology is Springer Nature's specialist journal for microbiology and microbial ecology in the broadest sense, covering bacteria, archaea, viruses, fungi, and protozoa across basic science, host-microbe interactions, environmental microbiology, and the microbiome. The journal requires a conceptual advance that moves the field — a new mechanism, a principle of microbial biology with broad implications, or a discovery that shifts understanding of a host-pathogen relationship or a microbial community process. Descriptive microbiology, incremental strain characterization, and applied microbiological improvements without mechanistic insight are out of scope. The readership spans microbiologists, virologists, infectious disease biologists, and microbial ecologists; papers must be written for this full community, not just specialists in one pathogen. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer Nature Nature Microbiology site.
+Nature Microbiology is Springer Nature's specialist journal for microbiology and microbial ecology in the broadest sense, covering bacteria, archaea, viruses, fungi, and protozoa across basic science, host-microbe interactions, environmental microbiology, and the microbiome. The journal requires a conceptual advance that moves the field — a new mechanism, a principle of microbial biology with broad implications, or a discovery that shifts understanding of a host-pathogen relationship or a microbial community process. Incremental strain characterization and purely descriptive work without a wider message are poor fits, but the topic range itself is wide: the aims and scope page lists applied, industrial, and clinical microbiology, epidemiology, public health, and vaccines alongside pathogenesis and physiology. The readership spans microbiologists, virologists, infectious disease biologists, and microbial ecologists; papers must be written for this full community, not just specialists in one pathogen. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer Nature Nature Microbiology site.
 
 ## When to trigger
 
@@ -31,12 +31,12 @@ Nature Microbiology is Springer Nature's specialist journal for microbiology and
 - Microbiome studies that rely solely on 16S amplicon sequencing without mechanistic follow-up or metagenomic validation rarely clear the Nature Microbiology bar.
 - Viral phylodynamics and evolutionary analyses must use current model-based inference with uncertainty quantification; sampling-bias awareness is expected for clinical sequences.
 - Animal models must be appropriate for the pathogen and the claim; primary human-cell or ex vivo data add translational credibility.
-- Data deposition: genomes and sequences in NCBI/ENA, metagenomes in SRA, structures in PDB/EMDB; code for computational analyses must be publicly available.
+- Data deposition: genomes and sequences in NCBI/ENA, metagenomes in SRA, structures in PDB/EMDB; custom code central to the claims must be available to editors and reviewers and covered by a code availability statement (public release is described as best practice).
 - A Nature Life Sciences Reporting Summary is required; biosafety and ethics declarations for work with pathogens, human samples, and animal models are mandatory.
 
 ## Structure & house style
 
-- Articles are the primary format; Letters (shorter) may exist — re-check current article-type options on the live site.
+- Primary-research types are Article, Analysis, Brief Communication, and Resource (a large data set of broad utility); Letter is not on the content-types page.
 - The title should convey the biological advance, not the pathogen or technique: "Mechanism of X immune evasion in Y pathogen" beats "Characterization of a Y pathogen protein."
 - The abstract must make the conceptual advance accessible to all Nature Microbiology readers — not just specialists in the focal pathogen; jargon must be defined or avoided.
 - Extended Data carries additional supporting experiments; Supplementary Information holds secondary technical materials, large datasets, and code.
@@ -46,8 +46,13 @@ Nature Microbiology is Springer Nature's specialist journal for microbiology and
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Microbiology author guidelines" and follow the current Springer Nature version.
-- Re-check article-type definitions and length/figure limits; confirm current Abstract format (unstructured, character-limited).
+- Official author guidelines: https://www.nature.com/nmicrobiol/submission-guidelines (hub) and https://www.nature.com/nmicrobiol/content (content types and limits). nature.com returned HTTP 503 on 2026-12-27, so the pages below were read that day as archive snapshots.
+- Verified essentials (content types, snapshot 2025-01-31, the newest usable one; a search rendering on 2026-12-27 agreed):
+  - Article: main text up to 3,500 words excluding abstract, Methods, references, and legends; unreferenced abstract up to 150 words; up to 6 display items and 10 Extended Data items; about 50 references. Resource: up to 4,000 words. Brief Communication: 1,000–1,500 words including abstract, references, and legends, 70-word abstract, 2 display items.
+  - Peer review: double-anonymized review is optional at submission (hub, snapshot 2024-10-07); authors can opt in to transparent peer review before acceptance (https://www.nature.com/nmicrobiol/editorial-policies/peer-review, snapshot 2024-01-14).
+  - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22): every original-research paper needs a data availability statement, plus a code availability statement when custom code is central; life-science, behavioural, and ecology/evolution/environmental papers need a completed Reporting Summary at review, published with the paper.
+  - Fees: hybrid. Primary research can go by the subscription route or gold open access with an APC (https://www.nature.com/nmicrobiol/our-publishing-models, snapshot 2024-10-07); Reviews and other non-primary types are subscription-only. The current APC amount was not verified; see https://www.nature.com/nmicrobiol/submission-guidelines/publishing-options.
+- Re-check article-type definitions and length/figure limits; confirm the abstract limit (unreferenced, word-limited).
 - Re-check data-deposition requirements for sequence data, metagenomic data, and structural data; confirm accession-number provision before acceptance.
 - Re-check the Life Sciences Reporting Summary, biosafety declarations, ethics and IRB approval documentation, animal-use reporting, and dual-use research of concern (DURC) policy for pathogen studies.
 - Confirm competing-interests and funding disclosures, AI-use policy, and preprint policy (bioRxiv posting is generally supported).
@@ -64,9 +69,9 @@ Nature Microbiology is Springer Nature's specialist journal for microbiology and
 
 ## Common desk-reject triggers
 
-- A descriptive microbiology study: new species description, strain characterization, or epidemiological surveillance without mechanistic or conceptual advance.
+- A descriptive microbiology study: new species description, strain characterization, or epidemiological surveillance without a mechanistic or conceptual advance, or (for a Resource) without a data set of broad utility.
 - A microbiome paper that reports 16S compositional data without mechanism, with weak causal inference, or without functional validation of the key finding.
-- A study whose significance is primarily clinical (treatment outcomes, drug trial) rather than mechanistic microbiology: better suited to `the-lancet-infectious-diseases` or a clinical specialty journal.
+- A study whose significance is purely clinical (treatment outcomes, drug trial) with little to say about the microorganism, even though clinical microbiology is in scope: better suited to `the-lancet-infectious-diseases` or a clinical specialty journal.
 - An antimicrobial resistance paper that maps resistance genes without illuminating the evolutionary mechanism or the molecular basis of resistance.
 - A single-pathogen study whose conclusions are too organism-specific to carry meaning for microbiologists working on other systems.
 

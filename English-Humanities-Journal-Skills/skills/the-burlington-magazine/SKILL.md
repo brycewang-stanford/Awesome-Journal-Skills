@@ -7,17 +7,17 @@ description: Use when targeting The Burlington Magazine or deciding whether a co
 
 ## Journal positioning
 
-The Burlington Magazine is the pre-eminent venue for **connoisseurship and object-based
-art history**: attribution, dating, provenance, technical and conservation findings,
-and the scholarship of collections, exhibitions, and the art market. Its defining
-expectation is a precise, well-documented contribution that advances knowledge of a
-specific work, group, or body of evidence — a new attribution, a rediscovery, a
-documentary or technical finding, or a corrective to the record — argued from direct
-examination of the object and the primary sources. Broad theoretical essays with no
-object at their center, or speculative claims unsupported by close evidence, are a poor
-fit here. This skill is a **fit / venue-selection / re-framing** aid. It does not
-replace the journal's current submission guidelines. Before submitting, re-check the
-live Burlington Magazine author instructions.
+The Burlington Magazine is the pre-eminent venue for **connoisseurship and object-based art
+history**: attribution, dating, provenance, technical and conservation findings, and the
+scholarship of collections, exhibitions, and the art market. It considers art of all
+periods, media, and regions. Its defining expectation is a precise, well-documented
+contribution that advances knowledge of a specific work, group, or body of evidence — a new
+attribution, a rediscovery, a documentary or technical finding, or a corrective to the
+record — argued from direct examination of the object and the primary sources. Broad
+theoretical essays with no object at their center, or speculative claims unsupported by
+close evidence, are a poor fit here. This skill is a **fit / venue-selection / re-framing**
+aid. It does not replace the journal's current submission guidelines. Before submitting,
+re-check the live Burlington Magazine author instructions.
 
 ## When to trigger
 
@@ -62,33 +62,38 @@ live Burlington Magazine author instructions.
 
 ## Structure & house style
 
-- Focused article or shorter note built around a specific object, finding, or
-  documentary discovery; re-check current article types and length expectations on the
-  live guide.
-- Citation follows the journal's current style with full notes; provenance and archival
-  references follow the journal's form.
-- Anonymization for review per current policy where applicable (self-citations and
-  acknowledgements).
-- Image rights are central and the journal is illustration-led: secure high-quality
-  reproduction permissions for every work discussed, including comparative images and
-  technical photographs, and budget for fees before acceptance.
-- Figures must meet the journal's specifications (high resolution, format, captions,
-  credit lines, dimensions and medium) with permissions and an illustration list.
-- Foreign-language documents are quoted and translated per policy; transcriptions of
-  archival sources follow the journal's conventions.
+- Focused article (around 3,000 words preferred, 5,000 maximum) or shorter notice (up to
+  1,500 words) built around a specific object, finding, or documentary discovery.
+- Citation follows the Magazine's own house style, in British spelling; footnotes are few
+  and limited to references (discursive footnotes are cut).
+- Articles deemed potentially suitable go to double-blind peer review; the page gives no
+  separate anonymization instruction, so remove identifying self-references.
+- The journal is illustration-led, but the Magazine pays all costs related to images and
+  settles high-resolution files and rights clearance with the author after acceptance.
+- At submission, send only low-resolution images in a separate Word file, plus a list of
+  illustrations with their sources; a 3,000-word article can carry up to about ten.
+- Articles based on unpublished documents need a transcription as an appendix (no
+  translation required there); quotations in the body must be in English.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the journal's publisher anchors,
   then cite the current Burlington Magazine page you checked.
-- Search the live site for "The Burlington Magazine submission guidelines" and follow
-  the current version.
-- Re-check article types (article vs. shorter note), length expectations, and any
-  abstract requirement.
-- Confirm the citation/style format and any anonymization for review.
-- Re-check image-reproduction permissions, high-resolution figure specifications, the
-  illustration list, and any reproduction-cost policy.
+- Official author guidelines: https://www.burlington.org.uk/about-us/submit-an-article (live page
+  refused automated reading on 2026-12-27; read as the archive snapshot of 2026-11-08).
+- Verified essentials, as of that snapshot:
+  - Before submitting, email the editorial office a synopsis of at most 150 words, in English, with
+    the word count, to check suitability.
+  - Articles preferably around 3,000 words, 5,000 maximum; shorter notices up to 1,500; all counts
+    include footnotes. English preferred, but the main European languages are accepted.
+  - Double-blind peer review, with a decision aimed at within four months. Submit a Word file by
+    email, not a PDF.
+  - The Magazine pays all image costs; do not send high-resolution files with the submission.
+- Re-check article types (article vs. shorter notice), length limits, and the synopsis step.
+- Confirm the reference form in the "Notes on House style" section and any anonymization for
+  review.
+- Re-check the illustration list, the low-resolution image file, and the image-cost policy.
 - Re-check competing-interest, funding (if applicable), and AI-use disclosure, plus any
   translation/transcription policy for archival sources.
 - If the live official instructions conflict with this skill, the official instructions
@@ -99,9 +104,9 @@ live Burlington Magazine author instructions.
 - [ ] The object-based claim (attribution, finding, or correction) is stated precisely and is the center of the piece.
 - [ ] Close visual/technical examination and documentary evidence directly support the conclusion.
 - [ ] Primary sources, provenance, and prior catalogues are addressed and the claim's uncertainty is stated.
-- [ ] Anonymization for review (where required) follows current policy.
-- [ ] High-resolution reproduction permissions are secured and figures meet specifications.
-- [ ] Archival transcriptions and non-English documents are quoted and translated per policy.
+- [ ] A synopsis has been cleared with the editorial office, and identifying self-references are removed.
+- [ ] Low-resolution images and an illustration list with sources are ready; high-resolution files wait until acceptance.
+- [ ] Unpublished documents are transcribed in an appendix and quoted in English in the body.
 
 ## Common desk-reject triggers
 
@@ -109,14 +114,15 @@ live Burlington Magazine author instructions.
 - An attribution or provenance claim that overreaches the evidence or ignores prior catalogues.
 - Vague stylistic assertion not anchored in close examination or technical/documentary support.
 - Speculative reconstruction unsupported by archival or material evidence.
-- Missing high-resolution image permissions, or figures below the journal's specification.
+- Over the 5,000-word maximum, or argument carried in long discursive footnotes.
 - Wrong venue: a conceptual or theory-driven argument better served by a generalist or theory journal.
 
 ## Re-routing decision
 
 - Broad, all-periods generalist art-history article → `the-art-bulletin`.
 - Theoretically and methodologically reflective art history → `art-history`.
-- Contemporary art, criticism, theory, or the avant-garde → `october`.
+- Contemporary art, criticism, theory, or the avant-garde → `october`; for research on contemporary
+  art, the Magazine also points authors to its online platform, Burlington Contemporary.
 - Interdisciplinary critical theory across the humanities → `critical-inquiry`.
 - Aesthetics / philosophy of art is the core contribution → `the-journal-of-aesthetics-and-art-criticism`.
 
@@ -129,7 +135,7 @@ live Burlington Magazine author instructions.
 [Argument] <the object-based claim in one line — attribution, finding, or correction>
 [Objects/images] <the specific work(s) examined and the visual/technical evidence>
 [Sources/documentation] <does the documentary + examination evidence clear the connoisseurship bar?>
-[Image permissions] <are high-resolution reproduction rights and figure specs in hand?>
+[Images] <are low-resolution images and a sourced illustration list ready for submission?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <article type / citation style / anonymization / image permissions / transcription>
 [Re-route suggestion] <if not a fit, a better-matched venue>

@@ -1,13 +1,13 @@
 ---
 name: ecai-related-work
-description: Use when writing the ECAI related-work section — covering the relevant general-AI lanes (symbolic, learning, multi-agent, application) for a broad reviewer pool, writing delta-first positioning, keeping self-citations double-blind, and doing it within a tight reference budget (1 page standalone / 2 pages in IJCAI-ECAI 2026).
+description: Use when writing the ECAI related-work section — covering the relevant general-AI lanes (symbolic, learning, multi-agent, application) for a broad reviewer pool, writing delta-first positioning, keeping self-citations double-blind, and doing it within a tight reference budget (up to 2 pages at ECAI 2027, shared with any ethics statement).
 ---
 
 # ECAI Related Work
 
 ECAI's related work has a peculiar difficulty: the reviewer pool is **broad** (a planning paper may
 draw a KR reviewer and an ML reviewer), yet the **space is tiny** — the body is 7 pages and
-references overflow into only 1 page (standalone ECAI) or 2 pages (IJCAI-ECAI 2026). You must
+references overflow into at most 2 further pages, shared with any ethics statement (ECAI 2027). You must
 position against the right lanes for a general audience *and* stay compact.
 
 ## Cover the lanes a general-AI reviewer will expect
@@ -24,7 +24,7 @@ a section that only cites its author's home subfield:
 - **Cross-venue neighbors** — the closest work at IJCAI, AAAI, AAMAS, KR, or a specialist venue, so
   a reviewer from that community sees you know the field's flagship results.
 
-You will not cover all lanes deeply at 7+1(2) pages — cover the ones your claim actually engages,
+You will not cover all lanes deeply at 7+2 pages — cover the ones your claim actually engages,
 and cite the canonical entry point for the rest.
 
 ## Delta-first positioning
@@ -54,7 +54,7 @@ grep -nEi 'our (previous|prior|earlier) (work|paper|system|approach)|we previous
 
 ## Budget discipline
 
-- The reference pages are **1 page** (standalone) or **2 pages** (IJCAI-ECAI 2026) — finite. Prune
+- The extra pages are **at most 2** at ECAI 2027 (ECAI 2024/2025 allowed 1) — finite. Prune
   to the works that *position the contribution*, not every paper you read.
 - Prefer the **canonical** citation for a well-known result over three secondary ones.
 - Move an extended survey-style discussion to the **supplement** if it is not decision-critical
@@ -78,6 +78,6 @@ grep -nEi 'our (previous|prior|earlier) (work|paper|system|approach)|we previous
 [Lanes covered] symbolic / learning / multi-agent / application / cross-venue — which apply, all present?
 [Delta statements] each closest competitor -> one-sentence delta? gaps: <list>
 [Double-blind] self-citations third-person; no identifying system names? yes/no
-[Budget] reference pages within 1 (standalone) / 2 (2026); extended survey moved to supplement?
+[Budget] references plus any ethics statement within 2 pages (ECAI 2027); extended survey moved to supplement?
 [Neighbor check] closest IJCAI/AAAI/AAMAS/KR result cited? yes/no
 ```

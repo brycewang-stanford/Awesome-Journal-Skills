@@ -7,7 +7,7 @@ description: Use when targeting The New England Journal of Medicine (NEJM) or de
 
 ## Journal positioning
 
-The New England Journal of Medicine, published by the Massachusetts Medical Society, is the most widely read and cited general medical journal in the world. It publishes clinical trials, epidemiological studies, and clinical reviews that change or define standard-of-care practice across all of medicine. The NEJM editorial culture is centered on clinical practice impact: a study must be definitive, practice-changing, and broadly relevant to physicians across specialties — not merely statistically significant or methodologically rigorous in the abstract. The readership is the global physician and clinical-researcher community; non-clinicians are a secondary audience. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on nejm.org.
+The New England Journal of Medicine, published by the Massachusetts Medical Society, is one of the leading general medical journals. It publishes clinical trials, epidemiological studies, and clinical reviews that change or define standard-of-care practice across all of medicine. The NEJM editorial culture is centered on clinical practice impact: a study must be definitive, practice-changing, and broadly relevant to physicians across specialties — not merely statistically significant or methodologically rigorous in the abstract. The readership is the global physician and clinical-researcher community; non-clinicians are a secondary audience. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on nejm.org.
 
 ## When to trigger
 
@@ -23,32 +23,38 @@ The New England Journal of Medicine, published by the Massachusetts Medical Soci
 - Diagnostic-accuracy studies for novel biomarkers or imaging strategies when the population and clinical implications are broad and the design is definitive.
 - Device and procedure trials: non-inferiority, superiority, or equivalence trials for surgical interventions, devices, or procedures when the clinical impact is field-defining.
 - Global health and pandemic-response studies with broad public-health implications, including vaccine trials, outbreak surveillance, and therapeutic trials in high-burden diseases.
-- Case Reports and Case Records are a distinct NEJM tradition (Case Records of the Massachusetts General Hospital) — check current editorial policy for unsolicited case submissions.
+- Clinical cases: Brief Report is NEJM's format for 1-3 patients or a single family (it is not a short trial report). Case Records of the Massachusetts General Hospital is not among the article types on the author page checked.
 
 ## Method & evidence bar
 
 - Practice-changing evidence is the editorial standard: a positive RCT must be definitive (adequately powered, pre-specified primary endpoint, appropriate control arm), not exploratory or hypothesis-generating.
-- Trial registration is mandatory: all clinical trials must be prospectively registered in a WHO-approved primary registry (ClinicalTrials.gov or equivalent) prior to enrollment; NEJM enforces this at submission.
-- CONSORT reporting is required for randomized trials; STROBE for observational studies; STARD for diagnostic studies; PRISMA for systematic reviews and meta-analyses — the appropriate checklist must accompany submission.
+- Trial registration is mandatory: all clinical trials must be registered in an acceptable registry (a WHO-listed registry or a WHO ICTRP primary registry) before the onset of patient enrollment; NEJM checks this at submission, before peer review.
+- Randomized trials should include a CONSORT-format flow diagram, and the editors encourage authors to supply the information in the CONSORT checklist. STROBE (observational), STARD (diagnostic), and PRISMA (systematic reviews) are good practice, but the NEJM author pages checked do not name them as submission requirements.
 - Pre-specified analysis plans: primary endpoints, secondary endpoints, subgroup analyses, and statistical methods must be pre-specified; post-hoc subgroup fishing is a desk-reject trigger.
 - Safety data: all efficacy trials must provide complete adverse-event reporting; NEJM applies a high standard for safety characterization.
 
 ## Structure & house style
 
-- NEJM uses a **structured abstract** for Original Articles: Background, Methods, Results, Conclusions — each section is mandatory and has implied length norms. Unstructured abstracts are not used for clinical trials.
+- NEJM uses a **structured abstract** for Original Articles: Background, Methods, Results, Conclusions — four labeled paragraphs, 250 words at most in total, with the trial registration number.
 - The structured abstract must convey the trial design, population, intervention, primary endpoint, key result with effect size and confidence interval, and clinical conclusion — not p-values alone.
 - The introduction should be brief (2–3 paragraphs) and frame the clinical gap directly; NEJM reads write for a generalist physician, not a subspecialist.
-- Tables and figures must be self-contained; CONSORT flow diagram is required for trials.
+- Tables and figures must be self-contained; trials should include a CONSORT-format flow diagram.
 - Supplementary appendix carries extended methods, additional analyses, and supplementary tables; the main paper must be readable without it.
 - Conflict of interest and funding disclosures are prominently formatted and published alongside the article.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "NEJM information for authors" and follow the current Massachusetts Medical Society version.
+- Official author guidelines: https://www.nejm.org/author-center/article-types, https://www.nejm.org/author-center/new-manuscripts, and https://www.nejm.org/about-nejm/editorial-policies (taken from this repository's NEJM depth-pack source map, verified 2026-11-23; nejm.org refuses automated reads, so that map rests on search renderings, and the limits and policies below were checked again on 2026-12-27 against archive copies of 2025-06-04, 2025-07-07, and 2026-07-31 respectively).
+- Verified essentials, as of 2026-11-23 unless another date is given:
+  - Original Article: at most 2,700 words (excluding abstract, figure legends, and table notes), 5 tables and figures combined, and 40 references; structured abstract of at most 250 words.
+  - Trials: registration before enrollment, ICMJE data-sharing statement, and (for all interventional trials) protocol and statistical analysis plan with the submission.
+  - ICMJE disclosure form; any AI use described in both the cover letter and the submitted work; a cover letter is otherwise optional (archive copy of 2025-07-07).
+  - No submission or publication fees (archive copy of 2026-07-31). The peer-review model was not verified.
+- For the full workflow install `nejm-skills`.
 - Confirm trial registration: registry name, trial number, and date of registration (must be prior to first patient enrollment) must be stated in the Methods.
-- Attach the completed CONSORT checklist (for RCTs), STROBE (observational), STARD (diagnostic), or PRISMA (systematic review/meta-analysis) as appropriate.
-- Re-check article-type requirements: Original Article, Brief Report, Clinical Practice, Review Article, Case Record, Perspective, Sounding Board — each has distinct format and length norms.
+- For randomized trials, include the CONSORT-format flow diagram and provide the CONSORT checklist information in the manuscript or supplementary appendix.
+- Re-check article-type requirements: Original Article, Special Article, Brief Report, Clinical Problem-Solving, Clinical Practice Review, Other Review, Perspective, Sounding Board — each has distinct format and length norms.
 - Verify competing-interests disclosures: NEJM requires comprehensive conflict-of-interest forms for all authors and sometimes for editorialists; the ICMJE form is typically used.
 - Confirm data-sharing: NEJM adheres to the ICMJE data-sharing policy — trials must include a data-sharing statement specifying what data will be shared, with whom, and when.
 - Check AI-use disclosure, IRB/ethics approval, informed consent documentation, and any DSMB (Data Safety Monitoring Board) statement for trials.
@@ -57,8 +63,8 @@ The New England Journal of Medicine, published by the Massachusetts Medical Soci
 ## Pre-submission self-check
 
 - [ ] One sentence stating what clinical practice this paper changes and for which patient population — if this cannot be stated clearly, the paper may not be NEJM-tier.
-- [ ] The trial is prospectively registered with a WHO-approved registry; the registration number and date appear in the manuscript.
-- [ ] The CONSORT (or equivalent) checklist is completed, and the CONSORT flow diagram is ready as a figure.
+- [ ] The trial is prospectively registered in a registry NEJM accepts; the registration number and date appear in the manuscript.
+- [ ] The CONSORT flow diagram is ready as a figure, and the CONSORT checklist information is covered in the manuscript or appendix.
 - [ ] The primary endpoint is pre-specified and clearly distinguished from secondary and exploratory endpoints in the analysis plan.
 - [ ] The structured abstract is drafted with all four sections (Background, Methods, Results, Conclusions) in NEJM format; effect size with 95% CI is stated in Results.
 - [ ] Competing-interests and data-sharing statements are prepared for all authors.
@@ -68,7 +74,7 @@ The New England Journal of Medicine, published by the Massachusetts Medical Soci
 - Trials that are not prospectively registered, or registered after enrollment began — NEJM enforces this without exception.
 - Studies that are adequately powered but do not produce practice-changing findings: a well-conducted trial of a marginal intervention is not NEJM-tier.
 - Post-hoc subgroup analyses presented as primary findings without pre-specification — immediately flagged as potentially inappropriate inference.
-- Missing CONSORT checklist or a CONSORT flow diagram that does not account for all randomized participants.
+- A missing CONSORT flow diagram, or one that does not account for all randomized participants.
 - Observational studies framed with causal language without a credible epidemiological design (propensity matching alone is insufficient for NEJM-level causal inference claims).
 - Single-center trials for conditions where multicenter evidence is expected — underpowered or ungeneralizable designs for the significance level claimed.
 

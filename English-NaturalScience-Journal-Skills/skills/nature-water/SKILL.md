@@ -46,7 +46,12 @@ Nature Water is a Springer Nature journal that publishes high-impact primary res
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Water submission guidelines" and follow the current Springer Nature version.
+- Official author guidelines: https://www.nature.com/natwater/content (content types; nature.com returned HTTP 503 on 2026-12-27; read that day as an archive snapshot of 2025-08-04, and a search rendering gave the same length, abstract, and display-item limits).
+- Verified essentials, as of the snapshot date:
+  - Article (the single format for original research): up to 3,000 words excluding abstract, Methods, references, and figure legends; unreferenced abstract up to 150 words; up to 7 display items; about 50 references as a guideline.
+  - Analysis (new analysis of existing or comparative data, new models, systematic reviews, meta-analyses): up to 4,000 words and 8 display items.
+  - Reviews are usually commissioned; send a pre-submission enquiry with a synopsis first.
+  - Double-blind review is optional (listed on https://www.nature.com/natwater/submission-guidelines, archive snapshot of 2026-01-07). Open-access fees were not verified.
 - Re-check current word, display-item, and reference limits for each article type; confirm Methods-after-main-text and Extended Data conventions.
 - Re-check Nature-family data-availability and code-availability policy; confirm accepted FAIR repositories and persistent-identifier requirements.
 - Re-check reporting-standards, author-contribution, competing-interests, funding, and AI-use disclosure; confirm preprint policy (bioRxiv/EarthArXiv posting is generally compatible).

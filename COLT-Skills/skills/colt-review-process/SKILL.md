@@ -6,13 +6,16 @@ description: Use when reasoning about COLT (Conference on Learning Theory) peer 
 # COLT Review Process
 
 Use this to plan around COLT's review pipeline. Process facts below were verified
-against the COLT 2027 CFP on 2026-11-23; mechanics are re-decided by each edition's
+against the COLT 2027 CFP on 2026-12-27; mechanics are re-decided by each edition's
 program chairs, so reconfirm in the cycle you are in.
 
 ## The COLT 2027 pipeline
 
 - Submission by January 29, 2027 (AoE) for COLT 2027, the 40th edition; the portal is
   not yet announced (CMT in 2025-2026; 待核实 for 2027).
+- Before review, a per-author submission cap may be applied retroactively, with surplus
+  papers removed blindly at random; the chairs expect a cap between 3 and 5. Papers whose
+  authors are all within the cap are all reviewed.
 - Double-anonymous refereeing with a twist: reviewers do not see author names, but the
   area chair handling the paper does, and may reveal identities to a reviewer during
   the rebuttal period on request when needed for a proper review.
@@ -49,7 +52,7 @@ consequences:
 | Significance | Resolving a known open question; improving a known rate; a clean new model | A bound in a model nobody asked about, unmotivated |
 | Novelty of technique | An argument that visibly cannot be assembled from known parts | A reduction the reviewer completes in the margin |
 | Tightness / completeness | Matching upper and lower bounds; explicit regime coverage | Upper bound only, gap to the known lower bound unexamined |
-| Clarity | Formal setup early, roadmap per proof, stable notation | Definitions scattered; appendix required to parse the theorem |
+| Exposition (high emphasis in the COLT 2027 call) | Motivates the problem, places it among neighbouring work, explains the insight; formal setup early, roadmap per proof, stable notation | Definitions scattered; appendix required to parse the theorem |
 
 ## Decision dynamics
 
@@ -103,6 +106,12 @@ is a framing problem the rebuttal must solve.
 
 - Submissions are confidential; reviewers may not use or share the results before
   publication.
+- COLT 2027 reviewers may use privacy-compliant LLMs to assist their review (no training on
+  logged data, limited retention) and must declare the extent in a confidential comment to
+  SPC members and PC chairs; sharing a submission with any other LLM is not allowed.
+  COLT 2026 barred reviewers from sharing submissions with any LLM.
+- The extent of LLM use an author declares in the "AI usage" section will not decide
+  acceptance, according to the COLT 2027 call.
 - COLT publishes a code of conduct for participants (a COLT 2027 page exists at
   learningtheory.org/colt2027/code-of-conduct.html); professional-conduct expectations
   extend to the rebuttal tone.
@@ -125,7 +134,7 @@ is a framing problem the rebuttal must solve.
 
 ```text
 [Stage] pre-submission / under review / rebuttal / decision
-[Score driver] correctness / significance / technique / tightness / clarity
+[Score driver] correctness / significance / technique / tightness / exposition
 [Reviewer engagement] deep proof-level / shallow-summary (framing failed)
 [Rebuttal leverage] <the one thread that can move the decision>
 [Process facts to reconfirm] <current-cycle items still 待核实>

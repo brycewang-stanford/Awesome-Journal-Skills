@@ -15,7 +15,7 @@
       "name": "recsys-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve RecSys-specific skills for recommender-systems conference submission strategy, grounded in the official RecSys 2026 Call for Contributions, recsys.acm.org cycle pages, ACM Digital Library proceedings, and dblp.",
+      "description": "Twelve RecSys-specific skills for recommender-systems conference submission strategy, grounded in the official RecSys 2027 Main Track call and RecSys 2026 Call for Contributions, recsys.acm.org cycle pages, ACM Digital Library proceedings, and dblp.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

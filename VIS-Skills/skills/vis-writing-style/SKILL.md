@@ -26,6 +26,8 @@ chart bolted on, instead of a contribution about how people see and reason with 
 - **Report limitations honestly.** Name where the encoding breaks down (scale, occlusion, data
   type), where the study's validity is bounded, and what you did not test — reviewers reward candor
   and punish over-claiming.
+- **Put a DOI on every reference that has one.** VIS 2027 requires it, and a substantial number of
+  missing DOIs is a named desk-reject ground; check each entry for correctness while you add them.
 - **Respect the 9+2 page budget as a design constraint,** not a formatting afterthought; a
   figure-heavy field forces deliberate space choices.
 - **Maintain double-blind wording** (if you opted in) in self-citations, system names,

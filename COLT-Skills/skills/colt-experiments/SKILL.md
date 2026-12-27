@@ -6,7 +6,7 @@ description: Use when deciding whether a COLT (Conference on Learning Theory) pa
 # COLT Experiments
 
 Start from the venue truth: **COLT imposes no experiments requirement, and most COLT
-papers contain no experiments.** The COLT 2027 CFP (checked 2026-11-23) asks for
+papers contain no experiments.** The COLT 2027 CFP (checked 2026-12-27) asks for
 theoretical machine-learning contributions and mentions no empirical-evaluation
 expectation beyond noting that authors are welcome to support their analysis with
 relevant experimental results; papers are accepted on theorems. The decision this skill supports is

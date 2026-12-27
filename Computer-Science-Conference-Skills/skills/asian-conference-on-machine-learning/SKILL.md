@@ -28,7 +28,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat ACML as a AI/ML regional flagship venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
+- Reviewer lens: Treat ACML as an AI/ML regional flagship venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: machine learning methods, theory, and applications with strong Asia-Pacific community visibility.
 - Distinctive fingerprint for reviewer calibration: machine, learning, methods, theory, applications, strong, asia-pacific, community, visibility, venue-specific, contribution, regional, flagship, acml-conf.
@@ -70,9 +70,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.acml-conf.org/
+- Official call for papers: https://www.acml-conf.org/2026/calls/papers/ (read 2026-12-27). ACML 2026, the 18th edition, was held in Melbourne, December 1-4, 2026; `www.acml-conf.org/2027/` returned 404 that day.
+- Verified essentials for ACML 2026, which had two publication tracks:
+  - Conference track (deadline July 5, 2026): 16 pages including references and appendix, double-blind, published in PMLR; non-anonymous, over-length or off-format papers are rejected without review.
+  - Journal track (deadline June 20, 2026): 20 pages including references and appendices, single-blind, run on the *Machine Learning* journal's review process; it must be submitted to both OpenReview and Springer Nature, and extended versions of published conference papers are not eligible.
+  - Each submission had to nominate at least one author as a reviewer (unless an author had served as area chair) or be desk-rejected; an accepted paper is published only if an author presents it at the conference.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: OpenReview for both tracks, plus Springer Nature's system for the journal track.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

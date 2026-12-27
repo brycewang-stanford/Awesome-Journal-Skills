@@ -9,8 +9,8 @@ description: Use when targeting Annual Review of Plant Biology or deciding wheth
 
 Annual Review of Plant Biology, published by Annual Reviews, publishes **authoritative,
 comprehensive review articles** that synthesize the state of a plant-biology field for a
-broad scientific readership. It is an **invited-review venue**: articles are normally
-commissioned by the editorial committee, and the contribution is a balanced, forward-looking
+broad scientific readership. It is an **invited-review venue**: articles are written on
+invitation from the editorial committee, and the contribution is a balanced, forward-looking
 synthesis of a literature — not new primary data. The single largest mismatch is submitting
 unsolicited primary research, or a narrow mini-review that reads like a grant introduction
 rather than a definitive field synthesis. Authors with a compelling topic typically propose
@@ -69,8 +69,20 @@ the commissioning process.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the official source anchors, then
   cite the current Annual Review of Plant Biology page you checked.
-- Search the live site for "Annual Review of Plant Biology information for authors" and
-  follow the current Annual Reviews version, including how topics are commissioned/proposed.
+- Official proposal and author policy: <https://www.annualreviews.org/page/authors/author-instructions/unsolicited-authors>
+  (the site refused automated reading; read
+  from an archive snapshot of 2026-11-20).
+- Verified essentials, as of that snapshot unless marked:
+  - Articles are written on invitation from an Editorial Committee. Unsolicited articles submitted without
+    prior agreement are not considered, and primary research is not published.
+  - This journal accepts proposals: email the address on that page, name the journal in the subject
+    line, and put in the body a title, author list, links to CVs, an abstract of about 150 words and a short
+    rationale, with no attachments. Feedback can take nearly a year; a proposal accepted in 2027 generally
+    appears in the 2029 volume.
+  - No author fees; articles are open access through Subscribe to Open.
+  - Author handbook (<https://www.annualreviews.org/pb-assets/authors%20assets/authorhandbook-numbered.pdf>,
+    revised February 2020, read 2026-12-27): abstract at most 150 words, up to 6 keywords, up to 8 Summary
+    Points and 8 Future Issues; article length is set in the invitation letter.
 - Confirm whether the article is invited; if not, identify the route to propose a topic to
   the editorial committee.
 - Re-check length, section, figure/table, and reference-style expectations.

@@ -1,6 +1,6 @@
 ---
 name: aej-applied-economics
-description: Use when targeting American Economic Journal: Applied Economics or deciding whether an applied micro manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: "Use when targeting American Economic Journal: Applied Economics or deciding whether an applied micro manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics."
 ---
 
 # American Economic Journal: Applied Economics (aej-applied-economics)
@@ -9,7 +9,7 @@ description: Use when targeting American Economic Journal: Applied Economics or 
 
 AEJ: Applied Economics is the American Economic Association's home for empirical applied microeconomics one tier below AER's general-interest bar. It publishes credible, well-identified empirical work — labor, development, health, education, and adjacent applied fields — where the design is clean and the economic magnitudes are meaningful. The contribution can be field-specific rather than discipline-wide, but the identification and execution must be top-quality; this is where excellent applied micro that is "too narrow for AER" belongs.
 
-This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the editorial-manager submission system.
+This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the ScholarOne submission system.
 
 ## When to trigger
 
@@ -20,7 +20,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Scope & topic fit
 
-- Applied microeconomics with credible causal identification — labor, development, health, education, environment, and household behavior.
+- Applied microeconomics with credible causal identification — labor, development, health, education, environment, and household behavior; the journal also names demography, empirical corporate finance, empirical trade, and empirical behavioral economics.
 - Field experiments (RCTs) and natural/quasi-experiments exploiting policy changes, shocks, or discontinuities.
 - Empirical papers whose value is a clean design answering a well-posed applied question, with economically interpretable effects.
 - Reduced-form work; lighter on heavy structural modeling than AEJ: Micro or general-interest venues.
@@ -36,15 +36,22 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the applied question, the identification strategy, the headline effect and its magnitude, and what we learn that we did not before.
 - Lead with the design and the clean estimate; develop mechanism and heterogeneity as support, with secondary analyses in an online appendix.
-- AEJ uses an unstructured abstract and JEL codes; robustness and supplementary tables belong in the appendix.
+- The abstract is capped at 100 words, and the AEA Style Guide (optional at submission, required once accepted) wants standard errors in parentheses and no significance asterisks; robustness and supplementary tables belong in the appendix.
 - Exhibits should report magnitudes and let the central estimate be read from one table or figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "AEJ: Applied Economics submission guidelines" and the AEA "Data and Code Availability Policy," and follow the current versions.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and figure/table standards on the editorial-manager system.
-- Re-check the current data/code deposit and verification workflow (openICPSR / AEA Data Editor), and for RCTs any pre-registration / trial-registry and pre-analysis-plan expectations — enforced before acceptance.
+- Official author guidelines: https://www.aeaweb.org/journals/app/submissions (read 2026-11-23, as recorded in the depth pack's source map).
+- Data and code policy: https://www.aeaweb.org/journals/data/data-code-policy.
+- Verified essentials, as of that date:
+  - Every manuscript must be anonymized, because the AEA is running a three-year trial of author-anonymized review: title and abstract on page 1, with names, affiliations, and acknowledgements in a separate "title page" PDF. The editorial-policy page still describes single-blind review.
+  - Abstract at most 100 words. Strongly recommended maximum of 40 pages at 11-point or 45 pages at 12-point (1.5 spacing, 1-inch margins), including figures, tables, references, and appendices.
+  - Submission fee: AEA members USD 200 / 100 / 0, nonmembers USD 300 / 200 / 0 (high- / middle- / low-income country), with 50 percent refunded if rejected without review; USD 15 per typeset page on publication.
+  - A Disclosure Statement PDF from each author, or the paper is not reviewed. AI use is described at submission; field experiments need an AEA RCT Registry number.
+- For the full workflow install `aej-applied-economics-skills`.
+- Re-check the fee tier, anonymization rules, and exhibit standards. The AEA pages read do not mention JEL codes; the ScholarOne form may still ask for them.
+- Re-check the current data/code deposit and verification workflow (openICPSR / AEA Data Editor), and for RCTs any pre-registration / trial-registry and pre-analysis-plan expectations — enforced before acceptance. This journal asks for the replication package with the resubmission after a revise-and-resubmit (editorial-policy page, read 2026-12-27).
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

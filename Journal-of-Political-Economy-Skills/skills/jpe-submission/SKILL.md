@@ -1,6 +1,6 @@
 ---
 name: jpe-submission
-description: Use when running the final pre-submission preflight for a Journal of Political Economy (JPE) manuscript via Editorial Manager — manuscript format, Chicago author-date references, the $250/$125 submission fee, single-blind review, exhibits, the Micro/Macro companion-journal choice, and supplementary files. Final mechanical gate; it does not improve the economic argument.
+description: Use when running the final pre-submission preflight for a Journal of Political Economy (JPE) manuscript via Editorial Manager — manuscript format, Chicago author-date references, the $250/$125 submission fee ($500/$375 from January 1, 2027), single-blind review, exhibits, the Micro/Macro companion-journal choice, and supplementary files. Final mechanical gate; it does not improve the economic argument.
 ---
 
 # Submission Preflight (jpe-submission)
@@ -11,7 +11,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 - Unsure what the Editorial Manager portal requires as separate files
 - Confirming format, references, and fee handling are correct
 
-> JPE (founded 1892, edited at the University of Chicago; lead editor **Esteban Rossi-Hansberg**) is published by the University of Chicago Press and processed through the **Editorial Manager (EM)** system (author portal: editorialmanager.com/jpolec). Review is **single-blind** (referees see authors; authors do not see referees), so author-anonymization is *not* required — this differs from a double-blind journal. A **submission fee** applies: **$250 for nonsubscribers, $125 for individual JPE subscribers**, non-refundable even if the paper is desk-rejected; a **waiver** is available to authors who completed **three or more JPE referee reports in the prior 12 months**. Since the 2023 launch of the companion journals **JPE Microeconomics** (lead editor John List) and **JPE Macroeconomics** (lead editor Greg Kaplan), decide up front whether your paper targets the flagship JPE or a field companion. Verify the current fee and guidelines on the official page before submitting; everything below is the durable structure of a JPE submission.
+> JPE (founded 1892, edited at the University of Chicago; lead editor **Esteban Rossi-Hansberg**) is published by the University of Chicago Press and processed through the **Editorial Manager (EM)** system (author portal: editorialmanager.com/jpolec). Review is **single-blind** (referees see authors; authors do not see referees), so author-anonymization is *not* required — this differs from a double-blind journal. A **submission fee** applies: **$250 for nonsubscribers, $125 for individual JPE subscribers** through December 31, 2026, rising to **$500 for nonsubscribers, $375 for subscribers from January 1, 2027** (notice on the Instructions for Authors, read 2026-12-27); it is non-refundable even if the paper is desk-rejected; a **waiver** is available to authors who completed **three or more JPE referee reports in the prior 12 months**. Since the 2023 launch of the companion journals **JPE Microeconomics** (lead editor John List) and **JPE Macroeconomics** (lead editor Greg Kaplan), decide up front whether your paper targets the flagship JPE or a field companion. Verify the current fee and guidelines on the official page before submitting; everything below is the durable structure of a JPE submission.
 
 ## Pre-submission checklist
 
@@ -34,7 +34,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 - [ ] Title page with authors, affiliations, acknowledgments, and funding included
 
 ### Fee & policy
-- [ ] Submission fee ready: **$250 nonsubscriber / $125 JPE subscriber** (non-refundable even on desk reject)
+- [ ] Submission fee ready: **$250 nonsubscriber / $125 JPE subscriber** through December 31, 2026; **$500 / $375** from January 1, 2027 (non-refundable even on desk reject)
 - [ ] If you completed **3+ JPE referee reports in the last 12 months**, request the fee **waiver** before paying
 - [ ] Data and code availability policy (JPE endorses **DCAS**) reviewed; replication package staged (see `jpe-replication-package`)
 - [ ] Not under review elsewhere; no duplicate/overlapping submission
@@ -53,7 +53,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 
 - Register/log in to the JPE Editorial Manager (EM) portal; have title, abstract, JEL codes, and the PDF ready before starting.
 - Upload the manuscript PDF; attach the online appendix and cover letter as the portal requests.
-- Complete the **$250/$125** fee step (or apply the 3-reports waiver); the paper is not forwarded to editors until the fee clears, and the fee is non-refundable even if desk-rejected.
+- Complete the fee step — **$250/$125** through December 31, 2026, **$500/$375** from January 1, 2027 — (or apply the 3-reports waiver); decisions are not released until the fee is paid or waived, and the fee is non-refundable even if desk-rejected.
 - Confirm the submission acknowledgment email and manuscript number arrive.
 
 ## Automated preflight (run this first)
@@ -82,8 +82,9 @@ it lists as *not checked* still needs the manual items below.
 
 - Wasting effort anonymizing the manuscript — JPE is **single-blind**, so author identity is expected
 - Numbered citations left in from a different journal's template instead of **Chicago author-date**
-- Paying the $250 fee when you qualified for the 3-referee-reports waiver
-- Forgetting the submission fee step, so the paper never reaches an editor
+- Paying the submission fee when you qualified for the 3-referee-reports waiver
+- Budgeting the 2026 fee ($250/$125) for a submission made on or after January 1, 2027 ($500/$375)
+- Forgetting the submission fee step, so the decision is withheld until the fee is paid or waived
 - Sending a pure macro (or pure micro) paper to the flagship without considering the JPE Macro / JPE Micro companion
 - JEL codes or keywords omitted in the portal; online appendix referenced in text but not uploaded
 
@@ -94,7 +95,7 @@ it lists as *not checked* still needs the manual items below.
 【Format】single PDF, double-spaced, exhibits OK? [y/n]
 【References】Chicago author-date verified; list complete? [y/n]
 【Review model】single-blind — no anonymization needed [confirm]
-【Fee】$250 nonsub / $125 sub, or 3-reports waiver requested? [y/n]
+【Fee】$250 nonsub / $125 sub ($500 / $375 from 2027-01-01), or 3-reports waiver requested? [y/n]
 【Replication】DCAS package staged per policy? [y/n]
 【Portal metadata】title/abstract/JEL/keywords/referees entered? [y/n]
 【Next】await decision / on R&R → jpe-rebuttal

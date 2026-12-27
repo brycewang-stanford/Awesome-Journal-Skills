@@ -45,7 +45,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What IEEE VIS is.** The **IEEE** visualization flagship (VIS), with papers in **IEEE TVCG** — scientific viz, information viz, and visual analytics.
+- **What IEEE VIS is.** The **IEEE** visualization flagship (VIS), with full papers in **IEEE TVCG** (short papers go to the conference proceedings instead) — scientific viz, information viz, and visual analytics.
 - **vs EuroVis.** EuroVis (Eurographics) is the European counterpart publishing in **CGF**; differentiate by organizing community and cycle.
 - **Routing.** Same scientific scope as EuroVis; pick by audience, journal pipeline (TVCG vs CGF), and timing.
 
@@ -73,9 +73,17 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://ieeevis.org/
+- Current official call: https://ieeevis.org/year/2027/info/call-participation/call-for-participation/ and https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/ (IEEE VIS 2027; read 2026-12-27)
+- Verified for IEEE VIS 2027 only (Chicago, November 7-12, 2027):
+  - **Open cycle**: abstract March 21, 2027 (mandatory, with the final author list); full paper March 31; supplementary material April 7; first-round results June 6; second-round papers July 1; final notification July 15.
+  - Full papers: up to 9 pages of content plus 2 for references, a supplemental-materials index, figure credits and acknowledgments; TVCG Journal Track template. Content beyond 9 pages may be desk rejected, and so may papers missing a substantial number of reference DOIs.
+  - Anonymizing is optional but recommended in the first cycle; the second round is single-blind.
+  - First-round outcomes are usually conditional acceptance or rejection; conditionally accepted papers go through a full revision and second review.
+  - AI use is disclosed in detail in the supplemental materials at review time, including every figure generated or edited by AI, and in the acknowledgments at publication. Disclosure is optional for editing and grammar. Human-participant work is expected to state ethics clearance or exemption.
+  - Short papers (https://ieeevis.org/year/2027/info/call-participation/shortpapers/): up to 4 pages plus 1 of references, due April 30, 2027; the page labels its dates preliminary.
+- For the full workflow install `vis-skills`; its rules were last verified on 2026-11-24 against VIS 2026, so the 2027 call above wins where they differ.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: PCS (society VGTC, conference VIS 2027), with a mandatory abstract deadline before the paper deadline.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -97,7 +105,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses IEEE VIS's bar, compare against `acm-chi-conference-on-human-factors-in-computing-systems` / `acm-symposium-on-user-interface-software-and-technology` / `acm-conference-on-computer-supported-cooperative-work-and-social-computing` / `acm-conference-on-intelligent-user-interfaces`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses IEEE VIS's bar, compare against `eurovis` / `ieee-pacific-visualization-symposium` / `acm-chi-conference-on-human-factors-in-computing-systems` / `acm-symposium-on-user-interface-software-and-technology`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

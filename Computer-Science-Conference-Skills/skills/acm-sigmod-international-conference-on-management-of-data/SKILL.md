@@ -44,7 +44,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## What distinguishes this venue from its closest siblings
 
 - **What SIGMOD is.** The **ACM SIGMOD** flagship for **data management systems** — query processing, storage, transactions, and systems.
-- **vs VLDB.** VLDB publishes continuously via **PVLDB (Proceedings of the VLDB Endowment)** with a rolling model; SIGMOD has a conference-cycle deadline. Same field, different submission machinery.
+- **vs VLDB.** Both publish research papers in a journal: VLDB in **PVLDB (Proceedings of the VLDB Endowment)** with monthly deadlines, SIGMOD in **PACMMOD (Proceedings of the ACM on Management of Data)** with four rounds per conference cycle. Same field, different submission machinery.
 - **Routing.** Both are top DB venues; pick by submission model/cycle, and send theory to PODS, data mining to KDD/ICDM.
 
 ## SIGMOD-specific routing detail
@@ -71,9 +71,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://sigmod.org/
+- Official call: https://2028.sigmod.org/calls/sigmod-research/ (read 2026-12-27); series home: https://sigmod.org/
+- Verified essentials, as of 2026-12-27:
+  - SIGMOD 2028 (Seoul, June 17-23, 2028) research papers have four rounds, due January 17, April 17, July 17 and October 17, 2027 (AoE), with abstracts and conflicts one week earlier. Accepted papers are published in the journal PACMMOD.
+  - 12 pages excluding references in two-column ACM `sigconf`; an appendix only as a separate PDF. Anything but references after page 12 is a desk reject.
+  - Double-anonymous, with author feedback and Accept / Minor Revision / Major Revision / Reject outcomes. A rejection bars resubmission for 12 months or 3 rounds, whichever is less.
+  - Per author: at most 10 research submissions over the four rounds and 3 per cycle. ORCIDs for all authors at abstract submission.
+- For the full workflow install `sigmod-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: Microsoft CMT (https://cmt3.research.microsoft.com/SIGMOD2028/). Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +101,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses SIGMOD's bar, compare against `international-conference-on-very-large-data-bases` / `ieee-international-conference-on-data-engineering` / `acm-symposium-on-theory-of-computing` / `ieee-symposium-on-foundations-of-computer-science`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses SIGMOD's bar, compare against `international-conference-on-very-large-data-bases` / `ieee-international-conference-on-data-engineering` / `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (mining methods), and PODS (no profile in this bundle) for database theory. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

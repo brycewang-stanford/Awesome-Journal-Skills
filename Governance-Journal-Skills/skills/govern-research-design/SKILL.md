@@ -1,6 +1,6 @@
 ---
 name: govern-research-design
-description: Use when defending the research design of a Governance: An International Journal of Policy, Administration, and Institutions manuscript — comparative/causal designs for governance & institutions, qualitative & comparative-historical case logic, mixed methods, and the measurement of governance/institutions. Governance judges each tradition on its own terms. Strengthens the design; it does not write code.
+description: "Use when defending the research design of a Governance: An International Journal of Policy, Administration, and Institutions manuscript — comparative/causal designs for governance & institutions, qualitative & comparative-historical case logic, mixed methods, and the measurement of governance/institutions. Governance judges each tradition on its own terms. Strengthens the design; it does not write code."
 ---
 
 # Research Design (govern-research-design)

@@ -9,10 +9,10 @@ Use this for the post-acceptance artifact submission. SIGCOMM helped establish a
 evaluation in networking, and the venue's "runnable papers" culture sets a high bar: a
 committee attempts to build and, where a badge requires it, reproduce your headline result.
 Reopen the current Call for Artifacts for this edition's exact badge set and dates. As of
-2026-11-24 the latest published call is SIGCOMM 2025's, which awarded **two** badges —
+2026-12-27 the latest published call is SIGCOMM 2025's, which awarded **two** badges —
 Artifacts Available and Artifacts Evaluated - Functional — with no Results Reproduced badge;
-the SIGCOMM 2027 call is 待核实. The 2027 CFP confirms the process is voluntary, for accepted
-papers only, and has no influence on acceptance.
+the SIGCOMM 2027 call is 待核实. The 2027 CFP confirms the process is voluntary, for papers
+accepted to the PACMNET SIGCOMM issue, and has no influence on acceptance.
 
 ## Badge selection is claim calibration
 

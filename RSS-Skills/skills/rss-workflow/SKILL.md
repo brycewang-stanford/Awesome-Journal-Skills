@@ -1,6 +1,6 @@
 ---
 name: rss-workflow
-description: Use when planning an RSS (Robotics: Science and Systems) campaign end to end — the RSS 2027 two-stage calendar (December Extended Abstract, February rebuttal and Extension Charter, April final paper and decisions), July conference week — and when placing RSS inside the year-round ICRA/IROS/RSS/CoRL robotics deadline calendar.
+description: "Use when planning an RSS (Robotics: Science and Systems) campaign end to end — the RSS 2027 two-stage calendar (December Extended Abstract, February rebuttal and Extension Charter, April final paper and decisions), July conference week — and when placing RSS inside the year-round ICRA/IROS/RSS/CoRL robotics deadline calendar."
 ---
 
 # RSS Workflow

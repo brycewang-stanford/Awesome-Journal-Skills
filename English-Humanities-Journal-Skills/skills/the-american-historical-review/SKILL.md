@@ -52,10 +52,11 @@ Before submitting, re-check the live AHR author instructions and style guide.
 
 ## Structure & house style
 
-- Long-form scholarly article with a sustained argument; re-check current word limits
-  and article types (articles, AHR's distinctive features) on the live guide.
-- Chicago notes-and-bibliography style with full footnotes; archival citations follow
-  the journal's form.
+- Long-form scholarly article with a sustained argument; at most 8,000 words not counting
+  notes, tables, and charts, with no headings or subheadings; re-check AHR's distinctive
+  features on the live guide.
+- Chicago Manual of Style (18th ed.) notes, submitted as footnotes or endnotes, with no
+  in-text parenthetical citations; archival citations follow the journal's form.
 - Double-blind review: anonymize the manuscript (remove self-identifying citations and
   acknowledgements) per current policy.
 - Prose is argument-driven and accessible to historians outside the subfield; foreign-
@@ -68,10 +69,21 @@ Before submitting, re-check the live AHR author instructions and style guide.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the AHA / OUP anchors, then cite
   the current AHR page you checked.
-- Search the live site for "American Historical Review submission guidelines" and follow
-  the current version.
-- Re-check article types and word limits, the Chicago citation/footnote form, and the
-  abstract requirement.
+- Official author guidelines:
+  https://www.historians.org/news-publications/american-historical-review/how-to-submit/article-submission/
+  (facts below from the AHR depth pack's official source map, verified 2026-12-27).
+- Verified essentials, as of that date:
+  - At most 8,000 words, not counting notes, tables, and charts (longer manuscripts are returned);
+    footnotes at most 5,000 words; at most 8 images/graphs/figures.
+  - Double-anonymous review; Word file through ScholarOne only. The author pages read do not
+    mention an abstract; the submission form itself was not checked.
+  - Generative-AI use must be disclosed in the acknowledgements, and OUP's journal policy also asks
+    for it in the cover letter; alt text is required for images. Image permissions and
+    high-resolution files are needed only at acceptance.
+  - No charge under the standard license; optional open access carries an APC (amount not verified).
+- For the full workflow install `ahr-skills`.
+- Re-check article types and word limits, the Chicago note form, and whether the submission
+  form asks for an abstract.
 - Confirm anonymization requirements for double-blind review.
 - Re-check image/illustration permissions and specifications, and any
   translation/transliteration policy for non-English sources.
@@ -86,7 +98,7 @@ Before submitting, re-check the live AHR author instructions and style guide.
 - [ ] The historiographical intervention is named explicitly — what debate it enters and how it changes it.
 - [ ] Primary sources are read critically and the evidence supports the claims, including their limits.
 - [ ] The manuscript is anonymized for double-blind review per current policy.
-- [ ] Chicago footnotes/citations and any required abstract follow the current style guide.
+- [ ] Chicago notes follow the current AHR style guide, and the text has no subheadings.
 - [ ] Image permissions and translations of non-English sources are handled.
 
 ## Common desk-reject triggers

@@ -28,7 +28,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat ASPLOS as a architecture/systems/PL venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
+- Reviewer lens: Treat ASPLOS as an architecture/systems/PL venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: computer architecture, operating systems, programming languages, compilers, and cross-layer systems.
 - Distinctive fingerprint for reviewer calibration: architecture, operating, programming, languages, compilers, cross-layer, venue-specific, contribution, asplos-conference.
@@ -40,7 +40,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   architecture/systems/PL and the author can say why ASPLOS reviewers are the primary
   audience, not merely a convenient deadline.
 - Closest roster neighbors to compare before final routing: `usenix-annual-technical-conference`
-  (USENIX ATC), `usenix-conference-on-file-and-storage-technologies` (FAST), `international-
+  (ACM SIGOPS ATC), `usenix-conference-on-file-and-storage-technologies` (FAST), `international-
   symposium-on-computer-architecture` (ISCA), `ieee-acm-international-symposium-on-
   microarchitecture` (MICRO). Break ties by contribution type, evidence shape, reviewer
   community, and the current official CFP from www.asplos-conference.org.
@@ -69,9 +69,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.asplos-conference.org/
+- Official call for papers: https://www.asplos-conference.org/asplos2027/cfp/ (ASPLOS 2027, Heraklion, Crete, April 11-15, 2027). Source: the `asplos-skills` depth pack's official source map, verified 2026-12-27.
+- Verified essentials, as of that date:
+  - Both ASPLOS 2027 deadlines (April 15 and September 9, 2026) have passed and no ASPLOS 2028 call was published; the rules below are 2027 rules.
+  - Length: 11 pages of single-spaced two-column text including figures, tables and footnotes; references and appendices are outside the count. Template: `[sigplan,anonymous,review,nonacm]{acmart}`.
+  - Review: double-blind, starting with a rapid round that considers only the first two pages. Papers rejected in one cycle may not go to the next (a paper withdrawn after its reviews are released counts as rejected, and there the call says the next two cycles), and an author may have at most 4 submissions per cycle.
+  - Generative-AI use must be disclosed in the paper; without ACM Open coverage the 2027 APC is $500 (ACM/SIG member) or $750 (non-member).
+- For the full workflow install `asplos-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the review workflow and portal: HotCRP, one site per submission cycle, with the ACM `acmart` template and voluntary post-acceptance artifact evaluation.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

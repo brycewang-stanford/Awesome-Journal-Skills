@@ -7,7 +7,7 @@ description: Use when deciding what goes into the 10-page body versus the replic
 
 ICSE's page model is stricter than most authors coming from ML venues expect,
 and it inverts their packing instincts. The ICSE 2028 research-track format (read
-2026-11-24, unchanged from 2027): main text ≤ 10 pages **inclusive of all figures, tables, and
+2026-12-27, unchanged from 2027): main text ≤ 10 pages **inclusive of all figures, tables, and
 appendices**, plus up to 2 pages of references only. There is no unlimited
 in-PDF appendix. Everything else travels as supplementary material — an
 anonymized link in the paper or an upload via HotCRP — and must be assumed

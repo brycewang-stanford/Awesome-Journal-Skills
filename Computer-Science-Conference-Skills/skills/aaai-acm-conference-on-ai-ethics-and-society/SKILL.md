@@ -39,17 +39,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in AI ethics and
   society and the author can say why AIES reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `international-conference-on-
-  principles-and-practice-of-constraint-programming` (CP), `integration-of-constraint-
-  programming-artificial-intelligence-and-operations-research` (CPAIOR), `acm-conference-on-
-  fairness-accountability-and-transparency` (FAccT), `european-conference-on-artificial-
-  intelligence` (ECAI). Break ties by contribution type, evidence shape, reviewer community,
+- Closest roster neighbors to compare before final routing: `acm-conference-on-fairness-accountability-and-transparency` (FAccT),
+  `acm-conference-on-computer-supported-cooperative-work-and-social-computing` (CSCW),
+  `aaai-conference-on-artificial-intelligence` (AAAI). Break ties by contribution type, evidence shape, reviewer community,
   and the current official CFP from www.aies-conference.com.
 
 ## What distinguishes this venue from its closest siblings
 
-- **What AIES is.** The **AAAI/ACM** Conference on **AI, Ethics, and Society** — interdisciplinary AI ethics (philosophy, policy, technical).
-- **vs FAccT.** FAccT (ACM Fairness, Accountability, and Transparency) is **algorithmic fairness/accountability**-centered and more technical-methods-forward; AIES is broader ethics/society.
+- **What AIES is.** The **AAAI/ACM** Conference on **AI, Ethics, and Society** — interdisciplinary AI ethics (philosophy, policy, technical). Proceedings for 2018-2022 are in the ACM Digital Library; the 2024-2026 proceedings are published by AAAI, and the 2026 call styles it the "9th AAAI Conference on AI, Ethics, and Society".
+- **vs FAccT.** FAccT (ACM Fairness, Accountability, and Transparency) is centered on **fairness, accountability, and transparency of computational systems**; it is not only a technical-methods venue: its call covers system development alongside law, policy, and normative work. AIES takes broader AI ethics and society questions.
 - **Routing.** Pure ML-method fairness work may fit NeurIPS/ICML tracks; route normative/interdisciplinary work to AIES, fairness-systems work to FAccT.
 
 ## AIES-specific routing detail
@@ -60,8 +58,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
-- Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
+- For papers with a technical method, compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
+- Where a method or model is the contribution, report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
 - Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
 - For AIES, the evidence must support the venue-specific signature: a socio-technical AI paper that combines technical detail with normative or empirical social analysis.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
@@ -69,16 +67,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; reviewers punish overclaiming and hidden cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.aies-conference.com/
+- Official call for papers, newest edition: https://www.aies-conference.com/2026/call-for-papers/ (AIES 2026; read 2026-12-27). AIES 2026 met October 12-14, 2026; no AIES 2027 page existed on that date.
+- Verified for AIES 2026 only:
+  - At most 10 pages including figures and tables, two-column AAAI-2026 Author Kit; references unlimited. Optional ethical-considerations, positionality, and adverse-impact statements may use one extra uncounted page. Off-format papers are desk rejected.
+  - Double-anonymous review on EasyChair; the abstract had to be pre-registered a week before the paper (May 14 and May 21, 2026), and the author list is fixed at submission.
+  - Non-archival option: an accepted paper can appear as a one-page abstract with a link, which is the only route for a version under journal review. LLM-generated text is prohibited except as experimental material; editing the authors' own text is allowed.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: AIES 2026 used EasyChair; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -100,7 +102,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses AIES's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses AIES's bar, compare against `acm-conference-on-fairness-accountability-and-transparency` / `acm-conference-on-computer-supported-cooperative-work-and-social-computing` / `aaai-conference-on-artificial-intelligence` / `international-conference-on-machine-learning`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

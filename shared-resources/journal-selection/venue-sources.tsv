@@ -316,6 +316,7 @@ ieee-transactions-on-robotics	crossref	1552-3098	1552-3098;1941-0468;1546-1904	I
 ieee-transactions-on-signal-processing	crossref	1053-587X	1053-587X;1941-0476	IEEE Transactions on Signal Processing	17659	crossref-title
 international-journal-of-machine-tools-and-manufacture	crossref	0890-6955	0890-6955	International Journal of Machine Tools and Manufacture	4758	crossref-title
 international-journal-of-plasticity	crossref	0749-6419	0749-6419	International Journal of Plasticity	4603	crossref-title
+journal-of-fluid-mechanics	crossref	0022-1120	0022-1120;1469-7645	Journal of Fluid Mechanics	32766	crossref-title
 journal-of-membrane-science	crossref	0376-7388	0376-7388	Journal of Membrane Science	26448	crossref-title
 journal-of-power-sources	crossref	0378-7753	0378-7753;0378-7753	Journal of Power Sources	40876	crossref-title
 journal-of-the-mechanics-and-physics-of-solids	crossref	0022-5096	0022-5096	Journal of the Mechanics and Physics of Solids	7677	crossref-title
@@ -406,6 +407,7 @@ developmental-cell	crossref	1534-5807	1534-5807	Developmental Cell	6393	crossref
 molecular-cell	crossref	1097-2765	1097-2765	Molecular Cell	10504	crossref-issn
 nature-cell-biology	crossref	1465-7392	1465-7392;1476-4679	Nature Cell Biology	6736	crossref-title
 the-plant-cell	crossref	1040-4651	1040-4651;1532-298X	The Plant Cell	12354	crossref-title
+language-linguistic-society	crossref	0097-8507	0097-8507;1535-0665	Language	14196	crossref-issn
 academy-of-management-annals	crossref	1941-6520	1941-6520;1941-6067	Academy of Management Annals	393	crossref-title
 academy-of-management-journal	crossref	0001-4273	0001-4273;1948-0989	Academy of Management Journal	4516	crossref-title
 academy-of-management-review	crossref	0363-7425	0363-7425;1930-3807	Academy of Management Review	4395	crossref-title
@@ -415,6 +417,7 @@ human-resource-management	crossref	1099-050X	0090-4848;1099-050X	Human Resource 
 journal-of-management	crossref	0149-2063	0149-2063;1557-1211	Journal of Management	3266	crossref-title
 journal-of-management-studies	crossref	0022-2380	0022-2380;1467-6486	Journal of Management Studies	3752	crossref-title
 journal-of-management-world	refused	-		Journal of Management World	0	refused: crossref:2994-3191 — Chinese-language venue matched on a translated name with no ISSN to corroborate it
+organization-and-management	crossref	1996-8760	1996-8760;1996-8760	組織與管理	30	crossref-issn
 organization-science	crossref	1047-7039	1047-7039;1526-5455	Organization Science	2624	crossref-issn
 organization-studies	crossref	0170-8406	0170-8406;1741-3044	Organization Studies	4218	crossref-title
 strategic-management-journal	crossref	1097-0266	0143-2095;1097-0266	Strategic Management Journal	4423	crossref-issn
@@ -475,11 +478,13 @@ gastroenterology	crossref	0016-5085	0016-5085	Gastroenterology	157908	crossref-t
 genome-biology	crossref	1465-6906	1465-6906;1465-6906;1474-760X	Genome Biology	9071	crossref-title
 geometry-and-topology	crossref	1465-3060	1465-3060;1364-0380	Geometry & Topology	1771	crossref-title
 geophysical-research-letters	crossref	1944-8007	1944-8007;0094-8276	Geophysical Research Letters	52934	crossref-title
+global-ecology-and-biogeography	crossref	1466-822X	1466-822X;1466-822X;1466-8238	Global Ecology and Biogeography	3679	crossref-title
 gut	crossref	0017-5749	0017-5749;1468-3288	Gut	24436	crossref-title
 ieee-transactions-on-pattern-analysis-and-machine-intelligence	crossref	0162-8828	0162-8828;2160-9292;1939-3539	IEEE Transactions on Pattern Analysis and Machine Intelligence	12337	crossref-title
 immunity	crossref	1074-7613	1074-7613	Immunity	6744	crossref-title
 inventiones-mathematicae	crossref	0020-9910	0020-9910;1432-1297	Inventiones mathematicae	4869	crossref-title
 jacs-au	crossref	2691-3704	2691-3704;2691-3704	JACS Au	2411	crossref-title
+joule	crossref	2542-4351	2542-4351	Joule	2306	crossref-title
 journal-of-clinical-investigation	crossref	0021-9738	0021-9738;1558-8238	Journal of Clinical Investigation	36543	crossref-title
 journal-of-clinical-oncology	crossref	0732-183X	0732-183X;1527-7755	Journal of Clinical Oncology	170290	crossref-title
 journal-of-ecology	crossref	0022-0477	0022-0477;1365-2745	Journal of Ecology	10895	crossref-title
@@ -489,6 +494,7 @@ journal-of-high-energy-physics	crossref	1126-6708	1126-6708;1029-8479	Journal of
 journal-of-machine-learning-research	crossref	1532-4435	1532-4435	Journal of Machine Learning Research	0	crossref-title
 journal-of-the-acm	crossref	0004-5411	0004-5411;1557-735X	Journal of the ACM	3332	crossref-title
 journal-of-the-american-college-of-cardiology	crossref	0735-1097	0735-1097	Journal of the American College of Cardiology	131505	crossref-title
+journal-of-the-american-mathematical-society	crossref	0894-0347	0894-0347;1088-6834	Journal of the American Mathematical Society	1386	crossref-title
 living-reviews-in-relativity	crossref	2367-3613	2367-3613;1433-8351	Living Reviews in Relativity	197	crossref-title
 matter	crossref	2590-2385	2590-2385	Matter	2616	crossref-title
 molecular-biology-and-evolution	crossref	0737-4038	0737-4038;1537-1719	Molecular Biology and Evolution	9532	crossref-title
@@ -596,7 +602,9 @@ journal-of-policy-analysis-and-management	crossref	0276-8739	0276-8739;1520-6688
 journal-of-the-american-academy-of-religion	crossref	0002-7189	0002-7189;1477-4585	Journal of the American Academy of Religion	12765	crossref-issn
 american-economic-review	crossref	0002-8282	0002-8282;1944-7981	American Economic Review	5654	crossref-title
 brookings-papers-on-economic-activity	crossref	0007-2303	0007-2303;1533-4465	Brookings Papers on Economic Activity	1214	crossref-title
+china-soft-science	crossref	1005-0566	1005-0566	china soft science	309	crossref-issn
 science-research-management	refused	-		科研管理	0	refused: crossref:2661-3751 — Chinese-language venue matched on a translated name with no ISSN to corroborate it
+studies-in-science-of-science	refused	-		科学学研究	0	refused: crossref:1003-2053 — registered by 'Future Research Domain', which deposits under other serials' ISSNs
 social-sciences-in-china	refused	-		Social Sciences in China	0	refused: crossref:0252-9203 — ISSN mismatch: pack states ['1002-4921'], crossref candidate carries ['0252-9203', '1940-5952']
 american-journal-of-sociology	crossref	0002-9602	0002-9602;1537-5390	American Journal of Sociology	27763	crossref-title
 american-sociological-review	crossref	0003-1224	0003-1224;1939-8271	American Sociological Review	13227	crossref-title

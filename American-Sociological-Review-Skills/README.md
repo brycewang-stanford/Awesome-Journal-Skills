@@ -23,6 +23,8 @@ of broad sociological significance, theory that travels, a design defended on it
 terms, a properly **masked** manuscript, and submission through **Sage Track** with the journal's
 **$25 processing fee** and the **ASA data-sharing** norm.
 
+**FT50:** on the list since the Financial Times revised it in April 2026 ([USC Libraries](https://libguides.usc.edu/blogs/marshall/financial-times-50), [McMaster University Library](https://libguides.mcmaster.ca/ft-top50); read 2026-12-27).
+
 ---
 
 ## What Is ASR, and Why a Dedicated Stack?

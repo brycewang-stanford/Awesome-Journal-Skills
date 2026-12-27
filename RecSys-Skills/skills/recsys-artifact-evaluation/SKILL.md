@@ -6,8 +6,8 @@ description: Use when packaging ACM RecSys code, datasets, splits, trained model
 # RecSys Artifact Evaluation
 
 Use this for evidence packaging around RecSys. The venue does not run a separate artifact-badge
-process; instead the Call for Contributions expects a link to an **anonymous repository** inside
-the paper, and reproducibility-minded reviewers judge the paper partly by whether that repository
+process; instead the 2027 Main Track call encourages links to **anonymous repositories** in the body
+of the paper (it names Anonymous GitHub as an example; read 2026-12-27), and reproducibility-minded reviewers judge the paper partly by whether that repository
 makes the ranking claims regenerable.
 
 ## Artifact plan
@@ -17,6 +17,8 @@ makes the ranking claims regenerable.
   off-policy claims, seeds, and the evaluation code.
 - Keep decision-critical evidence in the paper or appendix; optional run files live in the
   repository, because RecSys reviewers are not obliged to open it.
+- Treat an identifying link as fatal: repositories or datasets that reveal an author, explicitly or
+  implicitly, are a named desk-reject ground in 2027.
 - Anonymize repository history, commit authors, cluster paths, license headers, and any platform
   or organization names.
 - Include a one-minute reproduction map: environment, dependencies, dataset download or

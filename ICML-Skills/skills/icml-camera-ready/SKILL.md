@@ -21,9 +21,10 @@ rebuttal, and reviewer-author discussion along with camera-ready.
 
 ICML 2027 camera-ready instructions allow a 9-page paper body, limit the camera-ready PDF to 20MB,
 require appendices in the PDF, provide no camera-ready supplementary material, ask for a lay summary,
-require the format-checker code, and require a financial "Conflict of Interest Disclosure" paragraph
+require the format-checker code (position papers are exempt from the lay summary and impact
+statement), and require a financial "Conflict of Interest Disclosure" paragraph
 at the end of the introduction where relevant. The 2027 Author Instructions still print the 2026
-deadline (May 28 AoE) without a year and the 2027 Dates page lists no camera-ready date, so confirm
+deadline (May 28 AoE) without a year and the 2027 Dates page lists no camera-ready date (checked 2026-12-27), so confirm
 the date before planning around it.
 
 ## Workflow

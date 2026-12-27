@@ -1,6 +1,6 @@
 ---
 name: analysis
-description: Use when targeting Analysis or deciding whether a short, focused philosophy manuscript fits this venue. Encodes the journal's identity as a home for crisp, single-point articles, counterexamples, and replies; the argument-rigor bar; the brevity-and-focus house style and double-blind norms; official-submission re-check; and desk-reject heuristics.
+description: Use when targeting Analysis or deciding whether a short, focused philosophy manuscript fits this venue. Encodes the journal's identity as a home for crisp, single-point articles, counterexamples, and replies; the argument-rigor bar; the brevity-and-focus house style and triple-anonymous review norms; official-submission re-check; and desk-reject heuristics.
 ---
 
 # Analysis (analysis)
@@ -32,7 +32,9 @@ submitting, re-check the live Analysis author instructions.
 - Crisp original arguments across core analytic philosophy — metaphysics, epistemology, mind,
   language, logic, and value theory — where one point can stand alone.
 - Decisive counterexamples that refute or seriously pressure a published claim.
-- Tight replies, rejoinders, and discussion notes engaging a specific recent paper or position.
+- Tight replies engaging a specific position or a paper published in Analysis itself. The journal does
+  not publish responses to papers that appeared in other journals, nor replies to pieces in its sister
+  journal Analysis Reviews.
 - Sharp distinctions or puzzles introduced and motivated in a few pages.
 - Short formal results or observations where the formalism delivers a single clear payoff.
 - Any sub-area, provided the contribution is genuinely self-contained and concise.
@@ -52,14 +54,16 @@ submitting, re-check the live Analysis author instructions.
 
 ## Structure & house style
 
-- Short note or short article built around a single point; re-check the current length limit and
-  note/article types on the live guide — brevity is enforced.
+- Short paper built around a single point, inside an absolute limit of 4,000 words (footnotes
+  included, bibliography excluded); shorter is preferred.
 - The point appears in the opening lines; the piece moves directly to the argument with no long
   literature review.
 - Objections-and-replies, where present, are minimal and integral — the one objection worth
   raising, answered.
-- Citation follows the journal's current style; footnotes are sparing.
-- Double-blind review: anonymize the manuscript (self-citations and acknowledgements) per current policy.
+- Citations and the reference list use the author-date system (the journal's formatting rules apply
+  to the final version of an accepted paper); footnotes are sparing and not for routine citation.
+- Triple-anonymous review (editors, associate editors, and referees do not see author identity):
+  anonymize everything except the title page and cite your own work in the third person.
 - Prose is maximally economical; for a reply, identify the target paper precisely up front.
 
 ## Official-submission checklist
@@ -67,12 +71,20 @@ submitting, re-check the live Analysis author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the press/society anchors, then cite the
   current Analysis page you checked.
-- Search the live site for "Analysis journal submission guidelines" (Oxford University Press /
-  Analysis Trust) and follow the current version.
-- Re-check the strict word/length limit and note/article types, and any abstract requirement.
-- Confirm the citation/style format and anonymization for double-blind review.
-- Re-check the journal's policy on prior presentation/preprints, simultaneous submission, and
-  AI-use disclosure.
+- Official author guidelines: https://academic.oup.com/analysis/pages/General_Instructions (the
+  live page refused automated access on 2026-12-27; read as an archive snapshot of 2025-12-12, with
+  the six-month rule and the AI line taken from search excerpts of the current page).
+- Essentials on that basis:
+  - Absolute limit 4,000 words including footnotes, excluding bibliography; abstract up to 150 words
+    plus 4-6 keywords (submissions without them are returned).
+  - One manuscript under consideration at a time, and no more than one submission per corresponding
+    author in any six-month period; no resubmission of a rejected paper unless invited.
+  - Authors must follow OUP's central policy on AI use and disclosure; check the live page for where
+    a declaration goes. Funding goes in a separate Funding section and figures need alt text. Open
+    access is optional and carries a charge.
+- Re-check the word limit, submission-frequency rule, and anonymization instructions before upload.
+- Simultaneous submission is not allowed; re-check the policy on prior presentation/preprints and
+  OUP's central AI-use policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -89,6 +101,7 @@ submitting, re-check the live Analysis author instructions.
 - A long, multi-part treatise developing several threads — the classic Analysis misfit.
 - More than one point, or a single point buried under survey-style scene-setting.
 - A counterexample that does not actually bite, or a reply that does not actually answer.
+- A reply to a paper published in another journal (not accepted, per the official instructions).
 - Padding, lengthy literature review, or apparatus disproportionate to one short point.
 - Imprecise theses or undefined key terms in a piece with no room to recover.
 - A contribution that genuinely needs full-article length to succeed (route to a generalist venue).
@@ -106,7 +119,7 @@ submitting, re-check the live Analysis author instructions.
 ```text
 [Fit] High / Medium / Low (one-line reason)
 [Target] Analysis
-[Type] short article / counterexample / reply / discussion note
+[Type] short article / counterexample / reply to an Analysis paper
 [Thesis] <the single point in one line>
 [Argument/engagement] <is it one crisp, valid, self-contained point that fits the brevity bar?>
 [Top risk] <the single most likely reason for rejection — usually: too long / more than one point>

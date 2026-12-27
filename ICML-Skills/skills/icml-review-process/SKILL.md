@@ -1,6 +1,6 @@
 ---
 name: icml-review-process
-description: Use when explaining or diagnosing the ICML review process, including OpenReview, reciprocal reviewing, reviewer/AC behavior, review dimensions, author response, one-round discussion, LLM-review policy, ethics flags, and public review records.
+description: Use when explaining or diagnosing the ICML review process, including OpenReview, reciprocal reviewing, reviewer/AC behavior, review dimensions, author response, capped discussion rounds, LLM-review policy, ethics flags, and public review records.
 ---
 
 # ICML Review Process
@@ -20,9 +20,13 @@ forecast acceptance by score folklore; it is to identify the decision issue and 
   the paper against that type's standard, not one they prefer.
 - Main-track reviewers score soundness, presentation, significance, and originality (1-4), plus an
   overall recommendation (1-6) and confidence, and must consider whether the discussion resolved
-  their main concerns. The per-paper review count is not stated for 2027.
-- Authors get three discussion rounds (rebuttal, reviewer follow-up, author follow-up), each capped
-  at 5,000 characters.
+  their main concerns. Second-stage papers normally receive three
+  reviews (2027 Author Instructions), though the number may vary.
+- Three author-reviewer discussion rounds (rebuttal, reviewer follow-up, author follow-up), each
+  capped at 5,000 characters. Tentative 2027 timeline (AoE): reviews February 24 - March 16,
+  reviewer-author discussion April 7-13, reviewer-AC discussion April 14-22, decisions May 3.
+- Papers whose US$20 submission fee is neither paid nor waived by January 28, 2027 AoE are desk
+  rejected before review; the fee is not refunded after a first-stage rejection.
 - Reviewers and ACs may discuss privately; ACs synthesize conflicts and unresolved concerns.
 - Reviews and author-reviewer discussion for accepted papers are made public.
 - ICML 2027 applies Policy B (privacy-compliant LLM assistance only, no LLM-written judgment) to all

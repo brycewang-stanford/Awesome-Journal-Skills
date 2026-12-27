@@ -97,6 +97,12 @@ TIER = {
     "Social-Sciences-in-China-Skills": "中文综合顶刊",
 }
 
+# Depth packs whose venue left the FT50 in the Financial Times' April 2026 revision (Journal
+# of Business Ethics left too, but has no pack). Any FT50 claim left in such a pack is out of
+# date, so ``depth_scope_text`` drops it. The venues that joined (Academy of Management Annals,
+# American Sociological Review, Psychological Science) need no table: their packs say so.
+FT50_REMOVED_2026 = {"Human-Relations-Skills", "Organization-Studies-Skills"}
+
 # Theory / review / qualitative-leaning venues (lane != empirical).
 THEORY = {
     "Econometric-Theory-Skills": "theory", "Journal-of-Economic-Theory-Skills": "theory",
@@ -581,6 +587,7 @@ def strip_frontmatter(skill_md: str) -> str:
     return re.sub(r"^---\n.*?\n---\n", "", skill_md, flags=re.S)
 
 
+_CJK = re.compile(r"[一-鿿]")
 _BRACKET_CJK = re.compile(r"《([^》]{2,40})》")
 _LONG_NAME_ACRONYM = re.compile(
     r"([A-Z][A-Za-z0-9&'’\-]*(?:\s+[A-Za-z0-9&'’\-]+){2,9})\s*[(（]([A-Za-z][A-Za-z0-9&\-]{1,12})[)）]"
@@ -634,12 +641,62 @@ def identity_keys(title_snippet: str, display_name: str, venue_id: str) -> set[s
     for name in _PAREN_NAME.findall(title_snippet):
         if not re.search(r"[A-Za-z一-鿿]", name) or "," in name:
             continue
+        # "Chem (Cell Press)" names a publisher, not the journal. A multi-word
+        # parenthetical is an alias when it translates (one side is Chinese) or repeats
+        # a word of the name: "USENIX Security Symposium (USENIX Security)". It is also
+        # one when the display name is itself an acronym: "MLSys (Conference on ...)".
+        if " " in name and not (
+            _CJK.search(name)
+            or any(_CJK.search(n) for n in long_names)
+            or len(re.findall(r"[A-Z]", display_name)) >= 2 and " " not in display_name
+            or {w.lower() for w in re.findall(r"[A-Za-z]+", name)}
+            & {w.lower() for n in long_names for w in re.findall(r"[A-Za-z]+", n)}
+        ):
+            continue
         # a bare parenthetical acronym must abbreviate one of the venue's own names
         if len(name) <= 12 and " " not in name:
             if not any(acronym_fits(name, n) for n in long_names):
                 continue
         keys.add(normalize_identity(name))
     return {k for k in keys if len(k) >= 3}
+
+
+# Words too common in venue names to show that two names mean the same venue.
+_GENERIC_NAME_WORDS = frozenset(
+    "a an and of the on in for with to journal journals review reviews annual quarterly "
+    "letters bulletin transactions proceedings conference symposium workshop meeting "
+    "international national american european chinese acm ieee usenix association society "
+    "academy research science sciences studies".split()
+)
+
+
+def venue_long_names(title_snippet: str, display_name: str) -> list[str]:
+    """The venue's spelled-out Latin names: its display name and any "Long Name (LN)"."""
+    names = [display_name] if len(re.findall(r"[A-Za-z]+", display_name)) >= 2 else []
+    for long_name, acronym in _LONG_NAME_ACRONYM.findall(title_snippet):
+        if acronym_fits(acronym, long_name):
+            names.append(long_name)
+    return names
+
+
+def only_acronym_in_common(shared: set[str], names_a: list[str], names_b: list[str]) -> bool:
+    """True when two venues share an acronym and nothing else in their names.
+
+    JFM is the Journal of Fluid Mechanics and the Journal of Financial Markets; GEB and
+    JAMS collide the same way. Unless both venues spell their name out, the acronym is
+    all there is to go on, and they are taken to be one venue.
+    """
+    if not names_a or not names_b:
+        return False
+    if any(len(key) > 8 or not key.isascii() for key in shared):
+        return False
+
+    def words(names: list[str]) -> set[str]:
+        return {w for n in names for w in re.findall(r"[a-z]+", n.lower())
+                if len(w) > 2 and w not in _GENERIC_NAME_WORDS}
+
+    a, b = words(names_a), words(names_b)
+    return bool(a) and bool(b) and not a & b
 
 
 def ranking_labels(text: str) -> list[str]:
@@ -691,7 +748,10 @@ def depth_scope_text(pack: Path) -> str:
         m = re.search(r"##\s*Aims[^\n]*\n(.*?)(?=\n##\s|\Z)", text, re.S | re.I)
         if m:
             parts.append(m.group(1)[:SCOPE_CHARS_AIMS])
-    return "\n".join(p for p in parts if p)
+    scope = "\n".join(p for p in parts if p)
+    if pack.name in FT50_REMOVED_2026:
+        scope = re.sub(r"\bFT-?\s?50\b", "FT", scope)
+    return scope
 
 
 def breadth_scope_text(skill_path: Path) -> str:

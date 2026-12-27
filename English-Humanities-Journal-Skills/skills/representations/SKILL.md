@@ -1,6 +1,6 @@
 ---
 name: representations
-description: Use when targeting Representations or deciding whether a new-historicist or interdisciplinary cultural-analysis manuscript fits this venue. Encodes the journal's new-historicism fit, the archive-driven argument bar, material-culture and contextual expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Representations or deciding whether a new-historicist or interdisciplinary cultural-analysis manuscript fits this venue. Encodes the journal's new-historicism fit, the archive-driven argument bar, material-culture and contextual expectations, house style (endnotes, Chicago) and editorial-board review, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Representations (representations)
@@ -46,9 +46,9 @@ Representations author instructions.
 
 ## Structure & house style
 
-- Interdisciplinary scholarly essay, often opening from a particular and widening; re-check current length expectations and essay types on the live guide.
-- Citation follows the journal's current humanities style; notes carry archival references, qualification, and secondary debate.
-- Double-blind review: anonymize the manuscript (self-citations and acknowledgements) per current policy.
+- Interdisciplinary scholarly essay, often opening from a particular and widening; articles run about 9,000-12,000 words including notes; shorter Field Notes and Untimely Reviews run about 3,000.
+- Notes are double-spaced endnotes, generally per The Chicago Manual of Style, 17th edition; they carry archival references, qualification, and secondary debate.
+- Review is by the editorial board; the journal's submission page does not say it is blind and gives no anonymization instruction, so ask the editorial office rather than assume.
 - Quotations from non-English and archival sources are given with translations/transcriptions per policy.
 - Reproduced images, manuscripts, or objects require permissions and meet the journal's specifications — often integral to such essays.
 - Prose is vivid and argument-driven, readable across the humanities rather than to one specialty.
@@ -56,9 +56,13 @@ Representations author instructions.
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the UC Press anchors, then cite the current Representations page you checked.
-- Search the live site for "Representations submission guidelines" and follow the current version.
-- Re-check essay types, length expectations, and the abstract requirement.
-- Confirm the citation/style format and anonymization for double-blind review.
+- Official author guidelines: https://online.ucpress.edu/representations/pages/submit (live page refused automated reading on 2026-12-27; read as the archive snapshot of 2026-02-07).
+- Verified essentials, as of that snapshot:
+  - Articles of around 9,000-12,000 words including notes, and no more than 40 pages at 300 words per page; Field Notes and Untimely Reviews about 3,000 words. Send previously unpublished work digitally to the editorial office with a short abstract (no word limit given).
+  - Review usually takes 8-16 weeks while the board is in session; the board recesses late May to late August and early December to late January. Readers' reports are not routinely offered unless the full board considers the piece.
+  - Low-resolution images are fine for first review; high-resolution files, permissions, and a caption list are due with the accepted manuscript, and all illustrations need alt text.
+- Re-check essay types and length on the live page.
+- Confirm the Chicago edition in force, and ask the editorial office whether to anonymize.
 - Re-check image/manuscript reproduction permissions and specifications, and translation/transcription of non-English and archival sources.
 - Re-check prior-presentation/preprint, simultaneous-submission, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -70,7 +74,7 @@ Representations author instructions.
 - [ ] The historical moment is substantively reconstructed, not gestured at.
 - [ ] Theory serves the archive-grounded reading rather than floating free of it.
 - [ ] The essay engages literature-and-history scholarship and names what it changes.
-- [ ] The manuscript is anonymized, follows current style, and has image permissions and translations in hand.
+- [ ] The manuscript follows current style with endnotes and a short abstract, and image permissions (due at acceptance) and translations are planned.
 
 ## Common desk-reject triggers
 
@@ -78,7 +82,7 @@ Representations author instructions.
 - A literary reading sealed off from its historical and material conditions.
 - A thesis "illustrated" by examples rather than argued from the specificity of particulars.
 - Gestured-at context with no real reconstruction of documents, practices, or objects.
-- Missing reproduction permissions for images/manuscripts central to the argument.
+- No legible images at first review for an argument that depends on them (permissions themselves are due at acceptance).
 - Wrong venue: a pure-theory or single-author reading better served elsewhere.
 
 ## Re-routing decision

@@ -1,7 +1,7 @@
 # SIGGRAPH Replicability-Package Code Adapter
 
 This directory routes SIGGRAPH authors to the repository-level shared tooling. It stays
-deliberately thin: SIGGRAPH-specific *policy* (the ACM TOG journal-integrated dual-track model, the
+deliberately thin: SIGGRAPH-specific *policy* (the ACM TOG journal-integrated model, the
 1000-word rebuttal, conditional acceptance, the Graphics Replicability Stamp) lives in the skills
 and in [`../official-source-map.md`](../official-source-map.md); reusable *tooling* lives in the
 shared kits so packs do not carry diverging copies.

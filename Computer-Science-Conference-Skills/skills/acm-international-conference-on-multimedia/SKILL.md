@@ -32,18 +32,19 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: multimedia retrieval, generation, multimodal learning, audio-video-language systems, and media applications.
 - Distinctive fingerprint for reviewer calibration: multimedia, retrieval, generation, multimodal, learning, audio-video-language, media, applications, venue-specific, contribution, sigmm.
-- Official anchor domain: www.sigmm.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor: https://www.sigmm.org/ (sponsoring SIG); the rules are on each edition's own site, `<year>.acmmm.org`. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
 - Use this profile only when the manuscript's central contribution is genuinely in multimedia
   and the author can say why ACM MM reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `international-conference-
-  on-3d-vision` (3DV), `ieee-international-symposium-on-biomedical-imaging` (ISBI), `acm-
-  international-conference-on-multimedia-retrieval` (ICMR), `acm-siggraph` (SIGGRAPH). Break
+- Closest roster neighbors to compare before final routing: `acm-
+  international-conference-on-multimedia-retrieval` (ICMR), `computer-vision-and-pattern-
+  recognition` (CVPR), `ieee-international-conference-on-acoustics-speech-and-signal-
+  processing` (ICASSP), `acm-siggraph` (SIGGRAPH). Break
   ties by contribution type, evidence shape, reviewer community, and the current official CFP
-  from www.sigmm.org.
+  from that edition's acmmm.org site.
 
 ## What distinguishes this venue from its closest siblings
 
@@ -69,9 +70,16 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.sigmm.org/
+- Official call for technical papers, ACM MM 2026 (34th edition, Rio de Janeiro, November 10-14, 2026; latest published call): https://2026.acmmm.org/site/cfp-guidelines.html (read for the ACM MM depth pack, whose source map was verified 2026-11-24).
+- Edition status: ACM MM 2026 has met. ACM MM 2027 is 8-12 November 2027 in Hong Kong (https://2027.acmmm.org/, home page re-read 2026-12-27); no 2027 call for papers or deadlines were published.
+- Verified essentials, ACM MM 2026, as of 2026-11-24:
+  - 6 to 8 pages plus up to 2 pages of references only, ACM `sigconf` double column; overlength papers are desk-rejected. No appendix in the paper; optional supplement up to 50 MB.
+  - Double-blind with a rebuttal; the Dataset, Open Source Software and Reproducibility tracks are not double-blind. Reviews and author responses become public on OpenReview after the process.
+  - Every author needs a complete OpenReview profile, and at most 10 submissions per author count across the Technical, Brave New Ideas and Dataset tracks.
+  - Open access with an APC for authors outside ACM Open institutions unless waived; on-site presentation only.
+- For the full workflow install `acm-mm-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Portal: OpenReview for ACM MM 2026; confirm it again when the 2027 call opens.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

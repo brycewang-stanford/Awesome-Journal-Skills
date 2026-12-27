@@ -31,12 +31,12 @@ Nature Reviews Earth & Environment is a Springer Nature review journal that publ
 - Coverage must be authoritative and current: the relevant literature is represented fairly, recent advances are integrated, and the synthesis reflects genuine command of the field.
 - Competing interpretations and uncertainties must be presented even-handedly; the article should distinguish established consensus from contested or speculative claims.
 - Conceptual figures and schematics are central to the format and must convey mechanism or synthesis, not merely reproduce prior figures.
-- Quantitative syntheses (compiled datasets, meta-level comparisons) must document sources and methods transparently even though the article is not primary research.
+- Quantitative syntheses (compiled published datasets, comparisons across studies) must document sources and methods transparently and stay minimal: the author guidelines exclude meta-analyses and systematic reviews as well as original research.
 - Author standing and balance matter: reviews are expected from recognized experts, and conflicts of interest in adjudicating a field must be disclosed.
 
 ## Structure & house style
 
-- The journal uses commissioned formats — Reviews, Perspectives, and shorter comment/technical pieces — each with editor-set scope, length, and display-item allowances; confirm current specifications on the live site.
+- The journal uses mostly commissioned formats — Reviews, Perspectives, Technical Reviews, and Comments — each with editor-set scope, length, and display-item allowances; confirm current specifications on the live site.
 - A pre-submission enquiry (outline plus author qualifications) is the normal entry route; unsolicited full manuscripts are generally not the expected path.
 - Reviews open with the significance and scope of the field, develop the synthesis thematically, and close with a Summary and an explicit future-directions / outstanding-questions section.
 - Display items are professionally redrawn by the Nature Reviews art team; authors supply clear conceptual sketches and must ensure schematics are original or properly permissioned.
@@ -46,7 +46,11 @@ Nature Reviews Earth & Environment is a Springer Nature review journal that publ
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Reviews Earth and Environment author guidelines" and follow the current Springer Nature version.
+- Official author guidelines: https://www.nature.com/natrevearthenviron/for-authors, with https://www.nature.com/natrevearthenviron/for-authors/preparing-your-submission (types, proposals, publishing model) and https://www.nature.com/natrevearthenviron/content (limits). nature.com returned HTTP 503 on 2026-12-27, so the pages below were read that day as archive snapshots.
+- Verified essentials (content types, snapshot 2026-08-10; preparing-your-submission, snapshot 2022-06-23):
+  - Review: about 6,000 words, 5–7 display items, up to 150 references. Perspective: about 5,000 words, 4–6 display items. Technical Review: about 5,000 words, 5–7 display items, up to 120 references. Comment: up to 1,300 words, one optional display item, up to 5 references.
+  - Route: most content is commissioned, but proposals are welcome through the online submission system, as a synopsis with a 200-word abstract, a brief description of the main sections, key references, and the author list with affiliations.
+  - Publishing model: subscription route only, with no immediate gold open access option.
 - Re-check article-type definitions, length and display-item limits, and the pre-submission enquiry procedure and required materials.
 - Re-check figure/permissions policy and the art-redrawing workflow; confirm any data-compilation transparency expectations for quantitative syntheses.
 - Re-check competing-interests, funding, authorship, and AI-use disclosure requirements specific to commissioned reviews.
@@ -63,7 +67,7 @@ Nature Reviews Earth & Environment is a Springer Nature review journal that publ
 
 ## Common desk-reject triggers
 
-- A primary-research manuscript reporting new data, experiments, or models — outside the journal's no-primary-research scope.
+- A primary-research manuscript reporting new data, experiments, or models, or a meta-analysis or systematic review — outside the journal's no-primary-research scope.
 - An unsolicited full review submitted without a pre-submission enquiry where one is expected.
 - A narrow or partial literature survey that lacks comprehensive coverage, balance, or a forward agenda.
 - A review by authors without the standing or breadth to adjudicate the field, or with undisclosed conflicts in doing so.

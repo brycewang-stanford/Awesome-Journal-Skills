@@ -27,36 +27,40 @@ Trends in Cognitive Sciences (TiCS), published by Cell Press, is one of the lead
 ## Method & evidence bar
 
 - TiCS does not require new empirical data — this is a review and opinion venue. The "evidence bar" is about the quality of the synthesis: comprehensiveness, critical engagement with counterevidence, and the coherence of the conceptual framework.
-- Reviews must engage critically with primary literature, not merely summarize; a TiCS review takes a stance and defends it.
+- Reviews must engage critically with primary literature, not merely summarize, but the guidelines ask for a balanced account with the authors' own opinions marked as such; a personal, debate-provoking position belongs in an Opinion.
 - Theoretical arguments must be logically rigorous and falsifiable; vague or unfalsifiable frameworks are a rejection risk.
-- Computational models cited or proposed must be referenced with sufficient precision that readers can evaluate their predictions.
+- Existing computational models must be referenced with sufficient precision that readers can evaluate their predictions. Reviews may not include unpublished data, new hypotheses, formal mathematical models, or meta-analysis; Opinions may not include unpublished data or simulations, nor propose a new formal mathematical model or meta-analysis.
 - For opinion pieces: the position must be genuinely debatable and important; "we propose a new framework" is only compelling if existing frameworks are shown to be inadequate for specific empirical phenomena.
 
 ## Structure & house style
 
-- TiCS article types include: Review, Opinion, Forum (response to a published Opinion), and Correspondence — article type must be declared at submission.
-- Reviews and Opinions have a structured format: Box panels are a TiCS house feature, used for defining key terms, presenting a model or framework, or summarizing a competing view.
+- TiCS article types include Review, Opinion, Forum (a short piece on a recent development or topic of general interest), Letters (responses to published articles), Science & Society, Spotlight, and Scientific Life.
+- Reviews and Opinions have a structured format: Box panels are a TiCS house feature, used for presenting a model or framework, or summarizing a competing view; key terms go in a separate Glossary.
 - The abstract should convey the thesis or synthetic conclusion, not just announce the topic: "we argue that X explains Y because Z" rather than "we review recent work on X."
 - Outstanding Questions box at the end of articles is a TiCS convention — a short list of genuinely unresolved empirical or theoretical questions opened up by the synthesis.
-- Figure panels are usually conceptual diagrams, model schematics, or data-synthesis figures (meta-analytic plots, representative paradigm illustrations) — not raw experimental data.
+- Figure panels are usually conceptual diagrams, model schematics, or representative paradigm illustrations — not raw experimental data or new meta-analytic results. One can be designated the Key Figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Trends in Cognitive Sciences author information" and follow the current Cell Press version.
+- Official author guidelines: https://www.cell.com/trends/cognitive-sciences/authors (Cell Press refuses automated reads; read 2026-12-27 as an archive snapshot of 2025-07-20, so confirm every item on the live page).
+- Verified essentials, as of that snapshot:
+  - Articles are generally commissioned; others go through the presubmission inquiry page. All articles are peer reviewed; the author page does not name the anonymity model.
+  - Review: 3,000-4,000 words, 80-120 references, up to six figures, tables, or boxes. Opinion: 2,500-3,500 words, 100 references, up to four. Forum: 1,200 words, 12 references, two.
+  - Title of at most 8 words; no more than five authors on a Review or three on an Opinion without prior agreement of the editor. Reviews and Opinions need a 100-120 word abstract, Highlights (at most 900 characters), an Outstanding Questions box (at most 2,000 characters), and a Glossary (450 words).
 - Confirm whether submission is invited or unsolicited; for unsolicited work, contact the editorial office with a pre-submission inquiry before preparing a full manuscript.
 - Re-check article-type definitions and associated length/figure limits (these change — verify current constraints on the live site).
-- Confirm the required Box structure (key terms, Outstanding Questions) and figure-type expectations for TiCS.
+- Confirm the required Glossary, Highlights, and Outstanding Questions elements and figure-type expectations for TiCS.
 - Check competing-interests, funding disclosure, AI-use policy, and any preprint/posting policy applicable to review articles under Cell Press rules.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
 
 - [ ] The submission is either invited or a pre-submission inquiry has been sent and an invitation to submit has been received — do not cold-submit a full manuscript without checking editorial interest.
-- [ ] The thesis of the review/opinion is stated as a defensible claim, not as a topic description: "we argue X" rather than "we review X."
+- [ ] The take-home message is explicit, not a topic description: a defended position ("we argue X") for an Opinion, a balanced synthetic conclusion for a Review.
 - [ ] The Outstanding Questions box surfaces genuinely open problems, not settled questions or soft calls for more data.
-- [ ] Box panels are used appropriately: key terms defined, conceptual model illustrated, or competing view summarized.
-- [ ] The article takes a clear stance and engages with counterevidence; it is not a neutral catalogue of findings.
+- [ ] Box panels are used appropriately: conceptual model illustrated or competing view summarized.
+- [ ] The article engages with counterevidence and is not a mere catalogue of findings; an Opinion also takes a clear stance.
 
 ## Common desk-reject triggers
 

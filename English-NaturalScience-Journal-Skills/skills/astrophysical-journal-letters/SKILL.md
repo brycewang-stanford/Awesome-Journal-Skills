@@ -31,23 +31,27 @@ The Astrophysical Journal Letters (ApJL) is published by the American Astronomic
 - Statistical claims must be quantified rigorously: detection significances, uncertainties, and the treatment of systematics must be explicit, with false-alarm or look-elsewhere considerations addressed where relevant.
 - Observational results require clear characterization of instrument, calibration, and selection effects; modeling results require stated assumptions and tested sensitivity to them.
 - Single-instrument or single-epoch claims of unusual importance must defend robustness; extraordinary claims require commensurate evidence.
-- Data behind the figures and, where applicable, reduction or analysis code should be made available per AAS data policy; machine-readable tables are expected for tabular data.
+- Data behind the figures and, where applicable, reduction or analysis code should be made available per AAS data policy; machine-readable format is strongly encouraged for long tables.
 - For multi-messenger or follow-up results, the provenance of alerts, triggers, and external data must be documented and properly credited.
 
 ## Structure & house style
 
-- ApJL enforces a strict length limit (substantially shorter than ApJ); re-check the current word/figure equivalent limit on the live AAS site before drafting.
-- The paper must establish significance and timeliness in the opening paragraph; background is minimal because the readership is expert and the format is short.
+- ApJL is a concise format (guideline: 3,500 words and 5 figures plus tables), but AAS says these limits are no longer compulsory and the Scientific Editor can consider longer papers.
+- The paper must establish significance and timeliness in the opening paragraph; keep background concise, but AAS asks for enough introductory material that scientists outside the particular field can understand the article.
 - Figures must be efficient — each carries a single key result; the figure/table budget is tight and every panel must justify its inclusion.
 - Methods are compressed in the main text; extended derivations, additional figures, and reduction details belong in appendices or supplementary material consistent with AAS conventions.
-- AASTeX is the expected manuscript class; use its structures for machine-readable tables, dataset DOIs, and software citations.
+- AASTeX is strongly encouraged (a Word template is also accepted); use its structures for machine-readable tables, dataset DOIs, and software citations.
 - The abstract must convey the full result and its significance in a short paragraph, foregrounding what is new and why it matters.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "ApJ Letters author instructions" / "AAS Journals" and follow the current AAS/IOP version.
-- Re-check the current Letters length limit and figure/table budget, and the criteria AAS states for ApJL versus ApJ acceptance.
+- Official ApJL requirements: https://journals.aas.org/the-astrophysical-journal-letters; general manuscript preparation: https://journals.aas.org/manuscript-preparation/ (both read 2026-12-27).
+- Verified essentials, as of that date:
+  - Abstract up to 250 words; main text up to 3,500 words excluding acknowledgments and appendices; up to 5 figures and tables combined, each figure up to 9 panels. The page calls these limits no longer compulsory.
+  - Line numbers are required; dual-anonymous review is optional; any LLM use must be acknowledged and cited.
+  - 2026 charge: USD 2,978 for 40 digital quanta or fewer, plus a USD 450 surcharge above 40 quanta (https://journals.aas.org/article-charges-and-copyright). Fully open access, CC BY, authors keep copyright.
+- If unsure whether a result suits ApJL or ApJ, AAS invites authors to contact the ApJ Letters Editor before submitting.
 - Re-check AAS data-availability, machine-readable-table, dataset-DOI, and software-citation requirements.
 - Re-check competing-interests, funding, AI-use, and authorship policies; confirm preprint policy (arXiv posting is standard and compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -55,7 +59,7 @@ The Astrophysical Journal Letters (ApJL) is published by the American Astronomic
 ## Pre-submission self-check
 
 - [ ] One sentence — the result's broad significance and why rapid publication is warranted.
-- [ ] The paper fits within the current ApJL length and figure limits without cutting essential evidence; if not, ApJ is more appropriate.
+- [ ] The paper is close to the ApJL length and figure guidelines, or its breadth justifies asking the editor for more; if not, ApJ is more appropriate.
 - [ ] Detection significances, uncertainties, and systematics are quantified and defensible.
 - [ ] Data behind figures, machine-readable tables, and software citations are prepared per AAS policy.
 - [ ] The abstract and opening paragraph state what is new and why it matters without system-specific preamble.
@@ -64,7 +68,7 @@ The Astrophysical Journal Letters (ApJL) is published by the American Astronomic
 ## Common desk-reject triggers
 
 - A sound but incremental result that lacks the unusual significance or urgency ApJL requires — a clear case for ApJ instead.
-- A manuscript that exceeds the Letters length or figure limit, or that reads as a full-length paper compressed past clarity.
+- A manuscript that runs well past the Letters guidelines without the significance to justify it, or that reads as a full-length paper compressed past clarity.
 - A claim of a major discovery whose statistical significance, systematics, or selection effects are inadequately characterized.
 - A methods or instrument paper without an immediate result of broad general interest.
 - A narrow, system-specific measurement of interest mainly to specialists in one subfield.

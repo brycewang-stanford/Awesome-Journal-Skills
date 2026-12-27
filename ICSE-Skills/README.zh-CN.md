@@ -7,7 +7,7 @@ co-located track 或兄弟会议、构建经得起 SE 实证审稿人审计的�
 要求组装 double-anonymous 的 HotCRP 投稿、应对 Accept / Major Revision /
 Reject 三分决定模型，直至 camera-ready 与 ACM badge 认证的 artifact 交付。
 
-官方依据首次核验于 2026-07-08，并于 **2026-11-24 对照在线页面重新核验**：
+官方依据首次核验于 2026-07-08，并于 **2026-12-27 对照在线页面重新核验**：
 ICSE 2028 Research Track call、Q&A 与组委会页面，ICSE 2027 research track、
 NIER、Journal-first、artifact-evaluation 与 open-science 页面，ICSE 2026 会议
 记录，以及 SIGSOFT/ICSE 奖项页面（本次为直接抓取；2026-07-08 那次只能经由
@@ -20,10 +20,11 @@ NIER、Journal-first、artifact-evaluation 与 open-science 页面，ICSE 2026 �
 SE 期刊转投 ICSE 的作者最容易踩的坑：
 
 - **一年只有一个周期。** ICSE 2028 与 ICSE 2027 一样只设单一投稿周期（强制
-  abstract 截止 2027-06-24，正文截止 2027-07-01，均 AoE）——不同于 2025/2026
-  的双周期模式。错过截稿就是错过一年。
-- **Major Revision 是真实的决定类别。** 首轮决定（2027-10-21）分为 Accept、
-  Major Revision、Reject；MR 论文约有四周修改期（11-18 截止），12-19 出终局
+  abstract 截止 2027-06-23，正文截止 2027-06-30，均 AoE）——不同于 2025/2026
+  的双周期模式。错过截稿就是错过一年。以上日期取代本包 2026-11-24 的读数
+  （06-24 / 07-01），使用前请重新打开征稿页。
+- **Major Revision 是真实的决定类别。** 首轮决定（2027-10-22）分为 Accept、
+  Major Revision、Reject；MR 论文约有四周修改期（11-19 截止），12-20 出终局
   决定。ICSE 2026 的 321 篇录用中有 189 篇经由 Major Revision 通道。
 - **早拒与互惠审稿（2028 新增）。** 初审意见全部为负面的论文在 response 阶段
   之前直接拒稿；每篇投稿须提名一位合格的潜在审稿人；不设 bidding 阶段。
@@ -47,7 +48,7 @@ SE 期刊转投 ICSE 的作者最容易踩的坑：
 | Skill | 作用 |
 | --- | --- |
 | [`icse-topic-selection`](skills/icse-topic-selection/SKILL.md) | 用双问题适配测试在 research track、NIER/SEIP/SEIS/Demos、FSE/ASE/ISSTA/MSR/ICSME 及 journal-first 通道之间路由。 |
-| [`icse-workflow`](skills/icse-workflow/SKILL.md) | 从 2027-07-01 倒排单周期年历：9 月 response、10 月决定、11 月冲刺、2028 年 5 月夏威夷。 |
+| [`icse-workflow`](skills/icse-workflow/SKILL.md) | 从 2027-06-30 倒排单周期年历：9 月 28 日至 10 月 1 日 response、10 月决定、11 月冲刺、2028 年 5 月夏威夷。 |
 | [`icse-writing-style`](skills/icse-writing-style/SKILL.md) | 搭建实证 SE 论文骨架：RQ 契约、有实据的动机、非套话的 threats 小节、10 页压缩术。 |
 | [`icse-related-work`](skills/icse-related-work/SKILL.md) | 横扫 ACM DL/IEEE Xplore/dblp 的五条文献线，写 delta 先行的定位段，保持自引双盲。 |
 | [`icse-experiments`](skills/icse-experiments/SKILL.md) | 让证据匹配论断形状：真实 subjects、公平 baselines、SE 惯例的统计与效应量、定性研究严谨性、防污染的 LLM 消融。 |
@@ -117,7 +118,7 @@ ICSE-Skills/
    补不回来了。
 3. **写作期间**：正文对照 worked example 用 `icse-writing-style`，正文/包
    分层用 `icse-supplementary`，定位用 `icse-related-work`。
-4. **截稿周**：6/24 前注册 abstract，然后对最终 PDF 与复现包从头到尾执行
+4. **截稿周**：6/23 前注册 abstract，然后对最终 PDF 与复现包从头到尾执行
    `icse-submission`。
 5. **投稿之后**：用 `icse-review-process` 校准预期；9 月与 11 月冲刺用
    `icse-author-response`；之后进入 `icse-artifact-evaluation` 与
@@ -129,11 +130,11 @@ ICSE-Skills/
 - ICSE 2028 为第 **50** 届：美国夏威夷 Hilton Waikoloa Village，**2028 年
   4 月 29 日 – 5 月 7 日**（主会 5 月 3–5 日）。General Chair Rick Kazman；
   Program Co-Chairs Yuanfang Cai、Lars Grunske。
-- Research track：单一周期；abstract（强制）2027-06-24，正文 2027-07-01，
+- Research track：单一周期；abstract（强制）2027-06-23，正文 2027-06-30，
   均 23:59:59 AoE；HotCRP 站点"即将开放"（待核实）。
-- 流水线：author response 2027-09-24 至 09-26 · 放榜 2027-10-21 · Major
-  Revision 截止 2027-11-18 · 直接录用 camera-ready 2027-11-25 · MR 终局决定
-  2027-12-19 · MR camera-ready 2028-01-26。
+- 流水线：author response 2027-09-28 至 10-01（官方标注为"3 days"）·
+  放榜 2027-10-22 · Major Revision 截止 2027-11-19 · 直接录用 camera-ready 2027-11-25 · MR 终局决定
+  2027-12-20 · MR camera-ready 2028-01-28。
 - 格式：ACM Primary Article Template（`sigconf,review,anonymous`）· 正文
   ≤ 10 页（含图表与 appendix）· 另加 2 页仅限 references · camera-ready 多给
   1 页正文。
@@ -150,7 +151,7 @@ ICSE-Skills/
 本包区分三类陈述，skills 的写法保证三类可辨：
 
 1. **已核验的 2028 周期事实**——带日期/页数预算，且能在 source map 中追溯到
-   编号来源（如 10+2 页模型、2027-07-01 截稿、五条标准的完整定义）。
+   编号来源（如 10+2 页模型、2027-06-30 截稿、五条标准的完整定义）。
 2. **转述事实**——仅经由二手渲染读取并明确标注（如 ICSE 2026 录用统计，
    仍待与 proceedings 卷首对照确认）。
 3. **核验时无法确认的条目**——明确标注 **待核实**，以"待解决问题"而非事实的
@@ -165,7 +166,7 @@ ICSE-Skills/
 - 上述日期与预算均为 **2028 周期快照**。ICSE 每届重设自身结构——投稿周期数
   在 2026 与 2027 之间变过，模板在 2026–2028 间经历 ACM → IEEE → ACM——所以
   每年第一件事是核验周期数与模板。
-- 2026-11-24 无法在线核验的条目已在 source map 中标注 **待核实**——尤其是
+- 2026-12-27 无法在线核验的条目已在 source map 中标注 **待核实**——尤其是
   2028 HotCRP 地址、2028 Open Science 政策页、互惠审稿人资格、2028 NIER /
   journal-first / artifact call、author-response 格式、注册规则。确认之前不得
   当作事实陈述。

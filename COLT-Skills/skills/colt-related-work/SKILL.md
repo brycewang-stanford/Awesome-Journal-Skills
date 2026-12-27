@@ -7,7 +7,8 @@ description: Use when positioning a COLT (Conference on Learning Theory) submiss
 
 At COLT, related work is quantitative: the reviewer wants to know exactly which bound,
 in exactly which model, your result improves, matches, generalizes, or separates.
-Prose adjacency ("much work has studied bandits") is filler; a rates table is
+The COLT 2027 call also requires every submission to contextualise its contribution against
+neighbouring work, problems and fields. Prose adjacency ("much work has studied bandits") is filler; a rates table is
 evidence. Use this skill to build the comparison and to keep it eligible under the
 current CFP's overlap rules.
 
@@ -63,7 +64,8 @@ The theory community posts to arXiv aggressively, so collisions are routine:
 - Your own prior arXiv version of this paper is not prior work; do not cite it in a
   way that de-anonymizes (see `colt-submission` for the anonymity sweep).
 - The COLT 2027 CFP, like 2026's, bars parallel submission to journals and to
-  proceedings venues of substantially similar work (verified 2026-11-23); the related-work section is where
+  proceedings venues of substantially similar work (verified 2026-12-27), with one
+  exception for duly improved papers under submission to STOC 2027; the related-work section is where
   such overlap becomes visible, so audit your own citations for it.
 
 ## Citation mechanics

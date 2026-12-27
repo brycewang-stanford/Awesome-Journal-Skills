@@ -6,13 +6,17 @@ operations / information-systems journals on the parent repository's roadmap. It
 is a positioning and re-framing aid, **not** a static substitute for any journal's
 live author instructions.
 
-For per-journal starting queries, use `official-source-map.md` in this directory.
+For each journal's official author page and how it was last read, use `official-source-map.md` in this directory.
 
 ## Roadmap and ranking lists consulted while building this expansion
 
 - Root repository roadmap: `README.md`, section "English — 100 mainstream econ & management journals" (Economics 50 · Finance 13 · Management/Strategy/Org 15 · Marketing 6 · Accounting 6 · Operations & Information Systems 10).
 - Economics tiers: the "top-5" convention (AER, QJE, JPE, Econometrica, REStud) and RePEc/IDEAS aggregate journal rankings.
-- Business / management tiers: FT50, the UTD24 (UT Dallas top-100 business research) journal list, and the Chartered ABS Academic Journal Guide (AJG) 4*/4 ratings.
+- Business / management tiers: FT50 (April 2026 revision: Academy of Management Annals, American Sociological
+  Review and Psychological Science joined; Human Relations, Journal of Business Ethics and Organization Studies
+  left; read 2026-12-27 in the [USC](https://libguides.usc.edu/blogs/marshall/financial-times-50) and
+  [McMaster](https://libguides.mcmaster.ca/ft-top50) library guides, because the FT's own page, `https://www.ft.com/ft50-journals`,
+  refused automated access), the UTD24 (UT Dallas top-100 business research) journal list, and the Chartered ABS Academic Journal Guide (AJG) 4*/4 ratings.
 - Society / publisher affiliations that are stable and public (AEA, Econometric Society, AFA, SFS, EFA, AOM, SMS, AIB, INFORMS, AIS, AAA, AMA, POMS, and the relevant university presses / Wiley / Elsevier / OUP / SAGE imprints).
 
 ## Official source anchors checked while improving this bundle
@@ -34,25 +38,30 @@ current author-instructions page or submission system:
   `https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/submitting-to-journal/`.
 - Finance journals: AFA Journal of Finance guidelines
   `https://afajof.org/wp-content/uploads/JF_Submission_Guidelines.pdf`,
-  RFS OUP instructions `https://academic.oup.com/rfs/pages/Instructions_To_Authors`,
-  and Elsevier JFE guide
-  `https://www.sciencedirect.com/journal/journal-of-financial-economics/publish/guide-for-authors`.
+  SFS guidelines for RFS `https://sfs.org/guidelines-for-submissions/`,
+  and the JFE's own submissions page `https://www.jfinec.com/submissions`.
 - Accounting journals: AAA / TAR editorial policy
   `https://aaahq.org/Research/Journals/The-Accounting-Review/Editorial-Policy`
   plus the official Wiley/OUP/Elsevier page for the specific journal.
 
 ## What each profile deliberately does NOT assert
 
-To stay correct over time, every profile **omits volatile facts** and defers them
-to the official-submission checklist instead of stating a number:
+To stay correct over time, profiles leave out these facts:
 
 - No impact factors, CiteScores, acceptance rates, or "ranked #N" claims.
-- No ISSNs, exact word/figure limits, submission fees, or editor names.
+- No ISSNs.
 - No fabricated citations (literatures are referred to generically).
+
+Exact word limits, page limits and submission fees are allowed, and many profiles carry
+them, on two conditions: the figure is dated (the day it was read) and it links to the
+official journal, publisher or society page that states it. They sit in the
+official-submission checklist. If the page was read as an archive snapshot or through a
+search rendering, the profile says so. A figure that cannot meet both conditions is left
+out and marked as not verified. Limits and fees change, so re-check them on the live page.
 
 Stable, widely documented facts (discipline, top-5 / top-3 membership, society
 publisher, permanent submission artifacts such as the AEA data-and-code policy,
-RFS registered-reports track, Cell-style STAR Methods analogues, or the
+Cell-style STAR Methods analogues, or the
 department-editor model at Management Science) are used where they help fit.
 
 ## Operational rule for every journal skill

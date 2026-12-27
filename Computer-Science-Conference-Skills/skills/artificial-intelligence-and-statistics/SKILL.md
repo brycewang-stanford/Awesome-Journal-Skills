@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: statistical machine learning, probabilistic modeling, causal/statistical inference, and theory-backed methods.
 - Distinctive fingerprint for reviewer calibration: statistical, machine, learning, probabilistic, modeling, causal, inference, theory-backed, methods, venue-specific, contribution, statistics, aistats.
-- Official anchor domain: aistats.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domains: aistats.org and virtual.aistats.org (the edition's call, FAQ and dates). Quote annual rules only after opening the current-year call.
 
 ## Close-neighbor routing guardrail
 
@@ -69,9 +69,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://aistats.org/
+- Official call for papers: https://virtual.aistats.org/Conferences/2027/CallForPapers (AISTATS 2027, 30th edition, Montréal, May 3-6, 2027). Source: the `aistats-skills` depth pack's official source map, verified 2026-11-23.
+- Verified essentials, as of that date:
+  - The 2027 submission window has closed (abstracts September 29, full papers October 6, 2026); decisions are due January 20, 2027.
+  - Length: 8 pages of main text at submission, 9 at camera-ready; references, the AI Use Statement, the reproducibility checklist and appendices are not counted; over-length main text is desk-rejected.
+  - Required: an "AI Use Statement" section before the references, even if no AI was used; a paper without one is desk-rejected.
+  - Review: double-blind, plus an LLM-generated factual-correctness review of every submission; one response per review, limited to 5,000 characters. Proceedings appear in PMLR.
+- For the full workflow install `aistats-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: OpenReview; every submission must nominate one author as a reviewer or obtain an exemption, granted only exceptionally.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -7,7 +7,7 @@ description: Use when targeting Academy of Management Journal (AMJ) or deciding 
 
 ## Journal positioning
 
-AMJ is the empirical flagship of the Academy of Management — the premier outlet for rigorous, theory-driven empirical research on organizations and management. It is the empirical counterpart to AMR (theory) under the same association. AMJ publishes papers that build or extend management theory and test it with strong data; it is not an outlet for atheoretical applied results or pure method papers. The "so what for theory" question dominates review.
+AMJ is the empirical flagship of the Academy of Management — the premier outlet for rigorous, theory-driven empirical research on organizations and management. It is the empirical counterpart to AMR (theory) under the same association. AMJ publishes papers that build or extend management theory and test it with strong data; it is not an outlet for atheoretical applied results. Methods papers have had their own manuscript type, "AMJ Research Methods", since January 2024, but they must show how the method changes the way management theory is built or tested. The "so what for theory" question dominates review.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AOM / AMJ site and the submission system.
 
@@ -41,9 +41,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Academy of Management Journal submission guidelines / information for contributors" and follow the current version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style (APA), and ethics/IRB and data-transparency expectations.
-- Re-check current policies on open science, data availability, and AI-use disclosure.
+- Official author guidelines: https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/submitting-to-journal/ (read 2026-11-23, as recorded in the depth pack's source map).
+- Verified essentials, as of that date:
+  - Blind review: remove all author identifiers and put acknowledgments in the cover-letter field. After an editor screen, papers go to an action editor and three reviewers.
+  - Length: typically no more than 40 double-spaced pages (Times New Roman 12-point, 1-inch margins) including all content, so references, tables, and figures count. Abstract at most 200 words; three keywords.
+  - No submission fee, and AOM offers no author-paid gold open access.
+  - Disclose AI use in the cover letter and acknowledgements; take posted drafts offline before submitting and during review.
+- For the full workflow install `amj-skills`.
+- Re-check the length guideline, the AOM Style Guide (AOM's own author-date style, not APA), and ethics/IRB expectations.
+- No data-availability mandate was stated on the AMJ page read; re-check open-science and AI-use policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -59,7 +65,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - An empirically competent paper with no theoretical contribution ("a study of X in industry Y").
 - Hypotheses with no theoretical logic, or HARKing.
 - Weak measurement / construct validity, unaddressed endogeneity or common-method bias.
-- A method or modeling paper with no managerial-theory payoff (belongs elsewhere).
+- A method or modeling paper with no management-theory payoff (it would not qualify as an AMJ Research Methods article either).
 
 ## Re-routing decision
 
@@ -76,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is the theoretical contribution + method rigor at AMJ's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / length / APA / open-science / ethics>
+[Official items to re-check] <submission system / length / AOM style / open-science / ethics>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -14,7 +14,7 @@ description: Use when preparing a Journal of Operations Management (JOM) submiss
 
 ## Where and how
 
-Submit through the **Wiley Research Exchange (ReX)** portal at `wiley.atyponrex.com/journal/JOOM`. There is **no submission fee**; JOM is hybrid open access (subscription publication is free; an APC applies only if you choose CC-BY — amount 待核实, confirm on the Wiley JOM page).
+Submit through the **Wiley Research Exchange (ReX)** portal at `wiley.atyponrex.com/journal/JOOM`. **Submission fee: 待核实** — the JOM author pages mention none, but no official page says there is none, so check the portal before you submit. Open access is optional: an APC applies only if you choose a Creative Commons licence (CC BY, CC BY-NC or CC BY-NC-ND) instead of the standard copyright agreement (amount 待核实, confirm on the Wiley JOM page).
 
 ## The cover-letter protocol (prescriptive — do not skip)
 

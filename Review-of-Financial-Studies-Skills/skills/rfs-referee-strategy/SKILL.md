@@ -43,13 +43,13 @@ An RFS Editor desk-screens before referees ever see the paper. Concrete triggers
 - **Perceived novelty shortfall** — the single most common RFS desk reject. A clean re-run of a known design on new data reads as a field-journal paper. Make the contribution unmissable in the abstract and first two pages.
 - **A visible identification threat** the editor can see immediately. Surface your source of variation early so the editor does not assume it is absent.
 - **Scope mismatch** — out of the journal's financial-economics remit, or better suited to a sibling SFS journal (Review of Asset Pricing Studies, Review of Corporate Finance Studies).
-- **Concurrent submission elsewhere** — RFS prohibits it (the *permitted* exception is the RFS–SFS Cavalcade dual submission, which is not a violation).
+- **Concurrent submission elsewhere** — RFS prohibits it (the *permitted* exception is dual submission through a conference whose call names RFS, which is not a violation).
 - **No plan to release code** — RFS requires public code release as a condition of publication; signal compliance early.
 - If two strong sub-fields could referee the paper (e.g., asset pricing and intermediation), suggest at least one from each so the editor can triangulate.
 - If results are not yet in hand but the design is strong, the **Registered Reports** (Stage 1) route can pre-empt a "results-driven" desk reject entirely.
 
 ### Cover-letter referee note
-- Keep it to a few sentences: name suggested referees and a one-clause reason each; name opposed referees with a brief professional reason; confirm no concurrent submission elsewhere (note an RFS–SFS Cavalcade dual submission if applicable — that route is permitted).
+- Keep it to a few sentences: name suggested referees and a one-clause reason each; name opposed referees with a brief professional reason; confirm no concurrent submission elsewhere (mention the conference if the paper is an invited dual submission — that route is permitted).
 
 ## Checklist
 

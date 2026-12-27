@@ -66,14 +66,30 @@ submitting, re-check the live Food Chemistry submission guidance.
   data sufficient for another lab to repeat the analysis.
 - Figures carry the analytical evidence — annotated chromatograms/spectra, calibration and
   recovery data, and dose/structure relationships; raw identification support belongs in SI.
-- Graphical abstract and highlights are expected; re-check current specifications on the live guide.
+- Highlights are required and a graphical abstract is encouraged; re-check current specifications on the live guide.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite the
   current Food Chemistry page you checked.
-- Search the live site for "Food Chemistry guide for authors" and follow the current Elsevier version.
+- Official author guidelines: https://www.sciencedirect.com/journal/food-chemistry/publish/guide-for-authors (read 2026-12-27 through
+  search renderings of the page, because ScienceDirect refuses automated reads). A second check the same day
+  confirmed the scope exclusions and the price-list APC but could not reopen the guide, so confirm the
+  guide's limits below on the live page.
+- Verified essentials, as of that date:
+  - Review: single anonymized, normally at least two reviewers after an editor screen.
+  - Research papers: recommended under 8,000 words from introduction to conclusion, excluding
+    references, with no more than 8 tables and figures combined. Short communications: 3,000 words and
+    40 references. Reviews: recommended under 10,000 words.
+  - Abstract at most 150 words; 1-7 keywords; highlights (3-5 bullets, 85 characters each) required as
+    a separate file; a graphical abstract is encouraged, not required.
+  - Fees: hybrid; optional open-access APC USD 4,530 excluding tax (Elsevier price list dated 2026-12-02); the
+    journal's own page rendered USD 4,680, so confirm. No fee on the subscription route.
+- Scope exclusions on Elsevier's journal page (https://shop.elsevier.com/journals/food-chemistry/0308-8146,
+  read 2026-12-27): clinical or engineering papers with no chemistry contribution; supplements, botanicals,
+  and herbal extracts not added to a food; in silico work without in vitro/in vivo validation; and heavily
+  molecular papers (offered transfer to Food Chemistry: Molecular Sciences).
 - Re-check article types (research, review, short communication), length, and the graphical-abstract/highlights requirements.
 - Confirm method-validation reporting expectations and any compound-identification confidence criteria.
 - Re-check data-availability, raw-spectra/chromatogram deposition, and supplementary-data policy.

@@ -1,21 +1,23 @@
 ---
 name: the-journal-of-aesthetics-and-art-criticism
-description: Use when targeting The Journal of Aesthetics and Art Criticism or deciding whether an aesthetics manuscript fits this venue. Encodes the journal's fit, its philosophical-argument bar, objection-handling and arts-criticism expectations, house style and review norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting The Journal of Aesthetics and Art Criticism or deciding whether an aesthetics manuscript fits this venue. Encodes the journal's fit, its philosophical-argument bar, objection-handling and philosophy-of-criticism expectations, house style and review norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # The Journal of Aesthetics and Art Criticism (the-journal-of-aesthetics-and-art-criticism)
 
 ## Journal positioning
 
-The Journal of Aesthetics and Art Criticism, published for the American Society for
-Aesthetics, is a leading venue for philosophical aesthetics and the criticism of the arts.
-It publishes work on the nature of art, aesthetic experience and value, and the philosophy of
-the particular arts — visual art, music, literature, film, dance, architecture, and beyond —
-across analytic and continental approaches. Its defining expectation is a **rigorous
-philosophical argument** about art or the aesthetic: a clearly stated thesis, a defended line
-of reasoning, and fair engagement with the strongest objections and the relevant literature.
-It is distinct from `music-theory-spectrum`, whose contribution is technical music analysis,
-from `the-philosophical-review`, which is general analytic philosophy without an aesthetic
+The Journal of Aesthetics and Art Criticism, published by Oxford University Press for the
+American Society for Aesthetics, is a leading venue for philosophical aesthetics. Despite
+its title it does not publish criticism, though it invites scholarly work on the purpose,
+value, and function of criticism. It publishes work on the nature of art, aesthetic
+experience and value, and the philosophy of the particular arts — visual art, music,
+literature, film, dance, architecture, popular culture, and beyond — and welcomes
+philosophically informed interdisciplinary research. Its defining expectation is a **rigorous philosophical argument** about art or
+the aesthetic: a clearly stated thesis, a defended line of reasoning, and fair engagement
+with the strongest objections and the relevant literature. It is distinct from
+`music-theory-spectrum`, whose contribution is technical music analysis, from
+`the-philosophical-review`, which is general analytic philosophy without an aesthetic
 center, and from `october`/`art-history`, which are art-historical and critical-theoretical
 rather than philosophical: this journal foregrounds philosophical argument about art and
 aesthetic experience. Appreciation, description, or art-historical narrative with no
@@ -25,7 +27,7 @@ re-check the live Journal of Aesthetics and Art Criticism author instructions.
 
 ## When to trigger
 
-- The author names The Journal of Aesthetics and Art Criticism for a philosophical-aesthetics or arts-criticism manuscript and wants a fit/framing check.
+- The author names The Journal of Aesthetics and Art Criticism for a philosophical-aesthetics manuscript, or one about the nature of criticism, and wants a fit/framing check.
 - An argument about art or aesthetic experience must be sharpened — thesis, structure, and objection-handling — for a philosophical-aesthetics venue.
 - The author is choosing between this journal and a music-theory, general-philosophy, or art-historical venue.
 - The author needs the journal's philosophical-argument bar and desk-reject heuristics.
@@ -36,7 +38,7 @@ re-check the live Journal of Aesthetics and Art Criticism author instructions.
 - Aesthetic experience, aesthetic properties, taste, and value.
 - The philosophy of the particular arts — visual art, music, literature, film, dance, theater, architecture.
 - Interpretation, criticism, expression, representation, and the relation of art to ethics, knowledge, and emotion.
-- Philosophical work on creativity, the everyday aesthetic, the environment, and new media, across analytic and continental idioms.
+- Philosophical work on creativity, the everyday aesthetic, the environment, and new media.
 
 ## Method & evidence bar
 
@@ -48,20 +50,26 @@ re-check the live Journal of Aesthetics and Art Criticism author instructions.
 
 ## Structure & house style
 
-- Scholarly article with a sustained philosophical argument; defer exact length expectations and article types to the live guide.
-- Citation follows the journal's current style (typically author-date with a reference list); re-check the current style sheet on the live guide.
+- Scholarly article with a sustained philosophical argument (at most 7,500 words), or a discussion piece (at most 2,500).
+- Citation follows the Chicago author-date system with a reference list and US spelling; any readable reference style is accepted at first submission.
 - The thesis and roadmap appear early; objections-and-replies are integral, not appended; technical apparatus is used only where it earns its keep.
 - Double-blind review: anonymize the manuscript (self-citations and acknowledgements) per current policy.
 - Where works of art are reproduced as figures, secure reproduction permissions and meet figure specifications per the journal's policy.
 
 ## Official-submission checklist
 
-- Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the American Society for Aesthetics anchors (and confirm the current press on the official page), then cite the current Journal of Aesthetics and Art Criticism page you checked.
-- Search the live site for "The Journal of Aesthetics and Art Criticism submission guidelines" and follow the current version.
-- Re-check article types, length expectations, and the abstract requirement.
+- Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the Oxford University Press / American Society for Aesthetics anchors, then cite the current Journal of Aesthetics and Art Criticism page you checked.
+- Official author guidelines: https://academic.oup.com/jaac/pages/general-instructions (read 2026-12-27; scope from https://academic.oup.com/jaac/pages/about, same date).
+- Verified essentials, as of that date:
+  - Original articles at most 7,500 words (the page does not say whether notes count), 50 references, 6 figures, and 6 tables; a symposium's papers at most 11,000 words combined.
+  - Discussion pieces, at most 2,500 words, respond to a recent article in this journal; papers that are mainly commentary on articles published elsewhere, or primarily expository, are not published.
+  - Abstract of at most 250 words with no citations or abbreviations; at most three keywords.
+  - Double-anonymized peer review. A conflict-of-interest statement is required, and alt text for all images. The page states no AI policy; OUP's general journal policy asks authors to disclose generative-AI use in both the cover letter and the acknowledgements.
+  - Open access is optional and carries a fee (amount not verified); color figures in print cost USD 600 each.
+- Re-check article types, length limits, and the abstract limit.
 - Confirm the citation/style format and anonymization for double-blind review.
 - Re-check image/figure reproduction permissions and specifications where works are reproduced.
-- Re-check prior-presentation/preprint, simultaneous-submission, and AI-use disclosure policies.
+- Preprints do not prevent submission, but the paper may not be under review elsewhere; re-check both, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -75,7 +83,7 @@ re-check the live Journal of Aesthetics and Art Criticism author instructions.
 
 ## Common desk-reject triggers
 
-- Appreciation, description, or art-historical narrative with no philosophical thesis.
+- Criticism, appreciation, description, or art-historical narrative with no philosophical thesis.
 - An argument that ignores or only gestures at the strongest objections.
 - Imprecise theses, undefined key terms, or examples used merely to illustrate rather than to argue.
 - Technical art analysis or art-historical interpretation in place of philosophical argument.

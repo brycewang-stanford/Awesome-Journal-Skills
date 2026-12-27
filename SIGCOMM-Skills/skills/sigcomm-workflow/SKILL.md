@@ -1,6 +1,6 @@
 ---
 name: sigcomm-workflow
-description: Use when planning an ACM SIGCOMM project timeline around the single yearly deadline — venue fit, evidence lock, the single February paper deadline (February 2, 2027 for SIGCOMM 2027), collaborative reviewing with no rebuttal, the conference/CCR/reject decision, shepherd-run camera-ready, video and in-person presentation, TAPS proceedings, artifact evaluation, and forward planning for the next edition.
+description: Use when planning an ACM SIGCOMM project timeline around the single yearly deadline — venue fit, evidence lock, the single February paper deadline (February 2, 2027 AoE for SIGCOMM 2027), collaborative reviewing with no author response period, shepherded revision into PACMNET or the journal-only option, video and in-person presentation, artifact evaluation, and forward planning for the next edition.
 ---
 
 # SIGCOMM Workflow
@@ -12,12 +12,12 @@ with the current official timetable.
 
 SIGCOMM is a conference, not a journal: it has no standing editor-in-chief. The rotating leadership is the per-edition General Chairs and
 Program Chairs (SIGCOMM 2027: General Chairs Kanchana Kanchanasut and Jim Kurose; Program
-Chairs Ranjita Bhagwan, Nate Foster, Aurojit Panda and Scott Shenker, checked 2026-11-24), and
-the cost model is registration; proceedings publish through ACM TAPS into the ACM Digital
-Library. The SIGCOMM 2027 pages state no APC, but ACM proceedings are now fully open access and
-ACM charges an APC to authors outside ACM Open institutions (2027 subsidized rates of $500 for
-ACM/SIG members and $750 for non-members, as the SIGMOBILE MobiCom 2027 CFP states them) —
-check whether your institution is in ACM Open (待核实 for SIGCOMM specifically). Chairs rotate yearly, so re-check the current organization page.
+Chairs Ranjita Bhagwan, Nate Foster, Aurojit Panda and Scott Shenker, checked 2026-12-27), and
+the visible cost is registration. SIGCOMM 2027 papers publish in **PACMNET** (Proceedings of the
+ACM on Networking). The SIGCOMM 2027 pages state no APC. A search rendering of ACM's APC page gives
+2027 "Proceedings of the ACM" rates of $500 (ACM/SIG member) / $750 (non-member), but the page could
+not be read directly (待核实): confirm it there, and check whether your institution is in ACM Open. Chairs rotate yearly, so re-check the
+current organization page.
 
 ## Milestones
 
@@ -28,15 +28,18 @@ check whether your institution is in ACM Open (待核实 for SIGCOMM specificall
 - **HotCRP record**: title, authors with ORCIDs, topics, track, ethics description,
   conflicts, and a named reciprocal reviewer (check the HotCRP clock for any registration step).
 - **Paper upload**: anonymous PDF, 12 single-spaced pre-reference pages, 200-word abstract,
-  ACM template — SIGCOMM 2027 deadline **February 2, 2027** (hard, no extensions).
-- **Collaborative review**: no author action; there is **no rebuttal and no one-shot revision**
-  in 2027.
-- **Decision**: accepted into the conference (with a shepherd), accepted into CCR (may be
-  declined), or rejected; one consensus review explains it.
-- **Camera-ready**: shepherd sign-off, TAPS final PDF plus source, de-anonymization; official
-  publication date **July 18th, 2027**.
-- **Artifact evaluation and presentation**: AEC badges, public release, a video for every
-  paper, in-person discussion-session presentation (plus a plenary talk for a subset), August
+  ACM `acmart` `[sigplan,review]` — SIGCOMM 2027 deadline **February 2, 2027, AoE** (hard, no
+  extensions).
+- **Collaborative review**: no author action; there is **no author response period** in 2027.
+- **Decision** (date not published): a shepherded minor revision into PACMNET, a major revision
+  with a journal-only option (no conference slot; journal to be announced), or rejection; one
+  consensus review explains it.
+- **Revision and final version**: shepherd approval, de-anonymization; official publication date
+  **July 18th, 2027** for papers accepted after a minor revision. The final-version deadline and
+  PACMNET format are 待核实.
+- **Artifact evaluation and presentation**: AEC badges, public release, a video and an
+  in-person discussion-session presentation for authors who accept the invitation (plus a plenary
+  talk for a small subset), August
   8-12, 2027 in Bangkok.
 
 ## Backward plan from the February paper deadline
@@ -58,11 +61,11 @@ to a previous edition's calendar.
 ## The year has two halves, not one deadline
 
 Because the deadline is annual, the calendar after submission matters as much as before it.
-As of 2026-11-24 SIGCOMM 2026 (Denver, August 2026) has met and **SIGCOMM 2027** is the live
-cycle: CFP posted October 19, 2026, one paper deadline **February 2, 2027**, conference
+As of 2026-12-27 SIGCOMM 2026 (Denver, August 2026) has met and **SIGCOMM 2027** is the live
+cycle: CFP posted October 19, 2026, one paper deadline **February 2, 2027 (AoE)**, conference
 **August 8-12, 2027, Bangkok**. Plan both halves: the run-up to the single deadline, and the
-shepherd-to-proceedings tail (camera-ready, video, artifact evaluation, travel) that follows
-acceptance. Because there is no rebuttal in 2027, the run-up carries all of the persuasion.
+shepherd-to-PACMNET tail (revision, final version, video, artifact evaluation, travel) that follows
+acceptance. Because there is no author response in 2027, the run-up carries all of the persuasion.
 
 ## Failure modes by stage
 
@@ -84,13 +87,13 @@ acceptance. Because there is no rebuttal in 2027, the run-up carries all of the 
 
 - Assign one named owner for the reproducibility ledger and another for the anonymity sweep;
   shared ownership is how both slip.
-- Archive the exact submitted PDF and every logged run, since the shepherd revision, the CCR
-  decision and any resubmission elsewhere must quote them precisely.
+- Archive the exact submitted PDF and every logged run, since the shepherd revision, a
+  journal-only decision and any resubmission elsewhere must quote them precisely.
 
 ## Output format
 
 ```text
-[Current stage] idea / evaluation / writing / HotCRP record / submission / under review / CCR choice / accepted
+[Current stage] idea / evaluation / writing / HotCRP record / submission / under review / shepherded revision / journal-only choice / accepted
 [Next official deadline] <date and source, or unknown>
 [Critical path] <three tasks that determine readiness>
 [Risk register] <format / anonymity / evaluation realism / reproducibility / shepherd>

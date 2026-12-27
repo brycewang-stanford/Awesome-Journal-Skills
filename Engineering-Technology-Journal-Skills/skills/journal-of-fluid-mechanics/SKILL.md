@@ -64,8 +64,8 @@ information.
 ## Structure & house style
 
 - Standard full-length research-article structure; JFM also publishes shorter
-  **Rapids** for concise high-impact results — match scope to article type and
-  re-check current definitions on the live guide.
+  **Rapids** (10-page cap) for timely, high-impact results — match scope to article type;
+  JFM Perspectives surveys are invitation-only.
 - The introduction frames the fluid-mechanics question and the gap in understanding,
   not an engineering application.
 - Equations and notation follow standard fluid-mechanics conventions and must be
@@ -81,8 +81,19 @@ information.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Cambridge University Press
   anchors, then cite the current JFM author-information page you checked.
-- Search the live site for "Journal of Fluid Mechanics information for authors" and
-  follow the current Cambridge/submission-system version.
+- Official author guidelines: <https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/information/author-instructions/preparing-your-materials>
+  (read 2026-12-27, with the journal's review-process and fees pages).
+- Verified essentials, as of that date:
+  - JFM Papers have no strict length limit; JFM Rapids are at most 10 pages in the
+    unmodified JFM LaTeX style, counting appendices, figures, and references. JFM
+    Perspectives and Focus on Fluids are by invitation.
+  - Abstract up to 250 words in one paragraph; a graphical abstract is required; keywords
+    (up to 3) are chosen in the submission system, not typed in the manuscript.
+  - Authors submit a short statement of how the paper substantially advances
+    fluid-mechanical understanding. Competing interests must be declared; a data
+    availability statement is highly recommended; ORCID is required for the corresponding author.
+  - Single-anonymous review. Hybrid open access: APC GBP 2,610 / USD 3,655, only for Gold
+    OA articles not covered by an agreement.
 - Re-check article types (full article vs. Rapids), length/figure expectations, and
   the JFM style/template conventions.
 - Confirm data-availability, supplementary-movie, and reproducibility expectations for

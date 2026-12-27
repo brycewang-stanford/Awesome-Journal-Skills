@@ -8,6 +8,8 @@
 
 **官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
+**FT50：**《金融时报》2026 年 4 月修订名单时新增（见 [USC 图书馆](https://libguides.usc.edu/blogs/marshall/financial-times-50)、[McMaster 大学图书馆](https://libguides.mcmaster.ca/ft-top50)，2026-12-27 查阅）。
+
 ## 为什么需要单独的技能栈？
 
 | Annals 约束 | 对稿件的要求 |

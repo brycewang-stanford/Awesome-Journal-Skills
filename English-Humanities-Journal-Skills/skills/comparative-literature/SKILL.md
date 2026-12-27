@@ -1,23 +1,23 @@
 ---
 name: comparative-literature
-description: Use when targeting Comparative Literature or deciding whether a cross-national, cross-linguistic, translation, or world-literature manuscript fits this venue. Encodes the journal's comparatist fit, the cross-linguistic argument bar, original-language and translation expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Comparative Literature or deciding whether a cross-national, cross-linguistic, translation, or world-literature manuscript fits this venue. Encodes the journal's comparatist fit, the cross-linguistic argument bar, original-language and translation expectations, house style and blind-submission norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Comparative Literature (comparative-literature)
 
 ## Journal positioning
 
-Comparative Literature, published by Duke University Press for the American Comparative
-Literature Association, is the field's senior journal for study that crosses national and
-linguistic borders — comparison across literatures, translation and reception,
+Comparative Literature, published quarterly by Duke University Press, is owned and directed
+by the University of Oregon and affiliated with the American Comparative Literature
+Association. The oldest US journal in its field, it is a home for study that crosses
+national and linguistic borders — comparison across literatures, translation and reception,
 circulation, and world literature. Its defining expectation is an essay whose argument
-**depends on the comparison**: a claim that could not be made from inside a single
-national literature, grounded in command of more than one tradition and, where relevant,
-their original languages. A single-language reading with a token foreign comparison
-bolted on, or a thematic juxtaposition with no comparatist payoff, is a poor fit. This
-skill is a **fit / venue-selection / re-framing** aid. It does not replace the journal's
-current submission guidelines. Before submitting, re-check the live Comparative Literature
-author instructions.
+**depends on the comparison**: a claim that could not be made from inside a single national
+literature, grounded in command of more than one tradition and, where relevant, their
+original languages. A single-language reading with a token foreign comparison bolted on, or
+a thematic juxtaposition with no comparatist payoff, is a poor fit. This skill is a **fit /
+venue-selection / re-framing** aid. It does not replace the journal's current submission
+guidelines. Before submitting, re-check the live Comparative Literature author instructions.
 
 ## When to trigger
 
@@ -46,20 +46,25 @@ author instructions.
 
 ## Structure & house style
 
-- Comparatist scholarly essay where the comparison structures the argument; re-check current length expectations and essay types on the live guide.
-- MLA-based humanities citation per the journal's current style; notes carry qualification and secondary debate.
-- Double-blind review: anonymize the manuscript (self-citations and acknowledgements) per current policy.
+- Comparatist scholarly essay where the comparison structures the argument, up to 12,000 words including notes; pieces under 7,000 words and notes are not typically published.
+- MLA-style in-text citation (MLA Handbook, 9th ed.) with a Works Cited list formatted per Chicago, 18th ed., as the journal's style guide specifies; type notes as endnotes in the manuscript.
+- Blind submissions: anonymize the manuscript (self-citations and acknowledgements) per current policy.
 - Original-language quotation is given with translations, and non-Latin scripts transliterated, per the journal's policy — central to a comparatist venue.
 - Any reproduced material requires permissions and meets the journal's specifications.
 - Prose is legible to comparatists working in other language pairs, not only to specialists in one tradition.
 
 ## Official-submission checklist
 
-- Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the Duke University Press / ACLA anchors, then cite the current Comparative Literature page you checked.
-- Search the live site for "Comparative Literature submission guidelines" and follow the current version.
-- Re-check essay types, length expectations, and the abstract requirement.
-- Confirm the citation/style format and anonymization for double-blind review.
-- Re-check the original-language quotation, translation, and transliteration policy carefully, plus any permissions.
+- Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the Duke University Press page, then cite the current Comparative Literature page you checked.
+- Official author guidelines: the For Authors section of https://www.dukeupress.edu/comparative-literature (read 2026-12-27); the same rules are at https://read.dukeupress.edu/comparative-literature/pages/Submission_Guidelines, which refused automated access that day.
+- Verified essentials, as of that date:
+  - Blind submissions; editorial screening, then at least two expert readers. Maximum 12,000 words including notes, plus a 200-word abstract; Word file through ScholarOne.
+  - One submission per author every 24 months, not under review elsewhere. Unsolicited reviews and review essays are not considered.
+  - The editorial office is closed June 15 to September 15; summer submissions are reviewed from mid-September.
+  - Generative-AI use must be disclosed in the manuscript for it to be published; Duke University Press's journal ethics policy also applies.
+- Re-check the length limit, the 24-month rule, and the AI-disclosure wording on the live page.
+- Confirm the citation/style format and anonymization for blind review.
+- Passages in other languages need an English translation, given second, with the translator identified (journal style guide); re-check transliteration and permissions.
 - Re-check prior-presentation/preprint, simultaneous-submission, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 

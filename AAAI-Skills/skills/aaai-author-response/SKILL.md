@@ -7,10 +7,10 @@ description: Use when drafting an AAAI author response (rebuttal) under the sing
 
 Use this after AAAI reviews are released. AAAI rebuttal space is scarce: the AAAI-26 FAQ allowed a
 single 2500-character response, disallowed URLs, and discouraged new results. **AAAI-27 has not
-published its own rebuttal FAQ** (its path still 404s on 2026-11-24) — its author feedback window
-is 2026-10-19 to 10-25 per the review-process page, although the AAAI-27 timetable also prints
-October 24-31, 2026 — so treat those limits as the prior cycle's shape and reopen the current FAQ
-before drafting.
+published its own rebuttal FAQ** (none found on 2026-12-27). Its author feedback window was
+2026-10-24 to 10-31 (AoE): the timetable strikes out the original October 19-25 dates, which the
+review-process page still prints. That window has closed, so treat those limits as the prior cycle's
+shape and reopen the current edition's FAQ before drafting.
 
 ## Triage
 

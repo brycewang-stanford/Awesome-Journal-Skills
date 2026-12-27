@@ -1,6 +1,6 @@
 ---
 name: ecai-artifact-evaluation
-description: Use when planning the reproducibility/artifact story for an ECAI paper — noting that ECAI/FAIA has NO ACM/IEEE-style artifact-badging committee, so credibility is carried by the paper and its supplement and judged by the same reviewers, and adapting an ML-style reproducibility package (or a complete proof appendix for theory work) to that reality.
+description: Use when planning the reproducibility/artifact story for an ECAI paper — noting that ECAI has NO ACM/IEEE-style artifact-badging committee, so credibility is carried by the paper and its supplement and judged by the same reviewers, and adapting an ML-style reproducibility package (or a complete proof appendix for theory work) to that reality.
 ---
 
 # ECAI Artifact Evaluation
@@ -13,9 +13,10 @@ no separate artifact deadline to hit after acceptance. In ECAI, the reproducibil
 during the one review round.
 
 That makes the "artifact" a **submission-time asset**, not a post-acceptance badge chase. Its job is
-to make the reviewer trust the claim inside a 7-page body. (Confirm on the current call whether the
-edition adds any optional reproducibility checklist or appendix mechanism — this is **待核实** per
-cycle and can differ between a standalone ECAI and the joint IJCAI-ECAI 2026.)
+to make the reviewer trust the claim inside a 7-page body. The
+ECAI 2027 call (checked 2026-12-27) names reproducibility among the review criteria, strongly
+encourages code and data where relevant, allows up to 50 MB of anonymised supplement, and mentions no
+checklist or badge.
 
 ## Match the artifact to the contribution shape
 
@@ -57,16 +58,17 @@ ECAI is a **general-AI** venue, so "artifact" means different things:
 
 - **No ACM/IEEE badges.** Do not promise "Artifacts Evaluated - Reusable" or design around a badge
   committee — none exists at ECAI. Credibility is reviewer-judged, in-band.
-- **No separate artifact-track deadline.** Everything ships with the paper (abstract 12 Jan / paper
-  19 Jan for IJCAI-ECAI 2026); there is no later artifact submission.
+- **No separate artifact-track deadline.** Plan to ship everything with the paper (ECAI 2027: 30 April 2027
+  AoE); the call announces no later artifact submission.
 - **Not a leaderboard.** ECAI values understanding (a proof, a fair comparison) over a single
   benchmark number; an artifact that only re-prints a leaderboard score misses the venue's bar
   (`ecai-experiments`).
 
 ## Post-acceptance: make it permanent and open
 
-Once accepted, convert the anonymized supplement into a **permanent, open** release to match ECAI's
-open-access ethos:
+Once accepted, convert the anonymized supplement into a **permanent, open** release. The ECAI 2027
+call expects readers to have, at publication time, substantially the material reviewers saw,
+archived in a persistent repository:
 
 - Deposit code/data in a DOI-issuing archive (e.g. Zenodo/Software Heritage) with an open license.
 - De-anonymize repository owners and restore acknowledgements (`ecai-camera-ready`).

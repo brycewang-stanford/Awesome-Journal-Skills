@@ -36,7 +36,7 @@ Stroke is the flagship cerebrovascular journal of the American Heart Association
 
 ## Structure & house style
 
-- AHA/ASA (Wolters Kluwer) format with a structured abstract and, where required, a graphical abstract; re-check current article types and limits on the live guide.
+- AHA/ASA (Wolters Kluwer) format with a structured abstract and a graphical abstract (required at revision, per the author pages); re-check current article types and limits on the live guide.
 - The introduction frames a focused cerebrovascular question and its clinical or mechanistic importance; the discussion states the prevention, acute-care, recovery, or mechanistic implication plainly.
 - Tables/figures follow AHA statistical-reporting standards; a CONSORT/STROBE/PRISMA flow diagram is expected where applicable; preclinical figures must show randomization/blinding and controls.
 - Supplements carry the protocol, full statistical methods, and additional analyses/cohorts.
@@ -44,8 +44,15 @@ Stroke is the flagship cerebrovascular journal of the American Heart Association
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and AHA/ASA anchors, then cite the current Stroke page you checked.
-- Search the live site for "Stroke AHA/ASA instructions for authors" and follow the current version.
-- Re-check article types, word/figure limits, structured- and graphical-abstract format, and AHA statistical-reporting requirements.
+- Official author guidelines: https://www.ahajournals.org/str/author-instructions, with https://www.ahajournals.org/str/article-types and https://www.ahajournals.org/str/manuscript-preparation. The live pages returned HTTP 403 on 2026-12-27. The limits below come from a search rendering of the official pages, because the readable archive copies of the article-types and manuscript-preparation pages date from 2022 and show older limits; the process items come from an archive snapshot of the author-instructions page dated 2024-10-07. Confirm each one on the live pages.
+- Limits and format, from the search rendering (not a direct page read):
+  - Original Contribution: up to 5000 words excluding title page, structured abstract, references, tables, and figure legends; 50 references; 8 figures and tables combined, each figure up to 6 panels. Brief Report: 2000 words and 3 figures/tables.
+  - Structured abstract up to 300 words (Background, Methods, Results, Conclusions), with trial registration at the end and 1 to 8 key words. A graphical abstract may come at any time but is required at revision.
+  - A completed reporting-guideline checklist goes in the Supplemental Material PDF at submission. Under the AHA Journals' Transparency and Openness Promotion (TOP) guidelines (https://www.ahajournals.org/TOP-guidelines), the Methods section opens by stating whether data, analytic methods, and study materials will be made available.
+- Process, from the 2024-10-07 snapshot:
+  - Clinical trials must be registered before patient enrollment; an unregistered trial is not considered.
+  - Original research may be submitted without journal formatting. The editors do not respond to presubmission inquiries for original research, and expect to reject about half of submissions without external review.
+- Not verified: review anonymity and publication or open-access charges.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/STARD), data-sharing statement, and protocol/SAP submission.
 - Re-check IRB/ethics and consent, animal-use approval and ARRIVE-aligned (and preclinical-rigor) reporting, ICMJE authorship and conflict-of-interest disclosure, funding, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions win.

@@ -48,8 +48,8 @@ Religions author instructions.
 
 ## Structure & house style
 
-- Scholarly article with a sustained comparative or historical argument; defer exact length expectations and article types to the live guide.
-- Chicago notes-and-bibliography style with full footnotes; re-check the current form on the live guide.
+- Scholarly article with a sustained comparative or historical argument; most articles are 7,000-15,000 words. Short comments or replies (under 1,000 words) to articles from the past year are also considered.
+- Chicago Manual of Style (17th ed.) citation notes with full facts of publication at first mention, gathered double-spaced at the end of the manuscript; American spelling.
 - Original-language sources are quoted, transliterated, and translated per the journal's policy across the relevant traditions.
 - Double-blind review: anonymize the manuscript (remove self-identifying citations and acknowledgements) per current policy.
 - Prose makes the comparative or historical stake legible to scholars working on other traditions, not only area specialists.
@@ -57,8 +57,13 @@ Religions author instructions.
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the University of Chicago Press anchors, then cite the current History of Religions page you checked.
-- Search the live site for "History of Religions submission guidelines" and follow the current version.
-- Re-check article types, length expectations, and the abstract requirement.
+- Official author guidelines: https://www.journals.uchicago.edu/journals/hr/instruct (the publisher refuses automated access; read on 2026-12-27 as an archive snapshot of 2025-07-09).
+- Verified essentials, as of that snapshot:
+  - Editorial screening, then double-blind review by two readers; articles must make a theoretical or methodological intervention of interest beyond one area, and specialized area-studies pieces are declined without review.
+  - Abstract of no more than 250 words below the title; Word, WordPerfect, or RTF file via Editorial Manager, with a separate cover letter.
+  - Publishes only in English but accepts manuscripts in other languages, with funds to translate accepted ones. Review articles are invited or proposed by query; book reviews are solicited.
+  - Optional gold open access USD 2,500.
+- Re-check article types, length expectations, and the abstract requirement on the live page.
 - Confirm Chicago notes-and-bibliography form and anonymization for double-blind review.
 - Re-check original-language quotation, transliteration, and translation policy across the traditions cited.
 - Re-check prior-presentation/preprint, competing-interest, and AI-use disclosure policies.

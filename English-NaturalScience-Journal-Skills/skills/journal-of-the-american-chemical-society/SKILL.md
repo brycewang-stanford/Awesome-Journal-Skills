@@ -7,7 +7,7 @@ description: Use when targeting Journal of the American Chemical Society (JACS) 
 
 ## Journal positioning
 
-Journal of the American Chemical Society is the flagship journal of the American Chemical Society and one of the most broadly read and cited venues in chemistry, covering the full disciplinary spectrum: organic, inorganic, physical, biological, materials, and computational chemistry. JACS demands that a paper be both scientifically significant and of general interest to the broad chemistry community — not just to specialists in the sub-field. Two article types coexist: Communications (short, urgent, conceptually distinct) and Articles (full, comprehensive, mechanistically complete); framing and length expectations differ sharply between them.
+Journal of the American Chemical Society is the flagship journal of the American Chemical Society and one of the most broadly read and cited venues in chemistry, covering the full disciplinary spectrum: organic, inorganic, physical, biological, materials, and computational chemistry. JACS demands that a paper be both scientifically significant and of general interest to the broad chemistry community — not just to specialists in the sub-field. Two research article types coexist: Communications (short, urgent, conceptually distinct) and Articles (full, comprehensive, mechanistically complete); framing and length expectations differ sharply between them.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ACS submission system.
 
@@ -36,20 +36,22 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- Communications lead with a short Introduction situating the conceptual novelty; Results/Discussion and a brief Conclusions follow; SI carries detailed experimental.
+- Communications open by situating the conceptual novelty and run as continuous text: section headings are not used. SI carries detailed experimental.
 - Articles have a full Introduction that positions the work against the JACS/Angew literature; Results and Discussion may be combined; SI carries full characterisation data.
 - Abstracts are unstructured; the first two sentences must state the problem and the advance for a broad chemistry audience.
 - A graphical abstract (TOC graphic) is required; it must be clear and self-explanatory.
-- JACS uses ACS style references; Supporting Information carries full experimental, spectra, X-ray data, and computational details.
+- Titles may not contain "First" or "Novel", nor a part or series number.
+- JACS uses ACS style references (numbered, article titles included); Supporting Information carries full experimental, spectra, X-ray data, and computational details.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "JACS information for authors" and follow the current ACS version.
-- Re-check the article type (Communication vs. Article), current length limits for main text and SI, and abstract character limit.
-- Confirm TOC graphic specifications (size, format, content requirements).
-- Verify data/code availability policy, X-ray crystallographic data deposition (CCDC), and any spectral data archiving requirements.
-- Check ACS open-access options, licensing, conflict-of-interest, and AI-use disclosure requirements.
+- Official author guidelines: https://researcher-resources.acs.org/publish/author_guidelines?coden=jacsat (page dated 2026-12-18; verified 2026-12-27 in the source map of this repository's dedicated JACS pack). For the full workflow install `jacs-skills`.
+- Verified essentials, as of that date:
+  - Single-anonymized review; submit through the ACS Publishing Center with a cover letter (required; a Communication's letter must state urgency and significance).
+  - Communication: at most 2,200 words from abstract through main text, captions of about five graphics included. Article: no word cap; the norm is 8-10 journal pages. Abstract: about 250 words at most, for both. Perspectives and Spotlights are the other types listed.
+  - TOC graphic on the last page of the manuscript file, at most 3.25 in × 1.75 in, not AI-generated. Crystal structures must be deposited with the CCDC **before** submission. All funding is declared, and generative-AI use is disclosed in the Acknowledgments.
+  - Hybrid: no charge by the subscription route; open access USD 4,500 (CC BY) or USD 4,000 (CC BY-NC-ND) before discounts.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

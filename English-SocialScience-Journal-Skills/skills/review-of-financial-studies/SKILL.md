@@ -7,7 +7,7 @@ description: Use when targeting Review of Financial Studies (RFS) or deciding wh
 
 ## Journal positioning
 
-The Review of Financial Studies is published by the Society for Financial Studies and, with JF and JFE, one of the finance "top-3." It is the top-3 outlet most associated with methodological innovation — new methods, new theory, and new ways of looking at asset pricing and corporate finance — and it runs a registered-reports track for hypothesis-driven empirical work. The readership is the whole finance profession, so a paper must matter beyond its niche and ideally push the methodological or conceptual frontier.
+The Review of Financial Studies is the journal of the Society for Financial Studies (SFS), published for it by Oxford University Press, and, with JF and JFE, one of the finance "top-3." It is the top-3 outlet most associated with methodological innovation — new methods, new theory, and new ways of looking at asset pricing and corporate finance — and it has run special calls for registered reports. No open registered-reports route was found on the RFS pages in late 2026, so do not plan around one. The readership is the whole finance profession, so a paper must matter beyond its niche and ideally push the methodological or conceptual frontier.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the SFS / RFS / Oxford site and the editorial submission system.
 
@@ -15,7 +15,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The author names RFS (or the finance top-3) as the target venue.
 - A finance paper introduces a new method, a new theoretical angle, or a methodologically innovative empirical design, and the author is choosing among JF / JFE / RFS.
-- The author is considering RFS's registered-reports track for a pre-specified, hypothesis-driven study.
+- The author hopes to submit a registered report and needs to know that RFS shows no open route for one.
 - The author needs RFS's desk-reject risks and a credible top-3 / top-field alternative list.
 
 ## Scope & topic fit
@@ -23,28 +23,34 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Asset pricing (empirical and theoretical) and corporate finance, with a premium on methodological or conceptual novelty rather than one more anomaly.
 - Banking/intermediation, market microstructure, household and behavioral finance, FinTech and new-data settings.
 - Theory that opens a new question or a new modeling approach, and empirical work that brings a new identification or estimation idea.
-- Pre-registered, hypothesis-driven empirical studies suitable for the registered-reports format.
+- Pre-registered, hypothesis-driven empirical studies, submitted as regular papers unless RFS announces a registered-reports call.
 
 ## Method & evidence bar
 
 - RFS rewards methodological innovation, but the new method must be correct, well-motivated, and shown to matter — not novelty for its own sake.
 - Asset-pricing empirics meet current inference standards (multiple-testing/p-hacking, proper standard errors, factor-zoo skepticism, out-of-sample and placebo evidence).
 - Corporate-finance causal claims need a real source of variation with modern DiD/IV/RDD rigor and pre-empted confounders.
-- Theory must deliver testable, economically interpretable implications; registered reports must specify hypotheses, data, and analysis in advance.
+- Theory must deliver testable, economically interpretable implications.
 
 ## Structure & house style
 
 - The introduction states the question, the methodological or conceptual advance, the identification or model, and the headline magnitude early, and says why it matters for finance broadly.
 - Distinguish the contribution from the nearest JF/JFE/RFS papers explicitly; "no one has tested X" is not a contribution.
-- RFS uses an unstructured abstract and JEL codes; an Internet Appendix carries robustness, derivations, and secondary results.
+- RFS wants a very short abstract; an Internet Appendix, placed inside the manuscript PDF, carries robustness, derivations, and secondary results.
 - Exhibits report economic magnitudes (not only t-stats); the central result should be legible from one table or figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Review of Financial Studies submission guidelines" and follow the current SFS/Oxford version.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and the disclosure policy (data sources, conflicts, prior circulation).
-- Re-check the current registered-reports track rules and the data/code and Internet Appendix requirements.
+- Official author guidelines: https://sfs.org/guidelines-for-submissions/ and https://sfs.org/review-of-financial-studies/submit-a-paper/ (both read 2026-12-27). SFS says the Oxford instructions apply only to accepted papers.
+- Verified essentials, as of that date:
+  - Upload an anonymous manuscript PDF and a separate cover page with author details; any Internet Appendix goes inside the manuscript PDF.
+  - Abstract of at most 100 words; double-spaced, at most 28 lines per page, 11-point font or larger; alt text under figure captions; no endnotes. No page limit and no JEL requirement are stated.
+  - Fee US$400 (SFS members) or US$460 for authors in high-income economies, US$260 / US$320 middle-income, waived low-income; revisions pay too. From January 1, 2027 invited dual submissions from conferences no longer have the first-round fee waived.
+  - Confirm the disclosure policy and request any data/code exemption at submission; accepted papers deliver a replication package that the RFS Data Editors reproduce.
+- Registered reports: the current SFS pages offer them only at the sibling Review of Corporate Finance Studies, by invitation through its Winter Conference (read 2026-12-27).
+- For the full workflow install `rfs-skills`.
+- Re-check the fee table, the dual-submission policy, and the code and data sharing policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -52,7 +58,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] One sentence stating why this result matters to the broad finance profession.
 - [ ] The contribution is stated as method / theory / identification / new measurement, not as a significant coefficient.
 - [ ] The introduction positions the paper against the most recent JF/JFE/RFS work on this question.
-- [ ] Inference is robust to current standards; if a registered report, the pre-specified design is complete.
+- [ ] Inference is robust to current standards.
 - [ ] Disclosure, data sources, and the Internet Appendix are ready.
 
 ## Common desk-reject triggers
@@ -77,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the method / identification / theory clear the finance top-3 bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / fee / registered reports / Internet Appendix / data>
+[Official items to re-check] <submission system / fee tier / anonymization / Internet Appendix / code and data policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -65,13 +65,15 @@ Do not claim bit-exact reproduction you cannot deliver:
 
 ## Reproducibility vs. anonymity
 
-SIGGRAPH Technical Papers review is **double-blind** (2026 call, re-verified 2026-11-24): code,
+SIGGRAPH Technical Papers review is **double-blind** (SIGGRAPH 2027 call, re-verified 2026-12-27): code,
 data and every supplemental file must be anonymized. Prefer uploading code/data inside the
 supplemental; link an external repository only if it is fully anonymous and carries a verifiable
 pre-deadline timestamp (e.g., a branch frozen at the deadline). Strip owner strings, usernames, lab
 names, and identifying URLs before upload — a public repo that reveals the authors breaches the
 anonymity policy, and a direct break is desk-rejected — then swap in a de-anonymized permanent
 archive at camera-ready.
+Code and data are encouraged, and reviewers are told not to penalise their absence; but a promise in the
+paper or rebuttal binds you — the content must be public by 1 July 2027 (SIGGRAPH 2027 FAQ).
 
 ## Anti-patterns
 
@@ -79,7 +81,7 @@ archive at camera-ready.
 - Shipping code without the scenes/meshes/weights it needs — it compiles but reproduces nothing.
 - Claiming reproduction while leaving the sampler unseeded.
 - Deferring the whole release to camera-ready, when provenance had to be pinned during the work.
-- Treating "available upon request" as a release — it is a scored weakness, not a neutral choice.
+- Treating "available upon request" as a release — it gives a reviewer nothing to check.
 
 ## Output format
 

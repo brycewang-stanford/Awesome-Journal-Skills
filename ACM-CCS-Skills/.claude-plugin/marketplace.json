@@ -15,7 +15,7 @@
       "name": "acm-ccs-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve CCS-specific skills for security-conference submission strategy, grounded in the official ACM CCS 2026 Call for Papers, call for artifacts, HotCRP cycle sites, and SIGSAC award and steering pages.",
+      "description": "Twelve CCS-specific skills for security-conference submission strategy, grounded in the official ACM CCS 2027 Call for Papers and HotCRP site, the CCS 2026 call for artifacts, and SIGSAC award pages.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

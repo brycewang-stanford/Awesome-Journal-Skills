@@ -38,7 +38,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The opening paragraph must frame the global or systemic significance of the problem — why this matters beyond the study region or sector.
 - Results should be structured around the core sustainability insight (mechanism, solution effectiveness, trade-off quantification) rather than around data-collection phases.
-- Nature-family formatting: concise Article or Letter; main text limited, with supplementary information carrying methods detail; re-check current length norms in the official guide.
+- Primary-research formats are Article, Analysis, Resource, and Brief Communication (there is no Letter format); Methods follow the main text and sit outside the word limit, with supplementary information carrying further detail.
 - A dedicated "Implications for practice and policy" framing — either integrated in the Discussion or made explicit — is characteristic of successful papers here.
 - Figures should convey the integrated, cross-disciplinary story: dual-axis or linked biophysical/social graphics are common; maps with overlaid social data are valued.
 - Extended Data and Supplementary Information carry sensitivity analyses, full methods, and ancillary results.
@@ -46,7 +46,12 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Sustainability author instructions" and follow the current Springer Nature version.
+- Official author guidelines: https://www.nature.com/natsustain/content (content types) and https://www.nature.com/natsustain/submission-guidelines/preparing-your-submission (nature.com returned HTTP 503 on 2026-12-27; both read that day as archive snapshots of 2026-09-25).
+- Verified essentials, as of the snapshot date:
+  - Article, Analysis, Resource: up to 3,500 words excluding abstract, Methods, references, and figure legends; unreferenced abstract up to 150 words; up to 6 display items; about 50 references as a guideline; title up to 10 words or 90 characters.
+  - Brief Communication: up to 1,500 words, 70-word abstract, normally 2 display items (flexible at the editor's discretion), Methods of 500 words at most, about 20 references.
+  - Double-anonymized review is optional; if chosen, author details go in the cover letter, not the manuscript. A cover letter is part of the submission, and at most ten Extended Data items are allowed.
+  - LLM use should be documented in the Methods (or another suitable part if there is no Methods section). Open-access fees were not verified.
 - Re-check article type (Article vs. Brief Communication vs. Review), length limits, abstract format (unstructured, ≤ current word limit), figure and display-item limits.
 - Confirm data availability statement, code availability statement, and deposition requirements for datasets.
 - Check reporting standards for the methods used (e.g., spatial analysis, modelling, survey, meta-analysis) and attach any required reporting summary.

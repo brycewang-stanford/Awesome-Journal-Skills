@@ -31,7 +31,7 @@ description: Use when deciding which mw-* sub-skill to invoke next, or when sequ
 | 文末没有政策启示，或政策建议太空                    | `mw-policy-implication`         |
 | 准备投稿，需要 checklist                          | `mw-submission`                 |
 | 收到 R&R，需要写回复信                            | `mw-rebuttal`                   |
-| 条件录用后要交数据与代码复现包                       | `mw-replication`                |
+| 编辑部或读者索取数据、想整理数据与代码复现包 | `mw-replication`                |
 
 ## 默认顺序
 
@@ -46,7 +46,7 @@ description: Use when deciding which mw-* sub-skill to invoke next, or when sequ
 7. `mw-policy-implication` — 政策启示分层
 8. `mw-submission` — 投稿前 preflight
 9. `mw-rebuttal` — 外审后
-10. `mw-replication` — 条件录用后，向编辑部提交数据与代码包
+10. `mw-replication` — 整理数据与代码包（推荐做法；官网只要求编辑部或读者索取时提供研究数据）
 
 ## 决策口诀
 

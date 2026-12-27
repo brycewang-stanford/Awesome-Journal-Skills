@@ -16,7 +16,7 @@ decision a writing-time decision, not a deadline-week one.
 
 | Container | Size discipline | Reviewer obligation | Survives to proceedings? |
 |---|---|---|---|
-| 8 content pages | Hard budget | Must be reviewable standalone | Yes, grows to 9 |
+| Up to 8 content pages | Hard budget | Must be reviewable standalone | Yes, grows to 9 |
 | Appendix (after refs) | Unbounded at submission (verify current CFP) | Discretionary reading | Only within the 3-page refs+appendix cap |
 | Cited repository | Practically unbounded | Rarely opened; never linkable again after submission | Yes, as the public artifact |
 
@@ -47,7 +47,8 @@ at submission because rebuttals cannot introduce links (see `kdd-artifact-evalua
 
 A paper returning after a Resubmit decision prepends a **one-page summary of changes
 as the first page of the PDF**, alongside the previous OpenReview forum id in the
-form. Treat that page as the highest-value real estate in the resubmission:
+form. In KDD 2027 the summary does not count toward the 8 content pages, running past one page
+is a violation, and changes may not be colored or listed anywhere else in the PDF (FAQ). Treat that page as the highest-value real estate in the resubmission:
 
 ```text
 Summary of Changes (Resubmission of forum <id>)
@@ -111,10 +112,9 @@ question a reviewer might ask. That is the target state.
 
 ## Cycle-volatile mechanics to reconfirm
 
-- Whether the current cycle caps appendix length at submission or allows separate
-  supplementary uploads in the OpenReview form (待核实 per cycle).
-- Whether reviewers are instructed that appendix reading is optional — assume yes
-  and write the body accordingly.
+- Appendix length: KDD 2027 Cycle 2 sets no page limit in any track. Whether the OpenReview
+  form takes separate supplementary uploads is not stated in the CFPs (待核实 per cycle).
+- Reviewers are not required to read past page 8 (KDD 2027 CFPs); write the body accordingly.
 - The exact camera-ready arithmetic: the 9-content/3-refs+appendix/12-total split is
   the 2026 rule, unchanged for KDD 2027 in all four tracks; later cycles may rebalance it.
 

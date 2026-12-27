@@ -74,9 +74,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/humanoids
+- Newest official call: https://2026.ieee-humanoids.org/call-for-papers/ (read 2026-12-27); the site may refuse some automated reads. The IEEE RAS sponsor site is https://www.ieee-ras.org/.
+- Verified for Humanoids 2026 only (25th edition, Santa Clara, December 6-9, 2026, now past):
+  - At most 8 pages including references, with no additional pages; double-anonymous under the IEEE RAS rules; one optional video in MP4, MPG or MPEG, up to 20 MB.
+  - Accepted papers are presented in single-track oral or interactive sessions, and all appear on IEEE Xplore without distinction. The call reports 130 of 338 submissions accepted (38.5%).
+  - The paper deadline was July 27, 2026 in the key dates and author guidelines; a leftover sentence on the same page still said July 24.
+- Humanoids 2027 has no call yet: the Humanoids steering committee invited proposals to host it in Europe, the Middle East or Africa, with presentations scheduled for December 8, 2026, and no chosen host was found (https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/, read 2026-12-27).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: PaperPlaza (PaperCept) for Humanoids 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

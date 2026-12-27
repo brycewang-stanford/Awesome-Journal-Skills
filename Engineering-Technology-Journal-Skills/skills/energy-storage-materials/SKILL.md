@@ -66,8 +66,10 @@ Elsevier site.
 ## Structure & house style
 
 - Standard research-article structure (introduction, experimental, results,
-  discussion); the journal uses highlights and a graphical abstract — re-check current
-  article types and requirements on the live guide.
+  discussion). The journal publishes full papers, short communications, and topical
+  feature articles/reviews. A graphical abstract is required; highlights are encouraged.
+- Review is **double-anonymized**: keep names, affiliations, and acknowledgments out of the
+  manuscript and supplementary files, and put them on a separate title page.
 - The introduction frames the materials/mechanism gap (not the device target); the
   discussion makes the structure–property–mechanism argument explicit and transferable.
 - Figures are load-bearing: structure/characterization paired with electrochemistry,
@@ -80,10 +82,19 @@ Elsevier site.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then cite
   the current Energy Storage Materials Guide for Authors page you checked.
-- Search the live site for "Energy Storage Materials guide for authors" and follow the
-  current Elsevier/Editorial Manager version.
-- Re-check article types, highlights and graphical-abstract requirements, and
-  electrochemical/characterization reporting conventions.
+- Official author guidelines: https://www.sciencedirect.com/journal/energy-storage-materials/publish/guide-for-authors
+  (publisher refused automated reads on 2026-12-27; facts below come from the search
+  rendering of that page, 2026-12-27).
+- Verified essentials (confirm on the live page before relying on a number):
+  - Double-anonymized review, typically at least two reviewers; title page and anonymized
+    manuscript are separate files.
+  - The guide says submissions should not be posted as a preprint before a final decision.
+  - Abstract up to 250 words; graphical abstract required; highlights of 3-5 bullets, 85
+    characters each.
+  - Word limits for full papers and short communications, and the data-statement rule, were
+    not confirmed.
+- Re-check article types, length limits, and electrochemical/characterization reporting
+  conventions.
 - Confirm data-availability and any deposition requirements for crystallographic or
   computational data.
 - Re-check competing-interests, funding, author-contribution (CRediT), and AI-use
@@ -99,6 +110,7 @@ Elsevier site.
 - [ ] Performance is benchmarked against the correct materials baseline under comparable conditions.
 - [ ] Characterization is statistically representative with sampling reported; any computation is tied to experiment.
 - [ ] The mechanism/design principle is framed to transfer across a materials class.
+- [ ] Manuscript and supplementary files are anonymized, and no preprint has been posted.
 
 ## Common desk-reject triggers
 

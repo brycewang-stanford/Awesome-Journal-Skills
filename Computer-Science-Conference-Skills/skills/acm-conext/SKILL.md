@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat CoNEXT as an emerging networking venue with tolerance for focused, forward-looking network ideas when backed by sound measurement or prototype evidence. It differs from SIGCOMM by scope and maturity, and from INFOCOM by systems/networking taste.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: emerging networking technologies, Internet measurement, networked systems, and protocols.
-- Distinctive fingerprint for reviewer calibration: emerging, networking, technologies, internet, measurement, networked, protocols, venue-specific, contribution, conferences2, sigcomm.
-- Official anchor domain: conferences2.sigcomm.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: emerging, networking, technologies, internet, measurement, networked, protocols, venue-specific, contribution, sigcomm, pacmnet.
+- Official anchor domain: conferences.sigcomm.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -42,11 +42,11 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Closest roster neighbors to compare before final routing: `acm-mobicom` (MobiCom), `acm-
   mobisys` (MobiSys), `ieee-infocom` (INFOCOM), `eurosys` (EuroSys). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
-  conferences2.sigcomm.org.
+  conferences.sigcomm.org.
 
 ## What distinguishes this venue from its closest siblings
 
-- **What CoNEXT is.** ACM SIGCOMM's **Conference on emerging Networking EXperiments and Technologies** — a venue for **emerging and experimental** networking research.
+- **What CoNEXT is.** ACM SIGCOMM's **Conference on emerging Networking EXperiments and Technologies** — a venue for **emerging and experimental** networking research. Accepted papers are published as journal articles in PACMNET (Proceedings of the ACM on Networking).
 - **vs SIGCOMM.** SIGCOMM is the established ACM flagship; route field-defining results there and newer/experimental directions to CoNEXT.
 - **vs INFOCOM.** INFOCOM (IEEE) leans performance/theory and is larger; CoNEXT is smaller and experiment-forward within the ACM community.
 
@@ -74,9 +74,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conferences2.sigcomm.org/co-next/
+- Official call for papers: https://conferences.sigcomm.org/co-next/2027/#!/cfp (CoNEXT 2027, Rio de Janeiro, December 6-9, 2027, dates marked "to be confirmed"; rules verified 2026-12-27 in the CoNEXT depth pack's source map).
+- Verified for CoNEXT 2027 only:
+  - Two cycles a year; the December cycle has closed and the next is June: registration May 28, 2027, submission June 4, 2027. A rejected paper may not return to any CoNEXT deadline for 12 months.
+  - Long papers up to 16 pages plus 4 of appendices; short papers up to 10 plus 2; references unlimited; single-column `acmsmall`.
+  - Double-anonymous on HotCRP; outcomes are accept, reject, or a one-shot major revision. The call mentions no rebuttal.
+  - An ethics statement is required in every paper. One sentence is enough only when the work raises no ethical issues; human-subjects or sensitive-data work must discuss them.
+- For the full workflow install `conext-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the review workflow and portal: CoNEXT uses one HotCRP site per cycle; optional ACM artifact badges need an opt-in before the paper deadline.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

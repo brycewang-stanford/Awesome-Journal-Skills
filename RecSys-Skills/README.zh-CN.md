@@ -26,34 +26,40 @@ RecSys 既不是通用机器学习会议，也不是信息检索会议。它的�
 
 ## 官方依据与访问方式
 
-官方依据核验日期：**2026-07-09**。已对照 RecSys 2026 Call for Contributions、
-`recsys.acm.org/recsys26` 系列页面、RecSys Best Paper Award 谱系、ACM Digital Library 论文集记录
+官方依据首次核验于 2026-07-09，并于 **2026-12-27 复核**。已对照 RecSys 2027 主 track 征稿、RecSys
+2026 Call for Contributions（其他 track 目前最新的征稿）、`recsys.acm.org` 各届页面、RecSys Best Paper Award 谱系、ACM Digital Library 论文集记录
 与 dblp 核验。精确来源、逐条 URL 与访问日期见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-**访问方式说明：** 构建环境的网络网关对 `recsys.acm.org`、`recommender-systems.com`、
-`dl.acm.org` 的直接抓取返回 HTTP 403。因此本包中每一条 RecSys 事实都是通过对这些官方页面的搜索
-渲染结果核验，并与 ACM DL、dblp 以及逐字镜像 CFP 的邮件列表 Call 交叉核对。在依赖任何具体
-deadline、页数或费用之前，请直接重新打开主 URL。
+**访问方式说明：** 2026-12-27 直接读取了 RecSys 2027 与 2026 的主页和征稿页（HTTP 200）。奖项谱系、
+ACM Digital Library 与 dblp 相关事实仍为 2026-07-09 的核验结果；当时直接抓取返回 HTTP 403，改用同一
+官方页面的搜索渲染结果。在依赖任何具体 deadline、页数或费用之前，请直接重新打开主 URL。
 
-## 当前周期状态（2026-11-23 复核）
+## 当前周期状态（2026-12-27 复核）
 
-- **下一届：** **RecSys 2027**，第 21 届 ACM 推荐系统会议，**美国夏威夷檀香山（O‘ahu），
-  2027 年 8 月 23–27 日**（General Co-Chairs：Christine Bauer、Joeran Beel、Bamshad Mobasher）。
-  **RecSys 2027 征稿尚未发布**——截稿日期、程序主席、track 与页数预算均未知；会期比 2026 年早约一个月。
+- **正在征稿：** **RecSys 2027**，第 21 届 ACM 推荐系统会议，**美国夏威夷檀香山（O‘ahu），
+  2027 年 8 月 23–27 日**（General Chairs：Christine Bauer、Joeran Beel、Bamshad Mobasher；Program
+  Chairs：Mounia Lalmas、Rodrygo Santos、Marko Tkalčič）。**主 track 征稿已发布**，其他 track 尚未发布。
+- **2027 主 track 截止日期（均为 23:59 AoE）：** 3 月 1 日开放投稿；**摘要 4 月 1 日；论文 4 月 8 日**；
+  作者澄清期 5 月 13–20 日（500 字符）；通知 6 月 24 日；camera-ready 7 月 8 日；TAPS 与录制视频
+  7 月 15 日。
+- **2027 需尽早处理的规则：** 作者名单（姓名、顺序、单位）在**摘要截止日**冻结；每篇投稿须指定一位合格的合作
+  作者作为潜在审稿人；研究过程中的 AI 使用写入 **methods 部分**（仅用于写作辅助的无需披露）；评审期间
+  允许发布或更新预印本，但摘要截止日前已公开、内容大幅重叠的非匿名版本须在 EasyChair 中披露，且投稿的标题与摘要须有足够差异；主 track 只收长文（8 页）与短文（4 页）。
+- **2027 APC：** 通讯作者所在机构未加入 ACM Open 时，补贴价为 ACM/SIG 会员 500 美元、非会员 750 美元。
 - RecSys 2026 为**第 20 届**，在**美国明尼苏达州 Minneapolis** 举行，2026 年 9 月 28 日至 10 月 2 日
-  （Doctoral Symposium 9 月 27 日；主会 9 月 29 日至 10 月 1 日）。其征稿是目前最新的已发布版本，
-  本包规则以其为锚。
+  （Doctoral Symposium 9 月 27 日；主会 9 月 29 日至 10 月 1 日）。对 Reproducibility、
+  Resource、Industry、R&P Notes 与 Demo track 而言，其征稿仍是目前最新的已发布版本。
 - 2026 主 track 时间线（历史）：摘要 4 月 14 日、论文 4 月 21 日、rebuttal 6 月 4–9 日（仅限
   **500 字符**、只用于指出事实错误）、通知 7 月 9 日、camera-ready 7 月 27 日（严格），camera-ready
   后一周内提交录制视频。
-- **APC：** ACM 自 2026 年 1 月 1 日起全面开放获取，作者所在机构未加入 ACM Open 的，主 track、
-  Reproducibility 与 Industry 论文需付 APC——2026 年补贴价 ACM/SIG 会员 250 美元、非会员 350 美元。
+- 2026 APC（历史）：作者所在机构未加入 ACM Open 的，主 track、Reproducibility 与 Industry 论文为
+  ACM/SIG 会员 250 美元、非会员 350 美元。
 - **R&P Notes 与 Demos** 截止于 2026 年 7 月 15 日。RecSys 2026 **取消了 Late-Breaking
   Results（LBR）track**，新增以 poster 形式呈现的 **Research & Practice（R&P）Notes**，并在主
   track 新增 **「Past, Present and Future」论文**类型。
-- 前瞻规划：把每条 2026 事实都当作历史锚点，待 `recsys.acm.org/recsys27/call/` 的占位页被正式
-  RecSys 2027 征稿取代后再重新核验。
+- 前瞻规划：把每条 2026 事实都当作历史锚点，并关注 `recsys.acm.org/recsys27/call/` 上其他 2027
+  track 的发布。
 
 ## Skills
 
@@ -73,13 +79,13 @@ deadline、页数或费用之前，请直接重新打开主 URL。
   论文内匿名 repository 或录用后公开归档。
 - `recsys-supplementary`：在正文、计入页数预算的附录、匿名 repository 之间拆分材料，让证据落到
   审稿人真正会用的位置。
-- `recsys-review-process`：解释双盲模型（3 名 PC 加 1 名 Senior PC）、rebuttal 阶段、审稿优先级与
+- `recsys-review-process`：解释双盲模型（3 名 PC 加 1 名 Senior PC）、作者澄清阶段、审稿优先级与
   ACM Digital Library 出版。
-- `recsys-author-response`：撰写简短的 rebuttal 叙述，锚定已提交证据，回应关于调参、泄漏与
+- `recsys-author-response`：撰写 500 字符以内的作者澄清，锚定已提交证据，回应关于调参、泄漏与
   offline-online 差距的常见质疑。
 - `recsys-camera-ready`：准备 ACM 双栏 camera-ready、版权表、元数据、去匿名、公开 artifact 发布、
   注册与报告。
-- `recsys-workflow`：从选会到摘要、论文、repository、rebuttal、decision、camera-ready、报告做项目
+- `recsys-workflow`：从选会到摘要、论文、repository、作者澄清、decision、camera-ready、报告做项目
   管理，含各 track 日期与倒排偏移。
 
 ## Resources
@@ -106,8 +112,8 @@ deadline、页数或费用之前，请直接重新打开主 URL。
 
 ## 维护说明
 
-- 涉及 deadline 的建议前，务必重新打开当年官方页面；2026 的 track 组成已相较 2025 发生变化。
-- 本包中的 RecSys 2026 事实是历史锚点，不应被当成永久规则。
+- 涉及 deadline 的建议前，务必重新打开当年官方页面；track 组成在 2026 年有变化，2027 主 track 又减少了一种论文类型（其他 2027 track 尚未公布）。
+- 每条事实都保留届次标注：主 track 用 2027，尚无 2027 征稿的 track 用 2026。
 - 页数预算、附录计入预算规则、参考文献额度、track 组成、rebuttal 窗口、camera-ready 日期、注册与
   报告要求都可能逐年变化。
-- 每条事实都带 URL 与 2026-07-09 访问日期，或标注 待核实；更新时请保持这一纪律。
+- 每条事实都带 URL 与访问日期，或标注 待核实；更新时请保持这一纪律。

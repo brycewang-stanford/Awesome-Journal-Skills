@@ -13,8 +13,8 @@
 | **ISSN** | 1000-176X · CN 21-1096/F |
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
-| **官网** | [cjwtyj.cn](http://www.cjwtyj.cn/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [zzs.dufe.edu.cn](https://zzs.dufe.edu.cn/)（投稿：[cjwt.cbpt.cnki.net](https://cjwt.cbpt.cnki.net/)） |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`research-on-financial-and-economic-issues`](../Chinese-SocialScience-Journal-Skills/skills/research-on-financial-and-economic-issues/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

@@ -32,18 +32,18 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: medical image analysis, image-guided intervention, computational anatomy, and clinical AI validation.
 - Distinctive fingerprint for reviewer calibration: medical, image, analysis, image-guided, intervention, computational, anatomy, clinical, validation, venue-specific, contribution, imaging, miccai.
-- Official anchor domain: www.miccai.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domains: www.miccai.org (the MICCAI Society) and conferences.miccai.org (the edition sites that carry the call). Quote annual rules only after opening the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
 - Use this profile only when the manuscript's central contribution is genuinely in medical
   imaging AI and the author can say why MICCAI reviewers are the primary audience, not merely
   a convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-conference-on-fairness-
-  accountability-and-transparency` (FAccT), `european-conference-on-artificial-intelligence`
-  (ECAI), `conference-on-computational-natural-language-learning` (CoNLL), `conference-on-
-  robot-learning` (CoRL). Break ties by contribution type, evidence shape, reviewer community,
-  and the current official CFP from www.miccai.org.
+- Closest roster neighbors to compare before final routing: `ieee-international-symposium-on-
+  biomedical-imaging` (ISBI), `machine-learning-for-health` (ML4H), `conference-on-health-
+  inference-and-learning` (CHIL), `computer-vision-and-pattern-recognition` (CVPR). Break ties
+  by contribution type, evidence shape, reviewer community, and the current official CFP from
+  conferences.miccai.org.
 
 ## Method & evidence bar
 
@@ -63,9 +63,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.miccai.org/
+- Official author guidelines: https://conferences.miccai.org/2027/en/PAPER-SUBMISSION-GUIDELINES.html (read 2026-12-27). MICCAI 2027, the 30th edition, is in Auckland, New Zealand, September 27 - October 1, 2027.
+- **Dates (23:59 Pacific):** intention-to-submit February 11, 2027 (required, with title, abstract, author list, domain conflicts, and subject areas); full paper and supplement February 25; reviews and early decisions May 6; rebuttal May 7-13; final decisions June 11.
+- **Length:** up to 8 pages of text, figures, tables, conclusion, and acknowledgments, plus up to 2 pages of references, in the unmodified MICCAI 2027 template; declare the origin and license of all data. Overlength or altered layout is desk-rejected.
+- **Supplement:** video files only. No PDF appendix, proofs, or extra results; the one PDF exception is an anonymized copy of your own cited, unpublished paper.
+- **Review:** double-blind on CMT. At least one qualified author must review, and each reviewer can represent only one paper (an Area Chair, up to three). A designated reviewer without a recent MICCAI invitation must apply by February 11, 2027; a paper with no reviewing author and no exemption is desk-rejected. Rebuttals may not add new results (https://conferences.miccai.org/2027/en/THE-MICCAI-REVIEW-PROCESS.html). Unverifiable references or hidden text also mean desk rejection.
+- Accepted papers are presented in person; reviews and rebuttals of accepted papers are published.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: CMT, for both the intention-to-submit and the full paper.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -87,7 +92,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses MICCAI's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses MICCAI's bar, compare against `ieee-international-symposium-on-biomedical-imaging` / `machine-learning-for-health` / `computer-vision-and-pattern-recognition` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

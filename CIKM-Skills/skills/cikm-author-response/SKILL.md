@@ -8,7 +8,7 @@ description: Use when preparing author-side communication around CIKM reviews â€
 CIKM's response mechanics are genuinely cycle-dependent: the CIKM 2026 full-paper
 review schedule (bidding, primary review, reviewer discussion, SPC meta-review, PC
 chairs' decision meeting, notification) listed **no author-response step** (source
-map, re-verified 2026-11-24). This skill therefore covers all four author-side writing
+map, re-verified 2026-12-27). This skill therefore covers all four author-side writing
 situations around CIKM reviews, with the no-window case treated as the default â€”
 because when there is no rebuttal, the reply to reviewers gets written anyway, just
 in different documents.

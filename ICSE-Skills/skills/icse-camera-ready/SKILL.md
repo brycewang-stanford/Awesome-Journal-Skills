@@ -13,9 +13,9 @@ artifact-evaluation prep, so run it as a checklist, not a rewrite.
 
 ## What actually changes
 
-The ICSE 2028 call (read 2026-11-24) grants accepted papers **one extra page
+The ICSE 2028 call (read 2026-12-27) grants accepted papers **one extra page
 of main text** for the camera-ready — 11 + 2 instead of 10 + 2 — due November
-25, 2027 for directly accepted papers and January 26, 2028 for papers accepted
+25, 2027 for directly accepted papers and January 28, 2028 for papers accepted
 after Major Revision. Spend it where
 review friction was, in this order of value:
 
@@ -80,11 +80,11 @@ integrity problem; disclosed corrections are routine science.
 The ICSE 2028 call states that at least one author of each accepted paper
 must register and present, and assumes an in-person conference (virtual
 presentation only if the event turns virtual or hybrid). Other items were not
-published for the 2028 cycle at check time (2026-11-24) and are 待核实 on the
+published for the 2028 cycle at check time (2026-12-27) and are 待核实 on the
 live pages once acceptance emails go out:
 
 - The exact submission system/vendor instructions (the dates are posted:
-  November 25, 2027 and January 26, 2028).
+  November 25, 2027 and January 28, 2028).
 - Registration rate and fee tied to publication — confirm ICSE 2028's wording
   before budgeting.
 - Remote-presentation exceptions; plan for in-person in Waikoloa, Hawaii
@@ -97,9 +97,9 @@ flights for a late-April/May conference are their own deadline.
 
 ## The December–January squeeze
 
-For Major-Revision papers the final decision (December 19, 2027 in the 2028
+For Major-Revision papers the final decision (December 20, 2027 in the 2028
 cycle) lands directly against the artifact-evaluation window (January in
-recent cycles) and the January 26, 2028 camera-ready deadline. Sequence
+recent cycles) and the January 28, 2028 camera-ready deadline. Sequence
 deliberately: freeze the artifact container first (it feeds the badge
 deadline), then finalize the availability statement's DOI (the camera-ready
 needs it), then spend the extra page — because page-11 content that cites

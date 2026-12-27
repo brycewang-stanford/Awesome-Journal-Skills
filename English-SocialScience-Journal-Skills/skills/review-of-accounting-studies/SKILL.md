@@ -36,15 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the valuation/disclosure/information question, the model or design, and the contribution, distinguishing it from the closest prior work.
 - A strong RAST paper integrates theory and evidence and treats methodological choices as load-bearing, not incidental.
-- RAST expects an online appendix for derivations, variable detail, and robustness, with strong data/code transparency.
+- Derivations, variable detail, and extra robustness are usually best kept out of the main argument. A data availability statement is required; sharing the data itself is strongly encouraged, not mandatory.
 - Writing is precise and methods-aware; magnitudes and mechanisms lead over significance stars.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Review of Accounting Studies submission guidelines / author instructions" and follow the current Springer version.
-- Re-check formatting, abstract conventions, anonymization, reference style, and the online-appendix/supplementary-materials requirement.
-- Re-check current data and code availability / replication policies and disclosure/ethics requirements.
+- Official author guidelines: https://link.springer.com/journal/11142/submission-guidelines; fee and format notice: https://link.springer.com/journal/11142/updates/27838442 (checked 2026-12-27, as recorded in the depth pack's source map, through archive snapshots of 2026-02-27 and 2026-02-28 because the live site did not respond).
+- Verified essentials, as of those snapshots:
+  - Double-blind review: a fully anonymized manuscript plus a separate title page with authors, acknowledgements, and funding.
+  - Abstract of at most 150 words (the journal-specific line; a generic Springer line on the same page says 150 to 250); 4 to 6 keywords; no page or word limit stated; APA (7th ed.) references.
+  - Submission fee US$500, due within 7 days of submitting or the paper is removed; refunded less US$75 if rejected without full review (fee and refund also on the London Business School editorial page, read 2026-12-27).
+  - Data availability statement required; LLM use documented in the Methods section, except AI-assisted copy editing.
+- For the full workflow install `review-of-accounting-studies-skills`.
+- Re-check the submission system: the sources disagree on Editorial Manager versus Springer's SNAPP, so start from the journal's own submit button.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -53,7 +58,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is stated as model / identification / measurement, not as a significant coefficient.
 - [ ] Identification, inference, and robustness meet RAST's standards.
 - [ ] The introduction positions the paper against recent RAST / top-accounting work.
-- [ ] Derivations/online appendix and data/code transparency are ready per the current guide.
+- [ ] Derivations, the data availability statement, and the anonymized file are ready per the current guide.
 
 ## Common desk-reject triggers
 
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the model / identification clear RAST's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / online appendix / data-code / disclosure>
+[Official items to re-check] <submission system / fee / anonymization / data availability / LLM use>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

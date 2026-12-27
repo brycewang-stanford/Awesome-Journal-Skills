@@ -9,7 +9,7 @@ description: Use when deciding which qje-* sub-skill to invoke next, or when seq
 
 This is the router. It does not replace any specialized skill. It tells you **which qje-* skill to use at the current stage** of a manuscript aimed at the *Quarterly Journal of Economics*.
 
-Default assumption: unless the user says otherwise, treat the target as QJE — the oldest English-language economics journal (founded 1886, published by Oxford University Press for the **Harvard** Department of Economics), a top-5 general-interest journal that rewards a **big conceptual idea backed by clean, credible empirics**. Its five Harvard-based Editors (Barro, Katz, Nunn, Shleifer, Stantcheva as of 2024) desk-decide in roughly **two weeks** — the fastest at desk among the top-5 — and desk-reject the majority; unconditional acceptance is only **~1-4%**. There is **no submission fee**; initial submission is a **single PDF via Editorial Express**, with author names, total word count, and a ≤250-word abstract (JEL codes at its end) on the first page — QJE does not ask for anonymization. Re-verify volatile specifics (current editors, fee, deposit policy) on the official journal page before relying on them.
+Default assumption: unless the user says otherwise, treat the target as QJE — the oldest English-language economics journal (founded 1886, published by Oxford University Press for the **Harvard** Department of Economics), a top-5 general-interest journal that rewards a **big conceptual idea backed by clean, credible empirics**. Its five Editors (Barro, Katz, Shleifer and Stantcheva at Harvard, Nunn at UBC; re-verified 2026-12-27) desk-decide in roughly **two weeks** — the fastest at desk among the top-5 — and desk-reject the majority; unconditional acceptance is only **~1-4%**. A **submission fee applies from January 2027** ($200 standard, $100 or free depending on the authors' countries; no fee is stated before then; details in `qje-submission`); initial submission is a **single PDF via Editorial Express**, with author names, total word count, and a ≤250-word abstract (JEL codes at its end) on the first page — QJE does not ask for anonymization. Re-verify volatile specifics (current editors, fee, deposit policy) on the official journal page before relying on them.
 
 ## When to trigger
 
@@ -65,7 +65,7 @@ Main exhibits figure-forward; no table past ~6 columns?                NO -> qje
 Abstract states question, design, and magnitude in plain prose?        NO -> qje-writing-style
 QJE Dataverse deposit (data + code) assembled and re-runnable?         NO -> qje-replication-package
 Referee objections war-gamed and pre-empted in the draft?              NO -> qje-referee-strategy
-Single complete PDF ready for Editorial Express (no fee due)?          NO -> qje-submission
+Single complete PDF ready; submission fee paid if due (Jan 2027 on)?   NO -> qje-submission
 Decision letter with an R&R in hand?                                   YES -> qje-rebuttal
 ```
 
@@ -84,7 +84,7 @@ Decision letter with an R&R in hand?                                   YES -> qj
 
 ## Differences vs. other top-5 stacks
 
-If the paper is methods-first (a new estimator, an asymptotic theorem) it belongs at *Econometrica*; if it is a structural-IO or macro-quantitative paper leading with a calibrated model, *JPE* or *Econometrica* may fit better. QJE's comparative advantage is the **big empirical-micro question with a clean natural experiment and a broad lesson** (labor, public, development, behavioral, economic history, political economy) — the lineage runs from Akerlof's "Market for 'Lemons'" (QJE 1970) and Mankiw–Romer–Weil (QJE 1992) to Chetty–Hendren–Kline–Saez on mobility (QJE 2014). When in doubt, ask whether a smart non-specialist would care about the *answer*, not the *technique*. Operational tells that you are at QJE and not a sibling: no submission fee, one PDF via Editorial Express, double-blind review, ~2-week desk decisions, deposit to the **QJE Dataverse** (not openICPSR).
+If the paper is methods-first (a new estimator, an asymptotic theorem) it belongs at *Econometrica*; if it is a structural-IO or macro-quantitative paper leading with a calibrated model, *JPE* or *Econometrica* may fit better. QJE's comparative advantage is the **big empirical-micro question with a clean natural experiment and a broad lesson** (labor, public, development, behavioral, economic history, political economy) — the lineage runs from Akerlof's "Market for 'Lemons'" (QJE 1970) and Mankiw–Romer–Weil (QJE 1992) to Chetty–Hendren–Kline–Saez on mobility (QJE 2014). When in doubt, ask whether a smart non-specialist would care about the *answer*, not the *technique*. Operational tells that you are at QJE and not a sibling: one PDF via Editorial Express with author names on the first page (no anonymization), a nonrefundable submission fee from January 2027 paid on a separate site, ~2-week desk decisions, deposit to the **QJE Dataverse** (not openICPSR).
 
 ## Anti-patterns
 

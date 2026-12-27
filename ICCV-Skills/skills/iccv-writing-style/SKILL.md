@@ -1,6 +1,6 @@
 ---
 name: iccv-writing-style
-description: Use when drafting or revising the prose and figures of an ICCV paper, covering writing for an international generalist reviewer pool, the inclusive 8-page economy, mechanism-first exposition, calibrated claims that survive a one-page rebuttal cycle, and captions and figures that carry the paper for readers who skim first.
+description: Use when drafting or revising the prose and figures of an ICCV paper, covering writing for an international generalist reviewer pool, the page-limited layout economy (8 pages including figures in ICCV 2025), mechanism-first exposition, calibrated claims that survive a one-page rebuttal cycle, and captions and figures that carry the paper for readers who skim first.
 ---
 
 # ICCV Writing Style
@@ -29,8 +29,9 @@ Concretely:
 
 ## The inclusive-8-pages economy
 
-The cap is eight pages including figures and tables, references-only overflow
-(2025 rule). Treat layout as a market where every element bids for space with
+The ICCV 2025 cap was eight pages including figures and tables, with references-only
+overflow; the ICCV 2027 limit is not published yet (checked 2026-12-27), so draft to eight
+and re-check when the Author Guidelines appear. Treat layout as a market where every element bids for space with
 the evidence it delivers:
 
 | Element | Earns its space when | Evict when |
@@ -122,8 +123,9 @@ review-killing at every CVF venue.
 ## Reverify each cycle
 
 - Page cap and reference-overflow wording in the 2027 author kit.
-- Any new required sections (limitations, ethics, disclosure statements —
-  none verified for 2025, 待核实 for 2027).
+- Any new required sections (limitations, ethics; none verified for 2025, 待核实 for 2027), and
+  the IEEE rule, linked from the 2027 call, that AI-generated content is disclosed in the
+  acknowledgments (`iccv-submission`).
 - Template version pinned to the current cycle's official kit.
 
 ## Output format

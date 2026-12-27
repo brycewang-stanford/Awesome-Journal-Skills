@@ -39,10 +39,10 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in requirements
   engineering and the author can say why RE reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-interactive-surfaces-and-
-  spaces` (ISS), `international-symposium-on-research-in-attacks-intrusions-and-defenses`
-  (RAID), `acm-ieee-international-conference-on-model-driven-engineering-languages-and-
-  systems` (MODELS), `ieee-international-conference-on-data-engineering` (ICDE). Break ties by
+- Closest roster neighbors to compare before final routing: `acm-ieee-international-conference-
+  on-model-driven-engineering-languages-and-systems` (MODELS), `international-conference-on-
+  software-engineering` (ICSE), `international-symposium-on-empirical-software-engineering-and-
+  measurement` (ESEM). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   conf.researchr.org.
 
@@ -76,9 +76,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conf.researchr.org/series/RE
+- Official call: https://conf.researchr.org/track/RE-2027/RE-2027-papers (read 2026-12-27); series page: https://conf.researchr.org/series/RE
+- Verified essentials for the RE 2027 Research Track (35th edition, Milan, August 23-27, 2027), as of that date:
+  - Abstract due February 22 and paper March 1, 2027; notification May 14; camera-ready June 14.
+  - 10 pages plus up to 2 pages for references, IEEE format; abstract at most 200 words covering context, objectives, methods, results and conclusions.
+  - Double-blind; overlength, misformatted or non-anonymized papers are desk rejected.
+  - Choose a category: solution-focused (a preliminary evaluation is enough) or evaluation-focused (an empirical study; replications welcome). Each has its own review criteria.
+  - A Data Availability Statement at the end of the paper is mandatory; AI-generated content is disclosed in the acknowledgments (both from https://conf.researchr.org/attending/RE-2027/Conference+Policies).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: EasyChair for RE 2027. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -100,7 +106,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses RE's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `acm-sigplan-conference-on-programming-language-design-and-implementation`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses RE's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `international-symposium-on-empirical-software-engineering-and-measurement`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

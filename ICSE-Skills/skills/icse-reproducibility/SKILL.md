@@ -7,7 +7,7 @@ description: Use when building the verifiability story of an ICSE research-track
 
 At ICSE, reproducibility is not an optional badge chase bolted on after
 acceptance — it is one of the five scored review criteria. The ICSE 2028 call
-(read 2026-11-24) scores **Verifiability and Transparency**: whether the paper
+(read 2026-12-27) scores **Verifiability and Transparency**: whether the paper
 gives enough information to understand how the innovation works, how data was
 obtained, analyzed, and interpreted, and whether independent verification or
 replication is supported — and any artifact attached to or linked from the

@@ -1,24 +1,27 @@
 ---
 name: shanghai-journal-of-economics
-description: Use when targeting 《上海经济研究》(Shanghai Journal of Economics — 上海社会科学院经济研究所主办的经济学月刊, 1982 年创刊, CSSCI) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《上海经济研究》(Shanghai Journal of Economics — 上海社会科学院经济研究所主办的经济学月刊, 1984 年创刊, CSSCI) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《上海经济研究》投稿（shanghai-journal-of-economics）
 
 ## 期刊定位
 
-《上海经济研究》由**上海社会科学院经济研究所**主办，**1982 年**创刊，是经济学**月刊**，CSSCI 来源期刊。适合城市经济、长三角、开放与产业升级研究——上海与长三角经济、城市治理、产业转型、开放经济、服务业、数字经济、营商环境、区域协同与高质量发展。主要栏目含中国特色社会主义政治经济学、经济高质量发展、金融安全与系统风险防范、新型经济全球化等。
+《上海经济研究》由**上海社会科学院经济研究所**主办，**1984 年**创刊，是经济学**月刊**，CSSCI 来源期刊。适合城市经济、长三角、开放与产业升级研究——上海与长三角经济、城市治理、产业转型、开放经济、服务业、数字经济、营商环境、区域协同与高质量发展。主要栏目含中国特色社会主义政治经济学、经济高质量发展、金融安全与系统风险防范、新型经济全球化等。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，读自该刊知网采编平台；须知文本含 2018 年过渡期说明，更新较慢，以编辑部最新通知为准）
 
-- **主办**：上海社会科学院经济研究所；经济学月刊，1982 年创刊；CSSCI 来源期刊。
-- **审稿周期**：约 **1–3 个月**（部分来源给出约 6 个月，以编辑部反馈为准）。
-- **摘要**：**100–300 字**，应具独立性与自含性。
-- **关键词**：**3–8 个**。
-- **投稿方式**：编辑部邮箱 **shjjyj@126.com**（电话 021-53069634 / 021-33165202；以官网最新入口为准）。
-- **费用**：官方未明确，**待核实**。
+- **主办**：上海社会科学院经济研究所；经济学月刊；CSSCI 来源期刊；ISSN 1005-1309。
+- **创刊**：**1984 年**由内部刊《经济学术资料》改名《上海经济科学》正式创刊，1985 年第 4 期起改现名（该刊知网平台“期刊介绍”，2026-12-27 读取；同一平台首页信息栏标“创刊时间：1982”，与此矛盾，以期刊自述为准）。
+- **审稿周期**：投稿须知写明 **6 个月左右**；投稿三周后可在系统查询状态。
+- **摘要**：中文 **300–500 字**，含研究目的、方法、创新点与结论；英文摘要与之对应。
+- **关键词**：**3–5 个**。
+- **注释与文献**：注释用页下注，①②③ 每页重新编号；参考文献列文后，正文按“作者年”引用。
+- **查重**：知网重复率原则上不超过 **15%**。
+- **投稿方式**：在 https://hsyj.cbpt.cnki.net 注册后在线投稿（上海社会科学院官网 www.sass.org.cn“刊物”栏即链接到该平台）；shjjyj@126.com 为编辑事务邮箱，不是投稿通道（电话 021-53069634 / 021-33165202）。投稿须知原文仍印有旧站 sh-erj.org，但同段写明该站“即将停用”、过渡期至 2018-06-30；**不要再从旧站投稿**（2026-12-27 核验）。
+- **费用**：平台的著作权许可协议写明编辑部**不收取作者及其单位任何费用，也不支付稿酬**。
 
 ## 触发时机
 
@@ -56,8 +59,9 @@ description: Use when targeting 《上海经济研究》(Shanghai Journal of Eco
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
 - 核对栏目、稿件体例、作者信息、摘要关键词和图表格式
 - 确认地方数据和案例材料来源
-- 检索“《上海经济研究》 投稿须知 / 征稿简则 / 作者指南”，以最新页面为准；不要沿用二手代投网站格式
-- 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
+- 官方投稿须知：https://hsyj.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v ；版权协议：https://hsyj.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=2&t=v ；期刊介绍：https://hsyj.cbpt.cnki.net/portal/journal/portal/client/news/hsyj_db922688-adf9-430b-94cd-def1f4845b4d （均 2026-12-27 读取）。不要沿用二手代投网站格式
+- 截至该日已核实：摘要 300–500 字、关键词 3–5 个、中图分类号、页下注加“作者年”引文、重复率 15% 以内、不收费
+- 须知未写明篇幅、匿名稿和数据/程序要求，投稿前向编辑部确认
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检

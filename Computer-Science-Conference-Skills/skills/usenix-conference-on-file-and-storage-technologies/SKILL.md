@@ -40,7 +40,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   systems and the author can say why FAST reviewers are the primary audience, not merely a
   convenient deadline.
 - Closest roster neighbors to compare before final routing: `eurosys` (EuroSys), `usenix-annual-
-  technical-conference` (USENIX ATC), `architectural-support-for-programming-languages-and-
+  technical-conference` (now ACM SIGOPS ATC), `architectural-support-for-programming-languages-and-
   operating-systems` (ASPLOS), `international-symposium-on-computer-architecture` (ISCA).
   Break ties by contribution type, evidence shape, reviewer community, and the current
   official CFP from www.usenix.org.
@@ -48,7 +48,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## What distinguishes this venue from its closest siblings
 
 - **What FAST is.** The **USENIX** Conference on **File and Storage Technologies** — storage systems, file systems, and persistence.
-- **Real neighbors.** OSDI / NSDI / EuroSys / USENIX ATC (systems family) — not NLP or HCI venues.
+- **Real neighbors.** OSDI / NSDI / EuroSys / ATC (systems family; ATC is run by ACM SIGOPS since USENIX ended its own after 2025) — not NLP or HCI venues.
 - **Routing.** Storage/file-system contributions here; networked systems to NSDI, OS to OSDI/SOSP.
 
 ## FAST-specific routing detail
@@ -75,9 +75,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.usenix.org/conferences/byname/11
+- Official call: https://www.usenix.org/conference/fast28/call-for-papers (FAST '28, Seattle, February 28 - March 1, 2028; a **preliminary** call, verified 2026-12-27 in the FAST depth pack's source map).
+- Verified for FAST '28; reopen the page, since a preliminary call can change:
+  - Two deadlines: Spring **March 16, 2027** and Fall **September 7, 2027** (AoE), with no separate abstract deadline. A Spring paper may get a one-shot revision for the Fall; a Spring reject may not return that Fall.
+  - Long papers up to 12 pages and short up to 6, excluding references; the limit covers the complete submission, and optional supplemental material goes in one separate PDF that reviewers need not read. Titles of short papers start "Short Paper: " and of deployed systems "Deployed System: ".
+  - Double-blind; author response up to 1000 words; at most 4 submissions per author. Using AI to write an entire section is a violation.
+  - USENIX open access; USENIX does not charge authors to publish (https://www.usenix.org/supporter-program). Accepted papers must be presented in person.
+- For the full workflow install `fast-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the review workflow and portal: the FAST '28 submission form was not yet open on 2026-12-27; FAST '27 used USENIX HotCRP with one site per deadline, and ran artifact evaluation separately after acceptance.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

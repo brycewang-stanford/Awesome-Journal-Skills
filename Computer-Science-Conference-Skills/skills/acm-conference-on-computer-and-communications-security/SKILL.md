@@ -72,9 +72,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.sigsac.org/ccs.html
+- Official call for papers: https://www.sigsac.org/ccs/CCS2027/cfp.html (34th CCS, Atlanta, October 11-15, 2027; read 2026-12-27).
+- Verified for CCS 2027 only:
+  - Two cycles, all 11:59 PM AoE. First: abstract January 11, paper January 15, 2027. Second: abstract April 12, paper April 19, 2027. A first-cycle reject cannot go to the second. Title, abstract, authors, and track freeze at the abstract deadline.
+  - At most 12 pages in unaltered two-column ACM `sigconf`, excluding bibliography and marked appendices; final versions at most 15 pages in total. No SoK or survey papers; at most 7 papers per author per cycle.
+  - Double-blind on HotCRP with ORCIDs for all authors. Every paper needs an "Open Science" appendix; papers with ethical concerns add "Ethical Considerations". Artifacts must be at the registered anonymous URL within three days of the paper deadline.
+  - New in 2027: an "R0" triage rejects immature papers before full review.
+- For the full workflow install `acm-ccs-skills`; its source map was last verified 2026-11-24, before this call appeared, so the 2027 call above wins where they differ.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current security-conference CFP, ethics/disclosure policy, artifact policy, and submission system.
+- Confirm the review workflow and portal: one HotCRP site and one author-selected track per cycle; optional artifact evaluation follows acceptance.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

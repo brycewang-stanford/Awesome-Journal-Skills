@@ -69,9 +69,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.ndss-symposium.org/
+- Official call: https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/ (re-read 2026-12-27; the `ndss-skills` source map has more detail).
+- **NDSS 2027 is in Seoul, March 22-26, 2027, and both submission cycles are closed** (papers were due May 6 and August 19, 2026). No NDSS 2028 call was found.
+- **Length:** at most 13 pages excluding the Ethics Considerations section, references, and appendices; NDSS two-column template on US letter.
+- **Review:** double-blind, two rounds per cycle, with a rebuttal and interactive discussion in Round 2; outcomes are Accept, Minor Revision, Major Revision, or Reject. A paper rejected in summer cannot return in the fall cycle. At most six submissions per author per cycle.
+- **Statements:** disclose generative-AI use in proportion to the text generated; the Ethics Considerations section is optional but expected for human-subjects or disclosure-sensitive work. Proceedings are open access.
+- For the full workflow install `ndss-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current security-conference CFP, ethics/disclosure policy, artifact policy, and submission system.
+- Confirm the portal: a separate HotCRP site for each submission cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

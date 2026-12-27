@@ -6,35 +6,40 @@ description: Use when managing an INTERSPEECH project across the annual ISCA cyc
 # INTERSPEECH Workflow
 
 Interspeech runs one cycle per year with an unforgiving rhythm: a winter deadline,
-a silent spring, a June verdict, and a Northern-autumn conference. This skill is
+a silent spring, a June verdict, and a late-summer conference. This skill is
 the project-management layer; every date below is the Interspeech 2027 (São Paulo)
-calendar read on the official call on 2026-11-24, and must be swapped for the live
-one each cycle.
+calendar read on the official call on 2026-12-27, and must be swapped for the live
+one each cycle. The main call states no time zone (the Industry Track says 23:59 AoE).
 
 ## The 2027 reference clock
 
 | Date (2027) | Event | Owner's job |
 |---|---|---|
-| 19 Jan | Submission portal opens | metadata drafted, area chosen |
-| 9 Feb | Paper deadline | PDF + frozen metadata in |
+| 19 Jan | Submission portal (CMT) opens | metadata drafted, area chosen, CMT accounts and domains checked |
+| 9 Feb | Paper deadline (main and Industry tracks) | anonymous PDF + .bib + final author list in |
 | 16 Feb | Paper-update close | sanctioned typo/figure pass done |
+| 9 Mar | Show & Tell deadline (AoE) | 2-page paper + video, if used |
 | 13–20 Apr | Rebuttal period | response team on call |
 | 2 Jun | Notification | triage meeting same week |
-| 9 Jun | Camera-ready close | de-anonymized PDF + metadata |
-| (待核实) | Registration tiers | author registration secured |
+| 9 Jun | Camera-ready close | de-anonymized PDF + metadata + reviewing co-author named |
+| (待核实) | Registration tiers | full registration covering the paper secured |
 | 29 Aug – 2 Sep | Conference, São Paulo | talk/poster + audio fallback ready |
 
 The 2026 (Sydney) clock for comparison: portal 17 Jan, deadline 25 Feb, update 4 Mar,
 rebuttal 24 Apr – 1 May, notification 5 Jun, camera-ready 19 Jun, early-bird
 registration 15 Jul, conference 27 Sep – 1 Oct 2026.
 
-## Where the cycle stands today (2026-11-24)
+## Where the cycle stands today (2026-12-27)
 
-Between cycles. Interspeech 2026 (Sydney) has met. The Interspeech 2027 call is
-published: **the paper deadline is 9 February 2027, about eleven weeks away**, and
-the deadline is two weeks earlier than 2026's. The paper kit and submission page were
-still "available soon" — watch interspeech2027.org for them, and plan for an
-August–September conference in Brazil (visa lead times).
+The Interspeech 2027 call, author instructions, policy and **paper kit are published**. CMT
+opens 19 January 2027 (link "coming soon"), and **the paper deadline is 9 February 2027, about
+six weeks away** and two weeks earlier than 2026's. Do now:
+
+1. Move the draft into the 2027 LaTeX kit — Word is no longer accepted.
+2. Check the first-author cap across all co-authors' plans (two, Main + Industry together).
+3. Agree the final author list and which co-author will review.
+4. Start the .bib clean-up and the "Generative AI Use Disclosure" section.
+5. Plan for an August–September conference in Brazil (visa lead times).
 
 ## Backward plan from any Interspeech deadline
 
@@ -60,8 +65,8 @@ Offsets that have survived contact with real teams; anchor them to live dates:
   `interspeech-writing-style`).
 - **Spring silence**: team disbands; nobody owns the rebuttal when it lands.
   Assign the response owner at submission time.
-- **June**: acceptance euphoria eats the two-week camera-ready window; the
-  registration coupling (no registered author → no proceedings entry) surfaces in
+- **June**: acceptance euphoria eats the camera-ready window (one week in 2027); the
+  registration coupling (no full registration covering the paper → no proceedings entry) surfaces in
   August as a crisis.
 - **September**: audio demos that only ever ran on the lab machine meet a
   conference-hall AV chain. Rehearse playback; carry spectrogram fallbacks.
@@ -69,8 +74,8 @@ Offsets that have survived contact with real teams; anchor them to live dates:
 ## Parallel-track decisions
 
 - **Interspeech vs ICASSP double rhythm**: the sibling deadline (typically autumn
-  for ICASSP) means a rejected February idea has a fall retry — decide in June
-  whether reviews point to "fix and ICASSP" or "grow and Interspeech 2027".
+  for ICASSP) means a paper rejected in June 2027 has a fall retry — decide then
+  whether reviews point to "fix and ICASSP" or "grow and Interspeech 2028".
 - **Challenge alignment**: many Interspeech papers ride a challenge (CHiME,
   VoxSRC, ASVspoof…); challenge timelines are their own clocks, published by each
   organizer, and system-description papers have separate rules — verify per
@@ -87,13 +92,13 @@ Assign at kickoff, not at crisis:
   proofread.
 - **Evidence owner** — experiment matrix, seeds, significance, scoring scripts.
 - **Compliance owner** — anonymity sweep (PDF + demo page + repo), license
-  chain, policy checkboxes.
+  chain, AI-use disclosure section, first-author cap, reviewing duty, policy checkboxes.
 - **Rebuttal watcher** — has portal credentials, watches the 13–20 April window, owns
   the response draft calendar.
 - **Logistics owner** — registration before the tier cutoffs, visa timelines,
   AV rehearsal for the talk or poster QR codes.
 
-One person can hold two hats; no hat may be unassigned. Every 2026 failure
+One person can hold two hats; no hat may be unassigned. Every failure
 pattern above maps to exactly one vacant hat.
 
 ## Minimal milestone ledger
@@ -122,6 +127,6 @@ pattern above maps to exactly one vacant hat.
 ```
 
 Verified anchors and the 待核实 list live in
-`resources/official-source-map.md` (re-verified 2026-11-24). ISCA rotates organizing
+`resources/official-source-map.md` (re-verified 2026-12-27). ISCA rotates organizing
 committees per edition — the Sydney team's choices (tracks, rebuttal shape,
 attachment rules) did not bind São Paulo, and São Paulo's will not bind San Antonio.

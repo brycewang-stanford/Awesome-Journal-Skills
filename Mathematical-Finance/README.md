@@ -8,11 +8,12 @@
 | At a glance | |
 |---|---|
 | **Field** | Financial mathematics |
-| **Publisher** | Wiley-Blackwell |
+| **Publisher** | Wiley |
 | **Founded** | 1991 |
 | **ISSN** | 0960-1627 (print) · 1467-9965 (online) |
+| **Frequency** | Quarterly |
 | **Official** | [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/journal/14679965) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`mathematical-finance`](../English-SocialScience-Journal-Skills/skills/mathematical-finance/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

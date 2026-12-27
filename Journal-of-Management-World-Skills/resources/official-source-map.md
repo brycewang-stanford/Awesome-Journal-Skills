@@ -3,12 +3,16 @@
 > 期刊：《管理世界》（Management World） · ISSN 1002-5502 · CN 11-1235/F · 邮发代号 82-203
 > 核查日期：2026-05-31（首轮）
 >
-> **投稿须知（摘要、关键词、匿名审稿、数据提供、收费）re-verified 2026-11-23** against the live official pages。
-> 取证方式：本刊官网即 CNKI「腾云」采编平台 glsj.cbpt.cnki.net。旧的 `/WKB/` 投稿指南链接直接打开仍跳验证码页；
-> 本轮改从官网首页 https://glsj.cbpt.cnki.net/WKB2/WebPublication/index.aspx?mid=glsj 进入（带首页 cookie 与 Referer），
-> 直接读到「投稿指南」https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj
-> 与作者投稿系统内的「投稿须知」https://glsj.cbpt.cnki.net/EditorB2N/PromptPageInfo.aspx?c=1&t=v ，两页正文一致（栏目列表措辞略有不同）。
-> **本轮发现并已改正：官方中文摘要为「300 字以内」，本包此前写的「300–500 字」无官方依据。**
+> **投稿须知与投稿格式要求（摘要、字数、关键词、匿名、作者人数、参考文献、收费）re-verified 2026-12-27** against the live official pages。
+> 本刊有两个官方站点，本轮用 `curl` 直读（HTTP 200）：
+> ① **杂志社自有官网 www.mwm.net.cn**：「投稿须知」http://www.mwm.net.cn/Web/Instruction 与「投稿格式与要求」http://www.mwm.net.cn/Web/Format ；
+> ② CNKI 采编平台 glsj.cbpt.cnki.net 作者投稿系统的「投稿须知」（在线投稿系统所在站点，自有官网首页的投稿入口即链接到此）。
+> **两站的中文摘要要求互相冲突（400~500 字 vs 300 字以内），处理办法见下「两个官方页面的冲突」。**
+>
+> 上一轮（2026-11-23）只读了 CNKI 平台，误记「本刊官网即 CNKI 平台」。该轮读了平台上的「投稿指南」https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj
+> 与作者投稿系统内的「投稿须知」https://glsj.cbpt.cnki.net/EditorB2N/PromptPageInfo.aspx?c=1&t=v ，两页投稿要求一致（「不收取审稿费」一句只在「投稿指南」页）。
+> 2026-12-27：「投稿须知」（EditorB2N）页可直接打开，已逐字重读，仍写「300字以内的中文摘要；3～5个关键词」；
+> 「投稿指南」（WKB2）页直接打开会跳验证码页，不作绕过，只在该页出现的内容（收费声明、页脚年份）不以它为唯一依据。
 >
 > 说明：本表先补齐来源地图，避免现有 skill 中的投稿与复现要求继续无来源漂移。所有时点敏感规则仍须投前复核。
 
@@ -16,39 +20,76 @@
 
 | 来源 | URL | 核实内容 | 当前状态 |
 | --- | --- | --- | --- |
-| 官网「投稿指南」（WKB2） | https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj | 栏目；投稿须知 1–7 条：首页信息、**300 字以内的中文摘要**、**3～5 个关键词**、匿名审稿、注释与参考文献列文末、审稿中及发表后提供研究数据、网络在线投稿、不再支付稿费、初审 2 个月；声明「不刊（本刊）不收取审稿费」 | **2026-11-23 直读成功** |
-| 作者投稿系统「投稿须知」 | https://glsj.cbpt.cnki.net/EditorB2N/PromptPageInfo.aspx?c=1&t=v | 与上页同文（300 字以内中文摘要、3～5 个关键词、匿名审稿制度等） | **2026-11-23 直读成功** |
-| 官网首页 | https://glsj.cbpt.cnki.net/WKB2/WebPublication/index.aspx?mid=glsj | 创办 1985 年；国务院发展研究中心主管主办；月刊；ISSN 1002-5502；CN 11-1235/F；邮发代号 82-203；作者投稿系统入口 | **2026-11-23 直读成功** |
-| CNKI 出版平台投稿指南（旧 WKB 路径） | https://glsj.cbpt.cnki.net/WKB/WebPublication/wkTextContent.aspx?mid=glsj&navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc | 同上投稿指南 | 2026-11-23 直接打开仍跳验证码页；改用上面的 WKB2 路径 |
+| 杂志社官网「投稿格式与要求」 | http://www.mwm.net.cn/Web/Format | 论文字数 15000 字以上、刊发一般不超过 25000 字；首页信息；主体完全匿名；**中文摘要 400~500 字**；3~5 个中、英文关键词；中图分类号、文献标识码；标题编号、图、表、公式、尾注、参考文献格式 | **2026-12-27 直读成功** |
+| 杂志社官网「投稿须知」 | http://www.mwm.net.cn/Web/Instruction | 作者原则上不超过 5 位、不接受共同第一/共同通讯作者；一稿多投 10 年内不接收；研究数据；「本刊不收审稿费、版面费」；匿名审稿超过 60 个工作日可电话咨询 | **2026-12-27 直读成功** |
+| 杂志社官网首页 / 本期要目 | http://www.mwm.net.cn/ | 当期目次更新至 2026-12-04；投稿入口链接到 CNKI 采编平台；编辑部 010-62112235、bianjibu@mwm.net.cn | **2026-12-27 直读成功** |
+| 2026 年重大选题征文启事 | http://www.mwm.net.cn/web/xq?leafId=228&docId=5952 | 「字数在15000字以上，重复率不得超过10%」；体例指向 http://www.mwm.net.cn/Web/Format | **2026-12-27 直读成功**（只约束该征文） |
+| 「四个面向」中国管理理论与实践创新征文启事（2026-09-23） | http://www.mwm.net.cn/web/xq?leafId=228&docId=6263 | 同样写「字数在15000字以上，重复率不得超过10%」，体例同样指向 http://www.mwm.net.cn/Web/Format | **2026-12-27 直读成功**（只约束该征文；2026-10-25 已截稿） |
+| CNKI 平台「投稿指南」（WKB2） | https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj | 栏目；投稿须知 1–7 条：首页信息、**300 字以内的中文摘要**、**3～5 个关键词**、匿名审稿、注释与参考文献列文末、审稿中及发表后提供研究数据、网络在线投稿、不再支付稿费、初审 2 个月；声明「不刊（本刊）不收取审稿费」 | 2026-11-23 直读；**2026-12-27 直接打开跳验证码页**，改以下一行「投稿须知」页为准；页脚为「© 2012」 |
+| 作者投稿系统「投稿须知」 | https://glsj.cbpt.cnki.net/EditorB2N/PromptPageInfo.aspx?c=1&t=v | 投稿要求与上页一致（300 字以内中文摘要、3～5 个关键词、匿名审稿制度、初审 2 个月等），但没有收费声明 | **2026-12-27 直读成功** |
+| CNKI 平台首页 | https://glsj.cbpt.cnki.net/WKB2/WebPublication/index.aspx?mid=glsj | 创办 1985 年；国务院发展研究中心主管主办；月刊；ISSN 1002-5502；CN 11-1235/F；邮发代号 82-203；作者投稿系统入口 | **2026-11-23 直读成功** |
+| CNKI 出版平台投稿指南（旧 WKB 路径） | https://glsj.cbpt.cnki.net/WKB/WebPublication/wkTextContent.aspx?mid=glsj&navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc | 同上投稿指南 | 2026-11-23 直接打开跳验证码页；改读 EditorB2N「投稿须知」页 |
 | 万方期刊页 | https://sns.wanfangdata.com.cn/perio/glsj | 基础信息、栏目、期刊导航 | 交叉核对来源，非投稿规则最终来源 |
 | 期刊当期 PDF | 以官网/CNKI/万方当期页面为准 | 版式、英文目次、编辑部信息 | 可用于格式样例，不替代投稿指南 |
 | 征文启事/专题通知 | 以《管理世界》官方或联合主办单位公告为准 | 年度重大选题、专题栏目 | 只用于选题线索 |
 
-## 官网投稿须知逐条核实（re-verified 2026-11-23，上述「投稿指南」两页直读）
+## 两个官方页面的冲突（2026-12-27）
+
+| 事项 | 杂志社官网 mwm.net.cn | CNKI 平台投稿须知 / 投稿指南 | 本包采用 |
+| --- | --- | --- | --- |
+| 中文摘要 | **400~500 字**（研究问题及选题意义不超过 100 字；基础数据和研究方法不超过 100 字；主要结论、创新点和政策建议 200～300 字） | **300 字以内** | **按杂志社官网写 400~500 字**，并在投稿前向编辑部（010-62112235）确认；若投稿系统的摘要栏限制更短，以系统为准 |
+| 摘要位置 | 正文页（首页之后，匿名） | 首页 | 按杂志社官网放正文页 |
+| 篇幅 | 15000 字以上；刊发一般不超过 25000 字 | 只说「篇幅应与其贡献相匹配」 | 按杂志社官网 |
+| 审理时间 | 进入匿名审稿后超过 60 个工作日可电话咨询 | 初审 2 个月，超过可电话咨询 | 两者并列，非审结承诺 |
+| 收费 | 「不收取任何费用，不支付稿费」「不收审稿费、版面费」 | 投稿指南页「不收取审稿费」（2026-11-23，未提版面费） | 不收审稿费、版面费 |
+
+采用杂志社官网的理由（本包判断，两页均未声明谁优先）：该站在更新（当期目次 2026-12-04），2026 年 1 月与 9 月两份征文启事都把体例指向它的
+「投稿格式要求」，其投稿须知第八条要求投稿前按该格式要求核对，且格式「也将作为审稿依据」；CNKI 平台页脚为 © 2012，首页「学术资讯」多为 2010–2011 年内容。
+规则块的摘要上限取 500，因此 300 字以内与 400~500 字两种写法都不会被预检判为不合格。
+
+## 杂志社官网要求（re-verified 2026-12-27，www.mwm.net.cn 两页直读）
+
+- **字数**：「论文字数15000字以上，最终刊发的文章字数一般不超过25000字」；推导过程与部分检验结果作为附件在中国知网和官网推出。
+- **首页**：标题（附英译）；所有作者姓名、单位、电话、电子邮件和邮寄地址，通讯作者明确标注；相关基金资助信息。
+- **匿名**：除首页外，论文主体（摘要、关键词、正文、注释、参考文献、附录）「须保持完全匿名」，否则「在初审环节被直接退稿」；投稿界面填写的题目、摘要中也不可放基金资助、作者信息。
+- **正文页**：中、英文摘要和 3~5 个中、英文关键词（英文摘要未给字数）；中图分类号、文献标识码。
+- **作者**：「原则上不超过5位作者」，1 位第一作者、最多 1 位通讯作者，不接受「共同第一作者」「共同通讯作者」；终审前署名作者及单位最多更改 1 次，需每位作者亲笔签名声明；终审后原则上不更换作者或变更顺序。
+- **暂不接受**：当年或上一年在本刊发表过文章、目前仍有已录用待发表文章的作者（限第一作者），暂不作为第一作者投新稿。
+- **一稿多投**：10 年内不接收其投稿。
+- **标题编号**：一、→（一）→ 1. → (1)；一级标题居中。
+- **图**：黑白图、600dpi、无边框、无阴影、无底色；书宋 8~10 号字；图题在图下方居中。**表**：简明型，表题在上；图表下依次为「注」「资料来源」「数据来源」。
+- **公式**：用 Word 自带编辑器或 MathType，不可粘贴图片；统一连续编号。
+- **尾注**：①②③ 全文连续编号，置于正文末、参考文献前。
+- **参考文献**：正文用作者（年份）形式，不能用上标序号；中文在前、英文在后，分别按 26 个字母排序；中文条目如「戴治勇：《法治、信任与企业激励薪酬设计》，《管理世界》，2014年第2期。」；标点用全角。
+- **研究数据**：审稿中编辑部索取则应提供；发表后读者索取应配合，无法提供时说明获取途径（与 CNKI 平台同文）。
+- **收费**：「《管理世界》杂志不收取任何费用，不支付稿费」；「本刊不收审稿费、版面费」。
+
+## CNKI 平台投稿须知逐条核实（2026-11-23 首读，2026-12-27 重读「投稿须知」页未变）
 
 | # | 事实 | 官方原文要点 | 状态 |
 | --- | --- | --- | --- |
-| 1 | 文章首页信息 | 「文章首页要提供以下信息：文章中英文标题；**300字以内的中文摘要**；**3～5个关键词**；作者的姓名、工作单位、联系方式，以及作者致谢信息」 | VERIFIED 2026-11-23（**改正**：本包此前写「中文摘要 300–500 字」，官方为 300 字以内） |
+| 1 | 文章首页信息 | 「文章首页要提供以下信息：文章中英文标题；**300字以内的中文摘要**；**3～5个关键词**；作者的姓名、工作单位、联系方式，以及作者致谢信息」 | VERIFIED 2026-12-27；与杂志社官网的 400~500 字**冲突**，见上节 |
 | 2 | 匿名审稿 | 「由于本刊现已开始推行匿名审稿制度，因此在除首页之外的其他地方，请勿出现有可能泄露作者身份的任何信息」 | VERIFIED 2026-11-23（作者信息只放首页、其余部分匿名；审稿人匿名。官网未写「双向」二字，本表按 double-blind 处理） |
 | 3 | 注释与参考文献 | 「所有注释和参考文献均请列在文章末尾；注释的序号为连续编号，参考文献按作者的汉语拼音或英文名字顺序排列」；参考文献只含正文（含脚注）所引文献 | VERIFIED 2026-11-23 |
 | 4 | 研究数据 | 「编辑部在审稿过程中，若向作者索取文章所用的研究数据，作者应提供这些数据」；发表后读者索取亦应配合提供，无法提供时「应详细说明获取这些数据的途径」 | VERIFIED 2026-11-23（这是官网上唯一的数据条款；未见「2023/2025 数据与代码可获得性政策」原文） |
-| 5 | 篇幅 | 「文章应尽量简明扼要，文章篇幅应与其贡献相匹配」——**未给字数上限** | VERIFIED 2026-11-23 |
+| 5 | 篇幅 | 「文章应尽量简明扼要，文章篇幅应与其贡献相匹配」——该页未给字数；杂志社官网给出 15000 字以上、刊发一般不超过 25000 字 | VERIFIED 2026-12-27 |
 | 6 | 研究方法 | 欢迎定性与定量方法；实验研究「一般不接受以本科生做为实验对象」，除非样本与问题相适 | VERIFIED 2026-11-23 |
 | 7 | 投稿方式 / 版权 / 稿费 | 网络在线投稿、实名注册；请勿一稿多投；「从2007年起《管理世界》杂志不再支付稿费」；发表后版权归《管理世界》杂志社 | VERIFIED 2026-11-23 |
 | 8 | 初审时间 | 「本刊稿件初审时间为2个月，如超过2个月可打电话咨询」 | VERIFIED 2026-11-23 |
-| 9 | 收费声明 | 「本刊没有委托任何单位、个人为本刊组稿。不刊［本刊］不收取审稿费」——**官网只写了审稿费**；版面费官网未写 | VERIFIED 2026-11-23（审稿费）；版面费见待复核 |
+| 9 | 收费声明 | 「本刊没有委托任何单位、个人为本刊组稿。不刊［本刊］不收取审稿费」——该句只在「投稿指南」页，只写审稿费；杂志社官网写明审稿费、版面费均不收 | VERIFIED 2026-11-23（CNKI 页）；杂志社官网 2026-12-27 |
 
 ## 本包已落地事实及依据
 
-- `skills/mw-submission/SKILL.md` 已写入摘要、关键词、推荐审稿人、上传大小等操作细节。2026-11-23 已按官网改正
-  摘要为「300 字以内」、关键词「3～5 个」；英文摘要词数、正文字数、推荐审稿人人数、上传大小、查重阈值仍无官方出处（见待复核）。
-- `skills/mw-replication/SKILL.md` 声称存在 2023/2025 数据与代码可获得性政策；2026-11-23 通读官网投稿指南与
-  作者系统投稿须知，仍只见上表第 4 条「审稿中/发表后提供研究数据」，未找到 2023/2025 政策原文，继续列为高优先级待核实，
-  不应继续扩展为更具体的硬规则。
+- `skills/mw-submission/SKILL.md` 已写入摘要、关键词、推荐审稿人、上传大小等操作细节。2026-12-27 已按杂志社官网改为
+  摘要 400~500 字（并注明 CNKI 平台写 300 字以内）、15000 字以上、关键词 3～5 个，并补作者人数、匿名、图表与参考文献格式；
+  英文摘要词数、推荐审稿人人数、上传大小、一般来稿的查重阈值仍无官方出处（见待复核）。
+- `skills/mw-replication/SKILL.md` 此前声称存在 2023/2025 数据与代码可获得性政策（录用后强制提交、30 天期限、编辑部核查）；
+  2026-11-23 通读 CNKI 平台、2026-12-27 通读杂志社官网投稿须知，均只见「审稿中/发表后应要求提供研究数据」，没有该政策。
+  2026-12-27 已把该 skill 改写为「官网数据条款 + 自愿的复现包做法」。
 
 ## 本轮联网复核（2026-06-22）
 
-- **收费**（已交叉核实）：本刊特别声明**不收审稿费、不收版面费**。— CNKI 出版平台（glsj.cbpt.cnki.net）投稿指南摘要 + 多家投稿信息聚合页一致；官网"特别声明"措辞投前以编辑部为准。**2026-11-23 补记**：官网原文为「本刊不收取审稿费」，未提版面费；「不收版面费」仍属聚合页口径。
+- **收费**（已交叉核实）：本刊特别声明**不收审稿费、不收版面费**。— CNKI 出版平台（glsj.cbpt.cnki.net）投稿指南摘要 + 多家投稿信息聚合页一致；官网"特别声明"措辞投前以编辑部为准。**2026-11-23 补记**：官网原文为「本刊不收取审稿费」，未提版面费；「不收版面费」当时仍属聚合页口径。**2026-12-27 补记**：杂志社官网投稿须知写明「本刊不收审稿费、版面费」，已坐实。
 - **主管/主办**（已核实）：国务院发展研究中心主管、主办；月刊，1985 年创刊。— 百度百科 + 万方 + CNKI 一致。
 - **总编辑 / 社长**（**已核实 2026-06-23，≥2 权威源**）：现任**总编辑/主编：杨建龙**（国务院发展研究中心研究员）；**社长/法定代表人：梁仰椿**（2024-10 起）。沿革：李志军 2015-06 任总编辑、2018-10 改任社长/法人（后不再标总编辑）；2024-10 梁仰椿接任社长/法人；总编辑一职现由杨建龙担任。**「社长（出版/社务岗）≠总编辑（编辑负责人）」**，前期相互矛盾系混淆此二职所致。编委会顾问含国家领导人为常见转述（未单独核）。投前仍以**当期版权页/官网编委会页**为准（常规新鲜度提示，非对冲）。
 
@@ -57,17 +98,19 @@
 - 把「社长/法定代表人」与「总编辑」**两个不同职务**拆开看，前一轮的相互矛盾系混淆这两类岗位所致：
   - **社长 / 法定代表人：梁仰椿**（2024-10 起，管理世界杂志社）。来源①（官方逐字）：**华南理工大学官网** www2.scut.edu.cn《管理世界杂志社社长梁仰椿一行来校洽谈战略合作事宜》(2024-12-24，逐字"管理世界杂志社社长梁仰椿")；来源②：百度百科"管理世界杂志社"条目载其 2024-10 起任法定代表人/社长（工商沿革：高燕京→李志军→梁仰椿）；旁证：2026-01 清华研讨会以杂志社社长身份作报告。属社务/出版岗，非编辑负责人。
   - **总编辑 / 主编：杨建龙**（国务院发展研究中心研究员）。来源①（逐字）：《管理世界》杂志介绍页 meizhang.com/glsjzz 逐字「《管理世界》由杨建龙（总编）担任主编／主编：杨建龙（总编）」；来源②（含直接职务表述）：网易访谈《杨建龙：以信息化助力编审制度建设》原文称「管理世界杂志社总编辑、国务院发展研究中心研究员杨建龙」(m.163.com/dy/article/J814T7BQ051495OJ.html)；旁证：国研中心关联文章《杨建龙：以制度创新为核心…｜管理世界》及多家聚合页（学术之家/美章/学刊吧）一致列其为「总编/总编辑」。
-- **坐实结论**：两职均达 ≥2 权威源——社长/法人 **梁仰椿**（华南理工大学官网逐字 + 百度百科/工商沿革）、总编辑/主编 **杨建龙**（杂志介绍页逐字"杨建龙（总编）" + 网易访谈直述职务）。正文可写实「总编辑/主编 杨建龙、社长/法人 梁仰椿」。唯一保留项：本刊**自有官网**（glsj.cbpt.cnki.net，JS 渲染未能直取）的当期版权页逐字未单独抓到，故按惯例附"投前以当期版权页/官网编委会页为准"的常规新鲜度提示（非对冲）。编委会顾问含国家领导人为常见转述，未单独核。
+- **坐实结论**：两职均达 ≥2 权威源——社长/法人 **梁仰椿**（华南理工大学官网逐字 + 百度百科/工商沿革）、总编辑/主编 **杨建龙**（杂志介绍页逐字"杨建龙（总编）" + 网易访谈直述职务）。正文可写实「总编辑/主编 杨建龙、社长/法人 梁仰椿」。唯一保留项：本刊官方站点的当期版权页逐字未单独抓到，故按惯例附"投前以当期版权页/官网编委会页为准"的常规新鲜度提示（非对冲）。编委会顾问含国家领导人为常见转述，未单独核。
 
 ## 待复核清单
 
-- [x] 当前投稿指南可访问 URL、在线投稿系统入口——**2026-11-23 已核**：WKB2 路径「投稿指南」可直读；作者投稿系统入口 http://GLSJ.cbpt.cnki.net/index.aspx?t=1 （官网首页「作者投稿系统」链接）；旧 WKB 路径跳验证码。
+- [x] 当前投稿指南可访问 URL、在线投稿系统入口——**2026-11-23 已核**：WKB2 路径「投稿指南」当时可读（2026-12-27 直接打开跳验证码页，改读 EditorB2N「投稿须知」）；作者投稿系统入口 http://GLSJ.cbpt.cnki.net/index.aspx?t=1 （官网首页「作者投稿系统」链接）；旧 WKB 路径跳验证码。
 - [x] **现任总编辑/主编**：2026-06-23 **已坐实**（≥2 权威源）——**总编辑/主编 杨建龙、社长/法人 梁仰椿**（社长≠总编，两职拆开后矛盾消解）。来源见上「深核进展」。常规附"投前以当期版权页为准"。（2026-11-23：官网 WKB2 站无编委会页，未能再从本刊自有页面复核。）
 - [x] 主管/主办单位、创刊年、刊期、ISSN、CN——**2026-11-23 已核**（官网首页）：国务院发展研究中心主管主办、1985 年创办、月刊、ISSN 1002-5502、CN 11-1235/F、邮发代号 82-203、电话 010-62112235 / 62115048。
 - [x] 摘要、关键词、参考文献、匿名处理——**2026-11-23 已核**，见上「官网投稿须知逐条核实」表。
-- [ ] 正文字数（本包经验值 1.5–2.5 万字）、英文摘要词数（本包 200–300 词）、推荐/回避审稿人人数、单次上传大小（本包 ≤20MB）、查重阈值（本包 ≤15%）——**官网投稿须知均未写**，仍为经验值。
-- [ ] **版面费**：官网只声明「不收取审稿费」，未提版面费（2026-11-23）；「不收版面费」为聚合页口径。
-- [ ] 数据与代码政策的官方公告、执行日期、更新日期、提交窗口和例外处理——2026-11-23 检索与通读官网未见 2023/2025 政策原文；官网现行条款仅为「审稿中/发表后应提供研究数据」。
+- [ ] **中文摘要字数**：两个官方页面冲突（400~500 字 vs 300 字以内），两页均未说明谁优先；本包按杂志社官网，投前向编辑部确认。
+- [x] 正文字数——**2026-12-27 已核**（杂志社官网）：15000 字以上，刊发一般不超过 25000 字。
+- [ ] 英文摘要词数（本包 200–300 词）、推荐/回避审稿人人数、单次上传大小（本包 ≤20MB）、一般来稿查重阈值（本包 ≤15%；2026 年两份征文启事写明不得超过 10%）——**两个官网的投稿须知均未写**，仍为经验值。
+- [x] **版面费**：**2026-12-27 已核**（杂志社官网投稿须知）：「本刊不收审稿费、版面费」。
+- [ ] 数据与代码政策的官方公告、执行日期、更新日期、提交窗口和例外处理——2026-11-23（CNKI 平台）与 2026-12-27（杂志社官网）通读均未见 2023/2025 政策原文；现行条款仅为「审稿中/发表后应提供研究数据」。
 - [ ] “中国管理实践 / 中国情境 / 理论与实证结合”等选题口味应保留，但需避免把第三方概括写成
   官方原文。
 
@@ -79,19 +122,21 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "管理世界 (Management World)",
-  "verified": "2026-11-23",
+  "verified": "2026-12-27",
   "rules": {
-    "abstract_chars_max": {"value": 300, "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj", "note": "300字以内的中文摘要"},
-    "keywords_min": {"value": 3, "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj"},
-    "keywords_max": {"value": 5, "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj"},
-    "keywords_required": {"value": true, "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj"},
-    "review_mode": {"value": "double-blind", "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj", "note": "匿名审稿制度: author identity only on the title page, nothing identifying elsewhere"},
-    "jel_codes_required": {"value": null, "note": "not stated on the official pages as of 2026-11-23"},
-    "main_text_chars_max": {"value": null, "note": "not stated on the official pages as of 2026-11-23 (only: length should match the contribution)"},
-    "data_code_policy": {"value": "Authors must provide the research data if the editorial office asks during review; after publication they should share data with readers on request or explain how to obtain it.", "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj", "note": "a 2023/2025 data-and-code availability policy is NOT on the official pages as of 2026-11-23"},
-    "reference_style": {"value": "notes and references at the end of the article; notes numbered consecutively; references ordered by author pinyin / English name; only works cited in text or footnotes", "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj"},
-    "submission_fee": {"value": "No review fee (本刊不收取审稿费); no author payment since 2007", "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj", "note": "page charges are not mentioned on the official page"},
-    "portal": {"value": "online submission via the author system at glsj.cbpt.cnki.net (real-name registration)", "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/index.aspx?mid=glsj"}
+    "abstract_chars_max": {"value": 500, "source": "http://www.mwm.net.cn/Web/Format", "note": "中文摘要（400~500字） on the journal's own site; the CNKI submission system page (EditorB2N) says 300字以内 — the two official pages conflict, so the cap is the higher one and neither compliant abstract fails; confirm with the editorial office"},
+    "main_text_chars_max": {"value": 25000, "source": "http://www.mwm.net.cn/Web/Format", "note": "论文字数15000字以上，最终刊发的文章字数一般不超过25000字 — also a 15000 minimum", "soft": true},
+    "keywords_min": {"value": 3, "source": "http://www.mwm.net.cn/Web/Format"},
+    "keywords_max": {"value": 5, "source": "http://www.mwm.net.cn/Web/Format", "note": "3~5 keywords in both Chinese and English"},
+    "keywords_required": {"value": true, "source": "http://www.mwm.net.cn/Web/Format"},
+    "review_mode": {"value": "double-blind", "source": "http://www.mwm.net.cn/Web/Format", "note": "everything except the title page (abstract, keywords, text, notes, references, appendix) must be fully anonymous or the paper is rejected at the initial screen; the site does not use the word 双向"},
+    "jel_codes_required": {"value": null, "note": "not stated on the official pages as of 2026-12-27 (中图分类号 and 文献标识码 are required instead)"},
+    "data_code_policy": {"value": "Authors must provide the research data if the editorial office asks during review; after publication they should share data with readers on request or explain how to obtain it.", "source": "http://www.mwm.net.cn/Web/Instruction", "note": "no data-and-code deposit policy is on the official pages as of 2026-12-27"},
+    "reference_style": {"value": "author-year in the text, never superscript numbers; list at the end, Chinese entries first then English, each alphabetical; every entry cited and every citation listed; endnotes ①②③ placed before the references", "source": "http://www.mwm.net.cn/Web/Format"},
+    "file_format": {"value": "equations in Word's equation editor or MathType, not images; figures black-and-white at 600 dpi", "source": "http://www.mwm.net.cn/Web/Format"},
+    "submission_fee": {"value": "None (本刊不收审稿费、版面费); no author payment", "source": "http://www.mwm.net.cn/Web/Instruction"},
+    "apc": {"value": "None — no page charges (不收取任何费用)", "source": "http://www.mwm.net.cn/Web/Instruction"},
+    "portal": {"value": "online submission via the author system at glsj.cbpt.cnki.net (real-name registration), linked from www.mwm.net.cn", "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/index.aspx?mid=glsj"}
   }
 }
 ```

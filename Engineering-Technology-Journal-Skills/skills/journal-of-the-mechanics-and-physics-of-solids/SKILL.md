@@ -63,8 +63,8 @@ Authors.
 ## Structure & house style
 
 - Standard full-length research-article structure; JMPS publishes archival papers,
-  not rapid letters — route urgent short results elsewhere and re-check article
-  types on the live guide.
+  not rapid letters — route urgent short results elsewhere, and do not submit an
+  uninvited review.
 - The introduction motivates the mechanics gap (what is not understood), not an
   application; the body develops theory, then evidence, then physical interpretation.
 - Equations are load-bearing and must be self-consistent; notation should follow
@@ -79,8 +79,19 @@ Authors.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then
   cite the current JMPS Guide for Authors page you checked.
-- Search the live site for "Journal of the Mechanics and Physics of Solids guide for
-  authors" and follow the current Elsevier/Editorial Manager version.
+- Official author guidelines: <https://www.sciencedirect.com/journal/journal-of-the-mechanics-and-physics-of-solids/publish/guide-for-authors>
+  (automated reading refused; checked 2026-12-27 through a search rendering of the live guide
+  and the archive snapshot of 2024-03-28).
+- What those sources support; confirm each on the live page:
+  - Original research papers. The 2024 snapshot says reviews may be invited by the editor and
+    asks authors not to submit uninvited ones; the search rendering was softer (unsolicited
+    perspective/review and tutorial articles rarely considered, write to the editor-in-chief
+    first). Either way, do not submit a review cold.
+  - Highlights required, 3-5 bullets of up to 85 characters; graphical abstract optional; up
+    to five keywords (2024 snapshot). An abstract limit of 250 words appeared only in the
+    search rendering; the snapshot sets none. No length limit for research papers was found.
+  - Single-anonymized review, CRediT roles, and a generative-AI declaration (if used) are in
+    the 2024 snapshot.
 - Re-check article types, length/figure expectations, and the data- and
   code-availability policy for computational work.
 - Confirm formatting of equations, notation, and any structured-abstract or highlights

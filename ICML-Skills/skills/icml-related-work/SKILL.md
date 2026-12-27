@@ -17,8 +17,11 @@ ICML 2027 treats related concurrent ICML submissions with overlapping authors as
   supplementary material when a reasonable reviewer would expect them.
 - Workshop papers without published proceedings generally do not trigger dual-submission violation,
   but their relationship still needs honest positioning.
-- Very recent public work close to the full-paper deadline can be treated as concurrent, but good
-  judgment and subfield norms matter.
+- Work made public less than two months before the full-paper deadline (January 22, 2027) counts as
+  concurrent in ICML 2027: discussing it is welcome, not required. Recent work whose authors overlap
+  with yours is the exception and counts as prior work (a preprint of the submission itself does
+  not). Failing to cite a related concurrent ICML submission of your own can get all of an author's
+  submissions desk rejected.
 
 ## Delta paragraph
 

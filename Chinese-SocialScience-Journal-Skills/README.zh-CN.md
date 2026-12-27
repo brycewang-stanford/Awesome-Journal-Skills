@@ -52,7 +52,7 @@ cp -R skills/* ~/.codex/skills/
 | `auditing-research` | 《审计研究》 |
 | `bulletin-of-chinese-academy-of-sciences` | 《中国科学院院刊》 |
 | `business-management-journal` | 《经济管理》 |
-| `china-accounting-review` | 《会计评论》 |
+| `china-accounting-review` | 《中国会计评论》 |
 | `china-economic-quarterly` | 《经济学（季刊）》 |
 | `china-economic-studies` | 《中国经济问题》 |
 | `china-industrial-economics` | 《中国工业经济》 |
@@ -151,4 +151,4 @@ cp -R skills/* ~/.codex/skills/
 
 ## 来源纪律
 
-期刊规则会变化。[`resources/source-basis.md`](resources/source-basis.md) 记录了本次扩展的来源纪律，[`resources/official-source-map.md`](resources/official-source-map.md) 为每本期刊列出官方来源起点。正式投稿前，必须重新核对该刊最新官方投稿须知 / 征稿简则 / 作者指南；若 skill 与官方要求冲突，以官方要求为准。
+期刊规则会变化。[`resources/source-basis.md`](resources/source-basis.md) 记录了本次扩展的来源纪律，[`resources/official-source-map.md`](resources/official-source-map.md) 列出每本期刊的官方作者页面及最近一次的读取方式（直接读取、存档、搜索结果或未能读取）。正式投稿前，必须重新核对该刊最新官方投稿须知 / 征稿简则 / 作者指南；若 skill 与官方要求冲突，以官方要求为准。

@@ -30,21 +30,26 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The formal bar is the filter: theory papers need correct, general theorems with complete proofs; econometrics papers need new identification or estimation results with rigorous large-sample (and where relevant finite-sample) theory.
 - Assumptions must be minimal, stated precisely, and economically or statistically motivated; results should generalize beyond a worked example.
 - New estimators require consistency, asymptotic distribution, valid inference, and ideally simulation and an empirical illustration.
-- Proofs, regularity conditions, and Monte Carlo evidence are expected in heavy supplementary/proof appendices; correctness is non-negotiable.
+- Proofs, regularity conditions, and Monte Carlo evidence are expected in full, but within the page limits below (appendices count toward the paper's limit, and the supplemental appendix has its own cap); correctness is non-negotiable.
 
 ## Structure & house style
 
 - The introduction states the formal problem, the gap in existing theory, the precise contribution (theorem/estimator/identification result), and how it improves on prior results.
 - Definitions, assumptions, propositions, and theorems are stated formally in the main text; long proofs and derivations move to appendices and supplementary material.
-- Econometrica enforces a substantial supplementary material / proof appendix and replication standard; an unstructured abstract and JEL codes are standard.
+- Econometrica caps the supplemental appendix, requires the main paper to be self-contained, and enforces a replication standard; the title page carries a short abstract and keywords, and JEL codes are optional.
 - Notation must be consistent and economical; exhibits (where present) support a method's properties (size, power, coverage) rather than a topical narrative.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Econometrica submission guidelines" / "information for authors" and the Econometric Society replication and supplementary-material policy, and follow the current versions.
-- Re-check the submission fee, LaTeX/formatting requirements, abstract/JEL, anonymization, and supplementary-material/proof-appendix conventions on the submission system.
-- Re-check the current data, code, and replication-package deposit policy and any computational-verification workflow before acceptance.
+- Official author guidelines: https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles (read 2026-12-27, with the policies page https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies).
+- Verified essentials, as of that date:
+  - At most 45 pages including references and appendices (at least 12-pt font, 1.5 spacing, 1.25-inch margins); supplemental appendix at most 25 pages; exceptions need the Editor's permission before submission; abstract at most 150 words; keywords required.
+  - Full author affiliations go on the title page, so the manuscript is not anonymized; the instructions do not name a review model.
+  - The submitting author must be an Econometric Society member; non-refundable fee of US$125 (regular member) or US$50 (only if all coauthors qualify for the student rate); authors in low-income countries are exempt if all coauthors qualify. Accepted papers also pay a publication fee of 50% of the production cost per page. Submission is through Editorial Express.
+  - Papers with empirical, experimental or simulation results provide data, code and a README before acceptance, and the Data Editor checks reproducibility; exemptions must be requested at initial submission.
+  - Each author completes a financial-disclosure form. Experimental papers include full instructions at submission, and studies that generate their own data must be preregistered (data collection begun before 2026 is exempt).
+- For the full workflow install `econometrica-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the formal contribution — theorem / estimator / identification — clear Econometrica's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / fee / LaTeX / supplementary proofs / replication policy>
+[Official items to re-check] <society membership and fee / 45-page limit / supplemental appendix / replication policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

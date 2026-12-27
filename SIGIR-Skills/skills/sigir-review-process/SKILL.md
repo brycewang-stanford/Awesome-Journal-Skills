@@ -7,29 +7,31 @@ description: Use when reasoning about how SIGIR evaluates submissions — the pe
 
 SIGIR review is track-partitioned: each track (full, short, resource,
 reproducibility and replicability, perspectives, demonstrations, industry, ...) runs its
-own submission venue (SIGIR 2027: OpenReview for full papers, EasyChair for Resource,
-R&R and Perspectives) with its own reviewer pool, anonymity regime, and calendar. Advice that treats "SIGIR review"
+own submission venue (SIGIR 2027: OpenReview for full and short papers, EasyChair for the
+other tracks) with its own reviewer pool, anonymity regime, and calendar. Advice that treats "SIGIR review"
 as one process misroutes authors. This skill models the machinery and the reviewer
 psychology; exact per-cycle mechanics (rebuttal windows, score scales, meta-review
-forms) are not stated in the SIGIR 2027 full-paper call and must be read off your own
+forms) are not stated in the SIGIR 2027 calls or policies page and must be read off your own
 submission's OpenReview timeline (待核实).
 
 ## The machinery
 
-| Element | What was verified for SIGIR 2027 (2026-11-24) | What to confirm per cycle |
+| Element | What was verified for SIGIR 2027 (2026-12-27) | What to confirm per cycle |
 |---|---|---|
-| Platform | OpenReview (full papers); EasyChair (Resource, R&R, Perspectives) | Group/track id for your track |
-| Full-paper anonymity | Double-anonymous; anonymous code repositories only | Preprint policy (page TBA) |
-| Resource / Demo anonymity | **Single-anonymous** (reviewers see authors) | — |
-| Reviewer sourcing | One author per submission agrees to review (a different author per submission); Resource papers nominate a reviewer | Short-paper rules (call TBA) |
+| Platform | OpenReview (full, short); EasyChair (Resource, R&R, Perspectives, Demo, Industry, Low Resource) | Group/track id for your track |
+| Full- and short-paper anonymity | Double-anonymous; anonymous code repositories only; arXiv preprints and talks allowed | — |
+| Resource / Demo / Industry anonymity | **Single-anonymous** (reviewers see authors) | — |
+| Reviewer sourcing | One qualified author nominated per full paper, for five reviews; the same person at most twice; Resource papers nominate one, never the same person twice | Short-paper details ("to follow") |
 | Review load | At least three PC members and a senior PC member per full paper | Score scale |
-| Policy layer | ACM Peer Review Policy; Chair for Integrity and Robustness runs automated checks; LLM-generated reviews flagged "highly irresponsible" | Cycle-specific screening tools |
-| Decision structure | Notification April 5, 2027; Resource track has no rebuttal | Full-paper rebuttal? meta-reviews? |
+| Policy layer | ACM Peer Review Policy; Chair for Integrity and Robustness runs automated checks; reviewers may not create reviews with AI; a "highly irresponsible" review can get the reviewer's own submission desk-rejected | Cycle-specific screening tools |
+| Decision structure | Notification April 5, 2027 (Perspectives April 12, Short April 19); Resource track has no rebuttal | Full/short rebuttal? meta-reviews? |
 
 The PC-nomination duty has a strategic edge authors miss: your nominated author will
-review *other* SIGIR submissions during your own paper's review window. Nominate
-someone senior enough to review credibly — chairs notice teams that nominate their
-most junior author, and review quality is a community reputation signal.
+review *other* SIGIR submissions during your own paper's review window. SIGIR 2027 checks
+the nominee's publication record (SIGIR, CIKM, ECIR, EMNLP, WSDM, WWW, RecSys, SIGIR-AP,
+CCIR). An unqualified or over-used nominee must be replaced; a team with nobody to offer may
+have its paper entered into a lottery for the remaining review capacity. Someone already on
+the full-paper PC can be the nominee, and that load counts.
 
 ## What SIGIR reviewers actually score
 

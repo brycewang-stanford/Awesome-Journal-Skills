@@ -8,8 +8,9 @@ description: Use when targeting IEEE Journal on Selected Areas in Communications
 ## Journal positioning
 
 IEEE Journal on Selected Areas in Communications (JSAC) publishes high-impact work at
-the systems and networks frontier of communications, organized largely around
-**topical special issues defined by current calls for papers** — next-generation
+the systems and networks frontier of communications, organized entirely around
+**published calls for papers** — topical special issues plus an ongoing Quantum Series
+("at large" submissions are not accepted) — next-generation
 wireless, networking, security, optical and quantum communication, and
 machine-learning-for-communications, among others. Unlike a broad-scope transaction,
 JSAC's fit is set by the active call: a paper must match a specific issue's theme and
@@ -60,9 +61,9 @@ target call for papers.
 
 ## Structure & house style
 
-- IEEE format; submissions go to a specific special issue (or, where offered, an
-  ongoing series) — match the manuscript to the call and re-check current article
-  types, limits, and deadlines on the live call page.
+- IEEE format; every submission answers a specific call (a special issue or the ongoing
+  Quantum Series) — match the manuscript to the call and re-check its limits and deadline
+  on the live call page.
 - The introduction must connect the work to the call's theme and articulate why it
   advances that frontier now.
 - Figures and evaluation should be system-level and comparative; include architecture
@@ -75,10 +76,23 @@ target call for papers.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center anchors,
   then cite the current JSAC page and the specific call for papers you checked.
-- Search the live site for "IEEE JSAC call for papers" and confirm the active issue,
-  its scope, and its submission deadline.
-- Re-check article types, length/overlength policy, the IEEE template, and any
-  issue-specific requirements.
+- Official author guidelines: https://www.comsoc.org/publications/journals/ieee-jsac/policies-guidelines
+  and open calls: https://www.comsoc.org/publications/journals/ieee-jsac/cfp (both read 2026-12-27).
+- Verified essentials, as of 2026-12-27:
+  - Two listed calls were open. Special issue: Next-Generation Underwater Acoustic
+    Communication Systems, due 31 March 2027. Series: Quantum Communications and
+    Networking, submissions at any time, with issues planned for March, July, and
+    November. Check the page for newer calls.
+  - Up to 13 double-column pages at submission, 16 when revised, everything included;
+    abstract of 75-200 words; up to five keywords; ORCID for all authors; at most three
+    manuscripts per author per special issue.
+  - Submission system: the general guidelines name EDAS, but both open calls direct authors
+    to ScholarOne Manuscripts. Follow the call.
+  - Mandatory overlength charge of US$220 per page. The author section starts it after 10
+    printed pages, but the guest-editor section of the same page says 8: ask the guest
+    editors. The voluntary charge is US$110 per page for the first 10.
+  - Hybrid journal; the optional open-access fee is US$2,995 for articles submitted in 2027.
+- Re-check the IEEE template and any issue-specific requirements.
 - Confirm reproducibility/simulation-code expectations and overlap/dual-submission
   policy with sibling journals.
 - Re-check ORCID, competing-interests, funding, author-contribution, and AI-use

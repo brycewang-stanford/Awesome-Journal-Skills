@@ -1,41 +1,71 @@
 ---
 name: colt-submission
-description: Use when auditing a COLT (Conference on Learning Theory) submission for CMT readiness, the 12-page PMLR-format main body, single-PDF assembly with unlimited appendix, double-anonymous formatting, the parallel-submission ban covering journals and proceedings venues, and the ordered final-week checks before the AoE deadline.
+description: Use when auditing a COLT (Conference on Learning Theory) submission for CMT readiness, the 12-page PMLR-format main body, single-PDF assembly with unlimited appendix, double-anonymous formatting, the AI usage section, the retroactive submission cap, the parallel-submission ban with its STOC 2027 exception, and the ordered final-week checks before the AoE deadline.
 ---
 
 # COLT Submission
 
 Run this audit before uploading a learning-theory paper to COLT. Every number below was
-checked against the COLT 2027 Call for Papers on 2026-11-23; reopen the current CFP at
+checked against the COLT 2027 Call for Papers on 2026-12-27; reopen the current CFP at
 learningtheory.org before trusting any of it in a later cycle, because COLT republishes
-its rules from scratch each year.
+its rules from scratch each year and edits them mid-cycle (the 2027 call was revised on
+2026-12-22).
 
 ## What the COLT 2027 call requires
 
 - Platform: not yet announced — the COLT 2027 call says "Submission instructions coming
-  soon" (2026-11-23). COLT 2025 and 2026 used Microsoft CMT, not OpenReview (2026:
-  `https://cmt3.research.microsoft.com/COLT2026`, which the 2027 page still links as a
-  leftover). COLT has used other systems in the past, so never assume the portal —
+  soon" (2026-12-27). COLT 2025 and 2026 used Microsoft CMT, not OpenReview; the 2027
+  page keeps a past-tense CMT notice but links no portal. COLT has used other systems in the past, so never assume the portal —
   follow the link in the live CFP once it is posted.
-- Deadline: January 29, 2027, Anywhere on Earth, for COLT 2027, the 40th edition (June
+- Deadline: January 29, 2027, Anywhere on Earth (the day ends 2027-01-30 11:59 UTC), for COLT 2027, the 40th edition (June
   28 to July 2, 2027, Tokyo). One deadline for the whole manuscript; neither the 2026
   nor the 2027 call has a separate abstract-registration step, unlike NeurIPS-style
   venues. Confirm each year.
 - Length: main body at most 12 PMLR-formatted pages excluding references and special
-  sections such as an Ethics or AI statement, with no page limit on references and
+  sections such as Ethics and AI statements, with no page limit on references and
   appendices, all submitted as one PDF.
 - Anonymity: submissions must be suitable for double-anonymous review, refer to the
   authors' own prior work in the third person, and carry **no acknowledgments** (add
   them at camera-ready); the official LaTeX template's `anon` option suppresses author
   names.
-- LLM use: the COLT 2027 LLM policy reads "Coming soon" (待核实). COLT 2026 allowed
-  authors to use LLMs for writing, mathematics and research, encouraged mentioning
-  unusual model contributions, and held authors responsible for correctness, including
-  references.
+- LLM use: authors may use LLMs for writing, mathematics and general research, are
+  responsible for the quality of the submission, and are asked to declare **any** use in an
+  "AI usage" section (contents below). This is new for COLT 2027; COLT 2026 only encouraged
+  mentioning unusual model contributions.
+- Submission cap: if submissions exceed reviewing capacity, which the chairs expect, a
+  per-author cap is imposed **after** the deadline and surplus papers are removed blindly
+  at random. The value is not fixed; the chairs expect it to fall between 3 and 5.
+- Quality bar: every submission must motivate the problem, contextualise the contribution
+  against neighbouring work, and explain the insights gained; reviewers are told to place
+  high emphasis on exposition (see `colt-writing-style`).
 - Attendance: at least one author of each accepted paper must attend in person.
 - Scope: theoretical aspects of machine learning at the intersection of computer
   science, statistics, and applied mathematics, explicitly including theory that
   explains empirical phenomena.
+
+## The AI usage section (COLT 2027)
+
+Write it once the proofs are final, keep it anonymous, and cover what the call asks for:
+
+- whether a model was used for problem finding, for writing support, or both;
+- whether it supplied an interesting idea or an imaginative proof, and which one;
+- which model was used, and a summary of how it was prompted.
+
+AI statements do not count toward the 12 pages, and the call says acceptance decisions will
+not be based on the extent of LLM usage. It does not say whether a paper written without any
+LLM needs the section (待核实); a one-line "no LLM was used" statement costs nothing.
+
+## Counting papers against the cap
+
+The guarantee is conditional: if the cap is c and you **and every coauthor** submitted at
+most c papers, all your papers are reviewed. One prolific coauthor can therefore put the
+paper at risk of random removal.
+
+- Ask each coauthor for their total COLT 2027 submission count before the deadline.
+- At 3 papers or fewer each, you are inside the chairs' current estimate; at 4 or 5 you
+  depend on where the cap lands; above 5 expect removals if a cap is
+  imposed. None of this is a hard
+  guarantee, so re-read the call for an updated estimate in the final week.
 
 ## The single-PDF discipline
 
@@ -52,13 +82,12 @@ Treat the appendix as reviewable text, not as an attachment:
 
 ## Illustrative template skeleton
 
-The exact style file name changes with the year (e.g., a `colt2026` package for the
-2026 cycle; on 2026-11-23 the COLT 2027 call still linked the 2026 archive, so the 2027
-package name is 待核实). Shape, not filename, is the stable part:
+The exact style file name changes with the year (the official COLT 2026 archive ships a
+`colt2026.cls` document class, not a package; on 2026-12-27 the COLT 2027 call lists its style files as "[coming soon]", so
+the 2027 class name is 待核实). Shape, not filename, is the stable part:
 
 ```latex
-\documentclass[12pt]{article}
-\usepackage[anon]{colt2026}   % 'anon' hides authors for review; drop it at camera-ready
+\documentclass[anon,12pt]{colt2026}   % 'anon' hides authors for review; the 2026 sample uses 'final' to show them
 \usepackage{times}
 
 \title[Short Title]{Tight Rates for a Learning Problem}
@@ -71,6 +100,7 @@ One-paragraph statement of the problem, the main theorem, and the technique.
 \end{abstract}
 % <= 12 PMLR-formatted pages of body
 % \bibliography{refs}  -- references excluded from the limit
+% \section*{AI usage}   -- declare any LLM use; excluded from the limit (COLT 2027)
 % \appendix            -- full proofs; no page limit, same PDF
 \end{document}
 ```
@@ -86,11 +116,21 @@ published, accepted for publication, or in parallel submission to other peer-rev
 conferences with proceedings or to journals. It also bars sending a paper under COLT
 review to a journal until decisions are released or the paper is withdrawn.
 
+**The one exception is STOC'27.** Because the COLT deadline falls before STOC decisions,
+COLT allows (duly improved) papers that are under submission to STOC 2027, and removes them
+from review if STOC accepts them. Two cautions, both from the STOC 2027 call (read
+2026-12-27): STOC's own policy still does not allow simultaneous submission of essentially
+the same material to another conference with proceedings, and STOC posts submissions
+publicly with author names, while the COLT version must stay anonymous. Neither call
+resolves this, so write to both program committees (COLT: pc2027@learningtheory.org) before
+relying on the exception. STOC notifies on or before February 1, 2027.
+
 | Situation | COLT 2027 reading | Safe action |
 |---|---|---|
-| Same results on arXiv | Preprints are standard in the theory community | Post freely; do not cite your arXiv version in a way that de-anonymizes |
+| Same results on arXiv | Not addressed by the call; preprints are standard in the theory community | Posting is customary, but keep the submission anonymous: do not cite your arXiv version in a way that de-anonymizes |
 | Under review at a journal | Forbidden overlap | Withdraw one venue before the COLT deadline |
-| Extended abstract at a proceedings venue (e.g., STOC/FOCS/ALT) | Forbidden if substantially similar | Differentiate results substantially or pick one venue |
+| Under submission to STOC 2027 | Allowed by COLT if duly improved; removed from COLT if STOC accepts | Confirm with both committees first; STOC's call does not allow it |
+| Submitted to or published at another proceedings venue (e.g., FOCS/ALT/ICML) | Forbidden if substantially similar | Differentiate results substantially or pick one venue |
 | Non-archival workshop talk | Generally tolerated in theory culture | Verify the workshop is truly non-archival, then declare if the form asks |
 | Journal submission planned after COLT decision | Explicitly allowed once decisions are out | Calendar the journal submission after notification |
 
@@ -100,6 +140,7 @@ review to a journal until decisions are released or the paper is withdrawn.
 |---|---|---|
 | Body beyond 12 PMLR pages | Desk reject | Only before the deadline |
 | Author names or acknowledgements left in | Desk reject or chair flag | Only before the deadline |
+| More papers than the eventual cap, for any coauthor | Random removal without review | Only before the deadline |
 | Parallel-submission violation | Rejection at any stage, discoverable late | Withdraw the other venue now |
 | Main theorem provable only via a gap-ridden appendix | Review-stage rejection | Fix during the proof-verification pass |
 | Missing formal problem setup in the body | Review-stage damage | Fixable in the writing pass |
@@ -113,10 +154,11 @@ review to a journal until decisions are released or the paper is withdrawn.
 3. Rebuild the single PDF and verify the body/references/appendix boundary pages.
 4. Sweep for identity: author macros, `\thanks`, metadata, repository links, and
    self-citation phrasing ("in our earlier work [3]" must become third person).
-5. Enter the portal early (CMT in 2025-2026; confirm for 2027) — create the submission
+5. Write the "AI usage" section and collect every coauthor's COLT submission count.
+6. Enter the portal early (CMT in 2025-2026; confirm for 2027) — create the submission
    record days before the January 29 AoE cutoff, since accounts, conflict entry, and
    subject areas take time on first use.
-6. Upload, re-download, and open the PDF that the portal stores; confirm it is the intended
+7. Upload, re-download, and open the PDF that the portal stores; confirm it is the intended
    compile and the appendix rendered.
 
 ## CMT logistics worth doing early (if 2027 stays on CMT)
@@ -163,7 +205,7 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 [COLT readiness] Ready / Needs fixes / Not ready
-[Blocking checks] <CMT record / 12-page body / single PDF / anonymity / parallel submission>
+[Blocking checks] <CMT record / 12-page body / single PDF / anonymity / AI usage section / submission cap / parallel submission>
 [Proof-integrity risk] <statement-proof drift, unverified lemma, external-result misuse>
 [Desk-reject risk] <one issue>
 [Fix order] <ordered actions before the AoE deadline>

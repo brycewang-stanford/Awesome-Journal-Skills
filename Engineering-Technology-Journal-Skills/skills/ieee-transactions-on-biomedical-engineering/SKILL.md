@@ -65,9 +65,10 @@ IEEE TBME author guidance and submission system.
 
 ## Structure & house style
 
-- IEEE double-column format; TBME publishes full **Papers** and shorter
-  contributions — match the article type to the contribution and re-check current
-  definitions and length policy on the live guide.
+- IEEE double-column format; TBME publishes regular **Papers**, 4-page **Letters**
+  (reserved for exceptionally novel work; the journal steers authors to regular
+  papers), and **Review Papers** whose proposal the editorial board has approved.
+  Re-check current definitions and length policy on the live guide.
 - The introduction motivates the biomedical need and the engineering gap, then states
   the contribution; pure-method or pure-clinical framings are discouraged.
 - Figures are load-bearing: device/signal schematics, representative recordings with
@@ -81,8 +82,18 @@ IEEE TBME author guidance and submission system.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center
   anchors, then cite the current TBME-specific page you checked.
-- Search the live site for "IEEE Transactions on Biomedical Engineering information
-  for authors" and follow the current ScholarOne/IEEE version.
+- Official author guidelines: https://www.embs.org/tbme/prepare-a-manuscript/ and
+  https://www.embs.org/tbme/general-editorial-policies/ (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Single-anonymous review after editor prescreening; submission through the IEEE Author Portal.
+  - Regular papers: 8 or fewer pages expected, 12 maximum without the Editor-in-Chief's explicit
+    permission. Overlength is $250 per page for the first two pages beyond 8 and $350 per page after
+    that. Letters: 4 pages, no longer.
+  - Structured abstract under 250 words (objective, methods, results, conclusion, significance); cover
+    letter under 250 words on innovation and significance; conclusion section of at most 300 words.
+  - Previously rejected papers are not accepted unless the decision letter allowed resubmission; prior
+    conference papers must be disclosed and uploaded. AI-generated content is disclosed in the
+    acknowledgments.
 - Re-check article types, page/length limits and overlength policy, and the IEEE
   double-column template.
 - Confirm human-subjects/animal ethics (IRB/IACUC), data/code-availability, and any
@@ -126,7 +137,7 @@ IEEE TBME author guidance and submission system.
 [Engineering + validation] <the method and its biomedical validation in one line>
 [Method/evidence] <do the data + metrics + baselines clear TBME's validation bar?>
 [Top risk] <the single most likely reason for rejection>
-[Article type] Paper / shorter contribution
+[Article type] Paper / Letter / Review Paper (pre-approved proposal)
 [Official items to re-check] <article type / length / template / ethics-data / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

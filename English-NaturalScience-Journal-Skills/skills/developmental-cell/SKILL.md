@@ -33,23 +33,28 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Model-organism work (C. elegans, Drosophila, zebrafish, Xenopus, mouse) or organoids with rigorous genetic perturbations (knockout, dominant-negative, rescue) expected.
 - Cell biology studies should integrate live imaging, quantitative morphometry, or biochemical dissection; the field values high-quality time-lapse and confocal data with quantitation.
 - Epistasis or rescue experiments linking the molecular mechanism to the developmental phenotype; a loss-of-function phenotype alone is not the bar.
-- STAR Methods required; reagents (cell lines, strains, plasmids) deposited to Addgene or equivalent; imaging data quantified.
+- STAR Methods required in the final files; new reagents (cell lines, strains, plasmids) need a materials availability statement, and Cell Press encourages deposit in repositories such as Addgene; imaging data quantified.
 - Proteomics, transcriptomics, or genomics data should be mechanistically interpreted; surveys alone are not advances at this venue.
 
 ## Structure & house style
 
 - STAR Methods mandatory; key resources table covering antibodies, organisms/strains, recombinant proteins/plasmids, and software.
 - Declarative, mechanism-forward title; avoid question titles or purely descriptive phenotype titles.
-- Cell Press structured abstract with "in brief" / highlights summarizing the developmental/cell-biological mechanism.
+- The Summary is one unstructured paragraph; Highlights and an eTOC blurb are added at final submission.
 - Main figures should narrate the mechanistic story: identify the phenotype, locate the cellular/tissue site of action, define the molecular mechanism, rescue or epistasis confirmation.
 - High-quality fluorescence micrographs are central to this venue; image panels must be publication-quality and quantified.
-- Source data for all quantitative plots; data/code availability statement required.
+- A Resource Availability section with a data and code availability statement is required; publishing the unprocessed data is encouraged.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search "Developmental Cell author information" on the Cell Press site and follow the current version.
-- Re-check article types (Article, Short Article, Resource), length and figure limits, and supplemental policy.
+- Official author guidelines: https://www.cell.com/developmental-cell/information-for-authors (cell.com refuses automated reads; read 2026-12-27 as an archive snapshot of 2025-08-05 and a search rendering of the article-types page).
+- Verified essentials (also in the Final File Requirements PDF (URL time stamp 2026-09-22), https://www.cell.com/pb-assets/journals/EM/MasterFFCs/DEVCFFC-1790092537727.pdf, read directly 2026-12-27):
+  - Article and Resource: no more than 7,000 words and 7 figures/tables. Short Article: 4,000 words and 4. Figure legends count; STAR Methods and references do not. Technology papers are a separate type and must also cover the design (a Design section before the Results) and the limitations of the method.
+  - Summary: one paragraph, 150 words or fewer. Title: 145 characters or fewer. Final files add 3-4 Highlights (85 characters each), an eTOC blurb (50 words or fewer), and a graphical abstract.
+  - Formatting rules need not be met at first submission. Review is single-anonymous, the Cell Press standard.
+  - Hybrid; open access was listed at USD 10,400 (search rendering of https://www.cell.com/open-access).
+- Re-check the supplemental policy on the live site.
 - Confirm STAR Methods and key resources table requirements.
 - Re-check animal ethics and human-subjects documentation where applicable.
 - Verify strain/plasmid deposition and imaging data requirements.
@@ -79,7 +84,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Very strong cell-biology mechanism with less developmental context → `nature-cell-biology` (deeper cell-biology emphasis) or `molecular-cell` (if the mechanism is molecular/structural).
 - Equally strong developmental advance with broad organismal or evolutionary significance → `current-biology` (Cell Press; broader biology scope) or `nature` / `science` if significance is exceptional.
 - Stem-cell biology as the primary advance with regeneration or therapeutic angle → `cell-stem-cell`.
-- Solid mechanistic study below Developmental Cell significance → `elife`, `development`, or `plos-biology`.
+- Solid mechanistic study below Developmental Cell significance → `elife`, `plos-biology`, or the journal Development (no profile in this bundle).
 
 ## Output format
 

@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "english-natsci-journal-skills",
   "version": "1.2.0",
-  "description": "Per-journal fit-and-house-style skills for 100 mainstream English-language natural-science, clinical/medical, physical, and formal-science journals, plus en-natsci-journal-workflow routing.",
+  "description": "Per-journal fit-and-house-style skills for 154 mainstream English-language natural-science, clinical/medical, physical, and formal-science journals, plus en-natsci-journal-workflow routing.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

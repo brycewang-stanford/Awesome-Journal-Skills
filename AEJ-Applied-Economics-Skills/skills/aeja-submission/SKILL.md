@@ -1,6 +1,6 @@
 ---
 name: aeja-submission
-description: Use when running the final pre-submission preflight for an American Economic Journal: Applied Economics (AEJ: Applied) manuscript via the AEA ScholarOne system — author-anonymized manuscript and title page, JEL codes, submission and publication fees, format, disclosures, and AEA data-policy readiness. Final checks; it does not draft content.
+description: "Use when running the final pre-submission preflight for an American Economic Journal: Applied Economics (AEJ: Applied) manuscript via the AEA ScholarOne system — author-anonymized manuscript and title page, JEL codes, submission and publication fees, format, disclosures, and AEA data-policy readiness. Final checks; it does not draft content."
 ---
 
 # Submission Preflight (aeja-submission)

@@ -14,7 +14,8 @@ aclrollingreview.org/reviewing, since cycle structure has changed repeatedly
 ## The pipeline, stage by stage
 
 1. **ARR cycle intake**: submission on OpenReview to a dated cycle (e.g.,
-   ARR January 2026); checks for format, Limitations, checklist, anonymity.
+   ARR January 2027); checks for format, Limitations, checklist, anonymity.
+   Submissions without a registered service contributor enter a review lottery.
 2. **Review**: at least three reviewers score and write reviews.
 3. **Author response + discussion**: authors reply; reviewers discuss and may
    update reviews (see `acl-author-response`).
@@ -58,15 +59,16 @@ aclrollingreview.org/reviewing, since cycle structure has changed repeatedly
   instead of shopping the package to another venue unchanged.
 - Conversely, mediocre scores with a meta-review noting resolved concerns can
   be worth committing: the venue decision is made on the whole record.
-- A meta-review score at the floor triggers the resubmission constraint:
-  within six months, only a wholesale revision avoids desk rejection.
+- A low meta-review score constrains resubmission: 1.5 bars the next cycle, and 1
+  means the paper can never be resubmitted to ARR (CFP, verified 2026-12-27).
 
 ## Venue-shopping within the ARR ecosystem
 
 The same review package can be committed to exactly one venue at a time, but a
 rejected or withheld package can target a later conference (EMNLP, EACL,
 NAACL, AACL) whose commitment window accepts that cycle. Sequence deliberately:
-each conference publishes which ARR cycles it accepts, and reviews age — a
+each conference publishes which ARR cycles it accepts, ARR lets a package be
+committed only within 6 months of its meta-review release, and reviews age — a
 package built on a two-cycle-old baseline set gets punished at commitment.
 
 ## Anatomy of one 10-week cycle
@@ -75,17 +77,18 @@ package built on a two-cycle-old baseline set gets punished at commitment.
 week 0      submission deadline (AoE)
 weeks 1-2   desk checks; reviewer + AC assignment
 weeks 3-5   reviewing
-week 5      reviews released -> author response (a few days)
-week 6      reviewer discussion; reviews may be updated
-weeks 7-8   meta-review written
+weeks 5-6   reviews checked, then author response (a few days)
+week 7      reviewer discussion; reviews may be updated
+weeks 7-9   meta-review written
 ~week 10    package complete -> commitment window for eligible venues
 ```
 
 Offsets drift by cycle; the January 2026 cycle ran Jan 5 → reviews by early
 March → ACL 2026 commitment March 14, and the October 2026 cycle ran Oct 12 →
 reviews due Nov 16 → response Nov 24-30 → meta-reviews Dec 17. The January 2027
-cycle (submission Jan 4, 2027) feeds ACL 2027, whose commitment date is still
-TBA. Always re-derive from the current dates page.
+cycle runs Jan 4 → reviews due Feb 6 → response Feb 14-18 → meta-reviews Mar 9 →
+**ACL 2027 commitment Mar 15** → notification May 7, 2027 (verified 2026-12-27).
+Always re-derive from the current dates page.
 
 ## Reading reviewer language for what it predicts
 

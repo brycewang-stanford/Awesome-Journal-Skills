@@ -10,10 +10,10 @@
 | **学科** | 政治学与公共管理 |
 | **主办/出版** | 中共浙江省委党校主管 · 中共浙江省委党校（浙江行政学院）主办 |
 | **创刊** | 1985 |
-| **ISSN** | 1007-9092 · CN 33-1406/D |
+| **ISSN** | 2097-5406 · CN 33-1406/D（官网页脚及旧资料仍列原《中共浙江省委党校学报》沿用的 1007-9092） |
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
-| **官网** | [journal08.magtech.org.cn](http://journal08.magtech.org.cn/Jwk3_zlyj/CN/) |
+| **官网** | [zlyj.zjdx.gov.cn](http://zlyj.zjdx.gov.cn/) |
 | **核验日期** | 2026-06-17 |
 
 **▶ 调用 skill —— [`governance-studies`](../Chinese-SocialScience-Journal-Skills/skills/governance-studies/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。

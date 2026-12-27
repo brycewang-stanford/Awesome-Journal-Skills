@@ -74,9 +74,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.usenix.org/conferences/byname/75
+- Official call, newest edition: https://www.usenix.org/conference/nsdi27/call-for-papers (NSDI '27, Providence, May 11-13, 2027; call re-read 2026-12-27). Both NSDI '27 deadlines have passed; https://www.usenix.org/conference/nsdi28 was still an empty placeholder on 2026-12-27.
+- Verified for NSDI '27 only:
+  - Two deadlines a year, spring and fall. A one-shot revision may return at a later deadline; a plain reject may not go to the next one.
+  - At most 12 pages including footnotes, figures, and tables; references and appendices are extra, and reviewers need not read appendices.
+  - Prescreening reads only the Introduction (no more than 3 pages). Choose one track: research, operational systems, or frontiers.
+  - Double-blind; a concurrent arXiv version needs a different title and system name; at most 8 papers per author. Authors attest that the text is primarily human-written.
+- For the full workflow install `nsdi-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the review workflow and portal: HotCRP, one site per deadline; artifact evaluation is optional and follows acceptance.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

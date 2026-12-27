@@ -42,9 +42,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Research Policy submission guidelines / Elsevier guide for authors" and follow the current version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style, and data/code availability expectations.
-- Re-check current open-science, data-availability, and AI-use disclosure policies, and any article-type rules (full paper, review, discussion).
+- Official author guidelines: https://www.sciencedirect.com/journal/research-policy/publish/guide-for-authors (checked 2026-11-24, as recorded in the depth pack's source map; ScienceDirect refuses automated reads, so the guide was read through search renderings and the journal home through an archive snapshot of 2026-10-17).
+- Verified essentials, as of that date:
+  - Double-blind review: upload author details on a separate title page and an anonymized manuscript.
+  - Research Articles run up to 8,000-10,000 words, counting footnotes, references, and text in tables; Research Notes typically 3,000-5,000 words, with a cover letter explaining the choice. The journal home also lists special issues, occasional discussion papers, and book reviews.
+  - Abstract of at most 250 words; 1 to 7 keywords; highlights required at submission (3 to 5 bullets of at most 85 characters, separate file).
+  - Data availability stated at submission; a generative-AI declaration if such tools were used. No fee on the subscription route; optional open access listed at US$4,500 before taxes.
+- For the full workflow install `research-policy-skills`.
+- Not verified: whether JEL codes are still requested. Re-check that, the reference style, and the Editorial Strategy section of the guide.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is the innovation-studies contribution + rigor at Research Policy's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / length / references / data-code / article type>
+[Official items to re-check] <article type / word count / highlights / anonymization / data and AI statements>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -36,14 +36,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The front end states the substantive marketing problem, the gap in current understanding, and why both scholars and managers should care.
 - A strong JM paper closes with explicit contributions to marketing theory and a substantive "implications for marketers" section that is specific, not generic.
-- JM uses a structured abstract and expects a web/online appendix for supplementary analyses and robustness.
+- JM uses an unstructured abstract (up to 200 words); supplementary analyses and robustness go in a single Web Appendix.
 - Writing is accessible to a broad marketing readership; jargon and method-internal detail are subordinated to the substantive argument.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Marketing submission guidelines / manuscript preparation" and follow the current AMA/SAGE version.
-- Re-check the structured-abstract format, word/length limits, anonymization for double-blind review, reference style, and any web-appendix requirement.
+- Official author guidelines: https://www.ama.org/submission-guidelines-american-marketing-association-journals/ and https://journals.sagepub.com/author-instructions/JMX (facts below from the JM depth pack's source map, verified 2026-11-23; AMA pages read live, the SAGE page through an undated copy on Sage's China reading platform, sage.cnpereading.com).
+- Verified essentials, as of that date:
+  - Double-anonymized review; separate title page and anonymized main document, through ScholarOne (mc.manuscriptcentral.com/ama_jm).
+  - 50-page maximum including references, tables, figures, and print appendices; one anonymized Web Appendix PDF is allowed outside the limit.
+  - Unstructured abstract of up to 200 words; title of no more than 25 words; 3-8 keywords.
+  - Title page carries Statements and Declarations (ethics, consent, conflicts of interest, funding, data availability); report exact p-values, standard errors, and effect sizes, not asterisks; disclose AI-generated content.
+  - No fee to submit or publish on the subscription route; a replication packet goes to the JM Dataverse at conditional acceptance.
+- For the full workflow install `jm-skills`.
+- Re-check the abstract, page, and keyword limits, anonymization, AMA reference style, and web-appendix rules.
 - Re-check current data/code transparency, ethics/IRB, pre-registration, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -53,7 +60,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is stated as a substantive advance in marketing knowledge, not a method demonstration or a single significant effect.
 - [ ] The introduction positions the paper against the most recent JM / top-tier marketing work on the question.
 - [ ] Identification, robustness, and boundary conditions meet current standards.
-- [ ] Structured abstract, managerial implications, and web appendix match the current JM guide.
+- [ ] Abstract, managerial implications, and web appendix match the current JM guide.
 
 ## Common desk-reject triggers
 
@@ -77,6 +84,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is the substantive contribution + relevance at JM's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / structured abstract / length / web appendix / disclosure>
+[Official items to re-check] <submission system / abstract / length / web appendix / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

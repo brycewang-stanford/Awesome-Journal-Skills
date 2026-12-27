@@ -61,16 +61,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - Lead with the robot task and system constraint before the algorithmic component.
-- Use video or supplementary material only as allowed by the current anonymous-review policy.
+- Supply video as a link in the manuscript or as an upload, not embedded in the file (2026 rule).
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://kuralab.github.io/dars2026/
+- Newest published call: https://kuralab.github.io/dars2026/cfp.html (read 2026-12-27). Each edition has its own site.
+- **Biennial, single-track.** DARS 2026 (18th, Tokyo, October 26-29, 2026) has met; full papers closed April 24, 2026. No call for a later edition was found on 2026-12-27, so compare an annual venue if the paper cannot wait. The bullets below are **2026** rules.
+- **Length and format:** 12 pages excluding references, with up to two extra pages at JPY 20,000 each; Springer Proceedings in Advanced Robotics (SPAR) style using `llncs.cls`.
+- **Other tracks:** a 2-page abstract, references included, for late-breaking results and demos; these are not in the proceedings.
+- The call does not state whether review is anonymous; ask the organizers.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: EasyChair in 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

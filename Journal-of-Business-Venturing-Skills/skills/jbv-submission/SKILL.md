@@ -14,7 +14,7 @@ description: Use when preparing to submit a Journal of Business Venturing (JBV) 
 
 ## Where and how
 
-- **Portal**: Elsevier **Editorial Manager** (editorialmanager.com/jbvi). Submission is fully online, with stepwise file upload from the ScienceDirect submission link.
+- **Portal**: Elsevier **Editorial Manager** (editorialmanager.com/jbv), reached from the ScienceDirect submit button via submit.elsevier.com/JBV. Do not use editorialmanager.com/jbvi, which is *Journal of Business Venturing Insights*. Submission is fully online, with stepwise file upload from the ScienceDirect submission link.
 - **First submission format**: provide editable source files; submit a separate title page and a fully anonymized manuscript for double-anonymized review. Strict reference formatting is not required at initial submission if every reference is complete and the style is consistent.
 - **Current masthead**: ScienceDirect lists **Sophie Bacq** and **Simon Parker** as Co-Editors-in-Chief; manuscripts route through the current area-editor / handling-editor structure.
 
@@ -120,7 +120,7 @@ A founder-team study of accelerator effects is ready to upload. The preflight ca
 ## Output format
 
 ```
-【Portal】Editorial Manager (jbvi) ...
+【Portal】Editorial Manager (jbv, not jbvi) ...
 【Anonymization】clean? remaining identifiers ...
 【Declarations】competing-interest / AI / data-statement present? ...
 【Abstract/metadata】≤250 words; 1-7 keywords; highlights; ORCID ...

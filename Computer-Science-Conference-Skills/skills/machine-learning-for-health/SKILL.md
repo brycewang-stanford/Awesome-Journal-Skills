@@ -31,19 +31,23 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat ML4H as a AI for health venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: healthcare machine learning, clinical prediction, biomedical data, deployment, and responsible evaluation.
-- Distinctive fingerprint for reviewer calibration: healthcare, machine, learning, clinical, prediction, biomedical, data, deployment, responsible, evaluation, venue-specific, contribution, health, mlforhc.
-- Official anchor domain: www.mlforhc.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: healthcare, machine, learning, clinical, prediction, biomedical, data, deployment, responsible, evaluation, venue-specific, contribution, health.
+- Official anchor domain: ml4h.ahli.cc. Do not use www.mlforhc.org: it redirects to mlhc.org, the site of a different conference, Machine Learning for Healthcare (MLHC). Quote annual rules only after opening the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
 - Use this profile only when the manuscript's central contribution is genuinely in AI for health
   and the author can say why ML4H reviewers are the primary audience, not merely a convenient
   deadline.
-- Closest roster neighbors to compare before final routing: `international-conference-on-
-  automated-machine-learning` (AutoML Conference), `conference-on-health-inference-and-
-  learning` (CHIL), `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (KDD),
-  `ieee-international-conference-on-data-mining` (ICDM). Break ties by contribution type,
-  evidence shape, reviewer community, and the current official CFP from www.mlforhc.org.
+- Closest roster neighbors to compare before final routing: `conference-on-health-inference-
+  and-learning` (CHIL), `medical-image-computing-and-computer-assisted-intervention` (MICCAI),
+  `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (KDD). Break ties by
+  contribution type, evidence shape, reviewer community, and the current official CFP from
+  ml4h.ahli.cc.
+- **ML4H is not MLHC.** ML4H is the AHLI symposium held in December directly before NeurIPS;
+  it began as a NeurIPS workshop and is now standalone. Machine Learning for Healthcare
+  (https://mlhc.org/) is a separate conference: MLHC 2027 is August 11-13 at ETH Zurich, with
+  submissions open March 30 and due April 16, 2027.
 
 ## Method & evidence bar
 
@@ -63,9 +67,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.mlforhc.org/
+- Official call: https://ml4h.ahli.cc/submit/call-for-papers/ (read 2026-12-27; it still describes ML4H 2026, Sydney, December 6-7, 2026, which has met). No 2027 call was found.
+- **ML4H 2026 tracks, as a baseline:** archival **Proceedings** (PMLR), up to 8 pages excluding references and appendices, plus 1 page at camera-ready; non-archival **Findings**, up to 4 pages. Proceedings papers that are not accepted are considered for Findings, never the reverse.
+- **Review:** double-blind on OpenReview with an author-response week (October 5-12, 2026); the paper deadline was September 10, 2026, with no separate abstract deadline.
+- **Required statements:** say explicitly if code is not shared; state IRB status, or justify why approval is not needed. Each submission nominates a reciprocal reviewer who takes at least three papers; authors with no qualified reviewer can ask for an exemption.
+- **Dual submission:** Proceedings papers may not be published or under review at any other archival venue, including NeurIPS; Findings papers may be, if the overlap is declared and the other venue allows it.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: ML4H 2026 used OpenReview with the ML4H LaTeX template.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -87,7 +95,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ML4H's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ML4H's bar, compare against `conference-on-health-inference-and-learning` / `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

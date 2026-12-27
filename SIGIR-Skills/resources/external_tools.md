@@ -1,6 +1,6 @@
 # External Tools - SIGIR
 
-Access date: 2026-07-08; SIGIR 2027 links re-verified 2026-11-24 by direct fetch (see
+Access date: 2026-07-08; SIGIR 2027 links re-verified 2026-12-27 by direct fetch (see
 [`official-source-map.md`](official-source-map.md)). Open them directly before relying on
 dates or budgets.
 
@@ -8,19 +8,24 @@ dates or budgets.
 
 - SIGIR 2027 site (current edition): https://sigir2027.org/
 - Track pages (per-track rules live here, not in one CFP):
-  - Tracks overview and dates: https://sigir2027.org/pages/submit-tracks.html
+  - Important Dates, all tracks: https://sigir2027.org/pages/submit-tracks.html
   - Full papers: https://sigir2027.org/pages/submit-full.html
-  - Short papers (TBA on 2026-11-24): https://sigir2027.org/pages/submit-short.html
+  - Short papers: https://sigir2027.org/pages/submit-short.html
   - Resource: https://sigir2027.org/pages/submit-resource.html
   - Reproducibility and Replicability: https://sigir2027.org/pages/submit-reproducibility.html
   - Perspectives: https://sigir2027.org/pages/submit-perspectives.html
   - Demonstrations: https://sigir2027.org/pages/submit-demo.html
-  - SIRIP / industry (TBA): https://sigir2027.org/pages/submit-industry.html
-  - Policies (TBA): https://sigir2027.org/pages/policies.html
+  - Low Resource Environments: https://sigir2027.org/pages/submit-low-resource.html
+  - SIRIP / industry: https://sigir2027.org/pages/submit-industry.html
+  - Policies (preprints, anonymity, AI disclosure, reviewing duty): https://sigir2027.org/pages/policies.html
+  - Satellite event (Tianjin): https://sigir2027.org/satellite/
   - Organizers: https://sigir2027.org/pages/general-chairs.html
-- Submission systems: OpenReview for full papers (link to come); EasyChair
-  (https://easychair.org/my/conference?conf=sigir2027) for Resource, Reproducibility and
-  Replicability, Perspectives.
+- Submission systems: OpenReview for full papers
+  (https://openreview.net/group?id=ACM.org/SIGIR/2027/Conference) and short papers
+  (https://openreview.net/group?id=ACM.org/SIGIR/2027/Short_Papers_Track); EasyChair
+  for the other tracks (https://easychair.org/my/conference?conf=sigir2027 for Resources, Perspectives
+  and Low Resource Environments; Demonstrations, tutorials and workshops print their own link on the
+  track page; Industry and Reproducibility links were not posted on 2026-12-27).
 - SIGIR 2026 (historical edition, Melbourne): https://sigir2026.org/en-AU; its OpenReview
   groups: https://openreview.net/group?id=ACM.org/SIGIR/2026/Conference and
   https://openreview.net/group?id=ACM.org/SIGIR/2026/Short_Papers_Track
@@ -57,11 +62,11 @@ dates or budgets.
 
 - Do not carry 2026 budgets, dates, or the track lineup into SIGIR 2027 — SIGIR
   restructured its own tracks between 2025 and 2026 (Resource & Reproducibility split),
-  renamed Reproducibility for 2027, has no Low Resource Environments track in the 2027
-  overview (2026-11-24), and can change again.
-- Do not assume all tracks share the full-paper anonymity regime — Resource and
-  Demonstration papers are single-anonymous in 2027 (Resources was in 2026 too).
-- Do not assume a rebuttal exists or does not exist for full papers; read your
+  renamed Reproducibility for 2027, changed the reviewer-nomination rule between November and
+  December 2026, and can change again.
+- Do not assume all tracks share the full-paper anonymity regime — Resource,
+  Demonstration and Industry papers are single-anonymous in 2027 (Resources was in 2026 too).
+- Do not assume a rebuttal exists or does not exist for full or short papers; read your
   submission's OpenReview timeline (the 2027 Resource track states there is none).
 - Where a track page, the policy page, and an OpenReview announcement disagree, treat
   the newest chair communication as controlling and record the conflict in your notes.

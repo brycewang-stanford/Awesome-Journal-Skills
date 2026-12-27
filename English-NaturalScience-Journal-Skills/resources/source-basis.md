@@ -1,13 +1,13 @@
 # Source Basis and Official-Check Notes
 
-This pack encodes journal-fit and house-style heuristics for 100 mainstream
+This pack encodes journal-fit and house-style heuristics for 154 mainstream
 English-language **natural-science, clinical/medical, physical, and formal-science**
-journals -- the "other 100" complementing the sibling econ/finance/management
+journals, complementing the sibling econ/finance/management
 bundle `English-SocialScience-Journal-Skills`. It is a positioning and
 re-framing aid, **not** a static substitute for any journal's live author
 instructions.
 
-For per-journal starting queries, use `official-source-map.md` in this directory.
+For each journal's official page and how it was last read, use `official-source-map.md` in this directory.
 
 ## Roadmap and reference lists consulted while building this expansion
 
@@ -58,18 +58,17 @@ current author-instructions page or submission system:
 
 ## What each profile deliberately does NOT assert
 
-To stay correct over time, every profile **omits volatile facts** and defers them
-to the official-submission checklist instead of stating a number:
-
 - No impact factors, CiteScores, acceptance rates, or "ranked #N" claims.
-- No ISSNs, exact word/figure limits, APC amounts, or editor names.
+- Word/figure limits, fees and policies are volatile. Since the check of 2026-12-27
+  many profiles state them, with the source and its date; treat them as dated notes
+  and re-check them on the live page.
 - No fabricated citations (literatures are referred to generically).
 
 Stable, widely documented facts (discipline; society/publisher; permanent
 structural features such as the PRL length limit, Cell STAR Methods, the Nature
 reporting summary / extended data system, the eLife Reviewed-Preprint model, PNAS
-Direct Submission, the largely-invited nature of Chemical Reviews / Reviews of
-Modern Physics / Accounts of Chemical Research / CA / Trends in Cognitive Sciences,
+Direct Submission, the largely-invited nature of Chemical Reviews /
+Accounts of Chemical Research / CA / Trends in Cognitive Sciences,
 and CONSORT/trial-registration expectations at major medical journals) are used
 where they help fit.
 

@@ -1,13 +1,13 @@
 ---
 name: journal-of-macro-quality-research
-description: Use when targeting 《宏观质量研究》(Journal of Macro-quality Research — 教育部主管、武汉大学主办、武大质量发展战略研究院编辑出版的 CSSCI 期刊) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's quality-economics framing, house-style, official-submission-check (hgzlyj.whu.edu.cn), and desk-reject heuristics.
+description: Use when targeting 《宏观质量研究》(Journal of Macro-quality Research — 教育部主管、武汉大学主办、武大质量发展战略研究院编辑出版的 CSSCI 双月刊) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's quality-economics framing, house-style, official-submission-check (hgly.cbpt.cnki.net), and desk-reject heuristics.
 ---
 
 # 《宏观质量研究》投稿（journal-of-macro-quality-research）
 
 ## 期刊定位
 
-《宏观质量研究》由**教育部**主管、**武汉大学**主办、**武汉大学质量发展战略研究院**编辑出版（CSSCI 来源期刊、RCCSE 与 AMI 来源期刊；ISSN 2095-607X，CN 42-1848/C）。聚焦宏观质量、质量强国与质量经济研究——质量测度、质量治理、标准化、产品/服务质量、监管治理、产业升级与消费者福利。本刊以**质量经济学与质量管理学科**为定位，强调测度透明与可复现，区别于一般宏观预测刊。
+《宏观质量研究》由**教育部**主管、**武汉大学**主办、**武汉大学质量发展战略研究院**编辑出版，**双月刊**，2013 年 6 月创刊（CSSCI 来源期刊、RCCSE 核心期刊、AMI 核心期刊；ISSN 2095-607X，CN 42-1848/C）。聚焦宏观质量、质量强国与质量经济研究——质量测度、质量治理、标准化、产品/服务质量、监管治理、产业升级与消费者福利。本刊以**质量经济学与质量管理学科**为定位，强调测度透明与可复现，区别于一般宏观预测刊。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -18,13 +18,16 @@ description: Use when targeting 《宏观质量研究》(Journal of Macro-qualit
 - 需要把一篇通用中文经管稿改写成《宏观质量研究》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，未注明者除外；以官网最新《投稿须知》为准）
 
 - **主管/主办/编辑出版**：教育部主管、武汉大学主办、武汉大学质量发展战略研究院编辑出版；质量经济与质量管理类学术期刊。
-- **刊号/收录**：ISSN 2095-607X；CN 42-1848/C；CSSCI 来源、RCCSE 核心、AMI 来源期刊。
-- **审稿周期**：审稿时间约 **1–3 个月**（以官网最新公示为准）。
-- **官网/投稿**：编辑部官网 **hgzlyj.whu.edu.cn**（投稿系统/邮箱以官网最新入口为准）。
-- **刊期/摘要/关键词/费用**：刊期（季刊或双月刊，来源不一）、摘要字数、关键词数与费用政策以官网最新《投稿须知》为准（**待核实**）。
+- **刊号/收录**：ISSN 2095-607X；CN 42-1848/C；编辑部官网公布入选 CSSCI 来源期刊；知网期刊站稿约列为 CSSCI 来源期刊、武汉大学核心期刊（RCCSE）与 AMI 来源期刊；武大质量院 2025-08-13 另公布入选 CSSCI（2025—2026）来源期刊，并称 2023 年入选 AMI 核心期刊（[原文](https://www.iqds.whu.edu.cn/info/1444/135265.htm)）。
+- **刊期**：**双月刊**，1、3、5、7、9、11 月出版（2020 年起由季刊改为双月刊，见[改版寄语](https://www.iqds.whu.edu.cn/info/1260/21011.htm)；2013 年征稿启事和编辑部旧站的“季刊”已过时）。
+- **官网/投稿**：现行网站与投稿系统是 **https://hgly.cbpt.cnki.net/** （稿约列明）；工作邮箱 hgzlyj@126.com、电话 027-68756635。编辑部旧站 hgzlyj.whu.edu.cn 仍可打开，但内容陈旧，其“我要投稿”也指向上述系统，不要以旧站内容为准。
+- **匿名**：2013 年征稿启事要求匿名审稿，作者信息全部列于独立首页，正文隐去相关信息。
+- **篇幅/摘要/关键词**：现行投稿指南未写数字要求；可读到的官方数字只有 2013 年征稿启事（6000 字为宜、一般不超过 8000 字；中文提要约 300 字；关键词 3–5 个），年代久远，投稿前向编辑部确认。
+- **参考文献**：文中用“（作者，年份）”；文末中文在前、外文在后，各按姓氏字母排序；中文参考文献须**同时附英文翻译**，作者拼音不缩写。
+- **审稿周期与费用**：现行投稿指南未写，**未核实**。
 
 ## 选题偏好
 
@@ -34,9 +37,9 @@ description: Use when targeting 《宏观质量研究》(Journal of Macro-qualit
 
 ## 方法与证据
 
-- 宏观计量、预测、投入产出、CGE、指数构建、质量/效率/生产率测度是主线
-- 模型设定、参数校准、平稳性/协整、样本外预测或敏感性分析要完整
-- 因果不是唯一标准，但测度透明和可复现是底线
+- 质量测度与指数构建、微观计量与政策评估、案例研究都有刊发（2026 年第 5 期含准自然实验、文本分析和双案例研究）
+- 宏观或预测模型稿的设定、参数校准、平稳性/协整、样本外预测或敏感性分析要完整
+- 测度稿不必做因果识别，但测度透明和可复现是底线；政策评估稿须交代识别策略
 
 ## 结构与写作
 
@@ -46,8 +49,8 @@ description: Use when targeting 《宏观质量研究》(Journal of Macro-qualit
 
 ## 路由防误投
 
-- 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《宏观质量研究》 作为首选。
-- 相近 profile 先比较：`journal-of-international-trade`（《国际贸易问题》） / `journal-of-jiangxi-university-of-finance-and-economics`（《江西财经大学学报》） / `journal-of-management`（《管理学刊》） / `journal-of-management-sciences-china`（《管理科学学报》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“综合经济”通道；只有当稿件以质量（产品、服务、教育、治理或发展质量）为核心问题，且经济学或管理学机制成立时，才把 《宏观质量研究》 作为首选。
+- 相近 profile 先比较：`macroeconomics`（《宏观经济研究》） / `journal-of-quantitative-technological-economics`（《数量经济技术经济研究》） / `industrial-economics-research`（《产业经济研究》） / `china-soft-science`（《中国软科学》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -55,8 +58,9 @@ description: Use when targeting 《宏观质量研究》(Journal of Macro-qualit
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
 - 核对数据来源、质量测度口径、图表单位和投稿模板
 - 确认是否需要附录、公式推导、指数权重或数据说明
-- 检索“《宏观质量研究》 投稿须知 / 征稿简则 / 作者指南”，以官网 hgzlyj.whu.edu.cn 最新页面为准；不要沿用二手代投网站格式
-- 核对刊期、摘要字数、关键词数、是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或费用声明（上面数值可能随官网更新而变化）
+- 官方投稿指南（稿约、投稿系统与参考文献体例）：https://hgly.cbpt.cnki.net/portal/journal/portal/client/news/hgly_273ac2b1-0436-4501-a214-7a59581378aa （2026-12-27 直接读取）；另有参考文献与附录体例页：https://hgly.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v （2026-12-27 直接读取）；2013 年征稿启事：https://www.iqds.whu.edu.cn/info/1114/7101.htm 。
+- 上述投稿指南未写字数、摘要、审稿周期和费用，因此**这几项的现行要求未核实**，投稿前用上列邮箱或电话向编辑部确认。
+- 2026 年第 5 期刊有“区域公用品牌案例”“中国企业质量案例”专栏征文启事，案例稿投稿前查当期启事。
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检

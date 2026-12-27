@@ -7,7 +7,7 @@ description: Use when targeting Journal of Economic Geography (JoEG) or deciding
 
 ## Journal positioning
 
-The Journal of Economic Geography sits at the intersection of economics and geography, publishing work on the spatial organization of economic activity: agglomeration, clusters, location, trade geography, and regional development. It is genuinely interdisciplinary — read and authored by both economists and economic geographers — so it spans formal spatial-economics modeling and more institutional, qualitative geography. What wins here is a paper that advances understanding of where economic activity happens and why, and that engages both traditions rather than ignoring one. The readership is spatial economists, regional scientists, and economic geographers.
+The Journal of Economic Geography sits at the intersection of economics and geography, publishing work on the spatial organization of economic activity: agglomeration, clusters, location, trade geography, and regional development. It is genuinely interdisciplinary — read and authored by both economists and economic geographers — so it spans formal spatial-economics modeling and more institutional, qualitative geography. Its Editors and Editorial Board are drawn equally from the two disciplines, and each submission now goes to either an Economics or a Geography section. What wins here is a paper that advances understanding of where economic activity happens and why, and that stays legible to the other tradition. The readership is spatial economists, regional scientists, and economic geographers.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Oxford University Press / journal site and the submission system.
 
@@ -24,7 +24,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Location of firms and workers, economic-geography models of trade, and the spatial structure of economies.
 - Regional and urban development, regional inequality, and the geography of growth.
 - Migration, labor mobility, and spatial sorting; institutional and evolutionary economic geography.
-- Both quantitative spatial economics and rigorous qualitative / institutional geography are in scope.
+- Quantitative, qualitative, and conceptual work are all in scope.
 
 ## Method & evidence bar
 
@@ -37,14 +37,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction should state the spatial / geographic question, the approach, and what the paper adds to understanding the geography of economic activity.
 - Frame the contribution so it speaks to both economists and economic geographers; engage both literatures explicitly.
-- Use an abstract and (where applicable) JEL/keyword codes; relegate robustness, derivations, and secondary results to an appendix.
+- Use a very short abstract, keywords, and JEL codes; relegate robustness, derivations, and secondary results to an appendix.
 - Maps and spatial exhibits should be clear and well-constructed; magnitudes and spatial patterns should be legible.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Economic Geography submission guidelines / instructions to authors" and follow the current OUP version.
-- Re-check word/figure limits, abstract and JEL/keyword requirements, reference style, anonymization expectations, and disclosure.
+- Official author guidelines: https://academic.oup.com/joeg/pages/General_Instructions (verified 2026-12-27 in the depth pack's source map, from the archive snapshot of 2026-02-10 plus search renderings of the current page; OUP blocks automated reads).
+- Verified essentials, as of that date:
+  - Authors choose the Economics or the Geography section. The Economics section charges a non-refundable US$75 fee; no fee for the Geography section was seen. Clearly economics work sent to Geography will be rejected. Both points come from renderings of the current page, so confirm them in the portal.
+  - Double-anonymous review. Standard articles should be no more than 8,000 words excluding references; longer ones may be asked to cut or move material online before review. Emerging Voices papers must not exceed 5,000 words (excluding references, tables, and figures) or 4 tables or figures.
+  - Abstract at most 100 words, then four keywords and JEL codes.
+  - Funding, conflicts of interest, and the submitting author's ORCID iD are entered at submission; data and code sharing is strongly encouraged, not required.
+- For the full workflow install `journal-of-economic-geography-skills`.
+- Re-check the section choice and fee, word limits, abstract and JEL/keyword requirements, reference style, anonymization, and disclosure.
 - Re-check the current data and code availability policy and any spatial-data / mapping requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -60,7 +66,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - A non-spatial economics paper with geography added only as a label.
 - A quantitative spatial paper that ignores spatial confounding, sorting, or proper spatial inference.
-- A paper that engages only one tradition (pure econ or pure geography) when the venue expects both.
+- A paper sent to the wrong section, or one that gives readers from the other discipline no reason to care.
 - Descriptive regional analysis with no clear contribution to the geography of economic activity.
 
 ## Re-routing decision

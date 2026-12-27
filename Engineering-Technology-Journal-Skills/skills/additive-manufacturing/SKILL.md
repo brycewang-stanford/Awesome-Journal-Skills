@@ -67,8 +67,12 @@ Manufacturing Guide for Authors.
 
 ## Structure & house style
 
-- Standard full-length research-article structure; Additive Manufacturing publishes
-  archival articles — re-check article types on the live guide.
+- Full-length research articles, tutorial-style Methods Papers, and a shorter Perspective
+  type. **Traditional review papers are not considered as of 1 January 2026**; the journal
+  invites Perspectives instead. Multi-part papers are not accepted; each submission must
+  stand alone.
+- Titles and abstracts follow ISO/ASTM 52900 terminology; define trade or non-standard
+  terms in the introduction.
 - The introduction motivates the AM-science gap (process physics, structure control,
   qualification), not a generic application; the discussion makes the
   process–structure–property argument explicit.
@@ -84,11 +88,23 @@ Manufacturing Guide for Authors.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Elsevier anchors, then
   cite the current Additive Manufacturing Guide for Authors page you checked.
-- Search the live site for "Additive Manufacturing journal guide for authors" and
-  follow the current Elsevier/Editorial Manager version.
+- Official author guidelines: https://www.sciencedirect.com/journal/additive-manufacturing/publish/guide-for-authors
+  (publisher refused automated reads on 2026-12-27; facts below come from the search
+  rendering of that page, 2026-12-27 and the archive snapshot of 2024-01-09).
+- Verified essentials (confirm on the live page before relying on a number):
+  - Current rendering: full-length article 5,000-13,000 words; Perspective up to 5,000
+    words in the main body and up to 50 references; abstract up to 250 words;
+    highlights encouraged (3-5 bullets, 85 characters each); graphical abstract optional;
+    single-anonymized review. No length limit for Methods Papers was found.
+  - Snapshot only: the word range covers the entire manuscript including references and
+    captions; longer papers need an editor's approval.
+  - Snapshot only: machine-learning papers follow separate ML guidelines; posting a
+    preprint before submission is strongly discouraged, but posting one afterwards is
+    allowed.
+  - Snapshot only: disclose any earlier rejection elsewhere and include that
+    correspondence with the cover letter.
 - Re-check article types, length/figure expectations, and the data-availability policy
   for process, monitoring, and characterization data.
-- Confirm highlights, graphical-abstract, and any structured-abstract requirement.
 - Re-check competing-interests, funding, author-contribution (CRediT), and AI-use
   disclosure requirements.
 - If the live official instructions conflict with this skill, the official

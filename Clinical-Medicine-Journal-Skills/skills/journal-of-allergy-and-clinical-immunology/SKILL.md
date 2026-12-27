@@ -28,7 +28,7 @@ The Journal of Allergy and Clinical Immunology (JACI) is the flagship journal of
 ## Method & evidence bar
 
 - Clinical studies must be adequately powered with prespecified, patient-centered endpoints; biomarker/endotype endpoints need validation and justification.
-- The applicable reporting guideline must be followed and its checklist supplied: CONSORT for trials, STROBE for observational studies, PRISMA for systematic reviews, STARD for diagnostic studies.
+- Randomized trials must be submitted with the CONSORT checklist and flow diagram; the journal encourages (rather than mandates) STROBE for observational studies, PRISMA for meta-analyses, and STARD for diagnostic studies.
 - Interventional and immunotherapy trials require prospective registration; the registration number and protocol/statistical-analysis plan are expected.
 - Mechanistic/translational claims need rigorous controls, adequate replication, and validation in human samples or disease-relevant models, with appropriate immune-assay rigor (gating, isotype controls, quantification).
 - Diagnostic and biomarker claims (e.g., allergy tests, endotype markers) require an independent validation cohort and an accepted reference standard.
@@ -36,7 +36,7 @@ The Journal of Allergy and Clinical Immunology (JACI) is the flagship journal of
 
 ## Structure & house style
 
-- AAAAI/Elsevier format with a structured abstract and a concise clinical-implication/capsule summary where required; re-check current article types and limits on the live guide.
+- AAAAI/Elsevier format with a structured abstract, a Clinical Implications statement (or Key Messages for mechanistic papers), and a separate capsule summary; re-check current article types and limits on the live guide.
 - The introduction frames a focused allergy/immunology question and its mechanistic or clinical importance; the discussion states the practice or mechanistic implication plainly.
 - Figures must include the controls, replication, and quantification supporting each immunologic claim; CONSORT/STROBE/PRISMA flow diagrams are expected where applicable.
 - Supplements carry the protocol, full immunologic methods and reagent details, and additional cohorts/analyses.
@@ -44,7 +44,10 @@ The Journal of Allergy and Clinical Immunology (JACI) is the flagship journal of
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and AAAAI anchors, then cite the current JACI page you checked.
-- Search the live site for "Journal of Allergy and Clinical Immunology guide for authors" and follow the current AAAAI/Elsevier version.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-allergy-and-clinical-immunology/publish/guide-for-authors (read 2026-12-27 in the archive snapshot of 2026-03-24; re-check the live page for later changes).
+- Verified essentials, as of that snapshot. Original Article: 3500 words excluding abstract, legends, and references; structured abstract up to 250 words; at most 8 tables/figures; Clinical Implications (up to 30 words) or Key Messages; capsule summary up to 35 words. Initial submission may be a single free-format file.
+- Animal-model studies are of interest only if they give a new conceptual advance that would be very difficult, impractical, or unethical to obtain in humans, and the cover letter must say how. Mouse airway responsiveness by the Penh method must be confirmed invasively.
+- Tobacco-industry-funded work is not considered. Trials must be registered at or before enrolment, with the number at the end of the abstract; generative-AI use must be declared. The guide read does not state the review model.
 - Re-check article types, word/figure limits, structured-abstract and capsule-summary format, and statistical/immune-assay reporting requirements.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/STARD), data-sharing statement, and protocol/SAP submission.
 - Re-check IRB/ethics and consent, animal-use approval where relevant, ICMJE authorship and conflict-of-interest disclosure, funding, and AI-use disclosure.

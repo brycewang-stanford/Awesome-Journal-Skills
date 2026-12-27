@@ -8,13 +8,13 @@
 | At a glance | |
 |---|---|
 | **Field** | Management (review journal) |
-| **Publisher** | Routledge (Taylor & Francis), for the Academy of Management |
+| **Publisher** | Academy of Management |
 | **Founded** | 2007 |
 | **ISSN** | 1941-6520 (print) · 1941-6067 (online) |
-| **Frequency** | Semiannual |
-| **Standing** | SSCI |
+| **Frequency** | Semiannual (January, July) |
+| **Standing** | SSCI · FT50 (added April 2026) |
 | **Official** | [journals.aom.org](https://journals.aom.org/journal/annals) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`academy-of-management-annals`](../English-SocialScience-Journal-Skills/skills/academy-of-management-annals/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

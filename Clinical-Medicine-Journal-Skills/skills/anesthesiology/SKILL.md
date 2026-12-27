@@ -61,9 +61,10 @@ submitting, re-check the live Anesthesiology author instructions.
 
 ## Structure & house style
 
-- ASA format with a structured abstract and an editor's/clinical-context or "what we know /
-  what this adds" statement; re-check current article types (Clinical Science, Perioperative
-  Medicine, etc.) and limits on the live guide.
+- ASA format with a structured abstract; the 35-word summary statement is asked only of Review
+  Articles, Clinical Focus Reviews, and Special Articles. Original Investigations are submitted
+  under Perioperative Medicine, Critical Care Medicine, Pain Medicine, or Education; re-check
+  current article types and limits on the live guide.
 - The introduction frames the perioperative or mechanistic gap; the discussion states the
   perioperative-care implication and bounds overreach.
 - A CONSORT/STROBE/PRISMA flow diagram is expected for the relevant design; animal work
@@ -76,9 +77,18 @@ submitting, re-check the live Anesthesiology author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and ASA anchors,
   then cite the current Anesthesiology page you checked.
-- Search the live site for "Anesthesiology ASA instructions for authors" and follow the
-  current version.
-- Re-check article types, abstract and clinical-context format, and word/figure/reference limits.
+- Official author guidelines: https://journals.lww.com/anesthesiology/pages/instructionsforauthors.aspx
+  (live page not opened; read in an archive snapshot of 2025-03-16). The former ASA site,
+  pubs.asahq.org/anesthesiology, redirects to this Wolters Kluwer platform (checked 2026-12-27).
+- Verified essentials, as of that snapshot:
+  - Original Investigation: 1,500-4,000 words, up to 50 references, Introduction plus Discussion
+    up to 2,000 words; structured abstract of up to 300 words (Background, Methods, Results, Conclusions).
+  - Observational studies must include one of four prescribed Methods sentences saying when the
+    data analysis and statistical plan was written relative to data access.
+  - Meta-analyses, reviews, and Special Articles need an approved presubmission inquiry; case
+    reports and case series are not published.
+  - Subscription journal with optional open access (APC on acceptance).
+- Re-check article types, abstract format, and word/figure/reference limits.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/ARRIVE),
   data/code-availability, and protocol/SAP submission with prespecified analysis.
 - Re-check IRB/ethics and consent, animal-care/IACUC approval, ICMJE authorship and

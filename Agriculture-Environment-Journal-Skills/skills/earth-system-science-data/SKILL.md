@@ -7,7 +7,7 @@ description: Use when targeting Earth System Science Data (ESSD) or deciding whe
 
 ## Journal positioning
 
-Earth System Science Data (ESSD) is the Copernicus / European Geosciences Union venue for
+Earth System Science Data (ESSD), published by Copernicus Publications, is a venue for
 **data papers**: peer-reviewed articles whose primary product is an original, high-quality,
 openly deposited dataset of lasting value to earth-system science. The defining expectation
 is not a new scientific conclusion but a **reusable dataset**: the manuscript documents how
@@ -63,7 +63,9 @@ author instructions and data policy.
 ## Structure & house style
 
 - Copernicus data-paper format; the manuscript and the deposited dataset are reviewed
-  together — re-check current article types and structure on the live guide.
+  together. ESSD also takes data review articles, ESSD Visions and brief communications. For
+  a review, consulting an editor before submission is strongly recommended; for a Visions piece,
+  contact the chief editors first.
 - The text must describe data generation and documentation, not advance a scientific
   hypothesis; interpretation belongs in a companion analysis paper elsewhere.
 - A prominent **data availability statement** must give the repository, DOI, version, and
@@ -78,8 +80,18 @@ author instructions and data policy.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the Copernicus/ESSD anchors, then
   cite the current ESSD page you checked.
-- Search the live site for "Earth System Science Data author guidelines" and follow the
-  current Copernicus version.
+- Official author guidelines: <https://www.earth-system-science-data.net/submission.html>; article types:
+  <https://www.earth-system-science-data.net/about/manuscript_types.html> (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Data description articles must include validation or a plausibility assessment; extensive analysis or
+    interpretation, and papers focused on methods or model development, are out of scope.
+  - Data go in a repository with persistent identifiers and an open license. Reviewers need anonymous access
+    at submission (a review link is accepted); the final abstract must carry the working dataset DOI.
+  - Public interactive review: after an editor's access check, the preprint is open for discussion for 5
+    weeks. Referee reports and replies are public, and a rejected preprint cannot be withdrawn.
+  - Required: data availability, author contribution and competing-interests sections, a short summary of at
+    most 500 characters, and disclosure of AI use. Charge: EUR 1,400 net per full-length article, with
+    waivers for corresponding authors in Research4Life countries.
 - Confirm the dataset is deposited in an **approved FAIR repository with a resolving DOI,
   version, and an open license**, and that the deposited files match the manuscript.
 - Re-check the data-paper structure, abstract/format expectations, and any required dataset

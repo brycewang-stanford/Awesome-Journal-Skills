@@ -72,9 +72,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://iclr.cc/
+- Official author guidelines, newest edition: https://iclr.cc/Conferences/2027/AuthorGuidelines (ICLR 2027, the 15th, San Francisco, April 26-30, 2027; read 2026-12-27). The paper deadline (September 25, 2026) has passed, and no ICLR 2028 page existed at that date.
+- Verified for ICLR 2027 only:
+  - Main text at most 9 pages at submission, 10 for the discussion phase and camera-ready; references and appendices are unlimited.
+  - Double-blind on OpenReview with public reviews and discussion; a submission withdrawn after the paper deadline stays visible and is de-anonymized.
+  - A mandatory AI use statement in the paper, outside the page limit.
+  - At most 20 papers per author, plus reciprocal-reviewing duties that can lead to desk rejection.
+- For the full workflow install `iclr-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview and the current-year official author guide.
+- Confirm the review workflow and portal: ICLR 2027 uses OpenReview; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

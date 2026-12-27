@@ -5,13 +5,14 @@ description: Use when ICCV reviews arrive and the one-page rebuttal must be draf
 
 # ICCV Author Response
 
-In the 2025 cycle (verified 2026-07-08), reviews reached authors on May 9 and the
-rebuttal closed May 16: seven days to answer every reviewer in **one page**, using
-the rebuttal template from the official author kit. Decisions followed in late
-June with no further author input. This skill turns that week into a production
-schedule and the page into an argument budget.
+For **ICCV 2027**, reviews are released on **May 5** and the rebuttal period runs **May 5-12,
+2027 (AoE)**, with final decisions on June 9 (Dates page, checked 2026-12-27). The 2027
+rebuttal *format* is not published yet. In ICCV 2025 authors had seven days (reviews May 9,
+rebuttal due May 16) to answer every reviewer in **one page**, using the rebuttal template
+from the official author kit. This skill turns that week into a production schedule and the
+page into an argument budget.
 
-## Constraints that define the genre
+## Constraints that define the genre (ICCV 2025 rules; confirm for 2027)
 
 - One page, official template, PDF. Over-length or reformatted responses are
   disregarded at CVF venues — squeezing margins is the same as writing nothing.
@@ -69,8 +70,8 @@ baseline 39.8 mIoU (3 seeds, std 0.2).
 \noindent\textbf{[R1] ``No occlusion analysis.''} Sec.~5.3 and Fig.~6 report
 exactly this; we will make the pointer explicit in the caption.
 
-\noindent\textbf{[R4] Concurrent work X (arXiv, Feb).} Posted three weeks before
-the deadline; we will cite as concurrent. Mechanism differs: X re-ranks
+\noindent\textbf{[R4] Contemporaneous work X (arXiv, Feb 2027).} Online after the
+January 11, 2027 cutoff in the ICCV 2027 call; we will cite it as contemporaneous. Mechanism differs: X re-ranks
 proposals, we modify the matching cost (no proposal stage).
 ```
 
@@ -107,7 +108,8 @@ vanishes from the paper is remembered by exactly the people who requested it.
 
 ## Reverify each cycle
 
-- Rebuttal existence, exact window, and page cap for 2027 — 待核实 until posted.
+- The ICCV 2027 rebuttal length, template and link rules — 待核实 until the Author
+  Guidelines are posted (the window, May 5-12 AoE, is published).
 - Template location in the current author kit.
 - Whether any interactive discussion with reviewers exists (2025 was one PDF, no
   back-and-forth).

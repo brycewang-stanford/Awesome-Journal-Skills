@@ -8,13 +8,13 @@
 | At a glance | |
 |---|---|
 | **Field** | Information systems |
-| **Publisher** | Taylor & Francis (Routledge) |
+| **Publisher** | Taylor & Francis |
 | **Founded** | 1984 |
 | **ISSN** | 0742-1222 (print) · 1557-928X (online) |
 | **Frequency** | Quarterly |
 | **Standing** | FT50 |
 | **Official** | [tandfonline.com](https://www.tandfonline.com/journals/mmis20) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-management-information-systems`](../English-SocialScience-Journal-Skills/skills/journal-of-management-information-systems/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

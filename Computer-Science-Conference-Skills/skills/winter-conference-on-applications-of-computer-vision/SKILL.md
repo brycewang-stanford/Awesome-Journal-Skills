@@ -47,7 +47,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What WACV is.** The **IEEE/CVF Winter Conference on Applications of Computer Vision** — **applications-forward**, held in **winter**, often with distinct Applications and Algorithms tracks.
+- **What WACV is.** The **IEEE/CVF Winter Conference on Applications of Computer Vision** — **applications-forward**, held in **winter**, with separate Applications and Algorithms tracks, joined in 2027 by an Evaluations & Datasets track.
 - **vs ACCV.** ACCV is a **regional (Asia-Pacific)** general-vision venue; choose WACV for applied/deployment-oriented contributions.
 - **vs CVPR/ICCV/ECCV.** Same IEEE/CVF family as CVPR/ICCV; WACV rewards applied robustness and real-world systems rather than only headline novelty.
 
@@ -75,9 +75,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://wacv.thecvf.com/
+- Official author guidelines, newest edition: https://wacv.thecvf.com/Conferences/2027/AuthorGuides (WACV 2027, Florida, January 4-8, 2027; rules verified 2026-12-27 in the WACV depth pack's source map). Both 2027 rounds are decided and no WACV 2028 page was published.
+- Verified for WACV 2027 only:
+  - At most 8 pages including figures and tables; extra pages for cited references only. Overlength, off-template, or non-anonymous papers are rejected without review.
+  - Two rounds: Round 1 ends in accept, revise and resubmit, or reject; a Round 1 reject may not return in Round 2. A revised paper needs a one-page rebuttal, and new Round 2 papers get none.
+  - The optional supplement was due two days after the paper and may not add new datasets or an improved method.
+  - Each accepted paper needs an in-person author registration.
+- For the full workflow install `wacv-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current CVF/ECCV/CMT/OpenReview author kit and anonymity policy.
+- Confirm the review workflow and portal: WACV 2027 used OpenReview, with a separate group per round, and double-blind review.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

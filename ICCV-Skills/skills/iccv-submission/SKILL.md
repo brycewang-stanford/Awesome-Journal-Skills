@@ -1,51 +1,64 @@
 ---
 name: iccv-submission
-description: Use when auditing an ICCV submission in the weeks before the early-March deadline, covering OpenReview registration and profile completeness, the single same-day paper-plus-supplement upload, the 8-page inclusive format, the 25-submissions-per-author cap, every-author reviewer enrollment, anonymity and media-embargo rules, and desk-reject triage.
+description: Use when auditing an ICCV submission in the weeks before the early-March deadline, covering OpenReview enrollment and profile completeness, the paper deadline and the separate supplement deadline a week later, the page-limit and author-kit check, the per-author submission limit, reviewer service, anonymity and media-embargo rules, and desk-reject triage.
 ---
 
 # ICCV Submission
 
-This is the pre-flight audit for an ICCV upload. Anchors are the ICCV 2025 cycle
-(registration March 3; paper **and** supplementary material March 7, 2025, 11:59pm
-HST; verified via official-page renderings on 2026-07-08). The 2027 cycle had
-published no instructions at check time — re-read the live Author Guidelines,
-Dates, and Submission Checklist pages before acting on any number below.
+This is the pre-flight audit for an ICCV upload. The **ICCV 2027** Call for Papers is
+live (checked 2026-12-27) and fixes the dates; the ICCV 2027 **Author Guidelines are not
+yet available**, so format, anonymity and rebuttal rules below are ICCV 2025's and are
+labelled so. Re-read https://iccv.thecvf.com/Conferences/2027/AuthorGuidelines before
+acting on any of those.
 
-## One upload event, not two
+## ICCV 2027: three dates, all Anywhere on Earth
 
-ICCV 2025 deliberately merged what its CVF siblings stagger: the main paper and
-the supplementary archive were due together. The consequences for your audit:
+| Step | ICCV 2027 deadline |
+|---|---|
+| Paper enrollment (fixed, no extension) | **March 4, 2027 AoE** |
+| Paper submission (fixed, no extension) | **March 11, 2027 AoE** |
+| Supplementary materials | **March 18, 2027 AoE** |
 
-- The supplement must pass the same review-readiness bar as the paper *on the same
-  night* — schedule its freeze for the same internal deadline.
-- There is no post-deadline week to render videos, scrub code, or fix a corrupt
-  zip. A supplement that fails to upload is simply absent from review.
-- Registration (title, abstract, author list, complete OpenReview profiles for
-  everyone) closes days earlier. After it, you cannot add authors casually — the
-  list you register is the list you defend.
+The consequences for your audit:
+
+- **No enrollment, no submission.** Treat March 4 as the day the title, abstract and
+  author list are settled. In ICCV 2025 no author could be added or removed after the
+  equivalent date; the 2027 wording is not published yet, so assume the same.
+- **Profiles take time.** Every co-author needs an up-to-date OpenReview profile. A new
+  profile without an institutional email is moderated, which can take **up to two weeks**:
+  create it by mid-February, not on March 4.
+- **The supplement has its own week again** (ICCV 2025 had one shared deadline). Use it to
+  finish the archive, not to move decision-critical content out of the paper: reviewers
+  judge the PDF you froze on March 11.
+- **Dual-submission window:** no substantially similar paper under submission to another
+  conference or workshop from March 11 to June 9, 2027 AoE. ICCV 2025 also covered journals and
+  the IEEE policy linked from the 2027 call covers any refereed publication, so do not leave the
+  paper under journal review either.
 
 ## The three caps to check mechanically
 
-| Cap | 2025 value | Consequence of violation |
-|---|---|---|
-| Page budget | 8 pages including figures and tables; extra pages for cited references only | Rejected without review |
-| Per-author submissions | 25 registered papers per author | Excess submissions desk-rejected by the PCs |
-| Rebuttal (later) | One page, official template | Longer responses not read — plan evidence density now |
+| Cap | ICCV 2025 value | ICCV 2027 status (2026-12-27) | Consequence of violation (2025) |
+|---|---|---|---|
+| Page budget | 8 pages including figures and tables; extra pages for cited references only | Not published yet | Rejected without review |
+| Per-author submissions | 25 registered papers per author | "May be restricted"; details promised by February 1, 2027 | Excess submissions desk-rejected by the PCs |
+| Rebuttal (later) | One page, official template | Window published (May 5-12, 2027 AoE); length and format not | Longer responses not read — plan evidence density now |
 
-The 25-paper cap sounds unreachable until a big-lab PI's name is on thirty
-submissions; confirm every senior coauthor's count *before* registration day.
+Re-check the submission limit in the first week of February 2027: it may be lower than 25.
+Confirm every senior coauthor's count *before* enrollment day.
 
 ## Reviewer enrollment is part of this form
 
-Submitting to ICCV 2025 enrolled **every author** as a reviewer unless they held
-another conference role or were exempted as new to / outside the vision community.
-Enforcement was real: the 2025 PCs desk-rejected 29 papers because 25 of their
-authors reviewed irresponsibly (one-sentence reviews, LLM-generated reviews,
+By submitting to **ICCV 2027**, all authors commit to serve as reviewers, area chairs or
+senior area chairs **when invited by the program chairs**; exemptions are for truly
+exceptional circumstances, disclosed in advance and approved by the chairs. (ICCV 2025
+enrolled every author unless they held another role or were new to / outside the vision
+community.) The 2027 penalties are not published yet, but 2025 enforcement was
+real: the 2025 PCs desk-rejected 29 papers because 25 of their authors reviewed irresponsibly (one-sentence reviews, LLM-generated reviews,
 reviews ignoring most of the paper), including 12 papers that would otherwise have
 been accepted. Your submission audit therefore includes a people audit: which
-coauthors will carry review load in March–May, and who checks their drafts.
+coauthors will carry review load between March 11 and May 5, 2027, and who checks their drafts.
 
-## Anonymity, ICCV wording
+## Anonymity (ICCV 2025 wording; the 2027 guidelines are pending)
 
 - Double-blind throughout paper and supplement: no author names, affiliations,
   acknowledgements, grant numbers, or identifying dataset paths.
@@ -60,6 +73,22 @@ coauthors will carry review load in March–May, and who checks their drafts.
 - GitHub documents are not publications under the dual-submission policy — a
   public repo does not make your work "previously published," and equally does not
   license a substantially similar manuscript under review elsewhere.
+
+## AI-generated content (IEEE policy linked from the ICCV 2027 call)
+
+The call has no author-side LLM rule of its own yet, but it links the
+[IEEE submission policies](https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/):
+AI-generated text, figures, images or code must be disclosed in the acknowledgments, naming the
+system, the sections concerned and the level of use. For editing and grammar help, disclosure is
+recommended rather than required. Acknowledgements are normally left out of a double-blind PDF,
+so keep any disclosure free of identifying detail and check the 2027 Author Guidelines for where
+it goes. ICCV 2025 added that citations of non-existent material lead to rejection.
+
+## Contemporaneous work (ICCV 2027 call)
+
+Papers that appeared online **on or after January 11, 2027** generally count as
+contemporaneous: you need not compare to them. Anything that influenced your submission is
+prior work whatever its date and must be cited (`iccv-related-work`).
 
 ## Mechanical sweep, deadline week
 
@@ -79,23 +108,24 @@ appeal a desk reject.
 ## Form fields that bite at midnight
 
 OpenReview fields deserve a dry run a full day early. The abstract you registered
-on registration day drives reviewer bidding — if the paper's framing shifted since,
+on enrollment day drives reviewer assignment — if the paper's framing shifted since,
 update the field to match the PDF exactly. Subject areas route the paper to its
 reviewer pool: pick the areas whose reviewers you *want*, not every area the paper
 touches. Conflicts must be complete for all authors; a missing conflict discovered
-in May cannot be fixed. And the HST timezone (2025) is a gift only to teams who
-noticed it — put the *converted local time* in the calendar, with a two-hour pad.
+in May cannot be fixed. ICCV 2027 uses **AoE** (UTC-12), not the HST clock of 2025. The
+call gives no clock time, so read the minute off the OpenReview form when it opens, and put
+the *converted local time* in the calendar with a two-hour pad.
 
 ## Triage table for the final 48 hours
 
 | Finding | Action | Deadline sensitivity |
 |---|---|---|
-| A coauthor's OpenReview profile incomplete | That author completes it now; profiles were required at registration | Hard stop at registration day |
-| Page 9 has a caption tail or appendix line | Recut; only references may overflow | Hard stop at paper deadline |
-| Supplement references "Sec. F" that does not exist | Fix pointer or add section | Same night — no supplement week |
-| Repo link in a footnote | Replace with availability statement | Same night |
-| Senior coauthor at 26 registered papers | Withdraw one before the PCs choose for you | Registration day |
-| Abstract field ≠ PDF abstract | Paste PDF version into form | Same night |
+| A coauthor's OpenReview profile incomplete | That author completes it now; a new profile without an institutional email can take two weeks to clear | Hard stop at enrollment (March 4, 2027 AoE) |
+| Body runs past the page limit (8 in 2025; check the 2027 kit) | Recut; in 2025 only references could overflow | Hard stop at paper deadline (March 11, 2027 AoE) |
+| Supplement references "Sec. F" that does not exist | Add the section by March 18, 2027 AoE; the pointer itself freezes with the paper | Supplement deadline |
+| Repo link in a footnote | Replace with availability statement | Paper deadline |
+| Senior coauthor over the 2027 submission limit | Withdraw one before the PCs choose for you | Enrollment day |
+| Abstract field ≠ PDF abstract | Paste PDF version into form | Paper deadline |
 
 ## Withdrawal is also a form action
 
@@ -109,11 +139,12 @@ pipeline (`iccv-review-process`), so withdrawal timing can affect that option.
 
 ## Cycle-volatility ledger
 
-Reopen the current pages for: both deadline dates and their timezone; whether the
-unified paper+supplement deadline persists; the exemption wording for reviewer
-enrollment; the per-author cap; supplement size/format limits (unverified even for
-2025 — 待核实); and the Submission Checklist page the 2025 cycle published, which
-is the closest thing to an official version of this skill.
+Published for ICCV 2027: dates, time zone, OpenReview group, dual-submission window,
+reviewer commitment, contemporaneous-work date. Still open on 2026-12-27, so reopen the
+pages for: the Author Guidelines and author kit (page limit, template, anonymity, author
+LLM rule); the per-author limit (by February 1, 2027); supplement size/format limits
+(unverified even for 2025 — 待核实); reviewer-duty penalties; and whether a Submission
+Checklist page appears as it did in 2025.
 
 ## Automated preflight (run this first)
 
@@ -141,10 +172,10 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 [Submission verdict] go / go-with-fixes / no-go
-[Registration] profiles+authors+abstract locked by: <date>
-[Caps] pages OK / author-counts OK / template untouched
+[Enrollment] profiles+authors+abstract locked by: <date>
+[Caps] pages OK / author-counts OK / template untouched — against 2027 rules or 2025 fallback?
 [Anonymity] sweep hits: <none or list>
-[Supplement] frozen same-night: yes/no; pointers resolve: n/m
+[Supplement] ready by its own deadline: yes/no; pointers resolve: n/m
 [Duty exposure] reviewing coauthors identified: yes/no
 [Fix order] <blockers first, then risks>
 ```

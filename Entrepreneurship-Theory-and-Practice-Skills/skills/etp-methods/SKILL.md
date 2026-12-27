@@ -1,7 +1,6 @@
 ---
 name: etp-methods
-description: Use when designing or defending the research design for an Entrepreneurship Theory and Practice (ETP) manuscript — matching a method to an entrepreneurial question and handling the selection, survivorship, and process-observation problems unique to new ventures.
-Designs the study; it does not estimate it (etp-data-analysis) or frame the contribution (etp-contribution-framing).
+description: Use when designing or defending the research design for an Entrepreneurship Theory and Practice (ETP) manuscript — matching a method to an entrepreneurial question and handling the selection, survivorship, and process-observation problems unique to new ventures. Designs the study; it does not estimate it (etp-data-analysis) or frame the contribution (etp-contribution-framing).
 ---
 
 # Methods & Research Design (etp-methods)

@@ -39,10 +39,10 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in interaction
   design and the author can say why DIS reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-ieee-joint-conference-on-
-  digital-libraries` (JCDL), `conference-and-labs-of-the-evaluation-forum` (CLEF), `acm-
-  interactive-surfaces-and-spaces` (ISS), `international-symposium-on-research-in-attacks-
-  intrusions-and-defenses` (RAID). Break ties by contribution type, evidence shape, reviewer
+- Closest roster neighbors to compare before final routing: `acm-chi-conference-on-human-factors-in-computing-systems`
+  (CHI), `acm-conference-on-computer-supported-cooperative-work-and-social-computing`
+  (CSCW), `acm-international-conference-on-tangible-embedded-and-embodied-interaction` (TEI),
+  `acm-interactive-surfaces-and-spaces` (ISS). Break ties by contribution type, evidence shape, reviewer
   community, and the current official CFP from dis.acm.org.
 
 ## DIS-specific routing detail
@@ -69,9 +69,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://dis.acm.org/
+- Official call for papers: https://dis.acm.org/2027/call-for-papers/ (DIS 2027, Stockholm, June 28 - July 2, 2027; read 2026-12-27).
+- Verified for DIS 2027 only:
+  - Title, abstract, and author list due January 11, 2027; papers and pictorials due January 18, 2027 (AoE); notification March 19, 2027.
+  - Papers have no page limit: about 7,000-8,000 words is typical, and papers above 12,000 or below 4,000 words may be desk rejected. Single-column ACM template; double-column submissions are desk rejected. Pictorials are a separate track (12 pages at most, excluding references).
+  - Double-blind on PCS, routed to one of four subcommittees; desk rejection and a new assisted desk-reject step precede review. Nonexistent references mean desk rejection.
+  - Each submission must name authors for three review slots, and failing to volunteer may lead to desk rejection; teams new to SIGCHI venues can state that no author qualifies.
+  - Papers can be presented online or in person. Without ACM Open coverage the 2027 APC is USD 500 (ACM/SIG members) or 750 (non-members).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current ACM PCS/Precision Conference author guide and contribution-type policy.
+- Confirm the review workflow and portal: DIS 2027 uses PCS; authors name one or two contribution areas, which decide the subcommittee.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

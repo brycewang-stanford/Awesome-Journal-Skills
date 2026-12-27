@@ -7,20 +7,20 @@ description: Use when targeting European Symposium on Research in Computer Secur
 
 ## Conference positioning
 
-European Symposium on Research in Computer Security (ESORICS) is a top computer-science conference venue for European computer security research across privacy, systems, cryptography, and applications. It rewards a security paper suited to a broad European security audience. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+European Symposium on Research in Computer Security (ESORICS) is a top computer-science conference venue for computer security research across privacy, systems, cryptography, and applications. It rewards a security paper suited to a broad European security audience. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
 ## When to trigger
 
 - The author names ESORICS / European Symposium on Research in Computer Security as the target venue.
-- A manuscript in European computer security research across privacy needs a conference-fit read before being formatted or submitted.
+- A manuscript in computer security research needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
 - The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
-- Core fit: European computer security research across privacy, systems, cryptography, and applications.
+- Core fit: computer security research (from any region; the venue is European, the topic need not be) across privacy, systems, cryptography, and applications.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ESORICS's reviewers, not just why it is interesting to the authors' lab or product context.
 - Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
@@ -30,9 +30,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Reviewer lens: Treat ESORICS as a security venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
-- Scope vocabulary to use naturally in the abstract and introduction: European computer security research across privacy, systems, cryptography, and applications.
+- Scope vocabulary to use naturally in the abstract and introduction: computer security research across privacy, systems, cryptography, and applications.
 - Distinctive fingerprint for reviewer calibration: european, security, across, privacy, cryptography, applications, venue-specific, contribution, esorics.
-- Official anchor domain: esorics.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: www.esorics2027.org (each edition has its own site). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,7 +43,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   symposium` (PETS), `annual-computer-security-applications-conference` (ACSAC), `acm-asia-
   conference-on-computer-and-communications-security` (ASIACCS), `iacr-conference-on-
   cryptographic-hardware-and-embedded-systems` (CHES). Break ties by contribution type,
-  evidence shape, reviewer community, and the current official CFP from esorics.org.
+  evidence shape, reviewer community, and the current official CFP from the edition site.
 
 ## What distinguishes this venue from its closest siblings
 
@@ -75,9 +75,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://esorics.org/
+- Official call: https://www.esorics2027.org/call-for/papers (ESORICS 2027, read 2026-12-27).
+- Verified essentials, ESORICS 2027 (32nd edition, Vienna, 13-17 September 2027), as of that date:
+  - Two review cycles, both still open: Winter due 8 January 2027 (notification 10 March), Spring due 20 April 2027 (notification 12 June); deadlines are firm and AoE. An author may submit at most 6 papers to the Winter Cycle.
+  - Submissions are **not** anonymous: review is single-blind, so author names and affiliations are shown. The 2026 call said the same.
+  - At most 16 pages in Springer LNCS format excluding bibliography and marked appendices, and at most 20 pages in total; do not alter the template margins. PDF through EasyChair.
+  - Springer LNCS proceedings; the conference is in-person only and accepted papers need a full registration.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current security-conference CFP, ethics/disclosure policy, artifact policy, and submission system.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -86,7 +90,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at ESORICS, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle security papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper satisfies the current official template, author-disclosure (single-blind in 2027), ethics, artifact, and rebuttal requirements.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -94,12 +98,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Vague threat model or unhandled ethical risk.
 - Defense evaluated only against weak or non-adaptive attacks.
 - Measurement paper with biased sampling and no validation.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- Formatting, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving ESORICS reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses ESORICS's bar, compare against `ieee-symposium-on-security-and-privacy` / `usenix-security-symposium` / `acm-conference-on-computer-and-communications-security` / `network-and-distributed-system-security-symposium`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ESORICS's bar, compare against `annual-computer-security-applications-conference` / `acm-asia-conference-on-computer-and-communications-security` / `international-symposium-on-research-in-attacks-intrusions-and-defenses` / `privacy-enhancing-technologies-symposium`; the four flagships (IEEE S&P, USENIX Security, CCS, NDSS) are a step up, not a fallback. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

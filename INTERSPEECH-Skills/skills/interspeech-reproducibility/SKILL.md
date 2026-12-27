@@ -10,7 +10,7 @@ identical checkpoints can report WERs a point apart because their text
 normalization differs, and two identical TTS systems can score half a MOS point
 apart under different listening panels. Interspeech reviewers know this, and the
 4-page format means reproducibility is asserted through precise, compressed
-disclosure — there is no appendix to hide vagueness in.
+disclosure — an appendix counts inside the 4 pages, so there is nowhere to hide vagueness.
 
 ## The five decay channels
 
@@ -124,4 +124,5 @@ paragraph has done its rhetorical job as well as its scientific one.
 
 Cross-check any cycle-specific checklist or disclosure field on the live CFP —
 Interspeech has been adding evaluation-rigor language cycle by cycle (sources:
-`resources/official-source-map.md`, re-verified 2026-11-24).
+`resources/official-source-map.md`, re-verified 2026-12-27). In 2027 any generative-AI use in
+code, simulation or data analysis belongs in the mandatory "Generative AI Use Disclosure" section.

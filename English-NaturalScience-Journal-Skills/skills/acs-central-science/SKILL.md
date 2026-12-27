@@ -7,7 +7,7 @@ description: Use when targeting ACS Central Science (ACS Cent. Sci.) or deciding
 
 ## Journal positioning
 
-ACS Central Science (ACS Cent. Sci.) is the American Chemical Society's flagship open-access journal, publishing work of broad and central importance to the chemical sciences. Its defining character is centrality and reach: the journal seeks discoveries where chemistry sits at the heart of a significant advance, including work at the interfaces of chemistry with biology, medicine, materials, energy, and the physical sciences. A paper belongs here when the result is not only rigorous but consequential to a wide audience — the kind of advance chemists across subfields would want to know about. It is fully open access at no charge to authors, lowering barriers to dissemination of high-impact chemistry. Readership is the entire chemical community and adjacent fields. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ACS Central Science site.
+ACS Central Science (ACS Cent. Sci.) is the American Chemical Society's first fully open access journal, publishing work of broad and central importance to the chemical sciences. Its defining character is centrality and reach: the journal seeks discoveries where chemistry sits at the heart of a significant advance, including work at the interfaces of chemistry with biology, medicine, materials, energy, and the physical sciences. A paper belongs here when the result is not only rigorous but consequential to a wide audience — the kind of advance chemists across subfields would want to know about. It is fully open access at no charge to authors, lowering barriers to dissemination of high-impact chemistry. Readership is the entire chemical community and adjacent fields. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ACS Central Science site.
 
 ## When to trigger
 
@@ -36,20 +36,23 @@ ACS Central Science (ACS Cent. Sci.) is the American Chemical Society's flagship
 
 ## Structure & house style
 
-- ACS Central Science uses the ACS article format with current length, figure, and reference expectations; re-check limits and article types on the live site.
+- Original research has a single category, Articles, which also covers what other journals call letters or communications. Outlooks (reviews) and In Focus pieces are by invitation or accepted proposal; First Reactions are commissioned.
 - The opening must frame why the problem is central and broadly important; the writing must be accessible across subfields while remaining rigorous.
 - Main-text figures and schemes carry the key results, structures, and mechanisms; full experimental detail and characterization go in Supporting Information.
-- A complete Supporting Information file with experimental procedures, characterization data, and spectra is required.
-- As a no-charge open-access journal, articles publish under a CC license; confirm current license terms at acceptance.
+- An experimental section, including a safety statement, is optional in the main text but required in the Supporting Information, alongside characterization data and spectra.
+- As a no-charge open-access journal, articles publish under a CC BY license and authors retain copyright.
 - The abstract and graphical abstract must convey the central advance and its broad significance succinctly.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "ACS Central Science author guidelines" / "ACS Publications" and follow the current ACS version.
-- Re-check current length, figure, and reference expectations, article types, and Supporting Information requirements.
-- Re-check open-access license terms and confirm the current no-charge / waiver status.
-- Re-check data-availability, crystallographic deposition (CCDC), code-availability, competing-interests, funding, and AI-use disclosure; confirm preprint policy (ChemRxiv/bioRxiv posting is generally compatible).
+- Official author guidelines: https://researcher-resources.acs.org/publish/author_guidelines?coden=acscii (read 2026-12-27; page dated 2026-12-18).
+- Verified essentials, as of that date:
+  - Articles: no more than 40,000 characters including spaces, graphics, tables, and equations (SI excluded), with about 5 figures. Outlooks: about 25,000 characters.
+  - Diamond open access: no subscription fee and no article publishing charge; CC BY.
+  - Materials, data, and protocols must be made available through deposition in a public database; restrictions are declared at submission.
+  - Cover letter required, explaining the appeal to a broad audience and noting any preprint; AI use for text or images disclosed in the Acknowledgments (fuller detail in Methods for substantial use).
+- Re-check crystallographic deposition (CCDC), competing-interests, and funding requirements for your data types.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -73,7 +76,7 @@ ACS Central Science (ACS Cent. Sci.) is the American Chemical Society's flagship
 
 - A top-tier core-chemistry advance without the breadth or interface reach ACS Central Science emphasizes: `journal-of-the-american-chemical-society`.
 - A conceptual chemistry discovery of broad significance suited to a flagship chemistry journal: `nature-chemistry`.
-- A broad, JACS-level result the authors want open access without the centrality framing: JACS Au.
+- A broad, JACS-level result the authors want open access without the centrality framing: `jacs-au`.
 - A specialized advance of strong interest within one subfield: a dedicated ACS or society subfield journal.
 
 ## Output format

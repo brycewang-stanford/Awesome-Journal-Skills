@@ -7,8 +7,8 @@ description: Use when targeting IEEE Transactions on Medical Imaging (TMI) or de
 
 ## Journal positioning
 
-IEEE Transactions on Medical Imaging (TMI), published jointly by several IEEE
-societies, is a flagship archival venue for **methods in medical image formation,
+IEEE Transactions on Medical Imaging (TMI), sponsored by four IEEE societies
+(EMBS, SPS, NPSS and UFFC), is a flagship archival venue for **methods in medical image formation,
 reconstruction, and analysis** across modalities (MRI, CT, PET/SPECT, ultrasound,
 optical, and microscopy), including registration, segmentation, quantification,
 and machine learning for medical imaging. The defining expectation is a method
@@ -63,9 +63,9 @@ guidance and submission system.
 
 ## Structure & house style
 
-- IEEE double-column format; TMI publishes full-length **Papers** — match the
-  contribution to that archival scope and re-check current article types and length
-  policy on the live guide.
+- IEEE double-column format; TMI publishes full-length **Papers** and **Challenge
+  Papers** reporting organized grand challenges; review articles are by invitation
+  after a proposal. Re-check current article types and length policy on the live guide.
 - The introduction motivates the imaging/clinical gap and the methodological need,
   then states the contribution; avoid framing it as a generic-CV improvement.
 - Figures are load-bearing: example images with the relevant overlays, quantitative
@@ -79,8 +79,17 @@ guidance and submission system.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center
   anchors, then cite the current TMI-specific page you checked.
-- Search the live site for "IEEE Transactions on Medical Imaging information for
-  authors" and follow the current ScholarOne/IEEE version.
+- Official author guidelines: https://ieeetmi.org/authors-instructions/ and
+  https://ieeetmi.org/submission-checklist/ (read 2026-12-27; the older embs.org/tmi address redirects there).
+- Verified essentials, as of that date:
+  - Single-blind review (stated at https://ieeetmi.org/instructions-for-reviewers/); submission through
+    the IEEE Author Portal.
+  - Initial submissions over 10 pages including references are returned without review (challenge
+    papers: 14 pages). Abstract of at most 250 words. No author biographies.
+  - Overlength beyond 8 published pages: $250 per page for pages 9 and 10, $350 per page from page 11.
+  - Supplementary text-and-figure documents are not allowed; code, data, video and the source conference
+    paper are. A conference extension needs a cover letter, the original paper, and under 20% overlap.
+  - A rejection by another journal must be disclosed, with the original decision letter.
 - Re-check article types, page/length limits and overlength policy, and the IEEE
   double-column template.
 - Confirm data/code-availability, human-subjects/ethics/IRB, and any de-identification
@@ -124,7 +133,7 @@ guidance and submission system.
 [Imaging-specific contribution] <what makes the method imaging-specific in one line>
 [Method/evidence] <do the dataset + metrics + baselines clear TMI's validation bar?>
 [Top risk] <the single most likely reason for rejection>
-[Article type] Paper
+[Article type] Paper / Challenge Paper
 [Official items to re-check] <article type / length / template / data-ethics / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

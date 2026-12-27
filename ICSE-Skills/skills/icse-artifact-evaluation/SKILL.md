@@ -14,7 +14,7 @@ followed, this skill is mostly packaging and paperwork.
 ## The badge system, as ICSE runs it
 
 Verified against the ICSE 2027 artifact-evaluation track, the latest published
-(read 2026-11-24; ICSE follows the ACM Artifact Review and Badging standard,
+(read 2026-12-27; ICSE follows the ACM Artifact Review and Badging standard,
 version 1.1; 2027 labels the second badge "Artifacts Evaluated — Functional or
 Reusable" and adds SEET to the eligible tracks):
 
@@ -39,7 +39,7 @@ January 29, 2027, a review/discussion period January 30 – February 19, and
 notification on February 26, 2027 (HotCRP `icse2027-artifact.hotcrp.com`, two
 Best Artifact Awards) — weeks after final paper decisions (December 18, 2026)
 and months before the conference. ICSE 2028 artifact dates are unposted at
-check time (2026-11-24, 待核实); with ICSE 2028 final decisions on December 19,
+check time (2026-12-27, 待核实); with ICSE 2028 final decisions on December 20,
 2027 and the conference in late April/May 2028, expect a January 2028 window.
 Planning consequence: the artifact deadline lands in January, so the package
 must be effectively done before the holidays.

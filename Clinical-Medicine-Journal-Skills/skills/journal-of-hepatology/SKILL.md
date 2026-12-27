@@ -28,7 +28,7 @@ Journal of Hepatology is the flagship journal of the European Association for th
 ## Method & evidence bar
 
 - Clinical studies must be adequately powered with prespecified, clinically meaningful endpoints; surrogate or biomarker endpoints (e.g., fibrosis stage, viral suppression) need validation and justification.
-- The applicable reporting guideline must be followed and its checklist supplied: CONSORT for trials, STROBE for observational studies, PRISMA for systematic reviews, STARD for diagnostic/biomarker accuracy.
+- The journal endorses the applicable reporting guideline and asks that, at minimum, the article address each checklist item or say it was not considered: CONSORT for trials, STROBE for observational studies, PRISMA for systematic reviews, STARD for diagnostic/biomarker accuracy.
 - Interventional trials require prospective registration; the registration number and protocol/statistical-analysis plan are expected.
 - Translational and basic work needs rigorous controls, adequate replication, and validation in human samples or disease-relevant models, not a single cell line or model.
 - Diagnostic and prognostic biomarker claims (non-invasive fibrosis tests, HCC markers) require an independent validation cohort and comparison against an accepted reference standard.
@@ -36,7 +36,7 @@ Journal of Hepatology is the flagship journal of the European Association for th
 
 ## Structure & house style
 
-- EASL/Elsevier format with a structured abstract and a concise lay/impact summary where required; re-check current article types (Research Article, Short Communication, etc.) and limits on the live guide.
+- EASL/Elsevier format with a structured abstract (Background & Aims, Methods, Results, Conclusions) and an "Impact and implications" paragraph; re-check current article types (Original manuscript, Letter to the Editor, solicited Reviews and Seminars, etc.; the guide lists no Short Communication category) and limits on the live guide.
 - The introduction frames a focused hepatology question and its mechanistic or clinical importance; the discussion states the management or guideline implication and aligns terminology with current EASL nomenclature (e.g., MASLD/MASH).
 - Figures and tables follow journal statistical-reporting standards; a CONSORT/STROBE/PRISMA flow diagram is expected where applicable.
 - Supplements carry the protocol, full statistical methods, extended characterization, and additional cohorts/analyses.
@@ -44,7 +44,10 @@ Journal of Hepatology is the flagship journal of the European Association for th
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and EASL anchors, then cite the current Journal of Hepatology page you checked.
-- Search the live site for "Journal of Hepatology guide for authors" and follow the current Elsevier/EASL version.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-hepatology/publish/guide-for-authors (read 2026-12-27 in the archive snapshot of 2026-03-22; re-check the live page for later changes).
+- Verified essentials, as of that snapshot. Original manuscript: 6000 words **including** abstract, references, tables, and legends; at most 8 tables/figures and 100 references; structured abstract up to 275 words; 3-4 sentence "Impact and implications". Review is single-blind.
+- Required: a completed CTAT methods table, a data availability statement, and a generative-AI declaration; the author checklist, graphical abstract, and Highlights become mandatory at revision.
+- Fees: regular submission and publication are free apart from some color print figures; fast-track review carries a submission fee, uninvited Letters to the Editor cost EUR 50, and optional open access is US$5320.
 - Re-check article types, word/reference/figure limits, structured-abstract and impact-summary format, and statistical-reporting requirements.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/STARD), data-sharing statement, and protocol/SAP submission.
 - Re-check ethics-committee approval and consent, biobank/genetic-data governance, ICMJE authorship and conflict-of-interest disclosure, funding, and AI-use disclosure.

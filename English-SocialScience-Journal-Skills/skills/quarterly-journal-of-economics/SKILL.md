@@ -7,7 +7,7 @@ description: Use when targeting Quarterly Journal of Economics (QJE) or deciding
 
 ## Journal positioning
 
-QJE is the Harvard-edited general-interest journal and one of the economics "top-5" (with AER, JPE, Econometrica, REStud). It is the venue for big, important questions answered with clean, often surprising evidence — papers that change how the profession thinks about a first-order economic question, not careful extensions. The editorial culture prizes a sharp, compelling narrative built around a single consequential result; the readership is the whole discipline, so a niche-field framing reads as a miss.
+QJE is the general-interest journal edited at Harvard's Department of Economics, published by Oxford University Press, and one of the economics "top-5" (with AER, JPE, Econometrica, REStud). It is the venue for big, important questions answered with clean, often surprising evidence — papers that change how the profession thinks about a first-order economic question, not careful extensions. The editorial culture prizes a sharp, compelling narrative built around a single consequential result; the readership is the whole discipline, so a niche-field framing reads as a miss.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the QJE / Oxford University Press site and the editorial submission system.
 
@@ -30,21 +30,27 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Importance is the first filter and identification is the second: even excellent identification will not survive if the question is not first-order and general-interest.
 - Quasi-experimental designs must pre-empt the obvious threats with design, not robustness tables; modern DiD estimators, valid instruments, and credible RDD diagnostics are baseline.
 - The headline result should be large, clean, and economically meaningful — magnitudes that matter, not marginally significant coefficients.
-- Data and code transparency is mandatory; the AEA-style data and code availability and verification norms apply, with deposit checked before acceptance.
+- Data and code transparency is mandatory: QJE adopted the AER data availability policy, and accepted papers must provide data, programs, and computation details before publication. The policy page names no data editor and describes no AEA-style reproduction check.
 
 ## Structure & house style
 
 - The introduction must, on its first pages, pose the big question, deliver the surprising result, and explain why the whole profession should care — QJE rewards a tight, almost essayistic narrative arc.
 - Lead with the central finding and its magnitude; subordinate mechanism, robustness, and heterogeneity to a disciplined supporting role and an online appendix.
-- QJE uses an unstructured abstract and JEL codes; secondary analyses live in an appendix so the main text stays a clean story.
+- QJE asks for an abstract followed by JEL codes; secondary analyses live in an appendix so the main text stays a clean story.
 - Exhibits should let a reader grasp the headline result from a single figure or table.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Quarterly Journal of Economics submission guidelines" and the data and code availability policy, and follow the current OUP / editorial versions.
-- Re-check the submission fee, formatting, abstract/JEL requirements, anonymization expectations, and figure/table standards on the submission system.
-- Re-check the current data/code deposit and verification workflow (replication package, openICPSR-style archive) — confirm it is enforced before acceptance.
+- Official author guidelines: https://academic.oup.com/qje/pages/Instructions_To_Authors; data policy: https://academic.oup.com/qje/pages/data_policy (both read 2026-12-27).
+- Verified essentials, as of that date:
+  - Submit a single PDF through Editorial Express (https://editorialexpress.com/qje/); no page or word limit is stated, but the first page gives the total word count.
+  - Abstract of at most 250 words with no citations, followed by JEL codes.
+  - The first page must name the contributors, so do not anonymize; the pages read do not name a review mode.
+  - Data and programs are posted to the QJE Dataverse after acceptance; flag proprietary data in the cover letter at submission.
+  - New submission fee, effective January 2027: US$200, or US$100 if all authors are affiliated in middle- or low-income countries, and free if all are in low-income countries. It is paid separately from the Editorial Express upload, is nonrefundable even on desk rejection, and editors do not consider the paper until it is received. Older guidance saying QJE charges no fee is out of date.
+- For the full workflow install `qje-skills`.
+- Re-check the fee (the page does not say how resubmissions are treated), first-page requirements, conflict disclosures, and data policy; no AI-use policy was found on the journal's pages.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -53,7 +59,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is stated as a surprising, consequential result, not as statistical significance.
 - [ ] The introduction positions the paper against the current top-5 frontier and the debate it resolves.
 - [ ] Identification threats are addressed by design; the headline magnitude is large and clean.
-- [ ] Data and code are ready for the availability + verification workflow.
+- [ ] Data and code are ready for the data policy and the QJE Dataverse deposit.
 
 ## Common desk-reject triggers
 

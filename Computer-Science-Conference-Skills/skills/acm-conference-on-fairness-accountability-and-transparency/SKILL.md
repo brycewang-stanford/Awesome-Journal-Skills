@@ -39,17 +39,16 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in responsible
   AI and the author can say why FAccT reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `integration-of-constraint-
-  programming-artificial-intelligence-and-operations-research` (CPAIOR), `aaai-acm-conference-
-  on-ai-ethics-and-society` (AIES), `european-conference-on-artificial-intelligence` (ECAI),
-  `medical-image-computing-and-computer-assisted-intervention` (MICCAI). Break ties by
+- Closest roster neighbors to compare before final routing: `aaai-acm-conference-on-ai-ethics-and-society`
+  (AIES), `acm-conference-on-computer-supported-cooperative-work-and-social-computing`
+  (CSCW), `acm-chi-conference-on-human-factors-in-computing-systems` (CHI). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   facctconference.org.
 
 ## What distinguishes this venue from its closest siblings
 
 - **What FAccT is.** The **ACM** Conference on **Fairness, Accountability, and Transparency** — sociotechnical fairness/accountability of algorithmic systems.
-- **vs AIES.** AIES (AAAI/ACM) is broader **AI-ethics-and-society**; FAccT is more focused on fairness/accountability methods and audits.
+- **vs AIES.** AIES (AAAI/ACM) is broader **AI-ethics-and-society**; FAccT centers on fairness, accountability, and transparency of real computational systems, across technical, legal, normative, and qualitative work.
 - **Routing.** Method-only fairness can fit NeurIPS/ICML; FAccT rewards sociotechnical framing with accountability/transparency at the core.
 
 ## FAccT-specific routing detail
@@ -60,8 +59,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
-- Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
+- For papers with a technical method, compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
+- Where a method or model is the contribution, report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
 - Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
 - For FAccT, the evidence must support the venue-specific signature: a responsible-AI paper whose claims are grounded in both technical measurement and social context.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
@@ -69,16 +68,22 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; reviewers punish overclaiming and hidden cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://facctconference.org/
+- Official author guide, newest edition: https://facctconference.org/2027/authorguide.html (call: https://facctconference.org/2027/cfp.html; FAccT 2027, Porto, June 21-24, 2027; rules verified 2026-11-24 in the FAccT depth pack's source map). The November 3, 2026 paper deadline has passed; deadlines moved about ten weeks earlier than in 2026.
+- Verified for FAccT 2027 only:
+  - Up to 14 single-column pages including figures and tables, references unlimited, plus one page for endmatter statements only.
+  - A Generative AI Usage Statement is required in every submission, even when no AI was used; an Ethical Considerations statement should be included.
+  - Mutually anonymous on OpenReview; decisions are Accept, Revise, or Reject. There is no separate rebuttal: the response goes in with the revision.
+  - Archival or non-archival is chosen at abstract registration and cannot change; all authors must sign up to review.
+- For the full workflow install `facct-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the review workflow and portal: FAccT 2027 uses OpenReview; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -100,7 +105,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses FAccT's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses FAccT's bar, compare against `aaai-acm-conference-on-ai-ethics-and-society` / `acm-conference-on-computer-supported-cooperative-work-and-social-computing` / `acm-chi-conference-on-human-factors-in-computing-systems` / `neural-information-processing-systems`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

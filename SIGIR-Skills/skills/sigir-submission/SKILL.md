@@ -1,6 +1,6 @@
 ---
 name: sigir-submission
-description: Use when auditing a SIGIR full or short paper before the deadline — the 9-page full-paper budget (short-paper budget per the current call) with appendices counted inside, ACM sigconf anonymization, per-track OpenReview/EasyChair venues, the author-as-reviewer duty, the OpenReview profile and author-list freeze, cross-track double-submission bans, AI-use disclosure, and desk-reject triage for the ACM SIGIR conference.
+description: Use when auditing a SIGIR full or short paper before the deadline — the 9-page full-paper and 4-page short-paper budgets with appendices counted inside, ACM sigconf anonymization, per-track OpenReview/EasyChair venues, the author-as-reviewer duty, the OpenReview profile and author-list freeze, cross-track double-submission bans, AI-use disclosure, and desk-reject triage for the ACM SIGIR conference.
 ---
 
 # SIGIR Submission
@@ -9,8 +9,9 @@ Run this audit before anything is uploaded to a SIGIR OpenReview group. SIGIR is
 multi-track venue where the same manuscript can be legal in one track and
 desk-rejectable in another, so the audit starts with "which track is this PDF for?"
 and only then checks format. Reopen the current edition's track page — every number
-below is a SIGIR 2027 anchor (verified on sigir2027.org 2026-11-24; the short-paper call
-was still TBA, so its column shows the 2026 rule), not a rule.
+below is a SIGIR 2027 anchor (verified on sigir2027.org 2026-12-27, including the short-paper,
+industry and policies pages published since November), not a permanent rule. Deadlines are
+23:59 AoE.
 
 ## The two-format trap
 
@@ -23,17 +24,25 @@ not admirable focus.
 
 | Check | Full papers | Short papers |
 |---|---|---|
-| Page budget | ≤ 9 pages, references excluded (SIGIR 2027) | 2027 call TBA; ≤ 4 pages, references excluded in 2026 |
+| Deadlines (AoE) | Abstract January 14, paper January 21, 2027 | Abstract January 30, paper February 4, 2027 |
+| Page budget | ≤ 9 pages, references excluded (+1 page after acceptance) | ≤ 4 pages, references excluded (+1 page after acceptance) |
+| Generative-AI disclosure | Dedicated section; does not count toward the limit | Same |
 | Appendices | Count **inside** the budget (2027 wording: everything except references) | Same — no appendix escape hatch |
-| Template | ACM `sigconf` (`\documentclass[sigconf,natbib=true,anonymous=true]{acmart}`) / Word Interim; CCS concepts + keywords required for review | Same (confirm in the 2027 call) |
-| Review | Double-anonymous, fully anonymized | Double-blind in 2026 (2027 TBA) |
-| Submission venue | OpenReview (SIGIR 2027 link to come) | 2026: separate Short Papers Track group on OpenReview |
-| Reviewing duty | One author per submission agrees to review (a different author per submission) | Confirm on the current track page |
-| Author list | Frozen at the abstract deadline (Jan 14, 2027); all authors need complete OpenReview profiles (DBLP linked if ≥ 10 DBLP papers) | Confirm on the current track page |
+| Template | ACM `sigconf` (`\documentclass[sigconf,natbib=true,anonymous=true]{acmart}`) / Word Interim; CCS concepts + keywords required for review | Same (the full-paper guidelines apply) |
+| Review | Double-anonymous, fully anonymized | Double-anonymous, fully anonymized |
+| Submission venue | OpenReview `ACM.org/SIGIR/2027/Conference` | OpenReview `ACM.org/SIGIR/2027/Short_Papers_Track` |
+| Reviewing duty | Nominate one qualified author per submission (5 reviews); the same person at most twice | Same process; "more details to follow" |
+| Author list | Frozen at the abstract deadline (Jan 14, 2027); all authors need complete OpenReview profiles (DBLP linked if ≥ 10 DBLP papers) | Frozen at its own abstract deadline (Jan 30, 2027); same profile rule |
 
 The appendix rule is the sharpest edge on this table: unlike NeurIPS-style venues,
 SIGIR gives you no unlimited appendix after the references. Proofs, prompt listings,
-extra tables — either they fit in the budget or they move to the cited repository.
+extra tables — either they fit in the budget or they move to the cited repository. The one
+exemption in 2027: the required generative-AI disclosure is not counted. The full-paper
+desk-reject list still names "any other content except for the references after page 9", so keep
+the disclosure short and ask the program chairs before letting it be the only thing past page 9.
+
+**Start OpenReview profiles today.** A new profile can take up to two weeks to approve, especially with a
+public e-mail address, and every author needs a complete one before the abstract deadline.
 
 ## Anonymization for IR papers specifically
 
@@ -41,7 +50,8 @@ Generic double-blind advice misses the leaks IR papers actually have:
 
 - **The system name.** If your ranker is already public under the same name (arXiv,
   a leaderboard, a plugin for Anserini/PyTerrier), the name itself de-anonymizes.
-  Rename for review or argue from the current policy page that preprints are allowed.
+  The SIGIR 2027 policies page allows arXiv drafts, web posting and talks, so a public preprint is
+  no violation; still rename the system for review and never link the submission to the preprint.
 - **Leaderboard submissions.** MS MARCO / TREC-style leaderboards show team names and
   dates. Do not cite your own leaderboard row in a way that only the submitting team
   could.
@@ -49,9 +59,10 @@ Generic double-blind advice misses the leaks IR papers actually have:
   logs in country X" can identify the company. Genericize the description, keep the
   statistics.
 - **Self-citations** in third person; **repository links** anonymized (e.g., an
-  anonymous.4open.science mirror); **PDF metadata** stripped.
+  anonymous.4open.science mirror); **PDF metadata** stripped. Do not omit or blank out an important
+  reference in the name of anonymity — the 2027 policy forbids that too.
 
-## Policy gates (SIGIR 2027 full-paper call; 2026 submission-policies page)
+## Policy gates (SIGIR 2027 full-paper call and policies page)
 
 - **Parallel submission = desk reject**, regardless of how the other venue decides; SIGIR
   2027 refers concurrent submissions (including to another SIGIR 2027 track) to the ACM
@@ -59,10 +70,17 @@ Generic double-blind advice misses the leaks IR papers actually have:
 - **Cross-track double submission inside SIGIR is banned** — e.g., the dataset you
   submit as a Resource paper cannot also be the novel contribution of your full paper.
   Decide which track owns each contribution before the abstract deadline.
-- **Generative-AI use must be disclosed** under the ACM policy on the use of AI; AI tools
+- **Generative-AI use must be disclosed** in a dedicated section (e.g. the Acknowledgements): which
+  tool, for what, whenever it created text, tables, figures, code, data or citations. Spelling,
+  grammar and translation tools are exempt; if in doubt, disclose. An acknowledgement that names a
+  person or grant still breaks anonymity, so at review time put only the AI statement there. AI tools
   cannot be authors. SIGIR 2027 adds a **Chair for Integrity and Robustness** running
   automated integrity and robustness checks — assume your PDF will be machine-screened.
-- ACM authorship policy applies: the author list is expected to be stable and human.
+- **The reviewer nominee is checked** for a record at SIGIR or related venues (CIKM, ECIR, EMNLP,
+  WSDM, WWW, RecSys, SIGIR-AP, CCIR). A team with no qualified nominee may see its paper put into a
+  lottery for the remaining review capacity.
+- ACM authorship policy applies: the author list is final at the abstract deadline, camera-ready
+  included.
 
 ## Desk-reject triage
 
@@ -73,7 +91,8 @@ Generic double-blind advice misses the leaks IR papers actually have:
 | Identity leak (name, log, leaderboard) | Desk reject | No |
 | Parallel submission discovered | Desk reject at any time | No |
 | Same content in two SIGIR tracks | Both at risk | Only by withdrawing one first |
-| Missing reviewer nomination or incomplete OpenReview profile | Desk reject (profile) / submission incomplete (nominee) | Sometimes, briefly |
+| Incomplete OpenReview profile | Desk reject | No |
+| Unqualified or over-used reviewer nominee | You are asked for another name; otherwise a lottery | Briefly |
 | No significance testing on close results | Review-stage damage | Only before the deadline |
 
 ## Final-week sequence for a retrieval paper
@@ -99,11 +118,11 @@ pdftotext paper.pdf - | grep -icE "p ?[<=] ?0\.05|t-test|significan"  # stats pr
 
 ## Abstract-deadline gotchas
 
-The abstract deadline (a week before the PDF in recent cycles) is a harder gate
-than teams expect:
+The abstract deadline (a week before the PDF for full papers, five days for short papers in
+2027) is a harder gate than teams expect; without an abstract there is no submission:
 
-- Title, author list, and track are effectively frozen there; ACM authorship policy
-  makes later author changes painful and cross-track moves are usually impossible.
+- The author list is frozen there: SIGIR 2027 permits no change "under any circumstances"
+  afterwards. Treat title and track as frozen too.
 - The abstract text should be the PDF's abstract, not a placeholder — reviewers bid
   on it, and a bait-and-switch abstract draws mismatched expertise.
 - Conflicts-of-interest declarations and the reviewer nominee belong to this
@@ -114,8 +133,10 @@ than teams expect:
 Evidence quality lives in `sigir-experiments`; page-budget writing strategy in
 `sigir-writing-style` and `sigir-supplementary`; track choice in
 `sigir-topic-selection`. If the paper is a dataset or a replication, stop here and
-re-route: Resources and Reproducibility have different budgets, different anonymity
-regimes (Resources is single-anonymous), and different dates.
+re-route: Resources (6 pages, single-anonymous) and Reproducibility and Replicability (9 pages,
+double-anonymous) have their own calls, both abstract February 4 and paper February 11, 2027.
+A deployment story goes to the Industry Track (papers up to 10 pages, single-anonymous, abstract
+January 14, everything else January 21, 2027).
 
 ## Automated preflight (run this first)
 
@@ -134,6 +155,9 @@ It reports, with a location for each finding:
 - table and figure numbering, cross-references and standard-error notes;
 - abstract numbers traced to the tables;
 - placeholders and tracked changes.
+
+**The preflight page check uses the full-paper limit (9 pages).** It will not catch a short paper over 4
+pages or a Resource paper over 6, and it wrongly fails a 10-page Industry paper: check those by hand.
 
 With the Research Toolkit pack installed, `rt-submission-readiness` runs the same check as stage 0
 of the full pre-submission pipeline (scorecard → referee panel → polish → cover letter). Anything

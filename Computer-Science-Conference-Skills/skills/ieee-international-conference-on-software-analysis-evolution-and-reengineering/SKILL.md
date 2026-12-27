@@ -73,9 +73,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conf.researchr.org/series/saner
+- Official call: https://conf.researchr.org/track/saner-2027/saner-2027-papers (read 2026-12-27); series page: https://conf.researchr.org/series/saner
+- Verified essentials for the SANER 2027 Research Track (34th edition, Richmond, Virginia, March 9-12, 2027), as of that date; the paper deadline (September 25, 2026) has passed and no SANER 2028 edition is listed:
+  - 10 pages plus up to 2 pages for references only, IEEEtran 10pt conference format without `compsoc`; violations are desk rejected.
+  - Double-anonymous review by at least three PC members. A preprint must be posted before the anonymity period, which starts one month before the deadline, and must not be easy to link to the submission.
+  - A "Data Availability" section after the conclusions; sharing artifacts is encouraged, not mandatory.
+  - Papers on AI or ML must explain the software evolution or maintenance problem they address, or risk desk rejection.
+- Other 2027 tracks include RENE (reproducibility and negative results), Registered Reports, ERA, Industrial, Tool Demo, Journal First and Agentic AI4SE.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: EasyChair for SANER 2027. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -97,7 +103,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses SANER's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `acm-sigplan-conference-on-programming-language-design-and-implementation`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses SANER's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `ieee-international-conference-on-software-maintenance-and-evolution` / `mining-software-repositories`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

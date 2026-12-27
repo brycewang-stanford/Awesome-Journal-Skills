@@ -1,13 +1,13 @@
 ---
 name: journal-of-jiangxi-university-of-finance-and-economics
-description: Use when targeting 《江西财经大学学报》(Journal of Jiangxi University of Finance and Economics — 江西财经大学主办的双月刊, 1999 创刊, 双向匿名审稿, 不收审稿费/版面费且发稿酬, 采编系统 cfejxufe.magtech.com.cn) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《江西财经大学学报》(Journal of Jiangxi University of Finance and Economics — 江西财经大学主办的人文社科综合性双月刊, 1999 创刊, 双向匿名审稿, 不收审稿费/版面费, 采编系统 cfejxufe.magtech.com.cn) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《江西财经大学学报》投稿（journal-of-jiangxi-university-of-finance-and-economics）
 
 ## 期刊定位
 
-《江西财经大学学报》由**江西财经大学**主办，是**双月刊**，**1999 年**创刊。财经理论、区域经济、会计金融与管理研究均可。江西财大同时主办《当代财经》（slug：contemporary-finance-and-economics），两刊共用同一采编系统（cfejxufe.magtech.com.cn）、稿约相近——本学报定位更偏校本综合，投稿时勿混淆两刊。
+《江西财经大学学报》由**江西财经大学**主办，是**双月刊**，**1999 年**创刊，官网定位为**人文社会科学类综合性学术期刊**。现行栏目：习近平新时代中国特色社会主义思想、经济管理、“三农”研究、财经人工智能、法与经济、区域国别与东南亚经济、青年学者论坛。江西财大同时主办《当代财经》（slug：contemporary-finance-and-economics），两刊共用同一官网（cfejxufe.magtech.com.cn）和同一份投稿须知——《当代财经》是经济管理类刊，本学报学科面更宽，投稿时勿混淆两刊。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -18,20 +18,21 @@ description: Use when targeting 《江西财经大学学报》(Journal of Jiangx
 - 需要把一篇通用中文经管稿改写成《江西财经大学学报》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27；以官网最新《投稿须知》为准）
 
 - **主办**：江西财经大学；双月刊，1999 创刊。与《当代财经》共用采编系统 cfejxufe.magtech.com.cn。
-- **费用**：声明**不以任何形式收取审稿费、版面费**，并向录用论文作者**发放稿酬**。
+- **费用**：声明**不以任何形式收取审稿费与版面费**；现行须知未提稿酬。
 - **审稿**：实行**双向匿名评审**——上传稿件中不得出现作者姓名、单位、基金项目等信息；**不接受纸质稿与邮件投稿**（仅在线）。
-- **审稿周期**：一般**约两个月**（以官网最新为准）。
-- **摘要/关键词**：摘要独立成文、约 **300 字左右**（写主问题、方法、主要结论）；关键词 **3–5 个**。
-- **参考文献**：先中文后英文；中文按作者姓名拼音、英文按作者姓氏字母排序；作者与年份须与正文一一对应。
+- **审稿周期**：一般为**两个月**；满三个月未收到处理意见，与编辑部沟通后可自行处理。
+- **摘要/关键词**：摘要独立成文、**400 字左右**（写主要问题、方法、主要结论），用第三人称，禁用“本文”“笔者”“我们”；关键词 **3–5 个**，含研究方法名称。
+- **重复率**：不得高于 **8%**（含引用自己的文献）。
+- **参考文献**：正文用“作者-出版年”制；文末先中文后英文，中文按作者姓名拼音、英文按作者姓氏字母排序；作者与年份须与正文一一对应。
 
 ## 选题偏好
 
 - 财政金融、会计审计和企业治理
 - 区域经济、产业发展和数字经济
-- 生态经济、共同富裕和管理创新
+- “三农”、法与经济、区域国别与东南亚经济
 
 ## 方法与证据
 
@@ -47,17 +48,17 @@ description: Use when targeting 《江西财经大学学报》(Journal of Jiangx
 
 ## 路由防误投
 
-- 本刊快速定位属于“金融财经”通道；只有当稿件的核心贡献满足“金融机构、资本市场、监管、公司金融或国际金融机制必须是主线”时，才把 《江西财经大学学报》 作为首选。
-- 相近 profile 先比较：`journal-of-industrial-engineering-and-engineering-management`（《管理工程学报》） / `journal-of-international-trade`（《国际贸易问题》） / `journal-of-macro-quality-research`（《宏观质量研究》） / `journal-of-management`（《管理学刊》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
-- 常见误投：若金融只是机制之一，优先比较产业、财政、区域或综合经济刊。 正式建议前仍需进入官方核验清单。
+- 本刊是人文社科综合刊，稿件不必以金融为主线；能对应上述现行栏目之一时，才把 《江西财经大学学报》 作为首选。
+- 相近 profile 先比较：`contemporary-finance-and-economics`（《当代财经》） / `journal-of-guangdong-university-of-finance-and-economics`（《广东财经大学学报》） / `journal-of-shanxi-university-of-finance-and-economics`（《山西财经大学学报》） / `journal-of-zhongnan-university-of-economics-and-law`（《中南财经政法大学学报》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 常见误投：纯经济学或财政金融深稿先比较《当代财经》。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 核对官网稿约、匿名/非匿名、基金脚注、摘要关键词和参考文献格式
-- 确认是否接受网络首发和数据库收录声明
-- 检索“《江西财经大学学报》 投稿须知”，并以采编系统 cfejxufe.magtech.com.cn 的最新页面为准；不要沿用二手代投网站格式
-- 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
+- 官方投稿须知（与《当代财经》共用，2026-03-12 版）：http://cfejxufe.magtech.com.cn/CN/news/news298.shtml （2026-12-27 直接读取）。
+- 截至该日已核实的匿名、摘要、重复率、周期与费用要求见上“关键事实”；须知未规定正文字数。
+- AI 仅可用于非核心辅助工作，使用时须在投稿时披露工具名称、使用场景和范围（2026-07-21 声明：http://cfejxufe.magtech.com.cn/CN/news/news314.shtml ）。
+- 投稿即视为同意中国知网收录，并授权中国人民大学哲学社会科学预印本平台使用已录用论文；有异议须在投稿时说明。
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检

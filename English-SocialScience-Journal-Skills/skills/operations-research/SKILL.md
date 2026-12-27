@@ -34,7 +34,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- The introduction states the problem, the gap in existing methodology, and the nature of the contribution precisely; it situates the work in the OR literature.
+- The introduction states the problem, the gap in existing methodology, and the nature of the contribution precisely, without equations or mathematical notation; it situates the work in the OR literature.
 - Theorems, propositions, and proofs are central; lengthy proofs and computational details go to an online supplement / electronic companion.
 - Notation is rigorous and consistent; assumptions are stated explicitly and their necessity discussed.
 - A concluding discussion draws out the methodological significance and, where applicable, managerial implications.
@@ -42,9 +42,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Operations Research submission guidelines / author instructions" and follow the current INFORMS version, including the relevant area/department and its scope.
-- Re-check formatting, abstract length, anonymization/double-blind policy, notation/style conventions, and reference style.
-- Re-check the current data and code availability / reproducibility policy and electronic-companion rules.
+- Official author guidelines: https://pubsonline.informs.org/page/opre/submission-guidelines (the live page refuses automated reads; checked 2026-11-24 through an archive snapshot of 2026-03-09 and a search rendering, as recorded in the depth pack's source map).
+- Verified essentials, as of that date:
+  - Regular papers are at most 30 pages excluding references (Focused Technical 20; Lengthy generally no more than 40), at 1.5 spacing, 11-point; the e-companion may not be longer than the paper, and for Focused Technical papers it holds only code and experiment details, no proofs.
+  - Abstract of at most 200 words, text only; up to 3 keywords; the introduction contains no equations or mathematical notation.
+  - Soft double-anonymous review: reviewers do not see author names, but the Area and Associate Editors do. Authors choose an area and propose 3 Associate Editors and 5 reviewers.
+  - The cover letter declares financial interests, or their absence. Code and data are expected with instructions to reproduce results; exemptions are requested in the cover letter.
+- For the full workflow install `ors-skills`.
+- No submission fee is stated. Re-check the area list and its scope statements at https://pubsonline.informs.org/page/opre/editorial-statement/area-editors-statements.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the methodological contribution clear OR's theory bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / area / blinding / electronic companion / data-code>
+[Official items to re-check] <area / page tier / equation-free introduction / electronic companion / data-code>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

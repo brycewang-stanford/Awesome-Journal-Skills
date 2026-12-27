@@ -36,18 +36,23 @@ Nature Energy publishes research that advances understanding of energy generatio
 
 ## Structure & house style
 
-- Nature Energy publishes Articles, Letters, and Reviews (re-check current type options on the live guide); format conventions follow the Nature portfolio standard.
+- Original research appears as Articles, Analyses, and Resources (large datasets); there is no Letter or Brief Communication format. Reviews, Perspectives, and Comments are the main non-primary types.
 - The introduction must establish the energy-system significance of the advance — not just the materials-science or policy significance alone, but why it matters for how humanity produces, stores, or uses energy.
 - Every paper, regardless of subfield, must articulate how the advance moves the needle on an energy challenge that is globally relevant.
 - Extended Data and Supplementary Information carry full protocols, extended datasets, and secondary analyses; the main text should read as a self-contained narrative.
-- Nature's reporting summary and data/code availability statement are required; re-check current standards.
-- A plain-language summary of the broader energy significance is expected in the abstract or in a significance statement.
+- A data availability statement is required, plus a code availability statement when custom code is central. A Reporting Summary applies to solar-cell papers and to life-science, behavioural/social, and environmental studies.
+- State the broader energy significance in the abstract; the content-types page lists no separate significance statement.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Energy author instructions" and follow the current Nature Portfolio version.
-- Re-check article-type definitions and word/figure/Extended Data limits.
+- Official author guidelines: https://www.nature.com/nenergy/submission-guidelines (hub) and https://www.nature.com/nenergy/content (content types). nature.com returned HTTP 503 on 2026-12-27, so the content-types page was read that day as an archive snapshot of 2026-10-12.
+- Verified essentials, as of that snapshot:
+  - Article, Analysis, and Resource: up to 3,000 words (excluding abstract, Methods, references, and legends); unreferenced abstract up to 150 words; up to 8 display items; about 50 references.
+  - Article structure: unheaded introduction, main text with topical subheadings, Discussion/Conclusions, Methods.
+  - Hybrid journal: subscription route or gold open access. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850. A separate 2027 list exists but could not be opened, so check https://www.nature.com/nenergy/submission-guidelines/publishing-options for the current figure. Reviews and other non-primary types are subscription-only.
+  - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22; https://www.nature.com/nature-portfolio/editorial-policies/ai, snapshot 2026-12-03): every original-research paper needs a data availability statement, and a code availability statement if custom code is central; a Reporting Summary is required for life-science, behavioural/social, and ecology/environmental studies, and in physical sciences only for some topics (solar cells, claims of lasing); AI use beyond light language polishing or formatting help must be disclosed (extensive copy editing or writing support counts).
+- Re-check Extended Data limits, which the content-types page does not give.
 - Re-check Nature's reporting summary requirements (statistics, reproducibility, datasets, models, code).
 - Confirm data and code availability statement requirements and any deposition obligations.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure requirements.

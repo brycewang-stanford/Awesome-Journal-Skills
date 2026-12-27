@@ -44,7 +44,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What ECCV is.** The **European Conference on Computer Vision**, held **biennially in even years**, Springer proceedings.
+- **What ECCV is.** The **European Conference on Computer Vision**, held **biennially in even years**, organized under ECVA, with Springer LNCS proceedings.
 - **vs ICCV.** ICCV (IEEE/CVF) is the **odd-year** biennial counterpart; together with the annual **CVPR** they are the vision big-three.
 - **Routing.** Send applied/winter work to WACV and regional work to ACCV; ECCV is a flagship general-vision venue.
 
@@ -72,9 +72,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://eccv.ecva.net/
+- Official submission policies: https://eccv.ecva.net/Conferences/2026/SubmissionPolicies (ECCV 2026, read 2026-12-27). ECCV 2026 has met; ECCV is biennial, and nothing is published yet for ECCV 2028.
+- Verified essentials, ECCV 2026, as of that date:
+  - Double-blind on OpenReview; 14 pages in Springer LNCS style including figures and tables, with extra pages only for cited references; no appendix in the main PDF (supplementary material was due a week later).
+  - No external links that expand content, including anonymous GitHub links, in paper, supplement or rebuttal. arXiv posting is allowed, but publicly naming the paper as an ECCV submission before decisions leads to rejection or removal.
+  - Optional one-page rebuttal; authors should refrain from adding new contributions or experimental results. Citing nonexistent material leads to rejection.
+  - Each paper needs a full registration by a listed author, not a student or virtual one (one covers up to two papers; https://eccv.ecva.net/Conferences/2026/Registration).
+- For the full workflow install `eccv-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current CVF/ECCV/CMT/OpenReview author kit and anonymity policy.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -1,6 +1,6 @@
 ---
 name: aejpol-writing-style
-description: Use when drafting or revising the prose of an AEJ: Economic Policy manuscript — especially the abstract and introduction — to translate causal estimates into a clear policy takeaway without overclaiming. Shapes the policy-first narrative and house style; it does not design identification or build the welfare model.
+description: "Use when drafting or revising the prose of an AEJ: Economic Policy manuscript — especially the abstract and introduction — to translate causal estimates into a clear policy takeaway without overclaiming. Shapes the policy-first narrative and house style; it does not design identification or build the welfare model."
 ---
 
 # Writing Style — From Estimate to Policy Takeaway (aejpol-writing-style)

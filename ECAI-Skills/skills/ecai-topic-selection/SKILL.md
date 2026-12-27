@@ -1,6 +1,6 @@
 ---
 name: ecai-topic-selection
-description: Use before writing to decide whether a project belongs at ECAI versus IJCAI, AAAI, AAMAS, KR, or a pure-ML venue, and whether it should go to the ECAI main track or the co-located PAIS applications track — using contribution shape, the model-swap test, the European/general-AI fit, and the calendar (including the joint IJCAI-ECAI 2026 cycle).
+description: Use before writing to decide whether a project belongs at ECAI versus IJCAI, AAAI, AAMAS, KR, or a pure-ML venue, and whether it should go to the ECAI main track or the co-located PAIS applications track — using contribution shape, the model-swap test, the European/general-AI fit, and the ECAI 2027 calendar and submission limit.
 ---
 
 # ECAI Topic Selection
@@ -28,7 +28,7 @@ Apply two tests:
 | If your contribution is... | Prefer | Because |
 |---|---|---|
 | Broad AI (symbolic + learning), European flagship, general audience | **ECAI** | EurAI's general-AI venue; breadth is the point |
-| The same, but you want the international flagship / its calendar | **IJCAI** | In **2026 they are the same event** (joint IJCAI-ECAI); in other years, different calendars/organizers |
+| The same, but you want the international flagship / its calendar | **IJCAI** | Separate events in 2027 with different calendars/organizers (they were one joint event in 2026) |
 | The same, but on the AAAI calendar / North-American flagship | **AAAI** | General AI too; different body, dates, template |
 | Fundamentally about multi-agent interaction, mechanisms, negotiation | **AAMAS** | Dedicated MAS pool and reviewers |
 | Pure knowledge representation / reasoning theory | **KR** | Specialist KR audience and depth |
@@ -39,43 +39,51 @@ Because these venues overlap, decide by **best-matched reviewer pool + calendar 
 not by prestige alone. A paper matched to a specialist pool (AAMAS/KR) can fare better there than in
 ECAI's broad pool.
 
-## The 2026 twist: ECAI is joint with IJCAI
+## 2027: ECAI stands alone again
 
-For this cycle, **ECAI 2026 = IJCAI-ECAI 2026** (Bremen, 15-21 Aug 2026). So "ECAI vs IJCAI" is not
-a choice in 2026 — it is one submission to the joint conference, following IJCAI's process,
-template (`ijcai.sty`), 7+2 page budget, and open-access IJCAI proceedings. The standalone-ECAI
-FAIA/`ecai.cls`/PAIS identity returns in a non-joint year. Confirm which regime your target edition
-is in before routing (`ecai-submission`, `ecai-camera-ready`).
+**ECAI 2027** (Athens, 2-7 October 2027) is separate from IJCAI, with its own call: abstract 26 April,
+paper 30 April, notification 16 July 2027 (all AoE). Three of its rules affect routing:
+
+- **Submission limit:** 5 papers per person as co-author, 3 as lead author. Spend the slots on the
+  papers that fit best.
+- **Concurrent submission is barred** from 30 April to 16 July 2027. A paper still under review at
+  another archival venue on 30 April cannot go to ECAI, so check the other venue's decision date.
+- **A paper rejected elsewhere in the previous 12 months** (double-blind, archival) is welcome after
+  substantial revision, but reviewers get the old reviews and your cover letter.
+
+In 2026 the two were one event (IJCAI-ECAI 2026, Bremen) on IJCAI's rules; do not reuse them.
 
 ## Main track vs PAIS
 
-Route to **PAIS** (Prestigious Applications of Intelligent Systems, co-located with a standalone
-ECAI) when the contribution is a **credible real-world deployment** whose value is the application,
+Route to **PAIS** (Prestigious Applications of Intelligent Systems; the 15th runs with ECAI 2027) when the contribution is a **credible real-world deployment** whose value is the application,
 not a new general mechanism:
 
 - **Main track:** the contribution is a new technique, guarantee, or understanding that generalizes.
 - **PAIS:** the contribution is a *system that works in the real world* — the lesson is the
   deployment, the constraints handled, the impact demonstrated.
 
-PAIS has its own call and page budget (ECAI 2024: 7+1) and rewards impact and real conditions over
-benchmark abstractions (`ecai-experiments`). Note PAIS is a **standalone-ECAI** fixture; verify
-whether an applied track exists in a joint IJCAI-ECAI year (special tracks like AI4Tech, AI &
-Robotics, AI & Health, AI & Social Good may serve that role — **待核实** per cycle).
+PAIS 2027 has its own call: the same dates (abstract 26 April, paper 30 April 2027 AoE), the same 7+2
+pages and submission limit, but **single-blind** review, so an identifiable deployment does not have
+to be disguised. It accepts deployed and emerging applications and rewards impact and real
+conditions over benchmark abstractions (`ecai-experiments`).
+
+The main track also has a special **Responsible AI track** for trustworthy, safe and socially
+beneficial AI, including policy and interdisciplinary work.
 
 ## Calendar-driven routing
 
-- ECAI/IJCAI/AAAI run on **different calendars** (except the joint years). Route partly by which
+- ECAI/IJCAI/AAAI run on **different calendars** in 2027. Route partly by which
   deadline your work will actually be ready for — a rushed ECAI submission with a gap has **no
   revision round** to save it (`ecai-review-process`).
-- The two-deadline front (abstract, then paper) means you commit the title/abstract a week before
-  the PDF; do not register an ECAI abstract you are not confident you can deliver.
+- The two-deadline front means you commit the abstract and the **final author list** on 26 April, four
+  days before the PDF; do not register an ECAI abstract you are not confident you can deliver.
 
 ## Red flags that you are at the wrong venue
 
 - The lesson evaporates under the **model-swap test** → ML venue.
 - Only a specialist could care → AAMAS/KR.
 - The value is a deployment, not a mechanism → PAIS.
-- You are choosing ECAI over IJCAI in 2026 → they are the same event this year.
+- The same work is under review elsewhere on 30 April 2027 → it cannot be submitted to ECAI.
 
 ## Output format
 
@@ -83,6 +91,6 @@ Robotics, AI & Health, AI & Social Good may serve that role — **待核实** pe
 [Contribution shape] technique/guarantee / empirical understanding / multi-agent / KR theory / deployed system
 [Model-swap test] AI lesson survives model swap? yes/no
 [Venue] ECAI (main) / ECAI-PAIS / IJCAI / AAAI / AAMAS / KR / ML venue — with the deciding reason
-[2026 regime] standalone ECAI or joint IJCAI-ECAI (same event as IJCAI this year)
+[Limits] slots left under 5 co-author / 3 lead-author; no concurrent submission
 [Calendar fit] ready for this deadline given no revision round? yes/no
 ```

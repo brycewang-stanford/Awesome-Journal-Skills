@@ -38,7 +38,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The opening must frame why this advance matters beyond the ML community — what scientific, social, or technological barrier it lifts.
-- Nature-family format: concise main text (Article or Letter); Methods section at end of or after main text; Extended Data for additional experiments and supplementary information for ancillary material.
+- Nature-family format: concise main text; original research appears as Articles, Analyses, and Reusability Reports (tests of the robustness and reusability of published code), with no Letter format; Methods section after the main text; Extended Data for additional experiments and supplementary information for ancillary material.
 - A Nature reporting summary (for life sciences / methods-dependent work) may be required; re-check current requirements.
 - Figures must be self-contained and interpretable by a non-specialist: clear captions, defined notation, illustrative architecture diagrams.
 - Ethics statement and data/code availability statement are required; re-check current Nature Portfolio standards for AI disclosure.
@@ -47,8 +47,12 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Machine Intelligence author instructions" and follow the current Springer Nature version.
-- Re-check article type (Article, Letter, Review, Perspective, Comment), length limits, and abstract format.
+- Official author guidelines: https://www.nature.com/natmachintell/submission-guidelines (hub) and https://www.nature.com/natmachintell/content (content types). nature.com returned HTTP 503 on 2026-12-27, so the content-types page was read that day as an archive snapshot of 2026-09-03.
+- Verified essentials, as of that snapshot:
+  - Article and Analysis: main text up to 3,500 words (excluding abstract, Methods, references, and legends); unreferenced abstract up to 150 words; up to 6 display items; about 50 references.
+  - Structure: unheaded introduction, Results, Discussion without subheadings, Methods. Review and Perspective: 3,000–4,000 words, up to 100 references.
+  - Hybrid journal: subscription route or gold open access. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850. A separate 2027 list exists but could not be opened, so check https://www.nature.com/natmachintell/submission-guidelines/publishing-options for the current figure. Reviews and other non-primary types are subscription-only.
+  - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22; https://www.nature.com/nature-portfolio/editorial-policies/ai, snapshot 2026-12-03): every original-research paper needs a data availability statement, and a code availability statement if custom code is central; custom code central to the paper is peer reviewed and must be shared with editors and reviewers; AI use beyond light language polishing or formatting help must be disclosed (extensive copy editing or writing support counts).
 - Confirm code and model availability commitments; check for Nature Portfolio data-sharing policies.
 - Prepare reporting summary if required for the study type.
 - Complete ethics statement, competing-interest declaration, author-contribution statement, and AI-use disclosure (for manuscript preparation).

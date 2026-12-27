@@ -37,18 +37,22 @@ Nature Reviews Drug Discovery is a Springer Nature title and the field-defining 
 ## Structure & house style
 
 - Articles are commissioned; unsolicited work normally enters through a pre-submission proposal (synopsis, outline, author expertise) that the editors evaluate before inviting a full manuscript.
-- Nature Reviews enforces defined length, display-item, and reference limits by article type (Review, Perspective, Analysis); re-check current limits on the live site.
+- Nature Reviews enforces defined length, display-item, and reference limits by article type; Review and Perspective are on the family type list, but "Analysis" is not, so ask the editor how a data-driven piece would be handled.
 - The writing is authoritative and accessible to a cross-disciplinary readership; jargon is explained, and the narrative builds an argument rather than surveying exhaustively.
 - Display items carry much of the synthesis: schematic figures redrawn by the in-house art team, plus structured tables of targets, agents, and trials; authors supply clear source sketches and complete data.
 - Boxes are used for self-contained background, definitions, or methodological asides so the main text keeps its narrative line.
-- A structured summary and key-points list orient the reader; abstracts and headings follow the Nature Reviews template.
+- The abstract is unstructured, and the family format guide does not allow a key-points section at this title; headings follow the Nature Reviews template.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Reviews Drug Discovery for authors" / "submission guidelines" and follow the current Springer Nature version.
+- Official author guidelines: https://www.nature.com/nrd/for-authors, with https://www.nature.com/nrd/for-authors/preparing-your-submission (types, proposals, publishing model) and https://www.nature.com/nrd/for-authors/editorial-process. nature.com returned HTTP 503 on 2026-12-27, so the pages below were read that day as archive snapshots.
+- Verified essentials (preparing-your-submission, snapshot 2024-11-25; editorial process, snapshot 2026-11-05):
+  - Route: articles are commissioned, but proposals for Review-type and Comment-type articles are welcome, sent through the online submission system as a synopsis with a 200-word abstract, a brief description of the main sections, key references, and the author list with affiliations. Nature Reviews titles do not publish original research, case studies, meta-analyses, or systematic reviews.
+  - Nature Reviews family format guide for Reviews and Roadmaps (https://www.nature.com/documents/natrev-articleformatguide-review.pdf, snapshot 2026-11-05): unstructured abstract, ideally 200 words maximum; up to 7 display items; about 25 references per 1,000 words; word count set with the editor; key points are not allowed for Nat. Rev. Drug Discov. Journal-specific word limits were not found.
+  - Review and fees: review-type articles get external peer review; publication is by the subscription route only, with no immediate gold open access option and no publication fee.
 - Confirm the commissioning and pre-submission-proposal process; prepare a synopsis and outline rather than a full unsolicited manuscript unless invited.
-- Re-check article-type definitions and the current word, display-item, and reference limits for Reviews, Perspectives, and Analyses.
+- Re-check article-type definitions and the current word, display-item, and reference limits for Reviews and Perspectives.
 - Re-check competing-interests disclosure (especially industry and consulting ties), funding statements, and AI-use disclosure; confirm any data-source citation requirements for pipeline/quantitative content.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -63,7 +67,7 @@ Nature Reviews Drug Discovery is a Springer Nature title and the field-defining 
 
 ## Common desk-reject triggers
 
-- A primary-research manuscript reporting original experimental or clinical data, which the journal does not publish.
+- A primary-research manuscript reporting original experimental or clinical data, or a case study, meta-analysis, or systematic review; the journal publishes none of these.
 - An unsolicited full review submitted without a pre-submission proposal or editorial invitation.
 - An undifferentiated literature survey with no central argument about where the field stands or is heading.
 - A narrow, specialist update of interest only to a sub-field, lacking the cross-disciplinary significance the readership expects.

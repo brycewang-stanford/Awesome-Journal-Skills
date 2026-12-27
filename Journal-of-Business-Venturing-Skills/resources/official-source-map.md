@@ -51,8 +51,17 @@ through the 2026-05-01 capture); CiteScore **15.4** (was 16.6) and Impact Factor
   still showed USD 4,280 — Elsevier personalizes the charge at submission); publication choice has no effect on peer review or acceptance; subscription route
   has no open-access publication fee; authors can self-archive the accepted manuscript subject to the
   journal's embargo terms.
-- **https://www.editorialmanager.com/jbvi/** — Editorial Manager entry point linked from ScienceDirect.
-  Use for live upload and status tracking.
+- **https://www.editorialmanager.com/jbv/** — JBV's Editorial Manager site, for upload and status
+  tracking. Read 2026-12-27 in the Internet Archive capture of the ScienceDirect journal home dated
+  2026-10-20 (the capture cited above): the "Submit your article" button links to
+  **https://submit.elsevier.com/JBV**, and the calls for papers on the same page name
+  `https://www.editorialmanager.com/jbv` (some of them `https://submit.elsevier.com/JBV`) as the
+  "JBV Submission System". The Editorial Manager and
+  submit.elsevier.com sites themselves were not opened: their robots.txt disallows automated clients.
+- **Correction (2026-12-27):** earlier versions of this pack gave the Editorial Manager code `jbvi`. That
+  site belongs to a different journal, *Journal of Business Venturing Insights*, whose own ScienceDirect
+  home (https://www.sciencedirect.com/journal/journal-of-business-venturing-insights, archived
+  2026-10-17) links its submit button to `submit.elsevier.com/JBVI` and names `editorialmanager.com/jbvi`. Do not upload a JBV manuscript there.
 
 ## Elsevier-wide policy sources
 
@@ -119,6 +128,12 @@ through the 2026-05-01 capture); CiteScore **15.4** (was 16.6) and Impact Factor
   the 2026-06-20 check: separate title page, research-data Option C, data availability statement,
   graphical abstract (encouraged), competing-interest declaration, reference style.
 
+- Manuscript length: search renderings of the Guide for Authors read 2026-12-27 say Original Article
+  submissions are "typically no more than 40 pages" (double-spaced, 12-point Times New Roman, 1-inch
+  margins), but the search tool flagged the rendering as possibly several years old and it does not say
+  whether references and exhibits count. The 2024-02-21 Internet Archive capture of the same page gave a
+  different rule (35 double-spaced pages, references excluded). Read the live guide for the current limit.
+
 ## Machine-readable submission rules
 
 Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree.
@@ -137,9 +152,10 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "required_statements": {"value": ["keywords"], "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors", "note": "competing-interest declaration, CRediT statement and data availability statement were confirmed on 2026-06-20 but not re-surfaced on 2026-11-24"},
     "separate_upload_statements": {"value": ["highlights"], "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors", "note": "3 to 5 bullets, maximum 85 characters each including spaces, required at submission"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors", "note": "only if generative AI was used in manuscript preparation"},
-    "portal": {"value": "Editorial Manager (https://www.editorialmanager.com/jbvi/)", "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing"},
+    "portal": {"value": "Editorial Manager (https://www.editorialmanager.com/jbv/), entered from the journal home via https://submit.elsevier.com/JBV", "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing", "note": "read 2026-12-27 in the 2026-10-20 archived journal home; the code jbvi is Journal of Business Venturing Insights, a different journal"},
     "apc": {"value": "USD 4,210 excluding taxes for optional gold OA (personalized at submission); none on the subscription route", "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing"},
     "llm_policy": {"value": "declare generative-AI use in manuscript preparation at submission in a dedicated declaration section", "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors"},
+    "main_text_pages_max": {"value": null, "note": "a page guideline exists but its current figure and what it counts are not confirmed; see the manuscript-length item under UNVERIFIED"},
     "main_text_words_max": {"value": null, "note": "no main-text word limit stated on the official pages as of 2026-11-24"}
   }
 }

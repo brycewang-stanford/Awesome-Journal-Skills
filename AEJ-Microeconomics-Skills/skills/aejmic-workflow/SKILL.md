@@ -1,6 +1,6 @@
 ---
 name: aejmic-workflow
-description: Use when deciding which aejmic-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an American Economic Journal: Microeconomics (AEJ: Micro) submission. Routes — it does not replace — the specialized skills.
+description: "Use when deciding which aejmic-* sub-skill to invoke next, or when sequencing manuscript work from topic selection through rebuttal for an American Economic Journal: Microeconomics (AEJ: Micro) submission. Routes — it does not replace — the specialized skills."
 ---
 
 # AEJ: Micro Workflow Router (aejmic-workflow)

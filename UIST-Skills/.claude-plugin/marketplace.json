@@ -15,7 +15,7 @@
       "name": "uist-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve UIST-specific skills for interface-systems conference strategy, grounded in the official UIST 2026 Call for Participation, Author Guide, and organizers pages, plus ACM DL and dblp proceedings records, checked on 2026-07-08.",
+      "description": "Twelve UIST-specific skills for interface-systems conference strategy, grounded in the official UIST 2026 Call for Participation, Author Guide, and organizers pages, plus ACM DL and dblp proceedings records.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

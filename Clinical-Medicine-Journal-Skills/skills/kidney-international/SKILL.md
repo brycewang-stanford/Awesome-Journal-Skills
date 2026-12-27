@@ -63,9 +63,10 @@ re-check the live Kidney International author instructions.
 
 ## Structure & house style
 
-- ISN format with a structured abstract and a translational/lay-significance statement;
-  re-check current article types (Clinical Investigation, Basic Research, etc.) and limits
-  on the live guide.
+- ISN format with a graphical abstract, an abstract, and either a Translational Statement
+  (basic research) or a Lay Summary (clinical investigations and trials); Methods come
+  before Results. Re-check current article types (Clinical Investigation, Basic Research,
+  Clinical Trial, etc.) and limits on the live guide.
 - The introduction frames the global clinical or biological gap; the discussion states the
   practice implication and bounds generalizability.
 - A CONSORT/STROBE/PRISMA flow diagram is expected for the relevant clinical design;
@@ -78,9 +79,24 @@ re-check the live Kidney International author instructions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and ISN anchors,
   then cite the current Kidney International page you checked.
-- Search the live site for "Kidney International ISN instructions for authors" and follow
-  the current version.
-- Re-check article types, abstract and significance-statement format, and word/figure/reference limits.
+- Official author guidelines:
+  https://www.sciencedirect.com/journal/kidney-international/publish/guide-for-authors.
+  The live page refuses automated reads; details below come from the archive snapshot of
+  2024-01-18, read 2026-12-27, so confirm each one.
+- As of that snapshot. Original articles and clinical trials: 4000 words excluding
+  abstract, references, tables, and figures; Lay Summary of 100-150 words or
+  Translational Statement up to 100 words. Review is single-blind.
+- Abstract and summary formats need a live check: the 2024 snapshot asks for a 250-word
+  abstract without subheadings, while a 2026-12-27 search rendering of the current page
+  shows 250-300 words with subheadings in one place and a single paragraph without
+  headings in another, and also gives 150 words for the Translational Statement/Lay
+  Summary.
+- Study-specific checklists (CONSORT, STROBE, PRISMA, MOOSE, STARD) must be uploaded,
+  trials need registration before submission, and every manuscript ends with a data
+  sharing statement. The graphical abstract is mandatory, submitted at revision. Page
+  charges are US$165 per page for research articles (2024 snapshot; same figure in the
+  search rendering).
+- Re-check article types, abstract and Translational Statement/Lay Summary format, and word/figure/reference limits.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/ARRIVE),
   data/code-availability, and protocol/SAP submission.
 - Re-check IRB/ethics and consent, transplant-donor consent where relevant, animal-care/IACUC

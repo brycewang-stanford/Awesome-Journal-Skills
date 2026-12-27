@@ -1,6 +1,6 @@
 ---
 name: joint-international-conference-on-computational-linguistics-language-resources-and-evaluation
-description: Use when targeting Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for language resources.
+description: Use when targeting Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for language resources. The joint event took place only in 2024; LREC and COLING run separate calls again.
 ---
 
 # Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING)
@@ -8,6 +8,8 @@ description: Use when targeting Joint International Conference on Computational 
 ## Conference positioning
 
 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING) is a top computer-science conference venue for language resources, evaluation, corpora, annotation, linguistic infrastructure, and computational linguistics. It rewards a resource or evaluation paper with documentation, licensing, annotation reliability, and reuse value. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+
+**Venue status (checked 2026-12-27).** LREC-COLING was the joint 2024 edition (Torino, May 20-25, 2024), organized by ELRA and the ICCL. No joint call is open now: the parents run separately again, as **LREC 2026** (Palma de Mallorca, May 11-16, 2026) and **COLING 2027** (Macau, May 9-14, 2027). Send resource and evaluation papers to the next LREC, and general computational-linguistics papers to COLING (`international-conference-on-computational-linguistics`). Read "LREC-COLING" below as shorthand for that community, not as a venue with a deadline.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -32,7 +34,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: language resources, evaluation, corpora, annotation, linguistic infrastructure, and computational linguistics.
 - Distinctive fingerprint for reviewer calibration: language, resources, evaluation, corpora, annotation, linguistic, infrastructure, computational, linguistics, venue-specific, contribution, lrec-coling.
-- Official anchor domain: lrec-coling.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchors: ELRA's LREC page (https://www.elra.info/elra-events/lrec/) for LREC, and the edition site (https://2027.coling-iccl.org/) for COLING. The 2024 joint edition is at https://lrec-coling-2024.org/. Quote annual rules only after opening the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,7 +45,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   generation-conference` (INLG), `sigdial-conference-on-discourse-and-dialogue` (SIGDIAL),
   `starsem-conference-on-computational-semantics` (*SEM), `interspeech` (INTERSPEECH). Break
   ties by contribution type, evidence shape, reviewer community, and the current official CFP
-  from lrec-coling.org.
+  of LREC or COLING.
 
 ## LREC-COLING-specific routing detail
 
@@ -69,9 +71,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://lrec-coling.org/
+- Official calls (read 2026-12-27): LREC 2026 at https://lrec2026.info/third-call-for-papers/ and COLING 2027 at https://2027.coling-iccl.org/calls/main_conference_papers/.
+- **LREC is biennial and organized by ELRA; LREC 2026 has met.** ELRA's call for expressions of interest to host LREC 2028 or 2030 closed June 22, 2026, and its LREC page named no 2028 host, dates, or call when read.
+- **LREC 2026 rules, as a baseline only:** 4 to 8 pages, excluding acknowledgements, references, ethics statement, and limitations; **no appendices or supplementary material at submission** (an appendix of up to 10 pages is allowed at camera-ready); double-blind; no anonymity period for preprints; in-person presentation.
+- **COLING 2027:** long papers up to 8 pages and short up to 4, a mandatory limitations section, unlimited references and appendix. The last eligible ARR cycle closed October 12, 2026 and commitment closed December 23, 2026, so it is no longer open to new papers.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: ARR/START/ACL Rolling Review or the current ACL-family submission portal, plus ACLPUB formatting when applicable.
+- Confirm the portal: LREC 2026 used Softconf START, not ARR; COLING 2027 takes papers only through ACL Rolling Review.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -93,7 +98,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses LREC-COLING's bar, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `european-chapter-of-the-association-for-computational-linguistics`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses LREC-COLING's bar, compare against `international-conference-on-computational-linguistics` / `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `european-chapter-of-the-association-for-computational-linguistics`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

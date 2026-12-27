@@ -54,7 +54,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   scheduling, or hardware/software co-design boundary. If the contribution is a
   deployed OS service, network protocol, storage system, or application-level
   recommender workload with no new microarchitectural mechanism, route to
-  OSDI/SOSP/ATC/NSDI/SIGCOMM/RecSys instead.
+  OSDI/SOSP/NSDI/SIGCOMM/RecSys instead.
 - Build the artifact or prototype far enough that the core design can be measured under realistic workloads.
 - Use appropriate baselines, sensitivity analyses, and workload characterization; systems reviewers look for hidden bottlenecks.
 - Separate engineering effort from research contribution: name the abstraction, mechanism, or tradeoff.
@@ -71,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.microarch.org/micro59/
+- Official call: https://www.microarch.org/micro59/submit/papers.php and https://www.microarch.org/micro59/submit/guidelines.php (MICRO 2026; taken from the MICRO depth pack's official source map, verified 2026-11-24; both pages were re-read 2026-12-27 and match).
+- Verified essentials, MICRO 2026 (59th edition, Athens, October 31 - November 4, 2026), as of those dates:
+  - That cycle is over (papers were due April 7, 2026) and MICRO 2027 had not been announced; treat the rules below as the last published ones, not as 2027 rules.
+  - At most 11 pages excluding references, no appendix, at least 9-point body text, page numbers required; every reference must list all authors ("et al." is grounds for rejection).
+  - Double-blind with a rebuttal/revision window; the author list froze at the abstract deadline. The Industry Track was single-blind.
+  - Artifact evaluation after acceptance was voluntary but opt-out: accepted papers were enrolled unless withdrawn. No generative-AI policy appeared in the 2026 guidelines.
+- For the full workflow install `micro-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses MICRO's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses MICRO's bar, compare against `international-symposium-on-computer-architecture` / `ieee-international-symposium-on-high-performance-computer-architecture` / `architectural-support-for-programming-languages-and-operating-systems`, or a systems venue such as `acm-symposium-on-operating-systems-principles` when the contribution sits above the hardware. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

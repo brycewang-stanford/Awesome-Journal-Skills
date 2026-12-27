@@ -23,35 +23,41 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Conceptual papers across all management domains — OB, leadership, strategy, organizational theory, HRM, entrepreneurship — unified by a genuine theoretical advance.
 - New theory: novel constructs and definitions, propositions, process models, multilevel or cross-level theorizing, and integration of disparate literatures into a new framework.
 - Theory that reorients an established stream — challenging an assumption, resolving a tension, or specifying boundary conditions that change predictions.
-- No data, no hypotheses-then-tests; propositions (not testable hypotheses run on a sample) are the currency.
+- No data, no hypotheses-then-tests. Many papers state propositions, but AMR says formal propositions are not required and is open to different formats.
 
 ## Method & evidence bar
 
 - "Method" is logical rigor: assumptions stated, mechanisms specified, the argument internally consistent and the inferential chain explicit at every step.
 - Novelty is non-negotiable — the paper must say something the field does not already know; a competent synthesis without a new idea is not enough (that is AMA's job).
-- Constructs must be clearly defined, distinct from existing ones, and theoretically grounded; propositions should follow necessarily from the stated logic.
+- Constructs must be clearly defined, distinct from existing ones, and theoretically grounded; any propositions should follow necessarily from the stated logic.
 - Strong AMR papers anticipate counterarguments, specify scope/boundary conditions, and make the theory falsifiable in principle (even though it is not tested here).
 
 ## Structure & house style
 
 - The front end frames a theoretical problem, tension, or unexplained phenomenon and states why existing theory cannot handle it.
-- The body develops the argument step by step, typically culminating in numbered propositions and often a figure depicting the theoretical model.
+- The body develops the argument step by step, often culminating in numbered propositions (optional) and a figure depicting the theoretical model.
 - The discussion states the contribution as how the field's theoretical understanding changes, plus directions for future empirical work and bounded implications.
 - Writing quality and conceptual clarity are weighted heavily; AMR rewards elegant, tightly reasoned prose.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Academy of Management Review submission guidelines / information for contributors" and follow the current version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style (APA), and the conceptual-paper expectations.
-- Re-check current policies on AI-use disclosure and any limits on empirical content (AMR is a theory journal — confirm what, if any, illustrative data are permitted).
+- Official author guidelines: https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/submitting-to-review/ (the live page refuses automated reads; read 2026-12-27 in an archive snapshot of 2026-10-08; fees and style guide per the depth pack's source map, 2026-11-23).
+- Verified essentials, as of those dates:
+  - Upload a Word file with the title page and all author-identifying references removed; acknowledgments go in the cover letter.
+  - Length guide: initial submissions of at most 30 double-spaced pages, excluding references, tables, and figures. Abstract at most 200 words.
+  - One submission per paper: overlap with an earlier AMR submission must be declared, and a rejected paper cannot come back unless it is substantially a new one. Take posted drafts offline during review.
+  - No submission fee; disclose AI use in the cover letter and acknowledgements.
+- For the full workflow install `amr-skills`.
+- Re-check the length guide and the AOM Style Guide (AOM's own author-date style, not APA).
+- Re-check the AI-use policy, and confirm what, if any, illustrative data are permitted; the page read does not say.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
 
 - [ ] One sentence stating the new theory — what scholars will reason about differently after reading this.
 - [ ] The contribution is novel theory, not a review or a restatement of known relationships.
-- [ ] Propositions follow logically from explicitly stated assumptions and mechanisms.
+- [ ] Propositions, if used, follow logically from explicitly stated assumptions and mechanisms.
 - [ ] No empirical test masquerades as the contribution; the paper stands on argument.
 - [ ] Framing, references, and anonymization match the current AMR guide.
 
@@ -66,7 +72,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Theory plus an empirical test → `academy-of-management-journal`; a broad empirical management paper → `journal-of-management-en`.
 - An integrative, agenda-setting review of a stream → `academy-of-management-annals`.
-- Organization-theory conceptual work with a computational or behavioral leaning → `organization-science`; European process / institutional / critical theory → `organization-studies` or `journal-of-management-studies`.
+- Organization-theory conceptual work with a computational or behavioral leaning → `organization-science`; European process / institutional / critical theory → `journal-of-management-studies`, or `organization-studies` if the paper has empirical data.
 - Sociology-of-organizations theory with eventual data → `administrative-science-quarterly`; strategy theory → `strategic-management-journal`.
 - Entrepreneurship theory → `entrepreneurship-theory-and-practice` or `journal-of-business-venturing`; interdisciplinary social science of work → `human-relations`.
 
@@ -78,6 +84,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is this novel, rigorously argued theory with no data?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / length / APA / theory-only / AI disclosure>
+[Official items to re-check] <submission system / length / AOM style / theory-only / AI disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

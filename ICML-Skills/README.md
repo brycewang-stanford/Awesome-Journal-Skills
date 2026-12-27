@@ -12,7 +12,7 @@ writing style, related work, experiments, and workflow routing.
 |---|---|
 | `icml-topic-selection` | Decide whether the paper fits an ICML contribution type (including Position Papers, now in the main track) or another venue. |
 | `icml-workflow` | Plan the lifecycle from fit diagnosis through PMLR-ready camera-ready work. |
-| `icml-submission` | Audit OpenReview, LaTeX, 8-page body, anonymity, supplement, impact and AI Disclosure statements, quotas, and policy risks. |
+| `icml-submission` | Audit OpenReview, LaTeX, 8-page body, anonymity, supplement, impact and AI Disclosure statements, quotas, the submission fee, and policy risks. |
 | `icml-review-process` | Understand reciprocal reviewing, reviewer/AC behavior, ethics, LLM-review policy, and public review records. |
 | `icml-author-response` | Draft concise rebuttals and the follow-up reviewer-author discussion replies. |
 | `icml-camera-ready` | Prepare accepted-paper PDF, PMLR agreement, lay summary, public artifacts, and post-conference revision. |
@@ -26,8 +26,11 @@ writing style, related work, experiments, and workflow routing.
 ## Source Discipline
 
 The pack was moved to ICML 2027 (Rio de Janeiro, July 31 - August 6, 2027; abstracts January 14,
-full papers January 22, 2027 AoE) and checked against the official ICML 2027 call, author
-instructions, generative-AI policy and reviewer instructions on 2026-11-23. ICML policies change yearly:
+full papers January 22, 2027, both 11:59 PM AoE) and re-verified against the official ICML 2027
+call, author instructions, generative-AI policy, Peer Review FAQ and reviewer instructions on
+2026-12-27. **New for 2027: a US$20 submission fee per paper, due January 28, 2027 (AoE); unpaid
+papers without a granted waiver are desk rejected.** Co-authors without an OpenReview account should
+create one by December 31, 2026 (AoE). ICML policies change yearly:
 always reopen the current CFP, Author Instructions, Peer Review FAQ, OpenReview group, and LLM-review
 policy before submission-ready advice.
 

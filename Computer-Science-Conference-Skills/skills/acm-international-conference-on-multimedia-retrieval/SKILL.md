@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: image/video/audio retrieval, cross-modal search, representation learning, and multimedia indexing.
 - Distinctive fingerprint for reviewer calibration: image, video, audio, retrieval, cross-modal, search, representation, learning, multimedia, indexing, venue-specific, contribution, icmr.
-- Official anchor domain: www.icmr.cc. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor: https://sites.google.com/view/www-acmicmr-org (ICMR Steering Committee page; `www.icmr.cc` did not answer on 2026-12-27). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -71,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.icmr.cc/
+- Official call for regular papers, ICMR 2027 (17th edition, Singapore, June 7-10, 2027): https://www.icmr2027.org/cfc (read 2026-12-27).
+- Verified essentials, ICMR 2027, as of that date:
+  - Long and short papers due 31 January 2027 (AoE), notification 1 April 2027.
+  - Long papers at most 8 pages and short papers at most 4 pages, each plus up to 2 pages of references only; no appendices in the paper; one optional anonymized supplementary file. ACM `sigconf` two-column format.
+  - Double-blind. Each submission must nominate a qualified reviewer with a CMT account, and at most 5 submissions per author count across the technical and Brave New Ideas tracks.
+  - ACM proceedings, open access (APC applies outside ACM Open institutions unless waived). The conference is hybrid.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Portal: Microsoft CMT for ICMR 2027 (`cmt3.research.microsoft.com/ACMICMR2027/`).
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ICMR's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ICMR's bar, compare against `acm-international-conference-on-multimedia` / `acm-sigir-conference-on-research-and-development-in-information-retrieval` / `european-conference-on-information-retrieval` / `acm-international-conference-on-information-and-knowledge-management` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

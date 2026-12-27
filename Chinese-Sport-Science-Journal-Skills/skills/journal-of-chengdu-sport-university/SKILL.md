@@ -40,13 +40,13 @@ description: Use when targeting 《成都体育学院学报》(Journal of Chengd
 ## 路由防误投
 
 - 本刊在史学 / 文化 / 民族传统体育最具特色；这类稿件优先本刊。
-- 先比较：一般综合分量 → `journal-of-beijing-sport-university` / `china-sport-science`；体育社会科学理论 → `journal-of-sports-research` / `journal-of-shanghai-university-of-sport`；思辨理论 → `sports-and-science`；应用 / 竞技 → `china-sport-science-and-technology`；运动人体科学实验 → `journal-of-tianjin-university-of-sport`。
+- 先比较：一般综合分量 → `journal-of-beijing-sport-university` / `china-sport-science`；体育社会科学理论 → `journal-of-sports-research` / `journal-of-shanghai-university-of-sport`；思辨理论 → `sports-and-science`；应用 / 竞技 → `china-sport-science-and-technology`；运动人体科学实验 → `china-sport-science` / `china-sport-science-and-technology`。
 - 常见误投：纯历史学 / 民俗学稿若与体育本体关系弱，应回史学 / 民族学渠道。正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式 / 流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从成都体育学院 / 期刊官网、官方采编系统或官方 CNKI 页面开始核验，并说明核验日期。
-- 检索"《成都体育学院学报》 投稿须知 / 征稿简则 / 作者指南"，以官方页面为准；不要沿用二手代投网站格式
+- 官方投稿指南入口：<https://cdtyxb.cdsu.edu.cn/cdtyxyxb/submission-guidelines>。2026-12-27 访问时站点要求人机验证，未能读取；2025-12-14 的网页存档只存下页面框架，没有正文。因此篇幅、摘要字数、审稿方式、伦理要求和费用均**未核实**，请投稿前自行打开该页确认；不要沿用二手代投网站格式
 - 核对匿名正文、作者信息页、基金信息、摘要 / 关键词 / 中图分类号、参考文献（含史料引证）格式
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
@@ -72,7 +72,7 @@ description: Use when targeting 《成都体育学院学报》(Journal of Chengd
 - "体育史 / 武术 / 民族传统体育 / 养生文化" → 本刊对口
 - "一般综合分量" → 《北京体育大学学报》/《体育科学》
 - "体育社会科学理论 / 思辨" → 《体育学研究》/《体育与科学》
-- "实验 / 训练应用" → 《天津体育学院学报》/《中国体育科技》
+- "实验 / 训练应用" → 《体育科学》/《中国体育科技》
 
 ## 输出格式
 

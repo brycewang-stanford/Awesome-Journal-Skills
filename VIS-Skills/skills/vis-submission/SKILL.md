@@ -7,48 +7,65 @@ description: Use when auditing an IEEE VIS full-paper submission for PCS readine
 
 Run this audit before uploading to the **Precision Conference System (PCS)**. IEEE VIS full papers
 are published as **journal articles in IEEE TVCG**, so the submission is judged at a journal bar
-even though it also earns a conference slot. Every number below was read from the IEEE VIS 2026
-Call for Full Papers and Paper Submission Guidelines, re-read directly on `ieeevis.org` on
-2026-11-24 (see `resources/official-source-map.md`). VIS 2026 has met and the IEEE VIS 2027
-(Chicago) call is not yet published, so treat these as the latest published snapshot and reopen the
-live call first.
+even though it also earns a conference slot. Every number below was read from the **IEEE VIS 2027**
+(Chicago, 7-12 November 2027) Call for Papers and Paper Submission Guidelines on `ieeevis.org` on
+2026-12-27 (see `resources/official-source-map.md`). Reopen the live call before you act on a date.
 
 ## The two-deadline structure (abstract, then paper)
 
-VIS separates the **abstract** deadline from the **full-paper** deadline, and both are AoE:
+VIS separates the **abstract** deadline from the **full-paper** deadline, and all cutoffs are 23:59 AoE:
 
-- **Abstract (VIS 2026: 21 March 2026)** locks title, abstract, authors, and area/keyword choices.
-  The **author list must be final at this point** — you cannot add authors after it. The abstract
-  also drives area routing and reviewer bidding.
-- **Full paper (VIS 2026: 31 March 2026)** uploads the PDF. After this, **title, abstract, and the
-  main PDF are frozen**.
-- **Supplemental material (VIS 2026: 7 April 2026)** has its own later window — a one-week
-  extension introduced so authors can finish and properly anonymize videos, data, and code after
-  the paper is in. Do not treat it as extra time for the paper itself.
+- **Abstract (VIS 2027: 21 March 2027, mandatory)** registers title, abstract, the complete author
+  list, area, and reviewer expertise descriptors. The **author list must be complete at this point**,
+  even for an anonymized paper — you cannot add authors after it, nor after acceptance. A paper with
+  no registered abstract is not considered. The abstract also drives area routing and bidding.
+- **Full paper (VIS 2027: 31 March 2027)** uploads the PDF, including any appendix you want in the
+  same file. The 2027 guidelines still allow minor edits to title, abstract, and **author order**
+  during reviewing, especially when reviewers ask; do not read that as time to rewrite the paper.
+- **Supplemental material (VIS 2027: 7 April 2027)** has its own later window — one extra week to
+  finish and properly anonymize videos, data, and code. After it, do not alter the material, even
+  where it is hosted externally. Do not treat it as extra time for the paper itself.
 
 Register the abstract with the *real* title and area, not a placeholder — misrouting to the wrong
 of the six areas puts your paper in front of the wrong Area Paper Chair and reviewer pool.
 
 ## PCS mechanics
 
-In PCS, at the top of the Submissions tab select society **VGTC**, conference **VIS 2026**, track
-**VIS 2026 Full Papers**. Getting the society/track wrong files your paper against a sibling VGTC
-venue (VR, ISMAR) or the wrong track. Fill conflicts, the primary area, and keywords carefully —
-they determine your reviewers.
+In PCS, at the top of the Submissions tab select society **VGTC**, conference **VIS 2027**, track
+**VIS 2027 Full Papers**. Getting the society/track wrong files your paper against a sibling VGTC
+venue (VR, ISMAR) or the wrong track. Fill conflicts, the primary area, and the reviewer
+expertise descriptors carefully — they determine your reviewers. Three form items to settle early:
+
+- **Reviewer expertise descriptors** (called "keywords" until 2026): tick what a *reviewer* of the
+  paper needs to know, not every topic the paper touches.
+- **Volunteer-reviewer slot (new in 2027):** each paper is encouraged to nominate one of its authors
+  as an external reviewer — someone who has authored VIS papers and is neither on the PC nor a junior
+  reviewer. The guidelines state no penalty for leaving it empty.
+- **Suggested external reviewers (optional):** 1-3 unconflicted people, each with e-mail, website, and
+  a reason. Never contact them about the submission; PC, APC, and OPC members are not eligible.
 
 ## Format and page budget
 
-- **IEEE VGTC / TVCG-conference template**, unmodified. This is the VGTC document class (the
-  journal template for special-issue TVCG papers, linked from `tc.computer.org/vgtc/publications/journal/`:
-  LaTeX at `github.com/ieeevgtc/tvcg-journal-latex`, plus Word and Typst versions; the older
-  `ieee-vgtc/vis-latex-submission-template` repo was archived in March 2026) — not
+- **TVCG Journal Track template (IEEE VGTC)**, unmodified and in its current release, linked from
+  `tc.computer.org/vgtc/publications/journal/` (LaTeX at `github.com/ieeevgtc/tvcg-journal-latex`,
+  plus Word and Typst versions). The VGTC *conference* template is for short papers only. Not
   `acmart`, and not a generic two-column IEEEtran habit carried from another IEEE venue.
-- **Page budget (verify per cycle):** **up to 9 pages of content** plus **up to 2 pages that
-  contain only references, links to supplemental material, figure credits and acknowledgements** —
-  the "9+2" budget. Figures, tables, and text all count toward the 9; nothing decision-critical can
-  hide in the reference pages. More than 2 reference pages needs a justification and TVCG approval.
-- **Appendices (new in 2026):** may be appended to the main PDF *after* page 11 (not counted), or
-  uploaded separately; each submitted file is capped at **300 MB**.
+- **Page budget (VIS 2027):** **up to 9 pages of content** plus **up to 2 further pages** for
+  references, the Supplemental Materials Index, and figure credits — the "9+2" budget, 11 pages in
+  all. Figures, tables, and text all count toward the 9; nothing decision-critical can hide on the
+  last two pages. References may exceed 2 pages if the paper stays within 11; beyond 11 needs a
+  justification and TVCG approval, so write to the OPCs first.
+- **Acknowledgements and the optional author contribution statement** also live on those two pages but
+  stay **hidden during review**; reserve the space for them now. The contribution statement is a 2027
+  pilot, covers human authors only, and is not where AI use is disclosed.
+- **DOIs (required in 2027):** every reference that has a DOI must show it, hyperlinked (short DOIs are
+  fine). Papers missing a substantial number of DOIs may be desk rejected. In LaTeX use one of the
+  template's `hyperref` BibTeX styles.
+- **Supplemental Materials Index (new in 2027):** a short section on the two extra pages with links
+  and a one-line description of each item — never the material itself. Anonymize the links if you
+  submit double-blind.
+- **Appendices:** may be appended to the main PDF *after* page 11 (not counted, due with the paper on
+  31 March), or uploaded separately by 7 April; each submitted file is capped at **300 MB**.
 - Margins, font, and columns are fixed by the template; recover space by editorial compression, not
   by shrinking the template.
 
@@ -77,24 +94,45 @@ double-blind.
 - If your contribution is a technique, system, study, or dataset, prepare the **open materials**
   now (anonymized for review): code, data, stimuli, analysis scripts, and a supplemental video.
 - Preregistration, if your study used it, should be cited (anonymously) — it strengthens an
-  empirical claim and is surfaced again in the Open Practices form at camera-ready.
+  empirical claim. The VIS 2027 Open Practices page does not list it, so the paper must carry it.
 - Cache anything you cannot regenerate (model outputs, crowd-study responses) before the deadline.
+
+## Generative-AI disclosure (rewritten for 2027)
+
+AI tools may be used if disclosed; editing and grammar use is exempt. The disclosure has two moments:
+
+```text
+[At review]      put the detail in the SUPPLEMENTAL materials:
+                 - AI that produced major research contributions (the software presented, the
+                   analysis pipeline, conclusions drawn from data)
+                 - EVERY figure, image, or video generated or edited with AI
+                 - ideally prompts, agent/skill files, chat histories (anonymized), or a line
+                   saying why they cannot be shared
+                 and say so in the PAPER too when AI is integral to the method or contribution
+[At publication] a statement in the acknowledgements; VIS suggests: "AI was used in the creation of
+                 this paper, see the Supplemental materials for more information."
+```
+
+The authors answer for the accuracy of AI-assisted citations, methods, and text. The 2026 wording
+(name the system and the sections in the paper) no longer describes where VIS wants the detail.
 
 ## Desk-risk triage
 
 | Finding at audit time | Severity | Real fix |
 |---|---|---|
-| Content over 9 pages | Desk-reject-grade | Cut or move to supplemental; the 2 reference pages do not absorb body text |
+| Content over 9 pages | Desk-reject-grade | Cut or move to supplemental; the 2 extra pages do not absorb body text |
+| Many references without DOIs | Named desk-reject ground (2027) | Add hyperlinked DOIs to every entry that has one |
+| AI-made figure or AI-built analysis not disclosed | Policy breach | Add the disclosure to the supplement, and to the paper if integral |
 | Template altered (margins, shrunk font, wrong class) | Named desk-reject ground | Recompile with the clean VGTC template; recover space editorially |
-| Author added after the abstract deadline | Not permitted | Nothing fixes this post-abstract; finalize authorship before 21 March-equivalent |
+| Author added after the abstract deadline | Not permitted | Nothing fixes this post-abstract; finalize authorship before 21 March 2027 |
 | Identity leak in a double-blind PDF, video, or repo link | Anonymity violation | Re-anonymize and re-host; scrub PDF and video metadata |
 | Supplemental video unplayable / wrong codec | Reviewers cannot assess it | Re-encode to the required format before the supplemental deadline |
-| Same work under review at another venue | Dual-submission exposure | Withdraw one; verify the current concurrent-submission wording |
+| Same or similar work under review at another venue | Strictly forbidden; rejected early in review | Withdraw one before submitting |
 
 ## Final-week order of operations
 
 1. Freeze the paper's argument early; the abstract you register must match the final paper.
-2. Submit the abstract with final authors, primary area, and keywords before the abstract cutoff.
+2. Submit the abstract with final authors, primary area, and expertise descriptors before the abstract cutoff.
 3. Build and anonymize the supplemental package (video, code, data) for its own later deadline.
 4. Run the mechanical anonymity checks on the *final* PDF and *final* supplemental archive.
 5. Confirm PCS society/conference/track selection and every conflict a day early.
@@ -105,12 +143,10 @@ double-blind.
 - The abstract/paper/supplemental dates and the second-round timeline.
 - The page budget and which VGTC/TVCG template revision is required.
 - Whether double-blind is optional or mandatory this year, and the anonymization guidance.
-- Dual-submission wording and the generative-AI disclosure rule (2026: IEEE policy — disclose
-  AI-generated text, figures, images or code, name the system and the sections; editing/grammar use
-  exempt). The VSC's 2026 town hall flagged tentative 2027 AI-use guidelines and an optional
-  author-contribution-statement pilot — check the IEEE VIS 2027 call when it appears.
+- Dual-submission wording, the generative-AI disclosure rules, and whether author contribution
+  statements become mandatory after the 2027 pilot.
 - Human-participant studies: state IRB/ethics approval (or exemption) and informed consent; at
-  submission the statement may be anonymized. Not a desk-reject ground in 2026, but checked at
+  submission the statement may be anonymized. Not a desk-reject ground in 2027, but checked at
   acceptance.
 
 ## Automated preflight (run this first)
@@ -139,9 +175,10 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 [VIS submission status] ready / blocked / needs work
-[Abstract] title/authors/area/keywords locked by the abstract deadline? yes/no
-[PCS] society VGTC / VIS 2026 / Full Papers track selected? conflicts complete?
-[Format] pages used (content/refs), VGTC template compliance
+[Abstract] title/authors/area/descriptors registered by the abstract deadline? yes/no
+[PCS] society VGTC / VIS 2027 / Full Papers track selected? conflicts complete?
+[Format] pages used (content/extra), TVCG template compliance, DOIs complete, Supplemental Materials Index
+[AI use] disclosed in the supplement (and in the paper if integral)? yes/no/none used
 [Anonymity] double-blind? clean / leaks: <where, incl. video/repo>
 [Open materials] code/data/video prepared and anonymized? yes/no
 [Fix queue] <ordered, with owners and dates before the AoE cutoff>

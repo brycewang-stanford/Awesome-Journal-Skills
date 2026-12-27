@@ -13,9 +13,18 @@ cycle-specific.
 
 - RecSys review is **mutually anonymous** (double-blind). Each submission is read by **at least
   three PC members** and overseen by a **Senior PC member** who synthesizes the recommendation.
-- There is an author **rebuttal** phase (2026: June 4-9) for a short clarifying narrative —
-  500 characters in 2026, for factual errors and misconceptions only.
-- Reviewers weigh recommendation novelty, evaluation validity, reproducibility, clarity, and
+- After reviews there is an **author clarification period** (2027 Main Track: May 13–20; called the
+  rebuttal in 2026) — one anonymous note of up to 500 characters, for factual errors and
+  misconceptions only. New material or proposed revisions void it.
+- New for 2027: **reciprocal reviewing**. Each submission designates one qualified co-author as a
+  potential reviewer by the paper deadline (April 8, 2027); chairs may call on nominees depending on
+  submission volume, so tell that co-author to keep April–June workable.
+- Submissions are screened with text-similarity tools and possibly other computational analysis;
+  the 2027 call says automated analysis is never the sole basis for a decision.
+- Decisions arrive June 24, 2027. Chairs assign accepted papers to oral or poster; the call says the
+  format does not reflect standing.
+- The 2027 call names relevance, originality, rigor and impact on the field, plus replicability.
+  In practice reviewers weigh recommendation novelty, evaluation validity, reproducibility, clarity, and
   relevance to the recommender community — not raw metric wins alone.
 - The most useful reply is a decision-focused clarification that gives the Senior PC a clean
   rationale for acceptance or rejection.
@@ -45,8 +54,8 @@ cycle-specific.
 ## Stage-by-stage realism
 
 - Initial reviews: triage by what the Senior PC would weigh, not by reviewer tone.
-- Rebuttal: the window is short; an early, precise narrative on the central evaluation objection
-  beats a late line-by-line reply (see `recsys-author-response`).
+- Clarification: one week and 500 characters; a precise correction on the central evaluation
+  misreading beats a line-by-line reply (see `recsys-author-response`).
 - Decision: the Senior PC synthesizes; one unresolved evaluation-validity objection outweighs
   several resolved clarity complaints.
 - Post-decision: ACM Digital Library publication means the rights form and metadata become the
@@ -56,15 +65,15 @@ cycle-specific.
 
 Two reviewers like the method; one flags that baselines were tuned only on defaults. At RecSys
 that single objection is decisive because it maps onto the community's reproducibility anxiety —
-so the rebuttal must resolve *that* thread, with the equal-budget grid, before polishing anything
-the other reviewers raised.
+so if the paper does report an equal-budget grid, the 500-character clarification should spend itself
+on *that* misreading. If the baselines really were on defaults, no clarification can fix it.
 
 ## Output format
 
 ```text
-[Current stage] submitted / reviews / rebuttal / decision / camera-ready
+[Current stage] submitted / reviews / clarification / decision / camera-ready
 [Decision actors] <PC reviewers / Senior PC>
 [Likely leverage] <novelty / evaluation validity / deployment relevance / reproducibility / clarity>
-[Forbidden moves] <identity leak / unseen new results / unsupported deployment claims>
+[Forbidden moves] <identity leak / new material or proposed revisions / unsupported deployment claims>
 [Next response move] <one action>
 ```

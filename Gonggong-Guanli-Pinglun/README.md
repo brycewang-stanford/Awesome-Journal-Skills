@@ -8,13 +8,13 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 公共管理 |
-| **主办/出版** | 清华大学主办（清华大学出版社出版） |
+| **主办/出版** | 教育部主管 · 清华大学主办（清华大学出版社出版） |
 | **创刊** | 2019 |
 | **ISSN** | 2096-7713 · CN 10-1653/D0 |
 | **周期** | 季刊 |
 | **收录/地位** | CSSCI |
 | **官网** | [gogl.cbpt.cnki.net](https://gogl.cbpt.cnki.net/portal) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`china-public-administration-review`](../Chinese-SocialScience-Journal-Skills/skills/china-public-administration-review/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

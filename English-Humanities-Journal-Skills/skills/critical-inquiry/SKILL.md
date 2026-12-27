@@ -1,6 +1,6 @@
 ---
 name: critical-inquiry
-description: Use when targeting Critical Inquiry or deciding whether a theoretical or interdisciplinary critical-humanities manuscript fits this venue. Encodes the journal's high-theory fit, the agenda-setting argument bar, conceptual-stakes and cross-disciplinary expectations, house style and double-blind norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Critical Inquiry or deciding whether a theoretical or interdisciplinary critical-humanities manuscript fits this venue. Encodes the journal's high-theory fit, the agenda-setting argument bar, conceptual-stakes and cross-disciplinary expectations, house style and review norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Critical Inquiry (critical-inquiry)
@@ -46,21 +46,25 @@ instructions.
 
 ## Structure & house style
 
-- Long-form essay sustaining an ambitious argument; re-check current length expectations and essay types on the live guide.
+- Long-form essay sustaining an ambitious argument, at most 9,500 words including discursive notes and all bibliographical information.
 - The conceptual intervention and its stakes are established early; the essay builds, not merely accumulates examples.
-- Citation follows the journal's current style (Chicago-based humanities form); notes carry substantive dialectic and qualification.
-- Double-blind review: anonymize the manuscript (self-citations and acknowledgements) per current policy.
+- Footnotes roughly following the Chicago Manual of Style, 17th ed., with no works-cited list; notes carry substantive dialectic and qualification.
+- Peer review runs through the editors-in-chief in consultation with the editorial team. The official pages do not say whether it is blind and give no anonymization instructions; ask the editorial office if it matters.
 - Quotations from other languages appear with translations per policy; reproduced images require permissions and meet specifications.
 - Prose is demanding but lucid; the difficulty is in the ideas, not in avoidable obscurity.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the press anchors, then cite the current Critical Inquiry page you checked.
-- Search the live site for "Critical Inquiry submission guidelines" and follow the current version.
-- Re-check essay types, length expectations, and the abstract requirement.
-- Confirm the citation/style format and anonymization for double-blind review.
+- Official author guidelines: https://criticalinquiry.uchicago.edu/info/submissions/ (read 2026-12-27; it agrees with the Critical Inquiry depth pack's source map).
+- Verified essentials, as of that date:
+  - Articles up to 9,500 words including notes; Critical Responses (to Critical Inquiry articles only) up to 3,000; Reviews of a single current monograph up to 500. No abstract requirement is stated.
+  - No contribution composed or enhanced with generative AI; where a project requires AI, its use must be disclosed and documented at submission.
+  - Word file via Editorial Manager, images as separate 300 ppi JPEG/TIFF files; no simultaneous submission. No submission fee is mentioned; optional gold open access is USD 2,500.
+- For the full workflow install `ci-skills` (Critical-Inquiry-Skills).
+- Re-check word caps, footnote style, and any anonymization instruction before upload.
 - Re-check image-reproduction permissions/specifications and the translation policy for non-English quotation.
-- Re-check prior-presentation/preprint, simultaneous-submission, and AI-use disclosure policies.
+- Material that has already appeared online or in print is generally not published unless cited and quoted as such; re-check this rule and the AI policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -70,7 +74,7 @@ instructions.
 - [ ] Engagement with the primary object does genuine interpretive work in service of the concept.
 - [ ] The interdisciplinary stakes are explicit — why readers across the humanities should care.
 - [ ] The essay reckons with the strongest existing positions and names what it changes.
-- [ ] The manuscript is anonymized, follows the current style, and has translations/image permissions in hand.
+- [ ] The manuscript is within 9,500 words including notes, follows the current style, and has translations/image permissions in hand.
 
 ## Common desk-reject triggers
 
@@ -98,6 +102,6 @@ instructions.
 [Concept/argument] <the conceptual intervention in one line — what it reframes>
 [Theoretical idiom] <does the theoretical framing + interdisciplinary stake clear the agenda-setting bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <length / citation style / anonymization / image permissions / translations>
+[Official items to re-check] <length / citation style / AI policy / image permissions / translations>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

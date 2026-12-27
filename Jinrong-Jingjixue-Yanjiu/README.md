@@ -8,12 +8,13 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 金融学 |
-| **主办/出版** | 广东金融学院主办 |
-| **ISSN** | 1674-1625 · CN 44-1696/F |
+| **主办/出版** | 广东省教育厅主管 · 广东金融学院主办 |
+| **创刊** | 1986（2013 年由《广东金融学院学报》更为现名） |
+| **ISSN** | 2097-1346 · CN 44-1696/F |
 | **周期** | 双月刊 |
-| **收录/地位** | CSSCI · 北大中文核心 · AMI |
-| **官网** | [jrjj.cbpt.cnki.net](http://jrjj.cbpt.cnki.net/) |
-| **核验日期** | 2026-06-17 |
+| **收录/地位** | CSSCI（2023–2024） · 北大中文核心（2023 年版） · AMI 核心（2018 年版） |
+| **官网** | [jiro.cbpt.cnki.net](https://jiro.cbpt.cnki.net/) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`studies-of-financial-economics`](../Chinese-SocialScience-Journal-Skills/skills/studies-of-financial-economics/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

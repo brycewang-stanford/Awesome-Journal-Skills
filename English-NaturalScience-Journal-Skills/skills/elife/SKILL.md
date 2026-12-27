@@ -7,7 +7,7 @@ description: Use when targeting eLife or deciding whether a life-sciences manusc
 
 ## Journal positioning
 
-eLife is a non-profit open-access journal covering all of life sciences and biomedicine, operated by an independent board and funded by major research foundations. Its defining structural feature is the **Reviewed-Preprint model**: most submissions are posted as preprints on bioRxiv and receive a public eLife assessment plus full peer-review reports — the journal does not issue a binary accept/reject decision in the traditional sense. The eLife assessment uses a controlled vocabulary (landmark, fundamental, important, valuable, useful, incomplete, inadequate) to characterize significance and evidential strength. The readership is the global life-sciences research community, and the ethos strongly favors rigor, reproducibility, transparency, and open science over prestige signaling. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on elifesciences.org.
+eLife is a non-profit open-access journal covering all of life sciences and biomedicine, operated by an independent board and funded by major research foundations. Its defining structural feature is the **Reviewed-Preprint model**: eLife only peer reviews work available as a preprint (bioRxiv, medRxiv, or another recognised server), editors decide which submissions to review, and every reviewed paper is published with an eLife assessment and public reviews — there is no accept/reject decision after peer review. The eLife assessment uses a controlled vocabulary with two scales: significance (landmark, fundamental, important, valuable, useful) and strength of evidence (exceptional, compelling, convincing, solid, incomplete, inadequate). The readership is the global life-sciences research community, and the ethos strongly favors rigor, reproducibility, transparency, and open science over prestige signaling. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on elifesciences.org.
 
 ## When to trigger
 
@@ -22,7 +22,7 @@ eLife is a non-profit open-access journal covering all of life sciences and biom
 - Methods and resources: new tools, datasets, or software with demonstrated utility in life-sciences research are explicitly welcomed as a first-class article type.
 - Negative results, replication studies, and resource papers are more welcome here than at flagship journals — eLife's ethos explicitly values rigor over novelty hype; the assessment vocabulary rewards evidential strength independent of whether results are positive.
 - Quantitative and computational biology, biophysics, and cross-disciplinary work that does not fit a single specialty journal.
-- Review and opinion content is published but typically commissioned; editors select topics where a synthesis would serve the community — unsolicited reviews should be proposed before full preparation.
+- Review Articles can be submitted directly, with a cover letter explaining why the authors suit the topic and how the piece moves the field forward; Insights are commissioned, and Feature Article topics are proposed by email.
 
 ## Method & evidence bar
 
@@ -30,21 +30,26 @@ eLife is a non-profit open-access journal covering all of life sciences and biom
 - Reproducibility practices are expected: data deposition (raw data, processed data), code availability, detailed methods — eLife pushes authors toward full transparency more forcefully than most traditional journals.
 - Statistical rigor: pre-registration is not mandatory but is valued; sample sizes must be justified; effect sizes and confidence intervals preferred over significance thresholds alone.
 - For animal studies, ARRIVE reporting guidelines apply; for human studies, CONSORT/STROBE as appropriate and ethics declarations.
-- Revised manuscripts under the Reviewed-Preprint model are re-assessed publicly; the revision letter and author response are posted alongside the paper.
-- The assessment distinguishes significance (landmark → important → valuable → useful) from evidential strength (exceptional → compelling → convincing → inadequate) independently — authors should calibrate which dimension their manuscript excels on.
+- Authors can revise at any time; the editors decide whether a revision warrants a new assessment or new public reviews, and the updated Reviewed Preprint carries the recommendations for authors and the authors' response.
+- The assessment distinguishes significance (landmark → fundamental → important → valuable → useful) from evidential strength (exceptional → compelling → convincing → solid → incomplete → inadequate) independently — authors should calibrate which dimension their manuscript excels on.
 
 ## Structure & house style
 
-- eLife uses a structured-summary abstract format (editor's evaluation is posted separately; author's abstract is standard unstructured).
-- Article types include Research Articles, Short Reports, Tools and Resources, Research Advances, Feature Articles, and Reviews — each has distinct scope expectations (verify current definitions on the live site).
-- The **eLife digest** (plain-language summary for a non-specialist audience) is expected with most research articles; it is public-facing.
+- The abstract is normally unstructured, 150–200 words; medical submissions use subheadings (Background, Methods, Results, Conclusions, Funding, and trial number where relevant) at around 250 words.
+- Article types reviewed as preprints are Research Articles, Short Reports, Tools and Resources, Research Advances, Replication Studies, and Review Articles; Feature Articles, Insights, and Scientific Correspondence follow other routes.
+- The **eLife digest** (plain-language summary) accompanies only some Versions of Record; eLife's Features Team contacts authors about it, so it is not needed at submission.
 - Figures should be publication-ready and accompanied by source data files (underlying numerical data for each panel).
 - The public peer-review reports and author responses form part of the published record — draft the response letter with this in mind from submission.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "eLife author guide" or "eLife submission process" and follow the current version at elifesciences.org.
+- Official author guide: https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Research Article: no maximum, but eLife suggests staying within 5,000 words of main text, excluding Materials and Methods, references, and legends. Short Report: usually at most 1,500 words and 3–4 main display items.
+  - Fee: $3,750 for submissions from 1 July 2026, charged when the paper is sent for peer review, not on publication; waivers can be requested during submission. No fee for Feature Articles or Scientific Correspondence.
+  - You need not have posted a preprint for the initial evaluation; eLife can deposit it to bioRxiv or medRxiv.
+  - Required: Data Availability Statement, competing interests for every author, author contributions, raw unedited gel/blot files, and AI use described in Materials and Methods.
 - Re-check the current Reviewed-Preprint model workflow, including preprint posting consent, assessment timeline, and the distinction between "eLife Reviewed Preprint" and a "Version of Record."
 - Confirm data deposition requirements: raw data, processed data, and code repositories (Zenodo, GitHub, Dryad, GEO, SRA, RCSB, etc.) expected before publication.
 - Check reporting guidelines: ARRIVE (animal), CONSORT/STROBE (clinical), MIQE (qPCR), or other community standards relevant to the study type.
@@ -55,7 +60,7 @@ eLife is a non-profit open-access journal covering all of life sciences and biom
 
 - [ ] One sentence matching the claimed significance level ("landmark," "fundamental," "important," or "valuable") to the actual evidence presented — do not overstate.
 - [ ] All raw data, processed data, and analysis code are deposited or will be deposited, with accession numbers/links ready.
-- [ ] The eLife digest is drafted and accessible to a scientifically literate non-specialist.
+- [ ] Funding for the peer-review-stage fee is in place, or a waiver request is ready.
 - [ ] The manuscript is posted or is ready to be posted as a preprint (bioRxiv or equivalent); consent for public posting is confirmed.
 - [ ] Reporting guidelines relevant to the study type have been applied and a checklist is ready.
 
@@ -64,7 +69,8 @@ eLife is a non-profit open-access journal covering all of life sciences and biom
 - Scope entirely outside life sciences or biomedicine (physics, chemistry without biological application, social science).
 - Manuscripts where the significance claim is drastically mismatched with evidential strength — editors use the assessment vocabulary to flag this explicitly.
 - Clinical trials or large-scale human studies without the appropriate reporting compliance (registration, CONSORT, ethics).
-- Refusal to post a preprint or to participate in the Reviewed-Preprint workflow may affect routing (verify current policy on whether non-preprint submissions are accepted).
+- Unwillingness to have the work public as a preprint: eLife only peer reviews submissions available as preprints.
+- Work that appears incremental or obviously flawed, or for which suitable reviewers cannot be found; the author guide says eLife will generally not review it.
 - Studies reporting software or databases without working, documented, publicly accessible code/data.
 
 ## Re-routing decision
@@ -82,6 +88,6 @@ eLife is a non-profit open-access journal covering all of life sciences and biom
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the evidential strength match the claimed significance level per eLife's assessment vocabulary?>
 [Top risk] <the single most likely reason for rejection or a weak assessment>
-[Official items to re-check] <Reviewed-Preprint workflow / data deposition / reporting checklist / digest / CC-BY / ethics>
+[Official items to re-check] <Reviewed-Preprint workflow / fee at peer review / data deposition / reporting checklist / CC-BY / ethics>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

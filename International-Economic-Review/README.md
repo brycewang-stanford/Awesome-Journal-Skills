@@ -8,13 +8,13 @@
 | At a glance | |
 |---|---|
 | **Field** | Economics (general interest) |
-| **Publisher** | Wiley-Blackwell (for U. Pennsylvania Economics and Osaka University ISER) |
+| **Publisher** | Wiley (for U. Pennsylvania Economics and the University of Osaka ISER) |
 | **Founded** | 1960 |
 | **ISSN** | 0020-6598 (print) · 1468-2354 (online) |
-| **Frequency** | Quarterly |
+| **Frequency** | 5 issues per year (February, May, August, October, December special issue) |
 | **Standing** | SSCI |
 | **Official** | [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/journal/14682354) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`international-economic-review`](../English-SocialScience-Journal-Skills/skills/international-economic-review/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

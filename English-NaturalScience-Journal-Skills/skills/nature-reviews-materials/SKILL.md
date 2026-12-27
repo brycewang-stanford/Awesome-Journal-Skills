@@ -41,13 +41,17 @@ Nature Reviews Materials is a Springer Nature review journal that publishes auth
 - Display items are central: original schematic figures and concept diagrams designed with the journal's art team; figure ideas should be sketched early.
 - Writing is expository and accessible — minimal jargon, defined terms, explicit signposting — teaching peers across disciplines rather than arguing a primary result.
 - Length and reference counts are substantial but bounded; re-check current limits and online-only Supplementary Information use.
-- An abstract and often a key-points summary orient the reader; subheadings must convey the conceptual structure at a glance.
+- An unstructured abstract orients the reader (the family format guide does not allow a key-points section at this title); subheadings must convey the conceptual structure at a glance.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current Nature Reviews Materials page you checked.
-- Search the live site for "Nature Reviews Materials for authors" and follow the current Springer Nature version, including the pre-submission proposal process.
-- Re-check article-type definitions (Review, Perspective, Roadmap, Comment) and current word, display-item, and reference limits for each.
+- Official author guidelines: https://www.nature.com/natrevmats/for-authors, with https://www.nature.com/natrevmats/for-authors/preparing-your-submission (types, proposals, publishing model). nature.com returned HTTP 503 on 2026-12-27, so the pages below were read that day as archive snapshots.
+- Verified essentials (preparing-your-submission, snapshot 2023-10-26, the newest usable one):
+  - Route: proposals go through the online submission system as a synopsis with a 200-word abstract, a brief description of the main sections, key references, and the author list with affiliations. Nature Reviews titles do not publish original research, case studies, meta-analyses, or systematic reviews.
+  - Nature Reviews family format guide for Reviews and Roadmaps (https://www.nature.com/documents/natrev-articleformatguide-review.pdf, snapshot 2026-11-05): unstructured abstract, ideally 200 words maximum; up to 7 display items; about 25 references per 1,000 words; word count set with the editor; key points are not allowed for Nat. Rev. Mater. Journal-specific word limits were not found.
+  - Publishing model: subscription route only, with no immediate gold open access option; the accepted manuscript can be self-archived six months after online publication.
+- Re-check article-type definitions (Review, Perspective, Roadmap, Comment; also World View, Viewpoint, and Correspondence) and current word, display-item, and reference limits for each.
 - Re-check figure-permission, original-artwork, and Supplementary Information requirements; confirm the editorial-collaboration and revision workflow.
 - Re-check competing-interests, funding, and AI-use disclosure requirements; confirm authorship and conflict policies for commissioned content.
 - If the live official instructions conflict with this skill, the official instructions win.

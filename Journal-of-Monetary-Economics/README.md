@@ -3,7 +3,7 @@
 
 <a href="../English-SocialScience-Journal-Skills/skills/journal-of-monetary-economics/"><img src="../assets/covers/journal-of-monetary-economics.png" alt="Journal of Monetary Economics cover" width="150" align="right"></a>
 
-> Publishes research on monetary economics and macroeconomics; two issues yearly form the Carnegie-Rochester Conference Series on Public Policy.
+> Publishes research on monetary economics and macroeconomics; special issues carry the Carnegie-Rochester-NYU Conference on Public Policy papers.
 
 | At a glance | |
 |---|---|
@@ -13,7 +13,7 @@
 | **ISSN** | 0304-3932 (print) · 1873-1295 (online) |
 | **Frequency** | 8 issues/year |
 | **Official** | [sciencedirect.com](https://www.sciencedirect.com/journal/journal-of-monetary-economics) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-monetary-economics`](../English-SocialScience-Journal-Skills/skills/journal-of-monetary-economics/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

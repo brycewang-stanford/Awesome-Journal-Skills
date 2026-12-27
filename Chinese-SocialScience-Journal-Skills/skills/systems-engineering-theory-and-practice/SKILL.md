@@ -1,13 +1,13 @@
 ---
 name: systems-engineering-theory-and-practice
-description: Use when targeting 《系统工程理论与实践》(Systems Engineering Theory and Practice — 中国系统工程学会会刊, 中国科协主管, 1981 年创刊月刊, 国自然管理科学 A 级 / EI 收录) or deciding whether a Chinese systems-engineering/management-science manuscript fits this venue. Encodes the journal's fit, framing, abstract/citation house style, review timeline, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《系统工程理论与实践》(Systems Engineering Theory and Practice — 中国系统工程学会会刊, 中国科协主管, 1981 年创刊月刊, 国自然管理科学重要期刊 / EI 收录) or deciding whether a Chinese systems-engineering/management-science manuscript fits this venue. Encodes the journal's fit, framing, abstract/citation house style, single-blind review note, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《系统工程理论与实践》投稿（systems-engineering-theory-and-practice）
 
 ## 期刊定位
 
-《系统工程理论与实践》是**中国系统工程学会会刊**，由**中国科学技术协会**主管、**中国系统工程学会**主办，**1981 年**创刊，为**月刊**（每月 25 日出版）。本刊是国家自然科学基金委员会管理科学部 **A 级重要学术期刊**，全部论文被 **EI 收录**，长期为全国中文核心期刊。强调系统建模、优化、复杂系统、决策支持与实践验证——能源、交通、供应链、应急、金融工程等系统工程问题均在范围内，但稿件须有清晰的模型/算法贡献而非纯实证或政策评估。
+《系统工程理论与实践》是**中国系统工程学会会刊**，由**中国科学技术协会**主管、**中国系统工程学会**主办，**1981 年**创刊，为**月刊**（每月 25 日出版）。本刊是国家自然科学基金委员会认定的**管理科学重要期刊**，**EI Compendex 收录期刊**，长期为全国中文核心期刊。强调系统建模、优化、复杂系统、决策支持与实践验证——能源、交通、供应链、应急、金融工程等系统工程问题均在范围内，但稿件须有清晰的模型/算法贡献而非纯实证或政策评估。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -18,15 +18,17 @@ description: Use when targeting 《系统工程理论与实践》(Systems Engine
 - 需要把一篇通用中文经管稿改写成《系统工程理论与实践》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27；官网有人机验证，下列内容读自中国系统工程学会网站与官网页面的 Wayback 存档，以官网最新《投稿指南》为准）
 
-- **主管 / 主办**：中国科协主管、中国系统工程学会主办（学会会刊）；**月刊**，每月 25 日出版，1981 创刊。
-- **级别 / 收录**：国家自然科学基金委管理科学部 A 级重要期刊；全部论文 **EI 收录**；中文核心。
-- **摘要**：须具独立性与自明性，含研究目的、方法、结果与结论；应陈述核心内容（创新点、实质进展、重要意义），不重复文题、不宜过短。
-- **参考文献**：采用**顺序编码制**。
-- **审稿周期**：预计约 **1–3 个月**（以编辑部最新为准）。
-- **投稿方式**：官网采编系统在线投稿（sysengi.cjoe.ac.cn）。
-- **费用 / 匿名审稿**：审稿费、版面费与匿名模式以官网最新《投稿须知》为准（**待核实**，不臆断）。
+- **主管 / 主办**：中国科协主管、中国系统工程学会主办；**月刊**，每月 25 日出版，1981 年 3 月创刊；ISSN 1000-6788，CN 11-2267/N（学会网站）。
+- **级别 / 收录**：国家自然科学基金委管理科学重要期刊、中文核心、EI Compendex 收录（学会网站，页面发布于 2011 年，投稿前核对现状）。
+- **审稿模式**：官网《出版道德声明》（2023-09-04 发布，存档于 2026-03-07）写明为**单盲**同行评审。
+- **审稿费**：同一声明写明**不收取任何稿件审理费**；2011 年发布的投稿指南（存档于 2025-01-16）则写初审通过后汇款 100 元审稿费，新旧页面不一致，投稿前向编辑部确认。
+- **摘要**：写明目的、主要过程与方法、主要结果和重要结论；取消背景介绍，用第三人称，不写“本文”“我们”。
+- **参考文献**：按正文引用顺序排列（**顺序编码制**），与正文引用一一对应，**不少于 10 篇**；中文文献须同时附英文翻译；未公开发表的文献不列入（投稿指南，格式依 GB7714-2005）。
+- **投稿方式**：只接受官网在线投稿（sysengi.cjoe.ac.cn），推荐使用 LaTeX 排版。
+- **审稿进度**：通过初审的稿件十天内邮件通知；投稿 6 个月后未收到任何通知可自行处理，并通知编辑部（2011 年投稿指南）。
+- **未核实**：版面费、篇幅上限、摘要字数，所读存档页均未写明。
 
 ## 选题偏好
 
@@ -49,16 +51,17 @@ description: Use when targeting 《系统工程理论与实践》(Systems Engine
 ## 路由防误投
 
 - 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《系统工程理论与实践》 作为首选。
-- 相近 profile 先比较：`studies-of-financial-economics`（《金融经济学研究》） / `studies-of-international-finance`（《国际金融研究》） / `tax-research`（《税务研究》） / `world-economic-papers`（《世界经济文汇》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`journal-of-management-sciences-china`（《管理科学学报》） / `chinese-journal-of-management-science`（《中国管理科学》） / `journal-of-industrial-engineering-and-engineering-management`（《管理工程学报》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
-- 检索“《系统工程理论与实践》 投稿须知 / 征稿简则 / 作者指南”，以官网（sysengi.cjoe.ac.cn）最新页面为准；不要沿用二手代投网站格式。
+- 官方投稿指南：<https://sysengi.cjoe.ac.cn/CN/column/item46.shtml>；出版道德声明：<https://sysengi.cjoe.ac.cn/CN/column/column129.shtml>。2026-12-27 官网对自动读取要求人机验证，未能直接打开，改读 Wayback 存档（<http://web.archive.org/web/20250116003211/https://sysengi.cjoe.ac.cn/CN/column/item46.shtml>、<http://web.archive.org/web/20260307215939/https://sysengi.cjoe.ac.cn/CN/column/column129.shtml>）；**篇幅、摘要字数、版面费均未核实**，请在浏览器中逐项核对。
+- 学会刊物介绍（2026-12-27 直接读取）：<http://www.sesc.org.cn/htm/column/column15_0.htm>，用于核对主管、主办、刊期与刊号。
 - 核对数学符号、图表、摘要、关键词、顺序编码参考文献和附录证明要求。
-- 核对 EI 收录对英文摘要/标题/关键词的规范要求，以及是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议。
-- 再次确认审稿周期（约 1–3 个月）与最新格式（上面数值可能随官网更新而变化）。
+- 核对英文标题/摘要/关键词的规范要求，以及作者信息、基金信息、数据/程序/补充材料、版权协议。
+- 向编辑部确认审稿费（新旧页面不一致）、版面费与现行审稿周期（010-82541428，xtll@chinajournal.net.cn）。
 - 若本 skill 与最新官方要求冲突，以官方要求为准。
 
 ## 投稿前自检
@@ -66,7 +69,7 @@ description: Use when targeting 《系统工程理论与实践》(Systems Engine
 - [ ] 一句话说明为什么这篇稿件属于《系统工程理论与实践》的核心读者范围
 - [ ] 引言前 3 段已经出现本刊关心的问题层级、理论/机制和主要证据
 - [ ] 文献综述至少对话 2-3 篇本刊或同层级中文期刊近年同主题文章
-- [ ] 摘要含目的/方法/结果/结论、参考文献顺序编码、英文摘要符合 EI 规范
+- [ ] 摘要含目的/方法/结果/结论、参考文献顺序编码、英文摘要与中文摘要一致
 - [ ] 方法、数据、图表和参考文献格式已按最新官方稿约复核
 - [ ] 政策/管理启示从本文证据推出，而不是泛泛口号
 
@@ -88,6 +91,6 @@ description: Use when targeting 《系统工程理论与实践》(Systems Engine
 【选题标签】<最贴近的 2-3 个主题>
 【方法证据】<当前方法是否够本刊标准>
 【最大风险】<最可能导致退稿的一点>
-【需核验官方要求】<投稿系统/匿名/摘要/EI英文摘要/顺序编码参考文献/审稿周期等>
+【需核验官方要求】<投稿系统/匿名/摘要/英文摘要/顺序编码参考文献/审稿周期等>
 【改投建议】<若不匹配，给出更合适期刊>
 ```

@@ -6,15 +6,16 @@
 
 面向 **Organization Studies（OS）** 投稿的 12 个 agent skills。本包围绕 organization theory, institutional theory, critical management, qualitative research, and process studies 设计，帮助稿件区别于 Administrative Science Quarterly, Organization Science, Journal of Management Studies, and Academy of Management Review，并强调 organization-theory argument with careful positioning, reflexivity, and evidence-theory fit。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-06**；文章类型与 FT50 状态于 2026-12-27 查阅（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 
 | OS 约束 | 对稿件的要求 |
 |-------------------|--------------|
+| 文章类型 | 研究论文必须是实证研究：自 2025 年 6 月起，OS 不再接收没有实证数据的概念、理论或综述论文（转投 *Organization Theory*）；essay、Perspectives 与 Agora 须先与主编沟通 |
 | 范围 | 主张必须服务于 organization theory, institutional theory, critical management, qualitative research, and process studies |
 | 同门边界 | 说明为什么不是 Administrative Science Quarterly, Organization Science, Journal of Management Studies, and Academy of Management Review |
-| 证据标准 | 设计、模型、综述或质性证据必须匹配 organization-theory argument with careful positioning, reflexivity, and evidence-theory fit |
+| 证据标准 | 质性、定量或混合方法的证据必须匹配 organization-theory argument with careful positioning, reflexivity, and evidence-theory fit |
 | 来源纪律 | 当前流程事实必须有来源，或明确标记 待核实 |
 
 ## 快速开始

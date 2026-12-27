@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: information retrieval, knowledge management, databases, data mining, and knowledge graphs.
 - Distinctive fingerprint for reviewer calibration: information, retrieval, knowledge, management, databases, data, mining, graphs, venue-specific, contribution, cikmconference.
-- Official anchor domain: www.cikmconference.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor: https://conferences.cs.umbc.edu/cikm/ (series page; `www.cikmconference.org` did not answer on 2026-12-27). Each edition has its own host site. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,7 +43,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## What distinguishes this venue from its closest siblings
 
-- **What CIKM is.** The **ACM** Conference on **Information and Knowledge Management** — three blended tracks: **IR, knowledge management, and databases**.
+- **What CIKM is.** The **ACM** Conference on **Information and Knowledge Management** — three blended communities: **IR, knowledge management, and databases** (the submission tracks are by paper type, not by field: Full Research, Short Research, Applied Research, Resource and Demonstration at CIKM 2026).
 - **vs SIGIR.** SIGIR is IR-pure; CIKM is broader (KM + DB alongside IR) — route DB/KM-flavored work here.
 - **vs KR / ISWC.** KR is formal reasoning, ISWC is semantic web; CIKM is applied information/knowledge systems.
 
@@ -65,9 +65,16 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.cikmconference.org/
+- Official full-paper call, CIKM 2026 (35th edition, Rome, November 7-11, 2026; latest published call): https://cikm2026.diag.uniroma1.it/full-research-papers/ (read for the CIKM depth pack, whose source map was verified 2026-11-24).
+- Edition status: CIKM 2026 has met. The series page (re-read 2026-12-27) names Sydney, Australia for CIKM 2027. An event-organizer holding page, https://cikm2027.org/ (read 2026-12-27), gives 1-5 November 2027 at the International Convention Centre Sydney; the series page does not link to it, so treat those dates as provisional. No 2027 call, deadlines or tracks were found.
+- Verified essentials, CIKM 2026, as of 2026-11-24:
+  - Full Research: at most 10 pages including appendices, plus up to 2 reference-only pages. Short 4, Applied 7, Resource 4, Demo 4 pages, appendices included, with references and the GenAI disclosure section not counted.
+  - Full and Short tracks are double-blind; Applied, Resource and Demo are single-blind (authors named). The published schedule has no author-response step.
+  - Every submission needs a "GenAI Usage Disclosure" section, and at least one author nominated as a reviewer in EasyChair (missing nomination = desk rejection).
+  - Open access with an APC for authors outside ACM Open institutions unless waived; at least one author presents in person.
+- For the full workflow install `cikm-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Portal: EasyChair for CIKM 2026, one named track per paper; the 2027 portal is not announced.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -89,7 +96,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses CIKM's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses CIKM's bar, compare against `acm-sigir-conference-on-research-and-development-in-information-retrieval` / `acm-international-conference-on-web-search-and-data-mining` / `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` / `ieee-international-conference-on-data-engineering` / `the-web-conference`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

@@ -1,13 +1,13 @@
 ---
 name: journal-of-physical-education
-description: Use when targeting 《体育学刊》(Journal of Physical Education) — a CSSCI sport-science journal (South China Normal University) with a strong profile in school physical education and sport humanities & social science (mass sport, sport policy, sport sociology), alongside general sport science. Best for school-PE reform, youth fitness/health promotion, and theory-engaged sport social science; route lab exercise science and applied competitive work to the exercise-science / 中国体育科技 venues.
+description: Use when targeting 《体育学刊》(Journal of Physical Education) — a CSSCI sport-science journal (co-hosted by South China University of Technology and South China Normal University) with a strong profile in school physical education and sport humanities & social science (mass sport, sport policy, sport sociology), alongside general sport science. Best for school-PE reform, youth fitness/health promotion, and theory-engaged sport social science; route lab exercise science and applied competitive work to the exercise-science / 中国体育科技 venues.
 ---
 
 # 《体育学刊》投稿（journal-of-physical-education）
 
 ## 期刊定位
 
-华南师范大学主办的 CSSCI 体育学刊物，**以学校体育与体育人文社会学见长**（群众体育、体育政策、体育社会学），同时也收一般体育学稿件。核心要求是**问题意识 + 理论 / 教育规律对话 + 方法规范**。对学校体育稿件，要求超越"教学经验总结"，进入课程 / 教学 / 体质健康的规律与机制；对体育人文社会学稿件，要求与理论实质对话。
+华南理工大学、华南师范大学共同主办（教育部主管，编辑部设在华南师范大学）的 CSSCI 体育学刊物，**以学校体育与体育人文社会学见长**（群众体育、体育政策、体育社会学），同时也收一般体育学稿件。核心要求是**问题意识 + 理论 / 教育规律对话 + 方法规范**。对学校体育稿件，要求超越"教学经验总结"，进入课程 / 教学 / 体质健康的规律与机制；对体育人文社会学稿件，要求与理论实质对话。
 
 ## 触发时机
 
@@ -40,13 +40,18 @@ description: Use when targeting 《体育学刊》(Journal of Physical Education
 ## 路由防误投
 
 - 本刊在学校体育与体育人文社会学最具特色；这类稿件优先本刊。
-- 先比较：纯运动人体科学实验 → `journal-of-tianjin-university-of-sport` / `china-sport-science`；竞技训练应用 → `china-sport-science-and-technology`；强理论体育社会科学 → `journal-of-shanghai-university-of-sport` / `journal-of-sports-research`；思辨理论 → `sports-and-science`；体育史 / 民族传统体育 → `journal-of-chengdu-sport-university`。
+- 先比较：纯运动人体科学实验 → `china-sport-science` / `china-sport-science-and-technology`（本刊也设“运动人体科学”栏目）；竞技训练应用 → `china-sport-science-and-technology`；强理论体育社会科学 → `journal-of-shanghai-university-of-sport` / `journal-of-sports-research`；思辨理论 → `sports-and-science`；体育史 / 民族传统体育 → `journal-of-chengdu-sport-university`。
 - 常见误投：纯教育学稿若与体育本体关系弱，回教育学渠道。正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式 / 流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从华南师范大学 / 期刊官网、官方采编系统或官方 CNKI 页面开始核验，并说明核验日期。
-- 检索"《体育学刊》 投稿须知 / 征稿简则 / 作者指南"，以官方页面为准；不要沿用二手代投网站格式
+- 官方投稿指南：<https://tyxk.scnu.edu.cn/tougaoxuzhi/>（2026-12-27 读取，落款 2025-05-07）；另须看《道德声明与学术伦理规范》<https://tyxk.scnu.edu.cn/a/20251113/1018.html>（2025-11-13 发布）。不要沿用二手代投网站格式
+- 截至该日已核实的要点：
+  - 双月刊；一审、二审后进行匿名同行评议（伦理规范写明为双盲评审），文内不得出现作者信息，作者与基金信息录入投稿系统后不得更改
+  - 篇幅一般 7500～18000 字符（官网仍可下载的旧版 PDF 落款 2023-06-30，写的是 7500～13000，以网页现行版为准）；中文标题 25 字以内，摘要 300 字左右，关键词 3～5 个
+  - 首页须附投稿论文自检报告；查重与 AIGC 比例均应低于 15%；须声明利益冲突；人体、动物实验须注明伦理委员会名称及批号
+  - **收费**：录用后收取编校 / 出版费，抵扣稿酬后按每千字符（计空格）计，图表多于 3 张适当加收，单价未写明；同时寄回《版权授权书》《作者贡献说明》
 - 核对匿名正文、作者信息页、基金信息、摘要 / 关键词 / 中图分类号、参考文献格式
 - 教学 / 干预稿核对伦理与知情同意（尤其涉及未成年人）、数据要求；社科稿核对调查工具
 - 若本 skill 与最新官方要求冲突，以官方要求为准
@@ -72,7 +77,7 @@ description: Use when targeting 《体育学刊》(Journal of Physical Education
 
 - "学校体育 / 体教融合 / 青少年体质 + 规律机制" → 本刊对口
 - "体育治理 / 群众体育 + 理论对话" → 本刊或《上海体育大学学报》
-- "运动人体科学实验" → 《天津体育学院学报》
+- "运动人体科学实验" → 《体育科学》/《中国体育科技》
 - "竞技训练应用" → 《中国体育科技》
 
 ## 输出格式

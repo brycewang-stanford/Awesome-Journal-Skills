@@ -8,10 +8,10 @@ description: Use when an accepted SIGIR paper must become the ACM Digital Librar
 SIGIR publishes through ACM: the version of record is produced by ACM's pipeline
 (e-rights, then TAPS) from your **source files**, and it appears in the Digital
 Library as both PDF and HTML (SIGIR 2025's volume is DOI 10.1145/3726302). For SIGIR
-2027 the camera-ready and author-registration deadline is **April 30, 2027** for full,
-Resource, Reproducibility and Replicability, Perspectives and Demonstration papers
-(sigir2027.org, checked 2026-11-24; April 29 in 2026); take your own track's date from
-the acceptance email, and note the July conference leaves little slack.
+2027 the camera-ready and author-registration deadline is **April 30, 2027** for full, industry,
+Resource, Reproducibility and Replicability, Perspectives and Demonstration papers. **Short papers**
+register by April 30 but deliver the camera-ready by **May 14, 2027** (sigir2027.org, checked
+2026-12-27). Confirm in the acceptance email; the July conference leaves little slack.
 
 ## What changes between the reviewed PDF and the record
 
@@ -23,15 +23,18 @@ the acceptance email, and note the July conference leaves little slack.
 | Dataset/log provenance | Genericized for anonymity | As precise as data agreements allow |
 | Repository link | Anonymous mirror | Public, licensed, stable (archival DOI best) |
 | Acknowledgments | Absent | Restored — and they cost body pages at SIGIR |
-| CCS concepts + keywords | Often placeholders | Final; they drive DL search forever |
+| CCS concepts + keywords | Required for review (full, short, Perspectives) | Final; they drive DL search forever |
+| Generative-AI disclosure | Dedicated section, anonymous | Kept, updated for any AI use in the revision |
+| Figure/table alt text | Optional | Strongly encouraged by the SIGIR 2027 policy |
 | Leaderboard references | Scrubbed | Restorable — align run IDs with the paper |
 
 Two SIGIR-specific pressure points hide in that table:
 
 - **Acknowledgments and restored details consume the page budget**, because SIGIR
   counts everything except references inside the limit. SIGIR 2027 gives accepted
-  full papers **one extra page** (10 plus references) and Resource papers one extra page
-  (7 plus references); for other tracks confirm on the track page (待核实). Beyond that
+  full papers **one extra page** (10 plus references), short papers one (5 plus references) and
+  Resource papers one (7 plus references); industry papers stay at 10. The other calls mention no
+  extra page (待核实). The generative-AI disclosure is outside the limit. Beyond that
   allowance, something you wrote must shrink to make room.
 - **The anonymity aliases must be unwound consistently.** A paper that called its
   system "ANON-RANK" in review must not leave one stale alias in a figure caption or
@@ -85,7 +88,7 @@ The camera-ready is the moment review-time artifacts become public commitments:
 An accepted full paper carries two commitments from the review phase: a promised
 scope-limitation paragraph and a clarification of the tuning protocol. Camera-ready
 also restores acknowledgments (~0.15 pp) and real provenance details (~0.1 pp).
-With no verified extra page, the arithmetic forces trades:
+The extra page exists to answer reviewers, and it goes fast, so the arithmetic forces trades:
 
 1. Review commitments land first — they are quasi-contractual and reviewers of
    record may check.
@@ -99,12 +102,16 @@ real estate.
 
 ## Registration and presentation
 
-SIGIR 2027 requires author registration by **April 30, 2027** and at least one author
-registering for and attending the conference (full-paper and track calls, checked
-2026-11-24); the conference is in person in **San Jose, California**, with a satellite
-location in Tianjin, China for presenters who cannot obtain a visa (apply through the
-satellite-presentation process). The fee schedule and the in-person/hybrid policy page
-are still TBA (待核实). Read the acceptance email as the controlling document, and
+SIGIR 2027 requires at least one author of each paper to register by **April 30, 2027** (listing the
+papers they present; one registration can cover several) and to present in person in **San Jose,
+California**; no pre-recorded videos (policies page, checked 2026-12-27). Papers without a registered
+author risk removal from the proceedings. The **Tianjin satellite** serves people who cannot travel to
+the United States: choose it during normal registration at the same fee, first come first served. A
+presenter with a visa problem who misses a place is offered special registration where possible, or
+remote participation. The fee schedule is not published (待核实).
+
+An APC applies to authors outside ACM Open unless waived; SIGIR gives no amount (待核实), so check your
+institution's ACM Open status before e-rights. Read the acceptance email as the controlling document, and
 budget for travel and visas early: July is conference high season in the IR calendar.
 
 ## Timeline discipline
@@ -123,5 +130,5 @@ budget for travel and visas early: July is conference high season in the IR cale
 [De-anonymization] aliases unwound y/n, repo public y/n, provenance restored y/n
 [Metadata] CCS final / keywords final / ORCIDs attached / abstract == PDF
 [Artifacts] run files frozen / license present / archival DOI minted
-[Registration] requirement confirmed from acceptance email? y/n (fees 待核实)
+[Registration] at least one author registered by April 30, 2027? requirement confirmed from acceptance email? y/n (fees 待核实)
 ```

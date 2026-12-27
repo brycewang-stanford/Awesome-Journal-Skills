@@ -29,12 +29,13 @@ Free sources only, by venue type
   ``fetch_abstracts.py``: it bills per request, and spending money is the maintainer's
   decision.
 
-**The 105 Chinese-language journals have no subject vocabulary and cannot get one this
-way.** That is a measurement, not an assumption: 28 of them state an ISSN in their own
-pack, and Crossref's journal endpoint knows **none** of the 28 — these venues do not
-deposit article-level DOIs. Neither does DBLP index them. Closing the gap means reading
-the journals' own sites (magtech, SUFE, CNKI-hosted, and several bespoke platforms), which
-is a different tool from this one. Do not spend another pass re-asking Crossref.
+**Almost no Chinese-language journal gets a subject vocabulary this way.** That is a
+measurement, not an assumption: 62 of the 114 state an ISSN in their own pack, and on
+2026-12-27 Crossref's journal endpoint knew three of them. Two are real (《中国软科学》 and
+Taiwan's 《組織與管理》); the third led to another publisher's articles (see
+``_FOREIGN_ISSN_PUBLISHERS``). The rest do not deposit article-level DOIs, and DBLP does
+not index them. Closing the gap means reading the journals' own sites (magtech, SUFE,
+CNKI-hosted, and several bespoke platforms), which is a different tool from this one.
 
 Resolution is exact or it does not happen
 -----------------------------------------
@@ -65,7 +66,7 @@ subject vocabulary — which does not rank a venue badly, it ranks a *different*
 its place.
 
 So ``issn_veto`` adds two conditions on top of the name rules. Where the pack states an
-ISSN (121 of 744 do), the candidate must carry it. Where the venue is Chinese-language
+ISSN (many do), the candidate must carry it. Where the venue is Chinese-language
 and nothing corroborates the name, the match is refused outright and the venue keeps its
 prose vocabulary. Refusals are written to ``venue-sources.tsv`` as decisions, not as
 absences, so the next pass does not re-ask and a reader can see why a venue has no
@@ -103,6 +104,7 @@ Usage
     python3 tools/fetch_venue_topics.py --resolve            # network: rebuild the map
     python3 tools/fetch_venue_topics.py --harvest            # network: rebuild postings
     python3 tools/fetch_venue_topics.py --resolve --harvest  # both, in one pass
+    python3 tools/fetch_venue_topics.py --resolve --harvest --missing  # after adding packs
     python3 tools/fetch_venue_topics.py --source openalex    # add the paid fallback
     python3 tools/fetch_venue_topics.py --check              # offline: index still matches
     python3 tools/fetch_venue_topics.py                      # offline: coverage report
@@ -289,6 +291,10 @@ def _host_gate(url: str):
     return gate()
 
 
+# Set while `--missing` reads other venues' titles for document frequencies only.
+_CACHE_ONLY = False
+
+
 def fetch(url: str, *, tries: int = 5, pause: float = 0.34) -> dict:
     """GET JSON, with a cache on disk and a backoff on the two sources' throttles.
 
@@ -318,6 +324,8 @@ def fetch(url: str, *, tries: int = 5, pause: float = 0.34) -> dict:
             if isinstance(payload, dict) and payload.get("__declined__"):
                 raise Declined(f"{url}: {payload['__declined__']} (cached refusal)")
             return payload
+    if _CACHE_ONLY:
+        raise Declined(f"{url}: not cached")
     last: Exception | None = None
     agent = "AJS-venue-topics/1.0 (+https://github.com/brycewang-stanford/Awesome-Journal-Skills"
     agent += f"; mailto:{_mailto()})" if _mailto() else ")"
@@ -348,7 +356,12 @@ def fetch(url: str, *, tries: int = 5, pause: float = 0.34) -> dict:
 
 def clean_title(raw: str) -> str:
     """Publisher-deposited titles carry markup, entities and layout whitespace."""
-    return _WS.sub(" ", html.unescape(_TAG.sub(" ", raw))).strip()
+    # Some depositors escape twice ("&amp;rsquo;"), and one pass leaves "rsquo" behind to
+    # be counted as a word.
+    text = html.unescape(_TAG.sub(" ", raw))
+    for _ in range(2):
+        text = html.unescape(text)
+    return _WS.sub(" ", text).strip()
 
 
 def norm_name(raw: str) -> str:
@@ -391,10 +404,24 @@ def _issns_in(path: Path) -> set[str]:
     return {m.group(1).replace(" ", "").upper() for m in _ISSN.finditer(text)}
 
 
+# Crossref publishers that register articles under serials' ISSNs which are not theirs.
+# An ISSN in Crossref is whatever the depositing member typed, not something the ISSN
+# centre confirmed, so a pack's own correct ISSN can lead to someone else's articles.
+#
+# "Future Research Domain" (DOI prefix 10.65967, casscience.cn), read 2026-12-27: English
+# articles deposited under ISSN 1003-2053 (《科学学研究》, whose site is
+# kxxyj.magtechjournal.com), under 1002-2848 (《当代经济科学》), and under 1671-5489 with
+# the title of a Belarusian history journal.
+_FOREIGN_ISSN_PUBLISHERS = {"future research domain"}
+
+
 def issn_veto(venue: dict, found: dict) -> str | None:
     """Why this resolution must be refused, or None if it may stand.
 
-    Two rules, both learned from wrong answers this tool produced.
+    Three rules, all learned from wrong answers this tool produced.
+
+    **A publisher known to deposit under other serials' ISSNs.** This one is first
+    because the ISSN rule below would otherwise count the borrowed number as proof.
 
     **A stated ISSN that the candidate does not carry.** 《金融研究》 is ISSN 1002-7246;
     Crossref's exact-title match for "Journal of Financial Research" is 0270-2592, the
@@ -411,6 +438,9 @@ def issn_veto(venue: dict, found: dict) -> str | None:
     existed and at least three were the wrong journal, which is worse than none: a wrong
     vocabulary does not rank a venue badly, it ranks a different venue in its place.
     """
+    if (found.get("publisher") or "").strip().lower() in _FOREIGN_ISSN_PUBLISHERS:
+        return (f"registered by {found['publisher']!r}, which deposits under other "
+                "serials' ISSNs")
     stated = stated_issns(venue)
     candidate = {i.upper() for i in (found.get("issns") or []) if i}
     if stated:
@@ -474,6 +504,7 @@ def crossref_by_issn(issns: set[str]) -> dict | None:
         return {"provider": "crossref", "key": issn,
                 "issns": [i for i in (message.get("ISSN") or []) if i] or [issn],
                 "name": message["title"], "rule": "crossref-issn",
+                "publisher": message.get("publisher") or "",
                 "works": message.get("counts", {}).get("total-dois", 0)}
     return None
 
@@ -514,6 +545,7 @@ def _crossref_candidates(payload: dict | None, target: str,
         title = item.get("title") or ""
         if norm_name(title) == target:
             exact.append({"key": issns[0], "issns": issns, "name": title,
+                          "publisher": item.get("publisher") or "",
                           "rule": "crossref-title",
                           "works": item.get("counts", {}).get("total-dois", 0)})
             continue
@@ -525,6 +557,7 @@ def _crossref_candidates(payload: dict | None, target: str,
             if target in taken_names:
                 continue
             alias.append({"key": issns[0], "issns": issns, "name": title,
+                          "publisher": item.get("publisher") or "",
                           "rule": "crossref-alt-title",
                           "works": item.get("counts", {}).get("total-dois", 0)})
             break
@@ -776,13 +809,16 @@ def resolve_one(venue: dict, taken: set[str], use_openalex: bool) -> dict | None
     # An ISSN the pack states beats every name rule below it, and settles the region
     # question at the same time: a Chinese serial Crossref actually registers is not a
     # translated-name guess, it is that serial.
+    refusals: list[str] = []
     stated = stated_issns(venue)
     if stated:
         found = crossref_by_issn(stated)
         if found:
-            return found
+            refusal = issn_veto(venue, found)
+            if not refusal:
+                return found
+            refusals.append(f"{found['provider']}:{found['key']} — {refusal}")
 
-    refusals: list[str] = []
     finders = list(order) + ([openalex_source] if use_openalex else [])
     for finder in finders:
         found = (finder(name, others) if finder is not dblp_conference
@@ -1056,10 +1092,11 @@ def render_postings(topics: dict[str, list[str]], venues: list[dict],
     # Which source each venue's vocabulary was built from. One line per covered venue,
     # so the file says whose articles it is holding — and so a later pass can tell a
     # vocabulary that is merely un-refreshed from one that belongs to a venue whose
-    # resolution has since changed. The second is not safe to keep.
+    # resolution has since changed. The second is not safe to keep. The last field is the
+    # venue's row, so the file can still be read after the index gains or loses a venue.
     for venue_id in sorted(built_from or {}):
-        if venue_id in topics:
-            lines.append(f"#built\t{venue_id}\t{built_from[venue_id]}")
+        if venue_id in topics and venue_id in row_of:
+            lines.append(f"#built\t{venue_id}\t{built_from[venue_id]}\t{row_of[venue_id]}")
     lines.append("#term\trow:rank,...")
     lines += [f"{term}\t{','.join(refs)}" for term, refs in sorted(postings.items())]
     return "\n".join(lines) + "\n"
@@ -1075,9 +1112,37 @@ def read_built_from(path: Path = POSTINGS) -> dict[str, str]:
             if not line.startswith("#"):
                 break
             parts = line[1:].rstrip("\n").split("\t")
-            if parts[0] == "built" and len(parts) == 3:
+            if parts[0] == "built" and len(parts) in (3, 4):
                 out[parts[1]] = parts[2]
     return out
+
+
+def rows_to_venues(venues: list[dict], path: Path = POSTINGS) -> dict[int, str] | None:
+    """The file's own row numbers -> venue_id, or None if they cannot be recovered.
+
+    Rows number the index the file was *built* against. Reading them against today's
+    index hands every venue after the first insertion its neighbour's subjects, so once
+    the digests differ only the rows the file recorded for itself may be used.
+    """
+    ids = [venue["venue_id"] for venue in venues]
+    if postings_header(path).get("digest") == index_digest(ids):
+        return dict(enumerate(ids))
+    known = set(ids)
+    rows: dict[int, str] = {}
+    built = 0
+    with path.open(encoding="utf-8") as handle:
+        for line in handle:
+            if not line.startswith("#"):
+                break
+            parts = line[1:].rstrip("\n").split("\t")
+            if parts[0] != "built":
+                continue
+            built += 1
+            if len(parts) != 4:
+                return None
+            if parts[1] in known:
+                rows[int(parts[3])] = parts[1]
+    return rows if built else None
 
 
 def read_postings(venues: list[dict], path: Path = POSTINGS) -> dict[str, list[str]]:
@@ -1092,7 +1157,11 @@ def read_postings(venues: list[dict], path: Path = POSTINGS) -> dict[str, list[s
     """
     if not path.exists():
         return {}
-    order = [venue["venue_id"] for venue in venues]
+    order = rows_to_venues(venues, path)
+    if order is None:
+        raise ValueError(f"{path.name} was built against another venue index and does not "
+                         "record its rows, so its vocabularies cannot be matched to "
+                         "venues; delete it to rebuild from nothing")
     ranked: dict[str, dict[int, str]] = {}
     with path.open(encoding="utf-8") as handle:
         for line in handle:
@@ -1102,7 +1171,7 @@ def read_postings(venues: list[dict], path: Path = POSTINGS) -> dict[str, list[s
             for ref in refs.split(","):
                 row, _, rank = ref.partition(":")
                 row = int(row)
-                if row < len(order):
+                if row in order:
                     ranked.setdefault(order[row], {})[int(rank)] = term
     return {venue_id: [terms[rank] for rank in sorted(terms)]
             for venue_id, terms in ranked.items()}
@@ -1122,6 +1191,42 @@ def postings_header(path: Path = POSTINGS) -> dict[str, str]:
 
 
 # --------------------------------------------------------------------------- commands
+
+
+def harvest_corpus(order: list[str], resolved: dict[str, dict], drop: set[str],
+                   jobs: int, quiet: bool = False) -> tuple[dict[str, list[str]], int, int]:
+    """(venue_id -> titles without gold papers, titles read, titles dropped)."""
+    corpus: dict[str, list[str]] = {}
+    harvested = dropped = 0
+    # Same shape as the resolution pass: independent, latency-bound, small pool.
+    with ThreadPoolExecutor(max_workers=jobs) as pool:
+        futures = {pool.submit(harvest_titles, resolved[v]): v for v in order}
+        for position, (future, venue_id) in enumerate(futures.items(), 1):
+            try:
+                titles = future.result()
+            except Exception as error:                   # noqa: BLE001 - reported below
+                print(f"  {venue_id}: {error}", file=sys.stderr, flush=True)
+                titles = []
+            harvested += len(titles)
+            kept = [title for title in titles if norm_title(title) not in drop]
+            dropped += len(titles) - len(kept)
+            if kept:
+                corpus[venue_id] = kept
+            if not quiet:
+                print(f"  [{position}/{len(order)}] {venue_id}: {len(kept)} titles "
+                      f"({len(titles) - len(kept)} dropped as gold)", flush=True)
+    return corpus, harvested, dropped
+
+
+def cached_corpus(order: list[str], resolved: dict[str, dict],
+                  drop: set[str]) -> tuple[dict[str, list[str]], int, int]:
+    """``harvest_corpus`` from the disk cache alone; nothing is requested."""
+    global _CACHE_ONLY
+    _CACHE_ONLY = True
+    try:
+        return harvest_corpus(order, resolved, drop, jobs=4, quiet=True)
+    finally:
+        _CACHE_ONLY = False
 
 
 def command_check(venues: list[dict]) -> int:
@@ -1196,6 +1301,9 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
                         help="network: map venues to bibliographic sources")
     parser.add_argument("--harvest", action="store_true",
                         help="network: read published titles and rebuild the postings")
+    parser.add_argument("--missing", action="store_true",
+                        help="with --harvest: fetch only venues that have no vocabulary "
+                             "yet and keep every other one as committed")
     parser.add_argument("--check", action="store_true",
                         help="offline: the postings still describe the current index")
     parser.add_argument("--source", choices=("free", "openalex"), default="free",
@@ -1233,30 +1341,34 @@ def main(argv: list[str]) -> int:
             print("no venue-sources.tsv — run --resolve first", file=sys.stderr)
             return 1
         drop = gold_titles()
-        corpus: dict[str, list[str]] = {}
-        dropped = 0
-        harvested = 0
         order = [v["venue_id"] for v in venues if v["venue_id"] in resolved
                  and resolved[v["venue_id"]]["provider"] in HARVESTABLE]
         if args.limit:
             order = order[:args.limit]
-        # Same shape as the resolution pass: independent, latency-bound, small pool.
-        with ThreadPoolExecutor(max_workers=args.jobs) as pool:
-            futures = {pool.submit(harvest_titles, resolved[v]): v for v in order}
-            for position, (future, venue_id) in enumerate(futures.items(), 1):
-                try:
-                    titles = future.result()
-                except Exception as error:               # noqa: BLE001 - reported below
-                    print(f"  {venue_id}: {error}", file=sys.stderr, flush=True)
-                    titles = []
-                harvested += len(titles)
-                kept = [title for title in titles if norm_title(title) not in drop]
-                dropped += len(titles) - len(kept)
-                if kept:
-                    corpus[venue_id] = kept
-                print(f"  [{position}/{len(order)}] {venue_id}: {len(kept)} titles "
-                      f"({len(titles) - len(kept)} dropped as gold)", flush=True)
-        topics = derive_topics(corpus, TOPIC_DEPTH)
+        built_from = {vid: str(resolved[vid]["key"]) for vid in order}
+        # Read before anything is fetched: a file that cannot be matched to this index
+        # should stop the pass now, not after an hour of requests.
+        previous_source = read_built_from()
+        previous = read_postings(venues)
+        todo = order
+        if args.missing:
+            todo = [v for v in order if not previous.get(v)
+                    or previous_source.get(v) not in (None, built_from[v])]
+        corpus, harvested, dropped = harvest_corpus(todo, resolved, drop, args.jobs)
+        if args.missing:
+            # A handful of venues has no useful document frequencies of its own, so the
+            # rest of the corpus is read back from the cache — for the counts only.
+            background, _, _ = cached_corpus([v for v in order if v not in todo],
+                                             resolved, drop)
+            topics = derive_topics({**background, **corpus}, TOPIC_DEPTH)
+            topics = {v: terms for v, terms in topics.items() if v in corpus}
+            header = postings_header()
+            harvested += int(header.get("titles") or 0)
+            dropped += int(header.get("gold-titles-dropped") or 0)
+            print(f"  {len(todo)} venues without a vocabulary; document frequencies "
+                  f"from {len(background)} cached venues")
+        else:
+            topics = derive_topics(corpus, TOPIC_DEPTH)
         # Retain, do not lose — but only what still belongs to this venue. A venue that
         # came back empty keeps the vocabulary it had, *provided* it is still resolved to
         # the same source; if the resolution changed, the old vocabulary is some other
@@ -1264,9 +1376,6 @@ def main(argv: list[str]) -> int:
         # made this concrete: it was resolved to *Formal Aspects in Security and Trust*
         # until the acronym rule learned to check, and silently keeping that would have
         # undone the fix. Delete the file to rebuild from nothing.
-        built_from = {vid: str(resolved[vid]["key"]) for vid in order}
-        previous_source = read_built_from()
-        previous = read_postings(venues)
         retained = 0
         stale = 0
         for venue_id in order:

@@ -39,9 +39,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in interactive
   IR and the author can say why CHIIR reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `international-conference-on-
-  computational-linguistics` (COLING), `ieee-international-conference-on-acoustics-speech-and-
-  signal-processing` (ICASSP), `acm-ieee-joint-conference-on-digital-libraries` (JCDL),
+- Closest roster neighbors to compare before final routing: `acm-sigir-conference-on-
+  research-and-development-in-information-retrieval` (SIGIR), `acm-chi-conference-on-human-
+  factors-in-computing-systems` (CHI), `acm-ieee-joint-conference-on-digital-libraries` (JCDL),
   `conference-and-labs-of-the-evaluation-forum` (CLEF). Break ties by contribution type,
   evidence shape, reviewer community, and the current official CFP from chiir.org.
 
@@ -75,9 +75,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://chiir.org/
+- Official call: https://chiir2027.github.io/full-papers.html (read 2026-12-27); short papers: https://chiir2027.github.io/short-papers.html. Series page: https://chiir.org/
+- **Edition status:** CHIIR 2027 is March 7-11, 2027, Berlin. Its full-paper (October 15, 2026) and short-paper (October 29, 2026) deadlines have passed; no CHIIR 2028 call was found. The bullets below are **CHIIR 2027** rules.
+- **Length:** full and perspective papers at most 10 pages, counting appendices and acknowledgements but not references; short papers at most 4 pages. ACM two-column `sigconf`; a separate abstract (at most 250 words) is mandatory for full papers.
+- **Review:** double-blind, at least three reviewers plus a meta-reviewer; the call gives no rebuttal phase. The author list is frozen at the abstract deadline (full and perspective papers) or the submission deadline (short papers).
+- **AI policy:** writing assistance needs no disclosure, but AI used to conduct the research does (https://chiir2027.github.io/generative-ai-policy.html). ACM Open covers the APC for participating institutions; otherwise the 2027 rate is $500 (ACM/SIG member) or $750 (non-member).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: EasyChair (`conf=chiir27`) for 2027.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -99,7 +103,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses CHIIR's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses CHIIR's bar, compare against `acm-sigir-conference-on-research-and-development-in-information-retrieval` / `acm-chi-conference-on-human-factors-in-computing-systems` / `acm-ieee-joint-conference-on-digital-libraries` / `acm-conference-on-computer-supported-cooperative-work-and-social-computing`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

@@ -1,6 +1,6 @@
 ---
 name: aeri-theory-model
-description: Use when a model — a full theory paper's argument or the structural/conceptual scaffolding behind an empirical AER: Insights short-format manuscript — needs to be made minimal, so it carries the single insight in a few pages. Keeps only what the insight requires; it does not develop a general framework.
+description: "Use when a model — a full theory paper's argument or the structural/conceptual scaffolding behind an empirical AER: Insights short-format manuscript — needs to be made minimal, so it carries the single insight in a few pages. Keeps only what the insight requires; it does not develop a general framework."
 ---
 
 # Theory / Model — Minimal to Carry One Insight (aeri-theory-model)

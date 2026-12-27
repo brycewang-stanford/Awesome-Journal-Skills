@@ -11,7 +11,7 @@ benchmark against verified exemplars. Pair these with the relevant `skills/jpe-*
 | [`code/`](code/) | Run a reproducible Stata + Python causal-inference pipeline (TWFE → heterogeneity-robust DID, IV with effective-F, RDD, DML, mechanism, robustness, three-line tables). Vendored, command-verified on Stata 18 MP. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a paper introduction in JPE house style (economics-first, mechanism-driven, Chicago author-date). Illustrative fictional paper. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified JPE papers** organized by method × topic. Design positioning only — no fabricated numbers. |
-| [`official-source-map.md`](official-source-map.md) | **JPE-specific policy & facts:** Editorial Manager submission, Chicago author-date, JPE Dataverse / DCAS data policy, the JPE Data Editor, editors/history/scope, the $250/$125 fee, and the 2023 JPE Micro / JPE Macro companions. The authoritative pack source. |
+| [`official-source-map.md`](official-source-map.md) | **JPE-specific policy & facts:** Editorial Manager submission, Chicago author-date, JPE Dataverse / DCAS data policy, the JPE Data Editor, editors/history/scope, the $250/$125 fee ($500/$375 from January 1, 2027), and the 2023 JPE Micro / JPE Macro companions. The authoritative pack source. |
 | [`external_tools.md`](external_tools.md) | External tools and services referenced by the pack. |
 
 ## Shared empirical-methods kit (venue-neutral, cross-pack)

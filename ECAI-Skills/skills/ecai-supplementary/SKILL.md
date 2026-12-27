@@ -5,8 +5,8 @@ description: Use when deciding what goes in the ECAI 7-page body versus the anon
 
 # ECAI Supplementary Material
 
-ECAI's defining constraint is the **7-page body** (references are the only overflow: 1 page in a
-standalone ECAI, 2 pages in IJCAI-ECAI 2026). There is **no unlimited in-paper appendix**: the
+ECAI's defining constraint is the **7-page body** (ECAI 2027: plus up to 2 pages for references and,
+if needed, an ethics statement). There is **no unlimited in-paper appendix**: the
 paper is exactly its 7 pages plus references. A separate **supplement** can carry proofs, extra
 tables, and code — but it is optional reading for reviewers, so the split must be made by
 **decision-criticality**, not convenience.
@@ -61,16 +61,22 @@ The tension is real at 7 pages. Recover space *editorially* before demoting anyt
 
 The supplement is read under **double-blind** review — anonymize it exactly as the PDF (strip
 repository owners, institution and funding lines, system names). A de-anonymizing supplement risks
-a summary reject (`ecai-submission`, `ecai-reproducibility`).
+rejection (`ecai-submission`, `ecai-reproducibility`).
 
-## Format and mechanics (verify per cycle)
+## Format and mechanics (ECAI 2027 call, checked 2026-12-27)
 
-- Confirm on the current call **whether and how** a supplement is submitted (a separate file/archive
-  vs. an appendix mechanism), the **size limit**, and whether reviewers are told it is optional.
-  These differ between a standalone ECAI and the joint IJCAI-ECAI 2026 — treat as **待核实** until
-  the call confirms.
-- Do **not** use the reference pages as a spillover for body text; they are for references (plus, in
-  2026, an optional ethics statement).
+- Up to **50 MB** of supplementary material: technical appendix, proofs, data or source code.
+- It **must be anonymised**, and reviewers consult it **at their discretion**. It must not be used to
+  get around the page limit.
+- **No external links for extra material.** The paper may not rely on mutable web content, and links
+  whose purpose is to supply more submission material are not permitted during review.
+- The call does not give a separate supplement deadline or file format; plan on the full-paper
+  deadline (30 April 2027 AoE) and confirm on the submission site after 14 February 2027.
+- A **resubmission document** (cover letter, previous reviews, previous submission) is a separate
+  anonymised PDF, not part of the supplement's argument (`ecai-submission`).
+- If the paper is accepted, readers should get substantially the same material reviewers saw,
+  archived in a persistent repository.
+- The 2 extra pages are for references and an optional ethics statement, never for body text.
 
 ## Output format
 
@@ -80,5 +86,5 @@ a summary reject (`ecai-submission`, `ecai-reproducibility`).
 [In supplement] full proofs / extra experiments / code+data / extended related work
 [Criticality check] anything decision-critical currently outside the body? <list -> move in>
 [Anonymity] supplement clean / leaks: <where>
-[Mechanics] supplement format/size per current call confirmed (待核实 if not)
+[Mechanics] under 50 MB, no external links, upload format confirmed on the submission site
 ```

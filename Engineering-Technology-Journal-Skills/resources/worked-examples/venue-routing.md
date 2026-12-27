@@ -36,6 +36,8 @@ Manuscript: a processing route changes microstructure and a measured property.
 Route:
 - Choose `acta-materialia` or `international-journal-of-plasticity` when the claim
   is structural metallurgy: microstructure, deformation, structure-property law.
+  `acta-materialia` also fits functional behavior of inorganic solids when the paper
+  explains it through processing and structure.
 - Choose a functional-materials or device venue when the property is functional
   (optical, electrochemical, transport) and the application carries the claim.
 
@@ -48,5 +50,6 @@ Route:
   dispatch, lifecycle, or whole-system benchmarks.
 - Choose `journal-of-power-sources` or `energy-storage-materials` when the claim
   is device-level electrochemistry, electrode design, or cell durability.
-- Review and tutorial venues (`proceedings-of-the-ieee`, `progress-in-materials-science`)
-  are invited or scoped; confirm the article type before routing there.
+- For a review or tutorial, `proceedings-of-the-ieee` takes regular papers directly with a
+  cover letter, and `progress-in-materials-science` asks for a proposal first; confirm the
+  article type before routing there.

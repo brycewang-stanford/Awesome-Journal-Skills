@@ -15,11 +15,12 @@ conference.
 
 ## Review-time: the sealed archive
 
-The 2025 rules shape review packaging in two specific ways. First, do not cite or
-link your public codebase — anonymity guidance says to write that code "will be
-made publicly available" instead. Second, paper and supplement land on the same
-day, so the code package cannot be an afterthought of a post-deadline week
-(`iccv-supplementary`). Inside the archive:
+Two rules shape review packaging. First, do not cite or link your public codebase — the
+ICCV 2025 anonymity guidance says to write that code "will be made publicly available"
+instead (the ICCV 2027 guidelines are not published yet). Second, the ICCV 2027 supplement
+is due **March 18, 2027 AoE, one week after the paper** (in 2025 it was the same day): use
+that week to scrub and test the package, not to write it (`iccv-supplementary`). Inside the
+archive:
 
 - Ship source, configs, and exact environment pins; leave the weights out unless
   small — describe which checkpoints the release will include.
@@ -42,10 +43,10 @@ zip -qr ../iccv_code.zip .
 `REPRODUCE.md` — one command per paper table/figure — is the highest-value file
 per byte in the archive; it converts "trust the tables" into "verify one row."
 
-## The four-month release runway
+## The June-to-October release runway
 
 ICCV's calendar gives artifact work a gift no November-deadline venue offers:
-decisions in late June, conference in mid-October. Plan the runway backward from
+for ICCV 2027, decisions on June 9, camera-ready July 9, conference October 3–7. Plan the runway backward from
 conference week, when attention peaks:
 
 | Weeks after decision | Release milestone |
@@ -104,7 +105,8 @@ this phase, not at upload.
 
 - The availability-statement and repo-citation wording in the current Author
   Guidelines.
-- Supplement size limits that constrain review-time code (待核实 for 2025).
+- Supplement size limits that constrain review-time code (待核实 for 2025 and
+  2027).
 - Any artifact checklist or badge program the 2027 chairs may introduce.
 
 ## Output format

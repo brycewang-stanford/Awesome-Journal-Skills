@@ -32,25 +32,31 @@ Energy & Environmental Science (EES) is the Royal Society of Chemistry's flagshi
 - Stability data must be collected under realistic operating conditions and over a timeframe relevant to the technology (accelerated aging acceptable if clearly specified and validated).
 - Full-cell data are strongly preferred; half-cell catalyst screening is appropriate only when explicitly framed as a mechanistic study and not as a device performance advance.
 - Computational papers must include experimental validation of key predictions; pure DFT screening without experimental corroboration is insufficient for EES.
-- RSC journals have standard data-availability requirements; deposition of key datasets (e.g., crystallographic data via CCDC) must be completed before acceptance.
+- Data needed to understand and verify the work must be available on submission, preferably in a repository and otherwise in the Supplementary Information; crystal structures need CCDC numbers and CheckCIF files at submission.
 
 ## Structure & house style
 
-- EES publishes Papers, Communications, and Reviews; Communications are shorter with higher urgency and narrower scope; re-check current definitions on the live guide.
+- EES publishes Communications, Full papers, Reviews, Perspectives, Minireviews, Opinions, Analysis articles, and Comments. Communications need a written justification of urgency; Reviews, Perspectives, and Minireviews are normally commissioned.
 - The introduction must state both the energy and the environmental dimension of the problem — not just one or the other — and explain why the intersection is the key challenge.
-- Abstract must be informative: results, not just intent; re-check the current word limit on the live guide.
+- Abstract must be informative: results, not just intent; a single paragraph of around 50–250 words.
 - Figures should include: device/cell configuration schematic, performance comparison with literature (table or figure), stability data, and — where applicable — an environmental-impact panel or techno-economic cost comparison.
 - Supporting Information carries full synthetic protocols, extended characterization, raw data, and model parameters.
-- EES has an "Impact Statement" requirement in some submission tracks; re-check current requirements on the live guide.
+- Every article needs a separate "Broader context" paragraph (at most 200 words) at submission, distinct from the abstract and introduction and readable by non-specialists; it is published with the article.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Energy & Environmental Science author guidelines" (RSC) and follow the current version.
-- Re-check article-type options (Paper vs. Communication vs. Review vs. Analysis), word/figure limits, and SI scope.
+- Official author guidelines: https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/energy-and-environmental-science (live page refuses automated reads; read 2026-12-27 from the archive snapshot of 2026-05-12).
+- Verified essentials, as of that snapshot:
+  - Full papers have no length restriction; Communications normally stay within four printed pages; Opinions are at most 3,000 words and 4 figures.
+  - Required at submission: Broader context paragraph, data availability statement, and a cover letter on the work's importance, which is sent to reviewers. A table-of-contents entry (graphic plus 1–2 sentences) is due at revision.
+  - Solar-cell efficiencies need a standard deviation and full measurement conditions, and independent certification is strongly encouraged when the claim rests on absolute efficiency; electrochemical papers must state whether full or half cells were used.
+  - Single-anonymised review, with an opt-in transparent peer review option.
+  - Hybrid journal: no APC on the subscription route; gold open access was priced at £3,100 plus tax.
+- Re-check article-type choice and SI scope (supplementary data is peer reviewed, so include it with the original submission).
 - Confirm CCDC/CIF deposition requirements for crystallographic data and any other mandatory data deposition.
 - Re-check the RSC data availability policy, open-data options, and any reporting-checklist requirements.
-- Confirm open-access options, APC, and licensing requirements (RSC hybrid/gold OA; re-check current policy).
+- Confirm the current APC, any institutional open-access agreement, and licensing requirements.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 

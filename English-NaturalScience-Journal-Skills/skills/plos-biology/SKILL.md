@@ -23,39 +23,44 @@ PLOS Biology is the flagship journal of the Public Library of Science (PLOS) and
 - Neuroscience and computational neuroscience at the level of significant biological insight.
 - Methods and resources are published when the new tool, dataset, or approach offers clear and broadly applicable biological utility.
 - Interdisciplinary work bridging quantitative/computational approaches with experimental biology is well-suited.
-- Community-page and primer articles (invited or commissioned) complement research articles — these are not the route for unsolicited reviews.
+- Research types beyond the Research Article: Short Reports (3-4 figures or fewer), Discovery Reports, Update Articles, Methods and Resources, Meta-Research, and Preregistered Research Articles.
+- Magazine articles (Essays, Reviews, Unsolved Mysteries, Perspectives, Community Pages, and others) are mostly commissioned, but some unsolicited pieces are published: email a presubmission enquiry first. Unsolicited Primers are not considered.
 
 ## Method & evidence bar
 
 - Significance bar is high: a paper must represent a substantial advance in understanding, not merely an incremental addition to an existing paradigm.
-- Data availability is non-negotiable: underlying data for all figures must be deposited in a public repository or provided as supporting files; PLOS enforces this at acceptance.
-- Reporting guidelines must be applied: ARRIVE for animal studies, CONSORT for trials, STROBE for observational studies, MIQE for qPCR — a checklist submission is expected.
-- Statistical reporting: PLOS Biology actively recommends against sole reliance on p < 0.05 thresholds; effect sizes, confidence intervals, and sample-size justifications are expected.
-- Code and computational pipelines must be made publicly available; scripts and analysis code deposited in Zenodo, GitHub, or equivalent.
+- Data availability is non-negotiable: underlying data for all figures must be deposited in a public repository or provided as supporting files; PLOS checks for a data availability statement at full submission, before peer review.
+- Reporting guidelines must be applied: CONSORT for randomized trials, STROBE for epidemiological studies, PRISMA for systematic reviews, and STARD for diagnostic accuracy; upload the relevant checklist as supporting information. PLOS also endorses the MDAR framework for life-science work and encourages ARRIVE for vertebrate and cephalopod studies (https://journals.plos.org/plosbiology/s/animal-research).
+- Statistical reporting: exact p-values (for values of 0.001 or more), effect sizes and confidence intervals where appropriate, and how sample sizes were determined.
+- Where software is central to the paper, its source code must be openly available under a suitable license in an open archive; for other papers, sharing code is encouraged. Deposit analysis scripts in Zenodo, GitHub, or equivalent.
 
 ## Structure & house style
 
-- Research articles use a standard IMRAD structure with an unstructured abstract; a separate Author Summary (plain-language summary; re-check the current length limit) is required — this is PLOS Biology-specific and distinct from the abstract.
-- The Author Summary must be written for a scientifically literate non-specialist audience; it is published prominently alongside the article.
+- Research articles run Abstract, Introduction, Results, Discussion, Materials and Methods, with a single-paragraph abstract that carries no headers or citations. Unlike some other PLOS journals, PLOS Biology's current guidelines do not ask for an Author Summary.
+- Initial submission is format-free: a PDF of the manuscript, a cover letter, and supporting information.
 - Figure panels must be accompanied by underlying data ("source data files") for all quantitative displays.
 - Supporting information (supplemental figures, tables, methods) is hosted alongside the paper under the same open-access license.
-- PLOS Biology uses a transparent editing process where editors' decisions and reviewers' identities (if they consent) can be published.
+- Review is single-anonymized by default; authors may opt to publish the peer-review history, and reviewers may choose to sign.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "PLOS Biology submission guidelines" and follow the current version at journals.plos.org/plosbiology.
-- Re-check required reporting checklists (ARRIVE, CONSORT, STROBE, or equivalent) and confirm all applicable guidelines have been completed and attached.
-- Confirm data availability statement and deposition: all primary data underlying figures must be accessible; deposition in an approved repository (Zenodo, Dryad, GEO, SRA, etc.) is expected.
-- Re-check code availability: all analysis scripts, pipelines, and software must be publicly available with an appropriate open-source license.
-- Verify Author Summary requirements and format; confirm article processing charge (APC) or fee-waiver eligibility under current PLOS policy.
-- Check competing-interests, funding acknowledgment, AI-use disclosure, and preprint posting policy (PLOS actively supports preprints).
+- Official author guidelines: https://journals.plos.org/plosbiology/s/submission-guidelines (read 2026-12-27; article types at https://journals.plos.org/plosbiology/s/what-we-publish).
+- Verified essentials, as of that date:
+  - No limit on manuscript length or number of figures, and no abstract word limit stated; title at most 250 characters, short title 70; cover letter at most 600 words.
+  - Corresponding author's ORCID iD at submission. Data availability, funding, and competing-interest statements are entered in the system, and funding stays out of the manuscript file. AI use beyond language editing is disclosed in the article.
+  - Fees follow PLOS's Community Action Publishing model: none if the institution is a member, otherwise USD 5,500 for a Research Article or Short Report, 4,675 for a Discovery Report, 3,150 for an Update Article (https://plos.org/fees/, archive snapshot of 2026-12-21; the rate in force on the submission date applies).
+- Re-check required reporting checklists (CONSORT, STROBE, PRISMA, or equivalent) and confirm all applicable guidelines have been completed and attached.
+- Confirm data availability statement and deposition: all primary data underlying figures must be accessible; repository deposition (Zenodo, Dryad, GEO, SRA, etc.) is strongly recommended, and supporting-information files are also accepted.
+- Re-check code availability: software central to the paper needs an open archive and an open-source license.
+- Confirm whether the institution is a Community Action Publishing member, or fee-assistance eligibility.
+- Check the competing-interests policy and preprint posting policy (PLOS actively supports preprints).
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
 
 - [ ] One sentence articulating why this paper advances biological understanding for the broad PLOS Biology readership, not only for specialists in one subfield.
-- [ ] The Author Summary is drafted (plain language; re-check the current length limit) for a non-specialist audience.
+- [ ] The cover letter (600 words at most) answers the guideline's questions, including significance for the field and for the broader community.
 - [ ] All primary data are deposited or ready for deposition; source data files are prepared for each quantitative figure.
 - [ ] Applicable reporting guidelines (ARRIVE, CONSORT, etc.) have been completed and the checklist is ready to attach.
 - [ ] Code and computational workflows are in a public repository with documentation sufficient for reproduction.
@@ -63,10 +68,10 @@ PLOS Biology is the flagship journal of the Public Library of Science (PLOS) and
 ## Common desk-reject triggers
 
 - Insufficient significance: incremental advances that refine an established finding without conceptual or mechanistic novelty.
-- Missing or incomplete data availability — PLOS Biology editorial staff check for deposited data or source files at submission; absence is a desk-reject risk.
-- Reporting checklist absent or incomplete for animal/human/clinical studies.
+- Missing or incomplete data availability — journal staff check for the statement at full submission and may return the manuscript.
+- Required reporting checklist absent or incomplete for clinical studies, epidemiology, or systematic reviews.
 - Manuscripts framed as clinical research without appropriate reporting compliance (CONSORT, trial registration).
-- Reviews or opinion pieces submitted as unsolicited manuscripts — PLOS Biology does not publish unsolicited narrative reviews.
+- Reviews or opinion pieces submitted without a presubmission enquiry — most magazine content is commissioned, though some unsolicited pieces are published.
 
 ## Re-routing decision
 
@@ -83,6 +88,6 @@ PLOS Biology is the flagship journal of the Public Library of Science (PLOS) and
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the advance and evidence clear PLOS Biology's significance and transparency bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <reporting checklist / data deposition / code availability / Author Summary / APC / ethics>
+[Official items to re-check] <reporting checklist / data deposition / code availability / article type / publication fee / ethics>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

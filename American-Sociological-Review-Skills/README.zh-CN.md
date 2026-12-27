@@ -20,6 +20,8 @@
 一份正确**匿名化（masked）**的稿件，以及通过 **Sage Track** 投稿、缴纳期刊 **$25 处理费**、遵循
 **ASA 数据共享** 规范。
 
+**FT50：**《金融时报》2026 年 4 月修订名单时新增（见 [USC 图书馆](https://libguides.usc.edu/blogs/marshall/financial-times-50)、[McMaster 大学图书馆](https://libguides.mcmaster.ca/ft-top50)，2026-12-27 查阅）。
+
 ---
 
 ## ASR 是什么，为何需要专属技能栈？

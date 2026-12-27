@@ -36,15 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The front end states the strategic/market question, the modeling approach, and the key insight or estimated mechanism early.
 - Analytical contributions are framed around what the model teaches that intuition or prior models did not; empirical contributions around what identification delivers.
-- Marketing Science uses an unstructured abstract and a technical/online appendix for proofs, estimation detail, and robustness.
+- Marketing Science uses a short text-only abstract (no mathematical notation) and a technical/online appendix for proofs, estimation detail, and robustness.
 - Exhibits and propositions carry the argument; managerial/strategic implications follow from the formal results.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Marketing Science submission guidelines / author instructions" and follow the current INFORMS version.
-- Re-check formatting (often INFORMS LaTeX style), abstract conventions, anonymization, reference style, and the technical/online-appendix requirement.
-- Re-check current data/code availability and replication policies and any disclosure/ethics requirements.
+- Official author guidelines: https://pubsonline.informs.org/page/mksc/submission-guidelines (the live page refuses automated reads; checked 2026-11-23 through a search rendering and an archive snapshot of 2026-02-10, as recorded in the depth pack's source map).
+- Verified essentials, as of that date:
+  - Double-anonymous review. Practice Papers are a separate track: at most 25 double-spaced pages plus a 500-1,000 word Impact Statement (https://pubsonline.informs.org/page/mksc/submission-guidelines-practice-prize, archive snapshot read 2026-12-27).
+  - Regular papers should aim for 40 double-spaced pages including references, tables, graphs and appendices, online appendices excluded; Frontiers papers have a strict 6,000-word limit.
+  - Abstract of at most 200 words, text only; 3-6 keywords. Prepare in Word or LaTeX but upload a Word or PDF file; the system does not convert LaTeX.
+  - Data and estimation code are due on acceptance; declare any data NDA at submission. Authors answer for AI-assisted text, and fabricated references can by themselves lead to rejection.
+- For the full workflow install `mksc-skills`.
+- No submission fee is stated in the guidelines; INFORMS open access is optional and charged only after acceptance.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -77,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the model / identification clear Marketing Science's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / LaTeX style / abstract / technical appendix / data-code>
+[Official items to re-check] <submission system / 40-page norm / abstract / technical appendix / data-code and NDA>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

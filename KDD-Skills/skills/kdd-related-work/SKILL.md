@@ -68,14 +68,15 @@ problem — surface it before the deadline, not in rebuttal.
 
 - **Cross-cycle resubmission** is a formal mechanism, not an overlap problem: declare
   the previous OpenReview forum id and prepend the change summary
-  (`kdd-supplementary`). Silently resubmitting a prior cycle's rejected paper as
-  "new" risks the AC discovering the old forum anyway.
+  (`kdd-supplementary`). A prior cycle's **rejected** paper may not come back as
+  "new": KDD 2027 bars it from Cycle 2 and the FAQ gives a one-year wait.
 - **Research vs ADS**: the same underlying system may legitimately produce a methods
   paper and a deployment paper over time, but the *same paper* may not go to both
-  tracks in one cycle, and substantial text overlap between two live submissions is a
+  tracks, and substantial text overlap between two live submissions is a
   dual-submission problem.
-- **arXiv and workshop versions**: follow the current CFP's anonymity and
-  prior-publication wording (待核实 per cycle); cite concurrent arXiv work neutrally,
+- **arXiv and workshop versions**: KDD 2027 Cycle 2 allows preprints (Research: anonymized work
+  may already be on arXiv or SSRN, without citing it) and non-archival workshop versions, but
+  nothing under review at or published in a venue with proceedings; recheck per cycle. Cite concurrent arXiv work neutrally,
   state the technical difference, and avoid priority claims reviewers cannot check.
 - Ethics of citation at this venue includes baseline fairness: if you cite a method
   you also benchmark against, the tuning symmetry disclosure in

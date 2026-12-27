@@ -7,7 +7,7 @@ description: Use when targeting Journal of Financial and Quantitative Analysis (
 
 ## Journal positioning
 
-The Journal of Financial and Quantitative Analysis is an elite field journal in finance, published with Cambridge University Press, known for quantitatively careful empirical corporate finance and asset pricing with attention to methodological soundness. It sits in the top elite tier just below the finance "top-3" (JF/JFE/RFS): JFQA rewards clean, well-measured, technically disciplined work rather than the broadest splash. The readership is the academic finance profession.
+The Journal of Financial and Quantitative Analysis is an elite field journal in finance, published with Cambridge University Press and based at the University of Washington Foster School of Business, known for quantitatively careful empirical corporate finance and asset pricing with attention to methodological soundness. It sits in the top elite tier just below the finance "top-3" (JF/JFE/RFS): JFQA rewards clean, well-measured, technically disciplined work rather than the broadest splash. The readership is the academic finance profession.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JFQA / Cambridge site and the editorial submission system.
 
@@ -36,14 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the question, the mechanism, the identification, and the headline magnitude early, and explains why it matters for finance.
 - Distinguish the contribution from the nearest top-3 and JFQA papers explicitly; "no one has tested X" is not a contribution.
-- JFQA uses an unstructured abstract and JEL codes; an online/Internet Appendix carries robustness and secondary results.
+- JFQA requires a one-paragraph abstract of at most 100 words; its official pages do not state a JEL-code requirement. An online/Internet Appendix carries robustness and secondary results.
 - Exhibits report economic magnitudes (not only t-stats); the central result should be readable from one table.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Financial and Quantitative Analysis submission guidelines" and follow the current Cambridge version.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and the disclosure policy (data sources, conflicts, prior circulation).
+- Official submission page: https://jfqa.org/submissions/ (verified 2026-11-24 in the depth pack); code policy: https://jfqa.org/jfqa-code-sharing-policy/.
+- Verified essentials, as of 2026-11-24:
+  - Double-anonymized review: author details and acknowledgments go only in a separate title-page file.
+  - Abstract of one paragraph, at most 100 words. No fixed page or word limit, but excessively long papers are likely to be desk rejected.
+  - Fee USD 350; USD 275 is refunded if the paper is not sent to a reviewer.
+  - Accepted papers post code, data (or a pseudo dataset), and a read-me to the JFQA Dataverse; request exceptions on the initial submission. JFQA does not take back papers it has rejected unless the revision is substantially a new paper and the cover letter names the earlier rejection and explains why it is new; otherwise it is desk rejected and the corresponding author is barred for one year.
+- For the full workflow install `jfqa-skills`.
+- Re-check the fee, the funding-information request, and the AI and authorship policy on the day you submit.
 - Re-check the current data/code and online-appendix requirements and any replication expectations.
 - If the live official instructions conflict with this skill, the official instructions win.
 

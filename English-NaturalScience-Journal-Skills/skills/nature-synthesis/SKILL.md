@@ -36,17 +36,21 @@ Nature Synthesis is a Springer Nature journal dedicated to research on the makin
 
 ## Structure & house style
 
-- Nature Synthesis uses the Springer Nature Article/Article-style format with strict length, figure, and reference limits; re-check current limits on the live site.
+- Nature Synthesis publishes original research in one format, Article, which covers everything from short communications to in-depth studies; length and display items are capped, while the reference count is a guideline.
 - The opening must state the synthetic problem and the advance immediately; background is concise because the readership is expert and the format is tight.
-- Main-text figures carry the key reactions, scope tables, structures, and mechanistic schemes; extensive scope, optimization, and characterization belong in Supplementary Information.
+- Display items are figures and tables only (the journal states that it does not use schemes), so reaction schemes are presented as figures. They carry the key reactions, scope tables, structures, and mechanisms; extensive scope, optimization, and characterization belong in Supplementary Information.
 - A complete experimental section and full compound/material characterization data (including spectra) are required in the Supplementary Information.
-- Schemes and figures must be chemically precise and publication-quality; stereochemistry and conditions must be unambiguous.
+- Figures must be chemically precise and publication-quality; stereochemistry and conditions must be unambiguous.
 - The abstract must convey the synthetic advance and its significance in a short paragraph.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Synthesis submission guidelines" and follow the current Springer Nature version.
+- Official author guidelines: https://www.nature.com/natsynth/content (content types) and https://www.nature.com/natsynth/submission-guidelines (nature.com returned HTTP 503 on 2026-12-27; read that day as archive snapshots of 2025-05-06 and 2025-12-13; a search rendering of the content-types page gave the same limits).
+- Verified essentials, as of the snapshot dates:
+  - Article: main text up to 3,000 words excluding abstract, methods, references, and captions; unreferenced abstract up to 150 words; up to 6 figures and/or tables; about 50 references as a guideline.
+  - Methods up to 3,000 words with no figures or tables; essential extra items go to Extended Data or Supplementary Information.
+  - Double-blind review is optional. Open-access fees were not verified.
 - Re-check current length, display-item, and reference limits, and the required structure for experimental and characterization data in Supplementary Information.
 - Re-check data-availability and (where relevant) crystallographic-data deposition (CCDC) and code-availability requirements.
 - Re-check competing-interests, funding, author-contributions, reporting-summary, and AI-use disclosure requirements; confirm preprint policy (ChemRxiv/bioRxiv posting is generally compatible).

@@ -1,13 +1,13 @@
 ---
 name: china-sport-science-and-technology
-description: Use when targeting 《中国体育科技》(China Sport Science and Technology) — the CSSCI applied/competitive sport-science journal from the China Institute of Sport Science (国家体育总局体育科学研究所), sibling to 《体育科学》. Best for competitive sport, sports training practice, talent identification, physical conditioning, technical/tactical analysis, training-load and physiological/biochemical monitoring, anti-doping, and sports rehabilitation — i.e. application-oriented exercise science. Route theory-heavy or综合 contributions to 《体育科学》, and sport-as-case econ/clinical papers out of sport venues.
+description: Use when targeting 《中国体育科技》(China Sport Science and Technology) — the CSSCI applied/competitive sport-science journal from the China Institute of Sport Science (国家体育总局体育科学研究所), sibling to 《体育科学》. Best for competitive sport, sports training practice, talent identification, physical conditioning, technical/tactical analysis, training-load and physiological/biochemical monitoring, anti-doping, and sports rehabilitation — i.e. application-oriented exercise science; it also runs a standing 体育哲学社会科学 section for sport policy, industry and humanities papers. Route theory-heavy or 综合 contributions to 《体育科学》, and sport-as-case econ/clinical papers out of sport venues.
 ---
 
 # 《中国体育科技》投稿（china-sport-science-and-technology）
 
 ## 期刊定位
 
-国家体育总局体育科学研究所主办的 CSSCI 体育学来源刊，与《体育科学》同出体科所 / 学会体系，但分工不同：《体育科学》偏**学科理论与综合分量**，《中国体育科技》偏**应用、竞技体育与运动训练实战**。核心要求是**面向训练 / 备战 / 运动表现的真问题 + 可落地的科学证据**：测试与监控严谨、结论能指导实践。纯理论思辨或与竞技 / 健康实践脱节的稿件在这里会显得"用不上"。
+国家体育总局体育科学研究所主办的 CSSCI 体育学来源刊，与《体育科学》同出体科所 / 学会体系，但分工不同：《体育科学》偏**学科理论与综合分量**，《中国体育科技》偏**应用、竞技体育与运动训练实战**。核心要求是**面向训练 / 备战 / 运动表现的真问题 + 可落地的科学证据**：测试与监控严谨、结论能指导实践。但它并非只收运动科学：2026 年第 7—9 期目录均设“科技助力竞技体育”“科技助力健康中国”“体育哲学社会科学”三个栏目，体育消费、赛事、治理类人文社科稿也有固定版面。与竞技、健康或体育强国建设现实脱节的纯思辨稿仍不占优。
 
 ## 触发时机
 
@@ -22,6 +22,7 @@ description: Use when targeting 《中国体育科技》(China Sport Science and
 2. **运动人体科学应用**：训练监控的生理生化指标、运动表现与恢复、运动营养与机能状态
 3. **运动医学与康复**：损伤流行病学与防护、运动康复方案、运动与健康促进的干预
 4. **体育科技应用**：可穿戴 / 影像 / 数据分析方法在训练与测试中的应用
+5. **体育哲学社会科学**：体育消费与产业、赛事与城市、体育治理等（现设固定栏目）
 
 ## 方法
 
@@ -40,20 +41,26 @@ description: Use when targeting 《中国体育科技》(China Sport Science and
 ## 路由防误投
 
 - 本刊定位"应用 / 竞技通道"；只有当核心贡献能**指导训练、备战、运动表现或健康实践**时才最对口。
-- 先比较：理论与综合分量更足、面向学科本体 → `china-sport-science`（《体育科学》）；体育社会科学问题 → `journal-of-sports-research` / `journal-of-shanghai-university-of-sport`；运动人体科学基础研究亦可看 `journal-of-tianjin-university-of-sport`。
+- 先比较：理论与综合分量更足、面向学科本体 → `china-sport-science`（《体育科学》）；体育社会科学理论对话更强的稿件 → `journal-of-sports-research` / `journal-of-shanghai-university-of-sport`（现实问题导向的可投本刊“体育哲学社会科学”栏目）；运动人体科学基础研究 → `china-sport-science`，亦可看设有运动人体科学栏目的 `journal-of-wuhan-sports-university`（要求省部级以上基金）。
 - 常见误投：纯医学临床研究（非运动情境）回临床医学渠道；体育只是案例的经管实证回经管刊（见 `cn-sport-journal-workflow`）。正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式 / 流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点（体科所 / 期刊官网 / 官方采编系统 / 官方 CNKI 页面）开始核验，并说明核验日期。
-- 检索"《中国体育科技》 投稿须知 / 征稿简则 / 作者指南"，以官方页面为准；不要沿用二手代投网站格式
+- 官方投稿须知：<https://zgty.cbpt.cnki.net/portal/journal/portal/client/news/ZGTY_0a96be87-490b-49ff-90aa-bee7b5d1b2cc>（2026-12-27 读取，页面日期 2025-07-21）。不要沿用二手代投网站格式
+- 截至该日已核实的要点：
+  - 月刊；专职编辑与学科专家匿名审稿相结合，正文中不得出现作者信息和基金信息
+  - 人体试验和动物实验稿须同时提交伦理委员会审批证明；建议中文参考文献不少于 10 篇，著录用著者-出版年制
+  - 与《体育科学》是两个投稿系统，同时投两刊按一稿多投处理；原则上不刊学位论文节选；“博士生论坛”栏目须附导师签字的在读证明
+  - **版面费**：2025-07 版须知未提及，但官网公告栏仍挂着 2019-01-31 的《关于〈中国体育科技〉调整版面费的通知》（<https://zgty.cbpt.cnki.net/portal/journal/portal/client/news/ad38f2e75582e1650113dbb0a93d5138>）：2019-02-01 后拟录用的文稿按校样页数收取，黑白页 500 元/页、彩页 700 元/页，超出半页按整页计，不足半页 300 元。现行标准请向编辑部确认
+  - 须知写明录用后付稿酬并寄样刊；未写篇幅、摘要字数上限，也未提及审稿费
 - 核对匿名正文、作者信息页、基金信息、摘要 / 关键词 / 中图分类号、参考文献格式
 - 核对伦理审查与知情同意、数据 / 补充材料要求，以及反兴奋剂 / 合规相关声明
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检
 
-- [ ] 有清晰的训练 / 备战 / 健康应用落点，而非纯理论
+- [ ] 有清晰的训练 / 备战 / 健康应用落点（或“体育哲学社会科学”栏目的现实问题），而非纯理论
 - [ ] 受试者运动水平、对照、测试方案、统计功效交代完整
 - [ ] 指标变化被翻译成训练学 / 运动表现含义
 - [ ] 结论给出可操作的实践指导与边界条件
@@ -72,14 +79,14 @@ description: Use when targeting 《中国体育科技》(China Sport Science and
 
 - "指导训练 / 备战 / 运动表现 + 严谨监控" → 本刊对口
 - "学科理论 / 综合分量足" → 《体育科学》
-- "体育社会科学问题意识" → 《体育学研究》/《上海体育大学学报》
-- "运动人体科学基础机制" → 《天津体育学院学报》/《体育科学》
+- "体育社会科学 + 理论对话" → 《体育学研究》/《上海体育大学学报》；现实问题导向的可看本刊“体育哲学社会科学”栏目
+- "运动人体科学基础机制" → 《体育科学》/《武汉体育学院学报》
 
 ## 输出格式
 
 ```
 【匹配度】高 / 中 / 低
-【路径】竞技训练 / 运动人体科学应用 / 运动医学康复 / 体育科技应用
+【路径】竞技训练 / 运动人体科学应用 / 运动医学康复 / 体育科技应用 / 体育哲学社会科学
 【应用落点】<指导何种训练/备战/健康实践一句话>
 【证据强度】设计/对照/功效充分 / 不足（需补）
 【实践指导】可操作 + 边界条件清晰 / 仅报指标（需补）

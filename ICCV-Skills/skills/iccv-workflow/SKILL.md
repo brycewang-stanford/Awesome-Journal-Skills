@@ -1,18 +1,29 @@
 ---
 name: iccv-workflow
-description: Use when project-managing an ICCV campaign across the odd-year cycle, covering the autumn fork between CVPR and ICCV, the early-March registration and single submission deadline, May rebuttal week, late-June decisions, the October conference with international travel and visa lead times, and the ECCV/CVPR fallback ladder if the paper misses.
+description: Use when project-managing an ICCV campaign across the odd-year cycle, covering the autumn fork between CVPR and ICCV, the early-March enrollment, paper and supplement deadlines, the May rebuttal window, June decisions, the October conference with international travel and visa lead times, and the ECCV/CVPR fallback ladder if the paper misses.
 ---
 
 # ICCV Workflow
 
 An ICCV campaign runs on a spring-deadline, autumn-conference rhythm that only
-exists in odd years. The 2025 cycle — the most recent completed one, verified
-2026-07-08 — ran: paper registration March 3, full submission **and** supplementary
-March 7 (11:59pm HST), reviews to authors May 9, rebuttal May 10–16, decisions late
-June, conference October 19–23 in Honolulu (workshops the 19th–20th, main program
-the 21st–23rd). ICCV 2027 is announced for Hong Kong in early October 2027; its
-deadline chain was unpublished at check time, so every date below is a
-2025-cycle anchor for shape, not a promise.
+exists in odd years. The **ICCV 2027** chain is published (Call for Papers and Dates page,
+checked 2026-12-27; all dates Anywhere on Earth):
+
+```text
+Mar 4, 2027      paper enrollment deadline        (fixed, no extension)
+Mar 11, 2027     paper submission deadline        (fixed, no extension)
+Mar 18, 2027     supplementary materials deadline
+May 5, 2027      reviews released; rebuttal opens
+May 5-12, 2027   rebuttal period
+Jun 9, 2027      final decisions
+Jul 9, 2027      camera-ready deadline
+Oct 3-7, 2027    Hong Kong (workshops/tutorials Oct 3-4, main conference Oct 5-7)
+```
+
+The ICCV 2027 Author Guidelines were still "not yet available" on that date, so page limit,
+template and rebuttal format are known only for ICCV 2025. For comparison, 2025 ran:
+registration March 3, paper **and** supplement March 7 (11:59pm HST), reviews May 9, rebuttal
+due May 16, decisions June 25, conference October 19–23 in Honolulu.
 
 ## The autumn fork (the decision nobody schedules)
 
@@ -28,37 +39,41 @@ ICCV (March). Make the fork an explicit meeting with a written outcome:
   overlapping CVF reviewer pools remember, and dual-submission windows can trap a
   paper that gets held over.
 
-## Cycle plan with owners (2025-shaped)
+## Cycle plan with owners (ICCV 2027 dates)
 
 | Window | Milestone | Failure this window causes |
 |---|---|---|
 | Sep–Oct (year before) | Autumn fork decided; claims frozen in one paragraph | Zombie project drifting between deadlines |
 | Nov–Dec | Experiment matrix runs; draft skeleton with figure slots | March becomes an experiments deadline, not a writing one |
 | Jan | Full internal draft; outside reader pass | No time to act on feedback |
-| Feb | Baseline-freshness audit; anonymity sweep; supplement built **in parallel** | Same-day supplement rule catches the team |
-| ~Mar 3 | Registration: title, abstract, full author list, complete OpenReview profiles | Registration lapse = no submission |
-| ~Mar 7 | Paper + supplement, one upload event (2025: 11:59pm **HST**) | Anything unfinished is unfinished forever |
-| Mar–May | Coauthors serve reviewer assignments — every author reviews at ICCV | Late reviews can desk-reject *your* paper |
-| ~May 9–16 | Reviews land; seven-day rebuttal | Week lost to shock instead of triage |
-| Late Jun | Decision | No plan B drafted |
-| Summer | Camera-ready (exact 2025 deadline 待核实); artifact release runway | Promises to reviewers quietly expire |
+| Early Feb | Read the submission-limit details (promised by Feb 1) and the Author Guidelines once posted | Lab over the cap, or paper built on the wrong kit |
+| By mid-Feb | New OpenReview profiles created (moderation can take up to two weeks) | A coauthor's profile blocks the submission |
+| Feb | Baseline-freshness audit; anonymity sweep; supplement drafted **in parallel** | The supplement week becomes a rescue week |
+| Mar 4 AoE | Enrollment: title, abstract, full author list, complete OpenReview profiles | Enrollment lapse = no submission |
+| Mar 11 AoE | Paper PDF | Fixed date; nothing in the paper changes after this |
+| Mar 18 AoE | Supplementary materials | Dangling "see Suppl." pointers in a frozen PDF |
+| Mar–May | Coauthors serve reviewer assignments when invited | In 2025, late reviews could desk-reject *your* paper |
+| May 5–12 AoE | Reviews land and the rebuttal window opens the same day | Week lost to shock instead of triage |
+| Jun 9 AoE | Decision | No plan B drafted |
+| Jul 9 AoE | Camera-ready, one month after the decision; artifact release runway to October | Promises to reviewers quietly expire |
 | Oct | Conference week abroad | Visa/travel booked too late |
 
-Note the timezone trap: 2025's deadline was Hawaii Standard Time — generous for
-Europe and Asia, but teams that reflexively assume AoE have missed CVF deadlines
-in both directions. Read the clock on the current Dates page, not from habit.
+Note the timezone change: 2025's deadline was Hawaii Standard Time; ICCV 2027's is
+**Anywhere on Earth** (UTC-12). The 2027 pages give no clock time, so read it off the
+OpenReview form rather than from habit.
 
 ## Two ICCV-specific project risks
 
-**The unified deadline.** Since 2025, ICCV takes paper and supplementary material
-on the same day (an announced process change — it also shortened the decision
-timeline). Plan the supplement as a parallel workstream from February, with its
-own owner. Teams migrating from CVPR habits still budget a "supplement week" that
-no longer exists.
+**The supplement deadline moved again.** ICCV 2025 took paper and supplement on the same
+day; ICCV 2027 gives the supplement its own deadline, **March 18, one week after the
+paper**. Still plan it as a parallel workstream from February with its own owner: the
+paper's pointers into it freeze on March 11, and coauthors' review duties may start soon
+after.
 
-**Reviewer duty with teeth.** Every author is expected to review unless exempt
-(those new to or outside the vision community were exempted in 2025), each author
-may register at most 25 submissions, and the 2025 chairs enforced quality: 25
+**Reviewer duty with teeth.** By submitting to ICCV 2027 all authors commit to serve when
+the program chairs invite them, with exceptions only for truly exceptional, pre-approved
+circumstances; the number of submissions per author "may be restricted" (details by
+February 1, 2027; the 2025 cap was 25). The 2025 chairs enforced quality: 25
 reviewers were judged highly irresponsible and 29 of their authored papers were
 desk-rejected, 12 of which would otherwise have been accepted. Treat coauthor
 review assignments as deliverables on the project plan with a senior reviewer
@@ -66,9 +81,9 @@ proofreading first-timers' drafts.
 
 ## International logistics are part of the plan
 
-ICCV rotates internationally by design — Honolulu in 2025, Hong Kong announced for
+ICCV rotates internationally by design — Honolulu in 2025, Hong Kong on October 3–7,
 2027. For many team members that means visas, and visa appointment queues in some
-countries exceed the June-decision-to-October-conference gap. Do not wait for the
+countries can exceed the gap between the June 9 decision and October. Do not wait for the
 decision:
 
 ```text
@@ -98,20 +113,21 @@ ladder before decisions arrive:
 ## Multi-paper labs, odd-year edition
 
 In odd years a vision lab may push papers at CVPR (Nov), ICCV (Mar), *and* ICCV
-workshops (summer CFPs) with the same people. Lab-level coordination: one shared
+workshops (check each workshop's own CFP) with the same people. Lab-level coordination: one shared
 duty roster (a single delinquent reviewer-coauthor endangers every ICCV paper the
 lab submitted), one shared compute reservation for rebuttal week in May, and one
-person owning OpenReview profile hygiene across all submissions — the 2025 cycle
-required complete profiles at registration.
+person owning OpenReview profile hygiene across all submissions — ICCV 2027 requires
+an up-to-date profile for every co-author.
 
 ## Reverify before trusting any date here
 
-- The entire 2027 chain: registration/paper deadlines, timezone, rebuttal window,
-  decision date, camera-ready — all 待核实 until iccv.thecvf.com posts them.
-- Whether the single paper+supplement deadline persists.
-- Whether Findings runs again in 2027.
-- Registration and presentation obligations for accepted papers (not verified
-  even for 2025 — 待核实).
+- https://iccv.thecvf.com/Conferences/2027/Dates, for any change to the chain above
+  (enrollment and paper dates are declared fixed) and for the exact clock time.
+- The ICCV 2027 Author Guidelines and per-author submission limit, both unpublished on
+  2026-12-27.
+- Whether Findings runs again in 2027 (待核实).
+- Registration and presentation obligations for accepted papers (2025: at least one author
+  registers and presents; 2027 rule 待核实).
 
 ## Output format
 

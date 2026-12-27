@@ -1,6 +1,6 @@
 # External Tools - IJCAI
 
-Access date: 2026-11-23 (moved to IJCAI 2027)
+Access date: 2026-12-27 (IJCAI 2027)
 
 Use these tools after reopening the current IJCAI cycle pages. IJCAI rules can change by
 year and by track.
@@ -17,22 +17,23 @@ year and by track.
 - IJCAI Generative AI Policy: https://ijcai.org/generative_ai_policy/
 - Peer-review principles: https://2027.ijcai.org/principles-of-peer-review-and-recognition/
 - IJCAI COI policy: https://www.ijcai.org/IJCAI_Conflict_of_Interest_Policy.pdf
-- Submission site: listed as "TBA" on the submission-process page as of 2026-11-23
-  (IJCAI-ECAI 2026 used Chairing Tool; do not assume the same system for 2027).
+- Submission site (ChairingTool, Main Track): https://chairingtool.com/conferences/ijcai27/main-track?role=author
+  (special tracks have their own links on the submission-process page).
+- Final-version page rules: https://proceedings.ijcai.org/info
 
 ## Author-side checks
 
 - Submission-site account, author role, title, abstract, up to 3 content-area keywords,
   author information, compulsory ORCID validation, and conflicts.
-- Reciprocal-reviewer designation (or a valid exemption) for every submission.
-- Current author kit, PDF style, page count (7 body + up to 2 reference pages), and optional
-  ethics statement.
+- Reciprocal-reviewer designation (or an exemption request) for every Main Track submission.
+- Current author kit, PDF style, page count (7 body + up to 2 reference pages), line numbers on,
+  optional ethics statement, and a Use of AI statement if AI did more than polish text.
 - Anonymous paper, no acknowledgements or contribution statement, no identifying PDF
   metadata, and anonymized supplement/code/data.
 - Supplementary material (appendix, proofs, data, code) within the 50MB PDF/ZIP limit.
 - Whether a recent-rejection disclosure is still required (it was in 2026; the 2027 pages do
   not say).
-- Author response using the current official guidance and response window.
+- Author response (main track only) using the current official guidance and response window.
 - Camera-ready package, copyright/metadata, registration, and in-person presentation plan
   (Kyoto or Hengqin).
 

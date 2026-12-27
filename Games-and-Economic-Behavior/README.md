@@ -8,12 +8,12 @@
 | At a glance | |
 |---|---|
 | **Field** | Game theory |
-| **Publisher** | Elsevier (for the Game Theory Society) |
+| **Publisher** | Elsevier (the Game Theory Society ended its association on 15 November 2026) |
 | **Founded** | 1989 |
 | **ISSN** | 0899-8256 (print) · 1090-2473 (online) |
 | **Frequency** | Bimonthly |
 | **Official** | [sciencedirect.com](https://www.sciencedirect.com/journal/games-and-economic-behavior) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`games-and-economic-behavior`](../English-SocialScience-Journal-Skills/skills/games-and-economic-behavior/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

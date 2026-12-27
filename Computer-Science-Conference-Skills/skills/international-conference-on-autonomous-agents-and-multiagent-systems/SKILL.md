@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: autonomous agents, multiagent learning, game-theoretic interaction, auctions, negotiation, and coordination.
 - Distinctive fingerprint for reviewer calibration: autonomous, agents, multiagent, learning, game-theoretic, interaction, auctions, negotiation, coordination, venue-specific, contribution, aamas-conference.
-- Official anchor domain: www.aamas-conference.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchors: IFAAMAS (ifaamas.org) and the edition's own conference site. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -44,7 +44,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   knowledge-representation-and-reasoning` (KR), `international-conference-on-principles-and-
   practice-of-constraint-programming` (CP), `integration-of-constraint-programming-artificial-
   intelligence-and-operations-research` (CPAIOR). Break ties by contribution type, evidence
-  shape, reviewer community, and the current official CFP from www.aamas-conference.org.
+  shape, reviewer community, and the current official CFP from the edition's own
+  conference site.
 
 ## AAMAS-specific routing detail
 
@@ -54,15 +55,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Build the artifact or prototype far enough that the core design can be measured under realistic workloads.
-- Use appropriate baselines, sensitivity analyses, and workload characterization; systems reviewers look for hidden bottlenecks.
-- Separate engineering effort from research contribution: name the abstraction, mechanism, or tradeoff.
+- Match evidence to the contribution: proofs for equilibrium, mechanism, or complexity claims; controlled experiments with multiagent baselines for learning and coordination claims.
+- The AAMAS 2027 main-track call evaluates originality, significance, soundness, reproducibility, clarity, relevance, presentation, and command of the state of the art.
+- For applied work, the same call's Innovative Applications and Societal Impact area asks for the application context, the role of agents, and evidence of benefit, feasibility, adoption, or measurable impact.
 - For AAMAS, the evidence must support the venue-specific signature: a paper where agent interaction, incentives, or decentralized decision-making is the main object.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- Start from a systems pain point and show why existing abstractions fail.
+- Start from the interaction, incentive, or coordination problem and show why single-agent or existing multiagent methods fail on it.
 - Use evaluation sections that answer research questions, not a tour of every benchmark run.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
@@ -70,9 +71,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.aamas-conference.org/
+- Official author instructions, newest edition: https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/ (AAMAS 2027, the 26th, Hanoi, May 3-7, 2027; read 2026-12-27). The main-track paper deadline (October 8, 2026) has passed and no AAMAS 2028 call was found.
+- Verified for the AAMAS 2027 main track only:
+  - At most 8 pages plus pages containing only references; an appendix inside the paper PDF counts toward the 8. LaTeX with the `aamas` class is mandatory.
+  - Double-blind with a rebuttal period; each submission names a qualified author as reciprocal reviewer or declares an exemption.
+  - No 2-page extended abstracts any more: papers not selected for the Proceedings are considered for the archival Findings of AAMAS 2027 unless the authors opt out.
+- For the full workflow install `aamas-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current USENIX/ACM/IEEE author kit, artifact policy, and submission system.
+- Confirm the review workflow and portal: AAMAS 2027 uses OpenReview and the IFAAMAS `aamas` LaTeX class; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -86,15 +92,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Toy implementation or microbenchmark-only evidence for a systems claim.
-- No comparison to mature systems or no explanation of deployment constraints.
-- Performance gains with unclear workload representativeness.
+- A single-agent method with agents added only as motivation, or no comparison with multiagent baselines.
+- Under the AAMAS 2027 rules, a paper may be desk-rejected for failing the reciprocal-reviewer requirement or for hallucinated citations.
+- Over the page limit because an appendix was left inside the paper PDF.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving AAMAS reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses AAMAS's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses AAMAS's bar, compare against `aaai-conference-on-artificial-intelligence` / `international-joint-conference-on-artificial-intelligence` / `european-conference-on-artificial-intelligence` / `international-conference-on-automated-planning-and-scheduling`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

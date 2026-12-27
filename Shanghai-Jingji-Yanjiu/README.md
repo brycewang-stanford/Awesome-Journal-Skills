@@ -9,12 +9,12 @@
 |---|---|
 | **学科** | 理论经济学 |
 | **主办/出版** | 上海社会科学院经济研究所主办 |
-| **创刊** | 1982 |
+| **创刊** | 1984（时名《上海经济科学》，1985 年改现名） |
 | **ISSN** | 1005-1309 · CN 31-1163/F |
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
 | **官网** | [hsyj.chinajournal.net.cn](http://hsyj.chinajournal.net.cn/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`shanghai-journal-of-economics`](../Chinese-SocialScience-Journal-Skills/skills/shanghai-journal-of-economics/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

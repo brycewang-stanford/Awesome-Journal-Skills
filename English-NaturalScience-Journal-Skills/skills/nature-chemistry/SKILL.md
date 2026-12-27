@@ -7,14 +7,14 @@ description: Use when targeting Nature Chemistry (Nat Chem) or deciding whether 
 
 ## Journal positioning
 
-Nature Chemistry is a Springer Nature journal that publishes research and review content of exceptional significance across the full breadth of chemistry, with an explicit editorial mandate to attract readers from all areas of chemistry and from adjacent disciplines. The defining criterion is not just novelty within a sub-field but conceptual reach: a Nature Chemistry paper changes how chemists think about a problem, introduces a genuinely new paradigm, or connects chemistry to broader scientific questions in a compelling way. The journal also publishes News & Views, perspective articles, and Reviews; the tone throughout is narrative and accessible, unlike a specialist technical journal.
+Nature Chemistry is a Springer Nature journal that publishes research and review content of exceptional significance across the full breadth of chemistry, with an explicit editorial mandate to attract readers from all areas of chemistry and from adjacent disciplines. The defining criterion is not just novelty within a sub-field but conceptual reach: a Nature Chemistry paper changes how chemists think about a problem, introduces a genuinely new paradigm, or connects chemistry to broader scientific questions in a compelling way. The journal also publishes Reviews, Perspectives, Comments, and News & Views; the tone throughout is narrative and accessible, unlike a specialist technical journal.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer Nature submission portal.
 
 ## When to trigger
 
 - The author names Nature Chemistry or Nat Chem as the target venue.
-- A chemistry manuscript has a conceptual advance that reframes a problem or opens a new direction, and the author is evaluating it against `journal-of-the-american-chemical-society`, `angewandte-chemie-international-edition`, and nature-chemistry.
+- A chemistry manuscript has a conceptual advance that reframes a problem or opens a new direction, and the author is weighing Nature Chemistry against `journal-of-the-american-chemical-society` and `angewandte-chemie-international-edition`.
 - A paper's significance can be explained to chemists outside the originating sub-field in a few compelling sentences.
 - The author needs Nature Chemistry's desk-reject risks and alternative-venue guidance.
 
@@ -32,23 +32,26 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Mechanistic completeness is expected: conceptual claims must be supported by direct experimental evidence; elegantly designed experiments are valued over exhaustive cataloguing.
 - Computational work that changes conceptual understanding is welcome, but results must be experimentally validated or directly predictive.
 - Data quality, reproducibility, and characterisation meet the same standard as JACS/ACIE; the narrative is elevated but the science is not softer.
-- A Nature-family reporting summary is required; re-check the current checklist.
+- Nature Portfolio requires a reporting summary only in certain fields (life sciences and related areas, solar cells, claims of lasing), so check whether a chemical-biology or photovoltaic component triggers one.
 
 ## Structure & house style
 
 - The article opens with a narrative paragraph accessible to any chemist: the unsolved problem, why it matters, and what the paper delivers — without sub-field jargon in the first sentence.
-- The Results and Discussion section is often unified into a narrative flow rather than a rigidly subdivided experimental catalogue.
-- Methods are placed after the main text (or in SI); detailed experimental procedures are in the SI.
-- Nature Chemistry publishes Articles (longer, full mechanistic story) and, less commonly, Letters (shorter, urgent conceptual advance); re-check the current article-type definitions.
+- Separate Results and Discussion sections are the default; a combined "Results and discussion" with subheadings is allowed when the two are intertwined.
+- A Methods section after the main text is strongly encouraged (up to 3,000 words, no figures or tables); fuller experimental procedures go in the SI.
+- Original research is published in one format, the Article, which spans short communications through in-depth studies (generally 3-8 printed pages); there is no Letter type.
 - Extended Data figures are available for supporting experiments that belong in the narrative flow but would crowd the main figures.
-- A graphical/visual abstract is required; re-check current specifications.
+- Articles, Reviews, and Perspectives carry a graphical abstract, supplied at the accepted-in-principle stage rather than at first submission (90 x 50 mm; https://www.nature.com/nchem/submission-guidelines/aip-and-formatting, archive snapshot of 2024-04-23).
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Nature Chemistry author information" and follow the current Springer Nature version.
-- Re-check article type (Article vs. Letter), current length limits for main text and abstract, and maximum figure count.
-- Confirm Extended Data figure policy, reporting summary requirements, and data/code availability statement.
+- Official author guidelines: https://www.nature.com/nchem/submission-guidelines, with content types at https://www.nature.com/nchem/content (nature.com returned an error to automated reads; read 2026-12-27 as archive snapshots: content types of 2025-05-25, guidelines hub of 2025-01-24, so re-check them live).
+- Verified essentials, as of those snapshots:
+  - Article: main text up to 3,000 words excluding abstract, Methods, references, and captions; abstract 150 words without references; up to 6 display items (figures and tables; schemes are not used) and up to 10 Extended Data figures; about 50 references.
+  - Review: up to 6,000 words, 8 display items, 100 references. Perspective: up to 3,000 words, 4 display items, 50 references. Neither can contain unpublished primary data.
+  - Non-primary types cannot be published open access. Double-anonymized ("double-blind") review is offered as an option. The open access price was not verified.
+- Confirm whether a reporting summary applies (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards) and prepare the data/code availability statement.
 - Verify author-contribution statement, competing-interests, AI-use disclosure, and preprint/embargo policy.
 - Re-check open-access options and APC structure.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -59,7 +62,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The opening paragraph tells the conceptual story without sub-field jargon; a physical chemist can follow an organic chemistry paper and vice versa.
 - [ ] The mechanism is established by direct evidence, not inferred from product distribution alone.
 - [ ] Extended Data figures are used for supporting experiments; the main figures carry the narrative.
-- [ ] Reporting summary, data/code availability, and author contributions are complete.
+- [ ] Data/code availability, author contributions, and any applicable reporting summary are complete.
 
 ## Common desk-reject triggers
 
@@ -67,7 +70,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - A "new reaction / new compound" paper framed as novelty-within-a-class rather than as a conceptual advance.
 - Mechanistic proposals without supporting experimental evidence (isotope effects, kinetics, spectroscopy, computation).
 - A paper that belongs in a specialist journal (e.g., a comprehensive synthetic methodology study without broader conceptual framing) sent to Nature Chemistry for prestige rather than fit.
-- Missing or inadequate reporting summary or data availability statement.
+- Missing or inadequate data availability statement.
 
 ## Re-routing decision
 

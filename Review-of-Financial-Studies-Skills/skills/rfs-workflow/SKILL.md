@@ -9,7 +9,7 @@ description: Use when deciding which rfs-* sub-skill to invoke next, or when seq
 
 This is the router. It does not replace any specialized skill — it tells you **which rfs-* skill to use right now**.
 
-Default assumption: unless the user says otherwise, treat the target as **The Review of Financial Studies (RFS)** — founded 1988 (first editor Michael Brennan), published by Oxford University Press for the Society for Financial Studies (SFS), one of the "top-3" finance journals alongside the *Journal of Finance* (AFA) and the *Journal of Financial Economics* (Elsevier). The current **Executive Editor is Tarun Ramadorai** (LSE, term 2024–2027); the editor team includes Viral Acharya (NYU), Xavier Giroud (Columbia), Andrey Malenko (Boston College), Anna Pavlova (LBS), Clemens Sialm (UT Austin), David Sraer (Berkeley), and Jessica Wachter (Penn). RFS shares JF/JFE's high causal-inference and asset-pricing bar but has two distinctive levers JF/JFE do not share: (1) it is the **first finance/economics journal to run Registered Reports** (pre-results review; see Karolyi's 2014 editorial "Kick-Starting the Review Process," RFS 27(2)), and (2) it offers **dual submission with the SFS Cavalcade** conference. The governing tension at RFS is always **novelty AND rigor** — never one without the other.
+Default assumption: unless the user says otherwise, treat the target as **The Review of Financial Studies (RFS)** — founded 1988 (first editor Michael Brennan), published by Oxford University Press for the Society for Financial Studies (SFS), one of the "top-3" finance journals alongside the *Journal of Finance* (AFA) and the *Journal of Financial Economics* (Elsevier). The current **Executive Editor is Tarun Ramadorai** (LSE, term 2024–2027); the editor team includes Viral Acharya (NYU), Xavier Giroud (Columbia), Andrey Malenko (Boston College), Anna Pavlova (LBS), Clemens Sialm (UT Austin), David Sraer (Berkeley), and Jessica Wachter (Penn). RFS shares JF/JFE's high causal-inference and asset-pricing bar but has two further levers: (1) it is the **first finance/economics journal to run Registered Reports** (pre-results review; see Karolyi's 2014 editorial "Kick-Starting the Review Process," RFS 27(2)), and (2) it takes **dual submissions through partner conferences whose call names RFS** (recent SFS Cavalcade calls name RAPS and RCFS instead, with possible referral to RFS). The governing tension at RFS is always **novelty AND rigor** — never one without the other.
 
 ## When to trigger
 
@@ -54,7 +54,7 @@ Default assumption: unless the user says otherwise, treat the target as **The Re
 ## Routing triage form
 
 Complete the stage block top-down; the special-route block can override the default order
-because RFS offers paths (Registered Reports, Cavalcade dual submission) its siblings do not.
+for the special paths (Registered Reports, conference dual submission).
 
 ```text
 RFS ROUTING TRIAGE
@@ -69,7 +69,7 @@ contribution visible in abstract + first page?         open -> rfs-writing-style
 -- special routes: check before submitting ---------------------------------
 [ ] strong design, results not yet collected      -> Registered Report path:
                                                      rfs-identification + rfs-empirical-design BEFORE data
-[ ] paper headed to SFS Cavalcade                 -> flag dual submission in rfs-submission
+[ ] paper headed to a partner conference          -> does its call name RFS? see dual submission in rfs-submission
 [ ] public code release planned from day one     -> rfs-internet-appendix + rfs-submission early
 -- terminal ----------------------------------------------------------------
 submitting            -> rfs-submission then rfs-referee-strategy
@@ -95,7 +95,7 @@ decision letter back  -> rfs-rebuttal (manuscript first, letter second)
 RFS overlaps heavily with the JF and JFE skill stacks on the causal-inference bar, but three RFS-specific facts change the routing:
 
 - **Registered Reports route.** RFS has run Registered Reports (Stage 1 design review → in-principle acceptance → Stage 2 results) as dedicated calls; confirm an open RFS call on sfs.org first (the OUP Registered Reports page returned 404 on 2026-11-23). If the user has a strong design but no results yet, or fears a "results-driven" desk reject, this is a real path JF/JFE do not offer. Route design-stage work through `rfs-identification` + `rfs-empirical-design` *before* data collection.
-- **SFS Cavalcade dual submission.** A paper routed to the SFS Cavalcade conference can be considered jointly with RFS — a JF/JFE-absent on-ramp. Flag it in `rfs-submission`.
+- **Conference dual submission.** Some partner conferences offer optional dual submission to RFS (for example the 2026 WEFIDEV RFS-CEPR conference). The SFS Cavalcade is not a direct route: its 2026 and 2027 pages name RAPS and RCFS, with possible referral to RFS. Flag the route in `rfs-submission`, and budget for the fee: an invited dual submission pays the normal RFS submission fee from 1 January 2027 (first round waived only through 31 December 2026).
 - **Code-release mandate.** RFS requires authors to **publicly release all code** underlying a published paper as a condition of publication, and its Code and Data Sharing Policy (conditional acceptances from 1 October 2025) adds Data-Editor verification of a full data-and-code package; this hits `rfs-internet-appendix` and `rfs-submission` earlier than at journals with softer policies.
 
 A technically clean paper that merely re-runs a known design on new data without a new question is a weak RFS fit even if it would survive at a field journal. Use the Executive Editor / editor roster above when running `rfs-referee-strategy` (do not suggest a handling editor as a referee).

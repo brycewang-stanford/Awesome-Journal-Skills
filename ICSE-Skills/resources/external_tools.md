@@ -1,6 +1,6 @@
 # External Tools - ICSE
 
-Access date: 2026-07-08; surfaces re-checked 2026-11-24 (ICSE 2028 call published).
+Access date: 2026-07-08; surfaces re-checked 2026-12-27 (ICSE 2028 call published; its dates differ from this pack's 2026-11-24 reading).
 
 Open the current edition's pages before using any workflow below; every date,
 page budget, and policy in this pack is a 2028-cycle snapshot, and ICSE has
@@ -13,7 +13,7 @@ and this pack disagree, the live pages win.
 - ICSE 2028 site and submission Q&A: https://conf.researchr.org/home/icse-2028
 - ICSE 2028 Research Track call: https://conf.researchr.org/track/icse-2028/icse-2028-papers
 - ICSE 2028 organizing committee: https://conf.researchr.org/committee/icse-2028/icse-2028-organizing-committee
-- ICSE 2028 important dates (not yet populated on 2026-11-24): https://conf.researchr.org/dates/icse-2028
+- ICSE 2028 important dates (not yet populated on 2026-12-27): https://conf.researchr.org/dates/icse-2028
 - ICSE 2028 research-track HotCRP: "available soon" (待核实; the 2027 site was https://icse2027.hotcrp.com/)
 - ICSE 2027 site (previous edition): https://conf.researchr.org/home/icse-2027
 - ICSE 2027 Research Track call (history): https://conf.researchr.org/track/icse-2027/icse-2027-research-track

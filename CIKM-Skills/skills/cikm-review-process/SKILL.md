@@ -8,7 +8,7 @@ description: Use when reasoning about CIKM peer review — the EasyChair pipelin
 CIKM review runs on EasyChair — double-blind for the Full and Short Research tracks,
 single-blind for Applied Research, Resource and Demo — inside the ACM Peer Review
 Policy, and — its defining feature — in front of a reviewer pool drawn from three
-communities at once. Verified 2026 mechanics (source map, re-verified 2026-11-24):
+communities at once. Verified 2026 mechanics (source map, re-verified 2026-12-27):
 bidding May 26 - June 2, primary review June 2 - 30, reviewer discussion June 30 -
 July 10, SPC meta-reviews July 10 - 20, PC chairs' decision meeting July 20 - August 5,
 notification August 7; referees are explicitly barred from using AI systems to write

@@ -12,9 +12,9 @@
 | **Founded** | 1947 |
 | **ISSN** | 0018-7267 (print) · 1741-282X (online) |
 | **Frequency** | Monthly |
-| **Standing** | FT50 |
+| **Standing** | Removed from the FT50 in the April 2026 list update (listed until then) |
 | **Official** | [journals.sagepub.com](https://journals.sagepub.com/home/hum) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`human-relations`](../English-SocialScience-Journal-Skills/skills/human-relations/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

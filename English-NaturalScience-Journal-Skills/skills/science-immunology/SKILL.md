@@ -28,16 +28,16 @@ Science Immunology is the AAAS specialist immunology journal in the Science fami
 ## Method & evidence bar
 
 - Human immunological data are a distinguishing strength: patient cohorts, healthy-donor immune profiling, clinical trial immune monitoring, or ex vivo human-cell experiments should complement (not replace) in vivo mouse mechanistic work.
-- In vivo mouse genetic experiments remain essential for mechanistic claims; purely observational human studies without mechanistic in vivo corroboration rarely clear the bar.
+- In vivo genetic experiments are the usual support for mechanistic claims; purely observational human studies need some mechanistic grounding. The journal's scope is all model organisms, including humans, so neither mouse nor human data are a formal requirement.
 - Single-cell genomics and systems immunology approaches should be paired with targeted mechanistic experiments that validate key findings at the protein and functional level.
 - Translational alignment: even basic-mechanistic papers should articulate why the mechanism matters for a human immune condition; this alignment is explicit in the Introduction and Discussion, not an afterthought.
 - Reproducibility and data availability: raw sequencing data in GEO/SRA; flow cytometry data in appropriate repositories; analysis code publicly available.
-- AAAS reporting standards: a structured or unstructured abstract per AAAS format; ARRIVE-equivalent or equivalent animal welfare statements; ethics/IRB declarations for human data.
+- AAAS reporting standards: animal-care statement for experimental animals; informed-consent statement for human studies. Give both in the cover letter and in the manuscript. For randomised trials, the instructions ask for a completed CONSORT checklist at submission.
 
 ## Structure & house style
 
-- Research Articles are the primary format; the AAAS Science family uses a compact front-matter (summary paragraph) followed by the main text — re-check current article-type conventions on the live site.
-- A summary paragraph (different from a structured abstract) may be required; this paragraph must convey the advance to a non-immunologist in plain language.
+- Research Articles are the primary format, in the order Abstract, Introduction, Results, Discussion, Materials and Methods; shorter ones may be published as Reports at the editors' discretion. Reviews, Perspectives, Focus articles, and Letters have their own limits.
+- A one-sentence summary accompanies the unstructured abstract; both should convey the advance to a non-immunologist.
 - The introduction frames both the basic immunological gap and its disease or human-health relevance; the two motivations are presented together, not sequentially.
 - Figures should be self-contained; a model figure summarizing the proposed mechanism is expected for mechanistic papers.
 - Supplementary Materials carry additional experiments, gating strategies, statistical details, and dataset documentation; Science Immunology expects these to be comprehensive.
@@ -46,8 +46,13 @@ Science Immunology is the AAAS specialist immunology journal in the Science fami
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Science Immunology author instructions" and follow the current AAAS version.
-- Re-check article-type definitions, word and figure limits, and the current summary-paragraph or abstract format requirements.
+- Official author guidelines: https://www.science.org/content/page/science-immunology-information-authors and https://www.science.org/content/page/sciimmunol-instructions-research-articles-initial-submission-new (the live site refuses automated reads; read 2026-12-27 from archive snapshots of 2025-07-16 and 2025-04-10).
+- Verified essentials, as of those snapshots (over a year old, so confirm them live):
+  - Research Article: 6,000 to 8,000 words, 5 to 8 figures; title up to 135 characters; one-sentence summary; no citations in the abstract.
+  - Abstract: 125 words or fewer preferred, 250 maximum at submission.
+  - Staff editors screen with advisory-board input; papers sent out get at least two outside referees, whose identities are not released. Up to five suggested and five excluded reviewers.
+  - Fees: figure processing fees, for both color and black-and-white figures, are charged for Research Articles; the amount is not given. There is no charge for evaluation.
+- AI use, Science family policy (https://www.science.org/content/page/science-journals-editorial-policies, read 2026-12-27 from the archive snapshot of 2026-03-03): AI tools cannot be authors; declare use in the cover letter and in the methods or acknowledgments section; AI-generated images and other multimedia need explicit editor permission. That page links separate AI usage guidelines, not read; check them.
 - Re-check AAAS data and code availability requirements; confirm sequencing data deposition (GEO/SRA) and flow cytometry repository expectations.
 - Re-check ethics/IRB declarations for human samples and clinical data; ARRIVE or equivalent reporting for animal experiments; biosafety declarations for pathogen work.
 - Confirm competing-interests and funding disclosures, AI-use policy, and preprint compatibility with AAAS policies.
@@ -56,19 +61,19 @@ Science Immunology is the AAAS specialist immunology journal in the Science fami
 ## Pre-submission self-check
 
 - [ ] One sentence stating the immune mechanism established and why it matters for human immunity, disease, or health — not just for mouse immunology.
-- [ ] Human immunological data complement the in vivo mouse mechanistic findings; the paper does not rely on mouse data alone for conclusions claimed to be translationally relevant.
-- [ ] The summary paragraph or abstract conveys the advance to a general Science family reader, not only to immunologists.
+- [ ] Conclusions claimed to be translationally relevant do not rest on mouse data alone.
+- [ ] The one-sentence summary and abstract convey the advance to a general Science family reader, not only to immunologists.
 - [ ] Mechanistic in vivo genetic data, with appropriate controls and multiple alleles, underpin the core claims.
 - [ ] Sequencing and flow cytometry data are deposited; code is publicly available with documentation.
 - [ ] The paper is positioned against recent Science Immunology, Nature Immunology, and Immunity literature on the same immune process.
 
 ## Common desk-reject triggers
 
-- A mouse-only mechanistic immunology paper without any human data, translational framing, or obvious line of sight to a human immune condition — this is more appropriate for Nature Immunology or Immunity.
+- A mouse-only mechanistic paper whose importance is not explained beyond the model. Work in any model organism is in scope, but weigh Nature Immunology or Immunity if there is no line of sight to human immunity.
 - A purely descriptive human immune profiling or biomarker study without mechanistic in vivo grounding.
 - A clinical trial immunomonitoring study where the immune mechanism is secondary to trial results — better suited to clinical journals.
 - A study of an immune phenomenon whose scope is so specialized that significance is not legible to a broader Science family readership.
-- Methodological immunology papers without a discovery of immune biology — better suited to Nature Methods or a technology-focused venue.
+- Incremental methods papers. The stated scope does include "important new tools and techniques", so a major tool can fit; a minor one suits a technology-focused venue.
 
 ## Re-routing decision
 
@@ -85,6 +90,6 @@ Science Immunology is the AAAS specialist immunology journal in the Science fami
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the study combine in vivo mechanistic data with human immunological relevance at the Science Immunology bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type/length / summary-paragraph format / GEO-SRA deposition / ARRIVE / IRB / disclosure>
+[Official items to re-check] <article type/length / one-sentence summary and abstract / GEO-SRA deposition / ARRIVE / IRB / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

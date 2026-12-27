@@ -23,6 +23,10 @@ reviewer.
   small, the variance unreported, or the baselines under-tuned.
 - Maintain double-blind style in self-citations, platform names, acknowledgements, funding, and
   the repository description.
+- State implications explicitly: the 2027 Main Track call requires a discussion of what the results
+  mean for recommender systems research and beyond.
+- Describe any AI use in the research itself (design, data, code, models, artifacts) in the methods
+  section; the 2027 call exempts AI used solely for writing assistance.
 
 ## Claim-discipline for recommender papers
 

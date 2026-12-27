@@ -1,6 +1,6 @@
 ---
 name: eacl-submission
-description: Use when auditing an EACL submission before its single ACL Rolling Review cycle deadline, covering ACL-template compliance, the 8-page long / 4-page short content caps, the mandatory Limitations section, the Responsible NLP checklist, anonymization, preprint and resubmission declarations, and the no-fallback-cycle timing trap.
+description: Use when auditing an EACL submission before its last eligible ACL Rolling Review cycle deadline, covering ACL-template compliance, the 8-page long / 4-page short content caps, the mandatory Limitations section, the Responsible NLP checklist, anonymization, preprint and resubmission declarations, and the no-fallback-cycle timing trap.
 ---
 
 # EACL Submission
@@ -11,15 +11,20 @@ cycle on OpenReview, collect reviews and a meta-review, and are later *committed
 which decides main / Findings / reject. Reopen the current EACL CFP and `aclrollingreview.org/cfp`
 before trusting any number below.
 
-## The one-cycle reality (EACL's defining trap)
+## The last-cycle reality (EACL's defining trap)
 
-- Confirm **which single ARR cycle feeds your edition, and treat it as unrepeatable.** For
-  EACL 2027 the organizers named the **August 3, 2026 cycle the only viable cycle** — the
-  conference sits early in the year, so there is **no later cycle to slip into**. Unlike ACL,
-  a missed or wasted cycle here loses the whole edition.
+- Confirm **which ARR cycle is the last one your edition accepts, and treat it as unrepeatable for
+  a new paper.** For EACL 2027 that was the **August 3, 2026 cycle**: the call required submission
+  "at latest" by it, so a new paper that missed it lost the edition.
+- **Earlier reviews count.** The same call let papers with reviews and a meta-review from an
+  **earlier** ARR cycle commit directly. Before entering the last cycle, check whether the paper
+  already has a complete review set worth committing (ARR allows commitment within 6 months of the
+  meta-review release). Committing and resubmitting the same paper are mutually exclusive.
+- EACL 2027 is closed to new submissions and commitments. The next edition's cycles are not
+  published yet; do not project these dates onto it.
 - The ARR deadline is the hard one. **Commitment is a separate, later step** (October 11, 2026
   for EACL 2027) — see `eacl-workflow`.
-- With no fallback, a thin-but-submittable draft is a real dilemma: submitting burns the only
+- With no later cycle, a thin-but-submittable draft is a real dilemma: submitting burns the last
   cycle, skipping loses the year. Decide deliberately, not by deadline reflex.
 
 ## Format gate
@@ -38,7 +43,7 @@ before trusting any number below.
 
 - The submission must be fully anonymized: no names, affiliations, acknowledgements, or
   self-revealing "in our prior work we showed" citations.
-- Since January 2024 there is **no anonymity period**: a non-anonymous preprint is allowed at
+- Under ACL policy (in ARR, from February 15, 2024) there is **no anonymity period**: a non-anonymous preprint is allowed at
   any time. But declare preprint status at submission; choosing "no non-anonymous preprint"
   earns award eligibility and borderline priority — then posting one anyway before meta-review
   release is a desk-reject offense.
@@ -54,6 +59,21 @@ before trusting any number below.
 | Preprint declaration | Matches what is actually on arXiv | Broken "no preprint" pledge → desk reject |
 | Dual submission | Not under review anywhere archival | Violation → reject at ARR or EACL |
 | AI assistance disclosure | Checklist item answered honestly | Undisclosed generative-AI use → policy breach |
+
+## If you submit to ARR now: rules that changed in October 2026
+
+These postdate the EACL 2027 cycle, but they govern any new ARR submission, including a rejected
+EACL paper on its way to another venue (ARR CFP, checked 2026-12-27):
+
+- Name a **qualified service contributor**, who must register within 48 hours of the submission
+  deadline and can cover at most 2 submissions. Without one, review depends on a lottery, and papers
+  not drawn are desk rejected.
+- Caps: 20 submissions per author, 5 as first or joint-first author.
+- Every author needs a complete OpenReview profile with ORCID (submitting author by the deadline,
+  the others within 1 week).
+- The Responsible NLP checklist is a separate form, due within 48 hours of the submission deadline.
+- Resubmission: a version with a meta-review score of 1.5 cannot return in the next cycle; a score
+  of 1 can never be resubmitted.
 
 ## Long vs short
 
@@ -78,8 +98,10 @@ eight-page study reads as thin (see the fastText exemplar in
 
 ## Frequently mishandled cases
 
-- **Assuming a fallback cycle exists.** For a single-cycle edition it does not; plan as if this
-  is the only attempt.
+- **Assuming a fallback cycle exists.** After the edition's last eligible cycle it does not; plan as
+  if this is the only attempt.
+- **Assuming only the last cycle's papers may commit.** EACL 2027 also took papers fully reviewed in
+  earlier ARR cycles.
 - **Appendix used as overflow body.** Content pages must carry the argument; "see Appendix B"
   for a core mechanism fails self-containedness.
 - **arXiv v2 posted mid-cycle** after declaring no preprint: a desk-reject liability.
@@ -112,9 +134,9 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 [ARR readiness] Ready / Needs fixes / Not ready
-[Cycle plan] <single viable cycle -> EACL edition; fallback = none>
+[Cycle plan] <last eligible cycle, or existing ARR reviews to commit -> EACL edition; fallback>
 [Format gate] <length/Limitations/style-file findings>
 [Anonymity + declarations] <checklist/preprint/resubmission/dual-submission findings>
 [Desk-reject risks] <ranked list>
-[Fix order] <what to change before the one cycle deadline>
+[Fix order] <what to change before the last eligible cycle deadline>
 ```

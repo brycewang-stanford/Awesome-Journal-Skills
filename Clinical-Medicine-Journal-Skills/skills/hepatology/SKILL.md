@@ -1,6 +1,6 @@
 ---
 name: hepatology
-description: Use when targeting Hepatology or deciding whether a liver-biology or liver-disease study fits this venue. Encodes the journal's fit, the AASLD clinical-and-basic/translational evidence bar, reporting-guideline and registration requirements, AASLD/Wiley house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
+description: Use when targeting Hepatology or deciding whether a liver-biology or liver-disease study fits this venue. Encodes the journal's fit, the AASLD clinical-and-basic/translational evidence bar, reporting-guideline and registration requirements, AASLD/Wolters Kluwer house style, official-submission re-check, and desk-reject heuristics. Venue-fit aid only, not clinical advice.
 ---
 
 # Hepatology (hepatology)
@@ -36,7 +36,7 @@ Hepatology is the flagship journal of the American Association for the Study of 
 
 ## Structure & house style
 
-- AASLD/Wiley format with a structured abstract; re-check current article types (Original Article, etc.), graphical-abstract requirements, and limits on the live guide.
+- AASLD/Wolters Kluwer format with a structured abstract; re-check current article types (Original Manuscript, etc.), graphical-abstract requirements, and limits on the live guide.
 - The introduction frames a focused biological or clinical question and its significance; the discussion states the mechanistic interpretation and, where relevant, the clinical/guideline implication, using current AASLD nomenclature (MASLD/MASH).
 - Figures must include the controls, replication, and quantification supporting each mechanistic claim; CONSORT/STROBE/PRISMA flow diagrams are expected where applicable.
 - Supplements carry full methods, antibody/reagent and model details, the protocol, and extended analyses.
@@ -44,7 +44,11 @@ Hepatology is the flagship journal of the American Association for the Study of 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and AASLD anchors, then cite the current Hepatology page you checked.
-- Search the live site for "Hepatology AASLD author guidelines" and follow the current AASLD/Wiley version.
+- Official author guidelines: https://edmgr.ovid.com/hep/accounts/ifauth.htm (live page refused automated reading on 2026-12-27; read in an archive snapshot of 2026-04-18). The journal has been published by Wolters Kluwer since January 2023; older Wiley author pages are superseded.
+- Verified essentials, as of that snapshot:
+  - Original Manuscript: 6,000 words including references (excluding abstract, legends, and tables), up to 8 figures and tables with at most 6 panels per figure; structured abstract of up to 250 words (Background & Aims, Approach & Results, Conclusions). Systematic reviews and meta-analyses count as original research.
+  - The completed reporting checklist (CONSORT, PRISMA, STROBE, STARD, ARRIVE) is mandatory; submissions should use MASLD nomenclature or justify not doing so.
+  - Color figures cost $500 per page; the 2026 open-access APC is listed as $3,900.
 - Re-check article types, word/figure limits, structured- and graphical-abstract format, and statistical/reagent-reporting requirements.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/STARD), data/code-sharing statement, and protocol/SAP submission.
 - Re-check IRB/ethics and consent, animal-use approval and ARRIVE-aligned reporting, ICMJE authorship and conflict-of-interest disclosure, funding, and AI-use disclosure.

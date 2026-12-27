@@ -44,7 +44,12 @@ Arthritis & Rheumatology (A&R) is the flagship journal of the American College o
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and ACR anchors, then cite the current Arthritis & Rheumatology page you checked.
-- Search the live site for "Arthritis & Rheumatology author guidelines" and follow the current ACR/Wiley version.
+- Official author guidelines: https://acrjournals.onlinelibrary.wiley.com/hub/journal/23265205/authorguidelines (Wiley refuses automated reading; seen only as a search rendering on 2026-12-27). Limits below are from the ACR journals article-type PDF on the same site, created January 2026 (read 2026-12-27): https://acrjournals.onlinelibrary.wiley.com/pb-assets/assets/23265205/ACR%20Journals%20Author%20Guidelines__Article%20Type-1768407877147.pdf
+- Verified essentials, as of that date:
+  - Full-length article: 4,200 words (Introduction through Discussion), 6 tables/figures, 50 references. Brief report: 2,500 words, 3 tables/figures, 15 references.
+  - Structured abstract of up to 250 words (Objective, Methods, Results, Conclusion); human-subject studies must give the number of subjects in the primary analysis or the abstract is returned before editors see it.
+  - Stand-alone case reports are no longer accepted; confirmatory genetic-association studies go in as brief reports or concise communications.
+  - From the search rendering only (an indexed copy that may be more than two years old), so confirm: single-blind review; $70 per-page charge, with none if the first or corresponding author has been an ACR/ARP member for at least three years.
 - Re-check article types, word/figure limits, structured- and graphical-abstract format, and statistical-reporting requirements.
 - Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/STARD), data-sharing statement, and protocol/SAP submission; confirm use of validated outcome measures/classification criteria.
 - Re-check IRB/ethics and consent, animal-use approval where relevant, ICMJE authorship and conflict-of-interest disclosure, funding, and AI-use disclosure.

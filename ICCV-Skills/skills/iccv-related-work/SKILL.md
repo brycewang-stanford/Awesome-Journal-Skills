@@ -1,6 +1,6 @@
 ---
 name: iccv-related-work
-description: Use when positioning an ICCV paper against the literature, covering the intervening-cycle problem of citing a CVPR and an ECCV that happened since the last ICCV, concurrent-preprint etiquette around the March deadline, double-blind self-reference and the do-not-cite-your-repo rule, and venue-attribution hygiene across the vision big three.
+description: Use when positioning an ICCV paper against the literature, covering the intervening-cycle problem of citing a CVPR and an ECCV that happened since the last ICCV, the contemporaneous-work cutoff around the March deadline, double-blind self-reference and the do-not-cite-your-repo rule, and venue-attribution hygiene across the vision big three.
 ---
 
 # ICCV Related Work
@@ -17,7 +17,7 @@ Before writing a word, sweep the venues that published since the last ICCV in
 your area, newest first:
 
 ```text
-sweep order for an ICCV 2027 submission (deadline 待核实, ~early 2027)
+sweep order for an ICCV 2027 submission (paper due March 11, 2027 AoE)
   1. CVPR 2026 proceedings + late-2026 arXiv        ← your reviewers' own papers
   2. ECCV 2026 proceedings
   3. ICCV 2025 proceedings                          ← the venue's own last word
@@ -46,13 +46,18 @@ fuse at the loss level and train unpaired") is what preempts it.
 
 The weeks before an ICCV deadline coincide with the post-CVPR-decision preprint
 wave (CVPR decisions land in February), so collisions are structural, not bad
-luck. Working norms:
+luck. ICCV 2027 now writes the rule down: papers that appeared online **on or after January
+11, 2027** are generally "contemporaneous", authors are not required to compare to them and
+reviewers should not penalize the omission. It applies equally to arXiv and to published
+papers. Two limits: a paper that **influenced** your submission is prior work whatever its
+date and must be cited and discussed, and submissions very similar to contemporaneous work
+get extra scrutiny for plagiarism or missing credit.
 
 | Situation | Handling |
 |---|---|
-| Preprint appeared within ~2 months of the deadline | Cite as concurrent in a short note; no obligation to outperform |
-| Preprint predates your submission by a season | It is prior work; compare properly or scope your claim |
-| Reviewer cites a "missing baseline" that is concurrent | Rebuttal answers with dates, one calm sentence |
+| Appeared online on or after January 11, 2027, and did not influence you | Contemporaneous; a short citing note is courtesy, no comparison required |
+| Appeared online before January 11, 2027 | It is prior work; compare properly or scope your claim |
+| Reviewer cites a "missing baseline" that is contemporaneous | Rebuttal answers with its first-online date and the call's rule, one calm sentence |
 | Your own preprint is on arXiv | Legal at ICCV (2025 policy: arXiv posting is not an anonymity violation); do not cite it as yours |
 | A concurrent paper *supersedes* yours before the deadline | The honest move is repositioning before submission, not hoping reviewers missed it — they wrote it |
 
@@ -118,8 +123,8 @@ the reviewer pool.
 
 - The current cycle's anonymity/self-citation wording, including the repo
   clause.
-- Concurrent-work courtesy conventions (custom, not codified — treat any hard
-  cutoff you read as 待核实).
+- The contemporaneous-work date: January 11, 2027 is ICCV 2027 only; later editions and
+  sibling venues set their own.
 - Accepted-paper lists of the newest CVPR/ECCV before the deadline, for
   last-moment neighbors.
 

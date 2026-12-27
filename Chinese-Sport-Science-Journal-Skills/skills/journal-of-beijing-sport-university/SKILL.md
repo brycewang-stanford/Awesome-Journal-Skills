@@ -1,6 +1,6 @@
 ---
 name: journal-of-beijing-sport-university
-description: Use when targeting 《北京体育大学学报》(Journal of Beijing Sport University) — a CSSCI comprehensive sport-science journal hosted by Beijing Sport University, China's flagship sport academy. Accepts the full breadth of sport science: exercise physiology/biomechanics/sports medicine, sports training & competitive sport, sport humanities & social science, and school PE. Best for substantial, well-evidenced studies across any sub-field; route narrowly applied/competitive pieces to 《中国体育科技》 and theory-defining work to 《体育科学》.
+description: Use when targeting 《北京体育大学学报》(Journal of Beijing Sport University) — a CSSCI comprehensive sport-science journal hosted by Beijing Sport University, China's flagship sport academy. Accepts the full breadth of sport science — exercise physiology/biomechanics/sports medicine, sports training & competitive sport, sport humanities & social science, and school PE. Best for substantial, well-evidenced studies across any sub-field; route narrowly applied/competitive pieces to 《中国体育科技》 and theory-defining work to 《体育科学》.
 ---
 
 # 《北京体育大学学报》投稿（journal-of-beijing-sport-university）
@@ -46,7 +46,13 @@ description: Use when targeting 《北京体育大学学报》(Journal of Beijin
 ## 官方核验清单
 
 - 正式给出投稿格式 / 流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从北京体育大学 / 期刊官网、官方采编系统或官方 CNKI 页面开始核验，并说明核验日期。
-- 检索"《北京体育大学学报》 投稿须知 / 征稿简则 / 作者指南"，以官方页面为准；不要沿用二手代投网站格式
+- 官方投稿须知：<https://bjtd.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v>（2026-12-27 读取，页面未标更新日期）；官网另有“投稿指南”和“作者、读者问答”两页，访问时要求输入验证码，未能直接读取，投稿前请自行查看。不要沿用二手代投网站格式
+- 截至该日已核实的要点：
+  - 月刊；全文（含摘要、关键词、参考文献）一般不超过 10000 字，其中正文一般 8000 字左右；中文题目一般不超过 20 字，摘要 300～400 字，关键词 3～8 个，参考文献不少于 5 条
+  - 按官网“下载中心”的论文模板排版；据检索摘要，“投稿指南”页写明格式不符者直接退稿（该页未能直接打开核对）
+  - 审稿：编辑部初审、同行专家外审、复审终审；一般 2 个月左右决定，超过 3 个月未收到意见视为自动退稿
+  - 不收审稿费和版面费，出版后付稿费；优先接收省（部）级以上基金成果；一稿两投暂停接收投稿 3 年
+  - 研究生文章须由导师任通讯作者；参考文献用顺序编码制（GB/T 7714）
 - 核对匿名正文、作者信息页、基金信息、摘要 / 关键词 / 中图分类号、参考文献格式
 - 自然科学稿核对伦理审查与知情同意、数据 / 补充材料要求
 - 若本 skill 与最新官方要求冲突，以官方要求为准

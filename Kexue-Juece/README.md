@@ -12,9 +12,9 @@
 | **创刊** | 1994 |
 | **ISSN** | 1006-4885 · CN 11-3472/G3 |
 | **周期** | 月刊 |
-| **收录/地位** | CSSCI |
+| **收录/地位** | CSSCI 扩展版（2025–2026） |
 | **官网** | [qkkxjc.cn](https://www.qkkxjc.cn/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`scientific-decision-making`](../Chinese-SocialScience-Journal-Skills/skills/scientific-decision-making/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

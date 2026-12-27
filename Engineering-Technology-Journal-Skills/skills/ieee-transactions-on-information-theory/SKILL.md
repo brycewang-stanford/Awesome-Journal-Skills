@@ -1,6 +1,6 @@
 ---
 name: ieee-transactions-on-information-theory
-description: Use when targeting IEEE Transactions on Information Theory or deciding whether an information-theory manuscript fits this venue. Encodes the journal's fit, the theorem-driven achievability-and-converse bar, proof rigor, the paper-vs-correspondence framing, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting IEEE Transactions on Information Theory or deciding whether an information-theory manuscript fits this venue. Encodes the journal's fit, the theorem-driven achievability-and-converse bar, proof rigor, the manuscript-length rules, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # IEEE Transactions on Information Theory (ieee-transactions-on-information-theory)
@@ -26,7 +26,7 @@ Transactions on Information Theory author information and submission system.
 - A coding or communication result must be re-framed from "our scheme performs well"
   into a fundamental-limit statement (capacity, exponent, converse, optimality).
 - The author is choosing between this Transactions and an applied-communications
-  venue, or between a full Paper and a shorter Correspondence.
+  venue.
 - The author needs the achievability-plus-converse rigor bar and desk-reject
   heuristics specific to information theory.
 
@@ -59,9 +59,8 @@ Transactions on Information Theory author information and submission system.
 
 ## Structure & house style
 
-- IEEE format; the journal publishes full **Papers** and shorter **Correspondence**
-  items — match the article type to the contribution and re-check current definitions
-  on the live guide.
+- IEEE format; the current author page describes one category of **paper** and no
+  separate Correspondence type, so do not plan a short item around that label.
 - The problem model (channel, source, code, estimator) and assumptions are stated
   precisely up front; main results are numbered theorems/lemmas with proofs in-text
   or in appendices per current format.
@@ -75,10 +74,17 @@ Transactions on Information Theory author information and submission system.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the IEEE Author Center anchors,
   then cite the current Information Theory page you checked.
-- Search the live site for "IEEE Transactions on Information Theory information for
-  authors" and follow the current submission-system version.
-- Re-check article types (Paper vs. Correspondence), length/overlength policy, and the
-  IEEE template.
+- Official author guidelines: https://www.itsoc.org/it-trans/author-info (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Single-blind review; submission through the IEEE Author Portal (https://ieee.atyponrex.com/journal/t-it).
+  - Reviewing uses a **single-column** version, limited to 50 pages since 1 May 2025; the final
+    two-column version is limited to 25 pages. Exceptions need the Editor-in-Chief's prior approval.
+  - Abstract of at most 250 words, one paragraph, no displayed equations or references.
+  - A manuscript based on one this journal rejected must say so in a detailed cover letter;
+    concealment may bring a three-year publication ban. Posting an arXiv preprint is encouraged.
+  - AI use in preparing the manuscript must be disclosed (which tools, and how). Authors are also asked to
+    state whether the paper is on arXiv and whether reviewers may use AI models to help evaluate it.
+- Re-check the length limits, any overlength policy, and the IEEE template.
 - Confirm any expectations for proof completeness, supplementary appendices, and (where
   relevant) code for constructions.
 - Re-check ORCID, competing-interests, funding, author-contribution, and AI-use
@@ -93,7 +99,7 @@ Transactions on Information Theory author information and submission system.
 - [ ] Every main result has a complete, correct proof under precise assumptions.
 - [ ] The novelty is pinned to a specific prior limit or bound that is improved or newly established.
 - [ ] Notation, channel/source model, and asymptotic regime are precise and standard.
-- [ ] Article type (Paper vs. Correspondence) and length fit current limits.
+- [ ] Length fits the current single-column review limit and two-column final limit.
 
 ## Common desk-reject triggers
 
@@ -120,7 +126,7 @@ Transactions on Information Theory author information and submission system.
 [Result type] achievability / converse / bound / exact characterization
 [Achievability vs converse] <matched? gap stated honestly?>
 [Top risk] <the single most likely reason for rejection>
-[Article type] Paper / Correspondence
+[Article type] Paper
 [Official items to re-check] <article type / length / template / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

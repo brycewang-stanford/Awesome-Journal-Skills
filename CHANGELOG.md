@@ -17,6 +17,17 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   automated reads, the source map says which archive snapshot or search rendering was
   used; 18 packs are only partly verified for that reason. The nine multi-venue bundles
   carry no block, because one block cannot describe many venues.
+- **Every profile in the nine multi-venue bundles re-checked against official pages**: 661
+  journals and conferences, 1,985 corrections by the first agents and 756 more by
+  independent verifiers. Each bundle's source map is now a table with one row per venue:
+  official URL, how the page was read (directly, archive snapshot, or search rendering)
+  and status. No page could be read for three venues (JBES, 《当代经济科学》, 《成都体育学院学报》);
+  their rows say so. Word limits and fees may now appear in bundle profiles when they are
+  linked and dated.
+- **All 201 root journal cards checked** against the same evidence (127 corrections).
+  Cards with a field that no official source confirmed keep their old check date.
+- **`audit_repo.py`:** a check for SKILL.md frontmatter that a real YAML parser would
+  reject.
 - **`cycle_audit.py`:** an `awaiting` state (last edition met, map re-read within 60 days,
   no newer call out), and a list of packs whose next edition is announced while their
   rules block still describes the last published call.
@@ -26,6 +37,16 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - **The `--max-stale 0` conference gate moved from `run_checks.py` to the weekly
   `freshness` job.** It depends on the date: as a push check it would have failed every
   build from 2027-01-01 on, with no commit to blame.
+- **`preflight.py` reworked against real papers.** On 12 unseen arXiv papers, 3 of its 45
+  FAILs were false; the v1.2.0 checker gave 137 of 185 on the same papers. Two trade-offs:
+  a code-repository link in a blind manuscript is now a FLAG, not a FAIL, and a few wrong
+  numbers can still pass. The "zero false alarms" result holds for the six synthetic
+  controls only. Details in `showcase/presubmission-benchmark/RESULTS.md`.
+- **18 conference packs moved to their newly published calls**, among them ACL, IJCAI, CCS
+  and ICML 2027, whose deadlines fall in January 2027. ICML now charges a submission fee.
+- **FT50 labels follow the April 2026 revision:** Academy of Management Annals, American
+  Sociological Review and Psychological Science added; Human Relations, Journal of
+  Business Ethics and Organization Studies removed.
 - UAI moved to its 2027 call. COLM and EMNLP record what is announced for 2027 and keep
   the 2026 rules, labelled as the last published call.
 
@@ -36,6 +57,35 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   the JM and JMR title-page declarations, JAMA data sharing) are no longer required in
   every manuscript. The JDE word and exhibit caps, which apply to Short Papers only, no
   longer apply to full articles.
+- **Eleven journals were missing from the venue index**, so no search could recommend them:
+  each had been taken for another venue. Three share an acronym with a different journal
+  (*Journal of Fluid Mechanics* / *Journal of Financial Markets*, and the GEB and JAMS
+  pairs), *Chem* and *Joule* share a publisher in parentheses, and six sport-science
+  journals named each other in their descriptions. With more candidates to rank, R@10
+  from a bare title is 65.4% (was 65.7%).
+- **Bundle routers now name every profile.** In four bundles, 256 profiles were installed but
+  never recommended, because the router skill did not list them. `audit_repo.py` now
+  checks this.
+- **Submission portals that were wrong or unsafe.** The *Journal of Business Venturing* pack
+  pointed to a different journal's portal. Several Chinese profiles listed third-party
+  juqk.net pages; these now appear only as warnings, next to the entry the sponsor
+  confirms. Closed or dead portals were replaced.
+- **Two Chinese journals' ISSNs carry someone else's articles in Crossref.** A publisher
+  registered as "Future Research Domain" has deposited English articles under the ISSNs of
+  《科学学研究》 and 《当代经济科学》. `fetch_venue_topics.py` now refuses that publisher, and
+  both profiles warn authors to use the official site only.
+- **`fetch_venue_topics.py` could give venues each other's subject vocabularies.** Kept
+  vocabularies were read back by row number against the new index, so adding one venue
+  shifted all that follow. The committed file was checked and is not affected. Rows are
+  now recorded per venue, `--harvest --missing` fetches only the venues without a
+  vocabulary, and titles that were HTML-escaped twice no longer add words like "rsquo".
+- **Fees that change on 2027-01-01:** QJE introduces a submission fee (US$200 standard), JPE
+  raises its fee (seen in search renderings only), and RFS ends its first-round waiver for
+  invited dual submissions.
+- 136 skills whose frontmatter was not valid YAML (an unquoted `: ` or a wrapped line).
+- 134 plugin descriptions that contradicted the re-verified source maps, such as JDE "no
+  submission fee" (it is USD 50) and RAND's fee (US$200, not US$100).
+- 26 links to the 《经济研究》 and 《经济学动态》 sites that returned 404.
 - Benchmark defect M3 of the `jama-rct` fixture now deletes the conflict-of-interest
   section; it used to delete a statement JAMA does not require in the manuscript.
 

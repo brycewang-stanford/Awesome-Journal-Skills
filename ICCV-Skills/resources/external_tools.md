@@ -1,17 +1,22 @@
 # External Tools - ICCV
 
-Access date: 2026-07-08
+Access date: 2026-07-08 (ICCV 2027 pages checked 2026-12-27)
 
 Live official surfaces for ICCV work, plus the author-side verification passes this
 pack expects an agent to run. ICCV is biennial and its process is re-set per edition:
-nothing below substitutes for reopening the current cycle's own pages. Note that in
-the environment used to build this pack, `iccv.thecvf.com` was not directly fetchable
-(HTTP 403) — see the access-method note in
-[`official-source-map.md`](official-source-map.md).
+nothing below substitutes for reopening the current cycle's own pages. How each page was
+read is recorded in [`official-source-map.md`](official-source-map.md).
 
 ## Official surfaces
 
 - Conference site (current edition lands here): https://iccv.thecvf.com/
+- **ICCV 2027 Call for Papers (live):** https://iccv.thecvf.com/Conferences/2027/CallForPapers
+- **ICCV 2027 Dates:** https://iccv.thecvf.com/Conferences/2027/Dates
+- ICCV 2027 Author Guidelines ("not yet available" on 2026-12-27): https://iccv.thecvf.com/Conferences/2027/AuthorGuidelines
+- IEEE submission policies (linked from the 2027 call; includes the AI-content disclosure rule): https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/
+- ICCV 2027 Call for Workshops: https://iccv.thecvf.com/Conferences/2027/CallForWorkshops
+- ICCV 2027 Call for Demos: https://iccv.thecvf.com/Conferences/2027/CallForDemos
+- OpenReview group (2027): https://openreview.net/group?id=thecvf.com/ICCV/2027/Conference
 - ICCV 2025 Call for Papers: https://iccv.thecvf.com/Conferences/2025/CallForPapers
 - ICCV 2025 Dates: https://iccv.thecvf.com/Conferences/2025/Dates
 - ICCV 2025 Author Guidelines: https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines
@@ -27,14 +32,16 @@ the environment used to build this pack, `iccv.thecvf.com` was not directly fetc
 
 ## Author-side verification passes
 
-1. **Cycle pass** — confirm from the live Dates page: registration deadline, the
-   paper/supplement deadline and its **timezone** (2025 used HST, not AoE), rebuttal
-   window, decision date. Never infer 2027 values from 2025.
-2. **Format pass** — rebuild from the current author kit; confirm the 8-page
-   inclusive cap and references-only overflow still hold; no style modifications.
+1. **Cycle pass** — confirm from the live Dates page. ICCV 2027, all AoE: enrollment
+   March 4, paper March 11, supplement March 18, rebuttal May 5-12, decisions June 9,
+   camera-ready July 9. (ICCV 2025 used HST and one shared paper/supplement deadline.)
+2. **Format pass** — wait for the ICCV 2027 author kit and rebuild from it; confirm
+   whether the 2025 limit (8 pages including figures, references-only overflow) still
+   holds; no style modifications.
 3. **People pass** — every coauthor: complete OpenReview profile, conflict list,
-   registered-submission count vs the per-author cap, and reviewer availability for
-   the post-deadline months (every author reviews unless exempt).
+   submission count vs the per-author limit (2027 details promised by February 1), and
+   reviewer availability for the post-deadline months (all authors commit to serve when
+   invited). New profiles without an institutional email can take two weeks to approve.
 4. **Anonymity pass** — PDF metadata, acknowledgements, grant IDs, repo links (the
    2025 rule: do not cite your public codebase), supplement paths, video container
    tags, image EXIF.
@@ -44,9 +51,9 @@ the environment used to build this pack, `iccv.thecvf.com` was not directly fetc
 
 ## Do not infer
 
-- Do not project the 2025 deadline chain, page caps, unified supplement deadline,
-  reviewer-duty wording, or Findings workshop onto 2027 — all 待核实 until the Hong
-  Kong cycle publishes its pages.
+- Do not project the 2025 page cap, author kit, 25-submission cap, rebuttal format, author
+  LLM rule or Findings workshop onto 2027 — all 待核实 until the Author Guidelines are
+  posted. The 2025 same-day supplement deadline is already superseded.
 - Do not treat community trackers' tier counts (orals, Highlights) as official
   statistics; label them reported.
 - If official pages conflict, the newest chairs' communication controls; record the

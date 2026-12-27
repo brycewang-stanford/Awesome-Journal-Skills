@@ -75,9 +75,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conf.researchr.org/series/ase
+- Official call: https://conf.researchr.org/track/ase-2027/ase-2027-research-track (ASE 2027 Research Papers; taken from the ASE depth pack's official source map, verified 2026-11-24; the call page was re-read 2026-12-27 and matches).
+- Verified essentials, ASE 2027 (42nd edition, El Paso, Texas, October 24-28, 2027), as of those dates:
+  - Abstracts due 4 March 2027 (placeholder abstracts are rejected), papers 10 March; early rejection 19 May; author response 19-24 May; notification 10 June 2027 (AoE), via HotCRP. Outcomes: Accept, Major revision, Reject.
+  - IEEE conference format for 2027 (ASE 2026 used ACM `acmart`): at most 10 pages of main text including figures, tables and appendices, plus up to 2 pages for references and the Data Availability statement; violations are desk-rejected.
+  - Double-anonymous, enforced by desk rejection. State the availability of a replication package, or why there is none, in a Data Availability section after the Conclusion.
+  - AI-generated content must be disclosed in the acknowledgments, naming the system and the sections concerned; for editing and grammar only, disclosure is recommended but not required.
+- For the full workflow install `ase-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

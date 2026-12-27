@@ -1,6 +1,6 @@
 ---
 name: govern-literature-positioning
-description: Use when situating a Governance: An International Journal of Policy, Administration, and Institutions manuscript in the comparative governance / public-policy / public-administration / institutions literatures and distinguishing it from sibling-journal audiences. Positions the contribution; it does not build the theory.
+description: "Use when situating a Governance: An International Journal of Policy, Administration, and Institutions manuscript in the comparative governance / public-policy / public-administration / institutions literatures and distinguishing it from sibling-journal audiences. Positions the contribution; it does not build the theory."
 ---
 
 # Literature Positioning (govern-literature-positioning)

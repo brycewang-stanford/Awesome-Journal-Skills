@@ -7,7 +7,7 @@ description: Use when targeting Human Resource Management (HRM, Wiley) or decidi
 
 ## Journal positioning
 
-Human Resource Management (HRM), published by Wiley, is a leading HRM journal that deliberately bridges rigorous research and managerial practice. It is the home for strategic HRM, the employment relationship, and the link between HR systems and organizational and individual outcomes. HRM rewards empirical work with a clear theoretical contribution and a credible implications-for-practice payoff; it is an applied-but-rigorous outlet, not a place for atheoretical surveys or pure conceptual theory. The audience is HRM scholars and reflective practitioners, so the contribution must matter both to HR theory and to how organizations manage people.
+Human Resource Management (HRM), published by Wiley, is a leading HRM journal that deliberately bridges rigorous research and managerial practice. It is the home for strategic HRM, the employment relationship, and the link between HR systems and organizational and individual outcomes. HRM rewards empirical work with a clear theoretical contribution and a credible implications-for-practice payoff; it is an applied-but-rigorous outlet, not a place for atheoretical surveys. Conceptual articles, meta-analyses, and critical reviews are also in scope. The contribution must matter both to HR theory and to how organizations manage people, but the journal's overview page says articles written for a practitioner audience are desk rejected unless solicited for a special issue (https://onlinelibrary.wiley.com/page/journal/1099050x/homepage/productinformation.html, read 2026-12-27 through a search rendering and an archive snapshot of 2024-09-26).
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Wiley / Human Resource Management site and the submission system.
 
@@ -23,7 +23,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Strategic HRM: HR systems and bundles, high-performance work practices, and their links to firm and unit outcomes.
 - The employment relationship: psychological contracts, engagement, careers, diversity and inclusion, talent management, and HR's role in change.
 - Multilevel HRM phenomena connecting HR practices to individual, team, and organizational outcomes.
-- Empirical work — survey/SEM, multi-source, field, and archival — with theory and practical relevance.
+- Empirical work — survey/SEM, multi-source, field, and archival — and conceptual, meta-analytic, or critical-review articles, with theory and practical relevance.
 
 ## Method & evidence bar
 
@@ -42,8 +42,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Human Resource Management submission guidelines / Wiley author guidelines" and follow the current version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style (APA), and any structured-abstract or implications-for-practice requirements.
+- Official author guidelines: https://onlinelibrary.wiley.com/page/journal/1099050x/homepage/forauthors.html (verified 2026-11-24, read through a search rendering of the page, because Wiley blocks automated reads).
+- Verified essentials, as of that date:
+  - Review is double-blind, with an anonymized main file and a separate title page; the Editor-in-Chief screens before review.
+  - Original Articles run about 10,000-12,000 words, excluding references, tables, figures, and appendices; the abstract is listed as unstructured, at most 200 words. The main-file checklist on the same page accepts a structured or an unstructured abstract, so confirm on the live page.
+  - A Data Availability Statement and an IRB statement are required, plus a data transparency table if the dataset was used in a published study or is under review elsewhere. References follow APA.
+  - Submit through Wiley Research Exchange (authors.wiley.com/journal/HRM). The open-access charge was not verified.
+- For the full workflow install `human-resource-management-skills`.
+- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style (APA), and any implications-for-practice requirements.
 - Re-check current open-science, data-availability, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 

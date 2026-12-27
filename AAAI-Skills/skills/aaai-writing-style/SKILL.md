@@ -44,6 +44,8 @@ contribution, and vice versa. Audit the opening against what that reader needs t
 - Replace "we achieve state of the art" with the specific delta and the setting it holds in.
 - Replace bare "safe" or "human-level" with a measured, scoped statement the evidence supports.
 - Replace a long related-work catalogue with two or three sharp contrasts a non-specialist can follow.
+- If an AI tool helped write or illustrate the paper, state its role in the manuscript. The current
+  AAAI-27 policy allows judicious use, but the authors own every sentence, figure and reference.
 - Tie every strong claim back to a checklist answer so rigor and prose agree.
 
 ## Worked vignette

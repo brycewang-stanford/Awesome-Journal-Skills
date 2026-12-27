@@ -1,7 +1,6 @@
 ---
 name: etp-data-analysis
-description: Use when executing or defending the analysis for an Entrepreneurship Theory and Practice (ETP) manuscript — estimation, event-history, SEM, endogeneity, and qualitative coding rigor, with the new-venture inference problems front of mind.
-Runs the analysis; it does not choose the design (etp-methods) or frame the contribution (etp-contribution-framing).
+description: Use when executing or defending the analysis for an Entrepreneurship Theory and Practice (ETP) manuscript — estimation, event-history, SEM, endogeneity, and qualitative coding rigor, with the new-venture inference problems front of mind. Runs the analysis; it does not choose the design (etp-methods) or frame the contribution (etp-contribution-framing).
 ---
 
 # Data Analysis (etp-data-analysis)

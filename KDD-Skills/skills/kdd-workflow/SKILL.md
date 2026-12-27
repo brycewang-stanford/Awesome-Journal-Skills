@@ -7,14 +7,15 @@ description: Use when planning a KDD project calendar across the venue's two sub
 
 Use this as the project-management layer. KDD's calendar is structurally different
 from single-deadline ML venues: **two cycles per year**, each with an abstract
-deadline about one week before the paper deadline (KDD 2027 Cycle 1: Jul 19/Jul 26,
-2026, rebuttal Sep 29-Oct 13, notification Nov 14, 2026; Cycle 2 is "the February 2027
-deadline", exact days not yet posted; all AoE), a rebuttal window inside review, and a Resubmit outcome
+deadline about one week before the paper deadline (**KDD 2027 Cycle 2, open now: abstract
+Jan 18, paper Jan 25, 2027**, rebuttal Mar 22-Apr 4, notification May 3, camera-ready
+May 17, 2027; Cycle 1 closed Jul 26, 2026 and notified Nov 14; all AoE, re-verified
+2026-12-27), a rebuttal window inside review, and a Resubmit outcome
 that connects the cycles into a pipeline. Plan the pipeline, not a single date.
 
 KDD is an ACM conference, not a journal: no standing editor, leadership rotates per
 edition (KDD 2027 General Chairs Qi He, Yu Liu and George Karypis; the per-track
-program chairs are on the 2027 organizing-committee page), and the cost surface is a
+program chairs are listed at the end of each Cycle 2 CFP), and the cost surface is a
 mandatory Full Conference in-person registration plus, under ACM Open, an APC for
 authors at non-participating institutions — USD 500 (ACM/SIG member) / USD 750
 (non-member) subsidized for 2027. Verify all money facts against current pages.
@@ -25,7 +26,8 @@ authors at non-participating institutions — USD 500 (ACM/SIG member) / USD 750
 |---|---|---|
 | Evidence complete, paper drafted | Nearest cycle | Waiting adds staleness risk in fast subfields |
 | Core result solid, ablations/scale runs missing | Next cycle | Rebuttal cannot carry links, so missing evidence has no delivery channel later |
-| Prior cycle returned Resubmit | Next cycle, always declared | Addressed resubmissions carry better odds per the CFP; the forum id travels with you |
+| Prior cycle returned Reject (or withdrawn after reviews) | Not the next cycle | KDD 2027 bars it from Cycle 2; the FAQ gives a one-year wait — route elsewhere or plan for KDD 2028 |
+| Prior cycle returned Resubmit (Research, ADS) | Next cycle, always declared | Addressed resubmissions carry better odds per the CFP; the forum id travels with you |
 | ADS paper, launch too recent to measure | Cycle after the measurement window closes | The desk-check needs quantified post-launch numbers, not projections |
 
 ## Pipeline milestones (per cycle)
@@ -47,7 +49,7 @@ authors at non-participating institutions — USD 500 (ACM/SIG member) / USD 750
   responses under a link ban are writing-intensive (`kdd-author-response`).
 - **Decision — branch**: Accept → e-rights + TAPS + APC status check
   (`kdd-camera-ready`); Resubmit → change-summary plan against the review contract;
-  Reject → routing decision (`kdd-topic-selection`).
+  Reject → routing decision (`kdd-topic-selection`), since a KDD return waits a year.
 
 ## The Resubmit loop as a plan
 
@@ -85,9 +87,8 @@ contract item maps to a change-summary line before the next cycle's abstract dea
   contribution evidence, not a garnish, and clusters have queues.
 - Winning a Resubmit and then re-litigating the reviews instead of executing the
   contract — the returning AC checks the named concerns first.
-- Forgetting that notification and camera-ready dates for the current cycle were
-  never verified (待核实) and promising co-authors a calendar the venue never
-  published.
+- Planning Cycle 2 around "February 2027": the FAQ and Cycle 1 pages still say it, but the
+  posted Cycle 2 deadlines are January 18 (abstract) and January 25 (paper), 2027, AoE.
 
 ## Vignette: one paper, three cycles, two tracks
 
@@ -114,7 +115,8 @@ Planning heuristics — replace with your team's observed values after one cycle
   A/B windows are typically weeks, which is why the ADS decision happens a quarter
   early, not a deadline-month early.
 - Profile-gate sweep across N co-authors: an hour of work, a week of waiting on
-  other people — start it at abstract-minus-two-weeks.
+  other people — start it at abstract-minus-two-weeks (January 4,
+  2027 for Cycle 2), the moderation time OpenReview quotes for non-institutional emails.
 
 ## Output format
 

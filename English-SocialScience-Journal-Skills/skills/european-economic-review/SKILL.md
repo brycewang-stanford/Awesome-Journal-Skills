@@ -36,15 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the question, the contribution, the approach, and the headline result early, and explains the general-economics interest.
 - Position against the relevant literature explicitly; "first to study X" is not a contribution.
-- EER uses an unstructured abstract and JEL codes; an online appendix carries robustness, proofs, and secondary results.
+- EER asks for a concise, factual abstract and keywords; an online appendix can carry robustness, proofs, and secondary results.
 - Exhibits should be self-contained and report interpretable magnitudes, not only test statistics.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "European Economic Review guide for authors / submission guidelines" and follow the current Elsevier version.
-- Re-check submission fee, formatting, abstract/JEL requirements, anonymization, and figure/table standards on the submission system.
-- Re-check the current data and code availability / replication policy.
+- Official author guidelines: https://www.sciencedirect.com/journal/european-economic-review/publish/guide-for-authors (taken from the EER depth pack's source map, verified 2026-11-24; ScienceDirect refuses automated reads, so that map used a search rendering of the guide).
+- Verified essentials, as of that date:
+  - Single-anonymized review: reviewers know the authors.
+  - Abstract at most 250 words; 1 to 7 keywords; highlights encouraged, not required.
+  - Non-refundable submission fee of EUR 125 (EUR 100 if the contact author is a PhD student; reduced or waived for Research4Life countries).
+  - Any generative-AI use in preparing the manuscript must be declared at submission.
+- Not verified: any length limit, whether JEL codes are required, and the current data and code policy. Check these on the live guide.
+- For the full workflow install `eer-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

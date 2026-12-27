@@ -12,9 +12,9 @@
 | **Founded** | 1892 |
 | **ISSN** | 0022-3808 (print) · 1537-534X (online) |
 | **Frequency** | Monthly |
-| **Standing** | economics “top-5” |
+| **Standing** | FT50 · economics “top-5” |
 | **Official** | [journals.uchicago.edu](https://www.journals.uchicago.edu/journals/jpe/about) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-political-economy`](../English-SocialScience-Journal-Skills/skills/journal-of-political-economy/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

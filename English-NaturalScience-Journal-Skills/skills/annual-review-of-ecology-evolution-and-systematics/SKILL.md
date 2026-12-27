@@ -7,7 +7,7 @@ description: Use when targeting Annual Review of Ecology, Evolution, and Systema
 
 ## Journal positioning
 
-Annual Review of Ecology, Evolution, and Systematics is published by Annual Reviews and occupies a distinctive niche: it carries only authoritative, comprehensive review articles that survey a field, synthesize its state of knowledge, and chart future directions — it does not publish primary research of any kind. Its defining character is invitation and authority: most articles are commissioned by the editorial committee from established leaders in a subfield, and the writing is expected to define a topic for the broad ecology, evolution, and systematics community for years. The journal rewards reviews that impose conceptual order on a sprawling literature, resolve or sharpen long-running debates, and identify the questions that will drive the next decade. Readership spans the entire EEB community, including graduate students using the article as an entry point. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official guidelines. Before proposing or submitting, re-check the live author instructions on the Annual Reviews AREES site.
+Annual Review of Ecology, Evolution, and Systematics is published by Annual Reviews and occupies a distinctive niche: it carries only authoritative, comprehensive review articles that survey a field, synthesize its state of knowledge, and chart future directions — it does not publish primary research of any kind. Its defining character is invitation and authority: articles are written on invitation from the Editorial Committee, which also considers proposals, and the writing is expected to define a topic for the broad ecology, evolution, and systematics community for years. The journal rewards reviews that impose conceptual order on a sprawling literature, resolve or sharpen long-running debates, and identify the questions that will drive the next decade. Readership spans the entire EEB community, including graduate students using the article as an entry point. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official guidelines. Before proposing or submitting, re-check the live author instructions on the Annual Reviews AREES site.
 
 ## When to trigger
 
@@ -36,19 +36,23 @@ Annual Review of Ecology, Evolution, and Systematics is published by Annual Revi
 
 ## Structure & house style
 
-- AREES articles are long-format invited reviews; re-check the current target length and figure/table allowances on the live site before drafting.
+- AREES articles are long-format invited reviews; the editors assign each article's length (figures and tables included) in the invitation letter.
 - House style favors a strong organizing framework: a clear introduction defining scope, themed sections that build an argument, and a "future directions" or "unresolved questions" close.
 - Writing is authoritative but accessible to non-specialists in the broad EEB readership; jargon is defined and the entry-level reader is kept in mind.
 - Annual Reviews uses its own citation and production conventions; follow the supplied author guide and any provided template rather than a generic format.
 - Conceptual figures are central to the house style and are often professionally redrawn; plan figures that a newcomer could learn the field from.
-- A short summary-points / future-issues list at the end is a standard Annual Reviews feature; confirm the current required elements.
+- Summary Points and Future Issues lists (up to 8 items each) are familiar Annual Reviews features but are listed as optional elements.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Annual Review of Ecology Evolution and Systematics author guidelines" and follow the current Annual Reviews version.
-- Confirm the invitation/commissioning process: most articles are solicited; re-check how unsolicited topic proposals are handled by the editorial committee.
-- Re-check the current target length, figure/table limits, and reference-format and summary-points requirements.
+- Official author pages: https://www.annualreviews.org/page/authors/general-information, and for uninvited authors https://www.annualreviews.org/page/authors/author-instructions/unsolicited-authors (the site refused automated reads; read 2026-12-27 from archive snapshots of 2026-12-22 and 2026-11-20). Abstract, keyword, and list limits come from the submission checklist: https://www.annualreviews.org/pb-assets/authors%20assets/manuscript_submission_checklist.pdf
+- Verified essentials, as of those snapshots:
+  - Articles are written on invitation from the Editorial Committee; unsolicited articles are not considered. Proposals are: email a title, author list, links to CVs, an abstract of about 150 words, and why the topic needs a review (no attachments). Committees meet once a year, so feedback can take nearly a year.
+  - Abstract of at most 150 words. Up to 6 keywords. Length and maximum references are set individually (invitation letter / Production Editor). Summary Points and Future Issues (up to 8 each) are optional.
+  - AI must not replace the authors in producing the first outline or draft; any AI use in the preparation must be noted in the Acknowledgments (https://www.annualreviews.org/page/authors/editorial-policies). Disclose financial interests at submission; every author signs a disclosure form after acceptance.
+  - No author fees; open access through Subscribe to Open.
+- Confirm the assigned length, reference maximum, and reference format with the Production Editor.
 - Re-check copyright, permissions for reproduced figures, competing-interests, funding, and AI-use disclosure requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -64,7 +68,7 @@ Annual Review of Ecology, Evolution, and Systematics is published by Annual Revi
 ## Common desk-reject triggers
 
 - A primary research paper, a single empirical study, or a narrow data-driven meta-analysis submitted as if it were a review.
-- An unsolicited full manuscript sent without an invitation or an accepted topic proposal, when the current process requires one.
+- An unsolicited full manuscript sent without an invitation or an accepted topic proposal, which Annual Reviews does not consider.
 - A review that lists studies sequentially without imposing a conceptual framework or advancing an interpretive viewpoint.
 - A narrow, specialist survey of interest only to a small subfield, lacking the breadth expected of the broad EEB readership.
 - An opinion or perspective piece without comprehensive, balanced coverage of the underlying literature.

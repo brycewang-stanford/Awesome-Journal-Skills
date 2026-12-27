@@ -8,12 +8,12 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 财政税收 |
-| **主办/出版** | 国家税务总局主管 · 中国税务学会、中国税务杂志社主办 |
+| **主办/出版** | 国家税务总局主管 · 中国税务杂志社主办（中国税务学会会刊） |
 | **创刊** | 1985 |
 | **ISSN** | 1003-448X · CN 11-1011/F |
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
-| **官网** | [shuiwuyanjiu.cn](http://www.shuiwuyanjiu.cn/) |
+| **官网** | [swxh.cbpt.cnki.net](https://swxh.cbpt.cnki.net/) |
 | **核验日期** | 2026-06-17 |
 
 **▶ 调用 skill —— [`tax-research`](../Chinese-SocialScience-Journal-Skills/skills/tax-research/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。

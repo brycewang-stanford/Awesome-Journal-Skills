@@ -133,4 +133,4 @@ Mapped to the skill checklists:
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified SIGGRAPH
 > papers** whose first pages execute this arc, and
 > [`../official-source-map.md`](../official-source-map.md) for SIGGRAPH-specific submission policy,
-> the dual-track model, and the ACM TOG journal-integrated cycle.
+> the Journal/Conference acceptance model, and the ACM TOG journal-integrated cycle.

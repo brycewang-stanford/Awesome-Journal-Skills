@@ -1,15 +1,15 @@
 ---
 name: organization-and-management
-description: Use when targeting 《组织与管理》(Organization and Management) — a specialised organization-studies venue — or deciding whether a Chinese organization/management manuscript fits it. CAUTION — the most clearly identifiable journal of this exact title is published by the Taiwan Academy of Organization and Management, so confirm the intended venue before submitting. Encodes fit, framing, theory-building bar, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《组织与管理》(Organization and Management) — a specialised organization-studies venue — or deciding whether a Chinese organization/management manuscript fits it. CAUTION — the verified journal of this title is the semiannual TSSCI journal of the Taiwan Academy of Organization and Management (臺灣組織與管理學會), so confirm the intended venue before submitting. Encodes fit, framing, theory-building bar, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《组织与管理》投稿（organization-and-management）
 
 ## 期刊定位
 
-《组织与管理》是**组织研究专业取向**的学术平台，聚焦组织理论与组织行为、人力资源管理、战略与科技管理、国际企业管理等。它对**理论建构（检验、延伸或建立管理理论）+ 对管理实务的贡献**要求高，是窄口径的组织学专刊，而非综合经管刊。
+《组织与管理》是**组织与一般管理领域**的学术平台，涵盖组织理论与行为、人力资源管理、国际企业管理、策略与科技管理，也收管理研究方法的介绍、比较与探讨。它对**理论建构（检验、延伸或建立管理理论）+ 对管理实务的贡献**要求高，而非综合经管刊。
 
-**重要核验提示（诚实标注）**：以"《组织与管理》/ Organization and Management"为正式刊名、可公开核验的学术期刊，最明确的一份由**台湾组织与管理学会（Taiwan Academy of Organization and Management）**主办，**2007 年（民国九十六年）8 月创刊**，每年 **2 月与 8 月**定期发行（半年刊），并不定期出版主题专刊，接受中文或英文投稿。本 skill 未能独立核实存在一份同名的中国大陆 CSSCI 期刊；若用户所指为大陆某同名集刊/辑刊或院系内部刊物，其**主办单位、刊期、创刊年、收费与体例均待核实**，切勿据此 skill 臆断。务必先确认具体是哪一份《组织与管理》。
+**重要核验提示（诚实标注）**：以"《组织与管理》/ Organization and Management"为正式刊名、可公开核验的学术期刊，最明确的一份由**台湾组织与管理学会（Taiwan Academy of Organization and Management）**主办，**2008 年（民国九十七年）2 月发行创刊号**，2011 年（民国一百年）起收录于 TSSCI，每年 **2 月与 8 月**定期发行（半年刊），并不定期出版主题专刊，接受中文或英文投稿。本 skill 未能独立核实存在一份同名的中国大陆 CSSCI 期刊；若用户所指为大陆某同名集刊/辑刊或院系内部刊物，其**主办单位、刊期、创刊年、收费与体例均待核实**，切勿据此 skill 臆断。务必先确认具体是哪一份《组织与管理》。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -20,12 +20,13 @@ description: Use when targeting 《组织与管理》(Organization and Managemen
 - 需要把一篇通用中文管理稿改写成组织学专刊更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-05；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-27，注明“未核到”者除外；以官网最新《投稿须知》为准）
 
-- **可核验的同名刊**：台湾组织与管理学会主办，2007 年创刊，每年 2 月、8 月发行（半年刊），中英文皆收，强调理论检验/延伸/建立 + 管理实务贡献。
+- **可核验的同名刊**：台湾组织与管理学会主办，2008 年 2 月创刊（依[2009 年一期《主编的话》](https://om.taom.org.tw/download.php?dir=paper_content&filename=a5a51683d8c775392f5aaaf1b12724eb.pdf&title=editorial)，与 2026 年 8 月为第 19 卷第 2 期相合；[期刊简介](https://om.taom.org.tw/redirect.php?ID=100)写的 2007 年 8 月底发行与此不符，2026-12-27 核对），ISSN 1996-8760（投稿须知示例 DOI 含此号），期刊网站英文名标为 Journal of Organization and Management，每年 2 月、8 月发行（半年刊），中英文皆收，强调理论检验/延伸/建立 + 管理实务贡献。
 - **大陆同名期刊**：本 skill 未核到权威的主办/创刊/收费信息，**全部待核实**——请在官方渠道确认后再引用。
-- **学科边界**：组织理论与组织行为、HRM、战略与科技管理、国际企业管理等组织研究主线；综合经管/纯经济政策稿不对口。
-- **摘要字数、关键词数、参考文献体例、审稿模式、费用**：以确认后的目标刊官网稿约为准，**待核实**。
+- **学科边界**（台湾刊）：组织行为与理论、HRM、国际企业管理、策略管理、科技管理与研究方法；综合经管/纯经济政策稿不对口。
+- **台湾刊体例**：中、英文摘要各 **500 字以内**，中、英文关键词各 **5 个以内**；引注与参考文献依 **APA 第七版**；徵稿要点未写费用，**未核到**。
+- **台湾刊审稿**：总编辑初审后，由领域主编送**两位（或以上）匿名评审**，尽可能在收件后 **16 周内**回复。
 
 ## 选题偏好
 
@@ -48,15 +49,16 @@ description: Use when targeting 《组织与管理》(Organization and Managemen
 ## 路由防误投
 
 - 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《组织与管理》 作为首选。
-- 相近 profile 先比较：`nankai-business-review`（《南开管理评论》） / `nankai-economic-studies`（《南开经济研究》） / `public-administration-and-policy-review`（《公共管理与政策评论》） / `public-finance-research`（《财政研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`nankai-business-review`（《南开管理评论》） / `chinese-journal-of-management`（《管理学报》） / `management-review`（《管理评论》） / `foreign-economics-and-management`（《外国经济与管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
-- **首要步骤**：先确认用户所指的《组织与管理》究竟是哪一份（台湾组织与管理学会刊？大陆同名集刊？），再去其官网核对稿约；不要把不同同名刊的规则混用。
-- 检索“《组织与管理》 投稿须知 / 征稿简则”，以确认后的目标刊官网为准；不要沿用二手代投网站格式。
-- 核对：摘要字数与关键词数量、参考文献体例、匿名与审稿模式、基金/作者信息、收费政策、版权协议。
+- **首要步骤**：先确认用户所指的《组织与管理》究竟是哪一份（台湾组织与管理学会刊，还是大陆同名集刊），再去其官网核对稿约；不要把不同同名刊的规则混用。
+- 台湾刊官方投稿须知：<https://om.taom.org.tw/redirect.php?ID=011>，审稿程序 <https://om.taom.org.tw/redirect.php?ID=403>（2026-12-27 直读）；投稿系统 <https://www.ipress.tw/J0102>（由期刊官网“線上投稿系統”链接，2026-12-27 核对）；编辑部邮箱 org_mgt@taom.org.tw，仅供咨询。
+- 截至该日已核实：封面页及内文不得出现作者姓名，作者信息只填在系统中；已用于其他论文的数据须在投稿时主动告知。
+- 中文稿收到条件式接受函后，须交 1200–1500 字英文长摘要；英文稿须交 2000–2500 字中文长摘要。
 - 若本 skill 与最新官方要求冲突，以官方要求为准。
 
 ## 投稿前自检

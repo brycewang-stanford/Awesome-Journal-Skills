@@ -7,7 +7,7 @@ description: Use when targeting International Conference on Theory and Applicati
 
 ## Conference positioning
 
-International Conference on Theory and Applications of Satisfiability Testing (SAT) is a top computer-science conference venue for SAT solving, MaxSAT, SMT interfaces, proof complexity, encodings, and solver engineering. It rewards a satisfiability paper where solver behavior, proof, or encoding design is central. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+International Conference on Theory and Applications of Satisfiability Testing (SAT) is a top computer-science conference venue for SAT solving, MaxSAT and pseudo-Boolean optimization, QBF, SMT, model counting, proof complexity, encodings, and solver engineering. It rewards a satisfiability paper where solver behavior, proof, or encoding design is central. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,7 +16,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names SAT / International Conference on Theory and Applications of Satisfiability Testing as the target venue.
 - A manuscript in SAT solving needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, author-identification (single-blind), artifact, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
@@ -64,16 +64,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; reviewers punish overclaiming and hidden cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://satisfiability.org/SAT26/
+- Newest published call: https://satisfiability.org/SAT26/pages/cfp.html (read 2026-12-27). Series page: https://satisfiability.org/
+- **Edition status:** SAT 2026 (29th, Lisbon, July 20-23, 2026, within FLoC) has met; its paper deadline was March 10, 2026. The series page listed no SAT 2027 site on 2026-12-27, so the bullets below are **2026** rules.
+- **Review is single-blind**, with a rebuttal period.
+- **Length:** long papers 9-15 pages, short papers up to 8, tool papers up to 8, all excluding references and appendices; reviewers need not read appendices. LIPIcs LaTeX style; open-access LIPIcs proceedings under CC-BY.
+- **Content rules:** tool papers are expected to come with a public artifact and usage description. AI-generated text is prohibited except as part of the experimental setup (editing author-written text is allowed). Papers claiming to resolve a major long-standing open question, such as P vs NP, are out of scope.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: in 2026, the FLoC submission site linked from the call.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -82,7 +86,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at SAT, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle satisfiability papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper satisfies the current official template, single-blind author block, ethics, artifact, and rebuttal requirements.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -90,12 +94,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Leaderboard-only novelty with weak explanation of why the method works.
 - Unclear data contamination, missing baselines, or evaluation that cannot be reproduced.
 - Claims about safety, fairness, health, or society without matching evidence and limitations.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- Formatting, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving SAT reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses SAT's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses SAT's bar, compare against `international-conference-on-principles-and-practice-of-constraint-programming` / `international-conference-on-computer-aided-verification` / `international-conference-on-principles-of-knowledge-representation-and-reasoning` / `integration-of-constraint-programming-artificial-intelligence-and-operations-research`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

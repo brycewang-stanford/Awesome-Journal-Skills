@@ -13,16 +13,24 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-24",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
+    },
+    "conditional_statements": {
+     "note": "AAAI publication policy: AI use is only allowed if its role is documented in the manuscript",
+     "source": "https://aaai.org/aaai-publications/aaai-publication-policies-guidelines/",
+     "value": [
+      "ai_use_disclosure"
+     ]
     },
     "file_format": {
      "source": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/",
      "value": "PDF (Type 1 or TrueType fonts); source files only after acceptance"
     },
     "llm_policy": {
-     "source": "https://aaai.org/conference/aaai/aaai-27/policies-for-aaai-27-authors/",
-     "value": "LLM-generated text prohibited unless part of the experimental analysis; editing and polishing of author-written text allowed; AI systems cannot be authors or cited sources"
+     "note": "AAAI-27 author-policy page linked from the conference menu; an older, unlinked page (policies-for-aaai-27-authors) prohibited LLM-generated text outside the experimental analysis, and no withdrawal notice was found",
+     "source": "https://aaai.org/conference/aaai/aaai-27/policies-aaai-27-authors/",
+     "value": "authors may judiciously use generative AI tools in preparing manuscripts and remain fully responsible; the role of any AI system must be documented in the manuscript (AAAI publication policy); AI systems cannot be authors or cited sources"
     },
     "main_text_pages_max": {
      "note": "AAAI-27 Main Technical Track: 7 pages of non-reference content (ethical statements count inside them) within a 9-page PDF whose pages 8-9 are reserved exclusively for references",
@@ -43,15 +51,20 @@
      "value": "arXiv/preprints, non-archival workshops and research talks allowed; the submission must not point to them"
     },
     "required_statements": {
+     "note": "no statement is required inside the paper PDF; see separate_upload_statements and conditional_statements",
+     "source": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/",
+     "value": []
+    },
+    "review_mode": {
+     "source": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/",
+     "value": "double-blind"
+    },
+    "separate_upload_statements": {
      "note": "the Author Kit reproducibility checklist is mandatory at submission but uploaded SEPARATELY in its own field of the OpenReview form, not inside the paper PDF",
      "source": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/",
      "value": [
       "reproducibility_checklist"
      ]
-    },
-    "review_mode": {
-     "source": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/",
-     "value": "double-blind"
     },
     "supplement_policy": {
      "source": "https://aaai.org/conference/aaai/aaai-27/supplementary-material/",
@@ -64,7 +77,7 @@
    },
    "source_map": "AAAI-Skills/resources/official-source-map.md",
    "venue": "AAAI-27",
-   "verified": "2026-11-24"
+   "verified": "2026-12-27"
   },
   "AAMAS-Skills": {
    "aliases": [
@@ -167,13 +180,22 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-23",
-     "value": null
+     "note": "formatting guidelines: 'should be no longer than 200 words'",
+     "soft": true,
+     "source": "https://acl-org.github.io/ACLPUB/formatting.html",
+     "value": 200
     },
     "anonymized_supplement_required": {
      "note": "software and data each as a single .tgz/.zip; anonymized repositories only, no cloud-drive links",
      "source": "https://aclrollingreview.org/cfp",
      "value": true
+    },
+    "conditional_statements": {
+     "note": "when generative AI was used for writing or coding: checklist section E, details in an Acknowledgements section that holds nothing else in the anonymous submission",
+     "source": "https://aclrollingreview.org/cfp",
+     "value": [
+      "ai_use_disclosure"
+     ]
     },
     "llm_policy": {
      "source": "https://aclrollingreview.org/cfp",
@@ -191,18 +213,17 @@
     },
     "portal": {
      "source": "https://2027.aclweb.org/calls/main/",
-     "value": "OpenReview: ARR January 2027 cycle (submission January 4, 2027 AoE), then commitment to ACL 2027 (commitment date TBA)"
+     "value": "OpenReview: ARR January 2027 cycle (submission January 4, 2027, 11:59 pm AoE), then commitment to ACL 2027 by March 15, 2027 AoE"
     },
     "preprint_policy": {
      "source": "https://aclrollingreview.org/cfp",
      "value": "No anonymity period; non-anonymous preprints allowed. Choosing the binding 'no non-anonymous preprint' option (no preprint until meta-reviews) earns award eligibility and borderline priority; breaking it is a desk reject"
     },
     "required_statements": {
-     "note": "Limitations section (desk reject if missing) and the Responsible NLP checklist (filed in the submission form). AI writing/coding use is disclosed in checklist section E when it occurred; an ethics statement is encouraged, not required",
+     "note": "Limitations section after the conclusion, before the references (desk reject if missing); an ethics section is encouraged, not required",
      "source": "https://aclrollingreview.org/cfp",
      "value": [
-      "limitations",
-      "reproducibility_checklist"
+      "limitations"
      ]
     },
     "review_mode": {
@@ -210,8 +231,15 @@
      "source": "https://2027.aclweb.org/calls/main/",
      "value": "double-blind"
     },
+    "separate_upload_statements": {
+     "note": "Responsible NLP checklist: a separate OpenReview form in the author console, due within 48 hours after the submission deadline",
+     "source": "https://aclrollingreview.org/authors",
+     "value": [
+      "reproducibility_checklist"
+     ]
+    },
     "submission_fee": {
-     "note": "not stated on the official pages as of 2026-11-23; ACL 2027 registration fees not yet published",
+     "note": "not stated on the official pages as of 2026-12-27; ACL 2027 registration fees not yet published",
      "value": null
     },
     "supplement_policy": {
@@ -225,76 +253,81 @@
    },
    "source_map": "ACL-Skills/resources/official-source-map.md",
    "venue": "ACL 2027 (via ACL Rolling Review)",
-   "verified": "2026-11-23"
+   "verified": "2026-12-27"
   },
   "ACM-CCS-Skills": {
    "aliases": [
-    "ACM CCS 2026",
+    "ACM CCS 2027",
     "ACM-CCS-Skills",
     "acm-ccs-skills",
     "acm-ccs",
     "ACM CCS"
    ],
    "rules": {
+    "anonymized_supplement_required": {
+     "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
+     "value": true
+    },
     "apc": {
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
-     "value": "ACM open access: no APC for ACM Open institutions; otherwise USD 250 ACM/SIG members / 350 non-members (2026 subsidized rate)"
+     "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
+     "value": "ACM open access: authors outside ACM Open institutions may need to pay an APC unless they qualify for a waiver; the 2027 amount is not published yet"
     },
     "conditional_statements": {
-     "note": "'Ethical Considerations' appendix for papers with potential ethical concerns; generative-AI use disclosed (minor editing in Acknowledgements, substantive use in a 'Generative AI Usage' section)",
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
+     "note": "'Ethical Considerations' appendix for papers that raise ethical concerns; AI use that bears on the research conclusions is described in the methods section, while AI help with writing needs no disclosure",
+     "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
      "value": [
       "ethics_approval",
       "ai_use_disclosure"
      ]
     },
     "data_code_policy": {
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
-     "value": "Open Science policy: artifacts shared via anonymous URLs in the paper and on HotCRP, available within 3 days of submission; unshared artifacts justified; optional post-acceptance artifact evaluation with ACM badges"
+     "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
+     "value": "Open Science policy: anonymous artifact URL in the paper and on HotCRP by the full-paper deadline, content uploaded within 3 days and unchanged afterwards; withheld artifacts justified; optional post-acceptance artifact evaluation"
     },
     "file_format": {
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
+     "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
      "value": "PDF"
     },
     "llm_policy": {
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
-     "value": "ACM authorship policy: AI cannot be an author; all generative-AI use disclosed; hallucinated citations or fabricated results may be desk rejected; prompt injection forbidden"
+     "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
+     "value": "AI help with writing needs no disclosure; AI use bearing on the research conclusions is described in the methods section; AI cannot be an author; fabricated references, data or results and prompt injection may be desk rejected"
     },
     "main_text_pages_max": {
-     "note": "CCS 2026 (latest published call; CCS 2027 call not out as of 2026-11-24): 12 pages of sigconf body, excluding bibliography, well-marked appendices (Open Science, Ethical Considerations, Generative AI Usage) and supplementary material",
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
+     "note": "CCS 2027 submission: 12 pages of sigconf body, excluding bibliography, well-marked appendices (Open Science, Ethical Considerations) and supplementary material; the final version of an accepted paper is capped at 15 pages in total, everything included",
+     "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
      "value": 12
     },
     "page_limit_includes_references": {
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
+     "note": "submission only; the 15-page cap on the final version includes bibliography and appendices",
+     "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
      "value": false
     },
     "portal": {
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
-     "value": "HotCRP, one site per cycle (ccs2026a / ccs2026b.hotcrp.com)"
+     "source": "https://ccs2027a.hotcrp.com/",
+     "value": "HotCRP, one site per cycle; the first-cycle site ccs2027a.hotcrp.com exists but was closed on 2026-12-27, and the call gives no link yet"
     },
     "required_statements": {
-     "note": "every paper needs an appendix titled 'Open Science' after the body and bibliography listing artifact locations or stating there are none; it is not one of preflight's statement types, so check it by hand",
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
+     "note": "every paper needs an appendix titled 'Open Science' after the body and bibliography listing artifacts and access, or stating none is needed; it is not one of preflight's statement types, so check it by hand",
+     "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
      "value": []
     },
     "review_mode": {
-     "note": "third-person self-citation; no funding acknowledgements or deanonymizing repositories",
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
+     "note": "third-person self-citation; supplementary material and artifacts must be anonymous too",
+     "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
      "value": "double-blind"
     },
     "supplement_policy": {
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
-     "value": "appendices and supplementary material allowed after the bibliography; reviewers are not required to read them"
+     "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
+     "value": "appendices and supplementary material allowed outside the 12 pages; reviewers are not required to read them; HotCRP supplements cannot be updated after the full-paper deadline"
     },
     "template": {
-     "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
-     "value": "unaltered ACM sigconf two-column LaTeX template (sample-ccs2026.tex); CCS concepts, keywords and rights block retained"
+     "source": "https://github.com/ACM-CCS-2027/CfP",
+     "value": "unaltered ACM sigconf two-column format (CCS 2027 sample: sample-ccs27.tex, anonymous option on); CCS concepts, keywords, ACM reference format and rights information retained"
     }
    },
    "source_map": "ACM-CCS-Skills/resources/official-source-map.md",
-   "venue": "ACM CCS 2026",
-   "verified": "2026-11-24"
+   "venue": "ACM CCS 2027",
+   "verified": "2026-12-27"
   },
   "ACM-MM-Skills": {
    "aliases": [
@@ -3300,12 +3333,12 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-24",
+     "note": "not stated on the official CIKM 2026 pages; CIKM 2027 rules not published yet as of 2026-12-27",
      "value": null
     },
     "apc": {
      "source": "https://cikm2026.diag.uniroma1.it/policies-and-information/",
-     "value": "ACM Open Access from 2026: none for ACM Open institutions; otherwise APC unless waived (2026 subsidy USD 250 ACM/SIG member, 350 non-member)"
+     "value": "ACM Open Access from 2026: none for ACM Open institutions; otherwise APC unless waived (subsidy USD 250 ACM/SIG member, 350 non-member, only for conferences scheduled for 2026)"
     },
     "data_code_policy": {
      "source": "https://cikm2026.diag.uniroma1.it/full-research-papers/",
@@ -3316,7 +3349,7 @@
      "value": "ACM policy on AI use; mandatory GenAI Usage Disclosure covering research, code, data and writing; reviewers may not use AI to create reviews"
     },
     "main_text_pages_max": {
-     "note": "CIKM 2026 Full Research track (latest published edition; CIKM 2027 call not out), figures, tables and appendices included, plus up to 2 reference-only pages; Applied 7, Short/Resource/Demo 4 (GenAI disclosure and references unlimited)",
+     "note": "CIKM 2026 Full Research track (last published rules; the CIKM 2027 limit is not published yet as of 2026-12-27), figures, tables and appendices included, plus up to 2 reference-only pages; Applied 7, Short/Resource/Demo 4 (GenAI disclosure and references unlimited)",
      "source": "https://cikm2026.diag.uniroma1.it/full-research-papers/",
      "value": 10
     },
@@ -3351,7 +3384,7 @@
    },
    "source_map": "CIKM-Skills/resources/official-source-map.md",
    "venue": "CIKM 2026",
-   "verified": "2026-11-24"
+   "verified": "2026-12-27"
   },
   "COLM-Skills": {
    "aliases": [
@@ -3440,14 +3473,22 @@
     "colt"
    ],
    "rules": {
+    "conditional_statements": {
+     "note": "COLT 2027: authors are asked to declare any LLM use in an 'AI usage' section (purpose, ideas or proofs supplied, model, how prompted); AI statements do not count toward the 12 pages",
+     "source": "https://learningtheory.org/colt2027/cfp.html",
+     "value": [
+      "ai_use_disclosure"
+     ]
+    },
     "file_format": {
      "note": "COLT 2027",
      "source": "https://learningtheory.org/colt2027/cfp.html",
      "value": "single PDF containing the whole manuscript (main body, references, appendices)"
     },
     "llm_policy": {
-     "note": "COLT 2027 LLM policy reads 'Coming soon' as of 2026-11-23; COLT 2026 allowed author LLM use with responsibility for correctness",
-     "value": null
+     "note": "COLT 2027 call as revised 2026-12-22; reviewers may use only privacy-compliant LLMs",
+     "source": "https://learningtheory.org/colt2027/cfp.html",
+     "value": "LLMs allowed for writing, mathematics and general research; authors responsible for quality; any use to be declared in an 'AI usage' section stating purpose, ideas or proofs supplied, model and prompting; extent of use does not affect acceptance"
     },
     "main_text_pages_max": {
      "note": "COLT 2027: PMLR-formatted main body; references and special sections such as an Ethics or AI statement excluded; appendices unlimited",
@@ -3460,16 +3501,16 @@
      "value": false
     },
     "portal": {
-     "note": "not stated for COLT 2027 as of 2026-11-23 (submission instructions 'coming soon'); COLT 2025 and 2026 used Microsoft CMT",
+     "note": "not published yet for COLT 2027 as of 2026-12-27 (submission instructions 'coming soon'); COLT 2025 and 2026 used Microsoft CMT",
      "value": null
     },
     "preprint_policy": {
-     "note": "COLT 2027 dual-submission policy; the call does not address arXiv posting",
+     "note": "COLT 2027 dual-submission policy; STOC's own call does not allow simultaneous submission; the COLT call does not address arXiv posting",
      "source": "https://learningtheory.org/colt2027/cfp.html",
-     "value": "no parallel submission to proceedings conferences or journals; no journal submission while under COLT review"
+     "value": "no parallel submission to proceedings conferences or journals, except that duly improved papers under submission to STOC 2027 are allowed and are removed from COLT review if STOC accepts them; no journal submission while under COLT review"
     },
     "required_statements": {
-     "note": "COLT 2027 call names no mandatory statement; Ethics/AI statements are excluded from the page count if present",
+     "note": "COLT 2027 names no statement required of every paper; see conditional_statements for LLM use",
      "source": "https://learningtheory.org/colt2027/cfp.html",
      "value": []
     },
@@ -3479,7 +3520,7 @@
      "value": "double-blind"
     },
     "submission_fee": {
-     "note": "not stated on the official pages as of 2026-11-23",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "supplement_policy": {
@@ -3488,14 +3529,14 @@
      "value": "no separate supplement: proofs and details go in unlimited appendices inside the same PDF; judged primarily on the main paper"
     },
     "template": {
-     "note": "the COLT 2027 call still links the 2026 style-file archive; check for a 2027 package",
+     "note": "the COLT 2027 style files are listed as [coming soon] on 2026-12-27; use the 2027 files once posted",
      "source": "https://learningtheory.org/colt2027/cfp.html",
      "value": "COLT/PMLR LaTeX style with the [anon] option for submission"
     }
    },
    "source_map": "COLT-Skills/resources/official-source-map.md",
    "venue": "COLT",
-   "verified": "2026-11-23"
+   "verified": "2026-12-27"
   },
   "CSCW-Skills": {
    "aliases": [
@@ -3811,8 +3852,9 @@
      "value": "Chinese or English manuscripts accepted; accepted English papers are translated by the journal at no charge"
     },
     "llm_policy": {
-     "note": "not stated on the official pages as of 2026-11-24",
-     "value": null
+     "note": "notice of 2026-03-26; no list of prohibited uses for authors, and the time and channel of submission are not stated",
+     "source": "https://nsd.pku.edu.cn/xzyj/cbw/jjxjk/xwsd/55aaa464e55a4b81861534f0cf0ddbd8.htm",
+     "value": "authors must truthfully disclose AI use on the journal's form (whether used, role, stages); use is not in itself a ground for acceptance or rejection; the form is shown to editors and referees but not published"
     },
     "main_text_chars_max": {
      "note": "稿件全文字数一般不超过15000字 — guidance wording (一般/尽量), whole manuscript",
@@ -3847,6 +3889,13 @@
      "source": "https://nsd.pku.edu.cn/xzyj/cbw/jjxjk/zxtgsgx/534920.htm",
      "value": "double-blind"
     },
+    "separate_upload_statements": {
+     "note": "AI工具使用情况说明表 (2026-03-26), a separate form with a 从未使用 option; shown to editors and referees, not published. The page does not say when or how to hand it in",
+     "source": "https://nsd.pku.edu.cn/xzyj/cbw/jjxjk/xwsd/55aaa464e55a4b81861534f0cf0ddbd8.htm",
+     "value": [
+      "ai_use_disclosure"
+     ]
+    },
     "submission_fee": {
      "source": "https://nsd.pku.edu.cn/xzyj/cbw/jjxjk/tgzg/532681.htm",
      "value": "CNY 200 submission fee + CNY 1000 review fee once the paper passes the initial screen (both non-refundable) when any author is not a current student; waived if all authors are students (since 2023-10-17)"
@@ -3854,7 +3903,7 @@
    },
    "source_map": "China-Economic-Quarterly-Skills/resources/official-source-map.md",
    "venue": "经济学(季刊) (China Economic Quarterly)",
-   "verified": "2026-11-24"
+   "verified": "2026-12-27"
   },
   "China-Industrial-Economics-Skills": {
    "aliases": [
@@ -3988,13 +4037,13 @@
     },
     "conditional_statements": {
      "note": "only if generative AI was used: a signed statement on the journal's template at submission (keep it out of the anonymous body), and AI output marked in the text. Authors who will not release data/code must also upload reasons and proof at submission",
-     "source": "https://zgncjj.ajcass.com/detail?id=159496&channelId=12830",
+     "source": "https://zgncjj.ajcass.com/#/detail?id=159496&channelId=12830",
      "value": [
       "ai_use_disclosure"
      ]
     },
     "data_code_policy": {
-     "source": "https://zgncjj.ajcass.com/detail?id=159312&channelId=12830",
+     "source": "https://zgncjj.ajcass.com/#/detail?id=159312&channelId=12830",
      "value": "For submissions since 2024-01-10, authors must accept the reproducibility and openness terms before review starts. Upload processed data, commented code, output logs, result screenshots, derivations and appendices when the editorial office asks; released on the journal site and WeChat after acceptance. Refusal needs reasons and proof uploaded at submission."
     },
     "jel_codes_required": {
@@ -4011,7 +4060,7 @@
      "value": true
     },
     "llm_policy": {
-     "source": "https://zgncjj.ajcass.com/detail?id=159496&channelId=12830",
+     "source": "https://zgncjj.ajcass.com/#/detail?id=159496&channelId=12830",
      "value": "AI may not be an author or generate core content (structure, main ideas, introduction, theory, conclusions), nor be used to rewrite sources to evade similarity checks. Allowed: keyword suggestions, literature search, language polishing and translation, data preprocessing, coding, brainstorming. Use must be disclosed in writing at submission."
     },
     "main_text_chars_max": {
@@ -4019,7 +4068,7 @@
      "value": null
     },
     "portal": {
-     "source": "https://zgncjj.ajcass.com/detail?id=159314&channelId=12830",
+     "source": "https://zgncjj.ajcass.com/#/detail?id=159314&channelId=12830",
      "value": "https://zgncjj.ajcass.com/Admin/user/login (the only submission channel; www.zgncjj.cn is a fake site)"
     },
     "preprint_policy": {
@@ -4039,7 +4088,7 @@
     },
     "review_mode": {
      "note": "双向匿名审稿制度. The manuscript's first page carries titles, author names, affiliations, contacts and funding; that information must not appear in the body",
-     "source": "https://zgncjj.ajcass.com/detail?id=159219&channelId=12850",
+     "source": "https://zgncjj.ajcass.com/#/detail?id=159219&channelId=12850",
      "value": "double-blind"
     },
     "significance_stars": {
@@ -4048,7 +4097,7 @@
      "value": "allowed"
     },
     "submission_fee": {
-     "source": "https://zgncjj.ajcass.com/detail?id=159219&channelId=12850",
+     "source": "https://zgncjj.ajcass.com/#/detail?id=159219&channelId=12850",
      "value": "none: no review fee and no page charge at any stage"
     },
     "template": {
@@ -4175,8 +4224,9 @@
      ]
     },
     "data_code_policy": {
-     "note": "not stated on the official pages read 2026-12-27",
-     "value": null
+     "note": "数据政策 dated 2025-04-16, read live 2026-12-27; it covers data only and says nothing about code",
+     "source": "https://www.zgglkx.com/CN/column/column14.shtml",
+     "value": "At submission: every manuscript carries a 数据可用性声明 after the main text and before the references, including papers with no data. At acceptance: deposit the associated data in Science Data Bank (ScienceDB) and give the CSTR/DOI and access link in the statement (in the body text only where the data are described). Data directly supporting the conclusions must be shared; embargo or access on request is possible; ethical, sensitive or confidential data are excepted with the reason stated."
     },
     "jel_codes_required": {
      "note": "not mentioned; the guide requires a 中图分类号 instead",
@@ -4214,10 +4264,11 @@
      "value": "numbered in order of appearance (顺序编码制) with [J]/[M]/[C]/[D] type codes, English punctuation, first three authors then 等/et al; the samples add an English version after each Chinese reference"
     },
     "required_statements": {
-     "note": "also required: 中图分类号, English title/abstract/keywords, corresponding author's bio and contact details",
-     "source": "https://www.zgglkx.com/CN/column/column6.shtml",
+     "note": "所有投稿论文均须包含《数据可用性声明》, after the main text and before the references, even when the paper has no data (数据政策, 2025-04-16). Keywords come from the 投稿指南, which also requires 中图分类号, English title/abstract/keywords, corresponding author's bio and contact details",
+     "source": "https://www.zgglkx.com/CN/column/column14.shtml",
      "value": [
-      "keywords"
+      "keywords",
+      "data_availability"
      ]
     },
     "review_mode": {
@@ -5594,12 +5645,16 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-24",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "anonymized_supplement_required": {
      "source": "http://aclrollingreview.org/cfp",
      "value": true
+    },
+    "apc": {
+     "source": "https://2027.eacl.org/registration/",
+     "value": "none for publication (ACL Anthology, open access); a presented paper needs a conference registration plus a paper presentation fee (US$200 in person / US$100 virtual for 1-2 papers), registered by January 11, 2027 AoE for main-conference papers"
     },
     "conditional_statements": {
      "note": "AI writing/coding assistance beyond proofreading and predictive typing must be disclosed in the Responsible NLP checklist, with details in the Acknowledgements",
@@ -5623,7 +5678,7 @@
     },
     "portal": {
      "source": "https://2027.eacl.org/calls/papers/",
-     "value": "OpenReview: ARR August 2026 cycle for review, then commitment to EACL 2027"
+     "value": "OpenReview: ARR for review (August 2026 was the last eligible cycle; papers with full reviews from earlier cycles could also commit), then commitment to EACL 2027 by October 11, 2026 (closed)"
     },
     "preprint_policy": {
      "source": "http://aclrollingreview.org/cfp",
@@ -5653,7 +5708,7 @@
    },
    "source_map": "EACL-Skills/resources/official-source-map.md",
    "venue": "EACL 2027",
-   "verified": "2026-11-24"
+   "verified": "2026-12-27"
   },
   "ECAI-Skills": {
    "aliases": [
@@ -5664,63 +5719,93 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "IJCAI-ECAI 2026 states none; ECAI 2025 asked for an abstract of around 100-300 words (not a hard cap)",
-     "value": null
+     "note": "ECAI 2027: the registered abstract should normally be around 100-300 words, plain text; placeholders not permitted",
+     "soft": true,
+     "source": "https://ecai2027.org/calls/main-track.html",
+     "value": 300
+    },
+    "anonymized_supplement_required": {
+     "note": "supplement is optional, but must be anonymised if supplied (ECAI 2027 main track)",
+     "source": "https://ecai2027.org/calls/main-track.html",
+     "value": true
+    },
+    "conditional_statements": {
+     "note": "only when generative AI is part of the research methodology or experimental analysis (ECAI 2027)",
+     "source": "https://ecai2027.org/calls/main-track.html",
+     "value": [
+      "ai_use_disclosure"
+     ]
+    },
+    "file_format": {
+     "note": "ECAI 2027",
+     "source": "https://ecai2027.org/calls/main-track.html",
+     "value": "PDF, self-contained"
     },
     "keywords_max": {
-     "note": "content-area keywords chosen in the submission system at abstract time (IJCAI-ECAI 2026)",
-     "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
-     "value": 3
+     "note": "not published yet for ECAI 2027",
+     "value": null
+    },
+    "keywords_required": {
+     "note": "entered in the submission system with the abstract by April 26, 2027 AoE; no maximum published",
+     "source": "https://ecai2027.org/calls/main-track.html",
+     "value": true
+    },
+    "language": {
+     "note": "ECAI 2027",
+     "source": "https://ecai2027.org/calls/main-track.html",
+     "value": "English"
     },
     "llm_policy": {
-     "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
-     "value": "LLMs cannot be authors; authors fully responsible; LLM-generated text used as methodology must be documented in the paper"
+     "note": "ECAI 2027",
+     "source": "https://ecai2027.org/calls/main-track.html",
+     "value": "generative AI cannot be an author; authors fully responsible; use that is part of the research method or experimental analysis must be documented in the paper"
     },
     "main_text_pages_max": {
-     "note": "IJCAI-ECAI 2026 rules (latest published edition; the ECAI 2027 call is 'Coming soon' as of 2026-11-23). Body incl. figures/tables; the last standalone call (ECAI 2025) also capped the body at 7",
-     "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
+     "note": "ECAI 2027 main track (PAIS 2027 has the same limit); overlength papers may be rejected without review",
+     "source": "https://ecai2027.org/calls/main-track.html",
      "value": 7
     },
     "page_limit_includes_references": {
-     "note": "IJCAI-ECAI 2026: up to 2 extra pages of references (9 total); ECAI 2025 standalone allowed at most 1",
-     "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
+     "note": "ECAI 2027: up to 2 additional pages for references and, if needed, an ethics statement (9 pages in total)",
+     "source": "https://ecai2027.org/calls/main-track.html",
      "value": false
     },
     "portal": {
-     "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
-     "value": "chairingtool (IJCAI-ECAI 2026); ECAI 2025 used EasyChair"
+     "note": "ECAI 2027 main-track submission site not published yet; it opens February 14, 2027. PAIS 2027 links chairingtool",
+     "value": null
     },
     "preprint_policy": {
-     "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
-     "value": "non-anonymous preprints and non-archival venues allowed; the submission itself must be anonymized"
+     "note": "ECAI 2027",
+     "source": "https://ecai2027.org/calls/main-track.html",
+     "value": "non-anonymous preprints allowed; the submission must be anonymised; promoting it in ways intended to reveal its identity to reviewers results in desk rejection"
     },
     "required_statements": {
-     "note": "ethics statement optional (recommended for sensitive data/tasks); resubmission information is a declaration in the submission form, not a paper section",
-     "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
+     "note": "ECAI 2027: ethics statement optional; a paper rejected elsewhere in the previous 12 months needs a separate anonymised resubmission PDF; keywords are entered in the submission system with the abstract",
+     "source": "https://ecai2027.org/calls/main-track.html",
      "value": []
     },
     "review_mode": {
-     "note": "IJCAI-ECAI 2026; no acknowledgements at submission",
-     "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
+     "note": "ECAI 2027 main track, two phases; PAIS 2027 is single-blind",
+     "source": "https://ecai2027.org/calls/main-track.html",
      "value": "double-blind"
     },
     "submission_fee": {
-     "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
-     "value": "USD 100 per submission, waived for primary papers (no author on any other submission) — IJCAI-ECAI 2026 only"
+     "note": "the ECAI 2027 call mentions none; not stated as of 2026-12-27",
+     "value": null
     },
     "supplement_policy": {
-     "note": "IJCAI-ECAI 2026; ECAI 2025 also 50MB and forbade links to web supplements",
-     "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
-     "value": "up to 50MB, PDF or ZIP, anonymized, due with the full paper"
+     "note": "ECAI 2027",
+     "source": "https://ecai2027.org/calls/main-track.html",
+     "value": "optional, up to 50 MB, anonymised; read at reviewers' discretion; no links that supply extra submission material"
     },
     "template": {
-     "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
-     "value": "IJCAI author kit (LaTeX styles and Word template) for IJCAI-ECAI 2026; standalone ECAI 2025 used the ECAI LaTeX template (ecai.cls, doubleblind option)"
+     "source": "https://ecai2027.org/calls/main-track.html",
+     "value": "ECAI 2027 LaTeX template, double-blind option; files not published yet on 2026-12-27"
     }
    },
    "source_map": "ECAI-Skills/resources/official-source-map.md",
    "venue": "ECAI",
-   "verified": "2026-11-23"
+   "verified": "2026-12-27"
   },
   "ECCV-Skills": {
    "aliases": [
@@ -6346,15 +6431,15 @@
     "abstract_chars_max": {
      "note": "中文内容提要「一般约300个汉字符」——official typical length, not a stated hard cap; the separate English Summary is ~4400 characters incl. spaces",
      "soft": true,
-     "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+     "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
      "value": 300
     },
     "data_code_policy": {
-     "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+     "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
      "value": "Since 2025 issue 1: after the acceptance-to-publish notice, authors submit appendix, data files and code that generate the published tables/figures (plus any rights-restriction statement); published on the journal site, WeChat and CNKI. Not required at initial submission."
     },
     "file_format": {
-     "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+     "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
      "value": "DOC or DOCX"
     },
     "jel_codes_required": {
@@ -6371,11 +6456,11 @@
     },
     "keywords_required": {
      "note": "中英文关键词 listed among required manuscript parts; no count stated (template shows 4)",
-     "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+     "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
      "value": true
     },
     "language": {
-     "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+     "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
      "value": "Chinese (original work written in Chinese, with English Summary)"
     },
     "main_text_chars_max": {
@@ -6383,23 +6468,23 @@
      "value": null
     },
     "portal": {
-     "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+     "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
      "value": "https://erj.ajcass.com/Admin/user/login (the only official submission system)"
     },
     "reference_style": {
-     "source": "https://erj.ajcass.com/detail?id=158632&channelId=12816",
+     "source": "https://erj.ajcass.com/#/detail?id=158632&channelId=12816",
      "value": "author-year in-text (作者，年份，页码); end list Chinese first then foreign, by pinyin/alphabet; e.g. 张三，1989：《论市场》，《经济研究》第8期。"
     },
     "required_statements": {
      "note": "author names/order/affiliations/funding go on a separate page (≤5 authors, ≤2 affiliations and ≤2 grants each); English Summary (~4400 chars, five elements) plus its Chinese mirror is also required",
-     "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+     "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
      "value": [
       "keywords"
      ]
     },
     "review_mode": {
      "note": "manuscript must be fully anonymised (incl. file properties) and is reviewed by anonymous referees; the site says 匿名审稿 without the word 双向",
-     "source": "https://erj.ajcass.com/detail?id=157467&channelId=11782",
+     "source": "https://erj.ajcass.com/#/detail?id=157467&channelId=11782",
      "value": "double-blind"
     },
     "submission_fee": {
@@ -8354,61 +8439,65 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-23",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
+    "conditional_statements": {
+     "note": "only if the paper contains AI-generated content (IEEE policy linked from the ICCV 2027 call); keep the wording anonymous and confirm placement in the 2027 Author Guidelines",
+     "source": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/",
+     "value": [
+      "ai_use_disclosure"
+     ]
+    },
     "llm_policy": {
-     "note": "ICCV 2025",
-     "source": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
-     "value": "authors may use any tools but are responsible for the content; citations of non-existent material lead to rejection, possibly without review; no disclosure statement required"
+     "note": "ICCV-specific author rule for 2027 not published yet; ICCV 2025 allowed any tools, held authors responsible, and rejected papers citing non-existent material. The 2027 call bars reviewers and chairs from uploading submissions to services that save or train on them, and says the conference will use LLMs in selected parts of reviewing",
+     "source": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/",
+     "value": "ICCV 2027 call links the IEEE submission policies: AI-generated text, figures, images or code must be disclosed in the acknowledgments (system, sections, level of use); editing and grammar help is exempt but disclosure is recommended"
     },
     "main_text_pages_max": {
-     "note": "ICCV 2025 rules (latest published edition; no ICCV 2027 CFP as of 2026-11-23). Eight pages including figures and tables; over-length papers rejected without review",
-     "source": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
-     "value": 8
+     "note": "ICCV 2027 page limit not published yet (Author Guidelines 'not yet available' on 2026-12-27). ICCV 2025 allowed eight pages including figures and tables, excluding references, and rejected longer papers without review",
+     "value": null
     },
     "page_limit_includes_references": {
-     "note": "additional pages containing only cited references are allowed (ICCV 2025)",
-     "source": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
-     "value": false
+     "note": "not published yet for ICCV 2027; ICCV 2025 allowed extra pages containing only cited references",
+     "value": null
     },
     "portal": {
-     "note": "ICCV 2025 group thecvf.com/ICCV/2025/Conference; the 2027 group is not yet announced",
-     "source": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
-     "value": "OpenReview"
+     "note": "ICCV 2027",
+     "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers",
+     "value": "OpenReview, group thecvf.com/ICCV/2027/Conference; enrollment March 4, paper March 11, supplement March 18, 2027 (all AoE)"
     },
     "preprint_policy": {
-     "note": "ICCV 2025",
+     "note": "ICCV 2025 rule; the ICCV 2027 wording is not published yet",
      "source": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
-     "value": "arXiv/technical-report posting allowed and not an anonymity violation; no media discussion until acceptance"
+     "value": "ICCV 2025: arXiv/technical-report posting allowed and not an anonymity violation; no media discussion until acceptance"
     },
     "required_statements": {
-     "note": "no mandatory statement at submission in ICCV 2025; authors are invited (not required) to discuss negative societal impact",
-     "source": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
-     "value": []
+     "note": "not published yet for ICCV 2027; ICCV 2025 listed none for the manuscript",
+     "value": null
     },
     "review_mode": {
-     "note": "ICCV 2025",
+     "note": "ICCV 2025 rule (last published guidelines); the ICCV 2027 call does not restate it",
      "source": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
      "value": "double-blind"
     },
     "submission_fee": {
-     "note": "not stated on the official pages as of 2026-11-23",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "supplement_policy": {
-     "note": "ICCV 2025",
-     "source": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
-     "value": "optional; due with the paper; reviewers encouraged but not obliged to read it; code encouraged, not required; do not cite a public codebase"
+     "note": "ICCV 2025 made it optional, with reviewers encouraged but not obliged to read it, and barred citing a public codebase",
+     "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers",
+     "value": "ICCV 2027: separate deadline March 18, 2027 AoE, one week after the paper; size, format and content rules not published yet"
     },
     "template": {
-     "source": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
-     "value": "ICCV 2025 Author Kit (LaTeX, ICCV style); papers not on the template are rejected without review"
+     "note": "ICCV 2027 author kit not published yet; do not submit on the ICCV 2025 kit",
+     "value": null
     }
    },
    "source_map": "ICCV-Skills/resources/official-source-map.md",
    "venue": "ICCV",
-   "verified": "2026-11-23"
+   "verified": "2026-12-27"
   },
   "ICDE-Skills": {
    "aliases": [
@@ -8684,7 +8773,7 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-23 (camera-ready guidance: one paragraph, ideally 4-6 sentences)",
+     "note": "not stated on the official pages as of 2026-12-27 (camera-ready guidance: one paragraph, ideally 4-6 sentences)",
      "value": null
     },
     "anonymized_supplement_required": {
@@ -8721,7 +8810,7 @@
      "value": "arXiv/preprints and talks allowed; do not advertise as an ICML submission during review; submission must not refer to a non-anonymous version"
     },
     "required_statements": {
-     "note": "impact statement and AI Disclosure Statement required in all ICML 2027 submissions; lay summary and financial conflict disclosure are camera-ready only",
+     "note": "AI Disclosure Statement required in all ICML 2027 submissions; impact statement required in all except position papers; lay summary and financial conflict disclosure are camera-ready only",
      "source": "https://icml.cc/Conferences/2027/CallForPapers",
      "value": [
       "broader_impact",
@@ -8731,6 +8820,10 @@
     "review_mode": {
      "source": "https://icml.cc/Conferences/2027/CallForPapers",
      "value": "double-blind"
+    },
+    "submission_fee": {
+     "source": "https://icml.cc/Conferences/2027/CallForPapers",
+     "value": "US$20 per paper via OpenReview, due January 28, 2027 (AoE), after the full-paper deadline; unpaid without a granted waiver = desk reject; nonrefundable; waived if all authors are at institutions in low-income economies, US$10 if all are in low-income or lower-middle-income economies"
     },
     "supplement_policy": {
      "source": "https://icml.cc/Conferences/2027/AuthorInstructions",
@@ -8743,7 +8836,7 @@
    },
    "source_map": "ICML-Skills/resources/official-source-map.md",
    "venue": "ICML 2027",
-   "verified": "2026-11-23"
+   "verified": "2026-12-27"
   },
   "ICRA-Skills": {
    "aliases": [
@@ -8823,7 +8916,7 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-24",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "anonymized_supplement_required": {
@@ -8885,7 +8978,7 @@
    },
    "source_map": "ICSE-Skills/resources/official-source-map.md",
    "venue": "ICSE 2028 Research Track",
-   "verified": "2026-11-24"
+   "verified": "2026-12-27"
   },
   "ICSME-Skills": {
    "aliases": [
@@ -9048,12 +9141,21 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-23",
-     "value": null
+     "note": "Author Kit instructions (ijcai27.tex): 'should be no more than 200 words long'; the CFP gives no number",
+     "soft": true,
+     "source": "https://www.ijcai.org/authors_kit",
+     "value": 200
     },
     "anonymized_supplement_required": {
      "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
      "value": true
+    },
+    "conditional_statements": {
+     "note": "Use of AI statement when AI tools did more than polish text (proofs, code, experiments, analysis); anonymous, in the body or on the reference pages, kept in the camera-ready",
+     "source": "https://ijcai.org/generative_ai_policy/",
+     "value": [
+      "ai_use_disclosure"
+     ]
     },
     "data_code_policy": {
      "source": "https://2027.ijcai.org/reproducibility/",
@@ -9061,7 +9163,7 @@
     },
     "file_format": {
      "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
-     "value": "PDF in IJCAI 2027 style"
+     "value": "PDF in IJCAI 2027 style, with line numbers enabled for review"
     },
     "keywords_max": {
      "note": "content-area keywords chosen in the submission form, not printed in the paper",
@@ -9070,7 +9172,7 @@
     },
     "llm_policy": {
      "source": "https://ijcai.org/generative_ai_policy/",
-     "value": "AI cannot be an author; LLMs may only polish the authors' own text; LLM outputs used in the method or experiments must be labelled and described; prompt injection forbidden"
+     "value": "AI cannot be an author; AI may only polish the authors' own text, never generate the initial text; AI-assisted results, code or analysis must be labelled in place and described in a Use of AI statement; prompt injection forbidden"
     },
     "main_text_pages_max": {
      "note": "IJCAI 2027 main track: 7 body pages incl. figures/tables, plus up to 2 reference pages (9 total); overlength rejected without review",
@@ -9078,20 +9180,20 @@
      "value": 7
     },
     "page_limit_includes_references": {
-     "note": "references get up to 2 extra pages; optional ethics statement may also sit there",
+     "note": "references get up to 2 extra pages; the optional ethics statement and the Use of AI statement may also sit there",
      "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
      "value": false
     },
     "portal": {
-     "note": "IJCAI 2027 submission site listed as TBA as of 2026-11-23",
-     "value": null
+     "source": "https://2027.ijcai.org/ijcai-2027-submission-process/",
+     "value": "ChairingTool, separate link per track (Main Track: chairingtool.com/conferences/ijcai27/main-track); abstract January 4, 2027, author information and full paper January 11, 2027, 23:59 AoE"
     },
     "preprint_policy": {
      "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
      "value": "Non-anonymous preprints do not cause rejection; the submission itself must stay anonymous"
     },
     "required_statements": {
-     "note": "IJCAI 2027: no in-paper statement is required (ethics statement optional; acknowledgements and contribution statements forbidden in the review version); whether the reproducibility checklist is filed at submission is contradictory across official pages as of 2026-11-23",
+     "note": "IJCAI 2027: no statement is required of every paper (ethics statement optional; acknowledgements and contribution statements forbidden in the review version; the Use of AI statement is conditional); whether the reproducibility checklist is filed at submission is contradictory across official pages as of 2026-12-27",
      "value": null
     },
     "review_mode": {
@@ -9100,7 +9202,7 @@
     },
     "submission_fee": {
      "source": "https://2027.ijcai.org/primary-paper-initiative/",
-     "value": "USD 100 per main/special-track submission that is not a primary paper; waived for primary papers"
+     "value": "USD 100 per main/special-track submission that is not a primary paper; waived for primary papers (no author on any other IJCAI 2027 submission), so two papers sharing an author both pay"
     },
     "supplement_policy": {
      "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
@@ -9113,7 +9215,7 @@
    },
    "source_map": "IJCAI-Skills/resources/official-source-map.md",
    "venue": "IJCAI 2027",
-   "verified": "2026-11-23"
+   "verified": "2026-12-27"
   },
   "IMC-Skills": {
    "aliases": [
@@ -9498,23 +9600,34 @@
    ],
    "rules": {
     "abstract_chars_max": {
-     "note": "not stated on the Interspeech 2027 pages as of 2026-11-24 (Interspeech 2026: at most 1,000 characters)",
-     "value": null
+     "note": "at most 1,000 characters (English text; count by hand); no citations; identical in the PDF and the submission form",
+     "source": "https://interspeech2027.org/for_authors/Interspeech27_Paper_Kit.zip",
+     "value": 1000
+    },
+    "anonymized_supplement_required": {
+     "source": "https://interspeech2027.org/for_authors/prepare-a-submission/",
+     "value": true
     },
     "apc": {
-     "source": "https://www.isca-archive.org/",
-     "value": "none: open-access ISCA Archive; cost model is registration"
+     "note": "absence of a charge is inferred from the pages' silence; 2027 registration fees not yet published",
+     "source": "https://interspeech2027.org/for_authors/submission-policy/",
+     "value": "no charge mentioned on the 2027 author pages; each accepted paper must be covered by a co-author's full registration (at most 4 papers per registration)"
+    },
+    "file_format": {
+     "source": "https://interspeech2027.org/for_authors/prepare-a-submission/",
+     "value": "PDF plus a .bib file with all references"
     },
     "language": {
      "source": "https://interspeech2027.org/calls/call_for_papers/",
      "value": "English"
     },
     "llm_policy": {
-     "source": "https://interspeech2027.org/calls/call_for_papers/",
-     "value": "papers entirely developed or written by AI and papers citing non-existing references are desk-rejected; ISCA ethics code allows AI for editing/polishing only (2026 also required a disclosure section before the references; 2027 paper kit pending)"
+     "note": "the editing-and-polishing scope is quoted from ISCA policy in the 2027 paper kit",
+     "source": "https://interspeech2027.org/for_authors/prepare-a-submission/",
+     "value": "AI may be used for editing and polishing, not to produce a significant part of the manuscript, and cannot be a co-author; use or non-use must be disclosed in a mandatory section; papers entirely developed or written by AI and papers citing non-existing references are desk-rejected"
     },
     "main_text_pages_max": {
-     "note": "Interspeech 2027 regular track: up to 4 pages in two columns plus 2 pages for references and acknowledgments; Long Paper track up to 8 + 2",
+     "note": "Interspeech 2027 regular and Industry Track papers: up to 4 content pages in two columns, appendices included, plus 2 pages for the AI-use disclosure, references and acknowledgments only (6 in all); Long Paper track up to 8 + 2 (10 in all)",
      "source": "https://interspeech2027.org/calls/call_for_papers/",
      "value": 4
     },
@@ -9522,22 +9635,41 @@
      "source": "https://interspeech2027.org/calls/call_for_papers/",
      "value": false
     },
+    "portal": {
+     "source": "https://interspeech2027.org/for_authors/submit-a-paper/",
+     "value": "Microsoft CMT; opens 19 January 2027 (link not yet published on 2026-12-27)"
+    },
     "preprint_policy": {
-     "note": "not stated on the Interspeech 2027 pages as of 2026-11-24 (2026 enforced no anonymity period)",
-     "value": null
+     "source": "https://interspeech2027.org/for_authors/submission-policy/",
+     "value": "no anonymity period; online versions should note that the paper was submitted for review to Interspeech; the submission itself must be anonymous"
+    },
+    "reference_style": {
+     "source": "https://interspeech2027.org/for_authors/Interspeech27_Paper_Kit.zip",
+     "value": "IEEE (IEEEtran BibTeX style; manual thebibliography not allowed)"
+    },
+    "required_statements": {
+     "note": "a section titled 'Generative AI Use Disclosure' before the references is mandatory and reports use or non-use; a missing section means automatic desk rejection",
+     "source": "https://interspeech2027.org/for_authors/prepare-a-submission/",
+     "value": [
+      "ai_use_disclosure"
+     ]
     },
     "review_mode": {
      "source": "https://interspeech2027.org/calls/call_for_papers/",
      "value": "double-blind"
     },
+    "supplement_policy": {
+     "source": "https://interspeech2027.org/for_authors/Interspeech27_Paper_Kit.zip",
+     "value": "optional; one anonymized ZIP of at most 100 MB with README.txt or index.html; for review only, not published; reviewers need not open it; appendices count toward the content pages"
+    },
     "template": {
-     "note": "Interspeech 2027 paper kit 'available on the website soon' as of 2026-11-24",
-     "value": null
+     "source": "https://interspeech2027.org/for_authors/prepare-a-submission/",
+     "value": "Interspeech 2027 Paper Kit, LaTeX only (Interspeech27.cls); Word not accepted; layout must not be modified"
     }
    },
    "source_map": "INTERSPEECH-Skills/resources/official-source-map.md",
    "venue": "Interspeech 2027",
-   "verified": "2026-11-24"
+   "verified": "2026-12-27"
   },
   "IPSN-Skills": {
    "aliases": [
@@ -10548,13 +10680,18 @@
      "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors",
      "value": "declare generative-AI use in manuscript preparation at submission in a dedicated declaration section"
     },
+    "main_text_pages_max": {
+     "note": "a page guideline exists but its current figure and what it counts are not confirmed; see the manuscript-length item under UNVERIFIED",
+     "value": null
+    },
     "main_text_words_max": {
      "note": "no main-text word limit stated on the official pages as of 2026-11-24",
      "value": null
     },
     "portal": {
+     "note": "read 2026-12-27 in the 2026-10-20 archived journal home; the code jbvi is Journal of Business Venturing Insights, a different journal",
      "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing",
-     "value": "Editorial Manager (https://www.editorialmanager.com/jbvi/)"
+     "value": "Editorial Manager (https://www.editorialmanager.com/jbv/), entered from the journal home via https://submit.elsevier.com/JBV"
     },
     "required_statements": {
      "note": "competing-interest declaration, CRediT statement and data availability statement were confirmed on 2026-06-20 but not re-surfaced on 2026-11-24",
@@ -12704,11 +12841,11 @@
      "value": "12-point font, 1.5-line spacing for body text, 1-inch margins; footnotes may be smaller and single-spaced"
     },
     "jel_codes_required": {
-     "note": "JEL codes are listed as a title-page element only on the Manuscript Preparation page for accepted manuscripts; not stated for initial submission as of 2026-11-24",
+     "note": "JEL codes are listed as a title-page element only on the Manuscript Preparation page for accepted manuscripts; not stated for initial submission as of 2026-12-27",
      "value": null
     },
     "keywords_required": {
-     "note": "not stated on the official pages as of 2026-11-24",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "main_text_pages_max": {
@@ -12752,7 +12889,7 @@
    },
    "source_map": "Journal-of-Human-Resources-Skills/resources/official-source-map.md",
    "venue": "Journal of Human Resources",
-   "verified": "2026-11-24"
+   "verified": "2026-12-27"
   },
   "Journal-of-International-Business-Studies-Skills": {
    "aliases": [
@@ -13629,57 +13766,67 @@
    ],
    "rules": {
     "abstract_chars_max": {
-     "note": "300字以内的中文摘要",
-     "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj",
-     "value": 300
+     "note": "中文摘要（400~500字） on the journal's own site; the CNKI submission system page (EditorB2N) says 300字以内 — the two official pages conflict, so the cap is the higher one and neither compliant abstract fails; confirm with the editorial office",
+     "source": "http://www.mwm.net.cn/Web/Format",
+     "value": 500
+    },
+    "apc": {
+     "source": "http://www.mwm.net.cn/Web/Instruction",
+     "value": "None — no page charges (不收取任何费用)"
     },
     "data_code_policy": {
-     "note": "a 2023/2025 data-and-code availability policy is NOT on the official pages as of 2026-11-23",
-     "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj",
+     "note": "no data-and-code deposit policy is on the official pages as of 2026-12-27",
+     "source": "http://www.mwm.net.cn/Web/Instruction",
      "value": "Authors must provide the research data if the editorial office asks during review; after publication they should share data with readers on request or explain how to obtain it."
     },
+    "file_format": {
+     "source": "http://www.mwm.net.cn/Web/Format",
+     "value": "equations in Word's equation editor or MathType, not images; figures black-and-white at 600 dpi"
+    },
     "jel_codes_required": {
-     "note": "not stated on the official pages as of 2026-11-23",
+     "note": "not stated on the official pages as of 2026-12-27 (中图分类号 and 文献标识码 are required instead)",
      "value": null
     },
     "keywords_max": {
-     "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj",
+     "note": "3~5 keywords in both Chinese and English",
+     "source": "http://www.mwm.net.cn/Web/Format",
      "value": 5
     },
     "keywords_min": {
-     "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj",
+     "source": "http://www.mwm.net.cn/Web/Format",
      "value": 3
     },
     "keywords_required": {
-     "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj",
+     "source": "http://www.mwm.net.cn/Web/Format",
      "value": true
     },
     "main_text_chars_max": {
-     "note": "not stated on the official pages as of 2026-11-23 (only: length should match the contribution)",
-     "value": null
+     "note": "论文字数15000字以上，最终刊发的文章字数一般不超过25000字 — also a 15000 minimum",
+     "soft": true,
+     "source": "http://www.mwm.net.cn/Web/Format",
+     "value": 25000
     },
     "portal": {
      "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/index.aspx?mid=glsj",
-     "value": "online submission via the author system at glsj.cbpt.cnki.net (real-name registration)"
+     "value": "online submission via the author system at glsj.cbpt.cnki.net (real-name registration), linked from www.mwm.net.cn"
     },
     "reference_style": {
-     "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj",
-     "value": "notes and references at the end of the article; notes numbered consecutively; references ordered by author pinyin / English name; only works cited in text or footnotes"
+     "source": "http://www.mwm.net.cn/Web/Format",
+     "value": "author-year in the text, never superscript numbers; list at the end, Chinese entries first then English, each alphabetical; every entry cited and every citation listed; endnotes ①②③ placed before the references"
     },
     "review_mode": {
-     "note": "匿名审稿制度: author identity only on the title page, nothing identifying elsewhere",
-     "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj",
+     "note": "everything except the title page (abstract, keywords, text, notes, references, appendix) must be fully anonymous or the paper is rejected at the initial screen; the site does not use the word 双向",
+     "source": "http://www.mwm.net.cn/Web/Format",
      "value": "double-blind"
     },
     "submission_fee": {
-     "note": "page charges are not mentioned on the official page",
-     "source": "https://glsj.cbpt.cnki.net/WKB2/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=glsj",
-     "value": "No review fee (本刊不收取审稿费); no author payment since 2007"
+     "source": "http://www.mwm.net.cn/Web/Instruction",
+     "value": "None (本刊不收审稿费、版面费); no author payment"
     }
    },
    "source_map": "Journal-of-Management-World-Skills/resources/official-source-map.md",
    "venue": "管理世界 (Management World)",
-   "verified": "2026-11-23"
+   "verified": "2026-12-27"
   },
   "Journal-of-Marketing-Research-Skills": {
    "aliases": [
@@ -14117,11 +14264,11 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages readable as of 2026-11-24",
+     "note": "not stated on the official pages readable as of 2026-12-27",
      "value": null
     },
     "apc": {
-     "note": "hybrid; Wiley open-access page refuses direct fetches; search rendering on 2026-11-24 showed USD 3,880 (需复核)",
+     "note": "charged only if open access is chosen; Wiley open-access page refuses direct fetches; search rendering on 2026-12-27 showed USD 3,880 (需复核)",
      "value": null
     },
     "conditional_statements": {
@@ -14184,6 +14331,10 @@
       "ai_use_disclosure"
      ]
     },
+    "submission_fee": {
+     "note": "no submission fee is mentioned on the official pages read on 2026-12-27, but none says there is no fee (需复核); confirm in the ReX portal",
+     "value": null
+    },
     "template": {
      "source": "https://www.jom-hub.com/submissions/documents-support",
      "value": "double-spaced, single column, eleven-point font, one-inch margins, numbered pages, no running headers or footers"
@@ -14191,7 +14342,7 @@
    },
    "source_map": "Journal-of-Operations-Management-Skills/resources/official-source-map.md",
    "venue": "Journal of Operations Management",
-   "verified": "2026-11-24"
+   "verified": "2026-12-27"
   },
   "Journal-of-Personality-and-Social-Psychology-Skills": {
    "aliases": [
@@ -14408,8 +14559,9 @@
      "value": "single-blind"
     },
     "submission_fee": {
+     "note": "increase notice read 2026-12-27 via search-engine rendering (site returns 403 to direct fetches); confirm the amount on the live page before paying",
      "source": "https://www.journals.uchicago.edu/journals/jpe/instruct",
-     "value": "USD 250 nonsubscribers / USD 125 individual JPE subscribers; non-refundable; waiver for 3+ JPE referee reports in the prior 12 months"
+     "value": "through 2026-12-31: USD 250 nonsubscribers / USD 125 individual JPE subscribers; from 2027-01-01: USD 500 nonsubscribers / USD 375 subscribers; non-refundable; waiver for 3+ JPE referee reports in the prior 12 months"
     }
    },
    "source_map": "Journal-of-Political-Economy-Skills/resources/official-source-map.md",
@@ -15848,7 +16000,7 @@
   },
   "KDD-Skills": {
    "aliases": [
-    "KDD 2027 (Research Track)",
+    "KDD 2027 (Research Track, Cycle 2)",
     "KDD-Skills",
     "kdd-skills",
     "kdd",
@@ -15856,10 +16008,11 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-23",
+     "note": "no word limit stated as of 2026-12-27; the OpenReview abstract field takes up to 5,000 characters",
      "value": null
     },
     "apc": {
+     "note": "amounts printed in the Cycle 1 call for all conferences scheduled for 2027; the Cycle 2 call does not repeat them",
      "source": "https://kdd2027.kdd.org/research-track-call-for-papers/",
      "value": "None for ACM Open institutions; otherwise 2027 subsidized APC USD 500 ACM/SIG member / 750 non-member unless waived"
     },
@@ -15872,7 +16025,7 @@
      "value": "single PDF"
     },
     "keywords_required": {
-     "note": "not stated on the official pages as of 2026-11-23",
+     "note": "the OpenReview form asks for keywords; whether the manuscript must print them at submission is not stated as of 2026-12-27",
      "value": null
     },
     "language": {
@@ -15881,10 +16034,10 @@
     },
     "llm_policy": {
      "source": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-     "value": "ACM authorship and generative-AI policy applies; the 2027 Research CFP states no separate author disclosure step; reviewers must disclose generative-AI use and may not upload paper text to such tools"
+     "value": "ACM authorship and generative-AI policy applies; the KDD 2027 Cycle 2 CFP states no separate author disclosure step (the OpenReview form requires acknowledging the ACM policy); reviewers must disclose generative-AI use and may not upload paper text to such tools"
     },
     "main_text_pages_max": {
-     "note": "KDD 2027 Research Track, 8 content pages; references and optional appendix follow with no page limit. ADS, Datasets and Benchmarks and AI for Sciences full papers also use 8 content pages; camera-ready is 9 content within 12 total",
+     "note": "KDD 2027 Cycle 2 Research Track, up to 8 content pages (a Resubmit paper adds a one-page summary of changes in front, not counted); references and optional appendix follow with no page limit. ADS, Datasets and Benchmarks and AI for Sciences full papers also use 8 content pages; camera-ready is up to 9 content within 12 total",
      "source": "https://kdd2027.kdd.org/research-track-call-for-papers/",
      "value": 8
     },
@@ -15894,14 +16047,14 @@
     },
     "portal": {
      "source": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-     "value": "OpenReview (KDD.org/2027/Research_Track_Cycle_1; Cycle 2 group not yet posted)"
+     "value": "OpenReview (KDD.org/2027/Research_Track_Cycle_2); abstract January 18, 2027, paper January 25, 2027, end-of-day AoE; at most 5 submissions per author, 1 for authors never published at a top-tier conference"
     },
     "preprint_policy": {
      "source": "https://kdd2027.kdd.org/research-track-call-for-papers/",
      "value": "Anonymized preprints (e.g., arXiv, SSRN) allowed without citing them"
     },
     "required_statements": {
-     "note": "Research Track requires no manuscript statement at submission; an ethical-use-of-data / informed-consent section is encouraged when appropriate. AI for Sciences requires Limitations and Ethical Considerations plus Generative AI Usage sections",
+     "note": "Research Track requires no manuscript statement at submission; an ethical-use-of-data / informed-consent section is encouraged when appropriate. AI for Sciences requires a Limitations and Ethical Considerations section",
      "source": "https://kdd2027.kdd.org/research-track-call-for-papers/",
      "value": []
     },
@@ -15911,7 +16064,7 @@
      "value": "double-blind"
     },
     "submission_fee": {
-     "note": "no submission fee stated on the KDD 2027 CFPs as of 2026-11-23",
+     "note": "no submission fee stated on the KDD 2027 CFPs as of 2026-12-27",
      "value": null
     },
     "supplement_policy": {
@@ -15924,8 +16077,8 @@
     }
    },
    "source_map": "KDD-Skills/resources/official-source-map.md",
-   "venue": "KDD 2027 (Research Track)",
-   "verified": "2026-11-23"
+   "venue": "KDD 2027 (Research Track, Cycle 2)",
+   "verified": "2026-12-27"
   },
   "Lancet-Skills": {
    "aliases": [
@@ -16010,8 +16163,9 @@
      ]
     },
     "review_mode": {
-     "note": "single/double blind not stated in the Information for Authors as of 2026-11-23; at least two reviewers and a statistician",
-     "value": null
+     "note": "'single-anonymised review process'; at least two reviewers and a statistician for research papers that pass in-house review",
+     "source": "https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors.pdf",
+     "value": "single-blind"
     },
     "submission_fee": {
      "source": "https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors.pdf",
@@ -16490,7 +16644,7 @@
      "value": "double-spaced, one column, 11- or 12-point font, one-inch margins; Word or LaTeX uploaded as Word or PDF"
     },
     "review_mode": {
-     "note": "INFORMS wording: double-anonymous; Practice Papers are single-blind",
+     "note": "INFORMS wording: double-anonymous; no exception stated for any track (the Practice Paper page does not mention blinding). Practice Papers: maximum 25 double-spaced pages plus a 500-1,000 word Impact Statement",
      "source": "https://pubsonline.informs.org/page/mksc/submission-guidelines",
      "value": "double-blind"
     }
@@ -17197,7 +17351,7 @@
    ],
    "rules": {
     "abstract_chars_max": {
-     "note": "not stated on the official pages as of 2026-11-24 (200–300 字 circulates only on third-party sites)",
+     "note": "not stated on the official pages as of 2026-12-27 (200–300 字 circulates only on third-party sites)",
      "value": null
     },
     "cover_letter": {
@@ -17210,7 +17364,7 @@
      "value": "Word document; tables and figures in editable form, not images"
     },
     "jel_codes_required": {
-     "note": "not stated on the official pages as of 2026-11-24",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "keywords_max": {
@@ -17226,7 +17380,7 @@
      "value": true
     },
     "llm_policy": {
-     "note": "not stated on the official pages as of 2026-11-24",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "main_text_chars_max": {
@@ -17269,7 +17423,7 @@
      ]
     },
     "submission_fee": {
-     "note": "not stated on the official pages as of 2026-11-24 (no-fee claim comes from third-party sites)",
+     "note": "not stated on the official pages as of 2026-12-27 (no-fee claim comes from third-party sites)",
      "value": null
     },
     "title_chars_max": {
@@ -17280,7 +17434,7 @@
    },
    "source_map": "Nankai-Business-Review-Skills/resources/official-source-map.md",
    "venue": "南开管理评论 (Nankai Business Review)",
-   "verified": "2026-11-24"
+   "verified": "2026-12-27"
   },
   "Nature-Geoscience-Skills": {
    "aliases": [
@@ -17947,7 +18101,7 @@
      "value": null
     },
     "total_words_max": {
-     "note": "research articles, including references and appendices; read via search-engine rendering (live page returns 403 to automation)",
+     "note": "research articles, including references and appendices; research articles must be empirical (no conceptual, theoretical or review articles without empirical data since June 2025). Other types: X and Organization Studies essays 7,500 and Agora 2,000, both including references. Read via search-engine rendering (live page returns 403 to automation)",
      "source": "https://journals.sagepub.com/author-instructions/OSS",
      "value": 13000
     }
@@ -19700,15 +19854,15 @@
      "value": true
     },
     "keywords_required": {
-     "note": "not stated on the official pages as of 2026-11-23",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "llm_policy": {
-     "note": "not stated on the official pages as of 2026-11-23",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "main_text_pages_max": {
-     "note": "not stated on the official pages as of 2026-11-23; total word count must be given on the first page",
+     "note": "not stated on the official pages as of 2026-12-27; total word count must be given on the first page",
      "value": null
     },
     "portal": {
@@ -19727,17 +19881,18 @@
      ]
     },
     "review_mode": {
-     "note": "not stated on the official pages as of 2026-11-23; the instructions require contributor names on the first page, so do not anonymize",
+     "note": "not stated on the official pages as of 2026-12-27; the instructions require contributor names on the first page, so do not anonymize",
      "value": null
     },
     "submission_fee": {
-     "note": "no fee is stated on any official page as of 2026-11-23 (secondary sources: none)",
-     "value": null
+     "note": "paid on a separate payment site; editors do not consider a submission until the fee is received; the page gives no exact start day and does not say whether resubmissions pay",
+     "source": "https://academic.oup.com/qje/pages/Instructions_To_Authors",
+     "value": "from January 2027: USD 200 standard; USD 100 if all authors are at institutions in middle- or low-income countries; free if all are in low-income countries (World Bank); nonrefundable, also on desk rejection. Before January 2027: no fee stated"
     }
    },
    "source_map": "Quarterly-Journal-of-Economics-Skills/resources/official-source-map.md",
    "venue": "The Quarterly Journal of Economics",
-   "verified": "2026-11-23"
+   "verified": "2026-12-27"
   },
   "RAND-Journal-of-Economics-Skills": {
    "aliases": [
@@ -19877,65 +20032,86 @@
   },
   "RecSys-Skills": {
    "aliases": [
-    "RecSys",
+    "RecSys 2027 Main Track",
     "RecSys-Skills",
     "recsys-skills",
-    "recsys"
+    "recsys",
+    "RecSys"
    ],
    "rules": {
+    "abstract_words_max": {
+     "note": "no abstract length limit stated in the RecSys 2027 Main Track call",
+     "value": null
+    },
+    "anonymized_supplement_required": {
+     "note": "supplementary material is optional; if given, links in the body must point to anonymous repositories",
+     "source": "https://recsys.acm.org/recsys27/call/",
+     "value": true
+    },
     "apc": {
-     "source": "https://recsys.acm.org/recsys26/call/",
-     "value": "ACM Open: no APC if the corresponding author's institution is in ACM Open; otherwise USD 250 (ACM/SIG member) / 350 (non-member) in 2026 for Main, Reproducibility and Industry papers"
+     "source": "https://recsys.acm.org/recsys27/call/",
+     "value": "no APC if the corresponding author's institution is in ACM Open or a waiver applies; otherwise USD 500 (ACM/SIG member) / 750 (non-member) at the 2027 subsidised rate"
+    },
+    "conditional_statements": {
+     "note": "AI-use description in the methods section when AI was used in the research; human-subjects regulatory-review statement, or why none was required, when such research is reported",
+     "source": "https://recsys.acm.org/recsys27/call/",
+     "value": [
+      "ai_use_disclosure",
+      "ethics_approval"
+     ]
+    },
+    "file_format": {
+     "source": "https://recsys.acm.org/recsys27/call/",
+     "value": "PDF"
     },
     "llm_policy": {
-     "source": "https://recsys.acm.org/recsys26/call/",
-     "value": "ACM generative-AI policy: disclose GenAI-generated material (extent and nature) in the Acknowledgments section; light editing exempt; GenAI-primary submissions prohibited"
+     "source": "https://recsys.acm.org/recsys27/call/",
+     "value": "AI use in the research that is directly relevant to the conclusions must be described in detail in the methods section; AI used solely for writing assistance needs no disclosure; primarily AI-generated submissions not acceptable; only humans may be authors"
     },
     "main_text_pages_max": {
-     "note": "RecSys 2026 Main Track long papers (latest published call; no RecSys 2027 call as of 2026-11-23). Includes figures, tables, appendices and acknowledgements; short and Past/Present/Future papers 4 pages",
-     "source": "https://recsys.acm.org/recsys26/call/",
+     "note": "RecSys 2027 Main Track long papers, including figures, tables, acknowledgments and appendices; short papers 4 pages. Other tracks have no 2027 call as of 2026-12-27",
+     "source": "https://recsys.acm.org/recsys27/call/",
      "value": 8
     },
     "page_limit_includes_references": {
-     "note": "reference pages do not count (RecSys 2026)",
-     "source": "https://recsys.acm.org/recsys26/call/",
+     "note": "references do not count (RecSys 2027 Main Track)",
+     "source": "https://recsys.acm.org/recsys27/call/",
      "value": false
     },
     "portal": {
-     "note": "RecSys 2026",
-     "source": "https://recsys.acm.org/recsys26/call/",
-     "value": "EasyChair"
+     "source": "https://recsys.acm.org/recsys27/call/",
+     "value": "EasyChair, RecSys 2027 Main Track (opens March 1, 2027)"
     },
     "preprint_policy": {
-     "source": "https://recsys.acm.org/recsys26/call/",
-     "value": "anonymous preprints any time; overlapping non-anonymous preprints posted before the deadline must be disclosed and use a distinct title/abstract; no non-anonymous posting during review"
+     "source": "https://recsys.acm.org/recsys27/call/",
+     "value": "preprints may be posted or updated before or during review; overlapping non-anonymized work posted before the abstract deadline must be disclosed in EasyChair and the submission needs a sufficiently different title and abstract"
     },
     "required_statements": {
-     "note": "no unconditional manuscript statement (RecSys 2026); COI with PC/SPC is declared in the submission system, not the paper. Conditional, so not listed: AI-use disclosure in Acknowledgments when GenAI material is included; human-subjects regulatory-review statement when such research is reported",
-     "source": "https://recsys.acm.org/recsys26/call/",
+     "note": "no unconditional manuscript statement (RecSys 2027 Main Track); PC/SPC conflicts, preprint disclosure and the reviewer designation go in the submission system, not the paper",
+     "source": "https://recsys.acm.org/recsys27/call/",
      "value": []
     },
     "review_mode": {
-     "note": "mutually anonymous for Main, Reproducibility (except Resource papers) and R&P Notes; Industry and Resource papers are not anonymous (RecSys 2026)",
-     "source": "https://recsys.acm.org/recsys26/call/",
+     "note": "mutually anonymous (RecSys 2027 Main Track); in 2026 the Industry and Resource papers were not anonymous",
+     "source": "https://recsys.acm.org/recsys27/call/",
      "value": "double-blind"
     },
     "submission_fee": {
-     "note": "not stated on the official pages as of 2026-11-23",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "supplement_policy": {
-     "source": "https://recsys.acm.org/recsys26/call/",
-     "value": "auxiliary material or a link to an anonymous repository encouraged; reviewers not obliged to consult it; papers must be self-contained"
+     "source": "https://recsys.acm.org/recsys27/call/",
+     "value": "links in the paper body to anonymous repositories encouraged; papers must be self-contained; reviewers not required to examine supplementary materials"
     },
     "template": {
-     "source": "https://recsys.acm.org/recsys26/call/",
-     "value": "ACM two-column (double-column) template"
+     "source": "https://recsys.acm.org/recsys27/call/",
+     "value": "ACM two-column sigconf: \\documentclass[sigconf,anonymous]{acmart}, or ACM's two-column interim Word template"
     }
    },
    "source_map": "RecSys-Skills/resources/official-source-map.md",
-   "venue": "RecSys",
-   "verified": "2026-11-23"
+   "venue": "RecSys 2027 Main Track",
+   "verified": "2026-12-27"
   },
   "Research-Policy-Skills": {
    "aliases": [
@@ -20563,7 +20739,7 @@
      "value": "PDF; double-spaced, at most 28 lines per page, font size 11 or larger; alt text under every figure caption; footnotes, no endnotes"
     },
     "jel_codes_required": {
-     "note": "not stated on the official pages as of 2026-11-23",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "language": {
@@ -20575,7 +20751,7 @@
      "value": "authors take full responsibility for content under the AFA Code of Professional Conduct and Ethics; AI assistance does not absolve that responsibility"
     },
     "main_text_pages_max": {
-     "note": "not stated on the official pages as of 2026-11-23",
+     "note": "not stated on the official pages as of 2026-12-27",
      "value": null
     },
     "portal": {
@@ -20606,7 +20782,7 @@
     },
     "submission_fee": {
      "source": "https://sfs.org/review-of-financial-studies/submit-a-paper/",
-     "value": "USD 400 SFS member / 460 non-member (high-income); 260 / 320 (middle-income); waived (low-income); same for R&Rs; waived when conditionally accepted"
+     "value": "USD 400 SFS member / 460 non-member (high-income); 260 / 320 (middle-income); waived (low-income); same for R&Rs; waived when conditionally accepted; invited dual submissions: first round waived through 2026-12-31, normal fees from 2027-01-01"
     },
     "supplement_policy": {
      "source": "https://sfs.org/guidelines-for-submissions/",
@@ -20615,7 +20791,7 @@
    },
    "source_map": "Review-of-Financial-Studies-Skills/resources/official-source-map.md",
    "venue": "The Review of Financial Studies",
-   "verified": "2026-11-23"
+   "verified": "2026-12-27"
   },
   "SIGCOMM-Skills": {
    "aliases": [
@@ -20631,7 +20807,7 @@
      "value": 200
     },
     "apc": {
-     "note": "not stated on the SIGCOMM pages as of 2026-11-24; ACM open-access APCs apply to authors outside ACM Open at other ACM venues (2027 subsidized $500/$750) — confirm for SIGCOMM",
+     "note": "not published on the SIGCOMM 2027 pages as of 2026-12-27; papers appear in PACMNET, whose charge could not be read directly; a search rendering of ACM's APC page suggests $500 member / $750 non-member for 2027, to be confirmed on ACM's page",
      "value": null
     },
     "conditional_statements": {
@@ -20643,7 +20819,7 @@
     },
     "data_code_policy": {
      "source": "https://conferences.sigcomm.org/sigcomm/2027/cfp/",
-     "value": "voluntary post-acceptance artifact evaluation by a separate committee, no influence on acceptance; badges printed on the paper"
+     "value": "voluntary artifact evaluation for papers accepted to the PACMNET SIGCOMM issue, by a separate committee, no influence on acceptance; badges printed on the paper"
     },
     "file_format": {
      "source": "https://conferences.sigcomm.org/sigcomm/2027/submission/",
@@ -20664,7 +20840,7 @@
     },
     "portal": {
      "source": "https://conferences.sigcomm.org/sigcomm/2027/submission/",
-     "value": "HotCRP (sigcomm27.hotcrp.com; not yet open on 2026-11-24); deadline February 2, 2027"
+     "value": "HotCRP (sigcomm27.hotcrp.com; site up but submissions closed on 2026-12-27); deadline February 2, 2027 AoE, no extensions; submission is to PACMNET"
     },
     "preprint_policy": {
      "source": "https://conferences.sigcomm.org/sigcomm/2027/submission/",
@@ -20675,7 +20851,7 @@
      "value": "double-blind"
     },
     "submission_fee": {
-     "note": "no submission fee stated on the official SIGCOMM pages as of 2026-11-24; costs are carried by registration",
+     "note": "no submission fee stated on the official SIGCOMM pages as of 2026-12-27; costs are carried by registration",
      "value": null
     },
     "supplement_policy": {
@@ -20684,16 +20860,16 @@
     },
     "template": {
      "source": "https://conferences.sigcomm.org/sigcomm/2027/submission/",
-     "value": "ACM acmart (sigconf) two-column, Letter paper, 10-point or larger, at most 55 lines per column; author block 'Paper #N, X pages body, Y pages total'; numbered pages"
+     "value": "ACM acmart two-column, \\documentclass[sigplan,review]{acmart} recommended (official template linked from the instructions), Letter paper, 10-point or larger, at most 55 lines per column; author block 'Paper #N, X pages body, Y pages total'; numbered pages"
     }
    },
    "source_map": "SIGCOMM-Skills/resources/official-source-map.md",
    "venue": "ACM SIGCOMM 2027",
-   "verified": "2026-11-24"
+   "verified": "2026-12-27"
   },
   "SIGGRAPH-Skills": {
    "aliases": [
-    "SIGGRAPH Technical Papers (SIGGRAPH 2026 call)",
+    "SIGGRAPH Technical Papers (SIGGRAPH 2027)",
     "SIGGRAPH-Skills",
     "siggraph-skills",
     "siggraph",
@@ -20701,76 +20877,76 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-24 (a separate 50-word website summary is requested only after acceptance)",
+     "note": "not stated on the SIGGRAPH 2027 pages read 2026-12-27 (a separate 50-word website summary is requested only after acceptance)",
      "value": null
     },
     "anonymized_supplement_required": {
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
+     "source": "https://s2027.siggraph.org/program/technical-papers/",
      "value": true
     },
     "apc": {
-     "note": "2027 APC not yet posted",
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
-     "value": "ACM Open: none for ACM Open institutions; otherwise USD 250 (ACM/SIG member) / 350 (non-member) subsidised rate for 2026 conferences"
+     "note": "ACM's list-pricing page returns journal articles to list price (USD 1,300 / 1,800) in 2027; whether Journal (TOG) papers get the subsidised rate is unconfirmed",
+     "source": "https://s2027.siggraph.org/program/technical-papers/",
+     "value": "none for a corresponding author at an ACM Open institution; otherwise USD 500 (ACM/SIG member) / 750 (non-member), the subsidised rate stated for 2027 conferences"
     },
     "conditional_statements": {
      "note": "disclose generative-AI use that generates new content (beyond grammar correction), per the ACM Policy on Authorship",
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
+     "source": "https://s2027.siggraph.org/program/technical-papers/",
      "value": [
       "ai_use_disclosure"
      ]
     },
     "cover_letter": {
-     "note": "anonymous cover letter in review-only supplemental (part B) for overlapping work or resubmission with reviewer continuity",
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
+     "note": "anonymous cover letter in the supplemental, labelled 'For review only', for overlapping work under review elsewhere; expected when resubmitting with reviewer continuity",
+     "source": "https://s2027.siggraph.org/program/technical-papers/",
      "value": "optional"
     },
     "data_code_policy": {
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
-     "value": "code and data encouraged as anonymized supplemental; external repo link only if fully anonymized with a verifiable pre-deadline timestamp; community GRSI replicability stamp is separate and voluntary"
+     "source": "https://s2027.siggraph.org/technical-papers-submissions-faq/",
+     "value": "code and data encouraged as anonymized supplemental, absence not penalised; external repo link only if fully anonymized with a verifiable pre-deadline timestamp; community GRSI replicability stamp is separate and voluntary"
     },
     "file_format": {
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
-     "value": "paper as Adobe PDF only; videos MP4, images JPG/PNG recommended; supplemental over 500 MB not guaranteed to be viewed"
+     "source": "https://s2027.siggraph.org/technical-papers-submissions-faq/",
+     "value": "paper as Adobe PDF only, fonts embedded; representative image JPEG, landscape; videos MP4, still images JPG/PNG encouraged; each of the three supplemental files up to 500 MB"
     },
     "llm_policy": {
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
-     "value": "ACM Policy on Authorship: disclose generative-AI use beyond grammar correction; citations of non-existent material lead to rejection, possibly without review"
+     "source": "https://s2027.siggraph.org/program/technical-papers/",
+     "value": "ACM Policy on Authorship: disclose generative-AI use beyond grammar correction; citations of non-existent material and hidden prompts or text aimed at reviewers lead to rejection"
     },
     "main_text_pages_max": {
-     "note": "SIGGRAPH 2026 call (same in SIGGRAPH Asia 2026): applies to dual-track submissions only, excluding references and up to two figures-only pages; Journal-only submissions have no maximum; SIGGRAPH 2027 full call not yet published as of 2026-11-24",
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
-     "value": 7
+     "note": "applies only to eligibility for acceptance as a Conference Paper (figures and tables count, references do not); SIGGRAPH 2027 sets no page limit on submissions, and longer papers are considered for the Journal. SIGGRAPH Asia 2026 (last published Asia call): 7 pages dual-track; SIGGRAPH Asia 2027 not published yet",
+     "source": "https://s2027.siggraph.org/program/technical-papers/",
+     "value": 9
     },
     "page_limit_includes_references": {
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
+     "source": "https://s2027.siggraph.org/program/technical-papers/",
      "value": false
     },
     "portal": {
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
+     "source": "https://s2027.siggraph.org/program/technical-papers/",
      "value": "Linklings (ssl.linklings.net/conferences/siggraph/)"
     },
     "preprint_policy": {
-     "source": "https://s2026.siggraph.org/anonymity-policy/",
-     "value": "arXiv/tech-report preprints allowed but must not mention SIGGRAPH review, the submission ID, or use ACM TOG/conference format; not cited in the paper but listed in the hidden Prepublication field; no publicity from two weeks before the deadline until decision"
+     "source": "https://s2027.siggraph.org/anonymity-policy/",
+     "value": "arXiv/tech-report preprints allowed but must not mention SIGGRAPH review, the submission ID, or use ACM TOG/conference format; not cited in the paper but listed in the hidden Prepublication field; no publicity from 14 January 2027 until the decision"
     },
     "review_mode": {
-     "note": "SIGGRAPH 2026 call; four full reviews per paper",
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
+     "note": "SIGGRAPH 2027; four full reviews per paper",
+     "source": "https://s2027.siggraph.org/program/technical-papers/",
      "value": "double-blind"
     },
     "supplement_policy": {
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
-     "value": "optional anonymized supplemental in two parts (A: published in ACM DL; B: review-only); companion video five minutes or less; appendices only as supplemental; representative image required"
+     "source": "https://s2027.siggraph.org/program/technical-papers/",
+     "value": "optional anonymized supplemental, published in the ACM DL unless labelled 'For review only'; companion video five minutes or less; no appendices in the main document; representative image required"
     },
     "template": {
-     "source": "https://s2026.siggraph.org/program/technical-papers/",
-     "value": "ACM acmart class v2.16 or higher, acmtog double-column: \\documentclass[acmtog,anonymous,review]{acmart} with \\acmSubmissionID; pages numbered with paper ID"
+     "source": "https://s2027.siggraph.org/program/technical-papers/",
+     "value": "ACM acmart class v2.21 or higher, acmtog double-column, unaltered: \\documentclass[acmtog,anonymous,review]{acmart} with \\acmSubmissionID; pages numbered with paper ID"
     }
    },
    "source_map": "SIGGRAPH-Skills/resources/official-source-map.md",
-   "venue": "SIGGRAPH Technical Papers (SIGGRAPH 2026 call)",
-   "verified": "2026-11-24"
+   "venue": "SIGGRAPH Technical Papers (SIGGRAPH 2027)",
+   "verified": "2026-12-27"
   },
   "SIGIR-Skills": {
    "aliases": [
@@ -20782,8 +20958,19 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-24",
+     "note": "not stated for full or short papers on the SIGIR 2027 pages read 2026-12-27",
      "value": null
+    },
+    "apc": {
+     "source": "https://sigir2027.org/pages/policies.html",
+     "value": "none for ACM Open institutions; otherwise an APC applies unless waived; amount not stated by SIGIR 2027"
+    },
+    "conditional_statements": {
+     "note": "required if generative AI created text, tables, figures, code, data or citations: a dedicated section naming the tool and its use; does not count toward the page limit",
+     "source": "https://sigir2027.org/pages/policies.html",
+     "value": [
+      "ai_use_disclosure"
+     ]
     },
     "data_code_policy": {
      "source": "https://sigir2027.org/pages/submit-full.html",
@@ -20794,16 +20981,16 @@
      "value": "PDF, English"
     },
     "keywords_required": {
-     "note": "ACM CCS concepts and keywords required for review (full papers)",
+     "note": "ACM CCS concepts and keywords required for review (full and short papers)",
      "source": "https://sigir2027.org/pages/submit-full.html",
      "value": true
     },
     "llm_policy": {
-     "source": "https://sigir2027.org/pages/submit-full.html",
-     "value": "ACM policy on the use of AI applies; LLM-generated reviews are 'highly irresponsible'"
+     "source": "https://sigir2027.org/pages/policies.html",
+     "value": "ACM policy on the use of AI: AI tools cannot be authors; content-creating use must be disclosed in a dedicated section; reviewers may not create reviews with AI"
     },
     "main_text_pages_max": {
-     "note": "SIGIR 2027 full papers: figures, tables, proofs, appendixes and acknowledgments count; references unlimited; camera-ready 10 + references. Resource 6, Demonstrations 4, Reproducibility and Replicability 9, Perspectives 9; short-paper budget TBA",
+     "note": "SIGIR 2027 full papers: figures, tables, proofs, appendices and acknowledgements count; references and the required generative-AI disclosure do not; camera-ready 10 + references. Other SIGIR 2027 tracks: Short 4 (5 at camera-ready), Industry papers 10, Resources 6, Demonstrations 4, Reproducibility and Replicability 9, Perspectives 9",
      "source": "https://sigir2027.org/pages/submit-full.html",
      "value": 9
     },
@@ -20813,11 +21000,11 @@
     },
     "portal": {
      "source": "https://sigir2027.org/pages/submit-full.html",
-     "value": "OpenReview for SIGIR 2027 full papers (site link to come); EasyChair for Resource, Reproducibility and Replicability, Perspectives"
+     "value": "OpenReview for SIGIR 2027 full and short papers (separate venue groups); EasyChair for the other tracks"
     },
     "preprint_policy": {
-     "note": "SIGIR 2027 pre-print and anonymity policy page is 'TBA' as of 2026-11-24; the full-paper call allows prior posting on pre-print servers",
-     "value": null
+     "source": "https://sigir2027.org/pages/policies.html",
+     "value": "allowed: drafts on the web, arXiv and talks; the submission itself stays anonymous"
     },
     "required_statements": {
      "note": "CCS concepts and keywords in the submitted PDF",
@@ -20827,7 +21014,7 @@
      ]
     },
     "review_mode": {
-     "note": "SIGIR 2027 full papers; Resource and Demonstration tracks are single-anonymous",
+     "note": "SIGIR 2027 full and short papers; Resources, Demonstrations and Industry are single-anonymous",
      "source": "https://sigir2027.org/pages/submit-full.html",
      "value": "double-blind"
     },
@@ -20838,7 +21025,7 @@
    },
    "source_map": "SIGIR-Skills/resources/official-source-map.md",
    "venue": "SIGIR 2027",
-   "verified": "2026-11-24"
+   "verified": "2026-12-27"
   },
   "SIGMETRICS-Skills": {
    "aliases": [
@@ -22976,7 +23163,7 @@
   },
   "VIS-Skills": {
    "aliases": [
-    "IEEE VIS 2026",
+    "IEEE VIS 2027",
     "VIS-Skills",
     "vis-skills",
     "vis",
@@ -22984,12 +23171,12 @@
    ],
    "rules": {
     "abstract_words_max": {
-     "note": "not stated on the official pages as of 2026-11-24",
+     "note": "not stated on the official VIS 2027 pages as of 2026-12-27",
      "value": null
     },
     "conditional_statements": {
-     "note": "AI-generated content must be disclosed (editing/grammar use exempt); human-participant work is expected to state IRB/ethics approval or exemption and informed consent (anonymizable at submission; not a desk-reject ground)",
-     "source": "https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines/",
+     "note": "AI use: detail in the supplement at review, and in the paper if integral to the method; human-participant work: IRB approval or exemption, and consent (anonymizable). Editing/grammar AI use exempt; missing IRB text is not a desk-reject ground",
+     "source": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/",
      "value": [
       "ai_use_disclosure",
       "ethics_approval",
@@ -22997,59 +23184,64 @@
      ]
     },
     "data_code_policy": {
-     "source": "https://ieeevis.org/year/2026/info/open-practices/open-practices/",
+     "source": "https://ieeevis.org/year/2027/info/open-practices/open-practices/",
      "value": "code/data encouraged, not required; Open Practices recommend long-term archiving (e.g. OSF) at camera-ready; Plan S compliance required where funders demand it"
     },
     "file_format": {
-     "source": "https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines/",
+     "source": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/",
      "value": "PDF; each submitted file at most 300 MB"
     },
     "llm_policy": {
-     "source": "https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines/",
-     "value": "IEEE policy: disclose AI-generated text, figures, images or code, naming the system and sections; editing/grammar use exempt"
+     "source": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/",
+     "value": "AI tools allowed if disclosed: at review, detail in the supplemental materials for AI-generated research contributions and every AI-generated or AI-edited figure, image or video; at publication, a statement in the acknowledgements; editing/grammar use exempt"
     },
     "main_text_pages_max": {
-     "note": "IEEE VIS 2026 full papers (latest published edition; VIS 2027 call not yet out): 9 pages of content plus up to 2 pages of references, supplemental links, figure credits and acknowledgements (11 total); appendices after page 11 not counted",
-     "source": "https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines/",
+     "note": "IEEE VIS 2027 full papers: 9 pages of content plus up to 2 further pages for references, Supplemental Materials Index and figure credits, and after review acknowledgements and an optional author contribution statement (11 total); appendices after page 11 not counted; content beyond page 9 may be desk rejected",
+     "source": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/",
      "value": 9
     },
     "page_limit_includes_references": {
-     "note": "references go on the optional pages 10-11; more than 2 reference pages needs TVCG approval",
-     "source": "https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines/",
+     "note": "references go on pages 10-11, or on more pages if the paper stays within 11 in total; beyond 11 needs a justification and TVCG approval",
+     "source": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/",
      "value": false
     },
     "portal": {
-     "source": "https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines/",
-     "value": "PCS (Precision Conference System): VGTC > VIS 2026 > VIS 2026 Full Papers"
+     "source": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/",
+     "value": "PCS (Precision Conference System): VGTC > VIS 2027 > VIS 2027 Full Papers; abstract 21 March 2027, paper 31 March 2027, both 23:59 AoE"
     },
     "preprint_policy": {
-     "source": "https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines/",
-     "value": "non-published preprints (arXiv, OSF, HAL) may be reused without citation; open-access preprint of the accepted paper recommended at camera-ready"
+     "source": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/",
+     "value": "text of the authors' own non-published preprints (arXiv, HAL) may be reused without citation; open-access preprint of the accepted paper recommended at camera-ready"
+    },
+    "reference_style": {
+     "note": "papers missing a substantial number of DOIs may be desk rejected; short DOIs accepted",
+     "source": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/",
+     "value": "template BibTeX style with hyperlinked DOIs; a DOI is required for every reference that has one"
     },
     "review_mode": {
      "note": "author-optional: authors may anonymize (double-blind, recommended whenever possible) or not; reviewers anonymous; second-round revision is single-blind",
-     "source": "https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines/",
+     "source": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/",
      "value": "single-blind"
     },
     "separate_upload_statements": {
-     "note": "VIS paper keywords are selected in the PCS submission form",
-     "source": "https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines/",
+     "note": "reviewer expertise descriptors (formerly keywords) are selected in the PCS submission form",
+     "source": "https://ieeevis.org/year/2027/info/call-participation/reviewer-expertise-descriptors/",
      "value": [
       "keywords"
      ]
     },
     "supplement_policy": {
-     "source": "https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines/",
-     "value": "video, code, data and other supplemental material encouraged; editable in PCS until 7 April 2026 (one week after the paper); must not change afterwards; paper must stand alone"
+     "source": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/",
+     "value": "video, code, data and other supplemental material encouraged; editable in PCS until 7 April 2027 AoE (one week after the paper), unchanged afterwards even if hosted externally; list it in a Supplemental Materials Index on the 2 extra pages; paper must stand alone"
     },
     "template": {
      "source": "https://tc.computer.org/vgtc/publications/journal/",
-     "value": "IEEE VGTC journal (TVCG special-issue) template: LaTeX, Word or Typst"
+     "value": "TVCG Journal Track template (IEEE VGTC): LaTeX, Word or Typst"
     }
    },
    "source_map": "VIS-Skills/resources/official-source-map.md",
-   "venue": "IEEE VIS 2026",
-   "verified": "2026-11-24"
+   "venue": "IEEE VIS 2027",
+   "verified": "2026-12-27"
   },
   "VLDB-Skills": {
    "aliases": [

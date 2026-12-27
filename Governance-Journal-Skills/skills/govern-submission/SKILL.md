@@ -1,6 +1,6 @@
 ---
 name: govern-submission
-description: Use when running the final pre-submission preflight for a Governance: An International Journal of Policy, Administration, and Institutions manuscript on Wiley Authors — double-blind anonymization plus separate title page, the ≤ 9,000-word cap, ~150-word abstract, the Data Availability Statement, ORCID, and scope self-check. Final checks; it does not draft content.
+description: "Use when running the final pre-submission preflight for a Governance: An International Journal of Policy, Administration, and Institutions manuscript on Wiley Authors — double-blind anonymization plus separate title page, the ≤ 9,000-word cap, ~150-word abstract, the Data Availability Statement, ORCID, and scope self-check. Final checks; it does not draft content."
 ---
 
 # Submission Preflight (govern-submission)

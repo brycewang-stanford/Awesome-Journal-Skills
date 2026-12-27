@@ -7,7 +7,7 @@ description: Use when targeting IMF Economic Review or deciding whether an inter
 
 ## Journal positioning
 
-IMF Economic Review is the official research journal of the International Monetary Fund and its flagship outlet for international macroeconomics and finance. It publishes open-economy macro, exchange rates, capital flows, sovereign debt, financial crises, and global imbalances, with a policy-relevant slant aimed at the international monetary and financial system. What wins here is rigorous theory or empirics on cross-border macro-financial questions that also speaks to policy. The readership is international-macro economists and policy researchers, including central banks and international institutions.
+IMF Economic Review is the official research journal of the International Monetary Fund, published by Palgrave Macmillan / Springer Nature, and its flagship outlet for international macroeconomics and finance. It publishes open-economy macro, exchange rates, capital flows, sovereign debt, financial crises, and global imbalances, with a policy-relevant slant aimed at the international monetary and financial system. What wins here is rigorous theory or empirics on cross-border macro-financial questions that also speaks to policy. The readership is international-macro economists and policy researchers, including central banks and international institutions.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer / journal site and the submission system.
 
@@ -43,8 +43,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "IMF Economic Review submission guidelines / instructions for authors" and follow the current Springer version.
-- Re-check word/figure limits, abstract and JEL requirements, reference style, anonymization expectations, and disclosure.
+- Official author guidelines: https://link.springer.com/journal/41308/submission-guidelines (verified 2026-12-27 from an archive snapshot of 2025-12-07, partly confirmed in a search rendering; the live page returned HTTP 503).
+- Verified essentials, as of that date:
+  - Review is double-anonymous. Files that identify the authors are returned; contact details and biographies (at most 80 words each) go in a separate file.
+  - No page, word, or abstract limit is stated. JEL numbers follow the abstract. Word is preferred; LaTeX needs the compiled PDF plus zipped source.
+  - A data availability statement and any conflicts of interest are due at submission. Data, code, and a PDF readme go into an open repository after acceptance; tell the Editor at submission if the data are proprietary.
+  - There is no submission fee. Submit through Editorial Manager (https://www.editorialmanager.com/imfe/Default.aspx).
+- For the full workflow install `imf-economic-review-skills`.
+- Re-check whether length limits have been added, and the JEL, reference-style, anonymization, and disclosure rules.
 - Re-check the current data and code / replication policy and any associated archiving requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -68,7 +74,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Domestic monetary / business-cycle macro → `journal-of-monetary-economics` or `aej-macroeconomics`; money and banking → `journal-of-money-credit-and-banking`.
 - Trade and real open-economy questions → `journal-of-international-economics`.
 - Core finance (asset pricing / corporate / banking) → `journal-of-finance`.
-- Development-focused macro-financial questions → `world-bank-economic-review` or `world-development`; European policy debate → `economic-policy`.
+- Development-focused macro-financial questions → `world-bank-economic-review` or `world-development`; European policy debate → `economic-policy` (commissioned papers only).
 
 ## Output format
 

@@ -9,12 +9,12 @@
 |---|---|
 | **学科** | 国际经济 |
 | **主办/出版** | 中国社会科学院主管 · 世界经济与政治研究所主办 |
-| **创刊** | 1993 |
+| **创刊** | 1996 |
 | **ISSN** | 1007-0974 · CN 11-3799/F |
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 · AMI |
-| **官网** | [iwep.org.cn](http://www.iwep.org.cn/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [iwep.org.cn](http://www.iwep.org.cn/dzqk/gjjjpl/zzqk/) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`international-economic-review-cn`](../Chinese-SocialScience-Journal-Skills/skills/international-economic-review-cn/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

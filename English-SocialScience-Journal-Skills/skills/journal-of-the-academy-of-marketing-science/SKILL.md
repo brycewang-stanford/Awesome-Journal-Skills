@@ -36,15 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The front end frames a theoretical gap and its managerial significance; conceptual model and hypotheses are developed with explicit logic.
 - A strong JAMS paper closes with contributions to marketing theory and specific, evidence-based implications for managers.
-- JAMS uses a structured abstract and expects a web/online appendix for measures, robustness, and supplementary analyses.
+- The abstract is short (at most 150 words) and no structured format is requested. A web/online appendix can hold measures, robustness, and supplementary analyses; the author instructions do not require one.
 - Writing balances theoretical rigor with accessibility to a broad strategy-oriented marketing readership.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of the Academy of Marketing Science submission guidelines / author instructions" and follow the current AMS/publisher version.
-- Re-check structured-abstract format, length limits, anonymization for double-blind review, reference style, and the supplementary-materials requirement.
-- Re-check current data/code transparency, ethics/IRB, pre-registration, and AI-use disclosure policies.
+- Official author guidelines: https://link.springer.com/journal/11747/submission-guidelines (unavailable on 2026-12-27; the facts below come from the journal's Instructions for Authors PDF, 2023 edition, and the AMS pages, read 2026-12-27, as recorded in the depth pack's source map).
+- Verified essentials, as of that date:
+  - Double-blind review; authors, affiliations, acknowledgements, funding and disclosures go on a separate title page.
+  - Abstract of at most 150 words; 4-6 keywords; APA references. No page or word limit: length should be "reasonable for the contribution offered".
+  - Data availability statement in all original research (AMS policy, https://www.ams-web.org/data-policy). A competing-interests declaration is required, with a no-conflict statement placed just before the References; submissions without the relevant declarations are returned as incomplete. Material generative-AI use must be disclosed.
+  - Submit through Editorial Manager, in Word. The instructions mention no submission fee; open access is optional and paid.
+- For the full workflow install `jams-skills`.
+- Compare the abstract limit, keywords and declarations with the live Springer page, which may have changed since the 2023 PDF.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -53,7 +58,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The conceptual model and hypotheses follow from explicit theoretical logic.
 - [ ] Measurement validity, common-method/endogeneity concerns, and robustness meet current standards.
 - [ ] The introduction positions the paper against recent JAMS / top-tier marketing work.
-- [ ] Structured abstract, measures, supplementary materials, and disclosures match the current JAMS guide.
+- [ ] Abstract (150 words at most), measures, supplementary materials, and disclosures match the current JAMS guide.
 
 ## Common desk-reject triggers
 
@@ -76,6 +81,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is the theory + empirics at JAMS's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / structured abstract / length / supplementary materials / disclosure>
+[Official items to re-check] <submission system / 150-word abstract / title-page declarations / data statement / AI disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

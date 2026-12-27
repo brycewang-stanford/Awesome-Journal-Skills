@@ -34,6 +34,7 @@ CJMS's constraints differ in kind from both its mathematical sibling and the emp
 | Portal | www.zgglkx.com only; editorial office warns against agent submission | No email or third-party submission |
 | Fees/timeline | No amounts on the official site; two official pages disagree on when an unanswered submission is free to go elsewhere (6 vs 4 months) | Re-check announcements at submission; never rely on third-party numbers |
 | Integrity | Similarity at most 10%; generative-AI use must be described in the manuscript, with screenshots | Check before submission |
+| Data | Every submission needs a data availability statement before the references; data go to ScienceDB at acceptance (official data policy, 2025-04-16) | Decide what can be shared before submitting; papers with no data say so |
 | Community | NSFC Management Science A-list journal; FMS T1; annual 中国管理科学学术年会 | Referees come from the Chinese OR/MS community — cite its recent work |
 
 Generic "scientific writing" packs, and even the sibling 管理科学学报 pack, do not address these constraints.

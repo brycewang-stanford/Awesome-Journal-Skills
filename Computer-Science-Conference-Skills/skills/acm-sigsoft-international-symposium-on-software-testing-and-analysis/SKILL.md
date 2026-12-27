@@ -65,9 +65,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://conf.researchr.org/series/issta
+- Official call: https://conf.researchr.org/track/issta-2027/issta-2027-research-papers (read 2026-12-27); series home: https://conf.researchr.org/series/issta
+- Verified essentials, as of 2026-12-27:
+  - ISSTA 2027 (Singapore, September 7-10, 2027): mandatory abstract January 8, 2027, paper January 11, 2027 (AoE). Papers appear in the journal PACMSE.
+  - 18 pages in single-column `acmsmall` including any appendix, excluding references and the Data Availability section; over-length papers are desk-rejected.
+  - Double-anonymous. Two reviewers read first and may trigger early rejection; outcomes are Accept, Major Revision (four weeks) or Reject.
+  - A Data Availability section is required before the references, with an anonymous artifact link or an explanation. At most 7 submissions per author; Experience Papers and Replicability Studies are marked in the title.
+- For the full workflow install `issta-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: HotCRP (https://issta2027.hotcrp.com/), author response March 22-25, 2027. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

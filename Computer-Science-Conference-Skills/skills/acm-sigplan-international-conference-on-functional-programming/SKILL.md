@@ -40,18 +40,18 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   semantics, compilers, program reasoning, or applications centered on functional-language
   ideas.
 - Compare PLDI for implementation/performance and language design, POPL for principles and
-  proofs, OOPSLA for object-oriented/software language systems, and CAV for verification.
+  proofs, OOPSLA for programming systems, languages, and environments broadly, and CAV for verification.
 
 ## What distinguishes this venue from its closest siblings
 
 - **What ICFP is.** The **ACM SIGPLAN** International Conference on **Functional Programming** — functional languages, type systems, semantics.
-- **vs POPL / PLDI / OOPSLA.** POPL is principles/theory, PLDI is implementation, OOPSLA is objects/systems; ICFP is the functional-programming home.
+- **vs POPL / PLDI / OOPSLA.** POPL is principles/theory, PLDI is implementation, OOPSLA covers programming systems and languages broadly, not only object orientation; ICFP is the functional-programming home.
 - **vs CAV / LICS.** CAV is verification, LICS is logic; route language-design/semantics work to ICFP.
 
 ## ICFP-specific routing detail
 
 - Prefer ICFP when the contribution is functional programming: languages, type systems, semantics, compilers, program calculi, functional abstractions, or verified FP practice.
-- Route model checking, theorem-proving applications, and formal verification tools to CAV; route broader PL design/implementation to PLDI/POPL when FP is not central.
+- Proof assistants, specification, and program verification are in ICFP's published scope when functional programming is central; route model checking and general verification tools to CAV; route broader PL design/implementation to PLDI/POPL when FP is not central.
 - ICFP evidence should expose language design, semantics, implementation, examples, evaluation, and how the functional-programming abstraction changes practice.
 
 ## Method & evidence bar
@@ -72,9 +72,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://icfpconference.org/
+- Official call: https://icfp27.sigplan.org/track/icfp-2027-icfp-papers (read 2026-12-27); series home: https://icfpconference.org/
+- Verified essentials, as of 2026-12-27:
+  - ICFP 2027 (Nijmegen, September 26 - October 1, 2027): submissions due February 25, 2027 (AoE), author response April 19-22, conditional acceptance May 7, revised papers June 1. Papers appear in the journal PACMPL.
+  - At most 25 pages for a full paper or Functional Pearl and 12 for an Experience Report, in single-column `acmsmall`; bibliography and a clearly marked optional appendix are not counted. Over-length papers are desk-rejected.
+  - Full double-blind. At most four submissions per author; one senior author registers as reserve reviewer, with exemptions.
+  - An AI Use section (counted in the limit) if AI tools helped create code, proofs, data or tests. Mechanized proofs that are a main contribution should be supplied at submission; proofs missing then may not be presented at author response. For authors outside ACM Open the 2027 APC is $500 (ACM/SIG member) or $750.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Review workflow and portal: HotCRP (https://icfp27.hotcrp.com); artifact evaluation is voluntary, for conditionally accepted papers. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -88,7 +93,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Common desk-reject triggers
 
-- Toy examples with no evidence on real programs or benchmarks.
+- Toy examples with no evidence on real programs or benchmarks (Functional Pearls and Experience Reports are judged by their own criteria and need not report original research results; mark them as such on submission).
 - Tool paper without artifact clarity or comparison to current systems.
 - Empirical claims without validity analysis or reproducible data pipeline.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
@@ -96,7 +101,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ICFP's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `acm-sigplan-conference-on-programming-language-design-and-implementation`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ICFP's bar, compare against `acm-sigplan-conference-on-programming-language-design-and-implementation` / `acm-sigplan-symposium-on-principles-of-programming-languages` / `acm-sigplan-conference-on-object-oriented-programming-systems-languages-and-applications` / `international-conference-on-computer-aided-verification`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

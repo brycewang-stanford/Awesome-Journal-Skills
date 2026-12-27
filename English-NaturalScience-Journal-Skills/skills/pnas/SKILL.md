@@ -33,23 +33,29 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Statistical reporting must include effect sizes, confidence intervals, and sample sizes; bare p-values are insufficient.
 - For biological studies: reproducibility across replicates, appropriate controls, and clear statement of n throughout.
 - For human-participant studies: ethics, consent, and registration are required; reporting-guideline compliance (CONSORT, STROBE, PRISMA) is expected.
-- PNAS does not require a formal reporting summary in the Nature style, but statistical-methods transparency is closely scrutinized at review.
+- Describe statistical methods transparently enough for reviewers to judge them.
 
 ## Structure & house style
 
-- PNAS publishes Research Articles, Letters (brief communications — re-check current terminology and length limits), and review-type articles; each has distinct format requirements — re-check which type fits the manuscript before submission.
-- The Significance Statement is a mandatory plain-language paragraph for the non-specialist (re-check the current word limit): it is a primary triage and accessibility tool and should be drafted early, not added last.
-- The abstract is unstructured and concise; like the Significance Statement, it must convey the advance to a broad audience.
-- Main-text structure for Research Articles follows Introduction / Results / Discussion / Materials and Methods (full methods in main text, not SI); this is a distinguishing PNAS house rule.
+- PNAS publishes Research Reports (its main original-research type), Brief Reports (short original research), Letters (comments on a recently published PNAS article, not brief communications), and Perspectives; each has distinct format requirements.
+- The Significance Statement is a mandatory plain-language paragraph for the non-specialist (50 to 120 words, no references): it is a primary triage and accessibility tool and should be drafted early, not added last.
+- The abstract is a single unstructured paragraph of at most 250 words; like the Significance Statement, it must convey the advance to a broad audience.
+- The manuscript template orders the main text Introduction / Results / Discussion / Materials and Methods, with methods after the Discussion in most cases; it says not every manuscript needs that order or those headings.
 - Supporting Information (SI) carries secondary validation, expanded datasets, and detailed protocols; SI figures and tables are numbered separately.
-- References are formatted in PNAS style (re-check current citation style guide).
+- References are numbered in order of citation.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "PNAS information for authors" and follow the current version at pnas.org.
-- Re-check submission tracks: Direct Submission vs. any active track requiring member involvement (track rules have changed historically — verify current state).
-- Re-check Significance Statement word limit, abstract format, article-type options, and word/figure limits per type.
+- Official author guidelines: https://www.pnas.org/author-center/submitting-your-manuscript (depth-pack source map verified 2026-11-23, through search renderings because pnas.org refuses automated reads, plus the official manuscript template read in full).
+- Verified essentials, as of that date:
+  - Research Report: 6 pages preferred, 12 maximum; a 6-page article is about 4,000 words, 50 references, and 4 medium-size figures or tables.
+  - Abstract at most 250 words; Significance Statement 50 to 120 words; three to five keywords; a major and minor Classification.
+  - Author Contributions and a Competing Interest Statement on the title page. At least two independent expert reviewers; whether review is single- or double-anonymized was not verified.
+  - Two tracks: Direct Submission (editor assigned by PNAS) and Contributed Submission (an NAS member communicates their own paper and arranges its review).
+  - Publication charges could not be re-read; check https://www.pnas.org/author-center/publication-charges.
+- From a 2026-12-27 search rendering of the author page: Brief Reports run to 3 pages (about 1,600 words, 15 references), use Direct Submission only, and are published open access; Letters are limited to 500 words. A second check could not reopen that page, so treat both as unconfirmed until you see the live page.
+- For the full workflow install `pnas-skills` (the PNAS-Skills pack).
 - Re-check data/code/materials availability requirements, repository expectations (GenBank, PDB, GEO, etc.).
 - Re-check ethics/consent/registration requirements, competing-interests disclosure, funding statement, and AI-use disclosure policy.
 - Re-check SI formatting requirements and whether certain content categories must appear in main text vs. SI.
@@ -67,7 +73,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Common desk-reject triggers
 
 - The Significance Statement reads as specialist jargon or merely restates the abstract — editors treat a weak Significance Statement as evidence of poor cross-disciplinary appeal.
-- Materials and Methods placed entirely in SI rather than the main text, violating PNAS house rules.
+- Materials and Methods placed entirely in SI, although the PNAS template gives them a section in the main text.
 - The advance is solid but confined to a sub-specialty with no clear message to adjacent fields — belongs in a discipline-specific journal.
 - Statistics reported as bare p-values with no effect sizes or confidence intervals.
 - The manuscript exceeds article-type length or figure limits without a justified exception.

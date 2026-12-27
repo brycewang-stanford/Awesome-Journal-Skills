@@ -34,13 +34,13 @@ CEQ 不接受"加一堆控制变量就声称因果"。两条合法路径：
 
 ### DID（→ 详见 ceq-modern-did）
 - [ ] 交错处理已用 Callaway–Sant'Anna / de Chaisemartin–D'Haultfœuille / Sun–Abraham
-- [ ] 平行趋势：事件研究图必画（见 `ceq-figures`）
+- [ ] 平行趋势假设：事件研究图必画（见 `ceq-figures`）；它只提供提示性证据，小标题写「事前趋势检验」而非「平行趋势检验」，正文不写「通过了平行趋势检验」（编辑部 2025-06-27 说明：https://nsd.pku.edu.cn/xzyj/cbw/jjxjk/xwsd/541717.htm ）
 - [ ] 安慰剂（随机处理时点/对象）已做
 
 ### IV
 - [ ] 第一阶段 F 报告，弱工具走 weak-IV-robust（见 `ceq-inference`）
 - [ ] 排他性论证 ≥ 3 段（理论/制度/安慰剂）
-- [ ] 报告了 reduced form；工具本身外生性有论证
+- [ ] 报告了 reduced form；工具本身外生性有论证，小标题写「工具变量外生性讨论」而非「外生性检验」；Hausman、Hansen J 写明检验名称与前提
 
 ### RDD
 - [ ] McCrary / 密度操纵检验
@@ -124,7 +124,7 @@ CEQ 不接受"加一堆控制变量就声称因果"。两条合法路径：
 ```
 【识别策略】结构 / DID / IV / RDD / DML / 仅相关（需补）
 【识别假设是否显式】是 / 否 <补>
-【已完成检验】[平行趋势, 安慰剂, 弱工具, 密度, ...]
+【已完成检验】[事前趋势, 安慰剂, 弱工具, 密度, ...]
 【缺失检验】[...]
 【下一步】ceq-modern-did（若 DID）/ ceq-inference / ceq-mechanism
 ```

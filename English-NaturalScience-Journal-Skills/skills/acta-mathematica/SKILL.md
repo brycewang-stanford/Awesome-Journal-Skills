@@ -7,7 +7,7 @@ description: Use when targeting Acta Mathematica (Acta Math.) or deciding whethe
 
 ## Journal positioning
 
-Acta Mathematica, published by the Institut Mittag-Leffler (distributed by International Press), is among the most selective pure-mathematics journals in the world. Its defining character is exceptional results, not topical breadth: it publishes a small number of papers per year, drawn from across all of mathematics, that resolve major problems, introduce methods of lasting influence, or open new directions. There is no thematic restriction — analysis, geometry, number theory, algebra, dynamics, topology, and mathematical physics all appear — but the importance bar is uniform and extremely high. Readership is the research mathematics community at large, and a paper is judged on the depth, correctness, and significance of its theorems and on the durability of the techniques it introduces. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines or the editorial board's judgment. Before submitting, re-check the live author instructions on the Acta Mathematica / Institut Mittag-Leffler site.
+Acta Mathematica, published by the Institut Mittag-Leffler (distributed by International Press), is among the most selective pure-mathematics journals in the world. Its defining character is exceptional results, not topical breadth: it publishes a small number of papers (two volumes of two issues a year, about 800 pages in all), drawn from across all of mathematics, that resolve major problems, introduce methods of lasting influence, or open new directions. There is no thematic restriction — analysis, geometry, number theory, algebra, dynamics, topology, and mathematical physics all appear — but the importance bar is uniform and extremely high. Readership is the research mathematics community at large, and a paper is judged on the depth, correctness, and significance of its theorems and on the durability of the techniques it introduces. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines or the editorial board's judgment. Before submitting, re-check the live author instructions on the Acta Mathematica / Institut Mittag-Leffler site.
 
 ## When to trigger
 
@@ -41,15 +41,17 @@ Acta Mathematica, published by the Institut Mittag-Leffler (distributed by Inter
 - Exposition must be of the highest quality: definitions precise, notation consistent, and proofs organized so a reader can follow the architecture before the technical detail.
 - Long or technical arguments may be modularized into lemmas and propositions; auxiliary computations or routine verifications may go to appendices.
 - Statements of theorems should be self-contained and quotable; hypotheses and conclusions must be unambiguous.
-- LaTeX is expected; bibliographic and formatting conventions follow the journal's current style.
+- LaTeX (preferred) or TeX is normally required; bibliographic and formatting conventions follow the journal's current style.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Acta Mathematica submission instructions" and follow the current Institut Mittag-Leffler / International Press version.
-- Re-check the submission procedure, file-format and LaTeX requirements, and any editor-handling or pre-screening conventions.
-- Re-check MSC classification requirements and the journal's expectations on exposition and length.
-- Re-check authorship, competing-interests, and any AI-use disclosure requirements; confirm arXiv/preprint posting policy and documentation expectations for computer-assisted proofs.
+- Official submission instructions: https://www.mittag-leffler.se/publications/acta-mathematica/submission-of-manuscripts/ (read 2026-12-27).
+- Verified essentials, as of that date:
+  - Submit a PDF through EditFlow; normally only manuscripts prepared in LaTeX (preferred) or TeX are accepted. English, French, and German are allowed.
+  - Acceptance or rejection is decided by unanimous vote of the editorial board.
+  - Copyright passes to the publisher on submission and reverts if the paper is declined; authors may keep the submitted manuscript on their homepage and on non-commercial servers such as arXiv. Full texts of all articles are freely available online.
+- The page states no length limit, MSC rule, review mode, fee, competing-interests form, or AI-use policy; ask acta@mittag-leffler.se if one matters, and document any computer-assisted proof.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

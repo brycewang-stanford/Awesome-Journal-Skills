@@ -36,15 +36,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the legal/regulatory question, the data, the identification, and the headline result early, and says why it matters for law, regulation, or institutions.
 - Position against the relevant law-and-economics literature; "first to study legal change X" is not a contribution without an advance.
-- Uses an unstructured abstract; an appendix carries robustness, institutional detail, and data construction.
+- Uses an abstract of at most 150 words (a strict limit); an appendix carries robustness, institutional detail, and data construction.
 - Exhibits report interpretable magnitudes and transparent identification, with the legal/regulatory variation clearly described.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Law and Economics submission guidelines / instructions for authors" and follow the current University of Chicago Press version.
-- Re-check formatting, abstract requirements, anonymization, and figure/table standards on the submission system.
-- Re-check the current data and code availability / replication policy and any legal-data disclosure requirements.
+- Official author guidelines: https://www.journals.uchicago.edu/journals/jle/instruct (verified 2026-12-27 in the depth pack; the live page refuses automated reads, so it was read by search rendering and an archive snapshot of 2024-12-08).
+- Verified essentials, as of those dates:
+  - Single-blind review: the title page names all authors, so do not anonymize. Abstract of at most 150 words. The 2024 snapshot states no length limit.
+  - The JLE disclosure form, one per coauthor, is required with every submission and revision, even with nothing to disclose; without it the paper is not reviewed.
+  - Fee USD 100 for every manuscript submitted from 1 May 2026, nonrefundable; review does not start until it is paid.
+  - Note substantial LLM use, code included, in the acknowledgment footnote. Any reasonable citation style is accepted at submission.
+- Data policy: https://www.journals.uchicago.edu/journals/jle/data-policy. Accepted empirical papers supply data and programs before publication; flag proprietary data in the cover letter, which referees can see.
+- For the full workflow install `jle-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -76,6 +81,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the empirical identification clear JLE's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / abstract / data-code policy / legal data / exhibits>
+[Official items to re-check] <submission system / fee / disclosure form / abstract / data-code policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

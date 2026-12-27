@@ -28,7 +28,7 @@ The Lancet Digital Health is an Elsevier open-access title in the Lancet family,
 ## Method & evidence bar
 
 - The clinical question and the clinically meaningful endpoint must be explicit; technical performance metrics alone (AUC on a single dataset) do not establish fit.
-- Prediction and diagnostic models must follow TRIPOD (or TRIPOD-AI) reporting and report external/independent validation, calibration, and clinically relevant performance — not just internal cross-validation.
+- Prediction and diagnostic models should follow TRIPOD (or TRIPOD-AI) reporting (good practice: the journal's author guide does not name TRIPOD, but does require STARD for diagnostic accuracy) and report external/independent validation, calibration, and clinically relevant performance — not just internal cross-validation.
 - Trials of AI or digital interventions must follow the relevant CONSORT-AI / SPIRIT-AI extensions; registration of prospective trials is expected.
 - Datasets, cohorts, and patient populations must be described with attention to representativeness, bias, and generalizability across sites and subgroups (fairness/equity reporting).
 - Data and code availability is expected to the extent permitted by patient privacy; deposit code and provide data-access statements, with reproducibility supported where data cannot be shared.
@@ -37,16 +37,21 @@ The Lancet Digital Health is an Elsevier open-access title in the Lancet family,
 ## Structure & house style
 
 - The Lancet family uses a structured abstract and a defined Lancet article format; re-check current article types (Articles, Health Policy, Viewpoints, Comments) and their length limits on the live site.
-- A Research in context panel (evidence before this study / added value / implications) is a Lancet hallmark and is typically required for research articles.
+- A Research in context panel (evidence before this study / added value / implications) is required for all research papers, including systematic reviews, and carries no references.
 - Reporting-guideline checklists (TRIPOD-AI, CONSORT-AI, SPIRIT-AI, STROBE, PRISMA) are submitted alongside the manuscript as applicable.
 - Methods must give enough detail — model architecture, training/validation data provenance, preprocessing, and evaluation protocol — for independent appraisal and, ideally, reproduction.
 - Figures should communicate clinical performance and utility (calibration, decision-curve, subgroup) rather than only technical benchmarks; tables report cohort characteristics transparently.
-- As an open-access journal, an article-processing charge applies; confirm current APC and licensing (CC BY) terms.
+- As a fully open-access journal, it charges an article-processing charge for full-length peer-reviewed article types. Authors choose CC BY, CC BY-NC, or CC BY-NC-ND, but work with commercial funding only must use CC BY-NC-ND.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "The Lancet Digital Health information for authors" / "submission guidelines" and follow the current Elsevier/Lancet version.
+- Official author guidelines: https://www.thelancet.com/pb-assets/Lancet/authors/tldh-info-for-authors.pdf (August 2026 edition; read 2026-12-27).
+- Verified essentials, as of that date:
+  - Articles: up to 3,500 words of main text (4,500 for randomised controlled trials) with 30 references; five-paragraph summary (Background, Methods, Findings, Interpretation, Funding) not exceeding 300 words.
+  - Single-anonymised review by at least two reviewers and a statistician, after in-house assessment.
+  - Trials follow CONSORT 2025 and are submitted with the protocol; AI-intervention trials follow CONSORT-AI, and their protocols SPIRIT-AI. A data sharing statement is required, plus an AI declaration if AI tools were used.
+  - Submission is free; the APC amount is on the Lancet open-access page and was not verified.
 - Confirm the required reporting guideline(s) and checklists (TRIPOD/TRIPOD-AI, CONSORT-AI, SPIRIT-AI, STROBE, PRISMA) for your study type and prepare them.
 - Re-check trial-registration requirements, the Research in context panel format, structured-abstract rules, and current word and reference limits by article type.
 - Re-check data-sharing, code-availability, ethics/consent, competing-interests, funding, AI-use disclosure, open-access licensing, and current APC.

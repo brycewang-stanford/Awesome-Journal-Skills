@@ -39,7 +39,7 @@
     {
       "name": "aamas-skills",
       "source": "./AAMAS-Skills",
-      "description": "Twelve AAMAS-specific skills for autonomous-agents and multiagent-systems submission strategy, grounded in the official AAMAS 2026 Call for Papers, submission instructions, IFAAMAS proceedings, and the AAMAS 2027 OpenReview group.",
+      "description": "Twelve AAMAS-specific skills for autonomous-agents and multiagent-systems submission strategy, grounded in the official AAMAS 2027 Call for Papers, submission instructions, IFAAMAS proceedings, and the AAMAS 2027 OpenReview group.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -88,7 +88,7 @@
     {
       "name": "acm-ccs-skills",
       "source": "./ACM-CCS-Skills",
-      "description": "Twelve CCS-specific skills for security-conference submission strategy, grounded in the official ACM CCS 2026 Call for Papers, call for artifacts, HotCRP cycle sites, and SIGSAC award and steering pages.",
+      "description": "Twelve CCS-specific skills for security-conference submission strategy, grounded in the official ACM CCS 2027 Call for Papers and HotCRP site, the CCS 2026 call for artifacts, and SIGSAC award pages.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -102,14 +102,14 @@
     {
       "name": "aas-skills",
       "source": "./Acta-Automatica-Sinica-Skills",
-      "description": "面向《自动化学报》(Acta Automatica Sinica, AAS) 的 12 个中文技能，覆盖投稿、退修答复、录用定稿、代码数据可用性、可复现性、补充材料、审稿流程、中文写作规范、相关工作、实验设计、全流程与选题栏目定位。关键事实以官网 aas.net.cn、CNKI 与 CCF/中国自动化学会目录双源核实，核验日期 2026-07-09。",
+      "description": "面向《自动化学报》(Acta Automatica Sinica, AAS) 的 12 个中文技能，覆盖投稿、退修答复、录用定稿、代码数据可用性、可复现性、补充材料、审稿流程、中文写作规范、相关工作、实验设计、全流程与选题栏目定位。关键事实以官网 aas.net.cn、CNKI 与 CCF/中国自动化学会目录双源核实。",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "aes-skills",
       "source": "./Acta-Electronica-Sinica-Skills",
-      "description": "面向《电子学报》(Acta Electronica Sinica, AES) 的 12 个中文技能：中国电子学会主办的电子/信息/通信/信号处理旗舰月刊，覆盖 ejournal.org.cn 在线投稿到录用校样的全流程，事实经官网、CNKI/万方与 CCF 目录交叉核验。",
+      "description": "面向《电子学报》(Acta Electronica Sinica, AES) 的 12 个中文技能：中国电子学会主办的电子/信息/通信/信号处理旗舰月刊，覆盖在线投稿到录用校样的全流程，事实经官网、CNKI/万方与 CCF 目录交叉核验。",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -193,7 +193,7 @@
     {
       "name": "aerj-skills",
       "source": "./American-Educational-Research-Journal-Skills",
-      "description": "Twelve-skill bundle covering the American Educational Research Journal (AERJ) manuscript lifecycle across quantitative, qualitative, and mixed-methods education research and the journal's two sections (Social and Institutional Analysis; Teaching, Learning, and Human Development).",
+      "description": "Twelve-skill bundle covering the American Educational Research Journal (AERJ) manuscript lifecycle across quantitative, qualitative, and mixed-methods education research.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -347,7 +347,7 @@
     {
       "name": "cjc-skills",
       "source": "./Chinese-Journal-of-Computers-Skills",
-      "description": "面向《计算机学报》(Chinese Journal of Computers, CJC) 的 12 个中文技能，覆盖投稿、修回答复、录用定稿、代码数据可用性、可复现性、补充材料、审稿流程、中文写作规范、相关工作、实验设计、全流程与选题栏目定位。关键事实以官网、CNKI 与 CCF 推荐中文科技期刊目录双源核实，核验日期 2026-07-09。",
+      "description": "面向《计算机学报》(Chinese Journal of Computers, CJC) 的 12 个中文技能，覆盖投稿、修回答复、录用定稿、代码数据可用性、可复现性、补充材料、审稿流程、中文写作规范、相关工作、实验设计、全流程与选题栏目定位。关键事实以官网、CNKI 与 CCF 期刊目录核实。",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -403,14 +403,14 @@
     {
       "name": "colm-skills",
       "source": "./COLM-Skills",
-      "description": "Twelve COLM-specific skills for language-modeling research submissions, grounded in the COLM 2026 Call for Papers, key-dates page, submission instructions, author guide, and OpenReview group, checked on 2026-07-08.",
+      "description": "Twelve COLM-specific skills for language-modeling research submissions, grounded in the COLM 2026 Call for Papers, key-dates page, submission instructions, author guide, and OpenReview group.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "colt-skills",
       "source": "./COLT-Skills",
-      "description": "Twelve COLT-specific skills for learning-theory conference strategy, grounded in the COLT 2027 Call for Papers, learningtheory.org conference pages, and PMLR proceedings volumes checked on 2026-07-08.",
+      "description": "Twelve COLT-specific skills for learning-theory conference strategy, grounded in the COLT 2027 Call for Papers, learningtheory.org conference pages, and PMLR proceedings volumes.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -445,7 +445,7 @@
     {
       "name": "conext-skills",
       "source": "./CoNEXT-Skills",
-      "description": "Twelve CoNEXT-specific skills for the ACM International Conference on emerging Networking EXperiments and Technologies and its PACMNET journal-style publication model, grounded in the CoNEXT 2026/2025 calls, PACMNET journal pages, ACM Digital Library, and dblp.",
+      "description": "Twelve CoNEXT-specific skills for the ACM International Conference on emerging Networking EXperiments and Technologies and its PACMNET journal-style publication model, grounded in the CoNEXT 2027/2026 calls, PACMNET journal pages, ACM Digital Library, and dblp.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -473,7 +473,7 @@
     {
       "name": "crim-skills",
       "source": "./Criminology-Skills",
-      "description": "Twelve-skill bundle covering the Criminology (ASC / Wiley) manuscript lifecycle, from theory-forward topic selection through crime-data analysis, transparency, blinded review, and R&R rebuttals.",
+      "description": "Twelve-skill bundle covering the Criminology (ASC) manuscript lifecycle, from theory-forward topic selection through crime-data analysis, transparency, blinded review, and R&R rebuttals.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -543,7 +543,7 @@
     {
       "name": "ecai-skills",
       "source": "./ECAI-Skills",
-      "description": "Twelve ECAI-specific skills for the EurAI European Conference on Artificial Intelligence and its IOS Press FAIA open-access proceedings, grounded in the IJCAI-ECAI 2026 call, the ECAI 2024/2023 calls, the FAIA volumes, eurai.org, and dblp.",
+      "description": "Twelve ECAI-specific skills for the EurAI European Conference on Artificial Intelligence, grounded in the ECAI 2027 main-track and PAIS calls, earlier ECAI calls, the FAIA volumes, eurai.org, and dblp.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -585,14 +585,14 @@
     {
       "name": "edbt-skills",
       "source": "./EDBT-Skills",
-      "description": "Twelve EDBT-specific skills for the European Extending Database Technology conference, its multiple-cycle rolling submission model, and its OpenProceedings.org open-access publication path, grounded in the EDBT/ICDT 2026 Tampere calls, the EDBT 2027 cycle deadlines, OpenProceedings.org, and dblp.",
+      "description": "Twelve EDBT-specific skills for the European Extending Database Technology conference, its multiple-cycle rolling submission model, and its OpenProceedings.org open-access publication path, grounded in the EDBT/ICDT 2027 Lille calls and cycle dates, OpenProceedings.org, and dblp.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "emnlp-skills",
       "source": "./EMNLP-Skills",
-      "description": "Twelve EMNLP-specific skills for empirical NLP conference submission strategy, grounded in the EMNLP 2026 Call for Papers, the ACL Rolling Review May 2026 cycle, OpenReview groups, and the ACL Anthology.",
+      "description": "Twelve EMNLP-specific skills for empirical NLP conference submission strategy, grounded in the EMNLP 2026 Call for Papers, current ACL Rolling Review rules, OpenReview groups, and the ACL Anthology.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -676,7 +676,7 @@
     {
       "name": "fast-skills",
       "source": "./FAST-Skills",
-      "description": "Twelve FAST-specific skills for the USENIX Conference on File and Storage Technologies, covering its storage discipline, two-deadline USENIX double-blind cycle, one-shot revision, and artifact badging, grounded in the FAST '26/'27 calls, the USENIX artifact policy, ACM Digital Library, and dblp.",
+      "description": "Twelve FAST-specific skills for the USENIX Conference on File and Storage Technologies, covering its storage discipline, two-deadline USENIX double-blind cycle, one-shot revision, and artifact badging, grounded in the FAST '26-'28 calls, the USENIX artifact policy, ACM Digital Library, and dblp.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -725,7 +725,7 @@
     {
       "name": "gcb-skills",
       "source": "./Global-Change-Biology-Skills",
-      "description": "Twelve-skill bundle covering the Global Change Biology (GCB) manuscript lifecycle — from global-change significance and study design through mechanism-first exhibits, open-data archiving, submission via ScholarOne, and revision.",
+      "description": "Twelve-skill bundle covering the Global Change Biology (GCB) manuscript lifecycle — from global-change significance and study design through mechanism-first exhibits, open-data archiving, submission, and revision.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -795,7 +795,7 @@
     {
       "name": "iccv-skills",
       "source": "./ICCV-Skills",
-      "description": "Twelve ICCV-specific skills for the odd-year IEEE/CVF International Conference on Computer Vision, grounded in the ICCV 2025 Call for Papers, Author and Reviewer Guidelines, the 2025 Changes page, OpenReview group, and CVF open access, checked 2026-07-08.",
+      "description": "Twelve ICCV-specific skills for the odd-year IEEE/CVF International Conference on Computer Vision, grounded in the ICCV 2027 Call for Papers and Dates page, the ICCV 2025 Author and Reviewer Guidelines, OpenReview, and CVF open access.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -837,35 +837,35 @@
     {
       "name": "icra-skills",
       "source": "./ICRA-Skills",
-      "description": "Twelve ICRA-specific skills covering robotics venue routing (direct ICRA vs RA-L with conference presentation), PaperPlaza mechanics, the 6+2 page rule, video attachments, real-robot experiment standards, and IEEE camera-ready publication, anchored to the verified ICRA 2026 cycle and announced ICRA 2027 pages.",
+      "description": "Twelve ICRA-specific skills covering robotics venue routing (direct ICRA vs RA-L with conference presentation), PaperPlaza mechanics, the 8-page limit, video attachments, real-robot experiment standards, and IEEE camera-ready publication, anchored to the ICRA 2027 call and the ICRA 2026 cycle.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "icse-skills",
       "source": "./ICSE-Skills",
-      "description": "Twelve ICSE-specific skills for software-engineering conference strategy, grounded in the official ICSE 2028 Research Track call for papers (re-verified 2026-11-24), the ICSE 2027 artifact-evaluation, NIER and journal-first tracks, and ICSE 2026 cycle records.",
+      "description": "Twelve ICSE-specific skills for software-engineering conference strategy, grounded in the official ICSE 2028 Research Track call for papers, the ICSE 2027 artifact-evaluation, NIER and journal-first tracks, and ICSE 2026 cycle records.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "icsme-skills",
       "source": "./ICSME-Skills",
-      "description": "Twelve ICSME-specific skills for the IEEE International Conference on Software Maintenance and Evolution, its single-round double-anonymous research track, and its Journal-First, Registered Reports, RENE, and ROSE-Festival artifact culture, grounded in the ICSME 2027 researchr call, IEEE Xplore, and dblp.",
+      "description": "Twelve ICSME-specific skills for the IEEE International Conference on Software Maintenance and Evolution, its single-round double-anonymous research track, and its Journal-First, Registered Reports, and ROSE-Festival artifact culture, grounded in the ICSME 2027 researchr call, IEEE Xplore, and dblp.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "ieee-sp-skills",
       "source": "./IEEE-SP-Skills",
-      "description": "Twelve IEEE S&P-specific skills for security/privacy conference submission strategy, grounded in the official S&P 2027 Call for Papers, cycle deadline pages, the S&P 2026 artifact-evaluation pages, and the IEEE TC on Security and Privacy site.",
+      "description": "Twelve IEEE S&P-specific skills for security/privacy conference submission strategy, grounded in the official S&P 2027 Call for Papers, cycle deadline pages, the S&P 2027 artifact-evaluation page, and the IEEE TC on Security and Privacy site.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "ijcai-skills",
       "source": "./IJCAI-Skills",
-      "description": "Twelve IJCAI-specific skills for AI conference submission strategy, grounded in official IJCAI 2027 CFP, submissions FAQ, author response FAQ, reproducibility guidelines, author kit, important dates, peer-review principles, and conflict policy.",
+      "description": "Twelve IJCAI-specific skills for AI conference submission strategy, grounded in official IJCAI 2027 CFP, submission-process page, reproducibility guidelines, author kit, important dates, peer-review principles, and conflict policy.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -921,7 +921,7 @@
     {
       "name": "interspeech-skills",
       "source": "./INTERSPEECH-Skills",
-      "description": "Twelve Interspeech-specific skills covering the full ISCA conference cycle — topic fit, submission, paper update, review and rebuttal, camera-ready, artifacts, reproducibility, and presentation — grounded in the Interspeech 2027 (São Paulo) call and Interspeech 2026 (Sydney) official sources, re-verified 2026-11-24.",
+      "description": "Twelve Interspeech-specific skills covering the full ISCA conference cycle — topic fit, submission, paper update, review and rebuttal, camera-ready, artifacts, reproducibility, and presentation — grounded in the Interspeech 2027 (São Paulo) call and Interspeech 2026 (Sydney) official sources.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -942,7 +942,7 @@
     {
       "name": "isca-skills",
       "source": "./ISCA-Skills",
-      "description": "Twelve ISCA-specific skills covering the full arc from architecture-venue fit through HotCRP submission, two-round review with rebuttal and revision, camera-ready, and ACM-badged artifact evaluation, grounded in ISCA 2026 official pages checked 2026-07-08.",
+      "description": "Twelve ISCA-specific skills covering the full arc from architecture-venue fit through HotCRP submission, two-round review with rebuttal and revision, camera-ready, and ACM-badged artifact evaluation, grounded in the ISCA 2027 call and ISCA 2026 pages.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -956,7 +956,7 @@
     {
       "name": "itcs-skills",
       "source": "./ITCS-Skills",
-      "description": "Twelve ITCS-specific skills for the Innovations in Theoretical Computer Science conference and its open-access LIPIcs publication model, grounded in the ITCS 2026 Bocconi call, itcs-conf.org, the LIPIcs/DROPS proceedings, and dblp.",
+      "description": "Twelve ITCS-specific skills for the Innovations in Theoretical Computer Science conference and its open-access LIPIcs publication model, grounded in the ITCS 2027 call, itcs-conf.org, the LIPIcs/DROPS proceedings, and dblp.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1019,7 +1019,7 @@
     {
       "name": "jcadcg-skills",
       "source": "./Journal-of-CAD-and-Computer-Graphics-Skills",
-      "description": "面向《计算机辅助设计与图形学学报》(Journal of Computer-Aided Design & Computer Graphics, JCAD&CG) 的 12 个中文技能，覆盖投稿、修回答复、录用定稿、代码数据可用性、可复现性、补充材料、审稿流程、中文写作规范、相关工作、图形/几何实验设计、全流程与选题栏目定位。关键事实以官网 jcad.cn、CNKI 与 CCF 推荐中文科技期刊目录双源核实，核验日期 2026-07-09。",
+      "description": "面向《计算机辅助设计与图形学学报》(Journal of Computer-Aided Design & Computer Graphics, JCAD&CG) 的 12 个中文技能，覆盖投稿、修回答复、录用定稿、代码数据可用性、可复现性、补充材料、审稿流程、中文写作规范、相关工作、图形/几何实验设计、全流程与选题栏目定位。关键事实以官网 jcad.cn、CNKI 与 CCF 推荐中文科技期刊目录核实。",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1033,7 +1033,7 @@
     {
       "name": "jcrd-skills",
       "source": "./Journal-of-Computer-Research-and-Development-Skills",
-      "description": "面向《计算机研究与发展》(Journal of Computer Research and Development, JCRD) 的 12 个投稿技能，覆盖专题选题、中文科技写作、实验与综述、双盲投稿、审稿与修回、录用定稿及代码数据可用性，基于 2026-07-09 对官网 crad.ict.ac.cn、CNKI/万方与 CCF 目录的交叉核验。",
+      "description": "面向《计算机研究与发展》(Journal of Computer Research and Development, JCRD) 的 12 个投稿技能，覆盖专题选题、中文科技写作、实验与综述、双盲投稿、审稿与修回、录用定稿及代码数据可用性，据官网 crad.ict.ac.cn 与 CCF 分级目录直接复核。",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1278,7 +1278,7 @@
     {
       "name": "management-world-skills",
       "source": "./Journal-of-Management-World-Skills",
-      "description": "Eleven-skill bundle covering the 《管理世界》 manuscript lifecycle: workflow router, China-context topic selection, literature review, identification, institutional background, mechanism / heterogeneity, tables and figures, policy implications, submission preflight, R&R rebuttal, and post-acceptance data-and-code replication package.",
+      "description": "Eleven-skill bundle covering the 《管理世界》 manuscript lifecycle: workflow router, China-context topic selection, literature review, identification, institutional background, mechanism / heterogeneity, tables and figures, policy implications, submission preflight, R&R rebuttal, and voluntary data-and-code replication package.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1446,14 +1446,14 @@
     {
       "name": "jonc-skills",
       "source": "./Journal-on-Communications-Skills",
-      "description": "Twelve 《通信学报》(Journal on Communications, JOC) skills for the China Institute of Communications flagship monthly, grounded in the official infocomm-journal.com/txxb 投稿须知, the CBPT 投稿系统, CNKI/万方 期刊主页, and the CCF 推荐中文科技期刊目录 checked on 2026-07-09.",
+      "description": "Twelve 《通信学报》(Journal on Communications, JOC) skills for the China Institute of Communications flagship monthly, grounded in the official joconline.com.cn 投稿须知, 稿件格式要求 and 审稿流程 pages and the CCF 分级目录.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "kdd-skills",
       "source": "./KDD-Skills",
-      "description": "Twelve KDD-specific skills covering data-mining conference strategy across both submission cycles: track selection, sigconf submission, rebuttal, Resubmit handling, deployment evidence, and ACM proceedings publication, grounded in official KDD 2026 CFPs and OpenReview groups.",
+      "description": "Twelve KDD-specific skills covering data-mining conference strategy across both submission cycles: track selection, sigconf submission, rebuttal, Resubmit handling, deployment evidence, and ACM proceedings publication, grounded in official KDD 2027 CFPs and OpenReview groups.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1523,7 +1523,7 @@
     {
       "name": "mlsys-skills",
       "source": "./MLSys-Skills",
-      "description": "Twelve MLSys-specific skills for machine-learning-and-systems conference submission strategy, grounded in the official MLSys 2026 Call for Research Papers, Industrial Track CFP, Call for Artifact Evaluations, and dates/organization pages.",
+      "description": "Twelve MLSys-specific skills for machine-learning-and-systems conference submission strategy, grounded in the official MLSys 2027 Call for Papers and the MLSys 2026 research, industrial-track and artifact-evaluation calls.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1600,7 +1600,7 @@
     {
       "name": "nsdi-skills",
       "source": "./NSDI-Skills",
-      "description": "Twelve NSDI-specific skills covering the spring/fall submission calendar, track choice, evaluation design with real traces and testbeds, one-shot revise-and-resubmit, artifact badges, and camera-ready duties, grounded in the NSDI '27 and NSDI '26 official pages checked on 2026-07-08.",
+      "description": "Twelve NSDI-specific skills covering the spring/fall submission calendar, track choice, evaluation design with real traces and testbeds, one-shot revise-and-resubmit, artifact badges, and camera-ready duties, grounded in the NSDI '27 and NSDI '26 official pages.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1670,7 +1670,7 @@
     {
       "name": "pldi-skills",
       "source": "./PLDI-Skills",
-      "description": "Twelve PLDI-specific skills for programming-languages conference strategy, grounded in the PLDI 2026 Call for Papers, pldi26.sigplan.org track pages, PACMPL author guidelines, and SIGPLAN's Empirical Evaluation Guidelines.",
+      "description": "Twelve PLDI-specific skills for programming-languages conference strategy, grounded in the PLDI 2027 Call for Papers, pldi27.sigplan.org track pages, PACMPL author guidelines, and SIGPLAN's Empirical Evaluation Guidelines.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1705,7 +1705,7 @@
     {
       "name": "pods-skills",
       "source": "./PODS-Skills",
-      "description": "Twelve PODS-specific skills for the ACM SIGMOD/SIGACT Symposium on Principles of Database Systems and its PACMMOD PODS-track publication model, grounded in the PODS 2026/2027 calls, the sigmod.org PODS pages, the ACM Digital Library / PACMMOD, and dblp.",
+      "description": "Twelve PODS-specific skills for the ACM SIGMOD/SIGACT Symposium on Principles of Database Systems and its PACMMOD PODS-track publication model, grounded in the PODS 2026-2028 calls, the sigmod.org PODS pages, the ACM Digital Library / PACMMOD, and dblp.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1719,7 +1719,7 @@
     {
       "name": "population-and-development-review-skills",
       "source": "./Population-and-Development-Review-Skills",
-      "description": "Twelve-skill bundle covering the Population and Development Review (PDR) manuscript lifecycle across the demography-and-development intersection, with demographic methods (life tables, decomposition, event history, age-period-cohort, projections), synthetic-essay craft, double-anonymized review, Free Format ScholarOne submission, and no author fees under the standard model.",
+      "description": "Twelve-skill bundle covering the Population and Development Review (PDR) manuscript lifecycle across the demography-and-development intersection, with demographic methods (life tables, decomposition, event history, age-period-cohort, projections), synthetic-essay craft, double-anonymized review, Free Format Research Exchange submission, and no author fees (standard model).",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1754,7 +1754,7 @@
     {
       "name": "psychological-review-skills",
       "source": "./Psychological-Review-Skills",
-      "description": "Twelve-skill theory-development bundle for Psychological Review, the APA's new-theory/formal-model flagship. Theory-problem framing, formal/conceptual model construction, prediction derivation against rival models and existing data, scope and boundary conditions, model diagrams and simulation-of-model-behavior exhibits, APA style, contribution differentiation, and masked review via Editorial Manager. NO primary empirical reports — that is the lane of the JEP family / Psychological Science.",
+      "description": "Twelve-skill theory-development bundle for Psychological Review, the APA's new-theory/formal-model flagship. Theory-problem framing, formal/conceptual model construction, prediction derivation against rival models and existing data, scope and boundary conditions, model diagrams and simulation-of-model-behavior exhibits, APA style, contribution differentiation, and peer review via Editorial Manager. NO primary empirical reports — that is the lane of the JEP family / Psychological Science.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1803,7 +1803,7 @@
     {
       "name": "recsys-skills",
       "source": "./RecSys-Skills",
-      "description": "Twelve RecSys-specific skills for recommender-systems conference submission strategy, grounded in the official RecSys 2026 Call for Contributions, recsys.acm.org cycle pages, ACM Digital Library proceedings, and dblp.",
+      "description": "Twelve RecSys-specific skills for recommender-systems conference submission strategy, grounded in the official RecSys 2027 and 2026 calls, recsys.acm.org cycle pages, ACM Digital Library proceedings, and dblp.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1880,7 +1880,7 @@
     {
       "name": "ssi-skills",
       "source": "./Scientia-Sinica-Informationis-Skills",
-      "description": "面向《中国科学：信息科学》(SCIENTIA SINICA Informationis, SSI) 的 12 个中文技能，覆盖国家级大信息学科旗舰的投稿、审稿、修回与录用全流程，事实以官网 scis.scichina.com 与 CNKI/万方双源核实（2026-07-09），未确认项标注待核实。",
+      "description": "面向《中国科学：信息科学》(SCIENTIA SINICA Informationis, SSI) 的 12 个中文技能，覆盖国家级大信息学科旗舰的投稿、审稿、修回与录用全流程，事实以官网 scis.scichina.com 与 CNKI/万方双源核实，未确认项标注待核实。",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1894,21 +1894,21 @@
     {
       "name": "sigcomm-skills",
       "source": "./SIGCOMM-Skills",
-      "description": "Twelve SIGCOMM-specific skills for the ACM networking flagship: single-deadline venue strategy, double-blind HotCRP submission (SIGCOMM 2027, February 2, 2027 deadline), no-rebuttal collaborative review and the CCR-acceptance route, measurement-grade evaluation, ACM artifact badges, and TAPS proceedings.",
+      "description": "Twelve SIGCOMM-specific skills for the ACM networking flagship: single-deadline venue strategy, double-blind HotCRP submission (SIGCOMM 2027, February 2, 2027 deadline), no-rebuttal collaborative review and a journal-only option, measurement-grade evaluation, ACM artifact badges, and PACMNET articles.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "siggraph-skills",
       "source": "./SIGGRAPH-Skills",
-      "description": "Twelve SIGGRAPH-specific skills for the ACM SIGGRAPH / SIGGRAPH Asia Technical Papers program and its ACM Transactions on Graphics (TOG) journal-integrated publication model, grounded in the SIGGRAPH 2026 and SIGGRAPH Asia 2026 technical-papers calls, ACM Digital Library TOG, and dblp.",
+      "description": "Twelve SIGGRAPH-specific skills for the ACM SIGGRAPH / SIGGRAPH Asia Technical Papers program and its ACM Transactions on Graphics (TOG) journal-integrated publication model, grounded in the SIGGRAPH 2027 and SIGGRAPH Asia 2026 technical-papers calls, ACM Digital Library TOG, and dblp.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "sigir-skills",
       "source": "./SIGIR-Skills",
-      "description": "Twelve SIGIR-specific skills covering the ACM flagship IR conference's multi-track submission system, test-collection evaluation standards, significance-testing norms, and ACM Digital Library publication pipeline, grounded in the SIGIR 2027 call (50th SIGIR, San Jose) re-verified 2026-11-24.",
+      "description": "Twelve SIGIR-specific skills covering the ACM flagship IR conference's multi-track submission system, test-collection evaluation standards, significance-testing norms, and ACM Digital Library publication pipeline, grounded in the SIGIR 2027 call (50th SIGIR, San Jose).",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1978,7 +1978,7 @@
     {
       "name": "soda-skills",
       "source": "./SODA-Skills",
-      "description": "Twelve SODA-specific skills for algorithms-conference submission strategy, grounded in the SODA 2027 SIAM conference and submission pages, the soda27 HotCRP site, SIAM epubs proceedings volumes, and dblp, checked on 2026-07-08.",
+      "description": "Twelve SODA-specific skills for algorithms-conference submission strategy, grounded in the SODA 2027 SIAM conference and submission pages, the soda27 HotCRP site, SIAM epubs proceedings volumes, and dblp.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -1992,7 +1992,7 @@
     {
       "name": "stoc-skills",
       "source": "./STOC-Skills",
-      "description": "Twelve STOC-specific skills for theoretical-computer-science conference submission strategy, grounded in the official STOC 2026 Call for Papers, HotCRP portal, SIGACT prize and policy pages, and ACM Digital Library proceedings checked on 2026-07-08.",
+      "description": "Twelve STOC-specific skills for theoretical-computer-science conference submission strategy, grounded in the official STOC 2027 Call for Papers, HotCRP portal, SIGACT prize and policy pages, and ACM Digital Library proceedings.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -2041,21 +2041,21 @@
     {
       "name": "the-web-conference-skills",
       "source": "./The-Web-Conference-Skills",
-      "description": "Twelve Web Conference-specific skills for submitting to the ACM Web Conference (formerly WWW), grounded in the WWW 2026 research-tracks CFP, artifact-badging call, ACM Digital Library proceedings records, and SIGWEB venue announcements.",
+      "description": "Twelve Web Conference-specific skills for submitting to the ACM Web Conference (formerly WWW), grounded in the WWW 2027 research call, WWW 2026 badging call, ACM Digital Library proceedings records, and SIGWEB venue announcements.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "uai-skills",
       "source": "./UAI-Skills",
-      "description": "Twelve UAI-specific skills for probabilistic-AI conference submission strategy, grounded in official AUAI / UAI 2026 conference pages, the UAI OpenReview group, PMLR proceedings volumes, and the AUAI Code of Conduct.",
+      "description": "Twelve UAI-specific skills for probabilistic-AI conference submission strategy, grounded in official AUAI / UAI 2027 conference pages, the UAI OpenReview group, PMLR proceedings volumes, and the AUAI Code of Conduct.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "uist-skills",
       "source": "./UIST-Skills",
-      "description": "Twelve UIST-specific skills for interface-systems conference strategy, grounded in the official UIST 2026 Call for Participation, Author Guide, and organizers pages, plus ACM DL and dblp proceedings records, checked on 2026-07-08.",
+      "description": "Twelve UIST-specific skills for interface-systems conference strategy, grounded in the official UIST 2026 Call for Participation, Author Guide, and organizers pages, plus ACM DL and dblp proceedings records.",
       "version": "1.2.0",
       "category": "academic"
     },
@@ -2104,28 +2104,28 @@
     {
       "name": "wsdm-skills",
       "source": "./WSDM-Skills",
-      "description": "Twelve WSDM-specific skills for web search and data mining conference submissions, grounded in the WSDM 2026 CFP, the WSDM 2027 conference site, ACM Digital Library proceedings, and dblp metadata.",
+      "description": "Twelve WSDM-specific skills for web search and data mining conference submissions, grounded in the WSDM 2027 calls, the WSDM 2026 CFP, ACM Digital Library proceedings, and dblp metadata.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "yale-law-journal-skills",
       "source": "./Yale-Law-Journal-Skills",
-      "description": "Twelve-skill bundle covering the The Yale Law Journal (YLJ) manuscript lifecycle for Articles, Essays, Features, student Notes & Comments, and the online YLJ Forum.",
+      "description": "Twelve-skill bundle covering the The Yale Law Journal (YLJ) manuscript lifecycle for Articles, Essays, student Notes & Comments, and the online YLJ Forum.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "research-toolkit-skills",
       "source": "./Research-Toolkit-Skills",
-      "description": "Cross-journal author workflow toolkit (11 skills): pick the venue (journal-match runs tools/match_venues.py over a generated index of 743 venues with a resubmission-ladder graph, and is measured against a held-out gold set), cost the submission ladder in months and probability of placing, verify an unfamiliar venue against primary sources before submitting, reframe a manuscript from one venue to another, run the analysis through the StatsPAI / Stata MCP execution bridge, self-check submission readiness, score desk-reject risk against the target's own documented triggers, rehearse a calibrated referee panel, draft the point-by-point response, and assemble a Data-Editor replication package. Venue-neutral; reads each target pack's skills + official-source-map for the venue bar and live facts.",
+      "description": "Cross-journal author workflow toolkit (11 skills): pick the venue (journal-match runs tools/match_venues.py over a generated index of 758 venues with a resubmission-ladder graph, and is measured against a held-out gold set), cost the submission ladder in months and probability of placing, verify an unfamiliar venue against primary sources before submitting, reframe a manuscript from one venue to another, run the analysis through the StatsPAI / Stata MCP execution bridge, self-check submission readiness, score desk-reject risk against the target's own documented triggers, rehearse a calibrated referee panel, draft the point-by-point response, and assemble a Data-Editor replication package. Venue-neutral; reads each target pack's skills + official-source-map for the venue bar and live facts.",
       "version": "1.2.0",
       "category": "academic"
     },
     {
       "name": "vis-skills",
       "source": "./VIS-Skills",
-      "description": "Twelve IEEE VIS-specific skills for the IEEE Visualization Conference and its journal-integrated IEEE TVCG publication model, grounded in the IEEE VIS 2026 call, ieeevis.org, IEEE Xplore/TVCG, the Precision Conference System, and dblp.",
+      "description": "Twelve IEEE VIS-specific skills for the IEEE Visualization Conference and its journal-integrated IEEE TVCG publication model, grounded in the IEEE VIS 2027 call, ieeevis.org, IEEE Xplore/TVCG, the Precision Conference System, and dblp.",
       "version": "1.2.0",
       "category": "academic"
     }

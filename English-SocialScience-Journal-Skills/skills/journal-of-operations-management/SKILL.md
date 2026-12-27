@@ -7,9 +7,9 @@ description: Use when targeting Journal of Operations Management (JOM) or decidi
 
 ## Journal positioning
 
-The Journal of Operations Management (JOM) is a leading empirical home for operations and supply-chain management research, with a long tradition of survey-based, behavioral, and theory-driven empirical work. It is OM's empirical flagship in the way M&SOM anchors analytical OM: JOM rewards papers that test or build operations theory with strong primary or secondary data, and it takes construct measurement and research design seriously. This is the OM "JOM" — distinct from the management *Journal of Management*. The readership is the empirical OM and SCM community.
+The Journal of Operations Management (JOM) is a leading empirical home for operations and supply-chain management research, with a long tradition of survey-based, behavioral, and theory-driven empirical work. It is OM's empirical flagship in the way M&SOM anchors analytical OM: JOM rewards papers that test or build operations theory with strong primary or secondary data, and it takes construct measurement and research design seriously. It is published by Wiley for the Association for Supply Chain Management (ASCM). This is the OM "JOM" — distinct from the management *Journal of Management*. The readership is the empirical OM and SCM community.
 
-This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the publisher's JOM site and the editorial submission system.
+This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JOM author site (jom-hub.com) and the editorial submission system.
 
 ## When to trigger
 
@@ -42,8 +42,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Operations Management author guidelines / information for authors" and follow the current publisher version.
-- Re-check word/length limits, abstract format, anonymization for double-blind review, reference style, and structured-abstract requirements if any.
+- Official author guidelines: https://www.jom-hub.com/submissions/author-guidelines and https://www.jom-hub.com/submissions/documents-support (facts below from the JOM depth pack's source map, verified 2026-11-24 on the live pages; Wiley's own guidelines page could not be read directly).
+- Verified essentials, as of that date:
+  - Double-blind review, except that the editors-in-chief and department editors see author identities; separate title page and anonymized manuscript through Wiley Research Exchange (wiley.atyponrex.com/journal/JOOM).
+  - No strict page limit, but most manuscripts should not need more than 40 pages including references and print appendices; double-spaced, 11-point font. No abstract word limit was found.
+  - A cover letter naming 2 departments (one preferred), at least 3 associate editors, and at least 3 editorial-board reviewers is required, as is the submission checklist.
+  - Disclose AI use and prior dissertation, conference, or data use; keep replication data and code for at least 10 years. No submission fee is mentioned on the pages read; confirm in the portal.
+- For the full workflow install `jom-skills`.
+- Re-check length guidance, any abstract limit, anonymization, and reference style (APA; any consistent style is accepted at first submission).
 - Re-check the current open-science, data/code availability, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 

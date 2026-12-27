@@ -8,12 +8,13 @@
 | At a glance | |
 |---|---|
 | **Field** | Management |
-| **Publisher** | Wiley-Blackwell (for the Society for the Advancement of Management Studies) |
-| **Founded** | 1964 |
+| **Publisher** | Wiley (for the Society for the Advancement of Management Studies) |
+| **Founded** | 1963 (first issue 1964) |
 | **ISSN** | 0022-2380 (print) · 1467-6486 (online) |
+| **Frequency** | 8 issues/year |
 | **Standing** | FT50 |
 | **Official** | [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/journal/14676486) |
-| **Checked** | 2026-06-17 |
+| **Checked** | 2026-12-27 |
 
 **▶ Use the skill — [`journal-of-management-studies`](../English-SocialScience-Journal-Skills/skills/journal-of-management-studies/):** venue fit, framing, the method-and-evidence bar, house style, and desk-reject heuristics.
 

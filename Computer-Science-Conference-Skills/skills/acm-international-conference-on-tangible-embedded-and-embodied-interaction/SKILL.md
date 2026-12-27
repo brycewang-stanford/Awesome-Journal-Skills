@@ -76,9 +76,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://tei.acm.org/
+- Official call for papers, TEI'27 (21st edition, Lisbon, January 24-27, 2027; theme "The Body in Space"): https://tei.acm.org/2027/call-for-papers.html (read 2026-12-27).
+- Edition status: the TEI'27 paper deadline passed on August 6, 2026. No TEI'28 call was found on tei.acm.org on 2026-12-27.
+- Verified essentials, TEI'27, as of that date:
+  - No minimum or maximum length; about 7,000-8,000 words (excluding references, captions and appendices) is typical, and length must be proportional to the contribution. Submit in the one-column ACM/TAPS template.
+  - Contribution types: Artifact, Method, Theory, Empirical. Pictorials, work-in-progress, arts and performances, studios and the student design competition have separate calls.
+  - Anonymized under a relaxed model: names, affiliations and acknowledgments removed, own citations left intact. The call asks authors to avoid AI-generated text, and any AI-tool use must be disclosed in the acknowledgements section.
+  - Three reviews per paper; decisions are accept, conditional accept (mandatory changes checked by the 1AC) or reject. The published timeline has no rebuttal step. In-person conference; one author must register and present. Open access: no APC for ACM Open institutions, otherwise $500 (ACM/SIG member) or $750 unless waived.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the current ACM PCS/Precision Conference author guide and contribution-type policy.
+- Portal: PCS (Precision Conference) for TEI'27; the preferred presentation format (talk, demo, poster) is chosen at submission.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

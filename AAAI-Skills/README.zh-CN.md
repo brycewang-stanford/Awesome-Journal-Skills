@@ -4,11 +4,16 @@
 OpenReview 投稿检查、两阶段审稿、AI-assisted review pilot、短 rebuttal、可复现性
 checklist、补充材料和 camera-ready 出版准备。
 
-官方依据核验日期：2026-08-26，已锚定到 **AAAI-27**（第 41 届，2027 年 2 月 16-23 日，蒙特利尔）。
+官方依据复核日期：2026-12-27，已锚定到 **AAAI-27**（第 41 届，2027 年 2 月 16-23 日，蒙特利尔；
+投稿、录用通知和 camera-ready 日期均已过，AAAI-28 尚未发布 CFP）。
 主要来源包括 AAAI-27 conference page、Main Technical Track CFP、submission instructions、
 review process、supplementary-material rules、author policies 和 publication/attendance rules。
 其中 rebuttal FAQ 与 AI-assisted review pilot FAQ 两项仍取自 AAAI-26——AAAI-27 尚未发布对应页面，
 source map 在对应行已注明。详见 `resources/official-source-map.md`。
+
+**AI 使用政策。** AAAI-27 有两个互相冲突的官方作者政策页面。现行页面（会议菜单所链接）允许作者审慎
+使用生成式 AI 工具撰写论文，并由作者承担全部责任；旧页面则禁止实验分析之外的 LLM 生成文本。此外，
+AAAI 出版政策要求在论文中说明所用 AI 系统的作用。
 
 ## Skills
 

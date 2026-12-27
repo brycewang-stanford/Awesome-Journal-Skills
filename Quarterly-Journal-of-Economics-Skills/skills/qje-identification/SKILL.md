@@ -15,7 +15,7 @@ description: Use when the causal identification strategy is the bottleneck for a
 
 ## The QJE identification bar
 
-QJE rewards **credible identification serving a big question**, not technique for its own sake. Editorial reality shapes the bar: five Harvard-based Editors (Barro, Katz, Nunn, Shleifer, Stantcheva as of 2024) desk-screen in roughly two weeks, so the identifying variation must be legible and convincing on a first read. QJE's own canon mixes clean experiments and quasi-experiments with reduced-form ambition — e.g., Chetty, Hendren, Kline & Saez, "Where is the Land of Opportunity?" (QJE 2014), and Chetty et al. on Project STAR kindergarten effects (QJE 2011). The credibility ranking editors and referees implicitly apply (strong → weaker):
+QJE rewards **credible identification serving a big question**, not technique for its own sake. Editorial reality shapes the bar: five Editors (Barro, Katz, Shleifer and Stantcheva at Harvard, Nunn at UBC; re-verified 2026-12-27) desk-screen in roughly two weeks, so the identifying variation must be legible and convincing on a first read. QJE's own canon mixes clean experiments and quasi-experiments with reduced-form ambition — e.g., Chetty, Hendren, Kline & Saez, "Where is the Land of Opportunity?" (QJE 2014), and Chetty et al. on Project STAR kindergarten effects (QJE 2011). The credibility ranking editors and referees implicitly apply (strong → weaker):
 
 1. **RCT / field experiment** with pre-registration and balance
 2. **Sharp/fuzzy RDD** at a clean policy threshold

@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: semantic web, knowledge graphs, ontologies, linked data, reasoning, and web-scale knowledge infrastructure.
 - Distinctive fingerprint for reviewer calibration: semantic, knowledge, graphs, ontologies, linked, data, reasoning, web-scale, infrastructure, venue-specific, contribution, iswc.
-- Official anchor domain: iswc.net. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor domain: semanticweb.org (one subdomain per year, such as iswc2026.semanticweb.org). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -64,16 +64,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; reviewers punish overclaiming and hidden cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://iswc.net/
+- Newest published call: https://iswc2026.semanticweb.org/#/calls/research (read 2026-12-27). Series page: https://swsa.semanticweb.org/conferences/. Do not use `iswc.net`: it leads to the wearable-computing symposium held with UbiComp, a different ISWC.
+- **Edition status:** ISWC 2026 (25th, Bari, October 25-29, 2026) has met; abstracts were due May 2 and papers May 7, 2026. ISWC 2027 (26th) is set for Montevideo, October 24-28, 2027, with only a save-the-date page at https://iswc2027.semanticweb.org/. The bullets below are **2026** research-track rules.
+- **Length and format:** 15 pages excluding references and the generative-AI declaration; Springer LNCS style, PDF or HTML; annexes go after the references and do not count.
+- **Review:** dual-anonymous, with a rebuttal period; abstract pre-submission is mandatory.
+- **Required statements:** a Supplemental Material Statement (counted in the 15 pages) and a section titled "Declaration of use of Generative AI". Choose among the Research, Resources, and In-Use tracks; submitting the same work to two is rejected without review.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
+- Confirm the portal: EasyChair in 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -95,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ISWC's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses ISWC's bar, compare against `international-conference-on-knowledge-capture` / `international-conference-on-principles-of-knowledge-representation-and-reasoning` / `acm-international-conference-on-information-and-knowledge-management` / `the-web-conference`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 

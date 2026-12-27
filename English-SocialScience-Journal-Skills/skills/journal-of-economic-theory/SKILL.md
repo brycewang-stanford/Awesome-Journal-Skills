@@ -1,13 +1,13 @@
 ---
 name: journal-of-economic-theory
-description: Use when targeting Journal of Economic Theory (JET) or deciding whether a pure economic theory manuscript fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Journal of Economic Theory (JET) or deciding whether an economic theory manuscript, or theory-grounded applied work, fits this venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Journal of Economic Theory (journal-of-economic-theory)
 
 ## Journal positioning
 
-The Journal of Economic Theory (JET) is a field-defining outlet for pure economic theory — decision theory, general equilibrium, game theory, mechanism design, and the foundations of economic reasoning. The paper that wins here proves a theorem that is correct, general, and consequential, advancing the theory itself rather than illustrating it with an application. The readership is economic theorists, so the contribution is judged on generality, novelty, and the depth of the result, not on empirical relevance.
+The Journal of Economic Theory (JET) is a field-defining outlet for economic theory — decision theory, general equilibrium, game theory, mechanism design, and the foundations of economic reasoning. The paper that wins here proves a theorem that is correct, general, and consequential, advancing the theory itself rather than illustrating it with an application. The readership is economic theorists, so the contribution is judged on generality, novelty, and the depth of the result, not on empirical relevance.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the publisher's own site or submission system.
 
@@ -24,6 +24,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - General equilibrium: existence, efficiency, dynamics, incomplete markets, and the structure of competitive economies.
 - Game theory: solution concepts, equilibrium refinements, learning, repeated and dynamic games, and information.
 - Mechanism and market design, social choice, and the theory of contracts, matching, and information economics.
+- The aims also name finance, political economy, macroeconomics, and monetary economics; empirical, experimental, quantitative, and computational work is welcome only when firmly grounded in theory.
 
 ## Method & evidence bar
 
@@ -36,13 +37,19 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the theoretical question, the existing gap, the main result in words, and why it matters for theory, before the formal development.
 - Make the contribution explicit against the closest theoretical work; separate primitives, the main theorem, and corollaries cleanly.
-- The journal uses an unstructured abstract and JEL codes; a supplementary appendix may carry long proofs and additional results while the main text stays readable.
+- The abstract is short and stands alone; a supplementary appendix may carry long proofs and additional results while the main text stays readable.
 - Notation must be standard and consistent; the logical flow from assumptions to theorem to discussion should be transparent.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Search the live site for "Journal of Economic Theory guide for authors / submission guidelines" and follow the current Elsevier version, not a third-party broker's copy.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-economic-theory/publish/guide-for-authors (verified 2026-12-27 in the JET depth pack's source map; ScienceDirect blocks automated reads, so the current guide was read in part through search renderings).
+- Verified essentials, as of that date:
+  - Single-anonymized review; abstract at most 250 words; 1-7 keywords. No length limit or submission fee was found in the text read.
+  - Co-author contributions are acknowledged with CRediT roles; the competing-interests form is always completed; generative-AI use is declared before the references.
+  - Research data, if any: deposit and link, or state why not.
+  - JEL codes: the February 2024 guide asked for up to 6; the current wording was not readable.
+- For the full workflow install `jet-skills`.
 - Re-check formatting, abstract/JEL codes, reference style, and the supplementary-appendix / proof policy.
 - Re-check any structured-submission requirements and the current expectations for supplementary material on the editorial system.
 - If the live official instructions conflict with this skill, the official instructions win.

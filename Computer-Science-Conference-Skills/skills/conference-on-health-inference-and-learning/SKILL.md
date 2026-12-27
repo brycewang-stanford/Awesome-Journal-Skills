@@ -31,8 +31,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Reviewer lens: Treat CHIL as a AI for health venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: machine learning for health, clinical inference, health systems, fairness, robustness, and deployment constraints.
-- Distinctive fingerprint for reviewer calibration: machine, learning, health, clinical, inference, fairness, robustness, deployment, constraints, venue-specific, contribution, chilconference.
-- Official anchor domain: www.chilconference.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Distinctive fingerprint for reviewer calibration: machine, learning, health, clinical, inference, fairness, robustness, deployment, constraints, venue-specific, contribution, chil, ahli.
+- Organizer: the Association for Health Learning and Inference (AHLI). Official anchor domain: chil.ahli.cc. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -43,7 +43,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   agents` (CoLLAs), `international-conference-on-automated-machine-learning` (AutoML
   Conference), `machine-learning-for-health` (ML4H), `acm-sigkdd-conference-on-knowledge-
   discovery-and-data-mining` (KDD). Break ties by contribution type, evidence shape, reviewer
-  community, and the current official CFP from www.chilconference.org.
+  community, and the current official CFP from chil.ahli.cc.
 
 ## CHIL-specific routing detail
 
@@ -69,9 +69,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Open the live official venue page: https://www.chilconference.org/
+- Official call: https://chil.ahli.cc/submit/call-for-papers/ (CHIL 2027, read 2026-12-27). The old domain www.chilconference.org now redirects to an empty hosting page; do not use it.
+- Verified essentials, CHIL 2027 (8th edition, Chicago, June 28-30, 2027), as of that date:
+  - Submission on OpenReview by February 3, 2027; all authors need complete OpenReview profiles (register by January 15); notification April 12.
+  - Double-blind, at least 3 reviewers. Papers are 8-10 pages including figures and tables, in the CHIL template; references and supplementary pages are unlimited and outside the limit.
+  - Three required end sections, outside the page limit: Data and Code Availability, Institutional Review Board (IRB), and Statement on AI Use. A missing one can mean desk rejection.
+  - Archival proceedings; at least one author must register, attend and present. Each submission nominates one qualified co-author as reciprocal reviewer (minimum three papers), with an exemption for teams that have no qualifying author.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: OpenReview / CMT / HotCRP / PCS / START or society portal, as specified for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -93,7 +97,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses CHIL's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper misses CHIL's bar, compare against `machine-learning-for-health` (ML4H, also run by AHLI) / `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
 
 ## Output format
 
